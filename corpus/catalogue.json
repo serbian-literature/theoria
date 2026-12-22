@@ -1467,7 +1467,8 @@
     "translation_status": "not_started",
     "source_sha256": "38056368c21b530ff58a00af483b6d4a09c2c8974772c41d01626171d1b2dd39",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source has repeated substantive corruption; collate against print.",
+    "ocr_review_priority": "source_check"
   },
   {
     "id": "T204",
@@ -1599,11 +1600,31 @@
     "bytes": 11917,
     "sha256": "0b85a31ab4df3fe1571bb1aa204b259c134fe81ac80403c36091253441072a4f",
     "sr_path": "corpus/sr/T125.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T125.txt",
+    "translation_status": "complete",
     "source_sha256": "0b85a31ab4df3fe1571bb1aa204b259c134fe81ac80403c36091253441072a4f",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Literary Cosmopolitanism",
+    "notes_en": [
+      {
+        "term": "PEN Club",
+        "note": "International writers’ association established in London in 1921; John Galsworthy was its first president. The author is speaking of post-First World War literary cooperation."
+      },
+      {
+        "term": "European war",
+        "note": "The First World War (1914–1918)."
+      },
+      {
+        "term": "psychology of races",
+        "note": "The author evokes Wilhelm Wundt’s Völkerpsychologie, or historical and cultural psychology; the period’s terminology is preserved, not endorsed."
+      },
+      {
+        "term": "Illyrians and the Thracians",
+        "note": "Ancient peoples of the Balkans. The argument that a national literature determines a people’s historical survival is Dučić’s own thesis, not a settled historical conclusion."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T121",
@@ -1663,7 +1684,8 @@
     "translation_status": "not_started",
     "source_sha256": "c015f2be208e5d65be2bf5d6acac90656c1170a141e3cf92e3c514ce26ad29a7",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source contains uncertain readings and substantial wording corruption; collate against print.",
+    "ocr_review_priority": "source_check"
   },
   {
     "id": "T122",
@@ -1719,11 +1741,39 @@
     "bytes": 19990,
     "sha256": "e212fda464b31032f7e0f7bcdd3e04db491cfeac9c93d842027aedb0e2910cfb",
     "sr_path": "corpus/sr/T120.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T120.txt",
+    "translation_status": "complete",
     "source_sha256": "e212fda464b31032f7e0f7bcdd3e04db491cfeac9c93d842027aedb0e2910cfb",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Patriotism in Literature",
+    "notes_en": [
+      {
+        "term": "Areopagus",
+        "note": "Originally the Athenian council and court; used figuratively here for an authoritative literary tribunal."
+      },
+      {
+        "term": "Srpski pregled",
+        "note": "Serbian Review, the literary periodical associated with critic Ljubomir Nedić."
+      },
+      {
+        "term": "Literary Club",
+        "note": "Dučić is proposing an association of qualified critics with its own periodical; this is a programmatic proposal, rather than a description of an existing institution."
+      },
+      {
+        "term": "peu de mots, beaucoup d’idées",
+        "note": "French: few words, many ideas."
+      },
+      {
+        "term": "Chinese walls",
+        "note": "A figurative reference to barriers separating Serbian literary life from the wider world."
+      },
+      {
+        "term": "Reners and Normans",
+        "note": "The source gives these names without identification; they stand for the foreign authors whom Dučić regards as hostile to Serbian interests. Spelling retained approximately in transliteration pending print collation."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T202",
@@ -1819,9 +1869,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "9ec7e3db60c071af502ae22ecfe6158cb907d0ed12735a40c751c2d1f9971f14",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations. Severe character-recognition errors remain; do not use for quotation or translation until source verified.",
-    "ocr_review_priority": "severe"
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Complete manual working transcription of original 1839 BMS scan, motto and entire printed pp. 3–29. Historical spelling, grammatical examples, Latin/German/Greek quotations, verse and numbered arguments retained. Printed page numbers, signatures and library stamps omitted. Independent second collation of historical typography and foreign quotations remains necessary.",
+    "ocr_review_priority": "severe",
+    "sr_reading_path": "corpus/sr_reading/T007.txt",
+    "reading_sha256": "319ae351a42d80795ff074aa7bec54c779f23b99922bf6b956ec036247d2f91f",
+    "reading_words": 7404,
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2618",
+    "reading_scope": "Complete manual working transcription from 1839 first edition, motto and printed pp. 3–29. Historical orthography retained; independent second collation of examples, glyphs and quotations pending.",
+    "reading_scope_sr": "Целовит ручни радни препис према издању БМС из 1839, мото и штампане стр. 3–29. Сачувани стари правопис, граматички примери, цитати и стихови. Неопходна је независна друга колација старих знакова и цитата."
   },
   {
     "id": "T218",
@@ -3067,7 +3123,8 @@
     "translation_status": "not_started",
     "source_sha256": "ef4ca3ec9c36f7cc22478dfffd68bd10275d1a8b2ec23f11f4d1c2542e7fa9f3",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source includes unclear quotations and wording errors; collate against print.",
+    "ocr_review_priority": "source_check"
   },
   {
     "id": "T037",
@@ -3846,7 +3903,8 @@
     "translation_status": "not_started",
     "source_sha256": "e715adebf5097b7e23ed82b3da6de620df176fc5dd14bd9ccb3a1071d672781a",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source has apparent missing text before a mid-sentence paragraph; collate against original printed edition.",
+    "ocr_review_priority": "source_check"
   },
   {
     "id": "T112",
@@ -4036,11 +4094,43 @@
     "bytes": 15184,
     "sha256": "7e584c97c5ac87a1a739d6a3924d56429b979d1d2b432e5d071ae015f53c10c3",
     "sr_path": "corpus/sr/T109.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T109.txt",
+    "translation_status": "complete",
     "source_sha256": "7e584c97c5ac87a1a739d6a3924d56429b979d1d2b432e5d071ae015f53c10c3",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Croatian Influence in the Serbian Language",
+    "notes_en": [
+      {
+        "term": "Croatian influence",
+        "note": "Nedić’s polemical nineteenth-century position on Croatian and Serbian language standardization is recorded as historical evidence, not as a present-day linguistic judgment. Modern linguistics recognizes their closely related standard varieties and distinct naming and standardization traditions."
+      },
+      {
+        "term": "Kingdom",
+        "note": "The Kingdom of Serbia (1882–1918); the author contrasts it with Serb-inhabited regions outside its borders."
+      },
+      {
+        "term": "Daničić",
+        "note": "Đuro Daničić (1825–1882), Serbian philologist, editor of the historical dictionary titled Rječnik hrvatskoga ili srpskoga jezika (Dictionary of the Croatian or Serbian Language)."
+      },
+      {
+        "term": "Volapük",
+        "note": "An international constructed language devised by Johann Martin Schleyer in 1879–1880."
+      },
+      {
+        "term": "Matica Srpska",
+        "note": "Serbian literary, cultural and scientific institution founded in Pest in 1826 and moved to Novi Sad in 1864."
+      },
+      {
+        "term": "Triune Kingdom",
+        "note": "Historical political designation of Croatia, Slavonia and Dalmatia within the Habsburg lands."
+      },
+      {
+        "term": "udžbenik",
+        "note": "Textbook; the word criticized by Nedić has since become standard Serbian usage."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T128",
@@ -4070,7 +4160,8 @@
     "translation_status": "not_started",
     "source_sha256": "165dd29c97c52f123fc11a5269408f7a623b43f1ec2c6c9722f12e9bf8413e0e",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source contains ellipses and editorial uncertain readings; check manuscript or first edition for complete scope.",
+    "ocr_review_priority": "source_check"
   },
   {
     "id": "T107",
@@ -4126,11 +4217,39 @@
     "bytes": 15261,
     "sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
     "sr_path": "corpus/sr/T108.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T108.txt",
+    "translation_status": "complete",
     "source_sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Serbian Writers in Foreign Translations",
+    "notes_en": [
+      {
+        "term": "L. K. Lazarević",
+        "note": "Laza K. Lazarević (1851–1891), physician and major Serbian realist short-story writer."
+      },
+      {
+        "term": "De Quincey",
+        "note": "Thomas De Quincey (1785–1859), English essayist. Nedić’s claims about German publication describe his own nineteenth-century context."
+      },
+      {
+        "term": "Lewes's Life of Goethe",
+        "note": "George Henry Lewes’s biography of Goethe, first published in 1855."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac (1847), the verse drama by Petar II Petrović Njegoš."
+      },
+      {
+        "term": "Branko's poems",
+        "note": "Branko Radičević (1824–1853), Serbian Romantic poet."
+      },
+      {
+        "term": "Ivko's Feast",
+        "note": "Ivkova slava, a comic work by Stevan Sremac; slava denotes a Serbian Orthodox family's annual patron-saint celebration."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T261",
@@ -4950,11 +5069,43 @@
     "bytes": 17463,
     "sha256": "d8aa13adfe9c380180450baa7c1143f901093f39621f2ebac0a5078905f27193",
     "sr_path": "corpus/sr/T119.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T119.txt",
+    "translation_status": "complete",
     "source_sha256": "d8aa13adfe9c380180450baa7c1143f901093f39621f2ebac0a5078905f27193",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Language in Legislative Texts",
+    "notes_en": [
+      {
+        "term": "occupation",
+        "note": "Austria-Hungary occupied Bosnia and Herzegovina in 1878 and annexed it in 1908. Kočić spoke in the Bosnian Diet established in 1910."
+      },
+      {
+        "term": "voivode",
+        "note": "A historical Slavic title for a military leader or noble."
+      },
+      {
+        "term": "Military Frontier",
+        "note": "The Habsburg border military-administrative system, whose command language influenced official usage in the region."
+      },
+      {
+        "term": "Šejtan",
+        "note": "From Arabic shayṭān through Ottoman Turkish; in local usage it means the devil. The prosecutor in the anecdote mistakenly treats the word as a person's name."
+      },
+      {
+        "term": "sudanija",
+        "note": "Kočić's literary satire on a trial. The genitive sudanije sounds like suda nije (there is no court); the legal charge turns on this pun."
+      },
+      {
+        "term": "verbal language",
+        "note": "Kočić argues that Serbian/Croatian legal style favours verbs over the nominal style he associates with bureaucratic German."
+      },
+      {
+        "term": "Turgenev",
+        "note": "The quotation is Kočić's rendering of Ivan Turgenev's prose poem The Russian Language (1882), translated here from the Serbian as quoted."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T208",
@@ -6455,7 +6606,8 @@
     "translation_status": "not_started",
     "source_sha256": "55020ba87b3b18c004e898429188cc10878b781982a22e12188d1750194462ac",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Original footnote missing from Wikisource; first edition scan at https://digital.bms.rs/ebiblioteka/publications/view/1256; verify full preface before translation.",
+    "ocr_review_priority": "source_check"
   },
   {
     "id": "T088",
