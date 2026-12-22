@@ -120,6 +120,31 @@ function getText(w,lang){
  return textCache.get(path);
 }
 function pane(lang){const label=lang==='sr'?t('Srpski · izvorni tekst','Serbian · original text'):t('Engleski · prevod','English · translation');return '<article class="text-pane" lang="'+(lang==='sr'?'sr':'en')+'"><div class="label">'+label+'</div><div class="reading-text" data-pane="'+lang+'" role="region" aria-label="'+label+'" tabindex="0" aria-busy="true">'+t('Učitavanje teksta…','Loading text…')+'</div></article>'}
+function renderAnnotatedText(target,txt,notes){
+ target.replaceChildren();
+ const entries=(Array.isArray(notes)?notes:[]).filter(n=>n.term&&n.note);
+ if(!entries.length){target.textContent=txt;return;}
+ const notesByTerm=new Map(entries.map(n=>[n.term,n]));
+ const terms=[...notesByTerm.keys()].sort((a,b)=>b.length-a.length);
+ const escapeRegExp=s=>s.replace(/[.*+?^${}()|\[\]\\]/g,'\\$&');
+ const pattern=new RegExp(terms.map(escapeRegExp).join('|'),'g');
+ let cursor=0;
+ for(const m of txt.matchAll(pattern)){
+  target.append(document.createTextNode(txt.slice(cursor,m.index)));
+  const n=notesByTerm.get(m[0]),span=document.createElement('span');
+  span.className='word';span.tabIndex=0;span.textContent=m[0];span.title=n.note;
+  span.setAttribute('aria-label',m[0]+': '+n.note);
+  const hide=()=>document.querySelector('#tip')?.remove();
+  const show=()=>{hide();const tip=document.createElement('div');tip.id='tip';tip.setAttribute('role','tooltip');
+    const title=document.createElement('b');title.textContent=m[0];tip.append(title,document.createTextNode(n.note));document.body.append(tip);
+    const r=span.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+    tip.style.left=Math.max(8,Math.min(r.left,window.innerWidth-w-8))+'px';
+    tip.style.top=(r.bottom+h+16<=window.innerHeight?r.bottom+8:Math.max(8,r.top-h-8))+'px';};
+  span.addEventListener('mouseenter',show);span.addEventListener('mouseleave',hide);span.addEventListener('focus',show);span.addEventListener('blur',hide);span.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+  target.append(span);cursor=m.index+m[0].length;
+ }
+ target.append(document.createTextNode(txt.slice(cursor)));
+}
 function reader(w,version){
  if(!hasTranslation(w))readerMode='sr';
  const modes=[['sr',t('Izvornik','Original')],['en','English'],['split',t('Uporedo','Side by side')]];
@@ -132,7 +157,7 @@ function reader(w,version){
   const txt=await getText(w,lang);
   if(version!==renderVersion)return;
   const target=$('[data-pane="'+lang+'"]');if(!target)return;
-  target.textContent=txt;target.setAttribute('aria-busy','false');
+  if(lang==='en')renderAnnotatedText(target,txt,w.notes_en);else target.textContent=txt;target.setAttribute('aria-busy','false');
  }catch(e){
   if(version!==renderVersion)return;
   const target=$('[data-pane="'+lang+'"]');if(!target)return;
@@ -141,6 +166,7 @@ function reader(w,version){
  });
 }
 function draw(){
+ document.querySelector('#tip')?.remove();
  const version=++renderVersion;
  let raw=location.hash.slice(1).split('/');
  route=raw[0]||'dela';try{key=decodeURIComponent(raw.slice(1).join('/'))}catch{key=''}

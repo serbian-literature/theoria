@@ -482,8 +482,54 @@
     "bytes": 23540,
     "sha256": "c8e8c937e21b28a4e7d467b7c0431adffeeafba795c7dfe3ef86d2fbdd968667",
     "sr_path": "corpus/sr/T001.txt",
-    "en_path": null,
-    "translation_status": "not_started"
+    "en_path": "corpus/en/T001.txt",
+    "translation_status": "complete",
+    "title_en": "Dear Haralampije",
+    "translation_attribution": "AI-assisted complete English working translation from the cited Serbian transcription; not independently reviewed.",
+    "notes_en": [
+      {
+        "term": "Haralampije",
+        "note": "Haralampije Mamula, an Orthodox parish priest in Trieste and a friend of Dositej. Dositej addressed this 1783 prospectus for his planned book to him.",
+        "source": "https://dositejeva-zaduzbina.rs/izdanja/pismo-haralampiju/"
+      },
+      {
+        "term": "Triodion",
+        "note": "An Orthodox liturgical book used during the season leading to Easter, including Great Lent."
+      },
+      {
+        "term": "Pentecostarion",
+        "note": "The Orthodox liturgical book for the joyous period from Easter to the Sunday after Pentecost."
+      },
+      {
+        "term": "JOSEPH THE SECOND",
+        "note": "Joseph II (1741–1790), Holy Roman Emperor and Habsburg ruler, associated with Enlightenment reforms, including religious toleration."
+      },
+      {
+        "term": "Fruška Gora",
+        "note": "A mountain region of Syrmia (today in northern Serbia), historically known for its Serbian Orthodox monasteries."
+      },
+      {
+        "term": "Holy Mountain",
+        "note": "Mount Athos, a longstanding centre of Orthodox monastic life in Greece."
+      },
+      {
+        "term": "sarandari",
+        "note": "The source has salandar, a term associated with an Orthodox memorial prayer for the dead on the fortieth day; Dositej jokes about payment for prayers.",
+        "source": "https://macedonia.kroraina.com/skok/skok_etimologijki_rjecnik_srpskoga_jezika.pdf#page=862"
+      },
+      {
+        "term": "civil type",
+        "note": "Civil Cyrillic type, distinguished from the older Church Slavonic ecclesiastical type used for liturgical printing."
+      },
+      {
+        "term": "Counsels of Sound Reason",
+        "note": "The planned work, Sovjeti zdravago razuma, subsequently appeared in 1784."
+      },
+      {
+        "term": "Greek Church",
+        "note": "Eastern Orthodox Christianity; the Latin Church refers to Roman Catholic Christianity. These are historical designations in Dositej’s text."
+      }
+    ]
   },
   {
     "id": "T242",
