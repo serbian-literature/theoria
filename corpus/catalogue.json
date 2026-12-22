@@ -537,11 +537,27 @@
     "bytes": 3154,
     "sha256": "9b2a6f9c43c4cea54e2c5f2085ebb09669a2850d990276ffddd0b898762a597f",
     "sr_path": "corpus/sr/T101.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T101.txt",
+    "translation_status": "complete",
     "source_sha256": "9b2a6f9c43c4cea54e2c5f2085ebb09669a2850d990276ffddd0b898762a597f",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Beloved Serbian Youth!",
+    "notes_en": [
+      {
+        "term": "Zorich",
+        "note": "Semyon Zorich (1743–1799), a Serbian officer in the service of the Russian Empire and patron of Dositej Obradović's literary work."
+      },
+      {
+        "term": "rational creature",
+        "note": "Dositej's religious and Enlightenment vocabulary draws on Church Slavonic: slovesno denotes reason and speech, not simply the possession of words."
+      },
+      {
+        "term": "Beloved youth",
+        "note": "The dedication addresses Serbian youth collectively in the singular, a device that makes the book itself a personal conversation with the reader."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T001",
@@ -1103,11 +1119,27 @@
     "bytes": 6449,
     "sha256": "992dd2c3c265f08fdef9ea0b9c7e4d2c842ebfcbaed3f273e94cc5ff43caa90f",
     "sr_path": "corpus/sr/T102.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T102.txt",
+    "translation_status": "complete",
     "source_sha256": "992dd2c3c265f08fdef9ea0b9c7e4d2c842ebfcbaed3f273e94cc5ff43caa90f",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Prefatory Notice",
+    "notes_en": [
+      {
+        "term": "printing sheets",
+        "note": "Tabak, a sheet of printed paper subsequently folded into several book pages; it denotes the length of a publication rather than a single modern page."
+      },
+      {
+        "term": "my letters",
+        "note": "Dositej describes appending autobiographical correspondence to the volume of fables, turning the preface into an explanation of gratitude and remembrance."
+      },
+      {
+        "term": "rational soul",
+        "note": "The source uses slovesna duša, drawing on Church Slavonic vocabulary: slovesan denotes the capacity for reason and speech."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T243",
@@ -1253,11 +1285,31 @@
     "bytes": 5449,
     "sha256": "6462cc25e70d699bfdd2cba41a4b089a07ab09dbbf20eb3b72f5b73ee4da5b08",
     "sr_path": "corpus/sr/T209.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T209.txt",
+    "translation_status": "complete",
     "source_sha256": "6462cc25e70d699bfdd2cba41a4b089a07ab09dbbf20eb3b72f5b73ee4da5b08",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Speech on the Albanian Question",
+    "notes_en": [
+      {
+        "term": "Šumadija",
+        "note": "The central Serbian region in which the First Serbian Uprising against Ottoman rule began in 1804."
+      },
+      {
+        "term": "Mr Pašić",
+        "note": "Nikola Pašić (1845–1926), a leading Serbian Radical politician and prime minister during the Balkan Wars."
+      },
+      {
+        "term": "four districts",
+        "note": "The Serbian territorial gains of 1878 following the wars with the Ottoman Empire included the Niš, Pirot, Toplica and Vranje districts. The author discusses the subsequent displacement of Albanians."
+      },
+      {
+        "term": "Albanian people",
+        "note": "The source uses the contemporary Serbian forms Arbanasi and Arbanashki as well as Albanci; these have been rendered consistently as Albanian in English."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T124",
@@ -1343,11 +1395,27 @@
     "bytes": 2747,
     "sha256": "49d6a1cb5d92309ed348fced4f00b39e2cbcdc5e0fb6fd0ed25cc9ad91abbced",
     "sr_path": "corpus/sr/T123.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T123.txt",
+    "translation_status": "complete",
     "source_sha256": "8a6ca55014b819602fa63bb4ef8ec416f98969f73c214732e070eaf115ecb7bc",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "History of Civilization",
+    "notes_en": [
+      {
+        "term": "Charles Seignobos",
+        "note": "French historian (1854–1942), known for historical methodology and textbooks. The review concerns the first volume of his history of civilization."
+      },
+      {
+        "term": "Kolarac Endowment",
+        "note": "The educational and cultural endowment of Ilija Milosavljević Kolarac (1800–1878), a Serbian merchant and philanthropist, which supported the publication of books."
+      },
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga, founded in 1892 to disseminate literature and scholarship through subscription series (kola)."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T203",
@@ -1799,7 +1867,7 @@
     "translation_status": "not_started",
     "source_sha256": "e0439210c7ad87b1d206422230d4a581a4c3367553f92ac7effa3ceb24f66889",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Further review flagged likely corrupted or missing text; compare with print source before declaring a full English translation."
   },
   {
     "id": "T039",
@@ -2981,11 +3049,35 @@
     "bytes": 5388,
     "sha256": "40b89048990b35a40c76be8c5f3253e29cc6798ee7630dae5011051659cfcb95",
     "sr_path": "corpus/sr/T199.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T199.txt",
+    "translation_status": "complete",
     "source_sha256": "40b89048990b35a40c76be8c5f3253e29cc6798ee7630dae5011051659cfcb95",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Youth Congresses",
+    "notes_en": [
+      {
+        "term": "South Slav",
+        "note": "The adjective jugoslovenski here expresses a South Slav cultural and political ideal before the first Yugoslav state was established in 1918."
+      },
+      {
+        "term": "Lyuben Karavelov",
+        "note": "Bulgarian writer and revolutionary (1834–1879), an advocate of Balkan solidarity."
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Serbian socialist thinker (1846–1875), an advocate of Balkan federation and social and political emancipation."
+      },
+      {
+        "term": "Great School",
+        "note": "Velika škola, the principal institution of higher education in Belgrade before it became the University of Belgrade in 1905."
+      },
+      {
+        "term": "Herodotus",
+        "note": "The passage paraphrases Histories 5.3, where Herodotus remarks on the Thracians' numerical strength and lack of political unity. Skerlić cites it through Jovan Đaja rather than from a direct translation."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T215",
@@ -3101,11 +3193,35 @@
     "bytes": 6225,
     "sha256": "b959251134d9966a6b38fc2d216a5ff6717036115ba766c81f951ba0c88e1ec4",
     "sr_path": "corpus/sr/T116.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T116.txt",
+    "translation_status": "complete",
     "source_sha256": "b959251134d9966a6b38fc2d216a5ff6717036115ba766c81f951ba0c88e1ec4",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Poems of Aleksa Šantić",
+    "notes_en": [
+      {
+        "term": "Aleksa Šantić",
+        "note": "Serbian poet (1868–1924) from Mostar, known for his lyric poetry, patriotic poems and evocations of the city and family life."
+      },
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga, founded in 1892 to disseminate literary and scholarly works through subscription series."
+      },
+      {
+        "term": "Zmaj and Jakšić",
+        "note": "Jovan Jovanović Zmaj (1833–1904) and Đura Jakšić (1832–1878), major Serbian Romantic poets."
+      },
+      {
+        "term": "hajduks and uskoks",
+        "note": "Hajduks were armed outlaws and irregular fighters in the Ottoman Balkans; uskoks were frontier fighters and refugees, notably in the Habsburg and Venetian borderlands. Both acquired heroic status in South Slav oral poetry."
+      },
+      {
+        "term": "race",
+        "note": "The historical term rasa is retained rather than silently modernized. In this essay Skerlić uses it to evoke an imagined continuity of collective ancestry, national character and historical experience."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T110",
@@ -4814,7 +4930,7 @@
     "translation_status": "not_started",
     "source_sha256": "d4a86d489d9a0ad35db83b99ae2844dd857bdbe1592af1bebffe228a054e1096",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Further review flagged likely corrupted or missing text; compare with print source before declaring a full English translation."
   },
   {
     "id": "T009",
@@ -6079,9 +6195,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "fd9220eedd8e94bc00b1f40351258448a830e079154893f83c7e6a4f0406c42c",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations. Severe character-recognition errors remain; do not use for quotation or translation until source verified.",
-    "ocr_review_priority": "severe"
+    "editorial_status": "new_ocr_reading_draft",
+    "editorial_note": "Reconstructed from all numbered authorial pages 2–19 of the 1839 BMS original, using red-channel thresholding to suppress paper stains and a Serbian best-model OCR for middle pages. Manually transcribed pp. 2–6 and 17–19 including original note text. Historical linguistic examples, exact glyphs and middle pp. 7–16 need further collation; alternative 1896 collected edition used for comparison only.",
+    "ocr_review_priority": "severe",
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1092",
+    "reading_scope": "Full 1839 authorial text from BMS original, printed pp. 2–19, title page omitted. Eight pages transcribed from the facsimile, remaining ten pages processed by cleaned Serbian OCR; historical spellings, quotations and examples not yet fully checked.",
+    "reading_scope_sr": "Цело ауторово дело према издању из 1839, штампане стр. 2–19, без насловне стране. Осам страна преписано је према снимку, десет обрађено побољшаним OCR-ом. Историјски облици, цитати и језички примери још нису потпуно проверени.",
+    "sr_reading_path": "corpus/sr_reading/T006.txt",
+    "reading_sha256": "dcb19e4005f412d32ceb69c4e4defbeaa8ecd9ef92f5eafc30be27bd8eaadbad",
+    "reading_words": 4397
   },
   {
     "id": "T106",
@@ -6218,9 +6340,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "d378859f051c5e60c932b0d0133ed26ae1e41e7e601323abfe2168354ae6bae8",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations. Severe character-recognition errors remain; do not use for quotation or translation until source verified.",
-    "ocr_review_priority": "severe"
+    "editorial_status": "new_ocr_reading_draft",
+    "editorial_note": "Reconstructed the full preface from the 1894–1895 public-domain collected edition, vol. II, pp. 3–26, with Serbian best-model OCR; manually transcribed the two opening pages, the two dictionary-example pages, and closing page. Historical glyphs, accent marks, multilingual examples and other pages require line-by-line collation. The original 1818 scan/raw OCR remain available; no complete English translation yet.",
+    "ocr_review_priority": "severe",
+    "reading_source_url": "https://archive.org/details/skupljenigramati01karauoft",
+    "reading_scope": "Reading draft of the entire 1818 preface from collected edition vol. II (1894–1895), printed pp. 3–26. Five pages checked visually; dictionary examples reorganized by entry. Historical spellings, accentuation, Slavonic/German quotations and residual OCR require further collation. Original 1818 facsimile remains linked separately.",
+    "reading_scope_sr": "Нови нацрт предговора из 1818. према Скупљеним граматичким и полемичким списима, књ. II (1894–1895), стр. 3–26. Пет страна прегледано је према снимку, укључујући речничке примере. Историјски облици, акценти, страни цитати и преостале OCR грешке захтевају даљу проверу. Изворни снимак из 1818. остаје доступан.",
+    "sr_reading_path": "corpus/sr_reading/T002.txt",
+    "reading_sha256": "c137bb4553c7379d9e364de2a8f4f13e93fe46335797cc3f560c973755dc60a9",
+    "reading_words": 9597
   },
   {
     "id": "T105",
@@ -6246,11 +6374,31 @@
     "bytes": 4017,
     "sha256": "1197d96264eebbcf9af1a039c84d5af1e7b17d80f771ccff15b2e20e25f9ab03",
     "sr_path": "corpus/sr/T105.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T105.txt",
+    "translation_status": "complete",
     "source_sha256": "1197d96264eebbcf9af1a039c84d5af1e7b17d80f771ccff15b2e20e25f9ab03",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Vuk's Subscription Announcement for Serbian Folk Tales, 1853",
+    "notes_en": [
+      {
+        "term": "the dictionary",
+        "note": "Karadžić's second, greatly expanded Serbian Dictionary (Srpski rječnik) was published in Vienna in 1852; the first edition appeared in 1818."
+      },
+      {
+        "term": "zwanzigers",
+        "note": "Austrian silver coins nominally worth twenty kreuzers. The separate silver and paper-money prices reflect different monetary valuations in mid-nineteenth-century Austria."
+      },
+      {
+        "term": "the eleventh book",
+        "note": "The subscription collector received one free copy for every ten paid copies."
+      },
+      {
+        "term": "Feast of the Presentation",
+        "note": "Sretenje, the Orthodox Feast of the Meeting or Presentation of the Lord in the Temple, observed on 2 February according to the Julian calendar. The announcement is dated 1852 although its advertised collection appeared in 1853."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T104",
@@ -6280,7 +6428,7 @@
     "translation_status": "not_started",
     "source_sha256": "aea3bc1ba6a3edef1b731e00ee39e33ee879dc0263176215cac0e4a23acd1236",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Further review flagged likely corrupted or missing text; compare with print source before declaring a full English translation."
   },
   {
     "id": "T131",
