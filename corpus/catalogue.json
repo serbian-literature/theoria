@@ -147,11 +147,35 @@
     "bytes": 11631,
     "sha256": "bbe252583bbb6c65fcab9ae8dd7e4d377822f144a1965ef1caa65ff12379b26f",
     "sr_path": "corpus/sr/T188.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T188.txt",
+    "translation_status": "complete",
     "source_sha256": "bbe252583bbb6c65fcab9ae8dd7e4d377822f144a1965ef1caa65ff12379b26f",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Annexation of Bosnia and Herzegovina and Social Democracy",
+    "notes_en": [
+      {
+        "term": "Treaty of San Stefano",
+        "note": "The preliminary peace treaty of 3 March 1878 ending the Russo-Turkish War. Its proposed Bulgarian state was substantially reduced by the subsequent Treaty of Berlin."
+      },
+      {
+        "term": "agha",
+        "note": "An Ottoman title used here for a landowner to whom a tenant peasant owed dues."
+      },
+      {
+        "term": "Independent Radical",
+        "note": "A reference to the Independent Radical Party in the Kingdom of Serbia."
+      },
+      {
+        "term": "Nikola of Cetinje",
+        "note": "Nikola I Petrović-Njegoš (1841–1921), then Prince of Montenegro; Cetinje was the capital."
+      },
+      {
+        "term": "act of annexation",
+        "note": "Austria-Hungary formally annexed Bosnia and Herzegovina in October 1908, after administering the provinces since 1878."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T187",
@@ -207,11 +231,31 @@
     "bytes": 12960,
     "sha256": "57ac760c182a478f784f4de8b4687aab2aaf0f7a04a528278e62fcf4b558738e",
     "sr_path": "corpus/sr/T193.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T193.txt",
+    "translation_status": "complete",
     "source_sha256": "57ac760c182a478f784f4de8b4687aab2aaf0f7a04a528278e62fcf4b558738e",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Balkan Confederation",
+    "notes_en": [
+      {
+        "term": "Anatolian and other railways",
+        "note": "A reference to European capital's investment in railway construction in the Ottoman Empire at the turn of the twentieth century."
+      },
+      {
+        "term": "Dr C. Racovski",
+        "note": "Christian Rakovsky (1873–1941), Bulgarian-Romanian socialist. The cited French title, Vers l'Entente Balkanique, means Towards Balkan Agreement."
+      },
+      {
+        "term": "Nikola the Elder",
+        "note": "Nikola I Petrović-Njegoš, ruler of Montenegro, whose capital was Cetinje. The epithet is the author's polemical judgment."
+      },
+      {
+        "term": "at Christmas",
+        "note": "A reference to the First Balkan Socialist Conference convened in Belgrade in January 1910 (December 1909 under the Julian calendar)."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T186",
@@ -267,11 +311,31 @@
     "bytes": 8650,
     "sha256": "46867298f9c00067235979e3e61cc01a87744583f3c248b15e5cd538f2ff8f36",
     "sr_path": "corpus/sr/T189.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T189.txt",
+    "translation_status": "complete",
     "source_sha256": "46867298f9c00067235979e3e61cc01a87744583f3c248b15e5cd538f2ff8f36",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "South Slav Unity in Austria-Hungary",
+    "notes_en": [
+      {
+        "term": "South Slav",
+        "note": "Jugoslovenski here means South Slav. The article was written before the establishment of the Kingdom of Serbs, Croats and Slovenes in 1918."
+      },
+      {
+        "term": "Vienna and Pest",
+        "note": "The two political centres of the Dual Monarchy; Pest is used for the Hungarian capital, Budapest."
+      },
+      {
+        "term": "Social Democracy",
+        "note": "Here the organised socialist labour movement and its parties in the tradition of the Second International, not merely a modern electoral programme."
+      },
+      {
+        "term": "Workers' News",
+        "note": "Radničke novine, the Serbian socialist newspaper in which this text appeared."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T194",
@@ -327,11 +391,31 @@
     "bytes": 12804,
     "sha256": "f894dbf56e9102a0ff0b79590fe9a2b9dbc1221bb1ca9c887c274db1aff4db84",
     "sr_path": "corpus/sr/T192.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T192.txt",
+    "translation_status": "complete",
     "source_sha256": "f894dbf56e9102a0ff0b79590fe9a2b9dbc1221bb1ca9c887c274db1aff4db84",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Our Patriotism",
+    "notes_en": [
+      {
+        "term": "Congress of Berlin",
+        "note": "The congress of the great powers in 1878, which authorised Austro-Hungarian occupation and administration of Bosnia and Herzegovina. Their formal annexation followed in 1908."
+      },
+      {
+        "term": "rentiers",
+        "note": "People deriving their income from investments or property rather than active employment; in this passage, holders of foreign claims on Serbia's public finances."
+      },
+      {
+        "term": "universal suffrage",
+        "note": "The demand for voting rights without the restrictive property and tax qualifications of the contemporary Serbian electoral system."
+      },
+      {
+        "term": "Radicals, Progressives and Liberals",
+        "note": "Names of political parties and movements in the Kingdom of Serbia. Tucović argues that the divisions between bourgeois parties have become subordinate to class conflict."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T196",
@@ -967,11 +1051,31 @@
     "bytes": 10517,
     "sha256": "6d84ba28aed7e32b687531475b60d7a678930c244012509716fb50664a1d5fb6",
     "sr_path": "corpus/sr/T246.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T246.txt",
+    "translation_status": "complete",
     "source_sha256": "748c86589e042e859072351a07cdfbd675ef29df4b85426aa278b79e31e7be78",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On the Importance and Usefulness of a Good Name",
+    "notes_en": [
+      {
+        "term": "Temporal Advantage",
+        "note": "Privremena polza means advantage in the present, worldly life. The chapter argues from practical self-interest toward the cultivation of virtue for its own sake."
+      },
+      {
+        "term": "Remember thy latter end",
+        "note": "An allusion to Sirach (Ecclesiasticus) 7:36, which counsels remembering one's end as a safeguard against wrongdoing."
+      },
+      {
+        "term": "Socrates' wife",
+        "note": "The celebrated anecdote about Socrates and his wife Xanthippe appears in ancient accounts of his death, including Diogenes Laërtius."
+      },
+      {
+        "term": "diabolos",
+        "note": "Greek διάβολος (diabolos), 'slanderer' or 'accuser', the word from which 'devil' derives."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T103",
@@ -1027,11 +1131,35 @@
     "bytes": 9640,
     "sha256": "10ea9f5f2734165f0342d327eb82ea6ccf3e18727a40a776475425db4403aca8",
     "sr_path": "corpus/sr/T244.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T244.txt",
+    "translation_status": "complete",
     "source_sha256": "53aa1e133164bf0d90e530b763819ada9f69be78208f0861e7ba7804d864e0ad",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "In Praise of Fables",
+    "notes_en": [
+      {
+        "term": "Ratzersdorfer",
+        "note": "A wine name associated with Ratzersdorf; the introductory conversation takes place over a bottle of wine."
+      },
+      {
+        "term": "Phrygia",
+        "note": "A region of ancient Asia Minor associated in tradition with Aesop, the fable writer."
+      },
+      {
+        "term": "Tully",
+        "note": "Marcus Tullius Cicero, Roman orator, philosopher and author."
+      },
+      {
+        "term": "Flora",
+        "note": "Roman goddess of flowers and the spring; the verse invokes her as the embodiment of seasonal renewal."
+      },
+      {
+        "term": "Aesop",
+        "note": "The legendary ancient Greek fabulist. The verse defends storytelling as an accessible means of moral education. Verse is translated for meaning, not with forced rhyme."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T027",
@@ -1565,7 +1693,7 @@
     "translation_status": "not_started",
     "source_sha256": "d908a00578cf164d26e12e5590f2b54d0c8cb3a20e93e9b8875a9f471e85bdd8",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source explicitly contains missing passages marked […]; locate complete original before translating."
   },
   {
     "id": "T120",
@@ -1654,9 +1782,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "55cc77961bf3ffc1c17c1b487d1d33bbee560c6c119ed3e6a4190adfca62e19c",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations. Severe character-recognition errors remain; do not use for quotation or translation until source verified.",
-    "ocr_review_priority": "severe"
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Entire authorial work manually transcribed from the 1837 BMS first edition, motto and printed pages 3–15, with old orthography, Greek, Latin, German and Russian quotations, both substantive headings and both author footnotes. Page numbers and library stamps removed. Independent second-pass collation of historical glyphs, diacritics and foreign quotations pending; not a certified critical edition.",
+    "ocr_review_priority": "severe",
+    "sr_reading_path": "corpus/sr_reading/T005.txt",
+    "reading_sha256": "400fc151f1d2418d7ce682b2464472c6152ba09a540ce0da46af836df98f9e6d",
+    "reading_words": 2515,
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1142",
+    "reading_scope": "Complete manual working transcription of original 1837 BMS scan, motto and printed pages 3–15, with both original author footnotes. Historical orthography retained rather than modernized; an independent second collation of historical glyphs and multilingual quotations remains necessary.",
+    "reading_scope_sr": "Целовит ручни радни препис према изворном издању БМС из 1837, мото и штампане стр. 3–15, са обе ауторове фусноте. Сачувана је историјска ортографија уместо осавремењивања. Неопходна је независна друга колација старих знакова и вишејезичних цитата."
   },
   {
     "id": "T007",
@@ -3133,11 +3267,31 @@
     "bytes": 8864,
     "sha256": "63e1d46695ded9e42c8d27a06769187cfbf4da880432688c0632a613462b9d13",
     "sr_path": "corpus/sr/T067.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T067.txt",
+    "translation_status": "complete",
     "source_sha256": "63e1d46695ded9e42c8d27a06769187cfbf4da880432688c0632a613462b9d13",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Poems of Milutin Bojić",
+    "notes_en": [
+      {
+        "term": "Crows",
+        "note": "Vrane, the early poem by Bojić cited by Skerlić. Verse passages here are translated for their meaning and imagery rather than with a forced reproduction of their original metres and rhymes."
+      },
+      {
+        "term": "Scandinavianisers",
+        "note": "A derisive name for writers who imitate fashionable Scandinavian literary styles; the Serbian phrase is an affected Slavonic-style formation."
+      },
+      {
+        "term": "Bacchante",
+        "note": "A female follower of Bacchus or Dionysus, traditionally associated with ecstatic revelry."
+      },
+      {
+        "term": "Heredia",
+        "note": "José-Maria de Heredia (1842–1905), the Cuban-born French Parnassian poet noted for finely wrought sonnets on historical subjects."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T114",
@@ -3163,11 +3317,31 @@
     "bytes": 9365,
     "sha256": "782dda7be5706375c2788a86ee3624423c8434f3bdcb1aa3c74ca8647ab4f91a",
     "sr_path": "corpus/sr/T114.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T114.txt",
+    "translation_status": "complete",
     "source_sha256": "b5a1dda2b911b60f348b5036bb6b6b4e22a6016ab0605f42a4a3d04a80e4b754",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Poems by Vojislav J. Ilić the Younger",
+    "notes_en": [
+      {
+        "term": "Vojislav J. Ilić the Younger",
+        "note": "The younger poet Vojislav Ilić Mlađi (1877–1944) shared his name with the earlier Serbian poet Vojislav Ilić (1860–1894). Skerlić distinguishes them explicitly."
+      },
+      {
+        "term": "Rtanj",
+        "note": "A mountain in eastern Serbia, near the Timok region."
+      },
+      {
+        "term": "Jeremiah",
+        "note": "The biblical prophet traditionally associated with lamentations over the destruction of Jerusalem."
+      },
+      {
+        "term": "Suspiria de profundis",
+        "note": "Latin for 'sighs from the depths', also the title of Thomas De Quincey's 1845 prose work. In context, the phrase characterises poetry arising from deeply experienced suffering."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T116",
