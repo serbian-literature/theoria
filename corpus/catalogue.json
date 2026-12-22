@@ -201,11 +201,48 @@
     "bytes": 16176,
     "sha256": "7a3a298e15306c5febce2fa0caea709ace42dac28aaf7ae5f3f9c1f4cddef0c9",
     "sr_path": "corpus/sr/T187.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T187.txt",
+    "translation_status": "complete",
     "source_sha256": "7a3a298e15306c5febce2fa0caea709ace42dac28aaf7ae5f3f9c1f4cddef0c9",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Austria-Hungary in the Balkans",
+    "notes_en": [
+      {
+        "term": "Neue Freie Presse",
+        "note": "Influential Viennese liberal daily newspaper published from 1864 to 1939."
+      },
+      {
+        "term": "Aehrenthal",
+        "note": "Alois Lexa von Aehrenthal (1854–1912), Austro-Hungarian foreign minister from 1906 to 1912. The Serbian source calls him marshal, although his actual position was foreign minister; the source wording is retained."
+      },
+      {
+        "term": "Congress of Berlin",
+        "note": "The 1878 international congress that authorized Austria-Hungary to occupy Bosnia and Herzegovina, which formally remained under Ottoman sovereignty until annexation in 1908."
+      },
+      {
+        "term": "raya",
+        "note": "Ottoman term for taxpaying subjects; in Balkan historical contexts often used specifically of the non-Muslim rural population."
+      },
+      {
+        "term": "customs war",
+        "note": "The tariff conflict between Austria-Hungary and Serbia that began in 1906, often called the Pig War."
+      },
+      {
+        "term": "Sanjak of Novi Pazar",
+        "note": "Ottoman administrative region lying between Serbia and Montenegro in this period."
+      },
+      {
+        "term": "Salonica",
+        "note": "The city now called Thessaloniki, then within the Ottoman Empire."
+      },
+      {
+        "term": "Bête rouge",
+        "note": "French: red beast. The author applies the epithet to Sultan Abdul Hamid II, mentioned just above."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "7a3a298e15306c5febce2fa0caea709ace42dac28aaf7ae5f3f9c1f4cddef0c9"
   },
   {
     "id": "T193",
@@ -361,11 +398,36 @@
     "bytes": 14307,
     "sha256": "ed9a131d3f45e46f76e7ee4ef1fe859b229087c70791b870c8bb2e5b985d37ce",
     "sr_path": "corpus/sr/T194.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T194.txt",
+    "translation_status": "complete",
     "source_sha256": "ed9a131d3f45e46f76e7ee4ef1fe859b229087c70791b870c8bb2e5b985d37ce",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Conference of the Balkan Social Democratic Parties",
+    "notes_en": [
+      {
+        "term": "Serbo-Croatian Coalition",
+        "note": "Political coalition formed in 1905 in the Croatian lands of Austria-Hungary, uniting Serbian and Croatian political groups."
+      },
+      {
+        "term": "lands which it had held merely under occupation",
+        "note": "Bosnia and Herzegovina, occupied by Austria-Hungary since 1878 and annexed in 1908."
+      },
+      {
+        "term": "Pan-Germanism or Pan-Slavism",
+        "note": "Movements seeking political or cultural solidarity among German-speaking or Slavic peoples respectively; the author rejects both as the explanation of local movements."
+      },
+      {
+        "term": "sine qua non",
+        "note": "Latin: an indispensable condition."
+      },
+      {
+        "term": "First Conference of the Balkan and South Slav Social Democratic Parties",
+        "note": "The first regional socialist conference held in Belgrade in January 1910; Christmas refers to the Orthodox calendar observance."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "ed9a131d3f45e46f76e7ee4ef1fe859b229087c70791b870c8bb2e5b985d37ce"
   },
   {
     "id": "T192",
@@ -441,11 +503,40 @@
     "bytes": 14988,
     "sha256": "c8cd2e7da862c7ab4836d78dc73c959eaa6455d9195ca1abe8d9f2d771e252de",
     "sr_path": "corpus/sr/T196.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T196.txt",
+    "translation_status": "complete",
     "source_sha256": "c8cd2e7da862c7ab4836d78dc73c959eaa6455d9195ca1abe8d9f2d771e252de",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Neo-Slavism",
+    "notes_en": [
+      {
+        "term": "Neo-Slavism",
+        "note": "Early twentieth-century movement advocating cooperation among Slav peoples; the second congress convened in Sofia in 1910."
+      },
+      {
+        "term": "Slovenski Jug",
+        "note": "Literally ‘Slavic South’; the Serbian nationalist milieu and periodical invoked here."
+      },
+      {
+        "term": "Pogodin",
+        "note": "Mikhail Pogodin (1800–1875), Russian historian and advocate of Pan-Slavist ideas."
+      },
+      {
+        "term": "Russian knout",
+        "note": "The knout was a whip associated with punishment under the Russian Empire; here the expression denotes tsarist coercion."
+      },
+      {
+        "term": "Neue Rheinische Zeitung",
+        "note": "German revolutionary newspaper edited by Karl Marx in 1848–1849. Quotations in this text follow Tucović's Serbian rendering rather than an independently established German text."
+      },
+      {
+        "term": "annexation of those provinces",
+        "note": "Austria-Hungary occupied Bosnia and Herzegovina in 1878 and formally annexed them in 1908."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "c8cd2e7da862c7ab4836d78dc73c959eaa6455d9195ca1abe8d9f2d771e252de"
   },
   {
     "id": "T197",
@@ -471,11 +562,32 @@
     "bytes": 14371,
     "sha256": "6c8ee0d34e31ebd17a9c683db67c003e3c1a5a0b3f3a174ff70c4c498e39c409",
     "sr_path": "corpus/sr/T197.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T197.txt",
+    "translation_status": "complete",
     "source_sha256": "6c8ee0d34e31ebd17a9c683db67c003e3c1a5a0b3f3a174ff70c4c498e39c409",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Emancipation of Women",
+    "notes_en": [
+      {
+        "term": "International Conference of Women in Copenhagen",
+        "note": "Second International Socialist Women's Conference, held in Copenhagen in August 1910, where the proposal for an international women's day was adopted."
+      },
+      {
+        "term": "Social Democracy",
+        "note": "Here the term denotes the organized socialist labour movement of the early twentieth century, not the later political usage alone."
+      },
+      {
+        "term": "private law",
+        "note": "Legal relations between individuals, including marriage, family and property rights; contrasted here with political rights."
+      },
+      {
+        "term": "woman question",
+        "note": "Historical term for the debate concerning women's legal, economic, social and political emancipation. The argument reflects the author's early twentieth-century socialist analysis."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "6c8ee0d34e31ebd17a9c683db67c003e3c1a5a0b3f3a174ff70c4c498e39c409"
   },
   {
     "id": "T190",
@@ -591,11 +703,36 @@
     "bytes": 15552,
     "sha256": "0b640fa94f3a14b0556609d2956bead704bfd111d0ff2a141cbde61b72adca1b",
     "sr_path": "corpus/sr/T253.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T253.txt",
+    "translation_status": "complete",
     "source_sha256": "e7883a4bc68af1766c85c7e4916bd850adb5a9c8eb297815baeae27d94ad6e3f",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "A Brief Discourse in Praise of Virtue",
+    "notes_en": [
+      {
+        "term": "one essence with the divine mind",
+        "note": "The wording uses the theological language of consubstantiality to characterize virtue as inseparable from the divine mind."
+      },
+      {
+        "term": "image and likeness of God",
+        "note": "An allusion to Genesis 1:26–27, a foundation of Christian accounts of human nature."
+      },
+      {
+        "term": "pearl of the Gospel",
+        "note": "The parable of the pearl of great price, Matthew 13:45–46."
+      },
+      {
+        "term": "Ocellus Lucanus",
+        "note": "Ancient Pythagorean figure to whom the work On the Nature of the Universe was attributed; the historical identity and authorship are uncertain."
+      },
+      {
+        "term": "What you would not have happen to you",
+        "note": "Negative formulation of the Golden Rule; the following sentence also states its positive form (compare Matthew 7:12)."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "0b640fa94f3a14b0556609d2956bead704bfd111d0ff2a141cbde61b72adca1b"
   },
   {
     "id": "T101",
@@ -5131,11 +5268,32 @@
     "bytes": 13598,
     "sha256": "6c3a1e3474abf7572daaf22ae61809749a544890305ab3e148a3d5e2b8ca3c63",
     "sr_path": "corpus/sr/T208.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T208.txt",
+    "translation_status": "complete",
     "source_sha256": "6c3a1e3474abf7572daaf22ae61809749a544890305ab3e148a3d5e2b8ca3c63",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Compulsory Elementary Education",
+    "notes_en": [
+      {
+        "term": "Diet",
+        "note": "The Bosnian-Herzegovinian Diet (Sabor), established under Austro-Hungarian rule in 1910."
+      },
+      {
+        "term": "Waqf and Maarif Ordinance",
+        "note": "Regulation of Muslim religious endowments (waqf) and educational affairs (maarif) in Bosnia and Herzegovina, part of the institutional context of Muslim religious and educational autonomy."
+      },
+      {
+        "term": "Provincial Government",
+        "note": "Zemaljska vlada: the Austro-Hungarian provincial administration of Bosnia and Herzegovina."
+      },
+      {
+        "term": "district chief",
+        "note": "Kotar: a local administrative district; the official was a representative of the territorial administration."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "6c3a1e3474abf7572daaf22ae61809749a544890305ab3e148a3d5e2b8ca3c63"
   },
   {
     "id": "T206",
@@ -5191,11 +5349,40 @@
     "bytes": 13494,
     "sha256": "7cd6b14937bbb3f25c65190eb6dca2c12725b4e6ba4fa72764acf30c21e507a3",
     "sr_path": "corpus/sr/T205.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T205.txt",
+    "translation_status": "complete",
     "source_sha256": "7cd6b14937bbb3f25c65190eb6dca2c12725b4e6ba4fa72764acf30c21e507a3",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Forest Servitude Rights",
+    "notes_en": [
+      {
+        "term": "rights of servitude",
+        "note": "Customary or legally recognized rights to use forest land, especially to gather wood and graze livestock; not ownership of the land itself."
+      },
+      {
+        "term": "spahis",
+        "note": "Holders of Ottoman land revenues or associated landholding rights; the term remained in use in Bosnia for landlords after Ottoman rule."
+      },
+      {
+        "term": "Baron Burián",
+        "note": "István Burián von Rajecz (1851–1922), Austro-Hungarian joint minister of finance, responsible for the administration of Bosnia and Herzegovina from 1903 to 1912."
+      },
+      {
+        "term": "crowns",
+        "note": "Austro-Hungarian crowns (Kronen), the contemporary currency."
+      },
+      {
+        "term": "Krajina",
+        "note": "Here the Bosnian Krajina, the western region of Bosnia associated with Kočić's background."
+      },
+      {
+        "term": "Christmas shoulder blade",
+        "note": "Traditional divination by examining the shoulder blade of a Christmas roast; the verse means their good fortune is nowhere visible."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "7cd6b14937bbb3f25c65190eb6dca2c12725b4e6ba4fa72764acf30c21e507a3"
   },
   {
     "id": "T052",
@@ -6602,12 +6789,80 @@
     "bytes": 13654,
     "sha256": "55020ba87b3b18c004e898429188cc10878b781982a22e12188d1750194462ac",
     "sr_path": "corpus/sr/T023.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T023.txt",
+    "translation_status": "complete",
     "source_sha256": "55020ba87b3b18c004e898429188cc10878b781982a22e12188d1750194462ac",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Original footnote missing from Wikisource; first edition scan at https://digital.bms.rs/ebiblioteka/publications/view/1256; verify full preface before translation.",
-    "ocr_review_priority": "source_check"
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Full manual working transcription of the original 1853 Vienna edition, printed pp. III–XII (physical leaves 13–22). Recovered all three author footnotes from original, repaired missing or misread characters, preserved historical grammatical examples and date/signature; removed page numbers, redundant title, stamps and handwritten marks. Dedicated letter to Jacob Grimm precedes the preface and is not part of this text. Historical glyphs awaiting independent second review.",
+    "ocr_review_priority": "source_check",
+    "sr_reading_path": "corpus/sr_reading/T023.txt",
+    "reading_sha256": "a638e8f452e8b5132e822edab6be4804a317b365ef3f34471dd728258c33b82d",
+    "reading_words": 1596,
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1256",
+    "reading_scope": "Complete preface (1853 first edition, pp. III–XII), including all three original author notes. Original orthography and grammatical examples retained; author notes numbered consecutively for readability.",
+    "reading_scope_sr": "Целовит предговор из првог издања 1853, штампане стр. III–XII, са све три изворне ауторове фусноте. Сачувани су изворни правопис и граматички примери; фусноте су нумерисане ради лакшег читања.",
+    "title_en": "Preface to Serbian Folk Tales (1853)",
+    "notes_en": [
+      {
+        "term": "Davidović's newspaper",
+        "note": "Dimitrije Davidović (1789–1838), journalist and statesman, edited the Serbian-language Novine serbske in Vienna; Karadžić's first folk-tale publication appeared there in 1821."
+      },
+      {
+        "term": "Mušicki",
+        "note": "Lukijan Mušicki (1777–1837), Serbian poet and cleric who wrote in a learned classical tradition."
+      },
+      {
+        "term": "Solarić",
+        "note": "Pavle Solarić (1779–1821), Serbian writer and philologist interested in historical languages and the origins of peoples."
+      },
+      {
+        "term": "gatka",
+        "note": "A regional Serbian word for a tale of wonders, akin to the German Märchen; Karadžić contrasts fictional wonders with realistic narrative."
+      },
+      {
+        "term": "men's and women's tales",
+        "note": "Karadžić’s historical genre classification distinguishes realistic stories from tales of marvels. It does not imply that only men or only women told or heard the respective genres."
+      },
+      {
+        "term": "One Wheel-Felloe",
+        "note": "The tale's title uses gobela, a curved segment of a wooden wheel rim. Solomon watches the wheels turn through mud.",
+        "source": "https://sr.wikisource.org/wiki/Једна_гобела_у_као_а_друга_из_кала"
+      },
+      {
+        "term": "Zemun quarantine station",
+        "note": "The lazaret at Zemun was a quarantine facility on the Habsburg–Ottoman frontier; the author describes collecting stories there in 1829."
+      },
+      {
+        "term": "Second Ban's Regiment",
+        "note": "A regiment and territorial district of the Habsburg Military Frontier in Croatia, not a regiment of the present-day Serbian army."
+      },
+      {
+        "term": "Chronicle",
+        "note": "Letopis Matice srpske, the literary periodical of Matica Srpska, founded in 1824."
+      },
+      {
+        "term": "живеше човекъ",
+        "note": "Karadžić lists language forms he regards as deviations from vernacular Serbian. The examples are kept in their original spelling because translating them alone would conceal the linguistic evidence. This phrase means ‘a man lived’; the next means ‘their hands were long.’"
+      },
+      {
+        "term": "число",
+        "note": "The following list illustrates the learned vocabulary Karadžić rejects, including ‘number,’ ‘innumerable,’ ‘numerous,’ ‘humankind,’ ‘despair,’ ‘to act,’ ‘supernatural,’ ‘astonishment,’ ‘indignation,’ and terms for instruction, inception, presence, idleness, news, excess, upbringing, enchantress, and age. The historical judgment should not be taken as a description of present-day standard Serbian."
+      },
+      {
+        "term": "Mezimac",
+        "note": "Dositej Obradović's Mezimac (posthumously published in 1818). The footnote contrasts his two versions of the fable, retaining key historical Serbian forms to make Karadžić’s grammatical criticism intelligible."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "A historical nineteenth-century regional designation, used here in Karadžić’s own sense rather than as a statement about contemporary borders."
+      },
+      {
+        "term": "Feast of the Martyrs",
+        "note": "Karadžić dates the preface according to an Orthodox liturgical feast; the Serbian date is ‘о Мученицима 1852’. The collection itself appeared in 1853."
+      }
+    ],
+    "translation_source_sha256": "a638e8f452e8b5132e822edab6be4804a317b365ef3f34471dd728258c33b82d",
+    "translation_attribution": "Complete AI-assisted English working translation from the new first-edition reading transcription (1853, pp. III–XII), including all three recovered author footnotes. Reread against Serbian; all 58 numbered tale references and author note anchors checked. Awaiting independent human scholarly review."
   },
   {
     "id": "T088",
