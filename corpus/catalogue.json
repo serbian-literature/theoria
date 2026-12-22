@@ -18,13 +18,16 @@
     "revision_urls": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0&oldid=148218",
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Аница Савић Ребац — Песник Царских Сонета.txt",
-    "words": 774,
-    "chars": 4886,
-    "bytes": 8829,
-    "sha256": "9d7fb0e1b7dfc7365d61d3ea7c13cb396913a5e14f5221b59cb11a943a2ce4b2",
+    "words": 771,
+    "chars": 4863,
+    "bytes": 8788,
+    "sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
     "sr_path": "corpus/sr/T127.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "9d7fb0e1b7dfc7365d61d3ea7c13cb396913a5e14f5221b59cb11a943a2ce4b2",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T014",
@@ -45,13 +48,16 @@
     "revision_urls": "",
     "rights": "Author life+70; Digital NBS record marked PDM; cite author and source. NBS digital-object terms restrict commercial use; review before publishing: https://digitalna.nb.rs/Terms.jsp; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Богдан Поповић — Антологија новије српске лирике — Предговор (OCR).txt",
-    "words": 6919,
-    "chars": 38692,
-    "bytes": 67534,
-    "sha256": "a05675573663c5335efc073dd956da9b9e5e9d696c9d39c28a1b680a4efa46d9",
+    "words": 6686,
+    "chars": 37405,
+    "bytes": 66095,
+    "sha256": "a7affe033d414655e4872ae08f46792ce28a39395fe4864ca0b80d947c810ca5",
     "sr_path": "corpus/sr/T014.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a05675573663c5335efc073dd956da9b9e5e9d696c9d39c28a1b680a4efa46d9",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T195",
@@ -78,7 +84,10 @@
     "sha256": "a266a16029eacdb66e4487e122edceb10802c8051ebb6e7ee40c11582b3abf99",
     "sr_path": "corpus/sr/T195.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a266a16029eacdb66e4487e122edceb10802c8051ebb6e7ee40c11582b3abf99",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T188",
@@ -105,7 +114,10 @@
     "sha256": "bbe252583bbb6c65fcab9ae8dd7e4d377822f144a1965ef1caa65ff12379b26f",
     "sr_path": "corpus/sr/T188.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "bbe252583bbb6c65fcab9ae8dd7e4d377822f144a1965ef1caa65ff12379b26f",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T187",
@@ -132,7 +144,10 @@
     "sha256": "7a3a298e15306c5febce2fa0caea709ace42dac28aaf7ae5f3f9c1f4cddef0c9",
     "sr_path": "corpus/sr/T187.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "7a3a298e15306c5febce2fa0caea709ace42dac28aaf7ae5f3f9c1f4cddef0c9",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T193",
@@ -159,7 +174,10 @@
     "sha256": "57ac760c182a478f784f4de8b4687aab2aaf0f7a04a528278e62fcf4b558738e",
     "sr_path": "corpus/sr/T193.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "57ac760c182a478f784f4de8b4687aab2aaf0f7a04a528278e62fcf4b558738e",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T186",
@@ -186,7 +204,10 @@
     "sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
     "sr_path": "corpus/sr/T186.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T189",
@@ -213,7 +234,10 @@
     "sha256": "46867298f9c00067235979e3e61cc01a87744583f3c248b15e5cd538f2ff8f36",
     "sr_path": "corpus/sr/T189.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "46867298f9c00067235979e3e61cc01a87744583f3c248b15e5cd538f2ff8f36",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T194",
@@ -240,7 +264,10 @@
     "sha256": "ed9a131d3f45e46f76e7ee4ef1fe859b229087c70791b870c8bb2e5b985d37ce",
     "sr_path": "corpus/sr/T194.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ed9a131d3f45e46f76e7ee4ef1fe859b229087c70791b870c8bb2e5b985d37ce",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T192",
@@ -267,7 +294,10 @@
     "sha256": "f894dbf56e9102a0ff0b79590fe9a2b9dbc1221bb1ca9c887c274db1aff4db84",
     "sr_path": "corpus/sr/T192.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "f894dbf56e9102a0ff0b79590fe9a2b9dbc1221bb1ca9c887c274db1aff4db84",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T196",
@@ -294,7 +324,10 @@
     "sha256": "c8cd2e7da862c7ab4836d78dc73c959eaa6455d9195ca1abe8d9f2d771e252de",
     "sr_path": "corpus/sr/T196.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "c8cd2e7da862c7ab4836d78dc73c959eaa6455d9195ca1abe8d9f2d771e252de",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T197",
@@ -321,7 +354,10 @@
     "sha256": "6c8ee0d34e31ebd17a9c683db67c003e3c1a5a0b3f3a174ff70c4c498e39c409",
     "sr_path": "corpus/sr/T197.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6c8ee0d34e31ebd17a9c683db67c003e3c1a5a0b3f3a174ff70c4c498e39c409",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T190",
@@ -348,7 +384,10 @@
     "sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
     "sr_path": "corpus/sr/T190.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T191",
@@ -375,7 +414,10 @@
     "sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
     "sr_path": "corpus/sr/T191.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T089",
@@ -396,13 +438,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — Етика или философија наравоучителна.txt",
-    "words": 25989,
-    "chars": 156557,
-    "bytes": 279395,
-    "sha256": "29a42dab26da782fc7487147215372ea5a659e70bdd3ba93ba56cce39a87c0b3",
+    "words": 25689,
+    "chars": 154544,
+    "bytes": 277382,
+    "sha256": "6270c4577ea8363a25b493466abae711c2f13d6beb1c48eed2b40aa2118f2e16",
     "sr_path": "corpus/sr/T089.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "29a42dab26da782fc7487147215372ea5a659e70bdd3ba93ba56cce39a87c0b3",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T253",
@@ -423,13 +468,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — Кратко слово на похвалу добродетели.txt",
-    "words": 1414,
-    "chars": 8735,
-    "bytes": 15660,
-    "sha256": "e7883a4bc68af1766c85c7e4916bd850adb5a9c8eb297815baeae27d94ad6e3f",
+    "words": 1398,
+    "chars": 8627,
+    "bytes": 15552,
+    "sha256": "0b640fa94f3a14b0556609d2956bead704bfd111d0ff2a141cbde61b72adca1b",
     "sr_path": "corpus/sr/T253.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e7883a4bc68af1766c85c7e4916bd850adb5a9c8eb297815baeae27d94ad6e3f",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T101",
@@ -456,7 +504,10 @@
     "sha256": "9b2a6f9c43c4cea54e2c5f2085ebb09669a2850d990276ffddd0b898762a597f",
     "sr_path": "corpus/sr/T101.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "9b2a6f9c43c4cea54e2c5f2085ebb09669a2850d990276ffddd0b898762a597f",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T001",
@@ -529,7 +580,10 @@
         "term": "Greek Church",
         "note": "Eastern Orthodox Christianity; the Latin Church refers to Roman Catholic Christianity. These are historical designations in Dositej’s text."
       }
-    ]
+    ],
+    "source_sha256": "c8e8c937e21b28a4e7d467b7c0431adffeeafba795c7dfe3ef86d2fbdd968667",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T242",
@@ -550,13 +604,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — Мезимац.txt",
-    "words": 36391,
-    "chars": 212113,
-    "bytes": 377561,
-    "sha256": "0921586699f3e2b53369d27692016f50d1ad47962c800dcaed1be84e0c8192d6",
+    "words": 36043,
+    "chars": 209764,
+    "bytes": 375212,
+    "sha256": "17aab6acdeae1d8c20be86d88358dd5a355f066f58a77aca6cd6be6cc725e7c8",
     "sr_path": "corpus/sr/T242.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "0921586699f3e2b53369d27692016f50d1ad47962c800dcaed1be84e0c8192d6",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T247",
@@ -577,13 +634,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О историји и о помињању славних људи.txt",
-    "words": 3583,
-    "chars": 20872,
-    "bytes": 37199,
-    "sha256": "83f19665d2442f9f0ace2973e7e455460e40b1a7dd47ce8ff1053d8c97d10a44",
+    "words": 3551,
+    "chars": 20664,
+    "bytes": 36991,
+    "sha256": "95225e33ce52fe9487afe32cf48e3d9c517c8064ab5138a652c2e8440d265603",
     "sr_path": "corpus/sr/T247.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "83f19665d2442f9f0ace2973e7e455460e40b1a7dd47ce8ff1053d8c97d10a44",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T255",
@@ -604,13 +664,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О комедији.txt",
-    "words": 153,
-    "chars": 960,
-    "bytes": 1718,
-    "sha256": "ca5429dbd7b2e6000e3dc21de146173a4737edf446bbad953056f3e17667dc03",
+    "words": 149,
+    "chars": 933,
+    "bytes": 1691,
+    "sha256": "d70dbc54f57fe5f789cd74ec5f1ea19bdae0536e44aa32b892a01fde1d656ea3",
     "sr_path": "corpus/sr/T255.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ca5429dbd7b2e6000e3dc21de146173a4737edf446bbad953056f3e17667dc03",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T251",
@@ -631,13 +694,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О начину с великом ползом читати.txt",
-    "words": 2837,
-    "chars": 16641,
-    "bytes": 29687,
-    "sha256": "a5e2c3496f23865bcade82c7c5a39aae89e9a5f62bab6fd481578360c66c601e",
+    "words": 2813,
+    "chars": 16485,
+    "bytes": 29531,
+    "sha256": "443608718ffc55eede81722f375b561aaa80a4a651c7aaed2b653cada157a686",
     "sr_path": "corpus/sr/T251.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a5e2c3496f23865bcade82c7c5a39aae89e9a5f62bab6fd481578360c66c601e",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T254",
@@ -658,13 +724,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О неким различним вештима, и перво о вкусу.txt",
-    "words": 3766,
-    "chars": 22551,
-    "bytes": 40273,
-    "sha256": "5d3aa7127abd69d2ada770a56880bfd1791aebe9ed915a746f0bb32c86c6f237",
+    "words": 3730,
+    "chars": 22308,
+    "bytes": 40030,
+    "sha256": "b4e3211899952f1dc46f36e1a7238a05ee5bf09dfbf115bbbb2180bbfdc7fe75",
     "sr_path": "corpus/sr/T254.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "5d3aa7127abd69d2ada770a56880bfd1791aebe9ed915a746f0bb32c86c6f237",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T252",
@@ -685,13 +754,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О неколико различним вештима.txt",
-    "words": 2542,
-    "chars": 15276,
-    "bytes": 27326,
-    "sha256": "6af0ac6c953d3422e4dd7f366676edeb593cb2eaa90f0a1aec852f34dce6f65a",
+    "words": 2518,
+    "chars": 15119,
+    "bytes": 27169,
+    "sha256": "02e0f1b1e929f67f1244e4323ca9f814e0a55e6965feb0adaf46dd09871f903f",
     "sr_path": "corpus/sr/T252.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6af0ac6c953d3422e4dd7f366676edeb593cb2eaa90f0a1aec852f34dce6f65a",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T245",
@@ -712,13 +784,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О несогласију наших желанија.txt",
-    "words": 2332,
-    "chars": 13464,
-    "bytes": 23978,
-    "sha256": "10a82649b0ebee0b9593f682b8e00c438992e178a2eff75455c070b9f164092a",
+    "words": 2312,
+    "chars": 13334,
+    "bytes": 23848,
+    "sha256": "f421dad371701d10c65db389d446913bc0bb4db3b82490f9ed19f149c48c514b",
     "sr_path": "corpus/sr/T245.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "10a82649b0ebee0b9593f682b8e00c438992e178a2eff75455c070b9f164092a",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T249",
@@ -739,13 +814,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О пријатељем и пријатељству.txt",
-    "words": 2023,
-    "chars": 11926,
-    "bytes": 21262,
-    "sha256": "798342beeacf7078b9495df0350b4e2b21b91b2092b2256fb29b960afb88fc79",
+    "words": 2003,
+    "chars": 11796,
+    "bytes": 21132,
+    "sha256": "9ca3fdb552c1f6ef94e1b3821476dae53572556017250bfe5496c873f6349402",
     "sr_path": "corpus/sr/T249.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "798342beeacf7078b9495df0350b4e2b21b91b2092b2256fb29b960afb88fc79",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T250",
@@ -766,13 +844,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О славним женами.txt",
-    "words": 2762,
-    "chars": 16765,
-    "bytes": 29963,
-    "sha256": "ce3bde7e925d86d0695310f9628271b4500ae90ca0d5b524b932c02ca183be19",
+    "words": 2734,
+    "chars": 16583,
+    "bytes": 29781,
+    "sha256": "0173df0ae9e7b588ec8817664718ce81ac9da5c5e1382faad21602bef01f85e8",
     "sr_path": "corpus/sr/T250.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ce3bde7e925d86d0695310f9628271b4500ae90ca0d5b524b932c02ca183be19",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T248",
@@ -793,13 +874,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О услажденију размишљенија.txt",
-    "words": 2085,
-    "chars": 12486,
-    "bytes": 22246,
-    "sha256": "78dbd89df8c3c0bc37fa24df1899859182739de788f2098305066fabd731c2af",
+    "words": 2065,
+    "chars": 12356,
+    "bytes": 22116,
+    "sha256": "a87fce91fab122a27133135a8ef4c550a6fdc581bb6c30074ab23fbfefc33448",
     "sr_path": "corpus/sr/T248.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "78dbd89df8c3c0bc37fa24df1899859182739de788f2098305066fabd731c2af",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T246",
@@ -820,13 +904,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — О важности и благопотребности доброга имена.txt",
-    "words": 1026,
-    "chars": 5943,
-    "bytes": 10595,
-    "sha256": "748c86589e042e859072351a07cdfbd675ef29df4b85426aa278b79e31e7be78",
+    "words": 1014,
+    "chars": 5865,
+    "bytes": 10517,
+    "sha256": "6d84ba28aed7e32b687531475b60d7a678930c244012509716fb50664a1d5fb6",
     "sr_path": "corpus/sr/T246.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "748c86589e042e859072351a07cdfbd675ef29df4b85426aa278b79e31e7be78",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T103",
@@ -853,7 +940,10 @@
     "sha256": "d0e43e733735ca946c776391b7d8356fa6bb991c1bef840819910a3392c902ad",
     "sr_path": "corpus/sr/T103.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d0e43e733735ca946c776391b7d8356fa6bb991c1bef840819910a3392c902ad",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T244",
@@ -874,13 +964,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — Похвала басни.txt",
-    "words": 1008,
-    "chars": 5567,
-    "bytes": 9744,
-    "sha256": "53aa1e133164bf0d90e530b763819ada9f69be78208f0861e7ba7804d864e0ad",
+    "words": 992,
+    "chars": 5463,
+    "bytes": 9640,
+    "sha256": "10ea9f5f2734165f0342d327eb82ea6ccf3e18727a40a776475425db4403aca8",
     "sr_path": "corpus/sr/T244.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "53aa1e133164bf0d90e530b763819ada9f69be78208f0861e7ba7804d864e0ad",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T027",
@@ -907,7 +1000,10 @@
     "sha256": "eb128976fb144450f98287e30c3da9feab902aa44e30ae367effc00a37c52936",
     "sr_path": "corpus/sr/T027.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "eb128976fb144450f98287e30c3da9feab902aa44e30ae367effc00a37c52936",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T102",
@@ -934,7 +1030,10 @@
     "sha256": "992dd2c3c265f08fdef9ea0b9c7e4d2c842ebfcbaed3f273e94cc5ff43caa90f",
     "sr_path": "corpus/sr/T102.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "992dd2c3c265f08fdef9ea0b9c7e4d2c842ebfcbaed3f273e94cc5ff43caa90f",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T243",
@@ -955,13 +1054,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — Собраније — Предисловије.txt",
-    "words": 1426,
-    "chars": 8001,
-    "bytes": 14167,
-    "sha256": "af1d7ce689cb2bb7632aca045eba64fad0cb87f42741c9203eea4ae620fc824a",
+    "words": 1414,
+    "chars": 7926,
+    "bytes": 14092,
+    "sha256": "8bafba81338168c4b9e9f2412c8e16d594f0ef33d4f1b229578361fede11f323",
     "sr_path": "corpus/sr/T243.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "af1d7ce689cb2bb7632aca045eba64fad0cb87f42741c9203eea4ae620fc824a",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T241",
@@ -982,13 +1084,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — Совјети здраваго разума.txt",
-    "words": 24521,
-    "chars": 145378,
-    "bytes": 259442,
-    "sha256": "29a20dbf6bcfa8cecd2eee014a19b6bffd269fffd8d8ff427ff54fab93851fd1",
+    "words": 24285,
+    "chars": 143848,
+    "bytes": 257912,
+    "sha256": "5f2f040a3bfd88d6a44cd972da0caa4fa9885980821c383f8415656c67f719d7",
     "sr_path": "corpus/sr/T241.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "29a20dbf6bcfa8cecd2eee014a19b6bffd269fffd8d8ff427ff54fab93851fd1",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T026",
@@ -1015,7 +1120,10 @@
     "sha256": "6993a57a7f7a2ae17e9a821854be58ba1f06aa7be3951511f36c1584d27e7b2e",
     "sr_path": "corpus/sr/T026.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6993a57a7f7a2ae17e9a821854be58ba1f06aa7be3951511f36c1584d27e7b2e",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T185",
@@ -1037,12 +1145,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Драга Димитријевић Дејановић — Српским мајкама.txt",
     "words": 6051,
-    "chars": 33913,
-    "bytes": 60915,
-    "sha256": "e01b8ad593cce694a51432b8e3b24af80bee859335f3a1f34cb6fc107f7e54ed",
+    "chars": 33903,
+    "bytes": 60905,
+    "sha256": "c5713310cc758a275ef6b0230c0225dfe34bb5b73f7337013fe78ea38f8d64f8",
     "sr_path": "corpus/sr/T185.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e01b8ad593cce694a51432b8e3b24af80bee859335f3a1f34cb6fc107f7e54ed",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T209",
@@ -1069,7 +1180,10 @@
     "sha256": "6462cc25e70d699bfdd2cba41a4b089a07ab09dbbf20eb3b72f5b73ee4da5b08",
     "sr_path": "corpus/sr/T209.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6462cc25e70d699bfdd2cba41a4b089a07ab09dbbf20eb3b72f5b73ee4da5b08",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T124",
@@ -1096,7 +1210,10 @@
     "sha256": "38056368c21b530ff58a00af483b6d4a09c2c8974772c41d01626171d1b2dd39",
     "sr_path": "corpus/sr/T124.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "38056368c21b530ff58a00af483b6d4a09c2c8974772c41d01626171d1b2dd39",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T204",
@@ -1118,12 +1235,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Дучић — Истина о речи „Влах”.txt",
     "words": 1106,
-    "chars": 6871,
-    "bytes": 12249,
-    "sha256": "428afb49c3ff5c2081970446fa70ce56f6b9e4924fc09293ebf23f8ea4a2112e",
+    "chars": 6869,
+    "bytes": 12247,
+    "sha256": "de3b8c829c27736cf1f7512c28f8aea7c7d91fa1cf794a6420b2ba1707c7f3b9",
     "sr_path": "corpus/sr/T204.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "428afb49c3ff5c2081970446fa70ce56f6b9e4924fc09293ebf23f8ea4a2112e",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T123",
@@ -1144,13 +1264,16 @@
     "revision_urls": "https://sr.wikisource.org/w/index.php?title=%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D1%81%D1%82%D0%B8&oldid=145864",
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Дучић — Историја образованости.txt",
-    "words": 260,
-    "chars": 1543,
-    "bytes": 2791,
-    "sha256": "8a6ca55014b819602fa63bb4ef8ec416f98969f73c214732e070eaf115ecb7bc",
+    "words": 258,
+    "chars": 1520,
+    "bytes": 2747,
+    "sha256": "49d6a1cb5d92309ed348fced4f00b39e2cbcdc5e0fb6fd0ed25cc9ad91abbced",
     "sr_path": "corpus/sr/T123.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "8a6ca55014b819602fa63bb4ef8ec416f98969f73c214732e070eaf115ecb7bc",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T203",
@@ -1177,7 +1300,10 @@
     "sha256": "1bd5a5bc52054e0ce5602811902724e46eb51f085803f5051ea8852612fd915e",
     "sr_path": "corpus/sr/T203.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "1bd5a5bc52054e0ce5602811902724e46eb51f085803f5051ea8852612fd915e",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T125",
@@ -1204,7 +1330,10 @@
     "sha256": "0b85a31ab4df3fe1571bb1aa204b259c134fe81ac80403c36091253441072a4f",
     "sr_path": "corpus/sr/T125.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "0b85a31ab4df3fe1571bb1aa204b259c134fe81ac80403c36091253441072a4f",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T121",
@@ -1231,7 +1360,10 @@
     "sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
     "sr_path": "corpus/sr/T121.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T126",
@@ -1258,7 +1390,10 @@
     "sha256": "c015f2be208e5d65be2bf5d6acac90656c1170a141e3cf92e3c514ce26ad29a7",
     "sr_path": "corpus/sr/T126.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "c015f2be208e5d65be2bf5d6acac90656c1170a141e3cf92e3c514ce26ad29a7",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T122",
@@ -1285,7 +1420,10 @@
     "sha256": "d908a00578cf164d26e12e5590f2b54d0c8cb3a20e93e9b8875a9f471e85bdd8",
     "sr_path": "corpus/sr/T122.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d908a00578cf164d26e12e5590f2b54d0c8cb3a20e93e9b8875a9f471e85bdd8",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T120",
@@ -1312,7 +1450,10 @@
     "sha256": "e212fda464b31032f7e0f7bcdd3e04db491cfeac9c93d842027aedb0e2910cfb",
     "sr_path": "corpus/sr/T120.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e212fda464b31032f7e0f7bcdd3e04db491cfeac9c93d842027aedb0e2910cfb",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T202",
@@ -1339,7 +1480,10 @@
     "sha256": "bfa792eeab503fde790555ff347b03c3eb3bfa94a2e27879fcdc4e7b6b40649f",
     "sr_path": "corpus/sr/T202.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "bfa792eeab503fde790555ff347b03c3eb3bfa94a2e27879fcdc4e7b6b40649f",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T005",
@@ -1360,13 +1504,16 @@
     "revision_urls": "",
     "rights": "Author life+70; historical publication; scan-reuse conditions must be checked before online republication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Хаџић — Ситнице језикословне I (OCR).txt",
-    "words": 2816,
-    "chars": 16011,
-    "bytes": 27965,
-    "sha256": "55cc77961bf3ffc1c17c1b487d1d33bbee560c6c119ed3e6a4190adfca62e19c",
+    "words": 2725,
+    "chars": 15663,
+    "bytes": 27618,
+    "sha256": "b8acb44e822d11d799779c218548efc0efc64030bfba7b79b3dd0d9187a44e26",
     "sr_path": "corpus/sr/T005.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "55cc77961bf3ffc1c17c1b487d1d33bbee560c6c119ed3e6a4190adfca62e19c",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T007",
@@ -1387,13 +1534,16 @@
     "revision_urls": "",
     "rights": "Author life+70; historical publication; scan-reuse conditions must be checked before online republication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Хаџић — Утук или Одговор на Одговор на Ситнице језикословне (OCR).txt",
-    "words": 8118,
-    "chars": 43607,
-    "bytes": 76378,
-    "sha256": "9ec7e3db60c071af502ae22ecfe6158cb907d0ed12735a40c751c2d1f9971f14",
+    "words": 7941,
+    "chars": 42909,
+    "bytes": 75681,
+    "sha256": "9c5020211e1b88d14bcbc00f75d6122303b90bdd9d66a0a745befd9a7c15d342",
     "sr_path": "corpus/sr/T007.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "9ec7e3db60c071af502ae22ecfe6158cb907d0ed12735a40c751c2d1f9971f14",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T218",
@@ -1414,13 +1564,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Анте Старчевић (OCR).txt",
-    "words": 7306,
-    "chars": 44050,
-    "bytes": 78775,
-    "sha256": "376907eed73c2b011b32d24aec3c87de6aa2314c0336a90498511146edd44510",
+    "words": 7087,
+    "chars": 42929,
+    "bytes": 77242,
+    "sha256": "73696f0b21fdd90f176f8b57fb111d952d866d6e43d1166388488a4f33ffecbb",
     "sr_path": "corpus/sr/T218.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "376907eed73c2b011b32d24aec3c87de6aa2314c0336a90498511146edd44510",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T222",
@@ -1441,13 +1594,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Богобој Атанацковић (OCR).txt",
-    "words": 17453,
-    "chars": 101099,
-    "bytes": 180069,
-    "sha256": "817d7da36751347a4d34c66837ac98473d3a0d5fe8714d9eca486dbdade377ea",
+    "words": 17048,
+    "chars": 98967,
+    "bytes": 177038,
+    "sha256": "6929dc585978fb907c7f23c02d90c058070da60a5ac184a2d3805b57d18480e7",
     "sr_path": "corpus/sr/T222.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "817d7da36751347a4d34c66837ac98473d3a0d5fe8714d9eca486dbdade377ea",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T171",
@@ -1469,12 +1625,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Божидар Кнежевић (OCR).txt",
     "words": 3915,
-    "chars": 23183,
-    "bytes": 40752,
-    "sha256": "99268114086416922dce16c8aab7473ff11515becfa2a39b608376c783deb47a",
+    "chars": 22742,
+    "bytes": 40311,
+    "sha256": "93135404f8a7018d14a960e517493e572d1f37bda92621aa0734f3f844bc8dcd",
     "sr_path": "corpus/sr/T171.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "99268114086416922dce16c8aab7473ff11515becfa2a39b608376c783deb47a",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T172",
@@ -1496,12 +1655,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Божји људи Борисава Станковића (OCR).txt",
     "words": 1637,
-    "chars": 9519,
-    "bytes": 16612,
-    "sha256": "8e447bb879f95b6dc0bb92966f71586d6e6007963a522fcb2666a96f60576f09",
+    "chars": 9328,
+    "bytes": 16421,
+    "sha256": "c70c8b82f971b0badddc2e70341f2acf13a8b643dd33fa4831ff0c9032712ebc",
     "sr_path": "corpus/sr/T172.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "8e447bb879f95b6dc0bb92966f71586d6e6007963a522fcb2666a96f60576f09",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T073",
@@ -1523,12 +1685,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Даница Марковић (OCR).txt",
     "words": 1607,
-    "chars": 8006,
-    "bytes": 13478,
-    "sha256": "f632f16d2857180dd682eb3d0cca7e0b052969f2a4582864ad630ef5f541d217",
+    "chars": 7850,
+    "bytes": 13322,
+    "sha256": "eaadab5187a642ba8be07a41425a35c7ae97dab8f1cede2dde009f3f0d5c34d4",
     "sr_path": "corpus/sr/T073.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "f632f16d2857180dd682eb3d0cca7e0b052969f2a4582864ad630ef5f541d217",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T034",
@@ -1550,12 +1715,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Скерлић — Догматичка и импресионистичка критика.txt",
     "words": 4067,
-    "chars": 24986,
-    "bytes": 44777,
-    "sha256": "e0439210c7ad87b1d206422230d4a581a4c3367553f92ac7effa3ceb24f66889",
+    "chars": 24983,
+    "bytes": 44774,
+    "sha256": "2f975c98cfaff1c910ea2eb5d8531d505a7318248b2faaff2ccbf5a77fb5ca75",
     "sr_path": "corpus/sr/T034.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e0439210c7ad87b1d206422230d4a581a4c3367553f92ac7effa3ceb24f66889",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T039",
@@ -1582,7 +1750,10 @@
     "sha256": "84734259b8b35c9d6c0a0c0bc5b54d48f62fa8fa31fe70d8acd311bf16937189",
     "sr_path": "corpus/sr/T039.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "84734259b8b35c9d6c0a0c0bc5b54d48f62fa8fa31fe70d8acd311bf16937189",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T182",
@@ -1603,13 +1774,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Француски романтичари и српска народна поезија (OCR).txt",
-    "words": 14882,
-    "chars": 88887,
-    "bytes": 156419,
-    "sha256": "b1e09768a7f456b735368be2d9bd1fb5cf4f1f83acee0422a32adbc247af4325",
+    "words": 14611,
+    "chars": 87575,
+    "bytes": 155107,
+    "sha256": "73c7c63ae0a6878c159c3415ad96f18aaaf8c81b8270aa98ae5266671a6fa275",
     "sr_path": "corpus/sr/T182.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b1e09768a7f456b735368be2d9bd1fb5cf4f1f83acee0422a32adbc247af4325",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T063",
@@ -1630,13 +1804,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Г. др. Светислав Стефановић као драматичар (OCR).txt",
-    "words": 2246,
-    "chars": 13321,
-    "bytes": 23776,
-    "sha256": "fbf72a7906ac03b4416c71add98c8e4c015539d1b3432ae0117737696ac3b6b8",
+    "words": 2186,
+    "chars": 12976,
+    "bytes": 23303,
+    "sha256": "01b09841acf862aa789556e199e86fe5352ec958ab14aaefec0be25f6703258c",
     "sr_path": "corpus/sr/T063.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "fbf72a7906ac03b4416c71add98c8e4c015539d1b3432ae0117737696ac3b6b8",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T177",
@@ -1663,7 +1840,10 @@
     "sha256": "2eae173828d79cd18f7a273a25e18707ea7b182b7417050daad504e1ab76d37b",
     "sr_path": "corpus/sr/T177.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "2eae173828d79cd18f7a273a25e18707ea7b182b7417050daad504e1ab76d37b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T031",
@@ -1685,12 +1865,15 @@
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Историја нове српске књижевности (OCR).txt",
     "words": 168730,
-    "chars": 1063211,
-    "bytes": 1868423,
-    "sha256": "af60e8bcf22344966d8dc8fe03522da60c196505eac28cf23a87b7199fa3bded",
+    "chars": 1038971,
+    "bytes": 1844187,
+    "sha256": "109fa0fbc63beacbf5220a186ff8c34718092299a53e2012a9cfd617d0bc9609",
     "sr_path": "corpus/sr/T031.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "af60e8bcf22344966d8dc8fe03522da60c196505eac28cf23a87b7199fa3bded",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T229",
@@ -1711,13 +1894,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Историјски преглед српске штампе 1791–1911 (OCR).txt",
-    "words": 23047,
-    "chars": 141985,
-    "bytes": 252230,
-    "sha256": "78db0492b936be7e33420ebcfa120604dd2bead6d55a430d67ca84f3d647df84",
+    "words": 22679,
+    "chars": 140321,
+    "bytes": 250566,
+    "sha256": "a114f76daf9915a3001d70b318f5f55c1ec2998ea48e5904dbb3f30e956be7be",
     "sr_path": "corpus/sr/T229.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "78db0492b936be7e33420ebcfa120604dd2bead6d55a430d67ca84f3d647df84",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T038",
@@ -1744,7 +1930,10 @@
     "sha256": "9004c2bef3d3414507721a7c95b4b979069738bf170ef394279fc349256a32e8",
     "sr_path": "corpus/sr/T038.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "9004c2bef3d3414507721a7c95b4b979069738bf170ef394279fc349256a32e8",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T175",
@@ -1766,12 +1955,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Иво Ћипико (OCR).txt",
     "words": 2146,
-    "chars": 12220,
-    "bytes": 21329,
-    "sha256": "b2e4a042075782024621cef192c204746df6fc38174264ba2d11e142f97a1b10",
+    "chars": 11974,
+    "bytes": 21083,
+    "sha256": "534f93c59ed1de48975cfb63d9b0e464e50f44d9e235ed53b034973b39b43b59",
     "sr_path": "corpus/sr/T175.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b2e4a042075782024621cef192c204746df6fc38174264ba2d11e142f97a1b10",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T183",
@@ -1792,13 +1984,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Јаков Игњатовић — књижевна студија (OCR).txt",
-    "words": 59457,
-    "chars": 348187,
-    "bytes": 618329,
-    "sha256": "e1b4bfb0676d442aa04d6f46eecbd7dfa7a965997d971c4b2c3ab8c56f3d721a",
+    "words": 58316,
+    "chars": 342073,
+    "bytes": 610567,
+    "sha256": "af4fbf00fa331dd5e4ee69292bea36c813ef3d16e0264cca9037cfeee57c4720",
     "sr_path": "corpus/sr/T183.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e1b4bfb0676d442aa04d6f46eecbd7dfa7a965997d971c4b2c3ab8c56f3d721a",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T178",
@@ -1825,7 +2020,10 @@
     "sha256": "b875d756e1038a7323394ad923f36e6bddb6647bcaf1c6658e905760e28fe182",
     "sr_path": "corpus/sr/T178.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b875d756e1038a7323394ad923f36e6bddb6647bcaf1c6658e905760e28fe182",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T212",
@@ -1846,13 +2044,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Један задоцнели песник (OCR).txt",
-    "words": 1119,
-    "chars": 6546,
-    "bytes": 11699,
-    "sha256": "d56a0b1cac66634c58eaf04f91f3e6762cb6ea14c93bc6fbab56b762cad3f51b",
+    "words": 1079,
+    "chars": 6339,
+    "bytes": 11419,
+    "sha256": "ea017990001ab5d5ad70ab73f3e71ac04f0938c012fecc2d6c0617c25619bd22",
     "sr_path": "corpus/sr/T212.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d56a0b1cac66634c58eaf04f91f3e6762cb6ea14c93bc6fbab56b762cad3f51b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T117",
@@ -1879,7 +2080,10 @@
     "sha256": "c71b12c30763b88d0156173bcc9c36194ba1d17c4a10b314113f9ce05fce182d",
     "sr_path": "corpus/sr/T117.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "c71b12c30763b88d0156173bcc9c36194ba1d17c4a10b314113f9ce05fce182d",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T059",
@@ -1900,13 +2104,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Једна књижевна зараза (OCR).txt",
-    "words": 3122,
-    "chars": 18199,
-    "bytes": 32398,
-    "sha256": "85231c0be58e6dba74fa663cb98c562e036fd28b520590531bed4ed9333f58f3",
+    "words": 3022,
+    "chars": 17667,
+    "bytes": 31656,
+    "sha256": "af3e0d123e3a663680e297c2d030b8dd7b4b509d1e30ee0f4ae176312292dab8",
     "sr_path": "corpus/sr/T059.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "85231c0be58e6dba74fa663cb98c562e036fd28b520590531bed4ed9333f58f3",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T201",
@@ -1928,12 +2135,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Скерлић — Карло Маркс о Србима.txt",
     "words": 1880,
-    "chars": 12370,
-    "bytes": 22371,
-    "sha256": "1e0b21a4b3085c21b16591fda28300c074304d1666618248385c17ab538ba75d",
+    "chars": 12363,
+    "bytes": 22364,
+    "sha256": "199253d45c85e1c3bc2314627e0576ec2896b3525f4356c3ff9c07143bfca43f",
     "sr_path": "corpus/sr/T201.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "1e0b21a4b3085c21b16591fda28300c074304d1666618248385c17ab538ba75d",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T036",
@@ -1955,12 +2165,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Скерлић — Лажни модернизам у српској књижевности.txt",
     "words": 4522,
-    "chars": 27388,
-    "bytes": 49238,
-    "sha256": "842f02d293ed031d064a61e9691fb2c5228671adcbb398a02a37d3416671b66c",
+    "chars": 27330,
+    "bytes": 49180,
+    "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
     "sr_path": "corpus/sr/T036.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "842f02d293ed031d064a61e9691fb2c5228671adcbb398a02a37d3416671b66c",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T180",
@@ -1987,7 +2200,10 @@
     "sha256": "1fb339845b1bf033e58580516304d293cffd06d4d62bf5a614aa902ca6402cb7",
     "sr_path": "corpus/sr/T180.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "1fb339845b1bf033e58580516304d293cffd06d4d62bf5a614aa902ca6402cb7",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T211",
@@ -2008,13 +2224,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — М. М. Ускоковић — Под животом (OCR).txt",
-    "words": 1573,
-    "chars": 9187,
-    "bytes": 16364,
-    "sha256": "cf80ed4a574d0035bb88b332987c1eabcf8c5c072fd8467dec827172f1863bdf",
+    "words": 1524,
+    "chars": 8944,
+    "bytes": 16044,
+    "sha256": "3b55159856948ee94b44612f976e8094f30ed3135b9a25cc9b9cfa8c50429544",
     "sr_path": "corpus/sr/T211.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "cf80ed4a574d0035bb88b332987c1eabcf8c5c072fd8467dec827172f1863bdf",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T224",
@@ -2035,13 +2254,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Марко Цар (OCR).txt",
-    "words": 5019,
-    "chars": 29207,
-    "bytes": 51869,
-    "sha256": "dcedf2a1a7ea858a550fb17e3c5fdea3e30d025ab6f1febecc589ef0e429c1e1",
+    "words": 4893,
+    "chars": 28599,
+    "bytes": 51074,
+    "sha256": "0d3227b6820cd0545730ccbb15ad922ed49cc3685c4c36c638f37fde9f5fd5d4",
     "sr_path": "corpus/sr/T224.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "dcedf2a1a7ea858a550fb17e3c5fdea3e30d025ab6f1febecc589ef0e429c1e1",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T173",
@@ -2063,12 +2285,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Марко Миљанов (OCR).txt",
     "words": 1913,
-    "chars": 10810,
-    "bytes": 18957,
-    "sha256": "f1292c39e3add0106e11146cd0233d8cc488804047da0b3dd8327f4c5aba0c71",
+    "chars": 10597,
+    "bytes": 18744,
+    "sha256": "5d4a39271a4ecdcd20ba3991b9aa7dc28a8fd8b6e2412dd0e587eed748dc9d21",
     "sr_path": "corpus/sr/T173.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "f1292c39e3add0106e11146cd0233d8cc488804047da0b3dd8327f4c5aba0c71",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T174",
@@ -2090,12 +2315,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Милан Беговић о Војиславу Илићу (OCR).txt",
     "words": 1635,
-    "chars": 9692,
-    "bytes": 16380,
-    "sha256": "48faec81f5acf54e9462591589280c4e1c1e7e4e1373cae458fb198dd993b98e",
+    "chars": 9500,
+    "bytes": 16188,
+    "sha256": "a945ee57d2beb8c583b3ab515772ac139761db0cda4c1aa241da346b84429a34",
     "sr_path": "corpus/sr/T174.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "48faec81f5acf54e9462591589280c4e1c1e7e4e1373cae458fb198dd993b98e",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T226",
@@ -2116,13 +2344,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Милан Будисављевић (OCR).txt",
-    "words": 3051,
-    "chars": 17507,
-    "bytes": 31142,
-    "sha256": "41dca576290280198628538593fb0a38e608314c65a446166d998ebc026ea3f0",
+    "words": 2975,
+    "chars": 17077,
+    "bytes": 30538,
+    "sha256": "e1839ab709544452300ec6958fa33fc7a60c0b64de6f72f18bf2ccffc5576a34",
     "sr_path": "corpus/sr/T226.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "41dca576290280198628538593fb0a38e608314c65a446166d998ebc026ea3f0",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T227",
@@ -2143,13 +2374,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Милан Недељковић (OCR).txt",
-    "words": 3552,
-    "chars": 20393,
-    "bytes": 36369,
-    "sha256": "faebdcfd2c56a1ceb72fe01cc5440fb09f8a97394518f07843eff6a57fd8efab",
+    "words": 3464,
+    "chars": 19913,
+    "bytes": 35703,
+    "sha256": "cb2151e0f1b8b39def8ab89a140a3ec89ac135f066ff16955ec42d42df809bca",
     "sr_path": "corpus/sr/T227.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "faebdcfd2c56a1ceb72fe01cc5440fb09f8a97394518f07843eff6a57fd8efab",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T225",
@@ -2170,13 +2404,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Милан Савић (OCR).txt",
-    "words": 2103,
-    "chars": 12145,
-    "bytes": 21577,
-    "sha256": "2f887fa4a0204209f4eeb334440c2ae95ada29abc9d47c5273077d870117811e",
+    "words": 2055,
+    "chars": 11903,
+    "bytes": 21252,
+    "sha256": "3cba06b73f7d161b839edaed507c8bdce85179242135fc152b69f2c222517858",
     "sr_path": "corpus/sr/T225.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "2f887fa4a0204209f4eeb334440c2ae95ada29abc9d47c5273077d870117811e",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T069",
@@ -2198,12 +2435,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Милица Стојадиновић-Србкиња (OCR).txt",
     "words": 5974,
-    "chars": 34857,
-    "bytes": 60894,
-    "sha256": "5271dadd0bbc009ba72135e2d4d06c44cab4472beed85e2eb6913700c60b0cc5",
+    "chars": 34183,
+    "bytes": 60220,
+    "sha256": "ccdfceb5470797c5a90fd3a44c01882442f8d0efb5860a6e463fc90b3a1607c8",
     "sr_path": "corpus/sr/T069.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "5271dadd0bbc009ba72135e2d4d06c44cab4472beed85e2eb6913700c60b0cc5",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T217",
@@ -2224,13 +2464,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Милорад П. Шапчанин (OCR).txt",
-    "words": 9411,
-    "chars": 56208,
-    "bytes": 100186,
-    "sha256": "9c112a2f728bf5c0a03698c9852521b0c6371a0b4b07ac5f2684bd6e5fdad072",
+    "words": 9096,
+    "chars": 54616,
+    "bytes": 97969,
+    "sha256": "7e018613008cbf26808c8a9732f1a022bcad11a38a19870564945e7c87313c5a",
     "sr_path": "corpus/sr/T217.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "9c112a2f728bf5c0a03698c9852521b0c6371a0b4b07ac5f2684bd6e5fdad072",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T176",
@@ -2257,7 +2500,10 @@
     "sha256": "3b802fd790497a78f716650e2e7e9c2d4abd87b075ff4c419c68c3921b2ab483",
     "sr_path": "corpus/sr/T176.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "3b802fd790497a78f716650e2e7e9c2d4abd87b075ff4c419c68c3921b2ab483",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T200",
@@ -2284,7 +2530,10 @@
     "sha256": "a2267f1a541a662f0efd9eb0da406e17f2ce24d39b4f0bb71f3fa4ef3b880f21",
     "sr_path": "corpus/sr/T200.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a2267f1a541a662f0efd9eb0da406e17f2ce24d39b4f0bb71f3fa4ef3b880f21",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T115",
@@ -2311,7 +2560,10 @@
     "sha256": "d6021956702769c1df86a1244881a4bb2cfce14a47b342c26e63f36f904e1cb5",
     "sr_path": "corpus/sr/T115.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d6021956702769c1df86a1244881a4bb2cfce14a47b342c26e63f36f904e1cb5",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T214",
@@ -2332,13 +2584,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Никанор Грујић (OCR).txt",
-    "words": 2356,
-    "chars": 14235,
-    "bytes": 25436,
-    "sha256": "5151bde6aa25ad0f3a64f43fd33830b485ee12e34036eaa58e155ea94e47fa71",
+    "words": 2290,
+    "chars": 13886,
+    "bytes": 24954,
+    "sha256": "2eddccd4a993c36d8ddbd03559b8522ba7fd14d865dffb1b17f922846ebe4d1b",
     "sr_path": "corpus/sr/T214.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "5151bde6aa25ad0f3a64f43fd33830b485ee12e34036eaa58e155ea94e47fa71",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T220",
@@ -2359,13 +2614,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Никола Велимировић (OCR).txt",
-    "words": 2572,
-    "chars": 15479,
-    "bytes": 27680,
-    "sha256": "44744e5468299a466be4c2cdafb0a3a87986d9014e5d7204e671eb17fd3f8c70",
+    "words": 2497,
+    "chars": 15064,
+    "bytes": 27097,
+    "sha256": "c97118ab87ad988651de2bfda879710c5a981872ff1a31ad33f92f06beaf4da9",
     "sr_path": "corpus/sr/T220.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "44744e5468299a466be4c2cdafb0a3a87986d9014e5d7204e671eb17fd3f8c70",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T219",
@@ -2386,13 +2644,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Нови омладински листови и наш нови нараштај (OCR).txt",
-    "words": 4612,
-    "chars": 28523,
-    "bytes": 50991,
-    "sha256": "7d3da2e5fea9742ea37e9c1844db791388ee5c5b6b5abac7a67dd53b7a23962e",
+    "words": 4448,
+    "chars": 27689,
+    "bytes": 49823,
+    "sha256": "348170870dd68239857301047f4481eaabcc23811cf005a2e5c8cc0802eeb203",
     "sr_path": "corpus/sr/T219.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "7d3da2e5fea9742ea37e9c1844db791388ee5c5b6b5abac7a67dd53b7a23962e",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T221",
@@ -2413,13 +2674,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Нови песници (OCR).txt",
-    "words": 3109,
-    "chars": 18039,
-    "bytes": 32053,
-    "sha256": "375b59934ca1182063678c6ad6e35b89295b6e034496d6a1aa4f9aed7f0358fd",
+    "words": 3006,
+    "chars": 17515,
+    "bytes": 31353,
+    "sha256": "1dbfed73014e6c1005a4a627e12a7a8703aa022418f71ac942007ecfdcf1166c",
     "sr_path": "corpus/sr/T221.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "375b59934ca1182063678c6ad6e35b89295b6e034496d6a1aa4f9aed7f0358fd",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T111",
@@ -2441,12 +2705,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Скерлић — О Коштани.txt",
     "words": 1832,
-    "chars": 10499,
-    "bytes": 18578,
-    "sha256": "ef4ca3ec9c36f7cc22478dfffd68bd10275d1a8b2ec23f11f4d1c2542e7fa9f3",
+    "chars": 10492,
+    "bytes": 18571,
+    "sha256": "1ce98b52675e871a31ba1b728f6d293e51efbc361c3c57c9724de7e0d1c07dc1",
     "sr_path": "corpus/sr/T111.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ef4ca3ec9c36f7cc22478dfffd68bd10275d1a8b2ec23f11f4d1c2542e7fa9f3",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T037",
@@ -2467,13 +2734,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — О нашем књижевном језику (OCR).txt",
-    "words": 1798,
-    "chars": 10776,
-    "bytes": 19373,
-    "sha256": "6e5edfd3ec3301797a5ba8bb21461363c836e99b7fb7a94f66d050e57f3729e9",
+    "words": 1738,
+    "chars": 10465,
+    "bytes": 18946,
+    "sha256": "f55267a44aeb7299b4f5c9b8cbd0ca15e600d1befb8b69df0fa61faa28fcfed7",
     "sr_path": "corpus/sr/T037.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6e5edfd3ec3301797a5ba8bb21461363c836e99b7fb7a94f66d050e57f3729e9",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T060",
@@ -2494,13 +2764,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Обнова наше родољубиве поезије (OCR).txt",
-    "words": 3661,
-    "chars": 21240,
-    "bytes": 37823,
-    "sha256": "a91d078b839e8ff6b2d56f4488741c8aaae65678be2bc24c89bafee6692f3afc",
+    "words": 3533,
+    "chars": 20522,
+    "bytes": 36785,
+    "sha256": "7163bfec2eb0df7e52c9b50eb3323b54f978cbf566be8583b22317f38ee11ed3",
     "sr_path": "corpus/sr/T060.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a91d078b839e8ff6b2d56f4488741c8aaae65678be2bc24c89bafee6692f3afc",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T184",
@@ -2521,13 +2794,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Омладина и њена књижевност (1848–1871) (OCR).txt",
-    "words": 154863,
-    "chars": 895477,
-    "bytes": 1547163,
-    "sha256": "ea9341a73f3ca8e90793ac662c231aab84d5058bafa0f377fbe27fc3ad974e3d",
+    "words": 149281,
+    "chars": 860330,
+    "bytes": 1507043,
+    "sha256": "a10fc3c3ab6f812c2857ce7f07200cdfcd949c55316b138d875076725197b681",
     "sr_path": "corpus/sr/T184.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ea9341a73f3ca8e90793ac662c231aab84d5058bafa0f377fbe27fc3ad974e3d",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T199",
@@ -2554,7 +2830,10 @@
     "sha256": "40b89048990b35a40c76be8c5f3253e29cc6798ee7630dae5011051659cfcb95",
     "sr_path": "corpus/sr/T199.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "40b89048990b35a40c76be8c5f3253e29cc6798ee7630dae5011051659cfcb95",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T215",
@@ -2575,13 +2854,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Павле Марковић-Адамов (OCR).txt",
-    "words": 4525,
-    "chars": 26574,
-    "bytes": 47440,
-    "sha256": "a732c0e498c0b12e415d7603d77fcf8467390126aa63e84b888f1862c3a49696",
+    "words": 4393,
+    "chars": 25854,
+    "bytes": 46439,
+    "sha256": "7454b64784e389b29b85fb084c3728ec5c2792ea2427b60338083fbf43c516b7",
     "sr_path": "corpus/sr/T215.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a732c0e498c0b12e415d7603d77fcf8467390126aa63e84b888f1862c3a49696",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T067",
@@ -2608,7 +2890,10 @@
     "sha256": "63e1d46695ded9e42c8d27a06769187cfbf4da880432688c0632a613462b9d13",
     "sr_path": "corpus/sr/T067.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "63e1d46695ded9e42c8d27a06769187cfbf4da880432688c0632a613462b9d13",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T114",
@@ -2630,12 +2915,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Скерлић — Песме од Војислава Ј. Илића, млађег.txt",
     "words": 864,
-    "chars": 5210,
-    "bytes": 9371,
-    "sha256": "b5a1dda2b911b60f348b5036bb6b6b4e22a6016ab0605f42a4a3d04a80e4b754",
+    "chars": 5204,
+    "bytes": 9365,
+    "sha256": "782dda7be5706375c2788a86ee3624423c8434f3bdcb1aa3c74ca8647ab4f91a",
     "sr_path": "corpus/sr/T114.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b5a1dda2b911b60f348b5036bb6b6b4e22a6016ab0605f42a4a3d04a80e4b754",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T116",
@@ -2662,7 +2950,10 @@
     "sha256": "b959251134d9966a6b38fc2d216a5ff6717036115ba766c81f951ba0c88e1ec4",
     "sr_path": "corpus/sr/T116.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b959251134d9966a6b38fc2d216a5ff6717036115ba766c81f951ba0c88e1ec4",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T110",
@@ -2684,12 +2975,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Скерлић — Поглед на политичку и социјалну француску поезију од 1830. до 1848..txt",
     "words": 2326,
-    "chars": 15143,
-    "bytes": 27022,
-    "sha256": "6f810af120ee9996278aaf7388510487bf421a4fb874e8da96a79cd4e006715d",
+    "chars": 15140,
+    "bytes": 27019,
+    "sha256": "65e6fe2102443bc35df66ecfe6f77049cb9478d97f0183e547f82d6e653e1aae",
     "sr_path": "corpus/sr/T110.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6f810af120ee9996278aaf7388510487bf421a4fb874e8da96a79cd4e006715d",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T062",
@@ -2710,13 +3004,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Прве српске позоришне представе (OCR).txt",
-    "words": 3112,
-    "chars": 19062,
-    "bytes": 34022,
-    "sha256": "b4e81ec5d7d7b770c8fcf00ff431dbf3490c8c4c568751397190a8a37b85e265",
+    "words": 3025,
+    "chars": 18647,
+    "bytes": 33489,
+    "sha256": "2385ac6b43cc059a48979de6e20c2391fbe157ece7eb391926e7703cf61c519e",
     "sr_path": "corpus/sr/T062.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b4e81ec5d7d7b770c8fcf00ff431dbf3490c8c4c568751397190a8a37b85e265",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T070",
@@ -2738,12 +3035,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Симо Матавуљ (OCR).txt",
     "words": 1587,
-    "chars": 9645,
-    "bytes": 16980,
-    "sha256": "280eb5d09fcf90cefca1744c56a23d3aa735deb242292ceae8d49cebcb5b94dd",
+    "chars": 9460,
+    "bytes": 16795,
+    "sha256": "94d1d5647550706912dfe10aefd8b637b0fba008696c2084731a214996548b70",
     "sr_path": "corpus/sr/T070.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "280eb5d09fcf90cefca1744c56a23d3aa735deb242292ceae8d49cebcb5b94dd",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T061",
@@ -2764,13 +3064,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Србија, њена култура и њена књижевност (OCR).txt",
-    "words": 3627,
-    "chars": 22089,
-    "bytes": 39465,
-    "sha256": "e8da77e8a6c65d9bfe6a61130a01f2c302d9cd08e2dead58b93684270ea8649a",
+    "words": 3532,
+    "chars": 21640,
+    "bytes": 38896,
+    "sha256": "da62cff1debd27981ec0dd51e9d08a5c7c8a9e7729b9e3d4f2094eda89d2b2d6",
     "sr_path": "corpus/sr/T061.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e8da77e8a6c65d9bfe6a61130a01f2c302d9cd08e2dead58b93684270ea8649a",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T033",
@@ -2792,12 +3095,15 @@
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Српска књижевност у XVIII веку (OCR).txt",
     "words": 130453,
-    "chars": 807392,
-    "bytes": 1416585,
-    "sha256": "a81b977e40de6e70b9900ee3bb2cecbc7f9074d1bd0e2db7c79999267cfabd34",
+    "chars": 788679,
+    "bytes": 1397876,
+    "sha256": "bfff1cf9585ff72ab455fadebbc2c1732911c8b312b1ca337a0f0b7b6f84ec4e",
     "sr_path": "corpus/sr/T033.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a81b977e40de6e70b9900ee3bb2cecbc7f9074d1bd0e2db7c79999267cfabd34",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T216",
@@ -2818,13 +3124,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Стеван Луковић (OCR).txt",
-    "words": 2817,
-    "chars": 16070,
-    "bytes": 28534,
-    "sha256": "7147e84aaa27b4fd636ea1a334fb4d6a1d56f9de7556f06db08f95c2df01a543",
+    "words": 2728,
+    "chars": 15622,
+    "bytes": 27929,
+    "sha256": "a44879dbd56160c6003f19e07b19d2601e706b39e6149444449e65d7d991e0e0",
     "sr_path": "corpus/sr/T216.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "7147e84aaa27b4fd636ea1a334fb4d6a1d56f9de7556f06db08f95c2df01a543",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T210",
@@ -2845,13 +3154,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Стеван Сремац — књижевна студија (OCR).txt",
-    "words": 15645,
-    "chars": 92838,
-    "bytes": 165969,
-    "sha256": "e74f9b5aa7985aa59c8ef7765250574692fb65cba85eec7a311e6ddb5384275b",
+    "words": 15202,
+    "chars": 90705,
+    "bytes": 163043,
+    "sha256": "2e18013129a1154ded9ec3ccf5af4abb289b575c1351c3ea460a19df3bdfc553",
     "sr_path": "corpus/sr/T210.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e74f9b5aa7985aa59c8ef7765250574692fb65cba85eec7a311e6ddb5384275b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T129",
@@ -2873,12 +3185,15 @@
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Светозар Марковић — његов живот, рад и идеје (OCR).txt",
     "words": 85626,
-    "chars": 537245,
-    "bytes": 947155,
-    "sha256": "0a6230302e02a328f4906c3a612018c003bed40ee4d80e7038fce1613ee15b6a",
+    "chars": 524155,
+    "bytes": 934087,
+    "sha256": "a84a97a35b306d1f80b477dab0a9e2b9dbb221138d694587e036d1d2dbf4e1a7",
     "sr_path": "corpus/sr/T129.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "0a6230302e02a328f4906c3a612018c003bed40ee4d80e7038fce1613ee15b6a",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T181",
@@ -2905,7 +3220,10 @@
     "sha256": "efac77814fcce8ac0befff42fe70fd0a5f41a229f62574d2e984090f6a827e86",
     "sr_path": "corpus/sr/T181.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "efac77814fcce8ac0befff42fe70fd0a5f41a229f62574d2e984090f6a827e86",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T223",
@@ -2926,13 +3244,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Васа Решпект Јакова Игњатовића (OCR).txt",
-    "words": 2867,
-    "chars": 16874,
-    "bytes": 30064,
-    "sha256": "f8603987d2c90a20d386a6ce767a7a5a092ff691342ea502433c7641532518fe",
+    "words": 2795,
+    "chars": 16533,
+    "bytes": 29602,
+    "sha256": "c73cd8c7ff527557602f2dfb85c467a397ae4be62824de5fd59a8c36bdb62570",
     "sr_path": "corpus/sr/T223.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "f8603987d2c90a20d386a6ce767a7a5a092ff691342ea502433c7641532518fe",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T213",
@@ -2953,13 +3274,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Васа Живковић (OCR).txt",
-    "words": 2617,
-    "chars": 15480,
-    "bytes": 27668,
-    "sha256": "3b2cb46d5b7df0745cb3fee1d62a07753bbf16fe3f4c00025b9ddc1262ca27dd",
+    "words": 2538,
+    "chars": 15090,
+    "bytes": 27152,
+    "sha256": "c8bf9505157ae60e1cd35278baffa11a8d160ccd7e7a4a146cd0b72155b68d26",
     "sr_path": "corpus/sr/T213.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "3b2cb46d5b7df0745cb3fee1d62a07753bbf16fe3f4c00025b9ddc1262ca27dd",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T179",
@@ -2986,7 +3310,10 @@
     "sha256": "815b6475816c626f4ce5a3ddc2f44fe032b7058de478c4f251039ab4557e853e",
     "sr_path": "corpus/sr/T179.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "815b6475816c626f4ce5a3ddc2f44fe032b7058de478c4f251039ab4557e853e",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T065",
@@ -3013,7 +3340,10 @@
     "sha256": "048fb4c4ce4da90624301a66d087e0f4e8abc7da19596f1d6fccdae451f0e982",
     "sr_path": "corpus/sr/T065.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "048fb4c4ce4da90624301a66d087e0f4e8abc7da19596f1d6fccdae451f0e982",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T170",
@@ -3035,12 +3365,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Ђура Јакшић као приповедач (OCR).txt",
     "words": 8199,
-    "chars": 49433,
-    "bytes": 86782,
-    "sha256": "f51e4a82bf32094a585f273588f20da4c5de2c72a7ed23f65999e9c25397c684",
+    "chars": 48417,
+    "bytes": 85766,
+    "sha256": "ef02e1566fa7d89b685f21a643045d751210c209dedd0910d64f1b1751b275ef",
     "sr_path": "corpus/sr/T170.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "f51e4a82bf32094a585f273588f20da4c5de2c72a7ed23f65999e9c25397c684",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T113",
@@ -3062,12 +3395,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Скерлић — „Песме” Милана Ракића.txt",
     "words": 1958,
-    "chars": 11771,
-    "bytes": 21183,
-    "sha256": "e715adebf5097b7e23ed82b3da6de620df176fc5dd14bd9ccb3a1071d672781a",
+    "chars": 11759,
+    "bytes": 21171,
+    "sha256": "c87ad0f339beabdf2cb52dd6280333ba6b9ca1297ae137c7b8657278f8e10bb3",
     "sr_path": "corpus/sr/T113.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e715adebf5097b7e23ed82b3da6de620df176fc5dd14bd9ccb3a1071d672781a",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T112",
@@ -3089,12 +3425,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Скерлић — „Пјесме” Јована Дучића.txt",
     "words": 3389,
-    "chars": 19692,
-    "bytes": 35276,
-    "sha256": "aaee27b555ea79ff15ca1780fce34c282bdc95e973cabf0badc379bb9b98a226",
+    "chars": 19684,
+    "bytes": 35268,
+    "sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
     "sr_path": "corpus/sr/T112.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "aaee27b555ea79ff15ca1780fce34c282bdc95e973cabf0badc379bb9b98a226",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T035",
@@ -3115,13 +3454,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — „Стари“ и „млади“ у српској књижевности (OCR).txt",
-    "words": 1768,
-    "chars": 10391,
-    "bytes": 18578,
-    "sha256": "e66a22df7be3b79864d4d24bb8d71a7800bd4adff591aeb162b34fc9339d2b4d",
+    "words": 1691,
+    "chars": 9994,
+    "bytes": 17995,
+    "sha256": "a748effed2a9bc29f04d2c1281f6c12597720cff24aff29f14d943eb0010ace3",
     "sr_path": "corpus/sr/T035.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e66a22df7be3b79864d4d24bb8d71a7800bd4adff591aeb162b34fc9339d2b4d",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T228",
@@ -3142,13 +3484,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — „Уништење естетике“ и демократизација уметности (OCR).txt",
-    "words": 9717,
-    "chars": 57860,
-    "bytes": 103603,
-    "sha256": "236b689f6115baaa7ec9346f2169a582d7692cea270e9a91b59825998a6ade41",
+    "words": 9581,
+    "chars": 57286,
+    "bytes": 103021,
+    "sha256": "78476bcc82015ff3755b5930e343fa0ad6ae649665b663cbbeea67ebecf37899",
     "sr_path": "corpus/sr/T228.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "236b689f6115baaa7ec9346f2169a582d7692cea270e9a91b59825998a6ade41",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T040",
@@ -3175,7 +3520,10 @@
     "sha256": "86dbf2bd38e67ac3d656afd00ce6d560287c06319025add6d2f832be3e1fba5a",
     "sr_path": "corpus/sr/T040.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "86dbf2bd38e67ac3d656afd00ce6d560287c06319025add6d2f832be3e1fba5a",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T118",
@@ -3197,12 +3545,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Лаза Костић — Примедбе на „Естетичке одношаје вештине ка природи”.txt",
     "words": 3142,
-    "chars": 18140,
-    "bytes": 32518,
-    "sha256": "0c668a80ea097e88ab86bafa652647530d6caa430c593cb3593b365044671df8",
+    "chars": 18134,
+    "bytes": 32512,
+    "sha256": "8143bafe66e99c77f779130fb350ab1bb2049f0c5e8e5b627570f0b30d73351e",
     "sr_path": "corpus/sr/T118.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "0c668a80ea097e88ab86bafa652647530d6caa430c593cb3593b365044671df8",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T109",
@@ -3229,7 +3580,10 @@
     "sha256": "7e584c97c5ac87a1a739d6a3924d56429b979d1d2b432e5d071ae015f53c10c3",
     "sr_path": "corpus/sr/T109.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "7e584c97c5ac87a1a739d6a3924d56429b979d1d2b432e5d071ae015f53c10c3",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T128",
@@ -3256,7 +3610,10 @@
     "sha256": "165dd29c97c52f123fc11a5269408f7a623b43f1ec2c6c9722f12e9bf8413e0e",
     "sr_path": "corpus/sr/T128.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "165dd29c97c52f123fc11a5269408f7a623b43f1ec2c6c9722f12e9bf8413e0e",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T107",
@@ -3278,12 +3635,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Љубомир Недић — Песме Милете Јакшића.txt",
     "words": 4627,
-    "chars": 25335,
-    "bytes": 44910,
-    "sha256": "acf5c6ff0a07250016db5567cdcf76bc6e4c47be657fca5300c316b41ad29890",
+    "chars": 25321,
+    "bytes": 44896,
+    "sha256": "adfa04fe66a181291824a4dcf7f953a2c3b542ee830b0bd9a1f0db61ea287c81",
     "sr_path": "corpus/sr/T107.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "acf5c6ff0a07250016db5567cdcf76bc6e4c47be657fca5300c316b41ad29890",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T108",
@@ -3310,7 +3670,10 @@
     "sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
     "sr_path": "corpus/sr/T108.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T261",
@@ -3331,13 +3694,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Михаило Петровић Алас — Једна енглеска књига о нашој преводној књижевности прошлог века (OCR).txt",
-    "words": 6548,
-    "chars": 37853,
-    "bytes": 67180,
-    "sha256": "b1b0619d74943886131aa03561efb9c4a66d803132ee3d429bbbfd65e70c702b",
+    "words": 6393,
+    "chars": 37043,
+    "bytes": 66160,
+    "sha256": "8125409e3693646f57067fd4795c5bcc9223f3e3931cb03f8aac81575cc6c29f",
     "sr_path": "corpus/sr/T261.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b1b0619d74943886131aa03561efb9c4a66d803132ee3d429bbbfd65e70c702b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T262",
@@ -3358,13 +3724,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Михаило Петровић Алас — Једна недовршена или загубљена приповетка Стевана Сремца (OCR).txt",
-    "words": 1396,
-    "chars": 8446,
-    "bytes": 14965,
-    "sha256": "57896604d436ea2b7dcdc66a37658dd2ea24a130c2c1796b001a88e7818de1e9",
+    "words": 1358,
+    "chars": 8276,
+    "bytes": 14757,
+    "sha256": "6b30e0a625a246de61fd39df3c59e575f823d37c32c5fdf26d2fbd9959752887",
     "sr_path": "corpus/sr/T262.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "57896604d436ea2b7dcdc66a37658dd2ea24a130c2c1796b001a88e7818de1e9",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T260",
@@ -3385,13 +3754,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Михаило Петровић Алас — Једна заједничка црта науке и поезије (OCR).txt",
-    "words": 1805,
-    "chars": 11339,
-    "bytes": 20077,
-    "sha256": "b767d33fa1e43599b84a40a216cf73f0b6ef4c8fd55eb4d277a760ccb8e74744",
+    "words": 1773,
+    "chars": 11060,
+    "bytes": 19715,
+    "sha256": "5e15b029af47380a24279a04386095a8b258b82f7bb00789505f2cd722d92870",
     "sr_path": "corpus/sr/T260.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b767d33fa1e43599b84a40a216cf73f0b6ef4c8fd55eb4d277a760ccb8e74744",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T257",
@@ -3412,13 +3784,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Михаило Петровић Алас — Метафоре и алегорије (OCR).txt",
-    "words": 46147,
-    "chars": 294302,
-    "bytes": 526795,
-    "sha256": "c870dcfac49e5b5a09cdefd1f0bc6f23ccd67cbadbb64b3f0db70dd002000405",
+    "words": 45010,
+    "chars": 287284,
+    "bytes": 517958,
+    "sha256": "5e1441543677c7f389e8b1330038ea1ae57f468b0d658b23aed779bb5b145036",
     "sr_path": "corpus/sr/T257.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "c870dcfac49e5b5a09cdefd1f0bc6f23ccd67cbadbb64b3f0db70dd002000405",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T258",
@@ -3439,13 +3814,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Михаило Петровић Алас — Општи појам пресликавања (OCR).txt",
-    "words": 5762,
-    "chars": 36396,
-    "bytes": 65390,
-    "sha256": "97f1d7dee40f9ca939c810137a3d98a067d9286e70a2e3f9dbf25bd2e2f184e4",
+    "words": 5570,
+    "chars": 35449,
+    "bytes": 64118,
+    "sha256": "3ba5aab25ddf6fd2c7050b65d7cdd0f325a07b57e765bd4651fd9ab412aadfbf",
     "sr_path": "corpus/sr/T258.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "97f1d7dee40f9ca939c810137a3d98a067d9286e70a2e3f9dbf25bd2e2f184e4",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T259",
@@ -3466,13 +3844,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Михаило Петровић Алас — Време у алегоријама, метафорама и афоризмима (OCR).txt",
-    "words": 2558,
-    "chars": 15336,
-    "bytes": 27294,
-    "sha256": "8ab9ec32c19d0697d0b753682ce62ab11a40225c8017f30da0e6c0e361b93bae",
+    "words": 2502,
+    "chars": 14893,
+    "bytes": 26702,
+    "sha256": "cb5c78ff1aac1cae36dfaee98c14ac900b4070e093a96f062bfc1ad2af04595a",
     "sr_path": "corpus/sr/T259.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "8ab9ec32c19d0697d0b753682ce62ab11a40225c8017f30da0e6c0e361b93bae",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T274",
@@ -3493,13 +3874,16 @@
     "revision_urls": "",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Алфред Јенсен (OCR).txt",
-    "words": 7109,
-    "chars": 42777,
-    "bytes": 74515,
-    "sha256": "009b2e922f34759e54f30e944baeb3ac0e163b242075f5df5297324fda2080ee",
+    "words": 7107,
+    "chars": 41865,
+    "bytes": 73591,
+    "sha256": "5a01e59a0c41215f1e26743d8aa3ef6311a218052b91af7b24f20a106e8dde18",
     "sr_path": "corpus/sr/T274.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "009b2e922f34759e54f30e944baeb3ac0e163b242075f5df5297324fda2080ee",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T265",
@@ -3521,12 +3905,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Бранко Радичевић и његова „Туга и опомена“ (OCR).txt",
     "words": 4467,
-    "chars": 24881,
-    "bytes": 43110,
-    "sha256": "affd1253313f4c789a078b1063cd053737e7c72f71f41aa9be20de0cdcd69ce5",
+    "chars": 24417,
+    "bytes": 42646,
+    "sha256": "b690aaceb9f86c412d4c1182581badce93c1182367ffd489bf8d3c170733f718",
     "sr_path": "corpus/sr/T265.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "affd1253313f4c789a078b1063cd053737e7c72f71f41aa9be20de0cdcd69ce5",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T276",
@@ -3547,13 +3934,16 @@
     "revision_urls": "",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Две комедије Марина Држића (OCR).txt",
-    "words": 9351,
-    "chars": 51501,
-    "bytes": 91336,
-    "sha256": "5bf90be9def46ea3c9eefe90d1d08c8c4a7189be9d7ac1a39897a619839e4077",
+    "words": 9254,
+    "chars": 50874,
+    "bytes": 90205,
+    "sha256": "1229faf195d3a1999a0460d60557427f11070755be7e973d0342448821d96190",
     "sr_path": "corpus/sr/T276.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "5bf90be9def46ea3c9eefe90d1d08c8c4a7189be9d7ac1a39897a619839e4077",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T130",
@@ -3575,12 +3965,15 @@
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Из књижевности (OCR).txt",
     "words": 45316,
-    "chars": 284732,
-    "bytes": 286579,
-    "sha256": "a81c94b6570a774c46e2e94592d0c876585e045e6669fa54d22bc3793dc89307",
+    "chars": 278071,
+    "bytes": 279924,
+    "sha256": "e0c0255c5d64a204670f37b58acd8e6f2f9e32a1b382ba66af9fb3503e54eed3",
     "sr_path": "corpus/sr/T130.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a81c94b6570a774c46e2e94592d0c876585e045e6669fa54d22bc3793dc89307",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T277",
@@ -3601,13 +3994,16 @@
     "revision_urls": "",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Из Луче Микрокозма — анализа једног епизода (OCR).txt",
-    "words": 1366,
-    "chars": 7748,
-    "bytes": 13836,
-    "sha256": "190f15642bdac642d679ad9fe4be4be2386ba346a6300f42304aee74fc32db56",
+    "words": 1360,
+    "chars": 7703,
+    "bytes": 13752,
+    "sha256": "cd72e93e4b4ca00535c0fc2a19d74ca956e496442745e04e9fd45cc9e602d15d",
     "sr_path": "corpus/sr/T277.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "190f15642bdac642d679ad9fe4be4be2386ba346a6300f42304aee74fc32db56",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T263",
@@ -3628,13 +4024,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Из наших народних приповедака (OCR).txt",
-    "words": 16527,
-    "chars": 92808,
-    "bytes": 160617,
-    "sha256": "d74f2d71affec9e8095ec65a9b3df40e847cd96376d76de771538905b0dd8609",
+    "words": 16521,
+    "chars": 90920,
+    "bytes": 158701,
+    "sha256": "d319842bf03fca3817a800ecd16e3e20f08a8e38996a7c1adc699a0b17b36fcd",
     "sr_path": "corpus/sr/T263.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d74f2d71affec9e8095ec65a9b3df40e847cd96376d76de771538905b0dd8609",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T269",
@@ -3655,13 +4054,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Један стари књижевни лист (Вила, 1865–1868) (OCR).txt",
-    "words": 6228,
-    "chars": 35666,
-    "bytes": 63489,
-    "sha256": "0b86796a4cc3eb9bb7e69b601feabc26df0a3e8c85db00308437e0b9e2877639",
+    "words": 6212,
+    "chars": 35547,
+    "bytes": 63266,
+    "sha256": "f1b4df655fd36d0604573d00501f7e767423d5093f578bef0d1fd439b46ab98a",
     "sr_path": "corpus/sr/T269.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "0b86796a4cc3eb9bb7e69b601feabc26df0a3e8c85db00308437e0b9e2877639",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T278",
@@ -3682,13 +4084,16 @@
     "revision_urls": "",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Јован Јовановић Змај и његови Ђулићи (OCR).txt",
-    "words": 12903,
-    "chars": 71183,
-    "bytes": 125518,
-    "sha256": "6f98b010fda0f23b870adc23f85d4a2aa25cc6aa551f49974f50b825d833c23c",
+    "words": 12859,
+    "chars": 70853,
+    "bytes": 124902,
+    "sha256": "96114796319a08961b650528732fc88919eea6e367b90ec4586ad61cca238548",
     "sr_path": "corpus/sr/T278.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6f98b010fda0f23b870adc23f85d4a2aa25cc6aa551f49974f50b825d833c23c",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T045",
@@ -3710,12 +4115,15 @@
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Југословенска књижевност (OCR).txt",
     "words": 43338,
-    "chars": 269810,
-    "bytes": 277400,
-    "sha256": "e97fe9e91efa441cfd149dc8e85e90ee43440b85a73dd246bf9ff6c7fb7cc15b",
+    "chars": 263999,
+    "bytes": 271598,
+    "sha256": "623cf453c90d1dcae4a8f2b11b9a20c0d64f43c5055207eb3abcb8c3d68ab02e",
     "sr_path": "corpus/sr/T045.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e97fe9e91efa441cfd149dc8e85e90ee43440b85a73dd246bf9ff6c7fb7cc15b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T266",
@@ -3736,13 +4144,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Југословенска књижевност као целина (OCR).txt",
-    "words": 15237,
-    "chars": 89454,
-    "bytes": 159580,
-    "sha256": "d98b54415a35239b0c3b2c831659eb11a661ca4e6fcb72b1a903934b6f0ea950",
+    "words": 15080,
+    "chars": 88383,
+    "bytes": 157630,
+    "sha256": "d2386ef58af31058228f91bd9f659f957f182a07868f2730c149265534e83975",
     "sr_path": "corpus/sr/T266.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d98b54415a35239b0c3b2c831659eb11a661ca4e6fcb72b1a903934b6f0ea950",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T268",
@@ -3763,13 +4174,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Љубомир Ненадовић као путописац (OCR).txt",
-    "words": 13676,
-    "chars": 78165,
-    "bytes": 139501,
-    "sha256": "22cba222fb726341c670ba129e6fbd9eeea5b8a1295b3417dc516a9f746274b2",
+    "words": 13560,
+    "chars": 77326,
+    "bytes": 137982,
+    "sha256": "9a97784bebfda41800b87cba57b08d95b7697b4fd718c4866fe4678141575a71",
     "sr_path": "corpus/sr/T268.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "22cba222fb726341c670ba129e6fbd9eeea5b8a1295b3417dc516a9f746274b2",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T272",
@@ -3790,13 +4204,16 @@
     "revision_urls": "",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Матија Бан и његов књижевни рад у Дубровнику (1849–1852) (OCR).txt",
-    "words": 4136,
-    "chars": 24371,
-    "bytes": 42384,
-    "sha256": "99941b673b4f34280112e910ac0ab57cce01027d4dae0ba8a2c6c6bccacdb56b",
+    "words": 4135,
+    "chars": 23858,
+    "bytes": 41870,
+    "sha256": "f27f71352c8590b1e47ec88f67ea64ce6e707811df1cbb9fdb5de6f067efc55c",
     "sr_path": "corpus/sr/T272.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "99941b673b4f34280112e910ac0ab57cce01027d4dae0ba8a2c6c6bccacdb56b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T273",
@@ -3817,13 +4234,16 @@
     "revision_urls": "",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Мита Калић (OCR).txt",
-    "words": 3549,
-    "chars": 19606,
-    "bytes": 33938,
-    "sha256": "2bc0f46cafc95afe27d51ae2e077554fdf56bf5e4a493d455fbf3b818ccad101",
+    "words": 3547,
+    "chars": 19234,
+    "bytes": 33557,
+    "sha256": "24faa67c7aee37f3b535307b3a7b4ab7f8fadbc1f189baf00c2805d089adafcd",
     "sr_path": "corpus/sr/T273.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "2bc0f46cafc95afe27d51ae2e077554fdf56bf5e4a493d455fbf3b818ccad101",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T270",
@@ -3844,13 +4264,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Новији радови о нашој народној поезији (OCR).txt",
-    "words": 5188,
-    "chars": 30196,
-    "bytes": 53645,
-    "sha256": "2295d2f398ab18777919f3bd9ec4e0cee94c0f67d3d1dabac78391be8b2deabb",
+    "words": 5172,
+    "chars": 30076,
+    "bytes": 53421,
+    "sha256": "3157a647b8927d79eece665de2d2abff85c94dcc473f7c5c4fca7a58892ecd67",
     "sr_path": "corpus/sr/T270.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "2295d2f398ab18777919f3bd9ec4e0cee94c0f67d3d1dabac78391be8b2deabb",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T046",
@@ -3872,12 +4295,15 @@
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Приповетка о девојци без руку (OCR).txt",
     "words": 32435,
-    "chars": 192328,
-    "bytes": 193341,
-    "sha256": "7bb3c851990bde0f9a1e06b77a774941223bdbc79f4d3460c9cb25e298c719cc",
+    "chars": 188101,
+    "bytes": 189119,
+    "sha256": "6480af7b58286d805d4e802ea31b19e020a830e45f98092c5b8a00f96c9d9422",
     "sr_path": "corpus/sr/T046.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "7bb3c851990bde0f9a1e06b77a774941223bdbc79f4d3460c9cb25e298c719cc",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T264",
@@ -3899,12 +4325,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Проучавање дубровачке књижевности и његови новији методи (OCR).txt",
     "words": 2066,
-    "chars": 12257,
-    "bytes": 21434,
-    "sha256": "0842216650090ba604be578e35e734222c7ad1a6b3d260c32e881ba2926f8fca",
+    "chars": 12006,
+    "bytes": 21183,
+    "sha256": "d906f64e2d3dcffd259bb6e608db32f0cbc320ee5c1230a460555cfd301dbc3b",
     "sr_path": "corpus/sr/T264.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "0842216650090ba604be578e35e734222c7ad1a6b3d260c32e881ba2926f8fca",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T275",
@@ -3925,13 +4354,16 @@
     "revision_urls": "",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Стојан Новаковић и његов рад на лепој књижевности (OCR).txt",
-    "words": 13897,
-    "chars": 79773,
-    "bytes": 141701,
-    "sha256": "3a248880a8a9635899df623e90f49a118088a16e6d63b73453310d6c9a66e4a6",
+    "words": 13852,
+    "chars": 79468,
+    "bytes": 141140,
+    "sha256": "188f9f7eff6459a4ed4b3235dd6b1ee3525acd7233f8d656dc3835e84dc65c71",
     "sr_path": "corpus/sr/T275.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "3a248880a8a9635899df623e90f49a118088a16e6d63b73453310d6c9a66e4a6",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T271",
@@ -3952,13 +4384,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Три комедије Ј. С. Поповића (OCR).txt",
-    "words": 7134,
-    "chars": 39383,
-    "bytes": 68701,
-    "sha256": "898b7ec4a7298b59440d3b097329c2ae7d40eec9dc171f626c1fa7000aef5a6a",
+    "words": 7041,
+    "chars": 38849,
+    "bytes": 67772,
+    "sha256": "750626fdf22ff50e4277a86411980606e007c3be918e4061ea10f589ab13c5b3",
     "sr_path": "corpus/sr/T271.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "898b7ec4a7298b59440d3b097329c2ae7d40eec9dc171f626c1fa7000aef5a6a",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T267",
@@ -3979,13 +4414,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Вукова „Црна Гора“ (OCR).txt",
-    "words": 7184,
-    "chars": 39336,
-    "bytes": 70006,
-    "sha256": "df57551461de8f76773179feeb40054e503a4023720f318ea81bd62b97ec854b",
+    "words": 7113,
+    "chars": 38971,
+    "bytes": 69366,
+    "sha256": "4948f35dc8c90a1e40ae739a3510838a41979467f2fa4e2db88e5898ae8e3587",
     "sr_path": "corpus/sr/T267.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "df57551461de8f76773179feeb40054e503a4023720f318ea81bd62b97ec854b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T207",
@@ -4012,7 +4450,10 @@
     "sha256": "b9298cbfe583caa24dc472be0971fdec56dcfd6fcb4f3fe1a3e38d2bcf4f8f6f",
     "sr_path": "corpus/sr/T207.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "b9298cbfe583caa24dc472be0971fdec56dcfd6fcb4f3fe1a3e38d2bcf4f8f6f",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T119",
@@ -4039,7 +4480,10 @@
     "sha256": "d8aa13adfe9c380180450baa7c1143f901093f39621f2ebac0a5078905f27193",
     "sr_path": "corpus/sr/T119.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d8aa13adfe9c380180450baa7c1143f901093f39621f2ebac0a5078905f27193",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T208",
@@ -4066,7 +4510,10 @@
     "sha256": "6c3a1e3474abf7572daaf22ae61809749a544890305ab3e148a3d5e2b8ca3c63",
     "sr_path": "corpus/sr/T208.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6c3a1e3474abf7572daaf22ae61809749a544890305ab3e148a3d5e2b8ca3c63",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T206",
@@ -4093,7 +4540,10 @@
     "sha256": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
     "sr_path": "corpus/sr/T206.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T205",
@@ -4120,7 +4570,10 @@
     "sha256": "7cd6b14937bbb3f25c65190eb6dca2c12725b4e6ba4fa72764acf30c21e507a3",
     "sr_path": "corpus/sr/T205.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "7cd6b14937bbb3f25c65190eb6dca2c12725b4e6ba4fa72764acf30c21e507a3",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T052",
@@ -4147,7 +4600,10 @@
     "sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
     "sr_path": "corpus/sr/T052.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T008",
@@ -4169,12 +4625,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Светозар Марковић — Певање и мишљење.txt",
     "words": 3671,
-    "chars": 21847,
-    "bytes": 39586,
-    "sha256": "d4a86d489d9a0ad35db83b99ae2844dd857bdbe1592af1bebffe228a054e1096",
+    "chars": 21844,
+    "bytes": 39583,
+    "sha256": "30304dbfaddf11d3fffbd0cf13ee7552a02a90efdd54ac4f179ac179e0f29fd9",
     "sr_path": "corpus/sr/T008.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d4a86d489d9a0ad35db83b99ae2844dd857bdbe1592af1bebffe228a054e1096",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T009",
@@ -4201,7 +4660,10 @@
     "sha256": "cc47af8cd638625db116388bdbcb1480fb520f8eecd8f9ca525735bd278c6528",
     "sr_path": "corpus/sr/T009.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "cc47af8cd638625db116388bdbcb1480fb520f8eecd8f9ca525735bd278c6528",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T256",
@@ -4223,12 +4685,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Светозар Марковић — Српске обмане.txt",
     "words": 11488,
-    "chars": 67829,
-    "bytes": 70540,
-    "sha256": "e7d05e59d60086661aa8f492dde2b73f7d37a076280df4d55cadd9ccc5ea8677",
+    "chars": 67823,
+    "bytes": 70534,
+    "sha256": "84e07803340df458bd5103344da4bd9c4a7c539ec5c361d961eebdfe4d9c707f",
     "sr_path": "corpus/sr/T256.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e7d05e59d60086661aa8f492dde2b73f7d37a076280df4d55cadd9ccc5ea8677",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T198",
@@ -4250,12 +4715,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Тихомир Ђорђевић — О српским женама.txt",
     "words": 2555,
-    "chars": 14217,
-    "bytes": 25462,
-    "sha256": "af1acbacbe5eab4c38e10ed1c4eda6c6ab7b16335c5157eda7745beb9541d1e7",
+    "chars": 14216,
+    "bytes": 25461,
+    "sha256": "ed38539c084599c93a26c50cbbc5af376656880b0e423b2423ed0a6ec5834cb9",
     "sr_path": "corpus/sr/T198.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "af1acbacbe5eab4c38e10ed1c4eda6c6ab7b16335c5157eda7745beb9541d1e7",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T156",
@@ -4276,13 +4744,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Бадњи дан и Божић (OCR).txt",
-    "words": 6312,
-    "chars": 36827,
-    "bytes": 65319,
-    "sha256": "db383d614b5fc51c88b591435addc930785265000ac68d062ba3408b47911824",
+    "words": 6308,
+    "chars": 36331,
+    "bytes": 64809,
+    "sha256": "77be008bbd5e8fa29d9452eb5b7c29c05302acd2437e91f36ebc2a7fdcde88f3",
     "sr_path": "corpus/sr/T156.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "db383d614b5fc51c88b591435addc930785265000ac68d062ba3408b47911824",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T152",
@@ -4303,13 +4774,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Божићна слама (OCR).txt",
-    "words": 3291,
-    "chars": 19007,
-    "bytes": 31565,
-    "sha256": "7db389d1fc3c906a9818ea62c259399d285ce039c5da20fa3055effc3b85c4b3",
+    "words": 3289,
+    "chars": 18727,
+    "bytes": 31273,
+    "sha256": "ce0067a7fecb97d4e5ae753ef527a22dea61952acf16a3acfc251dfbc3c0a89f",
     "sr_path": "corpus/sr/T152.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "7db389d1fc3c906a9818ea62c259399d285ce039c5da20fa3055effc3b85c4b3",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T162",
@@ -4331,12 +4805,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Да ли су стари Срби знали за идоле- (OCR).txt",
     "words": 3784,
-    "chars": 22436,
-    "bytes": 37422,
-    "sha256": "19529437409129b406738751e7d30010bea7a39081e772ec1e1e7a58cf98a8e3",
+    "chars": 22156,
+    "bytes": 37142,
+    "sha256": "9e7595d73454cc062e2854eaf6c288701ff781d4add066bc45ece4b65eb3d435",
     "sr_path": "corpus/sr/T162.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "19529437409129b406738751e7d30010bea7a39081e772ec1e1e7a58cf98a8e3",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T232",
@@ -4357,13 +4834,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Доњи свет код старих (OCR).txt",
-    "words": 8187,
-    "chars": 46926,
-    "bytes": 83826,
-    "sha256": "91c99bb6e40401d33bc0073633a01a872b477a3020a1302e5dd54f98284026c3",
+    "words": 8183,
+    "chars": 46905,
+    "bytes": 83788,
+    "sha256": "2a036e87d0f711f43c0270eaf01ce82ea28ba919fb9e5ecc0a45d9a87447b2bb",
     "sr_path": "corpus/sr/T232.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "91c99bb6e40401d33bc0073633a01a872b477a3020a1302e5dd54f98284026c3",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T166",
@@ -4384,13 +4864,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Доњи свет у јами (OCR).txt",
-    "words": 1477,
-    "chars": 8493,
-    "bytes": 13779,
-    "sha256": "06345c48a2958e15c5ab093224ec6d1259d60c15d1de8f937094239114023779",
+    "words": 1473,
+    "chars": 8369,
+    "bytes": 13642,
+    "sha256": "76a4e0eca6157a66e9720054a69a8dfb7c445039947ee6888cbf0b5b3439b28b",
     "sr_path": "corpus/sr/T166.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "06345c48a2958e15c5ab093224ec6d1259d60c15d1de8f937094239114023779",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T231",
@@ -4411,13 +4894,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Два старинска случаја асилије (OCR).txt",
-    "words": 1785,
-    "chars": 10463,
-    "bytes": 17430,
-    "sha256": "42091be4a8999f0225f581fb92a2319e618ca4e9a9fc9703835eea08fc68bc6f",
+    "words": 1781,
+    "chars": 10432,
+    "bytes": 17373,
+    "sha256": "df6474a3aa636e9edb4d7496434ac6d07f15df17cd282ddc7d96222557d22188",
     "sr_path": "corpus/sr/T231.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "42091be4a8999f0225f581fb92a2319e618ca4e9a9fc9703835eea08fc68bc6f",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T138",
@@ -4438,13 +4924,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Филолошки листићи (OCR).txt",
-    "words": 504,
-    "chars": 3058,
-    "bytes": 5133,
-    "sha256": "62d281610ed4173da547c2194ffa4e2dc2fcb3e4fdf7d436742ff5a7970c87cc",
+    "words": 502,
+    "chars": 2998,
+    "bytes": 5057,
+    "sha256": "97cc154d13099f568617f9619e006f2add4630757e0485ddcfeeaf6ae6719b78",
     "sr_path": "corpus/sr/T138.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "62d281610ed4173da547c2194ffa4e2dc2fcb3e4fdf7d436742ff5a7970c87cc",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T157",
@@ -4465,13 +4954,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Гостопримство и теофанија (OCR).txt",
-    "words": 10563,
-    "chars": 63754,
-    "bytes": 105902,
-    "sha256": "69d88e9e819304d54b8ef189a79e66c8a88a58c339f7d4c7e3500cc7c2b90582",
+    "words": 10560,
+    "chars": 62890,
+    "bytes": 105015,
+    "sha256": "300dc3234bd6cc08b8d9880758ce2df3584437ee695ed1c9e489c5db2f33bd22",
     "sr_path": "corpus/sr/T157.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "69d88e9e819304d54b8ef189a79e66c8a88a58c339f7d4c7e3500cc7c2b90582",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T151",
@@ -4492,13 +4984,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Имена од урока (OCR).txt",
-    "words": 4876,
-    "chars": 28489,
-    "bytes": 48022,
-    "sha256": "ea93d09e29fedcc5ee58d0b5b204bffce92964d5ff943033ed9781c61ff573fa",
+    "words": 4873,
+    "chars": 28115,
+    "bytes": 47636,
+    "sha256": "86667a0195769ce5e3034dfa3009435f960a41f69c718b1d63ec2250ca3b719b",
     "sr_path": "corpus/sr/T151.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ea93d09e29fedcc5ee58d0b5b204bffce92964d5ff943033ed9781c61ff573fa",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T146",
@@ -4520,12 +5015,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Из наших народних пословица (OCR).txt",
     "words": 491,
-    "chars": 2802,
-    "bytes": 4717,
-    "sha256": "9458608999bf1cccffbb3e17168b80c53667554b4659cd4186284fdb8acfea5a",
+    "chars": 2744,
+    "bytes": 4659,
+    "sha256": "503135411034960d59d54ae21289bce07bd34bbea22556ef92b5ed1a27f72944",
     "sr_path": "corpus/sr/T146.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "9458608999bf1cccffbb3e17168b80c53667554b4659cd4186284fdb8acfea5a",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T144",
@@ -4546,13 +5044,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Из српске религије и митологије (OCR).txt",
-    "words": 4775,
-    "chars": 28748,
-    "bytes": 49914,
-    "sha256": "d94469e8275b90b18348210c3fc2e3ee37445856f5ccee93d13acd1981bd39c4",
+    "words": 4770,
+    "chars": 28200,
+    "bytes": 49339,
+    "sha256": "82349bde11e04f849ec67277a4ae9b211660700ab2f47b70a35597f931a9283c",
     "sr_path": "corpus/sr/T144.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d94469e8275b90b18348210c3fc2e3ee37445856f5ccee93d13acd1981bd39c4",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T153",
@@ -4573,13 +5074,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Једна арнаутска варијанта о боју на Косову (OCR).txt",
-    "words": 2808,
-    "chars": 16093,
-    "bytes": 27079,
-    "sha256": "1bec9e3c74fb90e29d5c57533c0675d05a7adaf861f76b4a417e3b54934d0ccf",
+    "words": 2801,
+    "chars": 14768,
+    "bytes": 25718,
+    "sha256": "27640fa346df8fda47ac23e366b004b9b13f907477549e5200605cd4477f2813",
     "sr_path": "corpus/sr/T153.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "1bec9e3c74fb90e29d5c57533c0675d05a7adaf861f76b4a417e3b54934d0ccf",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T238",
@@ -4600,13 +5104,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Клицање предака (OCR).txt",
-    "words": 1245,
-    "chars": 7170,
-    "bytes": 12236,
-    "sha256": "6d6f48410db8debba6bd26cffcd2ce219b250c7f949c8fa30643ca3529445052",
+    "words": 1243,
+    "chars": 7154,
+    "bytes": 12206,
+    "sha256": "9190ffd6de4a0cd8086ed98a24208297696d75f05d9c7ce861fd4a4c952f62c4",
     "sr_path": "corpus/sr/T238.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "6d6f48410db8debba6bd26cffcd2ce219b250c7f949c8fa30643ca3529445052",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T161",
@@ -4627,13 +5134,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Кумство у капи (OCR).txt",
-    "words": 5274,
-    "chars": 30678,
-    "bytes": 52118,
-    "sha256": "05242397227bb08f1a61d4337e842a74517aa8972835637a08539bfd0058190f",
+    "words": 5271,
+    "chars": 30245,
+    "bytes": 51673,
+    "sha256": "dceb9cf3b784fa6c045927bb55798c40a79a33f80f157052ddae5659f8d75ced",
     "sr_path": "corpus/sr/T161.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "05242397227bb08f1a61d4337e842a74517aa8972835637a08539bfd0058190f",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T158",
@@ -4654,13 +5164,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Магични смеј (OCR).txt",
-    "words": 7603,
-    "chars": 45104,
-    "bytes": 73530,
-    "sha256": "3804dd44ecfce86b53421321aff1197c66332bb23d321aa791c4d90071992eef",
+    "words": 7601,
+    "chars": 44482,
+    "bytes": 72897,
+    "sha256": "61cf38c46600d281efd537ddba5dd4d767973b5fb4b1e09c32ed5849bf9b0c62",
     "sr_path": "corpus/sr/T158.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "3804dd44ecfce86b53421321aff1197c66332bb23d321aa791c4d90071992eef",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T142",
@@ -4682,12 +5195,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Место коментара (OCR).txt",
     "words": 781,
-    "chars": 4690,
-    "bytes": 8080,
-    "sha256": "75ece410938febe9e40fc2e5b06a282dc4592f9369e8d768b23bfc7482bcb9c4",
+    "chars": 4617,
+    "bytes": 8007,
+    "sha256": "ea10a9c98667ea47044508cbd98632f1c17d75b83ace5fa6ea79c797346e4d84",
     "sr_path": "corpus/sr/T142.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "75ece410938febe9e40fc2e5b06a282dc4592f9369e8d768b23bfc7482bcb9c4",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T154",
@@ -4708,13 +5224,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Мотиви прве арнаутске песме о боју на Косову (OCR).txt",
-    "words": 3608,
-    "chars": 21435,
-    "bytes": 35242,
-    "sha256": "779daeb95a5570bf1b791f981165e4738c29f4af0581c11022098c11e3cd1e0b",
+    "words": 3600,
+    "chars": 21111,
+    "bytes": 34881,
+    "sha256": "bd42ad6849962f80d6419c3c4935444b2bd6218e6435edcbb1fe4f49aa8bf615",
     "sr_path": "corpus/sr/T154.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "779daeb95a5570bf1b791f981165e4738c29f4af0581c11022098c11e3cd1e0b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T164",
@@ -4735,13 +5254,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Не бојим се никога до Бога (OCR).txt",
-    "words": 2857,
-    "chars": 16352,
-    "bytes": 27299,
-    "sha256": "bae1bb2944b9f4d83ae5b66a9d0d05f0ca9c2eb621a1dd3903f74977ffc83974",
+    "words": 2851,
+    "chars": 16012,
+    "bytes": 26936,
+    "sha256": "56f20f7dbd08a5a9c12f8eec1b243c4cf53baf7a6ae6c7b4d2543ad51353a6d0",
     "sr_path": "corpus/sr/T164.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "bae1bb2944b9f4d83ae5b66a9d0d05f0ca9c2eb621a1dd3903f74977ffc83974",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T147",
@@ -4762,13 +5284,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Неколике примедбе уз српски Бадњи дан и Божић (OCR).txt",
-    "words": 11995,
-    "chars": 71302,
-    "bytes": 120428,
-    "sha256": "632039386e4af806824ced1b5882f3d954dbc6b6c647ee8be1ead9ae6e318e6b",
+    "words": 11987,
+    "chars": 70303,
+    "bytes": 119391,
+    "sha256": "7f272a2283d8c5adc26d13babc287879c58baeaf1e004177045edbaf1d10848a",
     "sr_path": "corpus/sr/T147.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "632039386e4af806824ced1b5882f3d954dbc6b6c647ee8be1ead9ae6e318e6b",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T149",
@@ -4790,12 +5315,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — О Даничићевом преводу Старога завета (OCR).txt",
     "words": 2360,
-    "chars": 14433,
-    "bytes": 25694,
-    "sha256": "1c601260d8c8f2ee7370ef6ffa923a82d49e9abb1720c30a6223f0a39c395b9a",
+    "chars": 14255,
+    "bytes": 25516,
+    "sha256": "99ead91d682eaa3a30a3ab93acaf7d3b3a0192d7ecc67adc682a9979f1150a2d",
     "sr_path": "corpus/sr/T149.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "1c601260d8c8f2ee7370ef6ffa923a82d49e9abb1720c30a6223f0a39c395b9a",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T145",
@@ -4816,13 +5344,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — О садржини и изворима српске пословице 4 Вук (OCR).txt",
-    "words": 2455,
-    "chars": 15111,
-    "bytes": 25812,
-    "sha256": "fddf0d3a4d62d90ec724a1b1f378dc625e7f05b4f3cc3143ba312c76f1d55174",
+    "words": 2447,
+    "chars": 14857,
+    "bytes": 25522,
+    "sha256": "c68b7ac7254ad316798bcf901c026718125a288e4822a817ad1f3051b2ec67fc",
     "sr_path": "corpus/sr/T145.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "fddf0d3a4d62d90ec724a1b1f378dc625e7f05b4f3cc3143ba312c76f1d55174",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T237",
@@ -4843,13 +5374,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — О ускршњим обичајима (OCR).txt",
-    "words": 2663,
-    "chars": 15451,
-    "bytes": 27797,
-    "sha256": "238de391e6a7a7ac971cecb8132af635311fd1b316f2c1908ca393c8c4b876cd",
+    "words": 2660,
+    "chars": 15430,
+    "bytes": 27758,
+    "sha256": "0d6dcd046f58448e3c16d01265fa6590dbde066d4a08ae9586fa6b8cf92028c2",
     "sr_path": "corpus/sr/T237.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "238de391e6a7a7ac971cecb8132af635311fd1b316f2c1908ca393c8c4b876cd",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T139",
@@ -4871,12 +5405,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — О читању Библије (OCR).txt",
     "words": 3733,
-    "chars": 23036,
-    "bytes": 41427,
-    "sha256": "ab043855efeca3ef425ac53b5890d8b425786e80ada9495a5a57c60405b694b0",
+    "chars": 22770,
+    "bytes": 41161,
+    "sha256": "9e79f91c5c515ee41cd4a6a873959912f4071024cb635b26073ee53928849fe4",
     "sr_path": "corpus/sr/T139.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ab043855efeca3ef425ac53b5890d8b425786e80ada9495a5a57c60405b694b0",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T169",
@@ -4898,12 +5435,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Oleum et opera (OCR).txt",
     "words": 1690,
-    "chars": 10143,
-    "bytes": 16147,
-    "sha256": "ca9a02ec1086fea8950a2f8b92971b0e7c19196c7cbb9431cfcfc01de06bebea",
+    "chars": 10005,
+    "bytes": 16009,
+    "sha256": "4819788637ee15818ea2983aabe67ab69768fb80a18cc36d256732b01d92aaea",
     "sr_path": "corpus/sr/T169.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ca9a02ec1086fea8950a2f8b92971b0e7c19196c7cbb9431cfcfc01de06bebea",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T150",
@@ -4924,13 +5464,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Постанак крсног имена (OCR).txt",
-    "words": 1374,
-    "chars": 8044,
-    "bytes": 14124,
-    "sha256": "ced2746e25137e5f924ec3d10b24766041691bc1496ec1108b32fb4201b66d82",
+    "words": 1371,
+    "chars": 7918,
+    "bytes": 13979,
+    "sha256": "fac3d16dcb6e24143d110aeaf203d5135a59d9934005ba4a16333071dc6ef35d",
     "sr_path": "corpus/sr/T150.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "ced2746e25137e5f924ec3d10b24766041691bc1496ec1108b32fb4201b66d82",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T143",
@@ -4951,13 +5494,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Примедбе уз неколике пословице (OCR).txt",
-    "words": 1563,
-    "chars": 9168,
-    "bytes": 15749,
-    "sha256": "a9f7f8c0481ae524bce061e018c754b6ab020f136acab3edea606aeaff7b069c",
+    "words": 1559,
+    "chars": 9019,
+    "bytes": 15573,
+    "sha256": "a3e6888aa3c97aab87926cd60930e12a45abc0b9cf4685638b21d307d99238bb",
     "sr_path": "corpus/sr/T143.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "a9f7f8c0481ae524bce061e018c754b6ab020f136acab3edea606aeaff7b069c",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T140",
@@ -4978,13 +5524,32 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Прослава Миланског едикта у Нишу (OCR).txt",
-    "words": 354,
-    "chars": 2449,
-    "bytes": 4417,
-    "sha256": "fbd4b4491841467f8bf5338fce0e8107602f1e8b27297e291a755d6b2efabeb8",
+    "words": 350,
+    "chars": 2389,
+    "bytes": 4341,
+    "sha256": "ac5408eb110ec4fc86d7fc6dd666faa06fa38d11d7e9c0a8a96601ed6ad10f47",
     "sr_path": "corpus/sr/T140.txt",
-    "en_path": null,
-    "translation_status": "not_started"
+    "en_path": "corpus/en/T140.txt",
+    "translation_status": "complete",
+    "source_sha256": "fbd4b4491841467f8bf5338fce0e8107602f1e8b27297e291a755d6b2efabeb8",
+    "editorial_status": "source_edition_collated",
+    "editorial_note": "Collated in full against digitized 1994 collected edition, PDF page 32; redundant title and page number removed and prose reflowed. Historical spelling preserved; typographical spaces and dashes normalized.",
+    "title_en": "The Celebration of the Edict of Milan in Niš",
+    "translation_attribution": "Complete AI-assisted scholarly English working translation checked against the collated Serbian text; awaiting independent human review.",
+    "notes_en": [
+      {
+        "term": "Edict of Milan",
+        "note": "The agreement of Constantine and Licinius in 313 granted religious freedom in the Roman Empire, including to Christians. The celebration discussed here commemorated its sixteenth centenary."
+      },
+      {
+        "term": "our kingdom",
+        "note": "The Kingdom of Serbia as it existed in 1913–1914."
+      },
+      {
+        "term": "Niš",
+        "note": "A city in present-day Serbia known in antiquity as Naissus, traditionally identified as the birthplace of Constantine the Great."
+      }
+    ]
   },
   {
     "id": "T160",
@@ -5005,13 +5570,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Пуштање воде о Великом четвртку (OCR).txt",
-    "words": 11915,
-    "chars": 69331,
-    "bytes": 117563,
-    "sha256": "25079522de8b9848f8e7178a9f826bf51432355287e1c5b9f1cad316f0821b1a",
+    "words": 11910,
+    "chars": 68265,
+    "bytes": 116468,
+    "sha256": "17ffd476cec7719446264d4a6156cc6aba945bd6269426f80bb454d71dffa826",
     "sr_path": "corpus/sr/T160.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "25079522de8b9848f8e7178a9f826bf51432355287e1c5b9f1cad316f0821b1a",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T165",
@@ -5032,13 +5600,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Сахрањивање под прагом (OCR).txt",
-    "words": 2837,
-    "chars": 16732,
-    "bytes": 28124,
-    "sha256": "9b3921cd608bb8c1c14436cd9d5954841efb03d572690ff6f9e93aaf69d1f213",
+    "words": 2834,
+    "chars": 16505,
+    "bytes": 27877,
+    "sha256": "a89cbe994e480c35865f691a0b87367c55d04451687807b60576365eecb07956",
     "sr_path": "corpus/sr/T165.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "9b3921cd608bb8c1c14436cd9d5954841efb03d572690ff6f9e93aaf69d1f213",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T163",
@@ -5060,12 +5631,15 @@
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Секула се у змију претворио (OCR).txt",
     "words": 3521,
-    "chars": 20785,
-    "bytes": 35446,
-    "sha256": "e0d4516c9e3e358f4c7729444ad4dab7af887f6b2060a8c190d1c42098e444c4",
+    "chars": 20463,
+    "bytes": 35124,
+    "sha256": "4cbea8b546023797e94369620d9c66831ce3115ce93732d392de6728e31291bb",
     "sr_path": "corpus/sr/T163.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e0d4516c9e3e358f4c7729444ad4dab7af887f6b2060a8c190d1c42098e444c4",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T148",
@@ -5086,13 +5660,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Стари и Нови савез (OCR).txt",
-    "words": 1142,
-    "chars": 6897,
-    "bytes": 12248,
-    "sha256": "cb289cc0db4ee5861993732d015fbcc0b30a82ebc68c99a0a6121b8d0d0a9c3d",
+    "words": 1138,
+    "chars": 6784,
+    "bytes": 12118,
+    "sha256": "8ea8848db0e08700dc145b11c6d6e8d07be3e57c0cbeb68378b7cc492a0ba992",
     "sr_path": "corpus/sr/T148.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "cb289cc0db4ee5861993732d015fbcc0b30a82ebc68c99a0a6121b8d0d0a9c3d",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T159",
@@ -5113,13 +5690,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Субота — ђачка бубота (OCR).txt",
-    "words": 5041,
-    "chars": 30152,
-    "bytes": 50884,
-    "sha256": "515ab468203ca195a38935188b6765eefdd21bdd53b7ea066dae0fba2ad7889c",
+    "words": 5037,
+    "chars": 29732,
+    "bytes": 50447,
+    "sha256": "d47f8db8e78bdde691f2572f809fd9a7bad463f6c5f225daf2853b086167e8ea",
     "sr_path": "corpus/sr/T159.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "515ab468203ca195a38935188b6765eefdd21bdd53b7ea066dae0fba2ad7889c",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T168",
@@ -5140,13 +5720,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Туђ погреб (OCR).txt",
-    "words": 1334,
-    "chars": 8285,
-    "bytes": 13733,
-    "sha256": "c7e770158428647f934a9de38e1fb6a23ac9a3e457ab1446d9f82772f10b692d",
+    "words": 1332,
+    "chars": 8145,
+    "bytes": 13584,
+    "sha256": "7139c363c6b98bcd3490bdbae5f7bd433893c2d7b512e11bb1bbc80615a2f264",
     "sr_path": "corpus/sr/T168.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "c7e770158428647f934a9de38e1fb6a23ac9a3e457ab1446d9f82772f10b692d",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T141",
@@ -5167,13 +5750,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — У Бога су вунене ноге, а гвоздене руке (OCR).txt",
-    "words": 2210,
-    "chars": 13109,
-    "bytes": 22066,
-    "sha256": "e5ee22dde3d3e043e5184988c738e9393efa872a80c8cc633a05edb58fad39ab",
+    "words": 2202,
+    "chars": 12896,
+    "bytes": 21821,
+    "sha256": "e7b75306c8c158fbfd018b947205bdb2cd63c6fa5f1f26dba548a456a49a618f",
     "sr_path": "corpus/sr/T141.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "e5ee22dde3d3e043e5184988c738e9393efa872a80c8cc633a05edb58fad39ab",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T155",
@@ -5194,13 +5780,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Убијање вампира (OCR).txt",
-    "words": 6412,
-    "chars": 37733,
-    "bytes": 66853,
-    "sha256": "80aa83e1ddfc7aeb43c6cc9f123989dca2bc822897114b888e1a6ae256e0fbfc",
+    "words": 6410,
+    "chars": 37222,
+    "bytes": 66328,
+    "sha256": "ed791d16c90ace80ddac80082023c279ac403a0838b271485f581ef88cf0f5be",
     "sr_path": "corpus/sr/T155.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "80aa83e1ddfc7aeb43c6cc9f123989dca2bc822897114b888e1a6ae256e0fbfc",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T167",
@@ -5221,13 +5810,16 @@
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Вуна и лан (OCR).txt",
-    "words": 1273,
-    "chars": 7455,
-    "bytes": 12164,
-    "sha256": "22e184464e87c9d9991b2f16ca3a623d58191961d067322b9f017b20a4841331",
+    "words": 1270,
+    "chars": 7347,
+    "bytes": 12048,
+    "sha256": "12092cd9793281475fe61b9ab72678fa05acf3258fcbbbb842d2bc1132761c89",
     "sr_path": "corpus/sr/T167.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "22e184464e87c9d9991b2f16ca3a623d58191961d067322b9f017b20a4841331",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T006",
@@ -5248,13 +5840,16 @@
     "revision_urls": "",
     "rights": "Author life+70; historical publication; scan-reuse conditions must be checked before online republication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Вук Стефановић Караџић — Одговор на Ситнице језикословне (OCR).txt",
-    "words": 4677,
-    "chars": 25011,
-    "bytes": 43242,
-    "sha256": "fd9220eedd8e94bc00b1f40351258448a830e079154893f83c7e6a4f0406c42c",
+    "words": 4549,
+    "chars": 24503,
+    "bytes": 42735,
+    "sha256": "33633c79480234d1a572c69bf3c165d5684bfc2e8ad90854a33bbef7f3487385",
     "sr_path": "corpus/sr/T006.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "fd9220eedd8e94bc00b1f40351258448a830e079154893f83c7e6a4f0406c42c",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T106",
@@ -5281,7 +5876,10 @@
     "sha256": "41b3ef8959e330e8f64a2f729964c4596e297cec89118649f40b96bbcacd6fca",
     "sr_path": "corpus/sr/T106.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "41b3ef8959e330e8f64a2f729964c4596e297cec89118649f40b96bbcacd6fca",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T023",
@@ -5308,7 +5906,10 @@
     "sha256": "55020ba87b3b18c004e898429188cc10878b781982a22e12188d1750194462ac",
     "sr_path": "corpus/sr/T023.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "55020ba87b3b18c004e898429188cc10878b781982a22e12188d1750194462ac",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T088",
@@ -5330,12 +5931,15 @@
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Вук Стефановић Караџић — Срби сви и свуда.txt",
     "words": 7044,
-    "chars": 38953,
-    "bytes": 69119,
-    "sha256": "88272208e38e4aa68a55e5745a12f96df4bf93db02687344a723c95148d85d5f",
+    "chars": 38931,
+    "bytes": 69097,
+    "sha256": "ead3f6f50865f3a04774eda8e5e9157a237e8917c6358209d122d723042b3ea2",
     "sr_path": "corpus/sr/T088.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "88272208e38e4aa68a55e5745a12f96df4bf93db02687344a723c95148d85d5f",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T002",
@@ -5357,12 +5961,15 @@
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Вук Стефановић Караџић — Српски рјечник — Предговор (OCR).txt",
     "words": 9659,
-    "chars": 54731,
-    "bytes": 95724,
-    "sha256": "d378859f051c5e60c932b0d0133ed26ae1e41e7e601323abfe2168354ae6bae8",
+    "chars": 53745,
+    "bytes": 94742,
+    "sha256": "08276f213cf9d6fca701547d7ede59b1b008e6899f6be5a3803a5e14b25d4670",
     "sr_path": "corpus/sr/T002.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "d378859f051c5e60c932b0d0133ed26ae1e41e7e601323abfe2168354ae6bae8",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   },
   {
     "id": "T105",
@@ -5389,7 +5996,10 @@
     "sha256": "1197d96264eebbcf9af1a039c84d5af1e7b17d80f771ccff15b2e20e25f9ab03",
     "sr_path": "corpus/sr/T105.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "1197d96264eebbcf9af1a039c84d5af1e7b17d80f771ccff15b2e20e25f9ab03",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T104",
@@ -5416,7 +6026,10 @@
     "sha256": "aea3bc1ba6a3edef1b731e00ee39e33ee879dc0263176215cac0e4a23acd1236",
     "sr_path": "corpus/sr/T104.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "aea3bc1ba6a3edef1b731e00ee39e33ee879dc0263176215cac0e4a23acd1236",
+    "editorial_status": "formatting_pass_complete",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated."
   },
   {
     "id": "T131",
@@ -5438,11 +6051,14 @@
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Ђура Даничић — Акценти у глагола (OCR).txt",
     "words": 46646,
-    "chars": 271704,
-    "bytes": 277639,
-    "sha256": "bee253f50889e079d1bf6e3bf676b1aadf09bd45a0c6918fc9b906cceaf43b9c",
+    "chars": 266856,
+    "bytes": 272796,
+    "sha256": "f6c0023f4494c116b66186a84a9c834a23d2a93711776d2652e3c884b8278f39",
     "sr_path": "corpus/sr/T131.txt",
     "en_path": null,
-    "translation_status": "not_started"
+    "translation_status": "not_started",
+    "source_sha256": "bee253f50889e079d1bf6e3bf676b1aadf09bd45a0c6918fc9b906cceaf43b9c",
+    "editorial_status": "initial_formatting_pass",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
   }
 ]
