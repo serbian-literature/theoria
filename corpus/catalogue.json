@@ -703,11 +703,19 @@
     "bytes": 1691,
     "sha256": "d70dbc54f57fe5f789cd74ec5f1ea19bdae0536e44aa32b892a01fde1d656ea3",
     "sr_path": "corpus/sr/T255.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T255.txt",
+    "translation_status": "complete",
     "source_sha256": "ca5429dbd7b2e6000e3dc21de146173a4737edf446bbad953056f3e17667dc03",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On Comedy",
+    "notes_en": [
+      {
+        "term": "Mr Lessing",
+        "note": "Gotthold Ephraim Lessing (1729–1781), German Enlightenment playwright, critic and theorist. Dositej's short chapter introduces a comedy by Lessing to exemplify art's moral and educational function."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T251",
@@ -1033,11 +1041,43 @@
     "bytes": 4549,
     "sha256": "eb128976fb144450f98287e30c3da9feab902aa44e30ae367effc00a37c52936",
     "sr_path": "corpus/sr/T027.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T027.txt",
+    "translation_status": "complete",
     "source_sha256": "eb128976fb144450f98287e30c3da9feab902aa44e30ae367effc00a37c52936",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Preface on Fables",
+    "notes_en": [
+      {
+        "term": "Lydian king",
+        "note": "Likely Croesus, the wealthy sixth-century BCE king of Lydia, with whose court later traditions associate Aesop. This dedication is a traditional account, not established historical fact."
+      },
+      {
+        "term": "royal prince",
+        "note": "The first six books of Jean de La Fontaine's Fables (1668) were dedicated to the Dauphin, the son of Louis XIV."
+      },
+      {
+        "term": "Socrates",
+        "note": "Plato's Phaedo, 60d–61b, recounts Socrates' versification of Aesop's fables while awaiting execution."
+      },
+      {
+        "term": "Jotham",
+        "note": "Judges 9:7–15: Jotham tells how the trees sought a king and were ultimately ruled by a bramble; Gideon is also known as Jerubbaal."
+      },
+      {
+        "term": "Nathan",
+        "note": "2 Samuel 12:1–7: Nathan's story of the poor man's ewe lamb exposes David's offence against Uriah."
+      },
+      {
+        "term": "the belly and the other parts of the body",
+        "note": "Livy, History of Rome 2.32, attributes this fable to Menenius Agrippa, sent to reconcile protesting plebeians with the patricians."
+      },
+      {
+        "term": "allegoria*",
+        "note": "Greek ἀλληγορία (allegory): the expression of one meaning through another, figurative meaning. The asterisk is present in the Serbian transcription, but no corresponding note is reproduced there."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T102",
@@ -2121,11 +2161,32 @@
     "bytes": 3013,
     "sha256": "c71b12c30763b88d0156173bcc9c36194ba1d17c4a10b314113f9ce05fce182d",
     "sr_path": "corpus/sr/T117.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T117.txt",
+    "translation_status": "complete",
     "source_sha256": "c71b12c30763b88d0156173bcc9c36194ba1d17c4a10b314113f9ce05fce182d",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "A “Translation” from Serbian into “Illyrian”",
+    "notes_en": [
+      {
+        "term": "Slavonic-Serbian",
+        "note": "Slaveno-serbian was a learned literary language mixing Church Slavonic, Russian Slavonic and Serbian elements, in use among many Orthodox Serbian writers before Vuk Karadžić's vernacular reform."
+      },
+      {
+        "term": "Illyrian",
+        "note": "A historical designation used in South Slavic linguistic and literary traditions, particularly in Catholic literary circles. Skerlić's quotation marks reflect his polemic about apparent translations within related vernaculars."
+      },
+      {
+        "term": "Proricsja i narecsenja",
+        "note": "The old orthography is preserved in the bibliographic quotation. The title means Proverbs and Sayings, which, by reading and observing them, anyone who wishes may confidently guide himself and others. Translated from Serbian into Illyrian, supplemented and arranged by the industry and endeavour of Ivan Ambrozović."
+      },
+      {
+        "term": "U Peshti 1908",
+        "note": "The Serbian transcription gives 1908, evidently a misprint for 1808: Ambrozović's edition is independently documented as published in Pest in 1808, and Skerlić says it was derived from the 1807 edition. The quoted date is retained pending source collation.",
+        "source": "https://sr.wikisource.org/wiki/Ma%C4%91arizacija_i_preporod_Bunjevaca"
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T059",
@@ -4415,9 +4476,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "7bb3c851990bde0f9a1e06b77a774941223bdbc79f4d3460c9cb25e298c719cc",
-    "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR. Severe character-recognition errors remain; do not use for quotation or translation until source verified.",
-    "ocr_review_priority": "severe"
+    "editorial_status": "new_ocr_reading_draft",
+    "editorial_note": "Serbian-specific best-model OCR reconstructed the study from printed pages 1–123, including the appendix and errata, with contrast-aware OCR on the shadowed scan pages. Removed scan-duplicate pages and running titles, restored lexical line-break joins; manually collated opening five pages and final page. The historic Cyrillic appendix, foreign citations and remaining scan noise require transcription against the facsimile. Not fully collated.",
+    "ocr_review_priority": "severe",
+    "sr_reading_path": "corpus/sr_reading/T046.txt",
+    "reading_sha256": "3a4bf8c4d5e1a3b85248ef4fc7d89f736ce57ab41444a0487672f31aafdcd784",
+    "reading_words": 37320,
+    "reading_source_url": "https://archive.org/details/pripovetkaodevo00popogoog",
+    "reading_scope": "New Serbian OCR of the entire numbered study (pp. 1–123, p. 112 blank, duplicate pages excluded), including historical appendix and author corrections. Opening five and final printed pages checked against image. Contrast correction recovered dark-page content; residual OCR errors and historically spelled appendix need careful source collation. Original table of contents and source OCR remain in the scan/raw original.",
+    "reading_scope_sr": "Нови OCR целе нумерисане расправе (стр. 1–123, стр. 112 празна, поновљени снимци изостављени), са историјским прилогом и ауторовим исправкама. Првих пет и последња страна проверене су према снимку. Обрађене су и затамњене стране. Стране речи и историјски ћирилски прилог и даље захтевају транскрипцију према изворнику; садржај и сирови OCR доступни су у изворном снимку."
   },
   {
     "id": "T264",
@@ -4773,11 +4840,61 @@
     "bytes": 19394,
     "sha256": "cc47af8cd638625db116388bdbcb1480fb520f8eecd8f9ca525735bd278c6528",
     "sr_path": "corpus/sr/T009.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T009.txt",
+    "translation_status": "complete",
     "source_sha256": "cc47af8cd638625db116388bdbcb1480fb520f8eecd8f9ca525735bd278c6528",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Reality in Poetry",
+    "notes_en": [
+      {
+        "term": "Matica",
+        "note": "Serbian literary periodical in which this essay appeared on 31 May 1870, not merely a reference to Matica srpska as an institution.",
+        "source": "https://sr.wikisource.org/wiki/Реалност_у_поезији"
+      },
+      {
+        "term": "International Working Men's Association",
+        "note": "The First International, founded in 1864 to unite workers across national borders. The membership figure is Marković's contemporary claim, not an independently verified count.",
+        "source": "https://www.marxists.org/archive/marx/works/download/Marx_The_First_International.pdf"
+      },
+      {
+        "term": "uprising in Boka",
+        "note": "The Krivošije uprising of 1869–70 in the hinterland of the Bay of Kotor, then under Habsburg rule, arose from opposition to new military service requirements.",
+        "source": "https://hrcak.srce.hr/index.php/en/clanak/481232"
+      },
+      {
+        "term": "Singing and Thinking",
+        "note": "Marković's earlier 1868 essay Pevanje i mišljenje, included in Theoria as T008; it argues against poetry divorced from thinking and social life."
+      },
+      {
+        "term": "psychic organism",
+        "note": "The Serbian transcription reads duševni organizam here, but duševno onanisanje (psychic onanism) below. The two readings have been preserved; the former may be a textual error requiring collation against the original edition."
+      },
+      {
+        "term": "rayah",
+        "note": "Historical Ottoman designation for tax-paying subjects, particularly non-Muslim peasants in this context; Marković uses it for the oppressed Christian population."
+      },
+      {
+        "term": "Rzeczpospolita",
+        "note": "Polish for the Commonwealth or Republic; here the aspiration to restored Polish national independence. The Serbian text spells it Žeč pospolitu."
+      },
+      {
+        "term": "What Is to Be Done?",
+        "note": "Nikolai Chernyshevsky's 1863 novel (Russian: Что делать?), which presents radical social ideas through fiction.",
+        "source": "https://www.marxists.org/reference/archive/chernyshevsky/1863/what-is-to-be-done.pdf"
+      },
+      {
+        "term": "Narodnoe delo",
+        "note": "The People's Cause, a Russian revolutionary émigré periodical established in Geneva in 1868.",
+        "source": "https://portalcris.vdu.lt/server/api/core/bitstreams/48fbc60d-a504-46be-9a8d-117d705096f7/content"
+      },
+      {
+        "term": "The Aesthetic Relations of Art to Reality",
+        "note": "Chernyshevsky's dissertation published in 1855, which argues that art reproduces, interprets and judges lived reality. It is foundational to Marković's realist aesthetics.",
+        "source": "https://www.marxists.org/reference/archive/chernyshevsky/1853/aesthetics-reality.htm"
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T256",
@@ -5990,11 +6107,29 @@
     "bytes": 1393,
     "sha256": "41b3ef8959e330e8f64a2f729964c4596e297cec89118649f40b96bbcacd6fca",
     "sr_path": "corpus/sr/T106.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T106.txt",
+    "translation_status": "complete",
     "source_sha256": "41b3ef8959e330e8f64a2f729964c4596e297cec89118649f40b96bbcacd6fca",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Letter to Jacob Grimm",
+    "notes_en": [
+      {
+        "term": "Jacob Grimm",
+        "note": "German philologist and folklorist (1785–1863), one of the Brothers Grimm. This is the dedication of Karadžić's 1853 Serbian Folk Tales to him.",
+        "source": "https://vukova-zaduzbina.rs/wp-content/uploads/2021/03/Vuk-i-Nemci-WEB.pdf#page=28"
+      },
+      {
+        "term": "Kopitar",
+        "note": "Jernej Kopitar (1780–1844), Slovene philologist whose scholarly collaboration with Karadžić and the Grimms helped bring Serbian oral literature to a wider European readership.",
+        "source": "https://ojs.zrc-sazu.si/sms/article/download/1554/1296/4054"
+      },
+      {
+        "term": "Feast of the Martyrs",
+        "note": "The Serbian Orthodox feast of the Forty Martyrs of Sebaste (Mladenci), observed on 9 March in the Julian calendar."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review."
   },
   {
     "id": "T023",
