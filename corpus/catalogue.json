@@ -4078,9 +4078,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "a81c94b6570a774c46e2e94592d0c876585e045e6669fa54d22bc3793dc89307",
-    "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR. Severe character-recognition errors remain; do not use for quotation or translation until source verified.",
-    "ocr_review_priority": "severe"
+    "editorial_status": "new_ocr_reading_draft",
+    "editorial_note": "Fresh Tesseract Serbian best-model OCR on 206 scanned pages. Manual collation of first three source pages, removal of repeated page furniture, paragraph reflow and lexicon-confirmed line-break correction. This is a substantially more legible reading draft, not a fully collated text. Original scan misses printed pages 204–205 in notes; missing pages must be sourced before declaring complete English translation.",
+    "ocr_review_priority": "severe",
+    "sr_reading_path": "corpus/sr_reading/T130.txt",
+    "reading_sha256": "178269c40f8f3a89493e51b449e33927e42e2c9d32092a81f0b4eed054388570",
+    "reading_words": 42558,
+    "reading_source_url": "https://archive.org/details/izknjievnosti00popogoog",
+    "reading_scope": "New Serbian-Cyrillic OCR of the author’s preface, six studies and notes from the 1906 scan, PDF pp. 14–219. Preface and opening lecture page (three scan pages) checked by eye; remaining pages are not yet individually collated. Printed pages 204–205 of the notes are missing from this scan; omission is explicitly marked. Residual recognition errors remain.",
+    "reading_scope_sr": "Novi OCR na srpskoj ćirilici iz predgovora, šest studija i napomena iz 1906 (PDF str. 14–219). Predgovor i prva strana prvog predavanja provereni su prema slici; ostale strane još nisu pojedinačno lektorisane. Štampane strane 204–205 u napomenama nedostaju u ovom skenu; praznina je izričito obeležena. Preostale OCR greške treba proveriti."
   },
   {
     "id": "T277",
