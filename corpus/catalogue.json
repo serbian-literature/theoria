@@ -8946,12 +8946,12 @@
     "death": 1914,
     "title_sr": "Васа Решпект Јакова Игњатовића",
     "title_latn": "Vasa Rešpekt Jakova Ignjatovića",
-    "date_or_collection": "1926",
+    "date_or_collection": "1913",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete original 1913 preface; source collation and manual transcription, independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
     "source_edition": "Historical volume 1926, PDF pages 76–87; verified article boundaries against printed titles",
@@ -8963,11 +8963,271 @@
     "bytes": 29556,
     "sha256": "55e0a710a004eec82bc6d6dd64284e4e4a079387b0faa7dab065942436e476a8",
     "sr_path": "corpus/sr/T223.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T223.txt",
+    "translation_status": "complete",
     "source_sha256": "f8603987d2c90a20d386a6ce767a7a5a092ff691342ea502433c7641532518fe",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Full original preface reconstructed; collected 1926 edition omits final editorial section. Restorations verified against 1913 original, including nevešt (1926 erroneous vešt). All 8 original notes and linguistic examples retained.",
+    "sr_reading_path": "corpus/sr_reading/T223.txt",
+    "reading_sha256": "9cba7d27b9ea28aa547f584e5053dfdab721f53a4ff0fef3189daec9c00ddaeb",
+    "reading_words": 3246,
+    "reading_source_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/JakobI_VasaResxpekt.pdf",
+    "reading_scope": "Complete Skerlić preface to Vasa Rešpekt (Belgrade, Serbian Literary Cooperative, 1913), original print III–XIV, PDF physical 9–20; 1926 collected reprint pp. 74–85 (physical 76–87) manually transcribed and compared with 1913 original. Entire omitted final section on editorial practice restored, with eight original notes and linguistic specimens. Independent second collation pending.",
+    "reading_scope_sr": "Целовит Скерлићев предговор Васи Решпекту (Београд, СКЗ, 1913), стр. III–XIV, ПДФ 9–20. Ручно преписано и упоређено са издањем из 1926, стр. 74–85 (снимци 76–87). Из оригинала враћен цео изостављени завршни одељак о уређивачкој пракси и свих осам ауторових напомена, са језичким примерима. Друга колација предстоји.",
+    "title_en": "Jakov Ignjatović’s Vasa Rešpekt",
+    "translation_source_sha256": "9cba7d27b9ea28aa547f584e5053dfdab721f53a4ff0fef3189daec9c00ddaeb",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Jovan St. Popović",
+        "note": "Jovan Sterija Popović (1806–1856), Serbian playwright, poet and educator, remembered above all for his comedies. Skerlić describes the renewal of interest in his plays around 1900."
+      },
+      {
+        "term": "Jakov Ignjatović",
+        "note": "Serbian novelist (1822–1889), born in Szentendre. Skerlić's reassessment helped establish his reputation as an early Serbian realist."
+      },
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga (SKZ), a Serbian learned literary publishing society founded in 1892. The essay was originally the preface to its 1913 edition of Vasa Rešpekt.",
+        "source": "https://nbss.rs/skerlic/skerlic_bibliografija.html"
+      },
+      {
+        "term": "Milan Nerandžić",
+        "note": "Ignjatović's early picaresque novel, Deset godina iz života Milana Nerandžića (Ten Years in the Life of Milan Nerandžić), reprised by SKZ in 1900."
+      },
+      {
+        "term": "Momčilo Ivanić",
+        "note": "Serbian literary scholar and editor (1862–1913), who prepared the 1900 edition of Milan Nerandžić."
+      },
+      {
+        "term": "The Eternal Bridegroom",
+        "note": "Večiti mladoženja (1878); a novel about the decline of a Serbian bourgeois family in the Habsburg lands, republished by SKZ in 1910."
+      },
+      {
+        "term": "Serbian Dawn",
+        "note": "Srpska zora, the periodical in which Ignjatović's novel The Eternal Bridegroom appeared in 1878."
+      },
+      {
+        "term": "Ljubomir Babić Đalski",
+        "note": "The Croatian novelist better known by the literary pen name Ksaver Šandor Gjalski (1854–1935). The spelling Đalski follows Skerlić's Serbian text."
+      },
+      {
+        "term": "seventh decade of the last century",
+        "note": "Literally the seventh decade (normally the 1860s); immediately below Skerlić specifies the 1870s, the dates of the cited three novels. The inconsistency occurs in both historical editions."
+      },
+      {
+        "term": "The Patient Shall Be Saved",
+        "note": "Trpen spasen, a proverbial expression roughly meaning that patience brings salvation; Ignjatović's unfinished novel of 1874–1875."
+      },
+      {
+        "term": "Srbadija",
+        "note": "A Serbian-language literary and cultural periodical. Skerlić identifies it as the original serial venue of Trpen spasen."
+      },
+      {
+        "term": "Adam and the Barber",
+        "note": "Adam i berberin (1881), the comic play in which Skerlić says Ignjatović unsuccessfully completed the unfinished novel. The 1926 reprint omits ‘and’; it is restored from the 1913 preface."
+      },
+      {
+        "term": "Fatherland",
+        "note": "Otadžbina, a Serbian literary, scientific and social periodical, launched in 1875, which published Vasa Rešpekt in serial form.",
+        "source": "https://distantreading.github.io/ELTeC/srp/SRP18750.html"
+      },
+      {
+        "term": "picaresque novel",
+        "note": "From Spanish pícaro: an episodic narrative centred on a roguish adventurer moving through diverse social environments."
+      },
+      {
+        "term": "Lesage's Gil Blas",
+        "note": "Alain-René Lesage's Histoire de Gil Blas de Santillane (1715–1735), a prominent French picaresque novel."
+      },
+      {
+        "term": "Ljuba Čekmedžić",
+        "note": "Ignjatović's 1862 narrative, another of the adventurous protagonists identified by Skerlić."
+      },
+      {
+        "term": "A Strange World",
+        "note": "Čudan svet (1868–1869), one of Ignjatović's novels of manners and social life."
+      },
+      {
+        "term": "Old and New Masters",
+        "note": "Stari i novi majstori, published in 1883."
+      },
+      {
+        "term": "The Sufferer",
+        "note": "Patnica (1888), one of the later social novels identified by Skerlić."
+      },
+      {
+        "term": "Rougon-Macquart",
+        "note": "Émile Zola's twenty-novel cycle (1871–1893), portraying a family across the social world of the French Second Empire (1852–1870)."
+      },
+      {
+        "term": "unskilful writer",
+        "note": "The 1913 original (p. V) unmistakably says nevešt, ‘unskilful’; 1926 p. 77 drops ne-, reversing the sense. Restored from the first edition.",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/JakobI_VasaResxpekt.pdf#page=11"
+      },
+      {
+        "term": "Jovan Cvijić",
+        "note": "Serbian geographer and ethnographer (1865–1927), who developed historical theories of Balkan anthropogeography and so-called psychological types."
+      },
+      {
+        "term": "the violent type of the Dinaric Serb",
+        "note": "This characterisation belongs to Skerlić's early twentieth-century appropriation of Cvijić's historical typology. It is a period theory, not a contemporary scientific classification or an inherent trait of any ethnicity."
+      },
+      {
+        "term": "atavism",
+        "note": "A supposed recurrence of ancestral qualities. The critic invokes a historically situated hereditarian framework to explain the fictional hero; contemporary readers should distinguish this from established biological fact."
+      },
+      {
+        "term": "Szentendre",
+        "note": "A town on the Danube north of Budapest, called Sent Andreja in Serbian, with a historically important Serbian community."
+      },
+      {
+        "term": "Slavonic-Serbian",
+        "note": "Slaveno-srpski, the pre-Vuk hybrid literary idiom mixing Church Slavonic with Serbian vernacular elements."
+      },
+      {
+        "term": "Prince Marko",
+        "note": "Marko Kraljević, medieval ruler and central figure of South Slavic epic poetry; the legendary hero rather than the historical ruler is evoked here."
+      },
+      {
+        "term": "Mrazović's Slavonic grammar",
+        "note": "Avram Mrazović (1756–1826), Serbian educator and author of a widely used Church Slavonic grammar."
+      },
+      {
+        "term": "Buda",
+        "note": "Historical city on the Danube's western bank; joined with Pest and Óbuda in 1873 to form Budapest. Serbian Budim."
+      },
+      {
+        "term": "hussars",
+        "note": "Light cavalry troops historically associated with Hungary. The reference concerns the novel's portrayal of Habsburg army service before the 1848 revolutions."
+      },
+      {
+        "term": "Les Misérables",
+        "note": "Victor Hugo's 1862 novel, in which the former convict Jean Valjean is the focus of a moral and social narrative."
+      },
+      {
+        "term": "deterministic explanations",
+        "note": "Skerlić understands Ignjatović's narrative as explaining characters through temperament, circumstances and upbringing rather than simple free moral choice."
+      },
+      {
+        "term": "the yardstick and the legal paragraph",
+        "note": "Serbian rif is an old linear measure (often associated with cloth); paired with paragraph it evokes the regulation and commercial calculation of bourgeois society."
+      },
+      {
+        "term": "the law of the fist",
+        "note": "The Serbian pesničko pravo here derives from pesnica, a fist, as indicated by the following sentence about brute force, not from pesnik (poet)."
+      },
+      {
+        "term": "condottiere",
+        "note": "A captain of mercenary soldiers in medieval and Renaissance Italy."
+      },
+      {
+        "term": "Landsknecht",
+        "note": "A German term for mercenary infantrymen of the late medieval and early modern period."
+      },
+      {
+        "term": "Thirty Years' War",
+        "note": "European conflict from 1618 to 1648. Ignjatović's historical comparison reflects the fictional narrator's romanticising view of martial heroism."
+      },
+      {
+        "term": "Crastinus",
+        "note": "Gaius Crastinus, a centurion celebrated in Caesar's account of the battle of Pharsalus (48 BCE). The novel's anecdote is preserved as a literary quotation, not treated as an independently verified historical account."
+      },
+      {
+        "term": "Mansdorf",
+        "note": "The novel’s form of the name likely refers to the military commander Ernst von Mansfeld (1580–1626); the anecdote and its location are reproduced as given and not independently verified.",
+        "source": "https://distantreading.github.io/ELTeC/srp/SRP18750.html"
+      },
+      {
+        "term": "Mordkerl",
+        "note": "German exclamation contrasting condemnation of the hero with Janać's admiration; literally a murderous fellow."
+      },
+      {
+        "term": "Janać of Sarajevo",
+        "note": "Janać Sarajlija, the fictional speaker. His expression be aferim (from Ottoman Turkish aferin) conveys approval."
+      },
+      {
+        "term": "delija",
+        "note": "A historical Ottoman-derived term for a brave or dashing man, often used admiringly; here contrasted with Mordkerl."
+      },
+      {
+        "term": "Borisav Stanković",
+        "note": "Serbian novelist and dramatist (1876–1927), renowned for his depiction of his native Vranje in southern Serbia."
+      },
+      {
+        "term": "Ignatius, ignis",
+        "note": "Skerlić's proposed association links the surname Ignjatović to Latin ignis, ‘fire’, and Serbian oganj, ‘fire’. It is a literary interpretation of the name Ognjan, not a settled etymology of Ignatius."
+      },
+      {
+        "term": "Sima Milutinović",
+        "note": "Sima Milutinović Sarajlija (1791–1847), Serbian poet and writer. Ignjatović's reminiscence supplies evidence for Skerlić's identification of a character."
+      },
+      {
+        "term": "Vojko is an anagram of Jakov",
+        "note": "Strictly, the letters do not coincide exactly: Vojko contains o rather than the a in Jakov. The critic's wording is preserved."
+      },
+      {
+        "term": "Pomáz",
+        "note": "A town in Hungary near Szentendre, also historically associated with the Serbian community."
+      },
+      {
+        "term": "A Thousand-Florin Pie",
+        "note": "Pita hiljadu forinata, the title of Ignjatović’s tale; the florin was a currency in the Habsburg lands."
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Serbian socialist theorist and literary critic (1846–1875), who promoted a socially engaged realist literature."
+      },
+      {
+        "term": "Budućnost (The Future)",
+        "note": "The Belgrade political newspaper in which the anonymous literary review appeared in 1873; Skerlić supplies the original citation in note 6."
+      },
+      {
+        "term": "Milovan Vidaković",
+        "note": "Serbian novelist (1780–1841), associated with the early sentimental and adventure novel. Skerlić invokes him as a stylistic predecessor."
+      },
+      {
+        "term": "Branko Radičević",
+        "note": "Major Serbian Romantic poet (1824–1853), closely connected with Vuk Karadžić's vernacular language reform."
+      },
+      {
+        "term": "in rags",
+        "note": "U traljama, a metaphor for unfinished or unpolished literary writing."
+      },
+      {
+        "term": "Germanisms",
+        "note": "Words or constructions influenced by German; in the multilingual Habsburg context, such forms were common in Serbian writing."
+      },
+      {
+        "term": "The Withered Leaf",
+        "note": "Uveo listak, a composition of Ignjatović's mentioned here in his correspondence."
+      },
+      {
+        "term": "Đorđe Rajković",
+        "note": "Serbian writer, editor and philologist (1825–1886), with whom Ignjatović corresponded."
+      },
+      {
+        "term": "argot",
+        "note": "Group-specific slang or jargon, here the mixed vocabulary of multilingual Habsburg military life."
+      },
+      {
+        "term": "пред врати",
+        "note": "Skerlić's original examples of local inflectional forms; pred vrati, za leđi, retained in the 1913 edition rather than regularised to modern standard usages."
+      },
+      {
+        "term": "трпио (трпео",
+        "note": "The author pairs Ignjatović's forms with Skerlić's editorial replacements, not a universal statement that regional variants are linguistically defective."
+      },
+      {
+        "term": "умрьо (умро",
+        "note": "This final portion of Skerlić's 1913 preface, explaining language, spelling, chapter divisions and punctuation, was omitted from the 1926 collected essay. It has now been recovered in full from pp. XII–XIV, including the two additional original notes.",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/JakobI_VasaResxpekt.pdf#page=18"
+      },
+      {
+        "term": "logical punctuation",
+        "note": "Skerlić describes his period's shift towards punctuation based on sense and rhetorical grouping, not solely on grammatical construction."
+      }
+    ]
   },
   {
     "id": "T213",
@@ -14835,8 +15095,8 @@
     "bytes": 69097,
     "sha256": "ead3f6f50865f3a04774eda8e5e9157a237e8917c6358209d122d723042b3ea2",
     "sr_path": "corpus/sr/T088.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T088.txt",
+    "translation_status": "complete",
     "source_sha256": "88272208e38e4aa68a55e5745a12f96df4bf93db02687344a723c95148d85d5f",
     "editorial_status": "source_collated_pending_second_collation",
     "editorial_note": "Complete historical article; restored patriarchal title and two comparative reprint specimens from the first edition, including historical script. Original footnotes preserved and verse regrouped. Inherited minor orthographic normalization retained. The author’s nineteenth-century language-based identity scheme is historical, not a present-day definition of national identity.",
@@ -14845,7 +15105,392 @@
     "reading_words": 7113,
     "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/645",
     "reading_scope": "Complete chapter I of Kovčežić (Vienna 1849), printed pp. 1–27, physical pp. 11–37; all 27 pages compared with source, three omitted illustrative passages restored, all 17 original notes retained and numbered. Independent second collation pending.",
-    "reading_scope_sr": "Цела глава I Ковчежића (Беч, 1849), стр. 1–27, снимци 11–37. Свих 27 страница упоређено с оригиналом, враћена три испуштена примера, свих 17 ауторових напомена нумерисано и сачувано. Друга колација предстоји."
+    "reading_scope_sr": "Цела глава I Ковчежића (Беч, 1849), стр. 1–27, снимци 11–37. Свих 27 страница упоређено с оригиналом, враћена три испуштена примера, свих 17 ауторових напомена нумерисано и сачувано. Друга колација предстоји.",
+    "title_en": "Serbs All and Everywhere",
+    "translation_source_sha256": "bf9bf7e6a8810e0c5d4e90375bf4c519e36a82d9e5a335b16b21a059e2f3f9dc",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "This was written as early as 1836",
+        "note": "The essay was drafted in 1836, and first printed in Kovčežić za istoriju, jezik i običaje Srba sva tri zakona (Vienna, 1849). Its categories and population estimates belong to nineteenth-century debates on language and nationhood."
+      },
+      {
+        "term": "present-day Serbia",
+        "note": "The phrase refers to the author's nineteenth-century geography, not present-day political boundaries."
+      },
+      {
+        "term": "Metohija",
+        "note": "A historical geographical term used by the author for the western part of Kosovo; names and territorial descriptions reflect his own period."
+      },
+      {
+        "term": "Dušan's seat at Prizren",
+        "note": "Stefan Dušan ruled Serbia from 1331 and was crowned emperor in 1346."
+      },
+      {
+        "term": "Zeta",
+        "note": "A historical region in and around what is now Montenegro."
+      },
+      {
+        "term": "Banat",
+        "note": "Historical region now divided between Romania, Serbia and Hungary."
+      },
+      {
+        "term": "Bačka",
+        "note": "Historical region between the Danube and Tisza rivers."
+      },
+      {
+        "term": "Srem",
+        "note": "Historical region between the Danube and Sava rivers, also called Syrmia."
+      },
+      {
+        "term": "Szentendre",
+        "note": "Town on the Danube near Budapest, historically a centre of Serbian settlement."
+      },
+      {
+        "term": "Cetinje",
+        "note": "Historical seat of Montenegro's rulers."
+      },
+      {
+        "term": "Debar",
+        "note": "Town in present-day North Macedonia."
+      },
+      {
+        "term": "five million souls",
+        "note": "This is Karadžić's estimate, not a modern demographic statistic or census."
+      },
+      {
+        "term": "Greek faith",
+        "note": "Karadžić's term for Eastern Orthodox Christianity; it does not imply Greek ethnicity."
+      },
+      {
+        "term": "Turkish faith",
+        "note": "Karadžić's historical terminology for Islam. Religion and ethnic identity are not equivalent."
+      },
+      {
+        "term": "Roman faith",
+        "note": "Karadžić's term for Roman Catholic Christianity; it does not imply Roman or Italian ethnicity."
+      },
+      {
+        "term": "Srbi or Srblji",
+        "note": "Two historically used forms of the Serbian ethnonym."
+      },
+      {
+        "term": "Bosnians (or Bosniaks)",
+        "note": "The names are used here in nineteenth-century senses. Modern Bosniak identity is not determined by the author's linguistic or religious classification."
+      },
+      {
+        "term": "Illyrians or Illyri",
+        "note": "The Illyrian movement in the nineteenth century promoted South Slav cultural and literary collaboration; the term here is a historical modern ethnonym, not a proof of descent from the ancient Illyrians."
+      },
+      {
+        "term": "Bunjevci",
+        "note": "A South Slavic community with its own historical naming traditions. Karadžić's etymology from the Buna river is conjectural, not settled fact."
+      },
+      {
+        "term": "Šokci",
+        "note": "A historical South Slavic community; the author's proposed Italian etymology is speculative."
+      },
+      {
+        "term": "sciocco",
+        "note": "Italian for “foolish” or “a fool”; the question mark reflects Karadžić's uncertainty about the proposed derivation."
+      },
+      {
+        "term": "Vlachs",
+        "note": "In this context, a historical exonym applied to Orthodox speakers; it is not interchangeable with the identity of Romance-speaking Vlach communities."
+      },
+      {
+        "term": "Rkaći (or Hrkaći)",
+        "note": "Historical derogatory exonyms; retained as linguistic evidence, not endorsed."
+      },
+      {
+        "term": "Kršćani",
+        "note": "Croatian form of the word “Christians”; the author contrasts it with Serbian Hrišćani as confessional usage."
+      },
+      {
+        "term": "Hrišćani",
+        "note": "Serbian form of the word “Christians”; here discussed as a historical confessional distinction."
+      },
+      {
+        "term": "rayah",
+        "note": "Ottoman term for subjects, particularly tax-paying non-Muslim subjects in the historical context; Karadžić uses it in a social and confessional sense."
+      },
+      {
+        "term": "Sultan Mahmud",
+        "note": "Mahmud II (reigned 1808–1839), known for centralizing Ottoman reforms; the present tense reflects when the text was composed."
+      },
+      {
+        "term": "Čakavci",
+        "note": "Speakers of Čakavian dialects, conventionally named for the interrogative ča. Such a dialect classification does not determine ethnicity or national identification."
+      },
+      {
+        "term": "Porphyrogenitus's Croats",
+        "note": "Allusion to Constantine VII's tenth-century De administrando imperio; the author's reading is historically situated and its interpretation is debated."
+      },
+      {
+        "term": "Upper Slavonia",
+        "note": "A historical designation referred to here in Karadžić's account of Croatia's changing territorial terminology."
+      },
+      {
+        "term": "battle of Mohács in 1526",
+        "note": "The battle at which Ottoman forces defeated the Hungarian kingdom, followed by dynastic and territorial changes."
+      },
+      {
+        "term": "Carniolan",
+        "note": "Carniola (Kranjska), a historical Habsburg region in what is now largely Slovenia."
+      },
+      {
+        "term": "Kekavci",
+        "note": "Karadžić's designation for Kajkavian speakers; Kajkavian is named after kaj, “what.” His categorical assignment of speakers to nations differs from modern dialectological and national classifications."
+      },
+      {
+        "term": "Štokavci",
+        "note": "Speakers of Štokavian dialects. These varieties are shared across the modern Bosnian, Croatian, Montenegrin and Serbian standard languages; they do not establish a person's ethnic identity."
+      },
+      {
+        "term": "ѣ",
+        "note": "Yat, a historical Slavonic vowel and Cyrillic letter; its reflexes include i (Ikavian), e (Ekavian) and ije/je (Ijekavian)."
+      },
+      {
+        "term": "Illyrier, illyrisch",
+        "note": "German administrative terms associated with the historic Habsburg usage of “Illyrian.”"
+      },
+      {
+        "term": "Rác",
+        "note": "Historical Hungarian designation for a Serb, derived from the name Raška/Rascia."
+      },
+      {
+        "term": "papista Rác",
+        "note": "Hungarian historical usage literally referring to a Catholic Serb; the expression is reproduced as a linguistic example, not an identity imposed on modern persons."
+      },
+      {
+        "term": "Dobrovský and Šafárik",
+        "note": "Josef Dobrovský (1753–1829) and Pavel Jozef Šafárik (1795–1861), pioneering Slavonic scholars. The purported common ancient ethnonym is a historical scholarly hypothesis, not a modern consensus."
+      },
+      {
+        "term": "Archipelago",
+        "note": "In nineteenth-century geographical usage this refers to the Aegean Sea or Aegean islands."
+      },
+      {
+        "term": "frontier dwellers",
+        "note": "The Habsburg Military Frontier operated as a special border-administration and settlement system."
+      },
+      {
+        "term": "fifty thousand ducats a year",
+        "note": "A historical tribute estimate stated by Karadžić; not a modern monetary equivalent."
+      },
+      {
+        "term": "Patriarch of Constantinople",
+        "note": "Ecumenical Patriarch, a historic office of Eastern Orthodox Christianity. Karadžić compresses a complicated history of ecclesiastical autonomy."
+      },
+      {
+        "term": "Stephen the Mighty (Dušan)",
+        "note": "Stefan Dušan raised the Serbian archbishopric to a patriarchate in 1346; reconciliation with Constantinople came later in 1375."
+      },
+      {
+        "term": "Божією милостію",
+        "note": "Karadžić quotes a Church Slavonic patriarchal title. Its orthography is preserved from the source reading and its English meaning supplied."
+      },
+      {
+        "term": "Arsenije III Čarnojević",
+        "note": "Serbian patriarch associated with the Great Migration of 1690. The number of families quoted by the author is a historical estimate rather than a verified demographic count."
+      },
+      {
+        "term": "Arsenije IV",
+        "note": "Arsenije IV Jovanović Šakabenta, Serbian patriarch associated with the migrations after the 1737 Austro-Ottoman war."
+      },
+      {
+        "term": "in 1765 they leased",
+        "note": "The author gives 1765; the abolition of the Patriarchate of Peć is conventionally dated 1766. His description and date are retained as historical testimony."
+      },
+      {
+        "term": "karagroš",
+        "note": "Historical coin term; the author himself offers two possible monetary interpretations in note 6."
+      },
+      {
+        "term": "Raić",
+        "note": "Jovan Rajić (1726–1801), historian and scholar; Karadžić cites his historical work using historical book/chapter numbering."
+      },
+      {
+        "term": "15 October 1779",
+        "note": "The date is reproduced as written; it is inconsistent with the commonly given death of Vasilije Brkić in 1772, so should not be accepted without corroboration."
+      },
+      {
+        "term": "Turkish Europe",
+        "note": "Historical name for the Ottoman Empire's European territories."
+      },
+      {
+        "term": "aghas and spahis",
+        "note": "Ottoman titles: an agha could denote a military or local notable; spahis were associated with cavalry and land tenure."
+      },
+      {
+        "term": "beys",
+        "note": "Ottoman title of rank or local authority, with varying use by place and period."
+      },
+      {
+        "term": "vlastela",
+        "note": "Patrician or noble estate; in the Republic of Dubrovnik it formed the ruling aristocracy."
+      },
+      {
+        "term": "pučani",
+        "note": "Historical non-noble civic class; the author compares its status to German Bürger."
+      },
+      {
+        "term": "purgeri",
+        "note": "A German-derived regional form for burghers (Bürger), used in contrast to other townspeople."
+      },
+      {
+        "term": "serdars, voivodes and knezes",
+        "note": "Historical regional leadership titles: serdar, voivode and knez had differing civil and military functions."
+      },
+      {
+        "term": "Miloš Vojinović",
+        "note": "Figure of Serbian epic poetry, associated with Dušan's wedding in the song tradition."
+      },
+      {
+        "term": "Lukijan Mušicki",
+        "note": "Serbian poet and Orthodox bishop (1777–1837), known for classical and learned poetic style. Vuk quotes and disputes his social assessment."
+      },
+      {
+        "term": "Voice of the Patriot",
+        "note": "Glas narodoljupca, the 1819 poem cited and criticized here."
+      },
+      {
+        "term": "Constantine Porphyrogenitus",
+        "note": "Constantine VII (905–959), Byzantine emperor and author associated with De administrando imperio. Medieval origin narratives are contested historical evidence, not direct modern ethnic maps."
+      },
+      {
+        "term": "Turkish Croatia",
+        "note": "A historical name for areas under Ottoman rule in what earlier terminology called Croatia; not a present-day jurisdiction."
+      },
+      {
+        "term": "Bihać above Trogir",
+        "note": "The phrase is kept as printed. It may denote the historical site of Bijaći near Trogir, rather than modern Bihać in Bosnia and Herzegovina."
+      },
+      {
+        "term": "Čakavian language",
+        "note": "Karadžić treats Čakavian as a language in his classification; modern linguists generally discuss it as a dialect group of Croatian and related historical varieties."
+      },
+      {
+        "term": "щ",
+        "note": "A historical Cyrillic letter, here discussed in relation to dialectal št and šć pronunciations."
+      },
+      {
+        "term": "genitive plural",
+        "note": "Grammatical case used here for plural forms expressing relations such as “of.”"
+      },
+      {
+        "term": "locative",
+        "note": "Grammatical case expressing location, generally with a preposition."
+      },
+      {
+        "term": "Paštrovići",
+        "note": "Historical community on the Montenegrin coast."
+      },
+      {
+        "term": "infinitive",
+        "note": "Non-finite verb form, conventionally translated with English “to.”"
+      },
+      {
+        "term": "Rusyns",
+        "note": "East Slavic people and speech varieties; nineteenth-century terminology for East Slavic peoples varied."
+      },
+      {
+        "term": "Tršić",
+        "note": "Karadžić's native village, near Loznica in western Serbia."
+      },
+      {
+        "term": "Serben und Raizen",
+        "note": "German for Serbs and Rascians, historically used as distinct or overlapping designations."
+      },
+      {
+        "term": "Ivan Ivanišević",
+        "note": "Dalmatian writer of the seventeenth century; the dedication and poem are reproduced in translation and in the source's Cyrillic transcription for linguistic comparison."
+      },
+      {
+        "term": "Kitta cvitya razlikova",
+        "note": "Title retained in its historical spelling; the source is cited as printed in Venice in 1642."
+      },
+      {
+        "term": "Original linguistic specimen",
+        "note": "For quotations invoked as evidence of dialect, the Serbian reading text's original forms, including historical spelling and authorial note numbers, follow the English translation."
+      },
+      {
+        "term": "Wasser-Krobaten",
+        "note": "Historical German designation used by the author for Croats in western Hungary and neighbouring Austria; it is not a current standard ethnonym."
+      },
+      {
+        "term": "divided linguistically into three groups",
+        "note": "This is Karadžić's nineteenth-century linguistic-national theory, not a current scientific classification of peoples. Dialect boundaries do not map one-to-one onto national identities."
+      },
+      {
+        "term": "Reljković's Satir",
+        "note": "Matija Antun Reljković's Enlightenment didactic poem Satir ili divji čovik, here cited as evidence for literary language. The first edition is commonly dated 1762 rather than the author's 1761."
+      },
+      {
+        "term": "Došen's Aždaja sedmoglava",
+        "note": "Vid Došen's didactic verse work The Seven-Headed Dragon, concerning the seven deadly sins."
+      },
+      {
+        "term": "Slavonic letters",
+        "note": "Here refers to older Cyrillic writing and orthography, contrasted with Latin letters and the vernacular."
+      },
+      {
+        "term": "Славонијо земљо племенита",
+        "note": "The first specimen and the following reprint illustrate differences of orthographic and linguistic practice; both are retained alongside their literal English gloss."
+      },
+      {
+        "term": "Сла́вонїе зе́мле пле́менита",
+        "note": "The reprint's older Cyrillic orthography is preserved, including diacritics and historical letters."
+      },
+      {
+        "term": "Baron Ljubibratich od Tribinja",
+        "note": "The original Latin-script name and reprint version are reproduced because Karadžić criticizes the alteration of the place-name."
+      },
+      {
+        "term": "Stefan Rajić",
+        "note": "The reprint editor/translator named by Karadžić; not necessarily to be confused with the historian Jovan Rajić mentioned earlier."
+      },
+      {
+        "term": "Ужица (Užica) instead of Ужице (Užice)",
+        "note": "The critic argues against changing actual Serbian place-name forms. The linguistic example is reproduced rather than silently normalized."
+      },
+      {
+        "term": "Roxalie Antuna Kanislicha",
+        "note": "Antun Kanižlić (1699–1777), Slavonian Jesuit writer. Rosalia was published posthumously; the quoted verse is translated and the original forms preserved."
+      },
+      {
+        "term": "Mother of God at Sinj",
+        "note": "The venerated Marian image of Sinj in Dalmatia, the subject of Knežević's poem."
+      },
+      {
+        "term": "Petar Knežević",
+        "note": "Franciscan friar and Dalmatian religious poet (eighteenth century)."
+      },
+      {
+        "term": "Pisme duhovne razlike",
+        "note": "Historical title of Knežević's religious verse collection; the cited edition is dated Venice 1765."
+      },
+      {
+        "term": "Author's notes",
+        "note": "The numbered notes below are Karadžić's own, restored and preserved from the source. Their historical page references refer to the 1849 edition."
+      },
+      {
+        "term": "Craiova",
+        "note": "Wallachian city, described under the Serbian historical name Kraljevo in this text."
+      },
+      {
+        "term": "kaymakam",
+        "note": "Ottoman administrative official or deputy; here the official at Craiova."
+      },
+      {
+        "term": "beşlis",
+        "note": "Ottoman military category; Karadžić himself gives an explanation specific to the Wallachian episode."
+      },
+      {
+        "term": "Spanish thaler",
+        "note": "A historic large silver coin denomination; retained from Karadžić's own explanation."
+      }
+    ]
   },
   {
     "id": "T002",
