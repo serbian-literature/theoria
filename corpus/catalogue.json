@@ -1981,11 +1981,96 @@
     "bytes": 25117,
     "sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
     "sr_path": "corpus/sr/T121.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T121.txt",
+    "translation_status": "complete",
     "source_sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Thoughts on the Poet",
+    "translation_source_sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Bacon",
+        "note": "Francis Bacon (1561–1626), English philosopher associated with the development of empirical inquiry. Dučić's contrast with Galileo is his own historical characterization."
+      },
+      {
+        "term": "Oedipus",
+        "note": "Sophocles' tragedy Oedipus Tyrannus (Oedipus Rex) concerns the inescapable fulfillment of a prophecy despite the hero's attempts to avoid it."
+      },
+      {
+        "term": "rhapsode Ion",
+        "note": "Plato's dialogue Ion (534b–e) presents poetry as divine inspiration rather than acquired technical knowledge; Dučić paraphrases the dialogue here."
+      },
+      {
+        "term": "race",
+        "note": "The period term rasa is used by Dučić for a people understood as a cultural and historical collective. The author's essentialist claims are retained as historical arguments, not endorsed as scientific facts."
+      },
+      {
+        "term": "Euclid and Hippocrates",
+        "note": "Greek mathematician and physician respectively; their names stand for the transnational claims of scientific knowledge."
+      },
+      {
+        "term": "Tasso",
+        "note": "Torquato Tasso (1544–1595), author of Jerusalem Delivered; Ludovico Ariosto (1474–1533), author of Orlando Furioso, represents an earlier Italian Renaissance generation."
+      },
+      {
+        "term": "Prometheus bound on the Caucasus",
+        "note": "Prometheus Bound, traditionally attributed to Aeschylus, depicts the Titan punished for aiding mortals. The attribution has been debated; the analogy with Christ is Dučić's."
+      },
+      {
+        "term": "Golgotha",
+        "note": "The site of the crucifixion of Jesus according to the Gospel narratives, also called Calvary."
+      },
+      {
+        "term": "Gaia",
+        "note": "The primordial personification of the Earth in Greek mythology. Dučić links the cult to his conception of attachment to native soil."
+      },
+      {
+        "term": "Demeter or Ceres",
+        "note": "The Greek and Roman goddesses of agriculture and grain. The Eleusinian Mysteries were celebrated at Eleusis near Athens in Demeter's honor."
+      },
+      {
+        "term": "patria",
+        "note": "Latin for homeland or fatherland; contrast with the later abstract term patriotism."
+      },
+      {
+        "term": "Ovid and Dante",
+        "note": "Ovid was banished by Augustus to Tomis; Dante was exiled from Florence. Their contrasting historical circumstances are used here as literary examples of attachment to homeland."
+      },
+      {
+        "term": "Aristides",
+        "note": "Athenian statesman and general (c. 530–468 BCE), recalled from ostracism during the Persian invasions."
+      },
+      {
+        "term": "Camões",
+        "note": "Luís de Camões (c. 1524/25–1580), Portuguese author of The Lusiads, who served as a soldier."
+      },
+      {
+        "term": "Leopardi",
+        "note": "Giacomo Leopardi (1798–1837), Italian poet and thinker; here associated with modern philosophical pessimism, alongside French poet Alfred de Vigny."
+      },
+      {
+        "term": "Buddhism",
+        "note": "The characterization of Buddhism as pessimistic reflects Dučić's philosophical framework rather than an adequate account of the tradition."
+      },
+      {
+        "term": "Weltschmerz",
+        "note": "German, literally world-pain, a term associated with Romantic melancholy and dissatisfaction with reality."
+      },
+      {
+        "term": "Mimnermus",
+        "note": "Archaic Greek elegiac poet, noted for verse contrasting youth and the sorrows of old age."
+      },
+      {
+        "term": "hēmitheoi",
+        "note": "Greek ἡμίθεοι, literally demigods or half-gods; the source's Greek letters are corrupted by transcription, but the intended word is identifiable from the explanation."
+      },
+      {
+        "term": "Zoilus",
+        "note": "Ancient Greek critic nicknamed Homeromastix (scourge of Homer); traditions about his death differ, and Dučić's claim of crucifixion should be treated as legendary rather than established history."
+      }
+    ]
   },
   {
     "id": "T126",
@@ -3081,12 +3166,159 @@
     "bytes": 22364,
     "sha256": "199253d45c85e1c3bc2314627e0576ec2896b3525f4356c3ff9c07143bfca43f",
     "sr_path": "corpus/sr/T201.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T201.txt",
+    "translation_status": "complete",
     "source_sha256": "1e0b21a4b3085c21b16591fda28300c074304d1666618248385c17ab538ba75d",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source contains a corrupt phrase in an Engels quotation and malformed words; collate against original before translation.",
-    "ocr_review_priority": "source_check"
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manual visual transcription of all six printed pages; headings, one original note and signature restored. Original apparent misprints preserved. Contemporary attribution and the quoted 1882 letter compared with primary sources; the 1853 article is now attributed to Engels, not Marx. No silent alteration of the historical quotations. Independent scholarly second collation pending.",
+    "ocr_review_priority": "source_check",
+    "sr_reading_path": "corpus/sr_reading/T201.txt",
+    "reading_sha256": "23c22e75137264ef4ca996da053177c29b13d247cbb9f2c033951087305fe804",
+    "reading_words": 1883,
+    "reading_source_url": "https://archive.org/details/srpskiknjizevnig24beoguoft",
+    "reading_scope": "Complete original journal text: Srpski književni glasnik XXIV, issue 8, 16 April 1910, printed pp. 631–636 (PDF pages 651–656). Includes bibliographic heading, all quotations, original footnote and signature. The 1910 article misattributes the anonymous 21 April 1853 Tribune article to Karl Marx; modern critical editions attribute it to Friedrich Engels. The printed 1910 quotations also contain mistranslation and omissions compared with Engels’s original 1882 German letter. Original reading retained, with corrections and context explained in English annotations.",
+    "reading_scope_sr": "Целовит изворни текст: Српски књижевни гласник XXIV, бр. 8, 16. април 1910, штампане стр. 631–636. Сачувани библиографски поднаслов, цитати, изворна фуснота и потпис. Напомена: чланак од 21. априла 1853. који Скерлић приписује Марксу савремена критичка издања приписују Енгелсу. У штампаном цитату писма из 1882. постоје погрешан превод и изостављања у односу на немачки изворник; изворни текст је сачуван, а разлике објашњене у енглеским фуснотама.",
+    "title_en": "Karl Marx on the Serbs",
+    "translation_source_sha256": "23c22e75137264ef4ca996da053177c29b13d247cbb9f2c033951087305fe804",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Karl Marx: What Is to Become of Turkey in Europe?",
+        "note": "Important correction to the historical attribution: the anonymous New-York Daily Tribune article of 21 April 1853, printed among Marx’s work in the edition Skerlić knew, is attributed to Friedrich Engels in the modern Marx–Engels Collected Works, vol. 12, pp. 32–36. Skerlić’s title and argument are retained as printed, but his conclusion that Marx opposed Engels on the basis of this article is undermined by that later attribution.",
+        "source": "https://www.marxists.org/archive/marx/works/cw/volume12/mecw-vol-12.pdf"
+      },
+      {
+        "term": "N. Riazanov",
+        "note": "David Borisovich Riazanov (1870–1938), Marxist editor and historian; the initial N. is as printed in the 1910 article."
+      },
+      {
+        "term": "Borba",
+        "note": "The Serbian socialist periodical cited by Skerlić, not the later newspaper of the same name founded in 1922."
+      },
+      {
+        "term": "Erfurt",
+        "note": "The German Social Democratic Party congress at Erfurt in 1891 adopted the Erfurt Programme."
+      },
+      {
+        "term": "Orthodox Russia",
+        "note": "Here Orthodox denotes Eastern Orthodox Christianity; Skerlić describes nineteenth-century European attitudes toward the Russian Empire and the Balkan Slavs."
+      },
+      {
+        "term": "Herzegovinian uprising of 1881",
+        "note": "Resistance against Austro-Hungarian rule in Herzegovina, associated with opposition to conscription and the uprising of 1882. The dating and political description follow Skerlić."
+      },
+      {
+        "term": "Sozialdemokrat",
+        "note": "Der Sozialdemokrat, the German socialist newspaper published in exile, initially in Zurich, when the Anti-Socialist Laws restricted socialist organization and publications in Germany."
+      },
+      {
+        "term": "Eduard Bernstein",
+        "note": "German socialist theorist and editor (1850–1932), later associated with the revisionist current in Social Democracy."
+      },
+      {
+        "term": "22 February 1882",
+        "note": "Engels’s letter of 22 and 25 February 1882 is quoted here in the abbreviated, partly faulty Serbian version available to Skerlić. It is not a complete or verbatim English rendering of the German letter.",
+        "source": "https://www.marxismo.school/archivo/marx-engels/cartas/originales/1882-02-22%20Engels%20an%20Eduard%20Bernstein"
+      },
+      {
+        "term": "Krivošije",
+        "note": "Mountainous region above the Bay of Kotor, then under Habsburg rule; its population resisted military conscription."
+      },
+      {
+        "term": "will regain their ‘independence’",
+        "note": "The printed 1910 Serbian has povratiće (will regain), but in the German letter Engels says they will defend their independence against Belgrade and any other central government. The historical Serbian translation is retained here rather than silently amended.",
+        "source": "https://www.marxismo.school/archivo/marx-engels/cartas/originales/1882-02-22%20Engels%20an%20Eduard%20Bernstein"
+      },
+      {
+        "term": "right to enterprise",
+        "note": "The 1910 text genuinely prints pravo na polet (right to enterprise or soaring). Engels’s German is Recht des Raubens, the right to plunder, in the context of cattle theft; an entire explanatory sentence is omitted in the Serbian quotation. This is a historical mistranslation or printing error, not an OCR error. The original meaning should be consulted before quoting Engels.",
+        "source": "https://www.marxismo.school/archivo/marx-engels/cartas/originales/1882-02-22%20Engels%20an%20Eduard%20Bernstein"
+      },
+      {
+        "term": "Scottish Highlanders",
+        "note": "Engels compares Balkan upland communities to Highlanders as depicted by Walter Scott. The original German word means cattle thieves, rather than the horse thieves printed in Serbian."
+      },
+      {
+        "term": "Rinaldo-Rinaldinism",
+        "note": "Rinaldo Rinaldini is the romanticized robber hero of Christian August Vulpius’s 1799 novel. Engels’s original also invokes Schinderhannes, another outlaw figure, omitted in the Serbian version."
+      },
+      {
+        "term": "Liebknecht",
+        "note": "Wilhelm Liebknecht (1826–1900), prominent founder of German Social Democracy; not his son Karl Liebknecht."
+      },
+      {
+        "term": "Vorwärts",
+        "note": "German Social Democratic newspaper; the title means ‘Forward.’"
+      },
+      {
+        "term": "Greco-Turkish War",
+        "note": "The war of 1897 between the Kingdom of Greece and the Ottoman Empire, distinct from the Balkan Wars of 1912–1913."
+      },
+      {
+        "term": "Max Schippel",
+        "note": "German Social Democratic politician and journalist (1859–1928). The German article title means ‘Balkan Turmoil and Democracy, Then and Now.’"
+      },
+      {
+        "term": "annexation of Bosnia and Herzegovina",
+        "note": "Austria-Hungary formally annexed Bosnia and Herzegovina in 1908, after administering them since 1878; the ensuing international crisis was recent when Skerlić wrote."
+      },
+      {
+        "term": "Eleanor",
+        "note": "Eleanor Marx (1855–1898) edited The Eastern Question: A Reprint of Letters Written 1853–1856 Dealing with the Events of the Crimean War, published in London in 1897 with Edward Aveling."
+      },
+      {
+        "term": "asses’ bridge",
+        "note": "A rendering of the Serbian magareća ćuprija, related to the European expression pons asinorum or Eselbrücke, a vexing elementary obstacle or mnemonic device."
+      },
+      {
+        "term": "Neue Zeit",
+        "note": "Die Neue Zeit, a major theoretical journal of German Social Democracy, edited for many years by Karl Kautsky."
+      },
+      {
+        "term": "Pan-German imperialism",
+        "note": "The expansionist Pan-German movement in the late nineteenth and early twentieth centuries, criticized here by Skerlić."
+      },
+      {
+        "term": "South Slav race",
+        "note": "Race here translates the nineteenth-century ethnolinguistic usage of rasa, not contemporary biological knowledge. The quoted passage contains hostile ethnic characterizations that reflect its historical author’s polemic, not factual descriptions or endorsement."
+      },
+      {
+        "term": "Turkish and Albanian barbarians",
+        "note": "Derogatory language in the historical quotation, retained for documentary fidelity. The 1910 author attributes the article to Marx; modern critical editions attribute it to Engels."
+      },
+      {
+        "term": "Pest",
+        "note": "The settlement on the eastern bank of the Danube, later joined with Buda and Óbuda to form Budapest in 1873."
+      },
+      {
+        "term": "sipahis",
+        "note": "Ottoman cavalrymen, historically associated with the holding of timars (revenue assignments), here used to characterize the military landholding class."
+      },
+      {
+        "term": "Karađorđe",
+        "note": "Đorđe Petrović (1762–1817), leader of the First Serbian Uprising (1804–1813). Miloš Obrenović led the Second Serbian Uprising of 1815 and secured increasing Serbian autonomy."
+      },
+      {
+        "term": "Sublime Porte",
+        "note": "The Ottoman central government, named for the gate to the offices of the grand vizier."
+      },
+      {
+        "term": "Mazzini",
+        "note": "Giuseppe Mazzini (1805–1872), Italian republican nationalist and advocate of cooperation among European national movements."
+      },
+      {
+        "term": "Pierre Laffitte",
+        "note": "French philosopher and disciple of Auguste Comte (1823–1903), associated with organized positivism."
+      },
+      {
+        "term": "Victor Hugo",
+        "note": "French writer and republican (1802–1885), who publicly denounced atrocities in the Balkans in 1876."
+      },
+      {
+        "term": "Živojin Balugdžić",
+        "note": "Serbian journalist and diplomat (1868–1941), the translator and author of the afterword named by Skerlić’s original note."
+      }
+    ]
   },
   {
     "id": "T036",
@@ -3793,11 +4025,120 @@
     "bytes": 18936,
     "sha256": "0690a5f12f3ae69876b6d5267793bcae473f01e39becdefb5c504d250dc27724",
     "sr_path": "corpus/sr/T037.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T037.txt",
+    "translation_status": "complete",
     "source_sha256": "6e5edfd3ec3301797a5ba8bb21461363c836e99b7fb7a94f66d050e57f3729e9",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "On Our Literary Language",
+    "translation_source_sha256": "0690a5f12f3ae69876b6d5267793bcae473f01e39becdefb5c504d250dc27724",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Branič jezika hrvatskoga",
+        "note": "Nikola Andrić's 1911 volume defending Croatian usage, published in Zagreb. The supplied source OCR corrupts its Latin title and the names of periodicals; they have been cautiously restored."
+      },
+      {
+        "term": "Matica hrvatska",
+        "note": "Croatian cultural and publishing institution, founded 1842 in Zagreb."
+      },
+      {
+        "term": "Narodne novine",
+        "note": "Zagreb's official newspaper under the government of Croatia-Slavonia."
+      },
+      {
+        "term": "Ljubomir Nedić",
+        "note": "Serbian philosopher and literary critic (1858–1902), who wrote about problems of contemporary literary style."
+      },
+      {
+        "term": "tjedan",
+        "note": "Common Croatian word for week. The passage gives Andrić's and Skerlić's discussion of contested prescriptions; these are historical linguistic judgments rather than guidance on modern standard usage."
+      },
+      {
+        "term": "Terazije",
+        "note": "Central square and thoroughfare of Belgrade."
+      },
+      {
+        "term": "Stojan Novaković",
+        "note": "Serbian historian, philologist and statesman (1842–1915)."
+      },
+      {
+        "term": "Croat-Serb Coalition",
+        "note": "Political alliance constituted in 1905 in Croatia-Slavonia; its fortunes were intertwined with contemporary cultural and language debates."
+      },
+      {
+        "term": "Croatian Theatre",
+        "note": "Croatian National Theatre in Zagreb, with which Nikola Andrić was professionally associated."
+      },
+      {
+        "term": "Vlach brood",
+        "note": "A hostile historical epithet quoted by Skerlić as evidence of prejudice against Serbs; not the language of the translator."
+      },
+      {
+        "term": "Vuk Karadžić",
+        "note": "Reformer of Serbian language and orthography (1787–1864), collector of oral literature."
+      },
+      {
+        "term": "Đura Daničić",
+        "note": "Serbian philologist (1825–1882), collaborator in the vernacular reform and the lexicography of the South Slavic languages."
+      },
+      {
+        "term": "Russo-Slavonic",
+        "note": "Russian recension of Church Slavonic, influential in eighteenth-century Serbian learned writing."
+      },
+      {
+        "term": "men of Karlovci",
+        "note": "Karlovčani, associated with the town of Sremski Karlovci, then in Austria-Hungary and traditionally a center of Serbian church and scholarly life."
+      },
+      {
+        "term": "Jovan Živanović",
+        "note": "Serbian philologist (1841–1916) associated with Sremski Karlovci; also a prominent writer on beekeeping, hence Skerlić's later jibe."
+      },
+      {
+        "term": "Minerva's secrets",
+        "note": "Minerva, Roman goddess of wisdom; the expression from Pavle Solarić derides the pretensions of scholarly authority."
+      },
+      {
+        "term": "Broz and Iveković",
+        "note": "Ivan Broz and Franjo Iveković, compilers of Rječnik hrvatskoga jezika (Dictionary of the Croatian Language), published 1901."
+      },
+      {
+        "term": "Bogdan Popović",
+        "note": "Serbian literary critic (1864–1944), influential in modern prose style and literary criticism."
+      },
+      {
+        "term": "Slobodan Jovanović",
+        "note": "Serbian jurist, historian and stylist (1869–1958)."
+      },
+      {
+        "term": "Branko's Circle",
+        "note": "Brankovo kolo, literary periodical published in Sremski Karlovci."
+      },
+      {
+        "term": "Voice of the Eparchy of Niš",
+        "note": "Glas Eparhije Niške, a church periodical; the source's title is damaged but recognizable."
+      },
+      {
+        "term": "Lujo Vojnović",
+        "note": "Historian, diplomat and writer (1864–1951), associated with Dubrovnik."
+      },
+      {
+        "term": "Savremenik",
+        "note": "Croatian literary journal founded in 1906; restored title from the damaged transcription."
+      },
+      {
+        "term": "Realschule",
+        "note": "A secondary school with emphasis on practical and scientific subjects, as opposed to the more classical gymnasium."
+      },
+      {
+        "term": "eastern speech",
+        "note": "Ekavian pronunciation of the historical vowel yat, associated particularly with Belgrade; the 'southern speech' is Ijekavian, prevalent in Bosnia, Herzegovina and Montenegro. The terms reflect the usage of Skerlić's period."
+      },
+      {
+        "term": "young Progressives",
+        "note": "Mladi naprednjaci, the younger progressive literary and political circles of Croatia."
+      }
+    ]
   },
   {
     "id": "T060",
@@ -4787,11 +5128,85 @@
     "bytes": 17973,
     "sha256": "cccdfd4442c531cb2f1ea2f1024607e835e241f0dd28fcfb27634c46f0e2da91",
     "sr_path": "corpus/sr/T035.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T035.txt",
+    "translation_status": "complete",
     "source_sha256": "e66a22df7be3b79864d4d24bb8d71a7800bd4adff591aeb162b34fc9339d2b4d",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "The Old and the Young in Serbian Literature",
+    "translation_source_sha256": "cccdfd4442c531cb2f1ea2f1024607e835e241f0dd28fcfb27634c46f0e2da91",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Dragutin J. Ilić",
+        "note": "Serbian poet, dramatist and publicist (1858–1926). Skerlić is responding to his article on new literary trends."
+      },
+      {
+        "term": "Chronicle of Matica Srpska",
+        "note": "Letopis Matice srpske, literary and scholarly periodical founded in 1824 and associated with Matica Srpska."
+      },
+      {
+        "term": "Sombor's Sloga",
+        "note": "Sloga (Concord), a periodical in Sombor, Vojvodina, quoted here in opposition to Ilić's essay."
+      },
+      {
+        "term": "Vojvodina",
+        "note": "Historical region north of the Sava and Danube, then principally within Austria-Hungary, with a major Serbian literary tradition."
+      },
+      {
+        "term": "St. George",
+        "note": "The saint's traditional dragon-slaying iconography illustrates the claim that Ilić imagines a threat in order to pose as its vanquisher."
+      },
+      {
+        "term": "Branko's Circle",
+        "note": "Brankovo kolo, Serbian literary periodical issued in Sremski Karlovci (1895–1914)."
+      },
+      {
+        "term": "Lj. Nedić",
+        "note": "Ljubomir Nedić (1858–1902), Serbian philosopher and literary critic; Skerlić disputes Ilić's account of his critical legacy."
+      },
+      {
+        "term": "Serbian Review",
+        "note": "Srpski pregled, periodical founded and edited by Nedić in Belgrade in 1895."
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, influential Belgrade journal founded in 1901. Skerlić became its editor and here defends its editorial policy."
+      },
+      {
+        "term": "V. Petković",
+        "note": "Vladislav Petković Dis (1880–1917), Serbian modernist poet. His pseudonym is recognizable despite OCR corruption."
+      },
+      {
+        "term": "Arman Dival",
+        "note": "The OCR of Sava D. Petrović’s quoted pseudonym is distorted (Аттап Птуа1). A later account identifies the poet as Armane Divale; the exact printed form requires collation.",
+        "source": "https://rasapavlovic.com/category/%D0%BF%D1%80%D0%B8%D1%87%D0%B5-%D0%BE-%D0%BF%D0%B5%D1%81%D0%BC%D0%B0%D0%BC%D0%B0/"
+      },
+      {
+        "term": "A Literary Contagion",
+        "note": "Jedna književna zaraza, Skerlić's criticism of certain decadent tendencies in contemporary Serbian poetry."
+      },
+      {
+        "term": "mandarinism",
+        "note": "A literary establishment that monopolizes authority or demands submission to established taste."
+      },
+      {
+        "term": "Jovan Hranilović",
+        "note": "Croatian Greek Catholic priest, poet and critic (1855–1924), cited as an example of the older literary camp."
+      },
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga, publishing and cultural institution founded in Belgrade in 1892."
+      },
+      {
+        "term": "Stojan Novaković",
+        "note": "Serbian scholar, historian, politician and diplomat (1842–1915), president of the Serbian Literary Cooperative."
+      },
+      {
+        "term": "Milutin Uskoković",
+        "note": "Serbian writer (1884–1915), cited as a young modernist whose publication exemplifies institutional openness."
+      }
+    ]
   },
   {
     "id": "T228",
@@ -4983,8 +5398,8 @@
     "bytes": 21035,
     "sha256": "165dd29c97c52f123fc11a5269408f7a623b43f1ec2c6c9722f12e9bf8413e0e",
     "sr_path": "corpus/sr/T128.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T128.txt",
+    "translation_status": "complete",
     "source_sha256": "165dd29c97c52f123fc11a5269408f7a623b43f1ec2c6c9722f12e9bf8413e0e",
     "editorial_status": "manual_transcription_pending_second_collation",
     "editorial_note": "Manually transcribed against all nine journal pages. Restored all 15 original notes (omitted from previous transcription), corrected word breaks, OCR substitutions and typography; original incomplete sentences and ellipses are intrinsic to this posthumously edited manuscript, not missing digital pages. Independent second collation pending.",
@@ -4994,7 +5409,108 @@
     "reading_words": 2441,
     "reading_source_url": "https://archive.org/details/srpskiknjizevnig13beoguoft",
     "reading_scope": "Full posthumously published text from Srpski književni glasnik XIII, issue 1, 1 September 1904, printed pp. 36–44 (PDF physical pp. 48–56). All five sections, editorial divisions, manuscript fragments, and 15 original editorial notes restored. Notes uniquely renumbered for reading; original ellipses and bracketed interpolations retained. Independent second collation pending.",
-    "reading_scope_sr": "Целовит постхумно објављен текст из Српског књижевног гласника XIII, бр. 1, 1. септембар 1904, штампане стр. 36–44. Сачувано свих пет одељака, недовршени фрагменти рукописа и 15 изворних редакцијских бележака, које су нумерисане редом. Друга колација предстоји."
+    "reading_scope_sr": "Целовит постхумно објављен текст из Српског књижевног гласника XIII, бр. 1, 1. септембар 1904, штампане стр. 36–44. Сачувано свих пет одељака, недовршени фрагменти рукописа и 15 изворних редакцијских бележака, које су нумерисане редом. Друга колација предстоји.",
+    "title_en": "L. K. Lazarević",
+    "translation_source_sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "L. K. Lazarević",
+        "note": "Laza K. Lazarević (1851–1891), Serbian physician and realist short-story writer, renowned for his psychological portrayal of village and small-town life. This text was published posthumously in Srpski književni glasnik, 1 September 1904."
+      },
+      {
+        "term": "The School Icon",
+        "note": "Školska ikona, one of Lazarević’s stories, concerning conflicts of family, faith and education in a rural community."
+      },
+      {
+        "term": "extended household",
+        "note": "Serbian zadruga: a traditional joint family household, often comprising several related nuclear families sharing property, work and domestic authority; not a modern commercial cooperative."
+      },
+      {
+        "term": "At the Well",
+        "note": "Na bunaru, Lazarević’s story of the young married Anoka’s conflict with and eventual submission to her husband's joint family household."
+      },
+      {
+        "term": "staffage",
+        "note": "A term from painting for subsidiary figures or scenery that furnish a composition. Nedić uses it metaphorically for the social background."
+      },
+      {
+        "term": "Hintergrund",
+        "note": "German: background."
+      },
+      {
+        "term": "Lj. Jovanović",
+        "note": "Ljubomir Jovanović, whose 1898 preface to Lazarević’s stories is cited by the editors in the original notes [6]–[10]."
+      },
+      {
+        "term": "The German Girl",
+        "note": "Švabica, Lazarević’s posthumously published, unfinished story of love between a Serbian student abroad and a German woman. The title uses a colloquial ethnic designation."
+      },
+      {
+        "term": "The Wind",
+        "note": "Vetar, a psychological short story by Lazarević about a man whose attachment to his mother complicates his emotional life."
+      },
+      {
+        "term": "the real Werther",
+        "note": "Goethe’s protagonist in The Sorrows of Young Werther (1774), whose love for a woman betrothed to another man ends tragically; distinct from Lazarević’s own story Werter."
+      },
+      {
+        "term": "First Time at Matins with Father",
+        "note": "Prvi put s ocem na jutrenje, Lazarević’s celebrated story narrated by a son, about his father's gambling crisis and reconciliation with the family. Matins is an early morning church service."
+      },
+      {
+        "term": "He Knows Everything",
+        "note": "On zna sve, Lazarević’s story featuring Vučko and his elder brother Vidak."
+      },
+      {
+        "term": "The People Will Gild All This",
+        "note": "Sve će to narod pozlatiti, an ironic title: the story examines the precarious fate of a disabled soldier returning from war and the insufficiency of public gratitude."
+      },
+      {
+        "term": "Zelembać",
+        "note": "A character in The School Icon; Nedić invokes him as the exception to the pervasive goodness he identifies in Lazarević’s characters."
+      },
+      {
+        "term": "On jest tak pal?",
+        "note": "The wording is reproduced in Latin transcription from the Serbian Cyrillic representation of the doctor’s Czech-inflected speech; its precise lexical interpretation is uncertain. The point is Vučko’s mimicry of the doctor’s diction."
+      },
+      {
+        "term": "Vučeta",
+        "note": "Vučko is the familiar or diminutive form; Vidak's use of the full name marks the solemn occasion, as Nedić explains."
+      },
+      {
+        "term": "six jacks",
+        "note": "Serbian džandar here means the jack or knave in playing cards; six jacks in a conventional deck implies something irregular. The reference Ilinka is Nedić's own abbreviated citation."
+      },
+      {
+        "term": "The Village Icon",
+        "note": "Seoska ikona is the wording used in this unfinished note; elsewhere Nedić names the story Školska ikona (The School Icon). The discrepancy in the 1904 printing is retained."
+      },
+      {
+        "term": "esprit",
+        "note": "French: wit, spirit or distinctive cast of mind."
+      },
+      {
+        "term": "Šabac",
+        "note": "A town in western Serbia, where Lazarević was born."
+      },
+      {
+        "term": "Šumadijan",
+        "note": "Of Šumadija, the central Serbian region historically associated with the Serbian uprisings and the formation of the modern Serbian state."
+      },
+      {
+        "term": "ducat",
+        "note": "A gold coin historically circulating in the region; here Nedić discusses it as a conspicuously symbolic detail in the gambler’s room."
+      },
+      {
+        "term": "NOTES FROM THE ORIGINAL EDITION",
+        "note": "The published text was taken from Nedić’s manuscript after his death in 1902. The printed edition records pencil additions and editors’ cross-references; all fifteen notes and unfinished passages are reproduced here. The numbering is made continuous for this reading edition."
+      },
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga (SKZ), founded in 1892 to publish and distribute serious Serbian literature; the 1898 edition cited by Nedić’s editors was published by it."
+      }
+    ]
   },
   {
     "id": "T107",
@@ -5138,11 +5654,100 @@
     "bytes": 14757,
     "sha256": "6b30e0a625a246de61fd39df3c59e575f823d37c32c5fdf26d2fbd9959752887",
     "sr_path": "corpus/sr/T262.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T262.txt",
+    "translation_status": "complete",
     "source_sha256": "57896604d436ea2b7dcdc66a37658dd2ea24a130c2c1796b001a88e7818de1e9",
     "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
+    "title_en": "An Unfinished or Lost Story by Stevan Sremac",
+    "translation_source_sha256": "6b30e0a625a246de61fd39df3c59e575f823d37c32c5fdf26d2fbd9959752887",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Pavle Popović",
+        "note": "Serbian literary historian (1868–1939) and close friend of mathematician and author Mihailo Petrović Alas."
+      },
+      {
+        "term": "Stevan Sremac",
+        "note": "Serbian realist prose writer (1855–1906), noted for lively portrayal of regional speech, everyday life and social types."
+      },
+      {
+        "term": "tambura",
+        "note": "A plucked string instrument of the Balkans and Central Europe."
+      },
+      {
+        "term": "Banat",
+        "note": "Historical region today divided principally between Romania and Serbia, with a small part in Hungary."
+      },
+      {
+        "term": "Aromanian",
+        "note": "Cincar in the Serbian text, a traditional local name for Aromanians, a Balkan Romance-speaking people."
+      },
+      {
+        "term": "before the war",
+        "note": "The narrative contrasts the Belgrade fishing community before and after the First World War."
+      },
+      {
+        "term": "Danube floodplain",
+        "note": "Dunavska jalija, a riverside lowland area near the bank of the Danube in old Belgrade."
+      },
+      {
+        "term": "Photograph caption from the source edition",
+        "note": "The supplied source interposes this illustrated edition's caption. It is translated separately, not presented as Petrović's own prose. The inventory number is an uncertain OCR reading."
+      },
+      {
+        "term": "rakija",
+        "note": "Fruit brandy, especially plum brandy (šljivovica), traditional throughout much of the Balkans."
+      },
+      {
+        "term": "master fishermen",
+        "note": "Mešteri, crew leaders responsible for the fishing operations and distribution of shares."
+      },
+      {
+        "term": "laptaš nets",
+        "note": "A local type of net or fishing operation; the source uses the occupational adjective laptaški."
+      },
+      {
+        "term": "Progar rise",
+        "note": "Progar is a settlement on the Sava upstream of Belgrade; local fishing grounds and nicknames are retained from the source."
+      },
+      {
+        "term": "Han-Tospaša",
+        "note": "Local place-name transcribed as it appears in the supplied OCR; exact spelling requires source collation."
+      },
+      {
+        "term": "paprikash",
+        "note": "Paprika-seasoned stew, commonly made in an iron cooking pot."
+      },
+      {
+        "term": "Valjevo",
+        "note": "Town in western Serbia; plum brandy is associated with the surrounding region."
+      },
+      {
+        "term": "Grundgarn",
+        "note": "German-derived technical vocabulary used by the fishermen. The OCR of the German forms is corrupt; the Serbian explanations of the gear establish their sense, but the exact printed spellings need checking."
+      },
+      {
+        "term": "Lanzug",
+        "note": "The second net term appears in corrupt OCR (лонцујх, Lapzug); tentative spelling retained, with its source definition."
+      },
+      {
+        "term": "Aleksandar Obrenović",
+        "note": "King of Serbia (1889–1903); Krklja compares the gradually diminishing letters of his signature to the two parts of a seine."
+      },
+      {
+        "term": "Ciga",
+        "note": "A nickname derived from a historical Serbian term for a Roma person. The nickname is retained as recorded."
+      },
+      {
+        "term": "Matica Srpska",
+        "note": "Serbian cultural and scholarly institution founded in 1826, based in Novi Sad since 1864."
+      },
+      {
+        "term": "Ada Ciganlija",
+        "note": "Island in the Sava at Belgrade, now connected to the riverbank. The nickname Krklja suggests a rattling sound, as explained in the anecdote."
+      }
+    ]
   },
   {
     "id": "T260",
