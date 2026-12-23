@@ -344,7 +344,7 @@
     "topic": "",
     "acquisition_status": "full_text",
     "status": "Whole work, source text acquired; not independently collated",
-    "quality": "Source transcription; check against historical edition",
+    "quality": "Source transcription; check against historical edition Original note [1] missing from cited transcription; complete body present.",
     "source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%BE%D1%80%D0%B1%D0%B0_%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3_%D0%B8_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D0%BE%D0%B3_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC%D0%B0_%D1%83_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%BE%D1%98",
     "source_edition": "Друга интернационала, Београд, 1951.",
     "revision_urls": "",
@@ -355,11 +355,128 @@
     "bytes": 35106,
     "sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
     "sr_path": "corpus/sr/T186.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T186.txt",
+    "translation_status": "complete",
     "source_sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. The cited source transcription has a [1] marker without its note text. Complete body translated; missing original note explicitly identified, source edition collation pending.",
+    "title_en": "The Struggle Between State and Revolutionary Socialism in France",
+    "translation_source_sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Guesde's revolutionary voice [1]",
+        "note": "Jules Guesde (1845–1922), French Marxist socialist and opponent of ministerial participation. The Serbian transcription contains the marker [1] but no corresponding note text."
+      },
+      {
+        "term": "Millerand",
+        "note": "Alexandre Millerand (1859–1943), socialist politician who entered the government of Waldeck-Rousseau in 1899, provoking the international ministerialism debate."
+      },
+      {
+        "term": "Waldeck-Rousseau",
+        "note": "Pierre Waldeck-Rousseau (1846–1904), French premier from 1899 to 1902."
+      },
+      {
+        "term": "Serbian fusionists",
+        "note": "A reference to the coalition or fusion advocates within Serbian political life."
+      },
+      {
+        "term": "Workers' News",
+        "note": "Radničke novine, the Serbian workers' newspaper in which Tucović published polemical and theoretical articles."
+      },
+      {
+        "term": "Dreyfus affair",
+        "note": "The controversy over the unjust conviction of Alfred Dreyfus, which divided France and mobilized republicans against antisemitism and military reaction."
+      },
+      {
+        "term": "Lafargue",
+        "note": "Paul Lafargue (1842–1911), French Marxist writer and activist, son-in-law of Karl Marx."
+      },
+      {
+        "term": "Jaurès",
+        "note": "Jean Jaurès (1859–1914), French socialist leader who supported Millerand's participation in government."
+      },
+      {
+        "term": "international workers' congress in Paris in 1900",
+        "note": "Congress of the Second International, which debated socialist participation in bourgeois governments and adopted a resolution associated with Kautsky."
+      },
+      {
+        "term": "Neue Zeit",
+        "note": "Die Neue Zeit, German Social Democratic theoretical journal edited by Karl Kautsky."
+      },
+      {
+        "term": "raison d'être",
+        "note": "French: reason for being."
+      },
+      {
+        "term": "Tours programme",
+        "note": "Programme of the reform-oriented French socialist party adopted at Tours; the Serbian adjective turski is explained by Tucović as derived from the French city Tours, not Turkey."
+      },
+      {
+        "term": "la démocratie vulgaire",
+        "note": "French: ordinary or vulgar democracy, used polemically for a broad, non-class-specific democratic party."
+      },
+      {
+        "term": "Karl Kautsky",
+        "note": "Karl Kautsky (1854–1938), Marxist theorist whose Bernstein and the Social-Democratic Programme criticized revisionism."
+      },
+      {
+        "term": "social socialism",
+        "note": "The source reads društveni socijalizam here, though the surrounding argument concerns state socialism (državni socijalizam); possible transcription error retained rather than silently emended."
+      },
+      {
+        "term": "Bernstein",
+        "note": "Eduard Bernstein (1850–1932), German socialist theorist associated with revisionism and reformist tactics."
+      },
+      {
+        "term": "Lagardelle",
+        "note": "Hubert Lagardelle (1874–1958), editor of Le Mouvement socialiste and advocate then of revolutionary syndicalism."
+      },
+      {
+        "term": "Hainfeld programme",
+        "note": "The Austrian Social Democratic party programme adopted at Hainfeld in 1888–89; revised in Vienna in 1901."
+      },
+      {
+        "term": "Adler",
+        "note": "Victor Adler (1852–1918), Austrian Social Democratic leader."
+      },
+      {
+        "term": "chief participants [printed source: rivals]",
+        "note": "The source reads glavni suparnici, literally chief rivals, a likely corruption in a sentence about Kautsky and Adler drafting the programme; the intended sense is uncertain."
+      },
+      {
+        "term": "Communist Manifesto",
+        "note": "The Manifesto of the Communist Party by Marx and Engels was commissioned in 1847 and published in February 1848; the source gives 1847."
+      },
+      {
+        "term": "slaughter in China",
+        "note": "The author's allusion is to military intervention in China during the Boxer uprising and its suppression (1899–1901)."
+      },
+      {
+        "term": "Déroulède",
+        "note": "Paul Déroulède (1846–1914), nationalist French politician exiled following his failed coup attempt."
+      },
+      {
+        "term": "Hervé",
+        "note": "Gustave Hervé (1871–1944), initially a French socialist and antimilitarist teacher. Tucović's description of dismissal from the university is retained as printed."
+      },
+      {
+        "term": "Russo-French alliance",
+        "note": "The alliance between the French Republic and Tsarist Russia formalized in the 1890s; the remark concerns its continuing political significance."
+      },
+      {
+        "term": "Chalon and in Martinique",
+        "note": "Source reads Šaloni u Martiniku; the place and conjunction are uncertain. Likely allusion to use of troops against labor disputes in France and Martinique; further collation needed."
+      },
+      {
+        "term": "Ministerialism",
+        "note": "The polemical name for socialists' participation in bourgeois ministries, particularly Millerand's entry into government."
+      },
+      {
+        "term": "The emancipation of the workers must be the work of the workers themselves",
+        "note": "The principle of workers' self-emancipation formulated in the provisional rules of the First International (1864)."
+      }
+    ]
   },
   {
     "id": "T189",
@@ -713,11 +830,108 @@
     "bytes": 35583,
     "sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
     "sr_path": "corpus/sr/T191.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T191.txt",
+    "translation_status": "complete",
     "source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "For Social Policy",
+    "translation_source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Law on Trades",
+        "note": "Zakon o radnjama, legislation concerning shops, trades, workplaces and their workers; the controversy culminated in the Serbian law enacted in 1910."
+      },
+      {
+        "term": "20 November 1905",
+        "note": "The date and parenthetical description are supplied by the editor of the Serbian transcription. The source uses dates as printed."
+      },
+      {
+        "term": "guild patchwork",
+        "note": "Esnafski krpež: Tucović objects to provisions perpetuating the traditional craft-guild system (esnaf)."
+      },
+      {
+        "term": "quixotic",
+        "note": "Allusion to Cervantes's Don Quixote, signifying futile struggles against forces one cannot master."
+      },
+      {
+        "term": "labor power",
+        "note": "Radna snaga, in Marxist economics the worker's capacity for labor, as distinguished from labor actually performed."
+      },
+      {
+        "term": "Kosta Stojanović",
+        "note": "Serbian mathematician, economist and politician (1867–1921), who served as minister of the national economy."
+      },
+      {
+        "term": "guild masters",
+        "note": "Ustabaše, traditional heads of craft guilds; the adjoining term čokadžije is an archaic expression interpreted here as petty tradespeople, pending source collation."
+      },
+      {
+        "term": "factory owner",
+        "note": "Fabrikant, a factory proprietor or industrialist; not a person employed in a factory."
+      },
+      {
+        "term": "Čukarica",
+        "note": "A district of Belgrade in which a sugar-factory strike in 1907 was violently suppressed; the editorial parenthesis is retained as printed."
+      },
+      {
+        "term": "Samouprava",
+        "note": "Newspaper associated with the People's Radical Party in Serbia."
+      },
+      {
+        "term": "Roman patrician Agrippa",
+        "note": "Menenius Agrippa, who according to Roman tradition told the plebeians the fable of the belly and the limbs during their secession."
+      },
+      {
+        "term": "America, England, Germany, Switzerland",
+        "note": "The ordering of wage levels and unit labor costs is Tucović's contemporary statistical comparison, not a present-day economic claim."
+      },
+      {
+        "term": "ten-hour working day in England in 1847",
+        "note": "The British Ten Hours Act of 1847 initially regulated working hours for women and young people in textile mills; Tucović gives the broader historical characterization."
+      },
+      {
+        "term": "Macaulay",
+        "note": "Thomas Babington Macaulay (1800–1859), British historian and politician; the quotation is translated from the Serbian rather than represented as a verified English original."
+      },
+      {
+        "term": "Bismarck",
+        "note": "Otto von Bismarck (1815–1898), German chancellor whose government introduced social insurance measures in the 1880s."
+      },
+      {
+        "term": "Drang nach Osten",
+        "note": "German: drive or thrust toward the East, used here for German capitalist expansion."
+      },
+      {
+        "term": "Junker Prussia",
+        "note": "The Prussian landed aristocracy known as Junkers; the expression is a political characterization."
+      },
+      {
+        "term": "Bosnia and Herzegovina",
+        "note": "At the time under Austro-Hungarian administration and formally annexed in 1908; Tucović contrasts social legislation there with that in Serbia."
+      },
+      {
+        "term": "Bruck",
+        "note": "Karl Ludwig von Bruck (1798–1860), Austrian Minister of Finance during the 1859 war. The cited words are the author's attribution."
+      },
+      {
+        "term": "Paču",
+        "note": "Lazar Paču (1855–1915), Serbian Minister of Finance noted for state financial policy."
+      },
+      {
+        "term": "revolution in Spain",
+        "note": "Likely the 1909 Tragic Week of anti-conscription protests and unrest, particularly in Barcelona, a contemporary event for Tucović."
+      },
+      {
+        "term": "homeopathic doses",
+        "note": "Used metaphorically to describe reforms as very small remedies that do not transform the underlying economic order."
+      },
+      {
+        "term": "Lassalle",
+        "note": "Ferdinand Lassalle (1825–1864), German socialist organizer. The quotation is rendered from the Serbian source text."
+      }
+    ]
   },
   {
     "id": "T089",
@@ -2824,11 +3038,127 @@
     "bytes": 13321,
     "sha256": "7ee0830d6be3d212abe9dae9acf54bb829eb2f24ae955e717842182d96a8879b",
     "sr_path": "corpus/sr/T073.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T073.txt",
+    "translation_status": "complete",
     "source_sha256": "f632f16d2857180dd682eb3d0cca7e0b052969f2a4582864ad630ef5f541d217",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "sr_reading_path": "corpus/sr_reading/T073.txt",
+    "reading_sha256": "698870bd708766d84291e5151585dd85dbf341ca46c425353f7a51f592d8ecaf",
+    "reading_words": 1157,
+    "reading_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige.pdf",
+    "reading_scope": "Complete article in Skerlić’s own second revised and enlarged edition, Pisci i knjige I (1912), printed pp. 140–145, PDF pp. 145–150. This edition is complete and clean; the 1907 exemplar’s printed p. 143 is obscured by handwritten revisions. All verse and the bibliographic subtitle retained, original printing anomalies explained. Not a splice of editions. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит чланак из ауторовог другог поправљеног и попуњеног издања, Писци и књиге I (1912), стр. 140–145. У примерку из 1907. рукописна редактура прекрива стр. 143. Сачувани стихови и библиографски поднаслов; штампарске грешке објашњене. Издања нису мешана. Друга стручна колација предстоји.",
+    "title_en": "Danica Marković",
+    "translation_source_sha256": "698870bd708766d84291e5151585dd85dbf341ca46c425353f7a51f592d8ecaf",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Moments",
+        "note": "Trenuci, the 1904 debut collection of the Serbian modernist poet Danica Marković (1879–1932). This review is transcribed from Skerlić’s own second revised and enlarged edition of Pisci i knjige I, 1912, pp. 140–145.",
+        "source": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige.pdf"
+      },
+      {
+        "term": "prejudices",
+        "note": "Skerlić explicitly begins by acknowledging the prejudices confronting women writers; some of his later generalizations about male and female experience also reflect the assumptions of his time."
+      },
+      {
+        "term": "albums",
+        "note": "Personal albums or friendship books in which school friends wrote affectionate poems and keepsakes."
+      },
+      {
+        "term": "Vojislav Ilić",
+        "note": "Serbian poet (1860–1894), a leading influence on late nineteenth-century Serbian verse. Skerlić criticizes the conventional imitations of his poetic scenery, not merely the original poet."
+      },
+      {
+        "term": "Muse's wing",
+        "note": "The Muses are the patron deities of the arts in Greek mythology; Skerlić quotes stock poetic expressions as examples of artificial diction."
+      },
+      {
+        "term": "Morpheus",
+        "note": "In Greco-Roman mythology, Morpheus is associated with dreams; Prometheus is the Titan who brings fire to humanity, and Boreas personifies the north wind."
+      },
+      {
+        "term": "sanak",
+        "note": "A diminutive or poetic form of san, sleep or dream. The critic contrasts conspicuously poetical diction with ordinary language."
+      },
+      {
+        "term": "stud",
+        "note": "A literary word for cold or chill, contrasted here with ordinary hladnoća."
+      },
+      {
+        "term": "nad",
+        "note": "A literary masculine form of nada (hope); Skerlić calls attention to the affectation of replacing ordinary expressions with elevated variants."
+      },
+      {
+        "term": "Canzone",
+        "note": "Italian for song, also the name of a traditional poetic form."
+      },
+      {
+        "term": "Gallium verum",
+        "note": "The original 1912 edition prints Gallium verum (with two l’s); the botanical name is Galium verum, lady’s bedstraw, associated with Ivanjsko cveće (St. John's Day flowers). The printed title is preserved."
+      },
+      {
+        "term": "Marcia finèbze",
+        "note": "A malformed Italian title in the 1912 edition, apparently intended to mean marcia funebre (funeral march). The printed form is retained rather than silently corrected."
+      },
+      {
+        "term": "Dioscuri",
+        "note": "The mythological twins Castor and Pollux, invoked here as an example of fashionable learned titles."
+      },
+      {
+        "term": "automni flores",
+        "note": "Printed Latin phrase, apparently intended as autumni flores, flowers of autumn; the form in the 1912 edition is retained."
+      },
+      {
+        "term": "June 27",
+        "note": "Marković often dated her poems; Skerlić sees the dates as markers of lived experience rather than impersonal lyrical conventions."
+      },
+      {
+        "term": "Milica of the long eyelashes",
+        "note": "A reference to the folk lyric Milica jedna u majke (or Milica dugih trepavica), in which the heroine modestly looks before her rather than up at the sky."
+      },
+      {
+        "term": "Milica Stojadinović Srpkinja",
+        "note": "Serbian Romantic poet and diarist (1828–1878), associated with Vrdnik on Fruška Gora and known by the name Srpkinja (Serbian Woman). Skerlić contrasts her attitude toward public expression of love with Marković’s."
+      },
+      {
+        "term": "Jean-Jacques Rousseau",
+        "note": "Genevan-born writer and philosopher (1712–1778), significant for the culture of sentiment to which Skerlić alludes."
+      },
+      {
+        "term": "At the Well",
+        "note": "Na bunaru; the title refers here to a poem by Danica Marković, not the short story of that name by Laza Lazarević. The verse translations follow the lines quoted by Skerlić."
+      },
+      {
+        "term": "History of a Feeling",
+        "note": "Istorija jednog osećanja, one of the poems singled out by Skerlić."
+      },
+      {
+        "term": "Autumn Rose",
+        "note": "Jesenja ruža, the poem quoted immediately afterward."
+      },
+      {
+        "term": "Avala",
+        "note": "A mountain near Belgrade, providing a familiar silhouette in the Serbian capital's landscape."
+      },
+      {
+        "term": "amor dolorosa",
+        "note": "The printed Latin expression, meaning painful or sorrowful love; classical Latin would ordinarily use the masculine amor dolorosus. The form is retained."
+      },
+      {
+        "term": "basil",
+        "note": "Bosiok (bosiljak), a fragrant plant with a traditional place in Serbian Orthodox domestic customs; the image of placing a sprig behind an icon evokes private devotion."
+      },
+      {
+        "term": "St. John's flowers",
+        "note": "Ivanjsko cveće, yellow flowers associated with midsummer and the feast of the Nativity of St. John the Baptist; in this poem the botanical title points to lady’s bedstraw."
+      },
+      {
+        "term": "pastiche",
+        "note": "An imitation of another writer’s style. Skerlić’s final judgment is that Marković’s sincerity and individuality outweigh her occasional imitation of Ilić."
+      }
+    ]
   },
   {
     "id": "T034",
@@ -3672,8 +4002,8 @@
     "author_sr": "Јован Скерлић",
     "author_latn": "Jovan Skerlić",
     "death": 1914,
-    "title_sr": "М. М. Ускоковић — Под животом",
-    "title_latn": "M. M. Uskoković — Pod životom",
+    "title_sr": "М. М. Ускоковић — Под животом и Vitae fragmenta",
+    "title_latn": "M. M. Uskoković — Pod životom i Vitae fragmenta",
     "date_or_collection": "1909",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
@@ -3691,11 +4021,154 @@
     "bytes": 16020,
     "sha256": "9e1d733fa928244c526da9efe9ac7a01fef7bcab4b46558749ad69a18d3cb392",
     "sr_path": "corpus/sr/T211.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T211.txt",
+    "translation_status": "complete",
     "source_sha256": "cf80ed4a574d0035bb88b332987c1eabcf8c5c072fd8467dec827172f1863bdf",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "sr_reading_path": "corpus/sr_reading/T211.txt",
+    "reading_sha256": "3e13330e7da30b4085fc77278598b66b9379cf724245954420f85eeb25fdc78a",
+    "reading_words": 1483,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Complete paired reviews of Pod životom (1905) and Vitae fragmenta (1908) under the collected chapter M. M. Uskoković, Pisci i knjige IV (1909), printed pp. 132–139, digital images 136–143. Restored all foreign titles, quotations, both bibliographic subtitles and section break. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовита два приказа, Под животом (1905) и Vitae fragmenta (1908), у одељку М. М. Ускоковић, Писци и књиге IV (1909), штампане стр. 132–139. Обновљени страни наслови, цитати, оба библиографска поднаслова и одељци. Друга стручна колација предстоји.",
+    "title_en": "M. M. Uskoković — Under Life and Vitae fragmenta",
+    "translation_source_sha256": "3e13330e7da30b4085fc77278598b66b9379cf724245954420f85eeb25fdc78a",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Under Life",
+        "note": "Pod životom (Belgrade, 1905), the first collection of sketches by Milutin M. Uskoković (1884–1915). The collected 1909 chapter pairs the review of this book with Skerlić’s review of Vitae fragmenta (1908)."
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, a leading Serbian literary and intellectual periodical founded in Belgrade in 1901; Skerlić became one of its editors."
+      },
+      {
+        "term": "Nova iskra",
+        "note": "New Spark, a Belgrade illustrated literary periodical published from 1899."
+      },
+      {
+        "term": "Delo",
+        "note": "A Serbian literary, scientific and political journal founded in 1894."
+      },
+      {
+        "term": "Brankovo kolo",
+        "note": "A literary periodical based in Sremski Karlovci, named in honor of the Romantic poet Branko Radičević."
+      },
+      {
+        "term": "Politika",
+        "note": "Belgrade newspaper founded in 1904."
+      },
+      {
+        "term": "Samouprava",
+        "note": "A political newspaper associated with the People's Radical Party in Serbia; its title means Self-Government."
+      },
+      {
+        "term": "Morituri",
+        "note": "Latin, ‘those about to die’; the title helps explain the funereal appearance and pessimistic motifs of the book."
+      },
+      {
+        "term": "Requiem",
+        "note": "The name of the traditional Mass for the dead, derived from the Latin word for rest."
+      },
+      {
+        "term": "world-weariness",
+        "note": "The Serbian svet ski bol (world-sorrow) evokes Weltschmerz, the Romantic and post-Romantic sense of estrangement or suffering in the world; malady of the century evokes the French mal du siècle."
+      },
+      {
+        "term": "Byronism",
+        "note": "The literary cult of Lord Byron and the melancholy, solitary, defiant Byronic hero."
+      },
+      {
+        "term": "Gentleman Who Performs a Charitable Deed",
+        "note": "Gospodin koji čini dobročinstvo, one of Uskoković's short prose sketches. Please translates Izvol’te, another title."
+      },
+      {
+        "term": "En plein air",
+        "note": "French: ‘in the open air’; a term also associated with painting outdoors in natural light."
+      },
+      {
+        "term": "Manfred",
+        "note": "The protagonist of Lord Byron’s dramatic poem Manfred (1817), set partly in the Alps; a conventional image of solitary Romantic anguish."
+      },
+      {
+        "term": "košava",
+        "note": "A strong, often cold wind characteristic of the Danube basin and much of Serbia."
+      },
+      {
+        "term": "sumac",
+        "note": "Ruj, a shrub associated with dry, rocky terrain; the Serbian passage describes stunted black vegetation and coarse snow on the slopes."
+      },
+      {
+        "term": "Gypsy music",
+        "note": "A historical term in the quotation as printed; the expression reflects the quoted speaker’s mood, not an assessment of Romani people or music."
+      },
+      {
+        "term": "trimmings of the pen",
+        "note": "Strižice pera, a metaphor for minor pieces or scraps of literary production, attributed by Skerlić to an unnamed older poet."
+      },
+      {
+        "term": "Petar Kočić",
+        "note": "Bosnian Serb writer and political activist (1877–1916), whose short stories were particularly known for depictions of rural Bosnia."
+      },
+      {
+        "term": "intelligentsia",
+        "note": "Inteligencija denotes the educated intellectual class rather than the faculty of intelligence. Skerlić stresses its impoverishment and civic contribution."
+      },
+      {
+        "term": "Vitae fragmenta",
+        "note": "Latin: ‘fragments of life’; a collection of Uskoković's prose sketches and poems in prose, published at Mostar in 1908 with the subtitle A Book for Weary People."
+      },
+      {
+        "term": "Mala biblioteka",
+        "note": "Little Library, a series of affordable literary books issued in Mostar."
+      },
+      {
+        "term": "Automni flores",
+        "note": "The original prints Automni flores, apparently a malformed Latin title intended as autumni flores (flowers of autumn). The printed title is retained; Skerlić's argument concerns fashionable foreign titles."
+      },
+      {
+        "term": "Carmina selecta",
+        "note": "Latin: ‘selected poems’ or ‘selected songs.’"
+      },
+      {
+        "term": "Dioscuri",
+        "note": "Castor and Pollux, the twin brothers of Greek mythology."
+      },
+      {
+        "term": "Disjecta",
+        "note": "Latin: scattered things or fragments; related to the expression disjecta membra."
+      },
+      {
+        "term": "Epiphania",
+        "note": "Greek-derived Latin word for manifestation or epiphany; Memento means ‘remember’; Menuet is a minuet, and Canzone is Italian for a song."
+      },
+      {
+        "term": "De Profundis",
+        "note": "Latin: ‘out of the depths,’ the opening words of the Vulgate Psalm 129 (Psalm 130 in Hebrew-based numbering)."
+      },
+      {
+        "term": "Marcia funèbre",
+        "note": "The printed title refers to a funeral march; the Italian spelling is ordinarily marcia funebre. This edition actually shows a grave accent."
+      },
+      {
+        "term": "domus",
+        "note": "Latin for house or home; its usual genitive singular is domūs (fourth declension), with variant domī. Skerlić uses this as a pointed example of grammatical knowledge."
+      },
+      {
+        "term": "worn to death",
+        "note": "The Serbian pun contrasts umorni (tired) with umoreni (exhausted or killed)."
+      },
+      {
+        "term": "literary crisis",
+        "note": "Skerlić sees the young writers as successors to an older generation of storytellers, a recurring concern of his criticism in the first decade of the twentieth century."
+      },
+      {
+        "term": "a desire for air and freedom",
+        "note": "The 1909 printing has želja sa vazduhom i slobodom, apparently a typesetting error for želja za vazduhom i slobodom; the translation renders the intended sense."
+      }
+    ]
   },
   {
     "id": "T224",
@@ -4284,9 +4757,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "ef4ca3ec9c36f7cc22478dfffd68bd10275d1a8b2ec23f11f4d1c2542e7fa9f3",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source includes unclear quotations and wording errors; collate against print.",
-    "ocr_review_priority": "source_check"
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "ocr_review_priority": "source_check",
+    "sr_reading_path": "corpus/sr_reading/T111.txt",
+    "reading_sha256": "361c52f0463bc47f215d74595864d9dc10a09731487386c040eae62e012e9fc5",
+    "reading_words": 1835,
+    "reading_source_url": "https://pretraziva.rs/pregled/nova-iskra/1901-11-01",
+    "reading_scope": "Complete original Nova iskra, year III, no. 11, November 1901, printed pp. 347–348 (digital images 27–28). Two-column article manually transcribed; dedication to Stevan Luković, Verlaine epigraph, folk verse, dialect quotations and signature retained. Source’s apparent truncated phrase sa velikim sve. kept as printed; likely intended svetom. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит изворни текст: Нова искра III, бр. 11, новембар 1901, стр. 347–348. Ручни препис оба ступца, посвета Стевану Луковићу, Верленов мото, стихови, дијалекатски цитати и потпис. Нејасно место „са великим све.“ сачувано као у штампи; вероватно „светом“. Друга стручна колација предстоји."
   },
   {
     "id": "T037",
@@ -6814,11 +7293,104 @@
     "bytes": 21330,
     "sha256": "9775b33cc88bc6be861d4218707390aa860b3d1111412e0ec1b320ec3a885883",
     "sr_path": "corpus/sr/T264.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T264.txt",
+    "translation_status": "complete",
     "source_sha256": "0842216650090ba604be578e35e734222c7ad1a6b3d260c32e881ba2926f8fca",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "The Study of Dubrovnik Literature and Its Newer Methods",
+    "translation_source_sha256": "9775b33cc88bc6be861d4218707390aa860b3d1111412e0ec1b320ec3a885883",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Dubrovnik literature",
+        "note": "The literary tradition of the historic Republic of Ragusa (Dubrovnik), whose authors wrote in South Slavic, Latin and Italian."
+      },
+      {
+        "term": "The Study of Serbian Literature, Its Directions and Methods",
+        "note": "Popović refers to his earlier essay Proučavanje srpske književnosti, njegovi pravci i metodi (source OCR distorted the title)."
+      },
+      {
+        "term": "criticism of taste",
+        "note": "Kritika ukusa: criticism founded on aesthetic judgment, contrasted here with historical, biographical and comparative investigation."
+      },
+      {
+        "term": "K. Jireček",
+        "note": "Konstantin Jireček (1854–1918), Czech historian of southeastern Europe, extensively using Dubrovnik archives."
+      },
+      {
+        "term": "Đ. Körbler",
+        "note": "Đuro Körbler (1873–1927), Croatian philologist and literary historian."
+      },
+      {
+        "term": "N. Đivanović",
+        "note": "The source prints the surname in a partially corrupted form. The transcription is retained pending collation."
+      },
+      {
+        "term": "Šiško Menčetić",
+        "note": "Ragusan Renaissance lyric poet Šišmundo Menčetić (1457–1527), known particularly through the Ranjina manuscript."
+      },
+      {
+        "term": "Marin Držić",
+        "note": "Ragusan Renaissance playwright (1508–1567) and priest."
+      },
+      {
+        "term": "Uncle Maroje",
+        "note": "Dundo Maroje, Držić's comedy, first performed in 1551."
+      },
+      {
+        "term": "Ugo Tedesco",
+        "note": "Tedesco means German in Italian; a character in Dundo Maroje."
+      },
+      {
+        "term": "Lopud",
+        "note": "An island in the Elaphiti archipelago off Dubrovnik."
+      },
+      {
+        "term": "Nalješković",
+        "note": "Nikola Nalješković (c. 1510–1587), Dubrovnik poet and dramatist."
+      },
+      {
+        "term": "Stari pisci",
+        "note": "Stari pisci hrvatski, the historical series publishing early literary texts, issued by the Yugoslav Academy in Zagreb."
+      },
+      {
+        "term": "Savo Bobaljević",
+        "note": "Sabo (Savo) Bobaljević, Renaissance poet of Dubrovnik (1529–1585)."
+      },
+      {
+        "term": "Antun Sasin",
+        "note": "Sixteenth-century Dubrovnik poet and dramatist, studied by Popović in his essay cited as Glas XC."
+      },
+      {
+        "term": "Little Comedy",
+        "note": "Malahna komedija, a work attributed to Antun Sasin, set in Ston."
+      },
+      {
+        "term": "Ston",
+        "note": "A fortified town on the Pelješac peninsula that belonged to the Republic of Dubrovnik."
+      },
+      {
+        "term": "Glas XC",
+        "note": "Glas Srpske kraljevske akademije, volume 90; the citation refers to Popović's research on Sasin."
+      },
+      {
+        "term": "Ivan Gundulić",
+        "note": "Dubrovnik Baroque poet (1589–1638), author of the epic Osman."
+      },
+      {
+        "term": "Samuel Korecki",
+        "note": "Polish-Lithuanian nobleman and military figure Samuel Korecki (c. 1586–1622), a hero represented in Gundulić's epic."
+      },
+      {
+        "term": "Osman",
+        "note": "An epic poem on the Ottoman sultan Osman II and the conflicts of the early seventeenth century; Popović proposes a possible biographical connection with Korecki's visit, not an established fact."
+      },
+      {
+        "term": "Proceedings of the Department of Russian Language and Literature",
+        "note": "Izvestiia Otdeleniia russkogo iazyka i slovesnosti Imperatorskoi Akademii nauk, vol. XV (1910); the terminal source citation is substantially garbled by OCR but its abbreviation is identifiable."
+      }
+    ]
   },
   {
     "id": "T275",
