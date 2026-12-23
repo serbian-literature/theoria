@@ -1048,11 +1048,96 @@
     "bytes": 29531,
     "sha256": "443608718ffc55eede81722f375b561aaa80a4a651c7aaed2b653cada157a686",
     "sr_path": "corpus/sr/T251.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T251.txt",
+    "translation_status": "complete",
     "source_sha256": "a5e2c3496f23865bcade82c7c5a39aae89e9a5f62bab6fd481578360c66c601e",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On the Method of Reading to Great Advantage",
+    "translation_source_sha256": "443608718ffc55eede81722f375b561aaa80a4a651c7aaed2b653cada157a686",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Chapter Sixteen",
+        "note": "A separately headed chapter of the collected didactic prose of Dositej Obradović; the scope is the complete chapter, not the larger volume."
+      },
+      {
+        "term": "fatherland and nation",
+        "note": "The eighteenth-century author understands education as a public good that produces benefits beyond the individual student."
+      },
+      {
+        "term": "dogmatic pronouncement",
+        "note": "Obradović expressly presents his recommendations as counsel rather than as a binding rule."
+      },
+      {
+        "term": "natural inclination",
+        "note": "The author argues for aligning study with aptitude and interest, in addition to foundational linguistic learning."
+      },
+      {
+        "term": "buried and concealed gold",
+        "note": "The comparison emphasizes that theoretical knowledge must be exercised in practice to realize its usefulness."
+      },
+      {
+        "term": "as it is written of Pharaoh",
+        "note": "Allusion to the hardening of Pharaoh's heart in Exodus, particularly chapters 7–14."
+      },
+      {
+        "term": "departed wise men",
+        "note": "Reading makes the wisdom of dead authors accessible but lacks the reciprocal clarification available in conversation."
+      },
+      {
+        "term": "as alike as one egg to another",
+        "note": "Popular Serbian expression podobni kao jaje jajetu, signifying an apparent identity which careful natural observation distinguishes."
+      },
+      {
+        "term": "much straw and little wheat",
+        "note": "Traditional agricultural image of labor producing too little useful substance."
+      },
+      {
+        "term": "mere instrument of another's verbatim utterance",
+        "note": "A central educational principle here is active understanding rather than rote reproduction."
+      },
+      {
+        "term": "transubstantiated",
+        "note": "Presuštestvljava in the original evokes transformation of substance, a theological word employed metaphorically for the intellectual assimilation of reading."
+      },
+      {
+        "term": "the Muses and books",
+        "note": "The Muses, Greek divinities of poetry, arts, and learning, embody intellectual labor."
+      },
+      {
+        "term": "heavenly particle",
+        "note": "The mind or soul is depicted as spiritual but closely united with bodily conditions, in the author's Christian philosophical idiom."
+      },
+      {
+        "term": "rain-fed torrents",
+        "note": "A sustained metaphor for quick but fleeting learning, in contrast to the slower nourishment of lasting knowledge."
+      },
+      {
+        "term": "certain ancient philosophers",
+        "note": "Especially Plato's doctrine of recollection (anamnesis), exemplified in the Meno and Phaedo."
+      },
+      {
+        "term": "the dew of diligence and the warmth of attention",
+        "note": "An organic-development metaphor for cultivating the intellectual capacities bestowed by the Creator."
+      },
+      {
+        "term": "Apostle Paul himself",
+        "note": "See Acts 17:28, where Paul invokes Greek poetry during his speech in Athens, saying 'For we are also his offspring' (traditionally linked to Aratus and/or Cleanthes)."
+      },
+      {
+        "term": "his own plain language",
+        "note": "Obradović advocates access to useful literature in the vernacular, rather than restricting it to the small minority who read ancient learned languages."
+      },
+      {
+        "term": "the eyes of the understanding",
+        "note": "Religious metaphor of enlightenment, compare Ephesians 1:18."
+      },
+      {
+        "term": "impartial books and reading",
+        "note": "Unprejudiced reading concludes the argument as a means of recognizing and mitigating social and moral evils."
+      }
+    ]
   },
   {
     "id": "T254",
@@ -1108,11 +1193,88 @@
     "bytes": 27169,
     "sha256": "02e0f1b1e929f67f1244e4323ca9f814e0a55e6965feb0adaf46dd09871f903f",
     "sr_path": "corpus/sr/T252.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T252.txt",
+    "translation_status": "complete",
     "source_sha256": "6af0ac6c953d3422e4dd7f366676edeb593cb2eaa90f0a1aec852f34dce6f65a",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On Several Different Matters",
+    "translation_source_sha256": "02e0f1b1e929f67f1244e4323ca9f814e0a55e6965feb0adaf46dd09871f903f",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Chapter Eighteen",
+        "note": "The text is a separately headed chapter from Dositej Obradović's collected didactic writing, not the author’s entire collection."
+      },
+      {
+        "term": "upbringing",
+        "note": "Vospitanije in the original has a broader sense than schooling alone: moral, intellectual, and social formation, nurture, and education."
+      },
+      {
+        "term": "speech and reason",
+        "note": "Traditional distinction between rational humans and 'speechless' animals, conveyed by the Slavonic adjectives slovesan and beslovesan."
+      },
+      {
+        "term": "composition of their blood and bodies",
+        "note": "An eighteenth-century account of natural temperament, not modern clinical or physiological theory."
+      },
+      {
+        "term": "rudder of our ship",
+        "note": "A traditional moral metaphor for reason governing the passions in the voyage of life."
+      },
+      {
+        "term": "civil government",
+        "note": "The author glosses politika as građansko upravljenije, the administration or governance of civil society."
+      },
+      {
+        "term": "terrestrial and celestial globes",
+        "note": "The mathematical study of both the globe of Earth and the sphere representing the heavens was part of traditional education in geography and astronomy."
+      },
+      {
+        "term": "great Plato",
+        "note": "Plato (c. 427–347 BCE), whose Academy was traditionally said to require knowledge of geometry; the literal historical inscription is uncertain."
+      },
+      {
+        "term": "Natural philosophy",
+        "note": "The eighteenth-century name for the systematic investigation of nature, before the modern separation of many scientific disciplines."
+      },
+      {
+        "term": "learned languages",
+        "note": "Languages studied for scholarly and literary purposes, especially Greek and Latin in the educational tradition."
+      },
+      {
+        "term": "legislative tone",
+        "note": "The text literally contrasts the humane approach to learning with a dogmatic or law-laying manner of speech."
+      },
+      {
+        "term": "calling and station",
+        "note": "Zvanije and sostojanije refer to a person's occupation or vocation and condition or position in life."
+      },
+      {
+        "term": "unfeigned honor",
+        "note": "The historical expression nelesna česnost means guileless or sincere probity."
+      },
+      {
+        "term": "future eternal happiness",
+        "note": "Obradović links the Enlightenment ideals of rational learning, useful activity and virtue to Christian hope and divine providence."
+      },
+      {
+        "term": "world's comedy",
+        "note": "A traditional theatrical metaphor for the transience of worldly power and human fortune."
+      },
+      {
+        "term": "intercourse",
+        "note": "Ophoždenije denotes conduct and association with others; here it means conversation and social interaction."
+      },
+      {
+        "term": "wit, courtesy, and judgment",
+        "note": "The original terms ostro-umije, učtivost and rasuždenije describe acuteness of mind, civility, and discernment."
+      },
+      {
+        "term": "common table",
+        "note": "The author compares conversation to a communal meal, where each participant has a right to share."
+      }
+    ]
   },
   {
     "id": "T245",
@@ -1276,11 +1438,136 @@
     "bytes": 29781,
     "sha256": "0173df0ae9e7b588ec8817664718ce81ac9da5c5e1382faad21602bef01f85e8",
     "sr_path": "corpus/sr/T250.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T250.txt",
+    "translation_status": "complete",
     "source_sha256": "ce3bde7e925d86d0695310f9628271b4500ae90ca0d5b524b932c02ca183be19",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On Illustrious Women",
+    "translation_source_sha256": "0173df0ae9e7b588ec8817664718ce81ac9da5c5e1382faad21602bef01f85e8",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Chapter Fourteen",
+        "note": "A separately headed chapter of Dositej Obradović's collected didactic prose. The exempla reproduce historical, classical, and legendary traditions as the author knew them, including details not accepted by modern historians."
+      },
+      {
+        "term": "educator",
+        "note": "Vospitatelnica means one who raises, forms and educates children. Obradović argues for women’s education within the eighteenth-century context of conventional gender roles."
+      },
+      {
+        "term": "Arria",
+        "note": "Arria the Elder, Roman matron, wife of Caecina Paetus. Pliny the Younger recounts the episode of her death in Epistles 3.16."
+      },
+      {
+        "term": "Epponina",
+        "note": "Also known as Eponina or Peponila, wife of Julius Sabinus. The story of their concealment is found in classical authors including Plutarch."
+      },
+      {
+        "term": "Camma",
+        "note": "A Galatian priestess of Artemis whose story of fidelity and revenge occurs in Plutarch, On the Virtues of Women. Presented here as a historical literary exemplum, not an endorsement of its actions."
+      },
+      {
+        "term": "Cornelia",
+        "note": "Cornelia, daughter of Scipio Africanus and mother of Tiberius and Gaius Gracchus. The anecdote of her children as her jewels appears in Valerius Maximus."
+      },
+      {
+        "term": "Corinna",
+        "note": "Ancient Greek lyric poet of Tanagra in Boeotia, traditionally said to have defeated Pindar in poetic contests. Some fragments survive, despite the author's statement."
+      },
+      {
+        "term": "Theano",
+        "note": "The priestess praised for refusing to curse Alcibiades; an anecdote recorded by Plutarch, Life of Alcibiades."
+      },
+      {
+        "term": "Pythias, Aristotle's daughter",
+        "note": "The source's identification of Pythias with the wife of Demaratus is historically problematic: Demaratus lived well before Aristotle. The names are retained as printed."
+      },
+      {
+        "term": "Melanoppe",
+        "note": "The anecdote about the wife of the wealthy Pythes or Pythius occurs in Plutarch's On the Virtues of Women; Obradović's version gives the names Melanoppe and Pythias."
+      },
+      {
+        "term": "Zenobia",
+        "note": "Third-century ruler of Palmyra in Syria, later defeated by Emperor Aurelian. The chronological and genealogical claims reflect older accounts and should not be treated as established facts."
+      },
+      {
+        "term": "Longinus",
+        "note": "Cassius Longinus, philosopher and scholar associated with Zenobia's court."
+      },
+      {
+        "term": "Tivoli",
+        "note": "Town near Rome and site of Hadrian's villa. The tradition that Zenobia retired there survives in ancient accounts but is disputed."
+      },
+      {
+        "term": "Godiva",
+        "note": "Godgifu (Lady Godiva), wife of Leofric, earl of Mercia. Her naked ride through Coventry and the Peeping Tom episode belong to later legend rather than firmly documented history."
+      },
+      {
+        "term": "Elizabeth, queen of England",
+        "note": "Elizabeth I (1533–1603; ruled 1558–1603). The narrative is an eighteenth-century exemplary account, not fully reliable diplomatic or political history."
+      },
+      {
+        "term": "United Provinces",
+        "note": "The northern Netherlands that rebelled against Habsburg Spain. Elizabeth supported their struggle and declined direct sovereignty over them."
+      },
+      {
+        "term": "Invincible",
+        "note": "The Spanish Armada of 1588 is commonly called the Invincible Armada; its defeat resulted from fighting, logistical problems, and unfavorable weather, rather than destruction of every ship."
+      },
+      {
+        "term": "Mary Stuart",
+        "note": "Mary, Queen of Scots, executed in 1587 after a long imprisonment in England."
+      },
+      {
+        "term": "Books of Kings",
+        "note": "Biblical historical books concerning Israelite and Judahite kings, invoked in the anecdote as political instruction."
+      },
+      {
+        "term": "prince of Alençon",
+        "note": "The marriage suitor was François, Duke of Alençon and Anjou, younger brother of Henry III. The source conflates the two figures; the historical text has been retained."
+      },
+      {
+        "term": "Pope Sixtus",
+        "note": "Sixtus V, pope from 1585 to 1590. The exchange is a traditional anecdote."
+      },
+      {
+        "term": "Catherine Alexeyevna the First",
+        "note": "Catherine I of Russia (1684–1727). Details of her place of birth, youth, marriages, and capture differ in historical accounts; Obradović reproduces an exemplary biographical tradition."
+      },
+      {
+        "term": "Dorpat",
+        "note": "Present-day Tartu, Estonia, historically called Dorpat; Livonia comprised areas of modern Estonia and Latvia."
+      },
+      {
+        "term": "Marienburg",
+        "note": "Present-day Alūksne, Latvia, captured by Russian forces in the Great Northern War."
+      },
+      {
+        "term": "Glück",
+        "note": "Ernst Glück (1654–1705), Lutheran clergyman and translator of the Bible into Latvian, whose household is associated with Catherine's youth."
+      },
+      {
+        "term": "Menshikov",
+        "note": "Alexander Danilovich Menshikov (1673–1729), close associate of Peter the Great."
+      },
+      {
+        "term": "River Pruth",
+        "note": "The Pruth River Campaign (1711) against the Ottoman Empire. Catherine's role in negotiating the settlement is a famous but contested tradition."
+      },
+      {
+        "term": "Order of Saint Alexander Nevsky",
+        "note": "Russian imperial decoration established in 1725."
+      },
+      {
+        "term": "the soul is of one and the same nature",
+        "note": "The central conclusion: differences in social station and sex do not create differences in intrinsic spiritual worth."
+      },
+      {
+        "term": "From him to whom little is given",
+        "note": "Compare Luke 12:48, on responsibility proportionate to what one has been given."
+      }
+    ]
   },
   {
     "id": "T248",
@@ -4462,11 +4749,128 @@
     "bytes": 27019,
     "sha256": "65e6fe2102443bc35df66ecfe6f77049cb9478d97f0183e547f82d6e653e1aae",
     "sr_path": "corpus/sr/T110.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T110.txt",
+    "translation_status": "complete",
     "source_sha256": "6f810af120ee9996278aaf7388510487bf421a4fb874e8da96a79cd4e006715d",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "A Survey of French Political and Social Poetry from 1830 to 1848",
+    "translation_source_sha256": "65e6fe2102443bc35df66ecfe6f77049cb9478d97f0183e547f82d6e653e1aae",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "1830 to 1848",
+        "note": "The period of France's July Monarchy, from the July Revolution of 1830 to the February Revolution of 1848."
+      },
+      {
+        "term": "Balzac",
+        "note": "Honoré de Balzac (1799–1850), novelist of La Comédie humaine."
+      },
+      {
+        "term": "Châtel",
+        "note": "Ferdinand-François Châtel (1795–1857), a priest who founded the French Catholic Church, emphasizing worship in French and religious reform."
+      },
+      {
+        "term": "Lamennais",
+        "note": "Félicité de Lamennais (1782–1854), French priest, philosopher, and influential advocate of liberal Catholicism and later democratic ideals."
+      },
+      {
+        "term": "coups de main",
+        "note": "French: sudden forceful interventions, here revolutionary seizures of power."
+      },
+      {
+        "term": "Utopians",
+        "note": "Early nineteenth-century advocates of planned ideal societies; often associated with Saint-Simon, Charles Fourier and Robert Owen."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), Romantic poet and politician prominent in the French Second Republic."
+      },
+      {
+        "term": "July sun",
+        "note": "Allusion to the July Revolution (the Three Glorious Days) of 1830."
+      },
+      {
+        "term": "Bourbons",
+        "note": "The senior Bourbon dynasty was restored after Napoleon's fall, then overthrown in 1830 in favor of Louis-Philippe of the House of Orléans."
+      },
+      {
+        "term": "David's paintings",
+        "note": "Jacques-Louis David (1748–1825), painter closely associated with the French Revolution and later the Napoleonic period."
+      },
+      {
+        "term": "Song of Departure",
+        "note": "Le Chant du départ, revolutionary song composed in 1794 by Étienne Méhul to words by Marie-Joseph Chénier."
+      },
+      {
+        "term": "Saint-Simonianism",
+        "note": "Social and philosophical movement inspired by Henri de Saint-Simon, advocating a reorganization of society through productive labor and science."
+      },
+      {
+        "term": "Béranger",
+        "note": "Pierre-Jean de Béranger (1780–1857), French songwriter celebrated for popular and politically charged songs."
+      },
+      {
+        "term": "Casimir Delavigne",
+        "note": "French poet and dramatist (1793–1843), associated with patriotic poetry of the Restoration and July Monarchy."
+      },
+      {
+        "term": "magri against the grassi",
+        "note": "Italian terms literally 'lean' and 'fat,' used for poorer citizens and wealthy elites in medieval urban political conflicts."
+      },
+      {
+        "term": "Isis of the modern novel",
+        "note": "The feminine image of the Egyptian goddess Isis is applied to George Sand, the novelist Amantine Lucile Aurore Dupin (1804–1876)."
+      },
+      {
+        "term": "Auguste Vacquerie",
+        "note": "French writer and journalist (1819–1895), a close associate of Victor Hugo."
+      },
+      {
+        "term": "Bouvards and Pécuchets",
+        "note": "Reference to the characters of Flaubert's satirical Bouvard et Pécuchet (published posthumously in 1881)."
+      },
+      {
+        "term": "Joseph Prudhomme",
+        "note": "A satirical character created by Henri Monnier, embodying the self-important bourgeois cliché."
+      },
+      {
+        "term": "Louis-Philippe",
+        "note": "The 'Citizen King' (1773–1850), ruler of France during the July Monarchy."
+      },
+      {
+        "term": "mens divinior",
+        "note": "Latin: 'a more divine mind'; a phrase used by Horace in his Satires to characterize the poetic spirit."
+      },
+      {
+        "term": "The Punishments",
+        "note": "Les Châtiments (1853), Victor Hugo's collection attacking Napoleon III; the companion work named is La Légende des siècles."
+      },
+      {
+        "term": "condottiere",
+        "note": "Italian term for a mercenary captain; here figuratively applied to the politically engaged satirist Auguste-Marseille Barthélemy."
+      },
+      {
+        "term": "Hégésippe Moreau",
+        "note": "French poet (1810–1838), known for verse dealing with rural life, poverty, and social suffering."
+      },
+      {
+        "term": "Pierre Dupont",
+        "note": "French songwriter and poet (1821–1870), associated with popular social and workers' songs."
+      },
+      {
+        "term": "temple serena",
+        "note": "Corrupt Latin in the provided transcription, probably templa serena, 'serene sanctuaries,' from Lucretius's De rerum natura 2.7–8. The printed reading is retained."
+      },
+      {
+        "term": "ancient philosopher who demonstrated movement by walking",
+        "note": "Traditional anecdote about Diogenes answering Zeno's denial or paradoxes of motion by walking."
+      },
+      {
+        "term": "Jean Skerlitch",
+        "note": "French rendering of Jovan Skerlić's name on his 1901 Lausanne dissertation. This essay is the conclusion of that dissertation, explicitly identified in the journal's note."
+      }
+    ]
   },
   {
     "id": "T062",
@@ -6020,11 +6424,64 @@
     "bytes": 13760,
     "sha256": "a48e2834b6aeaad16724a4e8af0a10a2ad01479f89910e07b68509f42483e5f8",
     "sr_path": "corpus/sr/T277.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T277.txt",
+    "translation_status": "complete",
     "source_sha256": "190f15642bdac642d679ad9fe4be4be2386ba346a6300f42304aee74fc32db56",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "From The Ray of the Microcosm: Analysis of an Episode",
+    "translation_source_sha256": "a48e2834b6aeaad16724a4e8af0a10a2ad01479f89910e07b68509f42483e5f8",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "The Ray of the Microcosm",
+        "note": "Luča mikrokozma (1845), philosophical and religious epic by Petar II Petrović-Njegoš (1813–1851), poet and prince-bishop of Montenegro."
+      },
+      {
+        "term": "Michael",
+        "note": "The archangel Michael in Christian tradition, here the foremost of the celestial spirits in Njegoš's poetic cosmology."
+      },
+      {
+        "term": "Gabriel",
+        "note": "The archangel Gabriel, often represented as a messenger of God. In this dialogue he leaves the answer to Michael."
+      },
+      {
+        "term": "Saturn's",
+        "note": "An analogy with the rings observed around Saturn, then a familiar image in astronomical writing."
+      },
+      {
+        "term": "highest power of calculation",
+        "note": "The quoted verse uses the mathematical term stepen, or power; the multiplication expresses an inconceivably large but still finite magnitude."
+      },
+      {
+        "term": "Uranus",
+        "note": "Planet discovered in 1781 by William Herschel; until Neptune's discovery it was the outermost known planet."
+      },
+      {
+        "term": "Le Verrier",
+        "note": "Urbain Le Verrier (1811–1877) predicted Neptune's position mathematically; Johann Gottfried Galle and Heinrich d'Arrest observed it in September 1846."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac (1847), Njegoš's celebrated dramatic poem. The original footnote is damaged in OCR but the quoted maxim is legible."
+      },
+      {
+        "term": "suviše",
+        "note": "In Serbian suviše means 'too much' or 'excessively'; the author's proposed division su više suggests 'with more.' His textual emendation is retained here."
+      },
+      {
+        "term": "Sima Milutinović",
+        "note": "Sima Milutinović Sarajlija (1791–1847), Serbian poet and intellectual, once Njegoš's teacher."
+      },
+      {
+        "term": "single point",
+        "note": "Popović interprets the poem as contrasting any finite measurable extent, however huge, with the mathematical conception of infinity."
+      },
+      {
+        "term": "new series, XVI (1925)",
+        "note": "The original citation to the journal Srpski književni glasnik (Serbian Literary Gazette). The translation preserves verse lines and the original footnotes while omitting printed running headers and page numbers."
+      }
+    ]
   },
   {
     "id": "T263",
@@ -6620,11 +7077,120 @@
     "bytes": 29341,
     "sha256": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
     "sr_path": "corpus/sr/T206.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T206.txt",
+    "translation_status": "complete",
     "source_sha256": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Labor Question",
+    "translation_source_sha256": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Gentlemen of the Assembly",
+        "note": "Petar Kočić (1877–1916), writer and politician, addresses the Bosnian Diet (Sabor), instituted in 1910 under Austro-Hungarian administration; the text refers to the 1911 budget debates."
+      },
+      {
+        "term": "provincial administration",
+        "note": "Zemaljska uprava and Zemaljska vlada were the administration and government of Bosnia and Herzegovina under Austro-Hungarian rule."
+      },
+      {
+        "term": "vali-pasha",
+        "note": "An Ottoman-derived title for a provincial governor, used by Kočić satirically for the administration's senior official."
+      },
+      {
+        "term": "drafting officials",
+        "note": "Konceptualni činovnici were administrative officials engaged in preparing governmental documents (as opposed to attendants or clerical support)."
+      },
+      {
+        "term": "Austrian delegation",
+        "note": "One of the parliamentary delegations of the Dual Monarchy that considered common imperial affairs, including administration of Bosnia and Herzegovina."
+      },
+      {
+        "term": "Professor Grünberg",
+        "note": "Karl Grünberg (1861–1940), economist and historian of socialism, known for research on agrarian and labor questions."
+      },
+      {
+        "term": "tenant-peasant disturbances",
+        "note": "Kmetovi were dependent peasants farming land under the agrarian system inherited from Ottoman Bosnia; the question of land tenure was a major political controversy."
+      },
+      {
+        "term": "sheer oppression",
+        "note": "The Bosnian Serbian expression suhi zulum, with the Ottoman Turkish loanword zulum, means naked oppression or abuse of power."
+      },
+      {
+        "term": "Glas slobode",
+        "note": "The Voice of Freedom, socialist labor newspaper published in Sarajevo from 1909."
+      },
+      {
+        "term": "crowns",
+        "note": "Austro-Hungarian crown, the currency of the empire. Monetary amounts, including anomalous figures, follow the source."
+      },
+      {
+        "term": "Minister Burián",
+        "note": "István Burián von Rajecz, Austro-Hungarian joint finance minister, whose ministry administered Bosnia and Herzegovina."
+      },
+      {
+        "term": "Prnjavor",
+        "note": "Town in northern Bosnia, then within the Austro-Hungarian administration."
+      },
+      {
+        "term": "interpellation",
+        "note": "Formal parliamentary question requiring a governmental response."
+      },
+      {
+        "term": "Milan Srškić",
+        "note": "Bosnian Serb politician and advocate, later a Yugoslav politician."
+      },
+      {
+        "term": "Zavidovići",
+        "note": "Industrial town in Bosnia and Herzegovina whose timber industry grew under Austro-Hungarian rule."
+      },
+      {
+        "term": "Sarajevski list",
+        "note": "The Sarajevo Gazette, the official newspaper of the provincial government."
+      },
+      {
+        "term": "Večernji sarajevski list",
+        "note": "The Evening Sarajevo Gazette, here attacked as a subsidized semi-official newspaper."
+      },
+      {
+        "term": "Vid Vuletić-Vukasović",
+        "note": "Dalmatian-born writer and ethnographic collector (1853–1933); Kočić's description is a vehement personal literary polemic."
+      },
+      {
+        "term": "Narodne novine",
+        "note": "Zagreb-based official newspaper, whose feuilleton or literary supplement is invoked as a more successful example."
+      },
+      {
+        "term": "Srpska riječ",
+        "note": "The Serbian Word, a newspaper in Sarajevo."
+      },
+      {
+        "term": "dimije",
+        "note": "Loose, voluminous trousers in traditional Ottoman-influenced dress; Kočić proposes the word as a translation for German Hosenrock, a divided skirt. The source has the apparent typo Hisenrock."
+      },
+      {
+        "term": "Imperial and Royal Correspondence Bureau",
+        "note": "The k.u.k. news agency based in Vienna, known in Serbian as carsko i kraljevsko korespondenc-biro."
+      },
+      {
+        "term": "Bošnjak calendar",
+        "note": "Bošnjak, the name of a Bosnian periodical and calendar; the speaker says he discovered the office through the latter."
+      },
+      {
+        "term": "Kosta Hörmann",
+        "note": "Konstantin Hörmann (1850–1921), Austro-Hungarian official in Bosnia and ethnographic collector who helped establish the National Museum in Sarajevo."
+      },
+      {
+        "term": "Bosnische Post",
+        "note": "German-language Sarajevo newspaper founded in the Austro-Hungarian period."
+      },
+      {
+        "term": "Bosnische Bote",
+        "note": "The title of a German-language calendar or almanac mentioned in the debate; grammatical form retained as in the Serbian source."
+      }
+    ]
   },
   {
     "id": "T205",
@@ -7022,11 +7588,196 @@
     "bytes": 25461,
     "sha256": "ed38539c084599c93a26c50cbbc5af376656880b0e423b2423ed0a6ec5834cb9",
     "sr_path": "corpus/sr/T198.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T198.txt",
+    "translation_status": "complete",
     "source_sha256": "af1acbacbe5eab4c38e10ed1c4eda6c6ab7b16335c5157eda7745beb9541d1e7",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manual visual transcription of all 19 original pages. Prior Wikisource text contained only first installment and omitted notes. Both installments, original notes, quotes, verse and signatures retained. Some apparent printing errors explained in English annotations; independent scholarly review pending.",
+    "sr_reading_path": "corpus/sr_reading/T198.txt",
+    "reading_sha256": "c36378714d6a812871da2ed99021711986168e903fd1266d30312716d0d3dec4",
+    "reading_words": 6441,
+    "reading_source_url": "https://archive.org/details/srpskiknjizevnig28beoguoft",
+    "reading_scope": "Complete original two-part journal text: Srpski književni glasnik XXVIII, issues 3 and 4, 16 February and 1 March 1912, printed pp. 188–196 and 285–294 (physical PDF pp. 208–216 and 305–314). Entire missing second installment (3,177 words before notes) restored, alongside all 28 printed author notes and both signatures. An unresolved footnote marker in the second title is explained separately by the digital editor. Lecture delivered in Šabac in 1911. Original historical judgments, quotations, and occasional printing errors retained; independent scholarly review pending.",
+    "reading_scope_sr": "Целовит изворни текст у два наставка: Српски књижевни гласник XXVIII, бр. 3 и 4, 16. фебруар и 1. март 1912, стр. 188–196 и 285–294. Обновљен цео недостајући други наставак (3.177 речи без бележака), свих 28 штампаних ауторских фуснота и оба потписа. Ознака фусноте уз наслов другог наставка објашњена је засебном редакцијском напоменом. Предавање одржано у Шапцу 1911. Ауторови историјски ставови, цитати и повремене штампарске грешке сачувани; стручна редактура предстоји.",
+    "title_en": "On Serbian Women",
+    "translation_source_sha256": "c36378714d6a812871da2ed99021711986168e903fd1266d30312716d0d3dec4",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Ladies and Gentlemen",
+        "note": "Tihomir R. Đorđević (1868–1944), Serbian ethnologist and historian, delivered this public lecture in Šabac on 27 November 1911 for the local Women's Patriotic Society. It appeared in two installments in February and March 1912. The historical author’s categories, generalizations, and discriminatory judgments are reproduced for scholarly study, not endorsed as modern assessments."
+      },
+      {
+        "term": "patriarchal, semi-patriarchal and cultured",
+        "note": "Patrijarhalni, polupatrijarhalni and kulturni: Đorđević's three idealized categories, shaped by his early twentieth-century model of social development. The terms are historical analytical and evaluative categories, not neutral or exhaustive descriptions of Serbian women."
+      },
+      {
+        "term": "factory for labor power",
+        "note": "The harsh metaphor is the author’s characterization of how patriarchal households treated women’s labor and reproductive capacity, not a modern statement of women's worth."
+      },
+      {
+        "term": "Herzegovinian tale",
+        "note": "The quoted tale comes from the folklore collections of Vuk Vrčević (1811–1882), a collector of oral literature and collaborator of Vuk Karadžić. The quoted speaker's attitudes should be distinguished from the author's discussion."
+      },
+      {
+        "term": "dowry",
+        "note": "Prćija: property traditionally brought by a bride to a marriage."
+      },
+      {
+        "term": "Princess Ljubica",
+        "note": "Ljubica Vukomanović (1788–1843), wife of Prince Miloš Obrenović."
+      },
+      {
+        "term": "Lady Tomanija",
+        "note": "Tomanija Bogićević (1796–1881), wife of Jevrem Obrenović, brother of Prince Miloš and governor of Šabac."
+      },
+      {
+        "term": "People's Court",
+        "note": "Narodni sud, an institution of the emerging autonomous Serbian polity in the nineteenth century; the citation refers to archival court records, not a modern legal proceeding."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac, the verse drama by Petar II Petrović-Njegoš (1813–1851), published in 1847. The lines are spoken by knez Janko."
+      },
+      {
+        "term": "stoning",
+        "note": "Metaње pod gomilu, literally placing under a heap, refers to a historical form of communal punishment cited in the author's ethnographic discussion; not contemporary law."
+      },
+      {
+        "term": "Prince Miloš",
+        "note": "Miloš Obrenović (1780–1860), leader of the Second Serbian Uprising in 1815 and prince of Serbia, whose rule was crucial to the establishment of autonomy within the Ottoman Empire."
+      },
+      {
+        "term": "bölükbaşı",
+        "note": "Serbian buljubaša, an Ottoman-derived title for a commander of a company or troop."
+      },
+      {
+        "term": "Poreč",
+        "note": "Historical settlement and island on the Danube, near present-day Donji Milanovac; not the Croatian Adriatic city of the same name."
+      },
+      {
+        "term": "patron-saint candles",
+        "note": "The candle lit for the family’s annual feast of its patron saint. The author connects the extinguishing of the candle metaphorically with the extinction of the male lineage."
+      },
+      {
+        "term": "slava",
+        "note": "The Serbian Orthodox family patron-saint celebration, traditionally passed within families. Its association with the continuity of lineage explains the expression about extinguishing the candle."
+      },
+      {
+        "term": "ritual siblinghood",
+        "note": "Pobratimstvo, a traditional ritual relationship of sworn siblinghood, distinct from biological kinship."
+      },
+      {
+        "term": "Grbalj",
+        "note": "Historical district of the Bay of Kotor region in present-day Montenegro."
+      },
+      {
+        "term": "meat-eating days before Lent",
+        "note": "Mesojeđe, the period before a prescribed fast, when meat may be eaten, especially the days before Lent."
+      },
+      {
+        "term": "kum",
+        "note": "A role of ritual kinship; here a wedding sponsor rather than a blood relative. Kuma is the feminine form."
+      },
+      {
+        "term": "Sirinić district",
+        "note": "Sirinićka župa, a region in the Šar Mountains including the villages of Gotovuša, Jažince and Štrpce."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "Stara Srbija, a historical geographical and political term used in nineteenth- and early twentieth-century Serbian discourse for territories of the former medieval Serbian state then largely under Ottoman rule. It does not denote a current jurisdiction."
+      },
+      {
+        "term": "Milenko Stojković",
+        "note": "A leader of the First Serbian Uprising (1769–1831). Đorđević cites the historian Mihailo Gavrilović for the historical account given here."
+      },
+      {
+        "term": "Hajduk Veljko",
+        "note": "Veljko Petrović (c. 1780–1813), commander in the First Serbian Uprising; Čučuk Stana fought alongside him and became a celebrated figure in Serbian memory."
+      },
+      {
+        "term": "Gerasim Zelić",
+        "note": "Serbian Orthodox archimandrite and memoirist (1752–1828), author of the autobiographical Žitije (Life), a frequently cited source on church and social conditions."
+      },
+      {
+        "term": "Smyrna",
+        "note": "The historical English name for İzmir, a port in present-day Türkiye. Constantinople is the historical name for Istanbul."
+      },
+      {
+        "term": "Jevrem Obrenović",
+        "note": "Brother of Prince Miloš (1790–1856) and a prominent administrator in nineteenth-century Serbia; his letter is quoted from the State Archives."
+      },
+      {
+        "term": "Jovo Kapetanović",
+        "note": "The person addressed in the folk song as collected by Bogoljub Petranović. The three ‘herbs’ are metaphorical qualities required of a wife, according to the singer."
+      },
+      {
+        "term": "glass window",
+        "note": "Srčani pendžer: a glass window, using srča (glass) and pendžer (window, from Turkish). The imagery comes from folk poetry."
+      },
+      {
+        "term": "tepeluk",
+        "note": "An ornamental metal or coin-decorated headpiece worn in some traditional women's urban dress, often part of valuable jewelry."
+      },
+      {
+        "term": "First Time at Matins with Father",
+        "note": "Prvi put s ocem na jutrenje, a short story by Laza Lazarević (1851–1891); the author quotes the exchange between the gambler Mitar and his wife Marica in abbreviated form. Matins is the morning church service."
+      },
+      {
+        "term": "dullard",
+        "note": "The 1912 text prints tuđez; later editions of Lazarević's story give tunjez (туњез), meaning a dull-witted person. The English follows the probable sense of the original story while the printed Serbian form is retained.",
+        "source": "https://rs.izzi.digital/DOS/15876/16935.html?sourceblock=251626"
+      },
+      {
+        "term": "Paranos's capital",
+        "note": "An allusion to the prosperous merchant family Paranos, called to mind in Lazarević's story as a proverbial measure of wealth."
+      },
+      {
+        "term": "Lovesickness",
+        "note": "Sevdaluk (from Turkish sevda, ultimately Arabic): an intense state of amorous longing or love. The short quotation evokes the Bosnian and urban South Slavic lyric tradition."
+      },
+      {
+        "term": "hellebore",
+        "note": "Čemerika, a bitter, traditionally recognized toxic plant; in the quoted folk imagery its bitterness symbolizes the unwanted marriage."
+      },
+      {
+        "term": "ducats",
+        "note": "Gold coins used as a traditional measure of wealth, contrasted with the considerably smaller figure of four dinars in the folk saying."
+      },
+      {
+        "term": "Holy Mother of God",
+        "note": "Bogorodica, the Virgin Mary, honored in Eastern Orthodox Christianity as the Theotokos. Đorđević presents his own historical argument about her role as a protector of women."
+      },
+      {
+        "term": "Empress Milica",
+        "note": "Milica Hrebeljanović (c. 1335–1405), wife of Prince Lazar and later regent of medieval Serbia; the title carica in the original reflects her traditional literary designation, rather than the precise historical title."
+      },
+      {
+        "term": "Nemanjić dynasty",
+        "note": "The Serbian medieval dynasty that ruled from the late twelfth through the fourteenth century, associated with the establishment of the autocephalous Serbian Orthodox Church."
+      },
+      {
+        "term": "Central European culture",
+        "note": "The author sets Central Europe up as a normative cultural ideal, a historically situated perspective that should not be treated as an objective hierarchy of cultures. The irregular wording pod svoje ženi on printed p. 292 has been translated according to the apparent sense."
+      },
+      {
+        "term": "women's societies",
+        "note": "Women's associations in Serbia pursued education, charity, economic assistance and patriotic work. The lecture itself was delivered at the invitation of one such local association."
+      },
+      {
+        "term": "half-formed",
+        "note": "The original polutanske and ispodpolutanske are the author's disparaging evaluative labels for women he judged to have adopted only the outward features of emancipation."
+      },
+      {
+        "term": "NOTES FROM THE ORIGINAL EDITION",
+        "note": "Both original serial installments are transcribed from Srpski književni glasnik XXVIII, nos. 3 and 4, 16 February and 1 March 1912, pp. 188–196 and 285–294. Twenty-eight printed notes are retained, with one separately identified digital-editor note concerning the unexplained title marker in the second installment.",
+        "source": "https://archive.org/details/srpskiknjizevnig28beoguoft"
+      },
+      {
+        "term": "Luka Grđić-Bjelokosić",
+        "note": "Herzegovinian ethnographer and collector (1857–1918), author of Iz naroda i o narodu. The partially damaged/erroneous first letter of his surname in the printed citation is normalized to the attested bibliographic name."
+      }
+    ]
   },
   {
     "id": "T156",
@@ -8499,11 +9250,108 @@
     "bytes": 21821,
     "sha256": "e7b75306c8c158fbfd018b947205bdb2cd63c6fa5f1f26dba548a456a49a618f",
     "sr_path": "corpus/sr/T141.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T141.txt",
+    "translation_status": "complete",
     "source_sha256": "e5ee22dde3d3e043e5184988c738e9393efa872a80c8cc633a05edb58fad39ab",
     "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
+    "title_en": "God Has Feet of Wool and Hands of Iron",
+    "translation_source_sha256": "e7b75306c8c158fbfd018b947205bdb2cd63c6fa5f1f26dba548a456a49a618f",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Vuk's collection",
+        "note": "Vuk Stefanović Karadžić (1787–1864) published collections of Serbian proverbs and the Serbian Dictionary. Vunen means 'made of wool.'"
+      },
+      {
+        "term": "numen",
+        "note": "Latin term for a divine presence, will, or power, used in comparative religion."
+      },
+      {
+        "term": "Hecate",
+        "note": "Greek deity associated with crossroads, magic, and ghosts."
+      },
+      {
+        "term": "Yahweh",
+        "note": "The divine name in the Hebrew Bible. The hierarchy of 'primitive' and 'perfected' religions reflects historical evolutionist theories, not a modern assessment."
+      },
+      {
+        "term": "White coins for black days",
+        "note": "Serbian proverb Bele pare za crne dane: save money for difficult times."
+      },
+      {
+        "term": "vizier",
+        "note": "High officer in the Ottoman administration; the original rhyme vezir/rezil contrasts glory with disgrace."
+      },
+      {
+        "term": "St. George's Day",
+        "note": "Đurđevdan, a spring feast widely celebrated among Serbs and throughout the Balkans."
+      },
+      {
+        "term": "Miloš",
+        "note": "The proverb likely refers to the legendary heroic figure Miloš Obilić; two inferior opponents can overcome a superior one."
+      },
+      {
+        "term": "Nemesis, Dike",
+        "note": "Greek personifications of retribution and justice, respectively."
+      },
+      {
+        "term": "fathers eat sour grapes",
+        "note": "Biblical proverb discussed in Jeremiah 31:29 and Ezekiel 18:2."
+      },
+      {
+        "term": "Plaut. Rud.",
+        "note": "Plautus, Rudens (The Rope), a Roman comedy whose prologue speaks of divine oversight of human conduct."
+      },
+      {
+        "term": "Babrius's fables",
+        "note": "Babrius, ancient Greek poet of metrical Aesopic fables; the numbering follows the edition cited by Čajkanović."
+      },
+      {
+        "term": "Valerius Maximus",
+        "note": "Roman author of Facta et dicta memorabilia, a collection of memorable deeds and sayings."
+      },
+      {
+        "term": "Petronius",
+        "note": "Roman author traditionally associated with the Satyricon; its Cena Trimalchionis depicts the extravagant dinner of a wealthy freedman."
+      },
+      {
+        "term": "as",
+        "note": "Roman bronze coin; the passage contrasts the purchasing power of that coin before and after the famine."
+      },
+      {
+        "term": "stolas",
+        "note": "Stola, the traditional long garment associated with married Roman women."
+      },
+      {
+        "term": "Porphyrio",
+        "note": "Pomponius Porphyrio, Roman grammarian and commentator on Horace."
+      },
+      {
+        "term": "Macrobius",
+        "note": "Late antique author of Saturnalia, a learned dialogue preserving much material on Roman customs and religion."
+      },
+      {
+        "term": "Saturnalia",
+        "note": "Roman mid-December festival honoring Saturn; traditions included feasting, gift-giving, and the symbolic release of his cult statue."
+      },
+      {
+        "term": "Xerxes",
+        "note": "Persian king; Herodotus recounts his punishment of the Hellespont after a storm damaged the bridges. Čajkanović endorses a ritual interpretation."
+      },
+      {
+        "term": "Koledo",
+        "note": "South Slavic midwinter festivities and customs linked with Christmas; the historical identification with Roman Saturnalia is the author's interpretation."
+      },
+      {
+        "term": "feast of Fathers",
+        "note": "Oci, Serbian Orthodox family feast before Christmas, when children symbolically bind fathers until they give gifts."
+      },
+      {
+        "term": "Starinar",
+        "note": "Serbian scholarly journal devoted to archaeology and antiquities. The original author references and later translated quotation notes have been retained."
+      }
+    ]
   },
   {
     "id": "T155",
