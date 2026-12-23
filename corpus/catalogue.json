@@ -2365,11 +2365,230 @@
     "bytes": 257912,
     "sha256": "5f2f040a3bfd88d6a44cd972da0caa4fa9885980821c383f8415656c67f719d7",
     "sr_path": "corpus/sr/T241.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T241.txt",
+    "translation_status": "complete",
     "source_sha256": "29a20dbf6bcfa8cecd2eee014a19b6bffd269fffd8d8ff427ff54fab93851fd1",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_status": "source_note_restored_pending_collation",
+    "editorial_note": "Complete author text, sequential source coverage verified; four historically witnessed restorations and page furniture removal. Other doubtful foreign-language readings remain pending full collation.",
+    "sr_reading_path": "corpus/sr_reading/T241.txt",
+    "reading_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+    "reading_words": 24170,
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/928",
+    "reading_scope": "Complete authored text in University Library digital TEI (2007); Leipzig 1784 edition ends Part One. Verified Genesis lacuna and three Greek/French quotations restored from original; 119 page numbers removed. Remaining digital transcription not fully collated. Modern editorial notes not part of this edition.",
+    "reading_scope_sr": "Цео ауторски текст у дигиталном TEI издању Универзитетске библиотеке (2007); лајпцишко издање 1784. завршава се првим делом. Из оригинала враћен испуштени део цитата из Постања и три грчка/француска цитата, уклоњено 119 бројева страна. Преостали дигитални препис није у целини колациониран.",
+    "title_en": "Counsels of Sound Reason",
+    "translation_source_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Counsels of Sound Reason",
+        "note": "The original title Sovjeti zdravago razuma uses the literary Slavonic-Serbian register. The 1784 Leipzig edition consists of Part One, ending explicitly with \"End of Part One.\""
+      },
+      {
+        "term": "Simeon Gavrilovich Zorich",
+        "note": "Semyon Zorich (1745–1799), Serbian-born officer in Russian service, favoured by Catherine II; patron of education and the dedicatee of this book."
+      },
+      {
+        "term": "Archbishop of Cambrai",
+        "note": "François Fénelon (1651–1715), French churchman and author of The Adventures of Telemachus, a work of moral and political education."
+      },
+      {
+        "term": "Sesostris",
+        "note": "A legendary Egyptian royal figure, prominent in ancient Greek accounts and in Fénelon's didactic Telemachus."
+      },
+      {
+        "term": "our Serbian dialect",
+        "note": "Dositej's programme was to make useful knowledge accessible to Serbian readers beyond the clerical literary elite; his language combines vernacular and learned Slavonic elements."
+      },
+      {
+        "term": "Zacchaeus the publican",
+        "note": "Luke 19:1–10; the tax collector promises half his wealth to the poor and fourfold restitution for fraud."
+      },
+      {
+        "term": "Lazarus and his sisters",
+        "note": "The family of Bethany in John 11–12 and Luke 10:38–42, traditionally identified as Lazarus, Martha and Mary."
+      },
+      {
+        "term": "and the two shall be one flesh",
+        "note": "Genesis 2:24, quoted again by Jesus in Matthew 19:5 and Mark 10:8."
+      },
+      {
+        "term": "There is nothing without money",
+        "note": "The Greek maxim introduces Dositej's argument for directing resources toward useful education rather than merely ornamental building."
+      },
+      {
+        "term": "the Neva give laws to the Kuban",
+        "note": "The Neva stands for St Petersburg, the Kuban for a southern frontier of the Russian Empire. The verse celebrates Russian expansion in the context of Ottoman–Russian rivalry."
+      },
+      {
+        "term": "LET THERE BE CATHERINE",
+        "note": "A deliberate allusion to the creative command in Genesis 1; Catherine II of Russia is praised as an enlightened monarch."
+      },
+      {
+        "term": "the great Catherine",
+        "note": "Catherine II (1729–1796), empress of Russia from 1762; read the extravagant panegyric in its eighteenth-century patronage context."
+      },
+      {
+        "term": "Order of Saint Stanislaus",
+        "note": "A chivalric order founded in Poland in 1765; this reference predates its later incorporation into the Russian imperial honours system."
+      },
+      {
+        "term": "David Gavrilovich Narančić",
+        "note": "A Serbian officer in the Russian service mentioned here in connection with early purchasers and patrons of Dositej's book."
+      },
+      {
+        "term": "Shklov",
+        "note": "Now Shklow in Belarus; Zorich maintained an estate and a military school there."
+      },
+      {
+        "term": "O et praefidium et dulce decus meum!",
+        "note": "Horace, Odes 1.1, addressing his patron Maecenas: \"O my protection and sweet glory.\" Dositej applies it to his patron."
+      },
+      {
+        "term": "Jason boast of his golden fleece",
+        "note": "The Greek hero Jason sought the Golden Fleece with the Argonauts."
+      },
+      {
+        "term": "Mogul emperor",
+        "note": "The ruler of the Mughal Empire in the Indian subcontinent, invoked as an emblem of worldly riches."
+      },
+      {
+        "term": "Serafim",
+        "note": "The clerical correspondent whose imagined or reported objections structure Dositej's dialogue about superstition, education and truth-telling. The name evokes the angelic seraphim."
+      },
+      {
+        "term": "koleda",
+        "note": "Traditional winter ceremonial singing and visiting, often connected with Christmas and New Year."
+      },
+      {
+        "term": "dodole",
+        "note": "A South Slavic rain-making rite, traditionally involving songs and processions."
+      },
+      {
+        "term": "Brahmins",
+        "note": "Here the hereditary priestly class of Hindu society appears as part of Dositej's cross-cultural polemic against superstitious practices; it is not a neutral account of Hinduism."
+      },
+      {
+        "term": "Quietists",
+        "note": "A movement of Christian mystical spirituality associated particularly with Miguel de Molinos; here a polemical label."
+      },
+      {
+        "term": "Molière",
+        "note": "French playwright Jean-Baptiste Poquelin (1622–1673); his Tartuffe, The Miser and The Misanthrope satirise hypocrisy, avarice and social vice."
+      },
+      {
+        "term": "Slaveno-Serbian",
+        "note": "A historical ethnocultural expression in Dositej; not necessarily coextensive with modern national or state boundaries."
+      },
+      {
+        "term": "Montenegrin abbot",
+        "note": "The exchange illustrates Dositej's distinction between raw observation and trained intellectual judgement."
+      },
+      {
+        "term": "blind Marko",
+        "note": "A singer remembered by Dositej in Dalmatia; oral poetry and everyday speech supply examples throughout these discussions."
+      },
+      {
+        "term": "Zadar",
+        "note": "A coastal Adriatic city (Italian Zara), then under Venetian rule; its intellectual and religious life forms part of Dositej's experience."
+      },
+      {
+        "term": "God created (says Holy Scripture) man in His own image and likeness.",
+        "note": "Genesis 1:26–27. Words missing from the digital transcription were restored from the 1784 first edition, pp. 50–51."
+      },
+      {
+        "term": "Hesiod",
+        "note": "Dositej associates the maxim about timing with the archaic Greek poet Hesiod. The Greek wording has been checked against the first edition."
+      },
+      {
+        "term": "Γνῶθι καιρὸν; καιρὸς δ’ ἐπὶ πᾶσιν ἄριστος.",
+        "note": "A maxim about recognising the opportune moment; Greek forms restored against the 1784 edition, p. 66."
+      },
+      {
+        "term": "Γηράσκω ἀεὶ διδασκόμενος.",
+        "note": "\"I grow old continually learning\", traditionally associated with Solon. Greek restored against the 1784 edition, p. 68."
+      },
+      {
+        "term": "Laissons dans les cieux les sciences tres sublimes,",
+        "note": "French verse restored from the 1784 edition, p. 71; historical spelling (including detruir without final e) is retained. Dositej supplies a separate Serbian poetic adaptation, translated below."
+      },
+      {
+        "term": "The Philosopher of Sanssouci",
+        "note": "Frederick II of Prussia (1712–1786) wrote philosophical works in French; Sanssouci, at Potsdam, was his palace."
+      },
+      {
+        "term": "omophorion",
+        "note": "A broad episcopal vestment worn over the shoulders in Eastern Christianity."
+      },
+      {
+        "term": "chameleon",
+        "note": "The ancient and early-modern belief that chameleons lived on air is used here as an image of avarice; in reality they feed chiefly on insects and other small animals."
+      },
+      {
+        "term": "preparatory virtue",
+        "note": "The virtues that equip a person to recognize and accomplish good deeds. Dositej distinguishes inward cultivation from the exercise of virtue in society."
+      },
+      {
+        "term": "active and practical",
+        "note": "The second class of virtues, through which acquired capacities benefit other people."
+      },
+      {
+        "term": "filial fear of God",
+        "note": "Reverent love of a father rather than servile fear of punishment; the distinction is traditional in Christian moral theology."
+      },
+      {
+        "term": "Mount Velebit",
+        "note": "A mountainous range along the eastern Adriatic coast, used as an image of steadfastness."
+      },
+      {
+        "term": "Si fractus illibatur orbis",
+        "note": "Horace, Odes 3.3.7–8; the standard Latin text reads \"Si fractus illabatur orbis\". Dositej's digital transcription has illibatur, retained pending further collation."
+      },
+      {
+        "term": "Fearless Hero and Brave Champion",
+        "note": "Wordplay on Nebojša (\"fearless one\", also a personal name) and Delija (\"brave fellow\" or champion), mocking reckless ostentation."
+      },
+      {
+        "term": "Pythagoras",
+        "note": "The ancient philosopher is credited here with the maxim that speaking truth and doing good make humans resemble God; the attribution belongs to the author's argument."
+      },
+      {
+        "term": "civil laws",
+        "note": "Dositej's civic ethics reflects the reformist ideal of enlightened monarchy, not a modern theory of constitutional citizenship."
+      },
+      {
+        "term": "an enlightener and father to the West, a sun and mother to the North",
+        "note": "An invocation of enlightened rulers, probably Joseph II of the Habsburg lands and Catherine II of Russia; the passage itself leaves the names implicit."
+      },
+      {
+        "term": "giving to one five, to another two and to another one talent",
+        "note": "The parable of the talents in Matthew 25:14–30. A talent was a unit of weight and money, not primarily an innate ability in the biblical text."
+      },
+      {
+        "term": "mattock",
+        "note": "A heavy digging implement. Dositej argues that productive assistance may be more beneficial than alms given without attention to consequences."
+      },
+      {
+        "term": "Aristides",
+        "note": "Athenian statesman of the early fifth century BCE, remembered as \"the Just.\""
+      },
+      {
+        "term": "Cato",
+        "note": "Roman exemplar of incorruptible civic virtue; likely Cato the Younger, famed for steadfastness."
+      },
+      {
+        "term": "Fabricius",
+        "note": "Gaius Fabricius Luscinus, Roman consul celebrated in classical exempla for refusing bribes."
+      },
+      {
+        "term": "Socrates",
+        "note": "Athenian philosopher (469–399 BCE), exemplar of moral inquiry and philosophical integrity."
+      },
+      {
+        "term": "The kingdom of heaven is within you!",
+        "note": "Allusion to Luke 17:21, normally rendered \"the kingdom of God is within you\" or \"among you\"; Dositej's wording is preserved."
+      }
+    ]
   },
   {
     "id": "T026",
@@ -8276,11 +8495,182 @@
     "bytes": 27905,
     "sha256": "9955f82c0c7d5103a64ec55a441ec22d6358a4f3988ed664c59bfecadede6224",
     "sr_path": "corpus/sr/T216.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T216.txt",
+    "translation_status": "complete",
     "source_sha256": "7147e84aaa27b4fd636ea1a334fb4d6a1d56f9de7556f06db08f95c2df01a543",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Whole essay manually transcribed; apparent print irregularities retained; original quotations, verse and bibliographical note preserved.",
+    "sr_reading_path": "corpus/sr_reading/T216.txt",
+    "reading_sha256": "228abee89dedc45b66ada0afb962f5d13cd344656634b63cc66875633243e9a2",
+    "reading_words": 2689,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Complete Pisci i knjige V (Belgrade, 1911), printed pp. 83–97, aggregate physical pp. 255–269. All poems, quotations and original note manually transcribed. Independent second collation pending.",
+    "reading_scope_sr": "Целовито издање Писци и књиге V (Београд, 1911), штампане стр. 83–97 (снимци 255–269). Сви стихови, цитати и ауторова напомена ручно преписани. Друга колација предстоји.",
+    "title_en": "Stevan Luković",
+    "translation_source_sha256": "228abee89dedc45b66ada0afb962f5d13cd344656634b63cc66875633243e9a2",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet. This epigraph is Skerlić’s Serbian rendering, retranslated here rather than replaced with a French original."
+      },
+      {
+        "term": "Epictetus",
+        "note": "Stoic philosopher (c. 50–c. 135 CE), whose reported teachings emphasize the distinction between what is and is not under our control."
+      },
+      {
+        "term": "Paul Verlaine",
+        "note": "French lyric poet (1844–1896), associated with musicality, ambiguity and Symbolism. Skerlić repeatedly invokes his poetry to characterize Luković."
+      },
+      {
+        "term": "Paul Bourget",
+        "note": "French novelist and critic (1852–1935); Essais de psychologie contemporaine first appeared in 1883."
+      },
+      {
+        "term": "Autumn Leaves",
+        "note": "Victor Hugo’s Les Feuilles d’automne (1831), a collection of reflective lyric poems. The verses below follow Skerlić’s Serbian quotation."
+      },
+      {
+        "term": "Maupassant",
+        "note": "Guy de Maupassant (1850–1893), French short-story writer and novelist. The quotation is translated from Skerlić’s Serbian text."
+      },
+      {
+        "term": "Stevan Luković",
+        "note": "Serbian poet whose 1903 posthumous collection is the subject of this personal critical essay. Skerlić’s authorial footnote identifies that edition."
+      },
+      {
+        "term": "Nada",
+        "note": "Nada means Hope. This was the student literary association in which Skerlić says Luković first published poetry."
+      },
+      {
+        "term": "Delo",
+        "note": "Delo (The Work) was a Serbian literary, scientific and social periodical launched in 1894."
+      },
+      {
+        "term": "Sully Prudhomme",
+        "note": "René François Armand Prudhomme (1839–1907), French poet and first Nobel laureate in literature (1901)."
+      },
+      {
+        "term": "Bogdan Popović",
+        "note": "Serbian literary critic, aesthetician and editor (1863–1944), a central advocate of formal and stylistic refinement."
+      },
+      {
+        "term": "Serbian Literary Gazette",
+        "note": "Srpski književni glasnik, founded in 1901, a major Serbian literary and cultural journal."
+      },
+      {
+        "term": "moral physiognomy",
+        "note": "The visible or characteristic moral appearance of a generation, a metaphor drawn from the idea of physiognomy."
+      },
+      {
+        "term": "the sixties",
+        "note": "The 1860s, associated here with romantic national-unification aspirations and the United Serbian Youth movement."
+      },
+      {
+        "term": "the seventies",
+        "note": "The 1870s, associated in Skerlić’s account with radical social criticism, including Svetozar Marković and his circle."
+      },
+      {
+        "term": "the eighties",
+        "note": "The 1880s, recalling the struggles over political liberties in the Kingdom of Serbia."
+      },
+      {
+        "term": "semi-Oriental",
+        "note": "Skerlić’s polemical period term for a social environment he presents as stifling; it reflects his historically situated Westernizing outlook."
+      },
+      {
+        "term": "Courts of Love",
+        "note": "The idealized medieval tradition of courtly love and troubadour culture in southern France; the historical existence of formal courts is disputed."
+      },
+      {
+        "term": "Renaissance",
+        "note": "Skerlić’s Obnova literally means Renewal, referring to the Renaissance."
+      },
+      {
+        "term": "three dinars a day",
+        "note": "The dinar is Serbia’s currency; the wage is given as Skerlić records it, not converted to modern purchasing power."
+      },
+      {
+        "term": "rakija",
+        "note": "A fruit brandy widely produced in the Balkans, especially from plums."
+      },
+      {
+        "term": "Oh, Come Back",
+        "note": "Oh, vrati se (Ох, врати се), a poem cited by Skerlić from Luković’s collection."
+      },
+      {
+        "term": "Still at the Edge of the Sky",
+        "note": "Još krajem neba (Још крајем неба); the title is an opening phrase rather than a conventional descriptive title."
+      },
+      {
+        "term": "A landscape is a state of soul",
+        "note": "This maxim is commonly associated with the Swiss French-language writer Henri-Frédéric Amiel (1821–1881). Skerlić does not name its author here."
+      },
+      {
+        "term": "Vojislav Ilić",
+        "note": "Serbian poet (1860–1894) noted for precise descriptive and landscape verse and for his influence on subsequent poets."
+      },
+      {
+        "term": "José-Maria de Heredia",
+        "note": "French-language Parnassian poet (1842–1905), known for the highly visual and formally polished sonnets of Les Trophées."
+      },
+      {
+        "term": "Symbolist",
+        "note": "Symbolism treats the external world as a vehicle of suggestion, inward experience and correspondence rather than merely as an object of realist description."
+      },
+      {
+        "term": "Great All",
+        "note": "The pantheistic totality of existence, with which the poet’s self is understood to merge."
+      },
+      {
+        "term": "microcosm",
+        "note": "The understanding of a person as a small world reflecting the larger cosmos."
+      },
+      {
+        "term": "At the Late Hour of the Day",
+        "note": "U pozni čas dana (У позни час дана), Luković’s poem title as given by Skerlić."
+      },
+      {
+        "term": "Song at Dusk",
+        "note": "Pesma u suton (Песма у сутон). The print has apparent minor typographical irregularities in some lines; English follows the intelligible sense without suppressing verse."
+      },
+      {
+        "term": "Autumn Rain Song",
+        "note": "Jesenja kišna pesma (Јесења кишна песма). Its sound and rhythm, as much as imagery, are the objects of Skerlić’s critical appreciation; the working translation renders the sense and lineation without claiming a reproduction of Serbian rhyme."
+      },
+      {
+        "term": "Verlainian",
+        "note": "In the manner of Verlaine, particularly his use of musical rhythm and suggestive melancholy."
+      },
+      {
+        "term": "kolo",
+        "note": "A traditional circle dance in the Serbian and wider South Slavic cultural sphere; here danced by folkloric fairies or vile."
+      },
+      {
+        "term": "Böcklin",
+        "note": "Arnold Böcklin (1827–1901), Swiss painter whose haunting symbolic landscapes, including Isle of the Dead, are evocative of the imagery Skerlić describes."
+      },
+      {
+        "term": "The Hunt",
+        "note": "Lov (Лов), the title of the mysterious poem quoted here."
+      },
+      {
+        "term": "The Cold Wind Carries Dead Leaves",
+        "note": "Hladan vetar mrtvo lišće nosi (Хладан ветар мртво лишће носи), a poem named by its repeated line."
+      },
+      {
+        "term": "Octave",
+        "note": "A character in Alfred de Musset’s 1833 play Les Caprices de Marianne, mourning his friend Célio in the final scene."
+      },
+      {
+        "term": "The Caprices of Marianne",
+        "note": "Les Caprices de Marianne (1833), Alfred de Musset’s play. Skerlić quotes Octave’s final lament in Serbian; the English follows that Serbian wording."
+      },
+      {
+        "term": "Poems of Stevan M. Luković",
+        "note": "Skerlić’s original bibliographical note: Pesme Stevana M. Lukovića, Belgrade, 1903. The historical volume's title note is relocated at the end of this reading edition."
+      }
+    ]
   },
   {
     "id": "T210",
