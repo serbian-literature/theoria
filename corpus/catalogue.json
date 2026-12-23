@@ -7903,11 +7903,202 @@
     "bytes": 33459,
     "sha256": "69d84f415a2ee00ba679be0464f39178a3ac1789c5467f22f2bb7760ff8f80db",
     "sr_path": "corpus/sr/T062.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T062.txt",
+    "translation_status": "complete",
     "source_sha256": "b4e81ec5d7d7b770c8fcf00ff431dbf3490c8c4c568751397190a8a37b85e265",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Whole historical lecture manually transcribed; quoted historic documents and nine original notes retained, with consecutively numbered notes. Independent scholarly review pending.",
+    "sr_reading_path": "corpus/sr_reading/T062.txt",
+    "reading_sha256": "b5ac7c37cbdab1eaa452ba3618c4b6a1de1266c069843bb103d255d5f87bd14a",
+    "reading_words": 2894,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Complete Pisci i knjige V (Belgrade, 1911), printed pp. 19–34, aggregate physical pp. 191–206. Complete lecture delivered 30 Dec 1909; all quoted documents, historic linguistic forms, nine original notes manually transcribed. Independent second collation pending.",
+    "reading_scope_sr": "Целовито издање Писци и књиге V (Београд, 1911), штампане стр. 19–34 (снимци 191–206). Цело предавање од 30. децембра 1909, сви цитирани документи, историјски језички облици и девет ауторових напомена ручно преписани. Друга колација предстоји.",
+    "title_en": "The First Serbian Theatrical Performances",
+    "translation_source_sha256": "b5ac7c37cbdab1eaa452ba3618c4b6a1de1266c069843bb103d255d5f87bd14a",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "National Theatre",
+        "note": "The National Theatre in Belgrade was founded in 1868; Skerlić delivered this lecture as an introduction to a performance in December 1909."
+      },
+      {
+        "term": "Literary and Artistic Committee",
+        "note": "Theatre advisory body responsible for repertoire and literary-artistic programming."
+      },
+      {
+        "term": "Joakim Vujić",
+        "note": "Serbian dramatist, translator, actor and theatre organiser (1772–1847), often called the founding father of Serbian theatre."
+      },
+      {
+        "term": "Ragusan literature",
+        "note": "The literature of the historical Republic of Ragusa (Dubrovnik), whose Renaissance dramatic tradition predates the modern Serbian theatre described in this lecture."
+      },
+      {
+        "term": "15 August 1736",
+        "note": "Skerlić gives this date based on the evidence then available. Some later scholarship places Kozačinski's first school performance on 15 June 1734; the historical source's date is retained.",
+        "source": "https://pozorje.org.rs/wp-content/uploads/2026/01/Scena-04-2025-lat.pdf#page=127"
+      },
+      {
+        "term": "Sremski Karlovci",
+        "note": "A town in Srem, then in Habsburg territory, a major Serbian Orthodox ecclesiastical and educational centre."
+      },
+      {
+        "term": "Emanuel Kozačinski",
+        "note": "Manuil (Mihailo) Kozačinski (1699–1755), educator and playwright trained at Kyiv, who worked at the Latin-Slavonic school in Karlovci."
+      },
+      {
+        "term": "Трагикомедія содержащая въ себѣ тринадесятъ дѣствій",
+        "note": "The source preserves the Church Slavonic/Russian-style title; its translation follows in parentheses. The piece used allegorical figures and historical episodes."
+      },
+      {
+        "term": "Jovan Rajić",
+        "note": "Serbian historian, theologian and writer (1726–1801), author of a major eighteenth-century history of the South Slavs."
+      },
+      {
+        "term": "Uroš the Fifth",
+        "note": "Stefan Uroš V, last ruler of the Nemanjić dynasty, died in 1371."
+      },
+      {
+        "term": "Kyiv Ecclesiastical Academy",
+        "note": "The Kyiv-Mohyla Academy, an important centre of Orthodox learning; its educational theatre influenced Kozačinski's work."
+      },
+      {
+        "term": "Little Russian",
+        "note": "Historical term in the cited author’s period for Ukrainians or people from Ukrainian lands; retained only to reflect the historical text."
+      },
+      {
+        "term": "florins",
+        "note": "Forint or florin (Gulden), currency used in Habsburg lands; n. in the quoted account stands for novčić, a small coin."
+      },
+      {
+        "term": "morality plays",
+        "note": "Medieval European allegorical dramas in which personified virtues and vices enact moral instruction."
+      },
+      {
+        "term": "Arsenije III Crnojević",
+        "note": "Patriarch Arsenije III, also commonly written Čarnojević, who led the Great Migration of Serbs into Habsburg lands in 1690."
+      },
+      {
+        "term": "Bellona",
+        "note": "Roman goddess of war; Mars and Minerva are also Roman deities."
+      },
+      {
+        "term": "Russo-Slavonic language",
+        "note": "The Russian recension of Church Slavonic, adopted by Serbian ecclesiastical and educational circles during the eighteenth century."
+      },
+      {
+        "term": "Arsenije IV Šakabenta",
+        "note": "Serbian patriarch and metropolitan (1698–1748), associated with a further migration into Habsburg territories."
+      },
+      {
+        "term": "Fließpapier",
+        "note": "The original 'флиспапира' is a historical German-derived term apparently referring to absorbent paper for the theatrical wings."
+      },
+      {
+        "term": "hair powder",
+        "note": "The historical form херпутер apparently represents German Haarpuder; retained in the Serbian transcription and translated by its likely sense."
+      },
+      {
+        "term": "Veliki Bečkerek",
+        "note": "Historical name of the city now called Zrenjanin, in the Serbian Banat."
+      },
+      {
+        "term": "Dositej Obradović",
+        "note": "Serbian Enlightenment writer and educator (died 1811), who advocated education, reason and vernacular literary expression."
+      },
+      {
+        "term": "Lessing",
+        "note": "Gotthold Ephraim Lessing (1729–1781), German Enlightenment dramatist and critic."
+      },
+      {
+        "term": "Molière",
+        "note": "Jean-Baptiste Poquelin (1622–1673), French playwright whose comedies satirise hypocrisy, avarice and social pretension."
+      },
+      {
+        "term": "Emanuel Janković",
+        "note": "Serbian Enlightenment translator, writer and printer (1758–1792). His 1787 Tergovci introduced Goldoni's comedy to Serbian readers.",
+        "source": "https://digitalizacija.ns.rs/lat/oblast/proza?page=6"
+      },
+      {
+        "term": "Carlo Goldoni",
+        "note": "Italian dramatist (1707–1793), celebrated for reforming Italian comedy and developing naturalistic characters and dialogue."
+      },
+      {
+        "term": "Swabians",
+        "note": "Švabe was used broadly in Serbian to refer to German-speaking inhabitants of Habsburg lands, not only natives of Swabia; the insult is part of Janković's quoted account of prejudice."
+      },
+      {
+        "term": "Slavonic-Serbian News",
+        "note": "Slavenno-Serbskija Vedomosti, an early Serbian-language newspaper published in Vienna in the 1790s."
+      },
+      {
+        "term": "vertep",
+        "note": "Traditional Christmas nativity plays or puppet performances in Orthodox Slavic cultures."
+      },
+      {
+        "term": "Gligorije Trlajić",
+        "note": "Serbian writer and legal scholar (1766–1811), associated with the Enlightenment and early drama."
+      },
+      {
+        "term": "Vseblag",
+        "note": "The archaic title can be understood as 'the all-benevolent one'; Skerlić identifies the play as a possible first original Serbian drama."
+      },
+      {
+        "term": "Holy Week",
+        "note": "The week before Easter, traditionally devoted to liturgical commemorations of Christ's Passion."
+      },
+      {
+        "term": "Zemun",
+        "note": "Historically a Habsburg town across the Sava from Belgrade, now a municipality of Belgrade."
+      },
+      {
+        "term": "Szentendre",
+        "note": "Sent Andreja in Serbian, a town near Budapest with a historic Serbian community; Zbeg (Izbég) is now part of the town."
+      },
+      {
+        "term": "Captain Zeka",
+        "note": "Zeka Buljubaša, associated with the defence of Serbia during the First Serbian Uprising, invoked here to situate the cultural event in a period of national crisis."
+      },
+      {
+        "term": "The Parrot",
+        "note": "Kreštalica, Vujić's adaptation of August von Kotzebue's Der Papagei, performed in Pest in 1813; the museum of Serbian theatrical arts identifies this as an early 'Serbianised' adaptation.",
+        "source": "https://teatroslov.mpus.org.rs/publikacije/841.pdf#page=132"
+      },
+      {
+        "term": "Kotzebue",
+        "note": "August von Kotzebue (1761–1819), German dramatist whose numerous plays were widely translated and performed."
+      },
+      {
+        "term": "Turgenev and Maupassant",
+        "note": "Ivan Turgenev (1818–1883) and Guy de Maupassant (1850–1893), widely read European writers of prose in Skerlić's time."
+      },
+      {
+        "term": "the battle at Leipzig",
+        "note": "The Battle of Nations took place in October 1813, after the August theatrical performance; the reference to widows may mean later distribution of the proceeds. Skerlić reports Vujić's account."
+      },
+      {
+        "term": "12/24 August",
+        "note": "Dual date in the Julian and Gregorian calendars, respectively. The 24 August 1813 performance is documented in modern theatrical scholarship.",
+        "source": "https://fdu.bg.ac.rs/uploads/files/strane/Nau%C4%8Dni%20skupovi/fdu-monografija-2021.pdf#page=60"
+      },
+      {
+        "term": "teacher-training school at Szentendre",
+        "note": "The preparandija was a school for training teachers, established at Szentendre in 1812 and subsequently moved to Sombor."
+      },
+      {
+        "term": "two permanent theatres",
+        "note": "The Serbian National Theatre in Novi Sad, founded 1861, and the National Theatre in Belgrade, founded 1868."
+      },
+      {
+        "term": "Sterija's Evening",
+        "note": "A themed theatrical evening devoted to Jovan Sterija Popović (1806–1856), the major Serbian comic playwright."
+      },
+      {
+        "term": "The Would-Be Lady",
+        "note": "Pokondirena tikva, literally 'the gourd turned into a pitcher,' a satire of social pretension by Jovan Sterija Popović."
+      }
+    ]
   },
   {
     "id": "T070",
