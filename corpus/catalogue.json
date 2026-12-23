@@ -9463,12 +9463,12 @@
     "death": 1914,
     "title_sr": "Вељко Петровић",
     "title_latn": "Veljko Petrović",
-    "date_or_collection": "1922",
+    "date_or_collection": "1914",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete original review; manually transcribed and collated, independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
     "source_edition": "Pisci i knjige 7 - Jovan Skerlic.pdf; source volume 1922, printed pages 81–93; page boundaries checked against table of contents/headings",
@@ -9480,11 +9480,271 @@
     "bytes": 29813,
     "sha256": "c81623d2db6c3d31c08b8f4e25e28928f0ad67814c707eb1ce663451ab286336",
     "sr_path": "corpus/sr/T179.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T179.txt",
+    "translation_status": "complete",
     "source_sha256": "815b6475816c626f4ce5a3ddc2f44fe032b7058de478c4f251039ab4557e853e",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Full 1914 original and 1922 reprint visually compared. Signature restored and reprint note preserved. All verse and disputed linguistic forms retained; 1914 and 1922 typographical variants collated. Two rare forms provisionally glossed.",
+    "sr_reading_path": "corpus/sr_reading/T179.txt",
+    "reading_sha256": "f94553b8243db1a0a001f9234c182c001ff0e6d1bf1c70a9f9a10f9768520183",
+    "reading_words": 2768,
+    "reading_source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1914-01-01/474",
+    "reading_scope": "Complete review of On the Threshold, Srpski književni glasnik XXXII (1914), pp. 447–455 (scan 474–482), manually transcribed and collated with Pisci i knjige VII (1922), pp. 81–93 (PDF 83–95). Original signature, all verse and linguistic specimens, and reprint cross-reference note retained. Variant readings documented; two rare words provisionally glossed in English. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит приказ збирке На прагу, Српски књижевни гласник XXXII (1914), стр. 447–455 (снимци 474–482), ручно преписан и упоређен са Писцима и књигама VII (1922), стр. 81–93 (ПДФ 83–95). Сачувани су оригинални потпис, сви стихови и језички примери, као и напомена из каснијег издања. Забележене су разлике у издањима; два ретка израза условно су протумачена у енглеском преводу. Независна стручна редaктура предстоји.",
+    "title_en": "Veljko Petrović: On the Threshold",
+    "translation_source_sha256": "f94553b8243db1a0a001f9234c182c001ff0e6d1bf1c70a9f9a10f9768520183",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "On the Threshold",
+        "note": "Na pragu, a collection of verse written 1904–1912, published by Napredak in 1913. Skerlić's review originally appeared in Srpski književni glasnik, vol. XXXII (1914), pp. 447–455.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1914-01-01/474"
+      },
+      {
+        "term": "young poets",
+        "note": "The Serbian contrast mladi (young, new entrants) and mlađi (younger, but already established) is a deliberate play on comparative degree."
+      },
+      {
+        "term": "Patriotic Poems",
+        "note": "Rodoljubive pesme. The review prints 1911, though bibliographical accounts also date the publication to 1912; the date in Skerlić's text is retained."
+      },
+      {
+        "term": "1912 and 1913",
+        "note": "The First and Second Balkan Wars. Skerlić reads the political events of these years as a vindication of Petrović's earlier patriotic verse."
+      },
+      {
+        "term": "Vojislav Ilić",
+        "note": "Serbian poet (1860–1894), whose formal discipline and experimental metrical patterns influenced the formation of Serbian modernist verse."
+      },
+      {
+        "term": "Jovan Dučić",
+        "note": "Serbian poet, essayist and diplomat (1871–1943), a major exponent of the aesthetic refinement of Serbian modernism."
+      },
+      {
+        "term": "Milan Rakić",
+        "note": "Serbian poet and diplomat (1876–1938), distinguished by intellectual reserve, craftsmanship and an elevated, often patriotic tone."
+      },
+      {
+        "term": "Along the Narrow Path",
+        "note": "Original title Po uskom putu."
+      },
+      {
+        "term": "Vladimir Vidrić",
+        "note": "Croatian poet (1875–1909), known for a small body of vivid, highly finished verse."
+      },
+      {
+        "term": "Dried-up Riverbed",
+        "note": "Usahlo korito. The same image titles a later poem cited in the paragraph on spiritual desolation."
+      },
+      {
+        "term": "Vojvodina",
+        "note": "The region of the southern Habsburg lands in which Petrović was born in Sombor in 1884. Its cities were centres of Serbian cultural and literary life."
+      },
+      {
+        "term": "Pest",
+        "note": "The eastern part of Budapest on the Danube, an important centre of education and intellectual life for Serbs in Hungary."
+      },
+      {
+        "term": "voice of blood",
+        "note": "A period metaphor of inherited identity and collective belonging. Skerlić's hereditary and national characterizations are historical critical arguments rather than biological conclusions."
+      },
+      {
+        "term": "neurosis",
+        "note": "A term employed in early twentieth-century literary and cultural criticism, here denoting the divided, exhausted condition of the modern subject rather than a diagnosis."
+      },
+      {
+        "term": "The Pathless Way (Bespuće)",
+        "note": "Veljko Milićević's novel Bespuće (1906), a prominent early Serbian modernist work. The same title is used for one of Petrović's poems."
+      },
+      {
+        "term": "sensorium morbide",
+        "note": "A French-inflected Latin expression retained from the source, meaning a morbid or painfully heightened sensibility."
+      },
+      {
+        "term": "Sima Pandurović",
+        "note": "Serbian poet, critic and translator (1883–1965), associated with the introspection, melancholy and pessimism of the early modernist generation."
+      },
+      {
+        "term": "Antaeus",
+        "note": "The giant of Greek mythology, born of Gaia (Earth) and Poseidon (Neptune), who regains strength by touching the ground. The figure supplies the central organizing metaphor of the review."
+      },
+      {
+        "term": "Neptune",
+        "note": "The Roman counterpart of Poseidon; Skerlić uses the Roman name in recounting the Greek myth."
+      },
+      {
+        "term": "prodigal son",
+        "note": "The biblical parable in Luke 15:11–32. The homecoming image in Petrović's poem is used to represent the restoration of spiritual strength."
+      },
+      {
+        "term": "acacia blossoms",
+        "note": "Bagren usually denotes the black locust (Robinia pseudoacacia), widely found in the Pannonian plain, with fragrant white flowers in hanging clusters."
+      },
+      {
+        "term": "strange speech of things",
+        "note": "An image of home objects as repositories of memory and intimate human ties rather than merely physical things."
+      },
+      {
+        "term": "sturdy ash",
+        "note": "The 1914 printing reads jesen (autumn), but the 1922 edition correctly has jasen (ash tree); the latter fits the image of deep roots.",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Pisci_i_knjige_7_-_Jovan_Skerlic.pdf"
+      },
+      {
+        "term": "Đura Jakšić",
+        "note": "Serbian Romantic poet, painter and prose writer (1832–1878). Skerlić compares his socially concerned poetry with Petrović's more intimate relationship to the soil."
+      },
+      {
+        "term": "The Peasant and The Earth",
+        "note": "Original titles Seljak and Zemlja, poems by Đura Jakšić, not Petrović's similarly themed work."
+      },
+      {
+        "term": "When a Peasant Dies",
+        "note": "Kad seljak umire; Skerlić singled out this poem as the strongest expression of Petrović's bond between humanity and the earth."
+      },
+      {
+        "term": "pantheism",
+        "note": "The idea of divinity as immanent in the universe. Here Skerlić uses it poetically, to characterize a sense of the unity of human beings and nature."
+      },
+      {
+        "term": "immortelle",
+        "note": "Smilje, a plant with enduring yellow flowers (commonly Helichrysum species), used here to describe the dying man's complexion."
+      },
+      {
+        "term": "Palm Sunday",
+        "note": "Cveti, the Sunday before Easter in the Orthodox liturgical calendar."
+      },
+      {
+        "term": "čardak",
+        "note": "A traditional raised wooden structure or storage building in the rural Balkans, often used for storing grain or corn; the precise structure varies by locality."
+      },
+      {
+        "term": "the earth's intercession",
+        "note": "The Serbian phrase pri zastupku zemlje is unusual in both scanned witnesses. The rendering is provisional; the image and original phrase are retained pending comparison with Petrović's original poem."
+      },
+      {
+        "term": "You are earth, and to earth you shall go",
+        "note": "A quotation in Church Slavonic from the burial tradition, echoing Genesis 3:19 on the return to dust."
+      },
+      {
+        "term": "Émile Zola",
+        "note": "French novelist (1840–1902), a founder of literary naturalism. Skerlić contrasts Zola's representation of physical exhaustion with Petrović's lyrical account of death."
+      },
+      {
+        "term": "How a Peasant Dies",
+        "note": "The peasant episode of Zola's Comment on meurt (How One Dies), a series of sketches of death in different social classes."
+      },
+      {
+        "term": "The Earth (La Terre)",
+        "note": "Zola's 1887 novel about French rural life in the Rougon-Macquart series, noted for its uncompromising naturalism."
+      },
+      {
+        "term": "Anatole France",
+        "note": "French writer and critic (1844–1924). The “georgic of manure” alludes ironically to Virgil's Georgics, poems of rural labour."
+      },
+      {
+        "term": "neurasthenic",
+        "note": "Neurasthenia was a prevalent medical and cultural category around 1900; the critic uses it to characterize poetic exhaustion, not a confirmed diagnosis."
+      },
+      {
+        "term": "clamour of 1908",
+        "note": "The Bosnian Annexation Crisis, following Austria-Hungary's annexation of Bosnia and Herzegovina, prompted demonstrations, nationalist agitation and a renewal of Serbian patriotic verse."
+      },
+      {
+        "term": "From My Plains",
+        "note": "Sa mojih ravnica, the cycle through which Skerlić traces the poet's patriotism to his emotional bond with the Pannonian landscape."
+      },
+      {
+        "term": "literary foppery",
+        "note": "Serbian književno kaćiperstvo: an excessively affected attention to artistic appearance, opposed here to sincerity of feeling and thought."
+      },
+      {
+        "term": "Nevesinjski",
+        "note": "Radovan Tunguz Perović Nevesinjski (1879–1944), a writer from Herzegovina known for prose steeped in oral tradition. Skerlić also discussed him in his history of modern Serbian literature.",
+        "source": "https://knjizevnaistorija.rs/index.php/home/article/view/686"
+      },
+      {
+        "term": "diljem",
+        "note": "Across or throughout; a regionalism particularly common in Croatian and western usage. The original Serbian examples are retained in English so the reader can follow the critic's point."
+      },
+      {
+        "term": "plamsa",
+        "note": "A form related to flame or blaze; Skerlić treats the unusual verb as distracting."
+      },
+      {
+        "term": "tezmanja",
+        "note": "The rare printed form is legible in both historical witnesses; the gloss is approximate. Retaining the original is essential because Skerlić's objection concerns the word itself."
+      },
+      {
+        "term": "trokut",
+        "note": "Literally a triangle, used by the poet for a three-cornered hat; the critic objects to an extended sense of the word."
+      },
+      {
+        "term": "lisičine",
+        "note": "The poet's unusual form in the sense of lisice, literally handcuffs or shackles; the critic contrasts the two forms."
+      },
+      {
+        "term": "svoga kasta",
+        "note": "Serbian kasta (caste) is feminine; Petrović's masculine kast with masculine possessive svoga is criticized as a change made to rhyme with hvasta."
+      },
+      {
+        "term": "koja se belasa",
+        "note": "The unusual verbal form belasa, and the relative clause's agreement, are preserved because the criticism concerns the exact grammatical and rhyming forms."
+      },
+      {
+        "term": "negđe",
+        "note": "An Ijekavian-type form used in a poem otherwise in the Eastern or Ekavian pronunciation. Skerlić criticizes the mixing of forms to achieve rhyme."
+      },
+      {
+        "term": "nećte",
+        "note": "A metrically shortened form of nećete, “you will not.”"
+      },
+      {
+        "term": "sanova",
+        "note": "The critic objects to sanova in place of the customary genitive plural snova in the phrase sanova mojih."
+      },
+      {
+        "term": "apostrophe",
+        "note": "The discussion concerns marked contractions and omitted sounds in the Serbian lines, not punctuation in general; the quoted originals are supplied with English glosses to make the argument intelligible."
+      },
+      {
+        "term": "Lukijan Mušicki",
+        "note": "Serbian poet and Orthodox bishop (1777–1837), known for classical models of metre and learned poetic diction."
+      },
+      {
+        "term": "Branko Radičević",
+        "note": "Serbian Romantic poet (1824–1853), whose use of forms influenced by oral poetry was emblematic of Vuk Karadžić's vernacular reform."
+      },
+      {
+        "term": "pseudo-hexameter",
+        "note": "A Serbian adaptation of the classical six-foot hexameter, particularly associated with Vojislav Ilić; it is not identical to quantitative Greek and Latin hexameter."
+      },
+      {
+        "term": "Alexandrines",
+        "note": "Twelve-syllable verse, associated in French and Serbian modernist poetry with a central caesura and carefully controlled rhythm."
+      },
+      {
+        "term": "The New Antaeus",
+        "note": "Novi Antej, a poem invoking the myth that structures Skerlić's critical reading."
+      },
+      {
+        "term": "Ave Maria",
+        "note": "Latin for “Hail Mary,” the title of one of the poems the critic praises."
+      },
+      {
+        "term": "Southern Hungary",
+        "note": "The historical southern territories of the Kingdom of Hungary within the Habsburg Monarchy, including the areas of today's Vojvodina; not the boundaries of modern Hungary."
+      },
+      {
+        "term": "Writers and Books, IV and VI",
+        "note": "The 1922 collected edition adds this reference to Skerlić's earlier commentary; the 1914 article does not carry it. It is retained as the reprint's note.",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Pisci_i_knjige_7_-_Jovan_Skerlic.pdf"
+      },
+      {
+        "term": "J. Skerlić.",
+        "note": "The author's signature as printed at the end of the journal original, omitted in the collected 1922 reprint.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1914-01-01/482"
+      }
+    ]
   },
   {
     "id": "T065",
