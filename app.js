@@ -127,9 +127,13 @@ function renderAnnotatedText(target,txt,notes){
  const entries=(Array.isArray(notes)?notes:[]).filter(n=>n.term&&n.note);
  if(!entries.length){target.textContent=txt;return;}
  const notesByTerm=new Map(entries.map(n=>[n.term,n]));
+ for(const n of entries)for(const alias of Array.isArray(n.aliases)?n.aliases:[]){if(typeof alias==='string'&&alias&&!notesByTerm.has(alias))notesByTerm.set(alias,n);}
  const terms=[...notesByTerm.keys()].sort((a,b)=>b.length-a.length);
  const escapeRegExp=s=>s.replace(/[.*+?^${}()|\[\]\\]/g,'\\$&');
- const pattern=new RegExp(terms.map(escapeRegExp).join('|'),'g');
+ // Match complete words, including Unicode letters and combining marks.
+ const wordEdge=/[\p{L}\p{M}\p{N}_]/u;
+ const bounded=s=>(wordEdge.test([...s][0])?'(?<![\\p{L}\\p{M}\\p{N}_])':'')+escapeRegExp(s)+(wordEdge.test([...s].at(-1))?'(?![\\p{L}\\p{M}\\p{N}_])':'');
+ const pattern=new RegExp(terms.map(bounded).join('|'),'gu');
  let cursor=0;
  for(const m of txt.matchAll(pattern)){
   target.append(document.createTextNode(txt.slice(cursor,m.index)));
@@ -142,7 +146,7 @@ function renderAnnotatedText(target,txt,notes){
     const r=span.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
     tip.style.left=Math.max(8,Math.min(r.left,window.innerWidth-w-8))+'px';
     tip.style.top=(r.bottom+h+16<=window.innerHeight?r.bottom+8:Math.max(8,r.top-h-8))+'px';};
-  span.addEventListener('mouseenter',show);span.addEventListener('mouseleave',hide);span.addEventListener('focus',show);span.addEventListener('blur',hide);span.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+  span.addEventListener('mouseenter',show);span.addEventListener('mouseleave',hide);span.addEventListener('focus',show);span.addEventListener('blur',hide);span.addEventListener('click',show);span.addEventListener('keydown',e=>{if(e.key==='Escape')hide();if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}});
   target.append(span);cursor=m.index+m[0].length;
  }
  target.append(document.createTextNode(txt.slice(cursor)));
@@ -193,6 +197,7 @@ document.addEventListener('click',e=>{
  if(button?.dataset.mode&&!button.disabled){readerMode=button.dataset.mode;draw()}
  if(button?.classList.contains('mobile')){const expanded=$('nav').classList.toggle('open');button.setAttribute('aria-expanded',expanded)}
  if(e.target.closest('nav a,.brand'))$('nav').classList.remove('open');
+ if(!e.target.closest('.word,#tip'))document.querySelector('#tip')?.remove();
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('nav')?.classList.remove('open');$('.mobile')?.setAttribute('aria-expanded','false')}});
 window.addEventListener('hashchange',()=>{query=category='';readerMode='sr';draw();scrollTo(0,0)});

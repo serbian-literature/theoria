@@ -4377,7 +4377,7 @@
         "note": "Ivanjsko cveće, yellow flowers associated with midsummer and the feast of the Nativity of St. John the Baptist; in this poem the botanical title points to lady’s bedstraw."
       },
       {
-        "term": "pastiche",
+        "term": "pastiches",
         "note": "An imitation of another writer’s style. Skerlić’s final judgment is that Marković’s sincerity and individuality outweigh her occasional imitation of Ilić."
       }
     ]
@@ -11621,7 +11621,10 @@
       },
       {
         "term": "kmet",
-        "note": "A dependent cultivator occupying another person’s estate under the Bosnian agrarian tenure system. The term has a specific legal and economic meaning here and is retained rather than equated exactly with medieval European serfdom."
+        "note": "A dependent cultivator occupying another person’s estate under the Bosnian agrarian tenure system. The term has a specific legal and economic meaning here and is retained rather than equated exactly with medieval European serfdom.",
+        "aliases": [
+          "kmets"
+        ]
       },
       {
         "term": "agas",
