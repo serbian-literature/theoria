@@ -6296,12 +6296,12 @@
     "death": 1914,
     "title_sr": "Милан Будисављевић",
     "title_latn": "Milan Budisavljević",
-    "date_or_collection": "1926",
+    "date_or_collection": "1899",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete original review; manually transcribed and collated, independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
     "source_edition": "Historical volume 1926, PDF pages 154–165; verified article boundaries against printed titles",
@@ -6313,11 +6313,308 @@
     "bytes": 30512,
     "sha256": "f4949267d45786f01ca157bb69addc4f70985522fdeade7496e673249ab90671",
     "sr_path": "corpus/sr/T226.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T226.txt",
+    "translation_status": "complete",
     "source_sha256": "41dca576290280198628538593fb0a38e608314c65a446166d998ebc026ea3f0",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Full 1899 original and 1926 reprint visually compared; original title and signature restored, reprint omissions and errors corrected. All dialogue and Shevchenko verse retained. The frontier title Berichter is provisionally glossed.",
+    "sr_reading_path": "corpus/sr_reading/T226.txt",
+    "reading_sha256": "c4f6da59b198cc317510b981fe8bd1578ded057313513807baeddfbe3e17514b",
+    "reading_words": 2874,
+    "reading_source_url": "https://pretraziva.rs/show/delo/1899-04-01/488",
+    "reading_scope": "Complete review of Bijedni ljudi, Delo XXII (1899), pp. 481–487 (scan 488–494), manually transcribed and collated with Pisci i knjige VIII (1926), pp. 152–163 (scan 154–165). Original bibliographic heading and signature restored; all dialogue and verse retained. Edition variants documented. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит приказ збирке Биједни људи, Дело XXII (1899), стр. 481–487 (снимци 488–494), ручно преписан и упоређен с Писцима и књигама VIII (1926), стр. 152–163 (снимци 154–165). Враћени изворни библиографски наслов и потпис; сачувани сви дијалози и стихови. Забележене разлике у издањима. Независна стручна редактура предстоји.",
+    "title_en": "Milan Budisavljević: Wretched People",
+    "translation_source_sha256": "c4f6da59b198cc317510b981fe8bd1578ded057313513807baeddfbe3e17514b",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Wretched People",
+        "note": "Bijedni ljudi (1899), a collection of short stories by Milan Budisavljević (1874–1928), set chiefly in Lika. Skerlić's review appeared in Delo XXII (1899), pp. 481–487.",
+        "source": "https://pretraziva.rs/show/delo/1899-04-01/488"
+      },
+      {
+        "term": "Dream books",
+        "note": "Sanovnici: popular manuals for interpreting dreams, sometimes combined with fortune-telling from birth signs."
+      },
+      {
+        "term": "Popović Brothers",
+        "note": "A Serbian publishing and bookselling enterprise in Novi Sad; its popular publications provide the opening joke."
+      },
+      {
+        "term": "across the border",
+        "note": "Preko, literally “across”: from the Kingdom of Serbia, a conventional designation for Serb-inhabited lands across the Sava and Danube in Austria-Hungary."
+      },
+      {
+        "term": "P. Marković",
+        "note": "Pavle Marković Adamov (1855–1907), short-story writer, founder and first editor of Brankovo kolo."
+      },
+      {
+        "term": "Branko's Circle",
+        "note": "Brankovo kolo, literary journal established in Sremski Karlovci in 1895 and named for poet Branko Radičević. Budisavljević later became its editor."
+      },
+      {
+        "term": "first-step bread",
+        "note": "Postupaonica, a ceremonial bread or cake made when a child begins walking; the image emphasizes literary apprenticeship."
+      },
+      {
+        "term": "Turgenev",
+        "note": "Ivan Sergeyevich Turgenev (1818–1883), Russian novelist and short-story writer. Skerlić distinguishes imitation of his manner from learning his humane realism."
+      },
+      {
+        "term": "A Sportsman's Sketches",
+        "note": "Zapiski okhotnika (1852), variously translated as A Hunter’s Sketches, A Sportsman's Notebook or Sketches from a Hunter's Album. A cycle of narratives exposing life under Russian serfdom."
+      },
+      {
+        "term": "barin",
+        "note": "Russian term for a master or gentleman, particularly a landowner."
+      },
+      {
+        "term": "maidservants' quarters",
+        "note": "The historical Serbian transcription дјевичаји represents the Russian devich'ya, the room occupied by female servants on an estate."
+      },
+      {
+        "term": "samovar",
+        "note": "A metal vessel for heating water for tea, emblematic of Russian domestic life."
+      },
+      {
+        "term": "Yermolay",
+        "note": "A recurring hunting companion of Turgenev's narrator; featured in “Yermolay and the Miller's Wife.”"
+      },
+      {
+        "term": "kaftan",
+        "note": "A long coat; the Serbian text specifically describes a German-style kaftan."
+      },
+      {
+        "term": "muzhiks",
+        "note": "Russian muzhik, a peasant man, often a serf in the period depicted."
+      },
+      {
+        "term": "Hamlets of the Shchigrov district",
+        "note": "An allusion to Turgenev's “Hamlet of the Shchigrov District,” in A Sportsman's Sketches. The original 1899 text reads округа (district), correcting the later reprint's скруга.",
+        "source": "https://pretraziva.rs/show/delo/1899-04-01/489"
+      },
+      {
+        "term": "Oryol Governorate",
+        "note": "Imperial Russian province centred on Oryol, the region in which Turgenev grew up."
+      },
+      {
+        "term": "tarantasses",
+        "note": "Tarantas, a Russian horse-drawn travelling carriage, commonly with a long wooden undercarriage."
+      },
+      {
+        "term": "St Elijah's Day",
+        "note": "Ilindan: Orthodox feast of Prophet Elijah, falling in the hot summer season (20 July Julian calendar)."
+      },
+      {
+        "term": "kum",
+        "note": "A ritual kinship term; a godfather, wedding sponsor, or member of the corresponding reciprocal relationship."
+      },
+      {
+        "term": "Berichter",
+        "note": "The quoted frontier administrative title берихтер appears to derive from German Richter (judge), possibly a contraction or local adaptation of a judicial title. Exact office not identified with certainty."
+      },
+      {
+        "term": "Lika",
+        "note": "Mountainous region of present-day Croatia, historically a part of the Habsburg Military Frontier and home to substantial Serbian and Croatian populations."
+      },
+      {
+        "term": "In the Birch Glade",
+        "note": "Na Brezovoj Poljani, Budisavljević’s story. Both editions later refer to Bregova Poljana, apparently a typographical variant, retained in that passage."
+      },
+      {
+        "term": "The Rendezvous",
+        "note": "Svidanie (The Meeting), Turgenev’s story of a servant’s farewell to Akulina."
+      },
+      {
+        "term": "The Office",
+        "note": "Kontora, another story in Turgenev’s cycle; the narrator overhears conversations in an estate office."
+      },
+      {
+        "term": "Bezhin Meadow",
+        "note": "Bezhin lug, Turgenev’s celebrated story of boys recounting supernatural tales around a night fire while watching horses."
+      },
+      {
+        "term": "On Black Peak",
+        "note": "Na Crnom Vrhu, a story by Budisavljević."
+      },
+      {
+        "term": "Death",
+        "note": "Smert', Turgenev’s story, which includes a fatal accident in a forest."
+      },
+      {
+        "term": "Shades",
+        "note": "Sjeni, Budisavljević’s story."
+      },
+      {
+        "term": "Little Vila",
+        "note": "Vila: a female supernatural being in South Slavic oral tradition, often associated with mountains, forests and waters."
+      },
+      {
+        "term": "raskovnik",
+        "note": "A legendary plant believed to open locks or reveal concealed treasure; a recurrent motif in Balkan folklore."
+      },
+      {
+        "term": "Trishka",
+        "note": "A figure in the boys' eschatological folklore in Bezhin Meadow, identified here as the Antichrist."
+      },
+      {
+        "term": "Laza Lazarević",
+        "note": "Laza K. Lazarević (1851–1891), Serbian physician and realist short-story writer."
+      },
+      {
+        "term": "Janko Veselinović",
+        "note": "Serbian realist writer (1862–1905), best known for rural tales and the novel Hajduk Stanko."
+      },
+      {
+        "term": "The Borić Orphans",
+        "note": "Borića Sirote, literally the poor or orphaned members of the Borić family; the story's dialectal title has been retained in Serbian."
+      },
+      {
+        "term": "devotional prints",
+        "note": "Kontrafe, from a Germanic term for pictures or portraits; here inexpensive devotional pictures of guardian angels."
+      },
+      {
+        "term": "First Time at Matins with My Father",
+        "note": "Prvi put s ocem na jutrenje, Lazarević's famous story of a family crisis and moral reconciliation."
+      },
+      {
+        "term": "Šabac",
+        "note": "Town on the Sava River in western Serbia."
+      },
+      {
+        "term": "Bregova Poljana",
+        "note": "Both historical editions have Bregova here although the story is named Brezova Poljana elsewhere. The inconsistent form is preserved."
+      },
+      {
+        "term": "précieuse",
+        "note": "French term for a woman given to affected refinement; recalls Molière’s satire Les Précieuses ridicules (1659)."
+      },
+      {
+        "term": "opanci",
+        "note": "Traditional Balkan shoes, typically leather, often fastened with straps."
+      },
+      {
+        "term": "At Night",
+        "note": "U Noći, Budisavljević’s short story."
+      },
+      {
+        "term": "Othello",
+        "note": "Shakespeare, Act V scene ii: Othello attributes human madness to the moon approaching too near the earth. Skerlić paraphrases rather than quotes the English text verbatim."
+      },
+      {
+        "term": "Delobelles",
+        "note": "Alludes to the theatrical Delobelle in Alphonse Daudet's novel Fromont jeune et Risler aîné (1874), a model of affected theatricality."
+      },
+      {
+        "term": "Lady Peasant",
+        "note": "Pushkin's Baryshnya-krest'yanka (1830), also translated as The Squire's Daughter; a young noblewoman disguises herself as a peasant."
+      },
+      {
+        "term": "local colour",
+        "note": "A central realist critical principle: specific customs, speech, landscape and social circumstances that make a literary place recognizably individual."
+      },
+      {
+        "term": "Mačva",
+        "note": "Lowland district of northwestern Serbia between the Sava and Drina rivers, a setting for realist rural fiction."
+      },
+      {
+        "term": "Matavulj",
+        "note": "Simo Matavulj (1852–1908), realist novelist and short-story writer noted for his portrayals of Dalmatian, Montenegrin and Serbian life."
+      },
+      {
+        "term": "benevreci",
+        "note": "Regional close-fitting woollen trousers, part of traditional men's dress in Lika and adjacent regions. The 1899 printing uses a variant spelling."
+      },
+      {
+        "term": "lje",
+        "note": "A regional speech particle of emphasis; often roughly equivalent to “indeed” or “surely.”"
+      },
+      {
+        "term": "regbi",
+        "note": "Regional contraction meaning “one would say” (reklo bi se)."
+      },
+      {
+        "term": "In the Blizzard",
+        "note": "U Mećavi, Budisavljević’s story."
+      },
+      {
+        "term": "Jakov Skenčić",
+        "note": "Title and name of a character in another story in the collection."
+      },
+      {
+        "term": "Poor Folk",
+        "note": "Dostoevsky’s first novel (1846), Bednye lyudi; the title is closely related semantically to Bijedni ljudi."
+      },
+      {
+        "term": "Gloomy People",
+        "note": "Хмурые люди (1890), Anton Chekhov's collection of stories; Skerlić remarks on the echo of the title, not necessarily a direct borrowing."
+      },
+      {
+        "term": "zadruga",
+        "note": "The traditional South Slavic extended-family household, with shared property and labour; Skerlić treats it as the matrix of rural fiction, not as an unchanging social ideal."
+      },
+      {
+        "term": "Arcadia",
+        "note": "Ancient Greek region conventionally imagined in European pastoral literature as a place of rural innocence and happiness."
+      },
+      {
+        "term": "Marie Antoinette",
+        "note": "The French queen (1755–1793), whose stylized rural retreat at Versailles became a symbol of aristocratic pastoral fantasy."
+      },
+      {
+        "term": "Trianon",
+        "note": "The royal retreat at Versailles, including Marie Antoinette's model hamlet. The milking anecdote is Skerlić's satirical evocation of this pastoral ideal."
+      },
+      {
+        "term": "double flutes",
+        "note": "Dvojnice, a traditional double-pipe wind instrument."
+      },
+      {
+        "term": "Montagues and Capulets",
+        "note": "Feuding families in Shakespeare’s Romeo and Juliet; used ironically because the literary village feuds end happily."
+      },
+      {
+        "term": "rakija",
+        "note": "Fruit brandy, often plum-based, customary throughout the Balkans."
+      },
+      {
+        "term": "Mihajlo Sretenović",
+        "note": "Serbian author especially associated with rural stories and writing for young readers."
+      },
+      {
+        "term": "Milić Radovanović",
+        "note": "Serbian writer cited here as an exponent of idealized descriptions of village life."
+      },
+      {
+        "term": "peasant race",
+        "note": "The period expression rasa seljačka refers here to the peasantry as an idealized social stock or group, reflecting Skerlić’s historical rhetoric rather than a biological classification."
+      },
+      {
+        "term": "Taras Shevchenko",
+        "note": "Ukrainian poet and artist (1814–1861), a central figure in Ukrainian literary culture. The three lines are preserved in the historical Serbian rendering of Ukrainian; the English gloss follows their meaning."
+      },
+      {
+        "term": "Daphnises and Chloes",
+        "note": "Allusion to the pastoral romance Daphnis and Chloe, by Longus, conventionally dated to the Roman imperial period."
+      },
+      {
+        "term": "serfdom",
+        "note": "Krepostnoye pravo, the Russian legal system binding peasants to landlords; abolished in the Russian Empire in 1861."
+      },
+      {
+        "term": "Zola",
+        "note": "Émile Zola (1840–1902), French novelist and theorist of naturalism, notably author of La Terre (1887)."
+      },
+      {
+        "term": "Maupassant",
+        "note": "Guy de Maupassant (1850–1893), French short-story writer; Skerlić contrasts the French naturalists’ manner of portraying rural life with Budisavljević's sympathy."
+      },
+      {
+        "term": "credit side of the ledger",
+        "note": "The Serbian primanje is an accounting metaphor: the literary work may be entered as a gain or receipt rather than a loss."
+      }
+    ]
   },
   {
     "id": "T227",
