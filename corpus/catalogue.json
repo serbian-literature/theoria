@@ -6586,11 +6586,221 @@
     "bytes": 24932,
     "sha256": "452cc86640b04718b4dbd6fbb1ee27c78976b858694feff3e617a88c3e9118a1",
     "sr_path": "corpus/sr/T214.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T214.txt",
+    "translation_status": "complete",
     "source_sha256": "5151bde6aa25ad0f3a64f43fd33830b485ee12e34036eaa58e155ea94e47fa71",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All historical pages transcribed by eye; historical spellings and linguistic examples retained. Independent scholarly review pending.",
+    "sr_reading_path": "corpus/sr_reading/T214.txt",
+    "reading_sha256": "28c58138cba74f7537d157c5785cc00114c85cd4185957a044096cf80a3b9e98",
+    "reading_words": 2204,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Complete Pisci i knjige V, Belgrade 1911, print pp.49–60, aggregate physical pp.221–232. Manually transcribed entirety, original quotations, verse, historical forms, two author notes. Independent second collation pending.",
+    "reading_scope_sr": "Целовито издање Писци и књиге V (1911), стр. 49–60, снимци 221–232. Ручно преписан цео текст, стихови, цитати, историјски облици и обе ауторове напомене. Друга колација предстоји.",
+    "title_en": "Nikanor Grujić",
+    "translation_source_sha256": "28c58138cba74f7537d157c5785cc00114c85cd4185957a044096cf80a3b9e98",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Nikanor Grujić",
+        "note": "Milutin Grujić (1810–1887), Serbian poet, prelate and public speaker; Bishop of Pakrac from 1861. He was a corresponding member of the Society of Serbian Letters and Serbian Learned Society.",
+        "source": "https://www.sanu.ac.rs/en/member/grujic-nikanor/"
+      },
+      {
+        "term": "Karlovci Gymnasium",
+        "note": "The historic secondary school in Sremski Karlovci, then a centre of Serbian cultural and ecclesiastical life within Austria-Hungary."
+      },
+      {
+        "term": "Yugoslav Academy of Sciences and Arts",
+        "note": "Scholarly institution founded in Zagreb in 1866, now the Croatian Academy of Sciences and Arts. Its Rad published original research."
+      },
+      {
+        "term": "Bogoslovski Glasnik",
+        "note": "Theological Herald, a Serbian Orthodox theological periodical in Sremski Karlovci."
+      },
+      {
+        "term": "Njegoš",
+        "note": "Petar II Petrović-Njegoš (1813–1851), Montenegrin prince-bishop, poet and author of The Mountain Wreath."
+      },
+      {
+        "term": "Joksim Nović Otočanin",
+        "note": "Serbian Romantic poet (1807–1868); Otočanin refers to his origin in Otočac."
+      },
+      {
+        "term": "Đorđe Maletić",
+        "note": "Serbian poet, critic and theatrical figure (1816–1888), among the writers who cultivated classical and didactic poetry."
+      },
+      {
+        "term": "Jovan Subotić",
+        "note": "Serbian poet, writer and political figure (1817–1886), active in the Habsburg lands."
+      },
+      {
+        "term": "Matija Ban",
+        "note": "Dalmatian-born poet and playwright (1818–1903), active in Serbia."
+      },
+      {
+        "term": "Ognjeslav Utješenović Ostrožinski",
+        "note": "South Slavic poet and public official (1817–1890), associated with nineteenth-century national revival."
+      },
+      {
+        "term": "Vasa Živković",
+        "note": "Serbian poet and Orthodox priest (1819–1891), whose lyric poems frequently drew on the vernacular."
+      },
+      {
+        "term": "momentous year 1847",
+        "note": "The conventional turning point in the success of Vuk Karadžić's language reform: 1847 saw Radičević's Poems and Vuk's New Testament, among other important publications. Skerlić disputes the exaggerated claim that the transition happened overnight."
+      },
+      {
+        "term": "Alcaic metre",
+        "note": "Classical lyric stanza associated with the Greek poet Alcaeus and used in Latin by Horace; an example of the classical metres cultivated by learned poets."
+      },
+      {
+        "term": "Slavonic-Serbian",
+        "note": "The mixed literary language of many eighteenth- and early nineteenth-century Serbian authors, drawing on Church Slavonic, Russian and Serbian."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904), Serbian lyric poet much admired for his mastery of the vernacular."
+      },
+      {
+        "term": "Đura Jakšić",
+        "note": "Serbian Romantic poet, painter and dramatist (1832–1878)."
+      },
+      {
+        "term": "Serbski Narodni List",
+        "note": "Serbian People's Gazette, literary periodical edited by Teodor Pavlović in Pest in the nineteenth century."
+      },
+      {
+        "term": "Pécs",
+        "note": "Hungarian city known in Serbian as Pečuj, where Grujić studied philosophy and law."
+      },
+      {
+        "term": "Teodor Pavlović",
+        "note": "Serbian journalist and cultural organiser (1804–1854), prominent in Matica Srpska."
+      },
+      {
+        "term": "Fruška Gora",
+        "note": "Wooded mountain range in Srem south of the Danube, known for its Orthodox monasteries."
+      },
+      {
+        "term": "Baranya",
+        "note": "Historical region between the Danube and Drava, now divided between Hungary and Croatia. Grujić was born in Lipova (Lippó)."
+      },
+      {
+        "term": "Jadar",
+        "note": "Region of western Serbia, associated with Vuk Karadžić's native dialect."
+      },
+      {
+        "term": "Mušicki",
+        "note": "Lukijan Mušicki (1777–1837), poet and bishop, famous for odes using classical verse forms."
+      },
+      {
+        "term": "Davorje",
+        "note": "Jovan Sterija Popović's collection of reflective and didactic verse, published in 1854."
+      },
+      {
+        "term": "Sedmica",
+        "note": "The Week, a Serbian literary periodical published in Novi Sad in the 1850s."
+      },
+      {
+        "term": "Vojvodina",
+        "note": "Here the Serbian political and territorial aspirations of 1848 and their aftermath under Habsburg rule."
+      },
+      {
+        "term": "Saint Sava",
+        "note": "Rastko Nemanjić, first archbishop of the autocephalous Serbian Church, a central figure of Serbian ecclesiastical and cultural history. Grujić's epic appeared in 1861."
+      },
+      {
+        "term": "May Assembly",
+        "note": "Assembly of Serbian representatives at Sremski Karlovci in May 1848, asserting Serbian political and ecclesiastical claims during the Habsburg revolutions."
+      },
+      {
+        "term": "Slav Congress in Prague",
+        "note": "Congress held in June 1848 to discuss the position and political aspirations of Slav peoples in the Austrian Empire."
+      },
+      {
+        "term": "Josif Rajačić",
+        "note": "Serbian Orthodox metropolitan and patriarch (1785–1861), prominent at the May Assembly of 1848."
+      },
+      {
+        "term": "Archimandrite of Krušedol",
+        "note": "Archimandrite is a senior monastic rank; Krušedol is a major Serbian Orthodox monastery on Fruška Gora."
+      },
+      {
+        "term": "Ľudovít Štúr",
+        "note": "Slovak writer, philologist and national leader (1815–1856), instrumental in the codification of the Slovak literary language."
+      },
+      {
+        "term": "the Uprising",
+        "note": "Buna, the revolutionary upheaval of 1848 among Serbs in the Habsburg lands."
+      },
+      {
+        "term": "ecclesiastical-national life",
+        "note": "The phrase refers to the interlinked religious institutions, schools and political rights of the Serbian Orthodox community under Habsburg rule."
+      },
+      {
+        "term": "Zion of the Serbian people",
+        "note": "A metaphor for Sremski Karlovci as the centre of the Serbian Orthodox hierarchy north of the Sava and Danube."
+      },
+      {
+        "term": "consistories",
+        "note": "Ecclesiastical administrative or judicial councils."
+      },
+      {
+        "term": "Srb-Milutin",
+        "note": "Grujić's literary pseudonym, combining Serbian identity and his secular name Milutin.",
+        "source": "https://www.sanu.ac.rs/en/member/grujic-nikanor/"
+      },
+      {
+        "term": "eminens",
+        "note": "Latin for eminent or outstanding; praeclarum below is another Latin expression of high academic distinction."
+      },
+      {
+        "term": "Metropolitan Stanković",
+        "note": "Stefan Stanković (1788–1841), Metropolitan of Karlovci from 1837."
+      },
+      {
+        "term": "Ban Coronini",
+        "note": "Johann Baptist Coronini-Cronberg (1794–1880), Habsburg officer and Ban of Croatia-Slavonia from 1859 to 1860."
+      },
+      {
+        "term": "Primětve",
+        "note": "Grujić's 1852 critical remarks on Vuk Karadžić's 1847 translation of the New Testament. The historical title is printed Примѣтве in this review; the letter ѣ is retained in the transliteration.",
+        "source": "https://www.enciklopedija.hr/clanak/grujic-nikanor"
+      },
+      {
+        "term": "slavensko (Slavonic)",
+        "note": "The author's quotation distinguishes two Serbian forms for Slavic identity, slavensko and slovensko, which cannot be conveyed by the same English word. Carniola is the historic region centred on modern Slovenia; the quoted linguistic argument reflects Grujić's view."
+      },
+      {
+        "term": "Roman propaganda",
+        "note": "An allusion to the Catholic ecclesiastical authorities and the suspicion of Catholic proselytism, which Vuk rejects."
+      },
+      {
+        "term": "Homo homini lupus, femina feminae lupior, clericus clerico lupissimus!",
+        "note": "Literally: 'Man is a wolf to man, woman more of a wolf to woman, cleric most of a wolf to cleric!' The playful comparative and superlative are part of the Latin proverb as quoted."
+      },
+      {
+        "term": "Sava Mrkalj",
+        "note": "Serbian philologist and reformer (1783–1833), whose 1810 alphabet reform preceded Karadžić's; his monastic name was Julian."
+      },
+      {
+        "term": "Srpski Sion",
+        "note": "Serbian Zion, a church periodical published in Sremski Karlovci."
+      },
+      {
+        "term": "captatio benevolentiae",
+        "note": "Classical rhetorical term for the opening appeal designed to win the audience's goodwill."
+      },
+      {
+        "term": "ambo",
+        "note": "Raised place in a church from which readings and sermons are delivered."
+      },
+      {
+        "term": "“лат. ода”",
+        "note": "The Serbian abbreviations intentionally preserved in this passage are what the critic objects to in literary scholarship; English glosses accompany each."
+      }
+    ]
   },
   {
     "id": "T220",
@@ -9302,14 +9512,15 @@
     "translation_status": "not_started",
     "source_sha256": "a81c94b6570a774c46e2e94592d0c876585e045e6669fa54d22bc3793dc89307",
     "editorial_status": "new_ocr_reading_draft",
-    "editorial_note": "Fresh Tesseract Serbian best-model OCR on 206 scanned pages. Manual collation of first three source pages, removal of repeated page furniture, paragraph reflow and lexicon-confirmed line-break correction. This is a substantially more legible reading draft, not a fully collated text. Original scan misses printed pages 204–205 in notes; missing pages must be sourced before declaring complete English translation.",
+    "editorial_note": "Restored missing leaves using a separate copy of the same 1906 edition; manually collated notes III–VI, including all parallel quotations, bibliography and errata. Earlier preface/lecture opener manually checked; main OCR still needs collation.",
     "ocr_review_priority": "severe",
     "sr_reading_path": "corpus/sr_reading/T130.txt",
-    "reading_sha256": "178269c40f8f3a89493e51b449e33927e42e2c9d32092a81f0b4eed054388570",
-    "reading_words": 42558,
+    "reading_sha256": "e78386339c3e484fdd277266c408966b3dd107e0931da169ba11e809507f0300",
+    "reading_words": 43092,
     "reading_source_url": "https://archive.org/details/izknjievnosti00popogoog",
-    "reading_scope": "New Serbian-Cyrillic OCR of the author’s preface, six studies and notes from the 1906 scan, PDF pp. 14–219. Preface and opening lecture page (three scan pages) checked by eye; remaining pages are not yet individually collated. Printed pages 204–205 of the notes are missing from this scan; omission is explicitly marked. Residual recognition errors remain.",
-    "reading_scope_sr": "Novi OCR na srpskoj ćirilici iz predgovora, šest studija i napomena iz 1906 (PDF str. 14–219). Predgovor i prva strana prvog predavanja provereni su prema slici; ostale strane još nisu pojedinačno lektorisane. Štampane strane 204–205 u napomenama nedostaju u ovom skenu; praznina je izričito obeležena. Preostale OCR greške treba proveriti."
+    "reading_scope": "New OCR draft of 1906 author preface, six studies, and notes; previously missing pp.204–205 supplied and pp.203–206 manually collated from alternate copy of same edition (physical 209–212): https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1906-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-1.pdf. Residual OCR errors in uncollated pages.",
+    "reading_scope_sr": "OCR predgovora, šest studija i napomena iz 1906; ranije nedostajuće štampane str. 204–205 obnovljene, a str. 203–206 ručno prepisane prema drugom primerku istog izdanja (PDF 209–212). Preostale strane zahtevaju kolaciju.",
+    "reading_revision_urls": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1906-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-1.pdf"
   },
   {
     "id": "T277",
@@ -10897,7 +11108,7 @@
     "category": "Social and political theory",
     "topic": "",
     "acquisition_status": "full_text",
-    "status": "Digital text acquired; source lacunae require collation before release of a complete translation.",
+    "status": "Whole four-chapter work acquired, author footnote restored; paragraph collation pending.",
     "quality": "Existing online transcription; verify spelling, source edition and notes",
     "source_url": "https://www.marxists.org/srpshrva/biblioteka/markovic/index2.htm",
     "source_edition": "MIA Serbian Latin-script edition, all source-listed chapters collected",
@@ -10909,11 +11120,229 @@
     "bytes": 70534,
     "sha256": "84e07803340df458bd5103344da4bd9c4a7c539ec5c361d961eebdfe4d9c707f",
     "sr_path": "corpus/sr/T256.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T256.txt",
+    "translation_status": "complete",
     "source_sha256": "e7d05e59d60086661aa8f492dde2b73f7d37a076280df4d55cadd9ccc5ea8677",
-    "editorial_status": "incomplete_source",
-    "editorial_note": "Five original footnote markers are present without their note bodies; original edition needed to restore notes and paragraph structure."
+    "editorial_status": "source_note_restored_pending_collation",
+    "editorial_note": "Original author footnote to Quetelet verified from collected edition; non-author editorial markers identified, four chapters entire. Paragraph formatting awaits original source collation.",
+    "sr_reading_path": "corpus/sr_reading/T256.txt",
+    "reading_sha256": "d650bd41d56142afb6fc328fe82a616127b30cf4ff59e872d99fd29ebdcef281",
+    "reading_words": 11509,
+    "reading_source_url": "https://www.marxists.org/srpshrva/biblioteka/markovic/index2.htm",
+    "reading_scope": "Full four chapters from 1869 publication, digital transcription; missing sole original author note restored from Celokupna dela II (1987), p.29. Four other references were modern editorial notes, renumbered and distinguished; chapter navigation labels removed. Paragraph structure still needs source collation.",
+    "reading_scope_sr": "Četiri cela poglavlja iz 1869; izvorna fusnota obnovljena prema Celokupnim delima II (1987), str. 29; četiri kasnije uredničke oznake razdvojene od autorove fusnote. Uklonjeni ponovljeni navigacioni naslovi. Stavove još treba kolacionirati.",
+    "reading_revision_urls": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/348_Markovic%20Svetozar%20Celokupna%20dela%20II%20Narodna%20Knjiga%201987.pdf",
+    "title_en": "Serbian Deceptions",
+    "translation_source_sha256": "d650bd41d56142afb6fc328fe82a616127b30cf4ff59e872d99fd29ebdcef281",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Serbian Deceptions",
+        "note": "Srpske obmane, originally published under the signature “A Serb from the Principality,” in Zastava, nos. 116–119, October 1869. The English translation follows the complete four-part MIA transcription, checked against the 1987 collected edition for missing author-note provenance.",
+        "source": "https://www.marxists.org/srpshrva/biblioteka/markovic/index2.htm"
+      },
+      {
+        "term": "Parties rule in the world",
+        "note": "The central premise of Marković’s political analysis: popular sovereignty requires critical assessment of political institutions and party programmes rather than merely assent to representative bodies."
+      },
+      {
+        "term": "suffrage universel",
+        "note": "French: universal suffrage. In the French Second Empire universal male suffrage was used in plebiscites."
+      },
+      {
+        "term": "In 1852 in France",
+        "note": "Louis-Napoléon Bonaparte, Napoleon III (1808–1873), established the Second Empire following a plebiscite in November 1852. The quoted numbers and political judgements are Marković’s."
+      },
+      {
+        "term": "Water at 80 degrees",
+        "note": "The source gives 80-k. without a stated modern scale. Water’s boiling point depends on pressure; the number is reproduced as transmitted, not silently converted."
+      },
+      {
+        "term": "Physique sociale, par Quetelet",
+        "note": "The original author’s note, recovered from Celokupna dela II (1987), p. 29. Adolphe Quetelet (1796–1874), Belgian statistician, applied quantitative methods to social phenomena.",
+        "source": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/348_Markovic%20Svetozar%20Celokupna%20dela%20II%20Narodna%20Knjiga%201987.pdf"
+      },
+      {
+        "term": "the voice of the people is the voice of God",
+        "note": "Vox populi, vox Dei, a Latin proverb about popular authority; the author rejects an absolute inference from it."
+      },
+      {
+        "term": "St Andrew's Assembly",
+        "note": "Svetoandrejska skupština, December 1858, which deposed Prince Alexander Karađorđević and restored Prince Miloš Obrenović."
+      },
+      {
+        "term": "the Obrenović dynasty",
+        "note": "One of the principal Serbian ruling dynasties of the nineteenth century, rival to the Karađorđević dynasty."
+      },
+      {
+        "term": "the old age of arbitrary chieftains",
+        "note": "Source kabadahijsko vreme evokes the kabadahiye, a term for violent chiefs or tyrannical local potentates of Ottoman origin."
+      },
+      {
+        "term": "“interregnum”[2]",
+        "note": "Period between Alexander Karađorđević’s removal in December 1858 and Miloš Obrenović assuming the restored throne in January 1859. The collected edition’s modern editorial note 41 discusses the temporary Regency; no authorial text is claimed here."
+      },
+      {
+        "term": "“red piping”[3]",
+        "note": "The source crvena vipuška refers to red edging on official uniforms, used here as a figure for the uniformed authorities. Compare the collected edition’s editorial note 42."
+      },
+      {
+        "term": "Peter I, Frederick II or Napoleon I",
+        "note": "Peter the Great of Russia, Frederick the Great of Prussia and Napoleon Bonaparte, examples of strong individual sovereigns in the author’s argument."
+      },
+      {
+        "term": "Dušan's crown",
+        "note": "The crown of medieval Serbian Emperor Stefan Dušan (r. 1331–1355), invoked symbolically in nineteenth-century dynastic politics."
+      },
+      {
+        "term": "“Marinović–Garašanin” and “Hristić–Cukić” ministries",
+        "note": "Serbian officials Jovan Marinović, Ilija Garašanin, Nikola Hristić and Kosta Cukić, associated with the governments of Prince Mihailo in the 1860s."
+      },
+      {
+        "term": "Prince Mihailo",
+        "note": "Mihailo Obrenović (1823–1868), prince of Serbia 1839–1842 and 1860–1868."
+      },
+      {
+        "term": "Transfiguration Assembly",
+        "note": "Preobraženska skupština of August 1861, which enacted significant laws of the Mihailo regime."
+      },
+      {
+        "term": "Karađorđević",
+        "note": "Here the rule of Alexander Karađorđević, prince of Serbia, 1842–1858."
+      },
+      {
+        "term": "Macedonia, Rumelia and Bulgaria",
+        "note": "Geographical designations for regions under Ottoman rule in the nineteenth century, not necessarily identical to present-day state borders."
+      },
+      {
+        "term": "The Great Serb and the Idler",
+        "note": "Srbenda i gotovan, pamphlet by Vladimir Jovanović (Novi Sad, 1864), p. 20, identified by the collected edition’s modern note 46. Srbenda is a colloquial term for an ostentatiously patriotic Serb; gotovan denotes someone living off others."
+      },
+      {
+        "term": "V. Jakšić",
+        "note": "Vladimir Jakšić (1824–1899), pioneer of Serbian state statistics. The collected edition associates the figures with Državopis, II (1865), pp. 77–83; the author himself cautions that the numbers are uncertain."
+      },
+      {
+        "term": "Wallachian",
+        "note": "Historical term for the people of Wallachia, in present-day Romania."
+      },
+      {
+        "term": "has obtained the towns",
+        "note": "Refers to the Serbian principality’s acquisition of Ottoman-held fortresses in the 1860s."
+      },
+      {
+        "term": "the Topčider catastrophe.[5]",
+        "note": "The assassination of Prince Mihailo Obrenović in 1868 at Topčider. See the modern editorial gloss 49 in the collected edition."
+      },
+      {
+        "term": "the North American Union",
+        "note": "The United States during the American Civil War (1861–1865)."
+      },
+      {
+        "term": "Mr Hristić",
+        "note": "Nikola Hristić (1818–1911), Serbian politician and minister of internal affairs under Prince Mihailo."
+      },
+      {
+        "term": "Mr Ristić",
+        "note": "Jovan Ristić (1831–1899), member of the regency for the minor Prince Milan Obrenović after Mihailo’s death."
+      },
+      {
+        "term": "St Nicholas Committee",
+        "note": "Nikoljski odbor, the constitutional preparatory committee named for St Nicholas’s Day, when its work began in December 1868."
+      },
+      {
+        "term": "the new constitution",
+        "note": "The Regency Constitution of the Serbian Principality, adopted in 1869. The extracts quoted are those printed by Marković and his online source, not a substitute for the authoritative historical constitutional document."
+      },
+      {
+        "term": "Aleks. Nikolajević",
+        "note": "The deputy for Požarevac cited by Marković during constitutional debates; Mihailo Stajkovac represented Smederevo."
+      },
+      {
+        "term": "two hundred thousand ducats",
+        "note": "A historic coin and monetary unit; the text retains the original amounts without present-day conversion."
+      },
+      {
+        "term": "the old Byzantine Empire",
+        "note": "The episode with the conflicting theologians is told as a political analogy by Marković, not independently authenticated."
+      },
+      {
+        "term": "Zastava",
+        "note": "Serbian political newspaper published in Novi Sad, founded in 1866 and edited by Svetozar Miletić."
+      },
+      {
+        "term": "Vidovdan",
+        "note": "Serbian political newspaper cited here for its proposal on press control."
+      },
+      {
+        "term": "Court of Cassation",
+        "note": "A high court concerned with review of legal judgements."
+      },
+      {
+        "term": "justice of the peace",
+        "note": "Russian mirovoy sudya, a local judicial office introduced under the 1864 judicial reforms."
+      },
+      {
+        "term": "mirovy syezd",
+        "note": "Russian mirovoy syezd, a district assembly of justices of the peace. The historical description is Marković’s account."
+      },
+      {
+        "term": "Robespierre",
+        "note": "Maximilien Robespierre (1758–1794), revolutionary French political figure invoked as an alarmist analogy."
+      },
+      {
+        "term": "the zemstvo assemblies",
+        "note": "Local self-governing bodies introduced in the Russian Empire in 1864. Source ženskih zborova in this passage is an evident transcription error for zemskih zborova, as confirmed by the surrounding wording."
+      },
+      {
+        "term": "“glasnye”",
+        "note": "Russian glasnye, elected members of zemstvo bodies. Marković here describes their function in his argument about local government."
+      },
+      {
+        "term": "Vyatka",
+        "note": "Vyatka Governorate, a province of the Russian Empire."
+      },
+      {
+        "term": "patron-saint celebrations",
+        "note": "Serbian slava, a household celebration of its patron saint."
+      },
+      {
+        "term": "“iron roads”",
+        "note": "Railways; the controversy relates to Serbian debates over railway construction in 1868."
+      },
+      {
+        "term": "J. Stuart Mill",
+        "note": "John Stuart Mill (1806–1873), English philosopher and economist, author of Principles of Political Economy (1848)."
+      },
+      {
+        "term": "A. Comte and T. Buckle",
+        "note": "Auguste Comte (1798–1857) and Henry Thomas Buckle (1821–1862), thinkers who sought general principles of social and historical development."
+      },
+      {
+        "term": "books of hours, psalters",
+        "note": "Traditional liturgical and devotional books used in older schools. Marković argues instead for scientific and practical education."
+      },
+      {
+        "term": "20,000 ducats",
+        "note": "Source abbreviation d. is rendered as ducats, consistent with the monetary language earlier in the work; exact denomination warrants edition checking."
+      },
+      {
+        "term": "the “great Serbian idea”",
+        "note": "A contemporary expression for national liberation or unification, which Marković contrasts with lack of domestic freedom."
+      },
+      {
+        "term": "Mr Vasiljević",
+        "note": "Alimpije Vasiljević (1831–1911), Serbian politician, historian and liberal publicist, whose articles were central to the controversy."
+      },
+      {
+        "term": "the contradiction of the orientations themselves",
+        "note": "The source reads protivnosti samih taktova, an uncertain word in this context (possibly a corrupted reading). The translation conveys the apparent contrast without asserting an exact corrected Serbian form."
+      },
+      {
+        "term": "Editorial note on source markers",
+        "note": "The MIA source contains repeated [1] markers; the author’s own note and modern editorial contextual references have been distinguished explicitly rather than silently invented."
+      }
+    ]
   },
   {
     "id": "T198",
