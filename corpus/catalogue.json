@@ -4044,11 +4044,113 @@
     "bytes": 21069,
     "sha256": "556e9ab017032d4668633a468999337b61365a95948e15d882b3765afb4e756c",
     "sr_path": "corpus/sr/T175.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T175.txt",
+    "translation_status": "complete",
     "source_sha256": "b2e4a042075782024621cef192c204746df6fc38174264ba2d11e142f97a1b10",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "sr_reading_path": "corpus/sr_reading/T175.txt",
+    "reading_sha256": "9c89aa8f746782c3ce3a95d07184c43446fd82d881b3eb4c9f4e272947f8a041",
+    "reading_words": 2015,
+    "reading_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige.pdf",
+    "reading_scope": "Complete 1912 revised edition, printed pp. 146–154 (PDF physical pp. 151–159). Bibliographic subtitle, original folk verse, dialogue in Dalmatian dialect and all quotations and section dividers restored. Underlying novel consulted for contextual meaning, not substituted into the source; library stamp excluded. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовито ауторски прерађено издање из 1912, штампане стр. 146–154 (ПДФ 151–159). Обновљени библиографски поднаслов, народни стихови, дијалекатски дијалог, цитати и одељци. Изворни роман коришћен за тумачење, не за замену ауторовог текста; изостављен библиотечки печат. Друга стручна колација предстоји.",
+    "title_en": "Ivo Ćipiko",
+    "translation_source_sha256": "9c89aa8f746782c3ce3a95d07184c43446fd82d881b3eb4c9f4e272947f8a041",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "In Search of Bread",
+        "note": "Za kruhom (1904), Ivo Ćipiko's first novel. The title refers to the search for a livelihood that drives migration, not merely to food."
+      },
+      {
+        "term": "Matica Srpska",
+        "note": "Serbian learned and literary society, founded in Pest in 1826, moved to Novi Sad in 1864. The novel appeared in its book series."
+      },
+      {
+        "term": "Dalmatian island",
+        "note": "The setting is the Dalmatian island environment, closely related to Brač, where Ćipiko worked as a forestry official. In 1904 Dalmatia was within Austria-Hungary.",
+        "source": "https://hbl.lzmk.hr/clanak/4227"
+      },
+      {
+        "term": "maestral",
+        "note": "The Adriatic summer sea breeze, generally blowing from the northwest in the daytime."
+      },
+      {
+        "term": "Ivo Polić",
+        "note": "The novel's central figure, an educated young man returning from the city to his native island."
+      },
+      {
+        "term": "day-paid clerk",
+        "note": "Diurnist, a low-ranking office employee remunerated by the day; the image stands for prospects of a stifled bureaucratic existence."
+      },
+      {
+        "term": "military service",
+        "note": "The vernacular militar refers to military conscription or service; it is one of the burdens pressing upon the island's peasants."
+      },
+      {
+        "term": "imposta",
+        "note": "An Italian-derived regional term for a tax or levy, glossed in Serbian as porez."
+      },
+      {
+        "term": "florin",
+        "note": "Fiorin, a historical unit of currency used in the Habsburg territories, often persisting in vernacular speech after monetary reforms."
+      },
+      {
+        "term": "bailiff",
+        "note": "Sekvestratur, an official who seizes or impounds property, a term adapted from Italian administrative usage."
+      },
+      {
+        "term": "wine must",
+        "note": "Mast in the Dalmatian winemaking vocabulary is freshly pressed grape juice (must); in this passage it is a payment in produce taken by the creditor.",
+        "source": "https://digitalna.ff.uns.ac.rs/sites/default/files/db/books/PPJ-18_%281982%29.pdf#page=160"
+      },
+      {
+        "term": "America",
+        "note": "Emigration from economically distressed Dalmatian coastal communities at the turn of the twentieth century was a major social phenomenon; the novel follows its effect on those who leave and those who remain."
+      },
+      {
+        "term": "Some to the army",
+        "note": "The review prints the dialect niko [neko] (‘some’), with its own editorial gloss; this is not the standard Serbian niko (‘no one’)."
+      },
+      {
+        "term": "missal",
+        "note": "A book containing the texts used in the Catholic Mass. The Count's gift is sharply contrasted with the population's material needs."
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, the major Belgrade literary journal founded in 1901."
+      },
+      {
+        "term": "like a three-master",
+        "note": "The review prints an unusual form, no oko bija je ka tromast; Ćipiko's novel has naoko (‘outwardly’) and tromast, suggesting a three-masted sailing vessel. The dialect simile is rendered provisionally rather than omitted.",
+        "source": "https://aurora.jerteh.rs/text?d=SRP19041_IvoC_ZaKruhom&file=SRP19041_IvoC_ZaKruhom&tip=proza"
+      },
+      {
+        "term": "I cannot live without love!",
+        "note": "The extended passage reproduces Ćipiko's language, including Dalmatian dialect forms such as ča, jema, čovik, lip(o), and riči; English preserves its colloquial register without inventing an English regional dialect."
+      },
+      {
+        "term": "Mr Matavulj",
+        "note": "Simo Matavulj (1852–1908), Serbian realist prose writer from Šibenik, a key figure in the literary depiction of Dalmatia."
+      },
+      {
+        "term": "Borisav Stanković",
+        "note": "Serbian writer and dramatist (1876–1927) associated with the social and emotional life of Vranje."
+      },
+      {
+        "term": "Petar Kočić",
+        "note": "Bosnian Serb writer and political activist (1877–1916), known for stories of rural Bosnia and its social struggles."
+      },
+      {
+        "term": "Veljko Milićević",
+        "note": "Serbian-language novelist and short-story writer (1886–1929), whose early prose appeared in Srpski književni glasnik."
+      },
+      {
+        "term": "naturalists",
+        "note": "In Skerlić's critical vocabulary, naturalism implies frank observation of external, social and bodily reality; he contrasts it with the inward idealism of his younger contemporaries."
+      }
+    ]
   },
   {
     "id": "T183",
@@ -4518,11 +4620,172 @@
     "bytes": 49180,
     "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
     "sr_path": "corpus/sr/T036.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T036.txt",
+    "translation_status": "complete",
     "source_sha256": "842f02d293ed031d064a61e9691fb2c5228671adcbb398a02a37d3416671b66c",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "False Modernism in Serbian Literature",
+    "translation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Dis",
+        "note": "The literary name of Vladislav Petković Dis (1880–1917), Serbian modernist poet. This exceptionally severe contemporary review is not a consensus assessment of his lasting literary importance."
+      },
+      {
+        "term": "Drowned Souls",
+        "note": "Utopljene duše (Belgrade, 1911), Dis’s first collection. Titles and verse quotations are rendered into English for sense, imagery and line structure rather than presented as established English translations."
+      },
+      {
+        "term": "Moderna",
+        "note": "Term used for modernist or late nineteenth-century new art in the Croatian and Serbian literary sphere."
+      },
+      {
+        "term": "accursed poets",
+        "note": "Poètes maudits, the designation made famous by Verlaine’s collection of essays Les Poètes maudits (1884; expanded 1888)."
+      },
+      {
+        "term": "Guyau",
+        "note": "Jean-Marie Guyau (1854–1888), French philosopher and aesthetic theorist. The medicalising vocabulary reflects historical polemical aesthetics, not a diagnosis of the poet."
+      },
+      {
+        "term": "littérature des déséquilibrés",
+        "note": "French: literature of the mentally or emotionally unbalanced."
+      },
+      {
+        "term": "demi-monde",
+        "note": "French term for a social milieu conventionally associated with disrepute, pleasure and sexual commerce."
+      },
+      {
+        "term": "Ravijojla",
+        "note": "A vila (supernatural female being) in Serbian oral epic poetry associated with the Marko Kraljević tradition."
+      },
+      {
+        "term": "Kosovo Maiden",
+        "note": "Kosovka devojka, heroine of Serbian epic tradition who tends the wounded after the Battle of Kosovo."
+      },
+      {
+        "term": "Jovan Dučić",
+        "note": "Serbian poet and diplomat (1871–1943), prominent early twentieth-century lyric poet."
+      },
+      {
+        "term": "Sima Pandurović",
+        "note": "Serbian poet (1883–1965); Posthumous Honours (Posmrtne počasti, 1908) is his collection here compared with Dis’s."
+      },
+      {
+        "term": "delectatio morosa",
+        "note": "Latin theological expression for dwelling with pleasure upon a forbidden or sinful thought."
+      },
+      {
+        "term": "Miserere",
+        "note": "Latin, “have mercy”; recalls the penitential Psalm Miserere."
+      },
+      {
+        "term": "Flowers of Evil",
+        "note": "Charles Baudelaire’s Les Fleurs du mal (1857)."
+      },
+      {
+        "term": "Danse macabre",
+        "note": "French, “dance of death”; here the tone poem by Camille Saint-Saëns (1874)."
+      },
+      {
+        "term": "his Politics",
+        "note": "Aristotle, Politics I.2, where a naturally self-sufficient being outside political community is characterised as a beast or a god."
+      },
+      {
+        "term": "the great Commune",
+        "note": "Allusion to the Paris Commune of 1871 and Verlaine’s political sympathies."
+      },
+      {
+        "term": "artisterie",
+        "note": "French term suggesting ostentatious, affected artistic posturing."
+      },
+      {
+        "term": "Gulliver among the Lilliputians",
+        "note": "Jonathan Swift’s Gulliver’s Travels (1726): Gulliver towers over the miniature inhabitants of Lilliput."
+      },
+      {
+        "term": "Brankovo Kolo",
+        "note": "Serbian literary journal published in Sremski Karlovci, 1895–1914. The Serbian source gives a distorted form of the Russian-derived word for “incomprehensible.”"
+      },
+      {
+        "term": "Sibyl",
+        "note": "The Sibyls in antiquity were prophetic women associated with enigmatic utterance."
+      },
+      {
+        "term": "Janus",
+        "note": "Roman god represented with two faces looking in different directions."
+      },
+      {
+        "term": "The Sunken Bell",
+        "note": "Die versunkene Glocke (1896), verse drama by Gerhart Hauptmann; Skerlić alleges a title borrowed from this and a work by Veljko Milićević."
+      },
+      {
+        "term": "poor Lelian",
+        "note": "Pauvre Lelian, an anagrammatic pseudonym used by Paul Verlaine in Les Poètes maudits."
+      },
+      {
+        "term": "L'Art au point de vue sociologique",
+        "note": "Guyau’s Art from the Sociological Point of View (1889). The quotation is translated through Skerlić’s Serbian and retains historical racialised rhetoric without endorsing it."
+      },
+      {
+        "term": "Zemun",
+        "note": "Town on the Danube opposite Belgrade, then in Austria-Hungary."
+      },
+      {
+        "term": "Skadarlija",
+        "note": "Belgrade’s historic bohemian district; Tri šešira (“Three Hats”) is a celebrated tavern there. The French establishments were part of Parisian café and cabaret life."
+      },
+      {
+        "term": "Simeun Rudić",
+        "note": "Character in Petar Kočić’s prose, known for comic storytelling and drinking. Rakija is fruit brandy."
+      },
+      {
+        "term": "the old Dardanelles",
+        "note": "Dardaneli, a legendary nineteenth-century Belgrade café and meeting place of writers, actors and intellectuals."
+      },
+      {
+        "term": "Zvezda",
+        "note": "Serbian literary periodical associated with Janko Veselinović."
+      },
+      {
+        "term": "Milan Rakić",
+        "note": "Serbian poet and diplomat (1876–1938), noted for formal refinement and intellectual and patriotic verse."
+      },
+      {
+        "term": "rondel",
+        "note": "French poetic form with repeated opening lines or refrain; Skerlić discusses an adaptation in Serbian verse."
+      },
+      {
+        "term": "Arman Dival",
+        "note": "Pen name of Sava Petković, characterised here as a poet of fashionable society life."
+      },
+      {
+        "term": "Kalemegdan",
+        "note": "Belgrade’s fortress and adjoining park, a prominent city promenade."
+      },
+      {
+        "term": "The Pupils' Parting",
+        "note": "Đački rastanak, famous poem by Branko Radičević (1824–1853), central figure of Serbian Romantic poetry."
+      },
+      {
+        "term": "Milorad Šapčanin",
+        "note": "Serbian poet, dramatist and theatre figure (1841–1895)."
+      },
+      {
+        "term": "Hrvatski Pokret",
+        "note": "Croatian newspaper; Jug was a periodical in Split, Radničke Novine a Serbian workers’ newspaper."
+      },
+      {
+        "term": "Taine's definition",
+        "note": "Hippolyte Taine (1828–1893), French literary critic and historian. The maxim is invoked as a counterweight to decadent aesthetics."
+      },
+      {
+        "term": "[a] Dis: Drowned Souls",
+        "note": "The original bibliographic note identifies the reviewed collection; the review was published in Srpski književni glasnik (Serbian Literary Herald), 1 September 1911."
+      }
+    ]
   },
   {
     "id": "T180",
@@ -5363,11 +5626,180 @@
     "bytes": 53423,
     "sha256": "a2267f1a541a662f0efd9eb0da406e17f2ce24d39b4f0bb71f3fa4ef3b880f21",
     "sr_path": "corpus/sr/T200.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T200.txt",
+    "translation_status": "complete",
     "source_sha256": "a2267f1a541a662f0efd9eb0da406e17f2ce24d39b4f0bb71f3fa4ef3b880f21",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Principle of Solidarity",
+    "translation_source_sha256": "a2267f1a541a662f0efd9eb0da406e17f2ce24d39b4f0bb71f3fa4ef3b880f21",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "“China in the Balkans,”",
+        "note": "A contemporary polemical analogy invoking an outdated stereotype of China as isolated and politically stagnant; Skerlić explicitly calls the comparison exaggerated."
+      },
+      {
+        "term": "“neutral regimes,”",
+        "note": "Skerlić criticises the supposedly nonpartisan, authoritarian government of Serbia in the late Obrenović era, before the political change of 1903."
+      },
+      {
+        "term": "Garibaldi and Mazzini",
+        "note": "Giuseppe Garibaldi (1807–1882) and Giuseppe Mazzini (1805–1872), central figures of Italian national unification and European nineteenth-century republican movements."
+      },
+      {
+        "term": "Jevrem Grujić",
+        "note": "Serbian liberal politician and statesman (1827–1895); the other names are leaders or publicists associated with the liberal movement."
+      },
+      {
+        "term": "Živojin Žujović",
+        "note": "Serbian socialist thinker (1838–1870), associated with the ideas of the French socialist and anarchist Pierre-Joseph Proudhon."
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Serbian socialist writer and political thinker (1846–1875), influential in the radical movement; Chernyshevsky and Pisarev were Russian radical literary and social critics."
+      },
+      {
+        "term": "Radical Party",
+        "note": "The Serbian People’s Radical Party, formed in 1881, initially influenced by radical-democratic and socialist currents. Skerlić distinguishes its earlier programme from its contemporary politics."
+      },
+      {
+        "term": "Samouprava",
+        "note": "Literally “Self-government,” the Radical Party’s political newspaper; Rad, literally “Labour” or “Work,” carried intellectual and socialist discussion."
+      },
+      {
+        "term": "Nikola Pašić",
+        "note": "Serbian Radical politician (1845–1926), who studied in Zurich during his youth. Mikhail Bakunin (1814–1876) was a Russian revolutionary anarchist."
+      },
+      {
+        "term": "Petar Velimirović",
+        "note": "Serbian Radical politician and engineer (1848–1911). Krajina here refers to the historical region of eastern Serbia associated with popular political mobilisation."
+      },
+      {
+        "term": "Lazar Paču",
+        "note": "Physician and Serbian Radical statesman (1855–1915), later influential in public finance."
+      },
+      {
+        "term": "Mita Cenić",
+        "note": "Serbian socialist publicist (1851–1888), a critic of the Radical Party."
+      },
+      {
+        "term": "Higher School",
+        "note": "Velika škola, the precursor of the University of Belgrade, founded as a higher educational institution in 1863."
+      },
+      {
+        "term": "Democratic Library",
+        "note": "Demokratska biblioteka, a publication series started by young Radicals to circulate political and social ideas."
+      },
+      {
+        "term": "Léon Bourgeois",
+        "note": "French Radical politician and Nobel Peace Prize laureate (1851–1925), leading advocate of solidarism and author of Solidarité (1896)."
+      },
+      {
+        "term": "Panama affair",
+        "note": "The French political and financial scandal arising from the failure of the Panama Canal company, which became public in the early 1890s."
+      },
+      {
+        "term": "Boulangist disturbances",
+        "note": "The political movement around General Georges Boulanger, threatening the stability of the French Third Republic in the late 1880s."
+      },
+      {
+        "term": "League of Education",
+        "note": "Ligue de l’enseignement, French secular educational association."
+      },
+      {
+        "term": "École des Hautes Études sociales",
+        "note": "A Parisian institution of higher social studies. The spelling of some lecturer names is inferred from French equivalents of the Serbian transcription and not independently collated."
+      },
+      {
+        "term": "Pierre Leroux",
+        "note": "French socialist philosopher (1797–1871). Skerlić’s account of the origin of the two terms is historical attribution, not a claim that no earlier usage existed."
+      },
+      {
+        "term": "the third word of the republican device",
+        "note": "Liberté, égalité, fraternité (liberty, equality, fraternity), the French republican motto. Solidarity is proposed as a more specific account of social obligations."
+      },
+      {
+        "term": "Kant",
+        "note": "Immanuel Kant (1724–1804), German philosopher. The quotation is a rendering through Skerlić’s text, not an independently authenticated verbatim German quotation."
+      },
+      {
+        "term": "Auguste Comte",
+        "note": "French thinker (1798–1857), founder of positivist philosophy; emphasised the continuity of humanity across generations."
+      },
+      {
+        "term": "Alfred Fouillée",
+        "note": "French philosopher (1838–1912), whose comparison evokes Robinson Crusoe as an isolated individual."
+      },
+      {
+        "term": "social capital",
+        "note": "Here inherited collectively created knowledge, tools, resources and institutions, not only personal social networks in the modern sociological sense."
+      },
+      {
+        "term": "Jean-Jacques Rousseau's social contract",
+        "note": "Du contrat social (1762). Skerlić presents Bourgeois’s solidarism as reinterpreting social contract as a moral and political goal."
+      },
+      {
+        "term": "the social debt",
+        "note": "An obligation incurred because individuals inherit benefits of social cooperation and earlier labour; this is a central concept of Bourgeois’s solidarism."
+      },
+      {
+        "term": "the Consultative Chamber",
+        "note": "Chambre consultative des associations ouvrières de production, an organisation representing workers’ production associations."
+      },
+      {
+        "term": "Footnotes",
+        "note": "The source groups five bibliographical entries under its footnote section; the first three pertain to marker [1], the next to [2] and the last to [3]. Repeated author/title page headings between the three parts are replaced with section breaks."
+      },
+      {
+        "term": "laisser faire, laisser passer",
+        "note": "French: let do, let pass; the slogan of laissez-faire economics opposing extensive state interference in trade and production."
+      },
+      {
+        "term": "the beggar Lazarus",
+        "note": "Luke 16:19–31, the parable of a rich man and poor Lazarus whose fortunes are reversed after death. The criticism of Christianity here is Skerlić’s polemical argument, not an uncontested account of Christian social teaching."
+      },
+      {
+        "term": "Manchester School",
+        "note": "Nineteenth-century current of free-trade liberalism associated with Richard Cobden and John Bright."
+      },
+      {
+        "term": "the last of the Mohicans",
+        "note": "Allusion to James Fenimore Cooper’s novel; the figurative expression denotes the last adherents of an allegedly declining doctrine."
+      },
+      {
+        "term": "Vilfredo Pareto",
+        "note": "Italian economist and sociologist (1848–1923), professor at Lausanne and prominent critic of solidarist ethics."
+      },
+      {
+        "term": "collectivism",
+        "note": "In this debate, the socialist doctrine of common or collective ownership of major productive property, which Skerlić sees as in tension with private ownership."
+      },
+      {
+        "term": "Anton Menger",
+        "note": "Austrian jurist and socialist theorist (1841–1906), author of Neue Staatslehre (1903), rendered in Skerlić’s Serbian as The Socialist State."
+      },
+      {
+        "term": "“I am the State!”",
+        "note": "L’État, c’est moi, traditionally attributed to Louis XIV, though its historical authenticity is disputed; the author turns it into a democratic maxim."
+      },
+      {
+        "term": "Karl Kautsky",
+        "note": "Socialist theorist (1854–1938) associated with German Social Democracy and Marxist political writing."
+      },
+      {
+        "term": "thirty thousand million",
+        "note": "All quantitative claims remain Skerlić’s 1904 figures, without conversion or independent verification."
+      },
+      {
+        "term": "Mr Roux",
+        "note": "French commentator cited by Skerlić; the source calls him only “G. Ro” (Mr Roux or Raux), so exact identification remains uncertain."
+      },
+      {
+        "term": "five days of ploughland",
+        "note": "Pet dana oranja, a traditional measure of land by the area that could be ploughed in five days; evoked as a claim of peasant economic security."
+      }
+    ]
   },
   {
     "id": "T115",
@@ -7608,11 +8040,140 @@
     "bytes": 44896,
     "sha256": "adfa04fe66a181291824a4dcf7f953a2c3b542ee830b0bd9a1f0db61ea287c81",
     "sr_path": "corpus/sr/T107.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T107.txt",
+    "translation_status": "complete",
     "source_sha256": "acf5c6ff0a07250016db5567cdcf76bc6e4c47be657fca5300c316b41ad29890",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Poems of Mileta Jakšić",
+    "translation_source_sha256": "adfa04fe66a181291824a4dcf7f953a2c3b542ee830b0bd9a1f0db61ea287c81",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Mileta Jakšić",
+        "note": "Mileta Jakšić (1869–1935), Serbian poet noted for lyrical and nature poetry. This is a harsh early assessment by the critic Ljubomir Nedić (1858–1902), not a later scholarly consensus."
+      },
+      {
+        "term": "Vojislav",
+        "note": "Vojislav Ilić (1860–1894), Serbian poet particularly associated with formal and descriptive innovations in verse."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904), prolific Serbian lyric poet and writer for children."
+      },
+      {
+        "term": "J. Ilić",
+        "note": "Jovan Ilić (1824–1901), Serbian poet and father of Vojislav Ilić."
+      },
+      {
+        "term": "Đ. Jakšić",
+        "note": "Đura Jakšić (1832–1878), Serbian Romantic poet and painter, not the subject Mileta Jakšić."
+      },
+      {
+        "term": "L. Kostić",
+        "note": "Laza Kostić (1841–1910), Serbian poet, playwright, critic and aesthetic theorist."
+      },
+      {
+        "term": "Nocturni flores",
+        "note": "Latin: nocturnal flowers, the title of one of Mileta Jakšić’s poem cycles."
+      },
+      {
+        "term": "your hut",
+        "note": "Nedić argues that the visual perspective is inconsistent with the apparent scale of the hill and hut. The mistake in perspective is part of his criticism, not corrected in translation."
+      },
+      {
+        "term": "uprooting pearls",
+        "note": "The strange metaphor is literal, retaining the incompatibility Nedić identifies."
+      },
+      {
+        "term": "Slobodan Jovanović",
+        "note": "Serbian historian, jurist and literary critic (1869–1958); Nedić quotes his characterisation of Vojislav as a poet of seasons."
+      },
+      {
+        "term": "time and weather generally",
+        "note": "Serbian vreme denotes both time and weather; the critical joke depends on that overlapping meaning."
+      },
+      {
+        "term": "Poems about the Four Seasons",
+        "note": "All poem titles are rendered into English for orientation rather than presented as established English publication titles."
+      },
+      {
+        "term": "Jephthah's Daughter",
+        "note": "Judges 11:29–40; Jephthah vows to make an offering should he return victorious and his daughter is the first to meet him. Nedić’s objection is to the poem’s alteration of the vow’s sequence."
+      },
+      {
+        "term": "hajduk",
+        "note": "A Balkan term for an outlaw or armed irregular, often also a heroic figure of epic poetry. Nedić calls the pairing of this title with royal regalia incongruous."
+      },
+      {
+        "term": "Branko",
+        "note": "Branko Radičević (1824–1853), Serbian Romantic lyric poet."
+      },
+      {
+        "term": "kolo",
+        "note": "Traditional communal circle dance; songs for such dances belong to the popular repertoire."
+      },
+      {
+        "term": "slukti",
+        "note": "Serbian vernacular verb, approximately “listen attentively”; retained because Nedić’s objection concerns the word itself."
+      },
+      {
+        "term": "nujno",
+        "note": "The original cited form is preserved in transliteration. Nedić treats it polemically as Croatian; this is his judgement about diction, not evidence that the two varieties are generally unintelligible."
+      },
+      {
+        "term": "the young executioner",
+        "note": "The source expression krvnik mladi (literally, young executioner or enemy) is criticised as an epithet."
+      },
+      {
+        "term": "družba instead of družina",
+        "note": "Two Serbian nouns associated with fellowship or company, of two and three syllables respectively. The metrical objection depends on the Serbian originals."
+      },
+      {
+        "term": "hardworking farmers",
+        "note": "The original Church Slavonic or archaic form težakom is placed in rhyme with oblakom (“with the cloud”); the argument depends on the form and stress, not the English meaning."
+      },
+      {
+        "term": "dark little valleys",
+        "note": "The original diminutive dolinice rhymes with trepavice, eyelashes. Nedić objects that the diminutive is forced by the rhyme."
+      },
+      {
+        "term": "blue sea",
+        "note": "The Serbian poetic words sinje (blue) and rastinje (vegetation) form one of the disputed rhymes he later lists."
+      },
+      {
+        "term": "eyes and brows",
+        "note": "The Serbian words veđe (brows) and pređe (passes) are another disputed rhyme."
+      },
+      {
+        "term": "three gallows",
+        "note": "Nedić objects to vešala (“gallows”) in place of crosses in the crucifixion scene, apparently chosen to rhyme with pala (“fell”)."
+      },
+      {
+        "term": "òblakom—težákom",
+        "note": "The five rhyme pairs are preserved in Serbian transliteration with the source accent marks. Nedić objects that visual similarity is insufficient when the syllable stress or accent differs. English cannot reproduce these prosodic defects exactly."
+      },
+      {
+        "term": "Dragiša Stanojević",
+        "note": "Serbian writer and translator (1844–1918), recalled for marking accents in his Serbian translation of Ludovico Ariosto."
+      },
+      {
+        "term": "He shudders—but why?",
+        "note": "The examples illustrate irregular Serbian metre and rhythm. The translation preserves line breaks and meanings; the original Serbian is needed to judge the sound patterns."
+      },
+      {
+        "term": "[1] Velika Kikinda",
+        "note": "The source lists this note without a visible anchor; the note gives bibliographic information exactly as transcribed, including the year 1889. The review’s listed publication is Zora, 1 June 1900."
+      },
+      {
+        "term": "[2] We find this epithet",
+        "note": "The author’s own second footnote on the difference between slatka (sweet), medna (honeyed) and šećerna (sugary), retained in both the body and notes."
+      },
+      {
+        "term": "M. Mitrović",
+        "note": "Milorad Mitrović (1866–1907), Serbian poet."
+      }
+    ]
   },
   {
     "id": "T108",
@@ -11388,15 +11949,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "fd9220eedd8e94bc00b1f40351258448a830e079154893f83c7e6a4f0406c42c",
-    "editorial_status": "new_ocr_reading_draft",
-    "editorial_note": "Reconstructed from all numbered authorial pages 2–19 of the 1839 BMS original, using red-channel thresholding to suppress paper stains and a Serbian best-model OCR for middle pages. Manually transcribed pp. 2–6 and 17–19 including original note text. Historical linguistic examples, exact glyphs and middle pp. 7–16 need further collation; alternative 1896 collected edition used for comparison only.",
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All printed pages manually transcribed from the 1839 facsimile. Both author footnotes, including the entire verse quotation, and original accent and dialect examples preserved. Some historical accents and typographic glyphs remain subject to independent scholarly review.",
     "ocr_review_priority": "severe",
     "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1092",
-    "reading_scope": "Full 1839 authorial text from BMS original, printed pp. 2–19, title page omitted. Eight pages transcribed from the facsimile, remaining ten pages processed by cleaned Serbian OCR; historical spellings, quotations and examples not yet fully checked.",
-    "reading_scope_sr": "Цело ауторово дело према издању из 1839, штампане стр. 2–19, без насловне стране. Осам страна преписано је према снимку, десет обрађено побољшаним OCR-ом. Историјски облици, цитати и језички примери још нису потпуно проверени.",
+    "reading_scope": "Complete manual working transcription of all 18 authorial pages (printed pp. 2–19) from the 1839 BMS first edition, digital images 4–21. All middle pages 7–16 compared visually and newly transcribed; both author notes restored, including the full 28-line poem Moya Muza; accents and old orthography retained. Independent second collation of historical diacritics and glyphs pending.",
+    "reading_scope_sr": "Целовит ручни радни препис свих 18 ауторских страна из првог издања БМС 1839, штампане стр. 2–19, дигиталне слике 4–21. Ручно преписане преостале стр. 7–16; обе ауторске фусноте, цела песма Моја муза од 28 стихова, историјски облици и акценти. Друга стручна колација дијакритика и старих графема предстоји.",
     "sr_reading_path": "corpus/sr_reading/T006.txt",
-    "reading_sha256": "dcb19e4005f412d32ceb69c4e4defbeaa8ecd9ef92f5eafc30be27bd8eaadbad",
-    "reading_words": 4397
+    "reading_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
+    "reading_words": 4364
   },
   {
     "id": "T106",
