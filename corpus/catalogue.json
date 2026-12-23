@@ -4811,11 +4811,142 @@
     "bytes": 16182,
     "sha256": "56c84c79974abb4b8cf2716ee0085eae16183e24a2e2d22105e3a887d5d0b131",
     "sr_path": "corpus/sr/T174.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T174.txt",
+    "translation_status": "complete",
     "source_sha256": "48faec81f5acf54e9462591589280c4e1c1e7e4e1373cae458fb198dd993b98e",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "sr_reading_path": "corpus/sr_reading/T174.txt",
+    "reading_sha256": "6ee11c57bc9d66f37c472bde0042006dab560e9dcc2ac6a441e87d7e7ee559b3",
+    "reading_words": 1481,
+    "reading_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige.pdf",
+    "reading_scope": "Complete 1912 revised edition, printed pp. 132–139 (PDF physical pp. 137–144); all quotations, bibliography, two verse passages and section break retained. Distinct from 1907 edition. Apparent printed anomalies retained. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовито ауторски прерађено издање из 1912, штампане стр. 132–139 (ПДФ 137–144); сачувани сви цитати, библиографски поднаслов, стихови и одељци. Не меша се са издањем из 1907. Задржане штампарске особености; друга стручна колација предстоји.",
+    "title_en": "Milan Begović on Vojislav Ilić",
+    "translation_source_sha256": "6ee11c57bc9d66f37c472bde0042006dab560e9dcc2ac6a441e87d7e7ee559b3",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Ilijć [Ilić]",
+        "note": "The 1912 collected edition appears to print the surname in the bibliographic subtitle as Ilijć; the intended subject is Vojislav Ilić. The heading and text have the correct surname."
+      },
+      {
+        "term": "Vojislav Ilić",
+        "note": "Serbian poet (1860–1894), known for his formal precision, classical and exotic imagery as well as political and satirical poetry."
+      },
+      {
+        "term": "Jovan Hranilović",
+        "note": "Croatian poet, journalist and Greek Catholic priest (1855–1924), who wrote about Serbian literature."
+      },
+      {
+        "term": "Mihovil Nikolić",
+        "note": "Croatian poet (1878–1951), a representative of the Croatian Moderna."
+      },
+      {
+        "term": "Milan Begović",
+        "note": "Croatian poet, dramatist and novelist (1876–1948). Skerlić reviews his study Vojislav Ilić (Split, 1904)."
+      },
+      {
+        "term": "Ljubomir Nedić",
+        "note": "Serbian philosopher and literary critic (1858–1902), influential advocate of attentive literary criticism."
+      },
+      {
+        "term": "Milan Savić",
+        "note": "Serbian writer, literary critic and editor (1845–1930)."
+      },
+      {
+        "term": "Marko Car",
+        "note": "Serbian essayist and critic (1859–1953), born in Herceg Novi."
+      },
+      {
+        "term": "Hellene",
+        "note": "A Greek, here meaning a temperament and ideal of beauty supposedly associated with ancient Greek art."
+      },
+      {
+        "term": "art for art's sake",
+        "note": "The aesthetic principle l'art pour l'art, emphasising the autonomy of art from moral, political and utilitarian purposes."
+      },
+      {
+        "term": "Julia",
+        "note": "Julija, a poem of Ilić's classical imagination; Skerlić contrasts it with Elegija."
+      },
+      {
+        "term": "Farsistan",
+        "note": "Historical name relating to Fars, a region of Persia; listed among the exotic subjects of Ilić's verse."
+      },
+      {
+        "term": "Voivode Dojčin",
+        "note": "A legendary sick hero (Bolani Dojčin) celebrated in South Slavic epic poetry, associated with Thessaloniki (Salonica). Voivode is a military or ducal title."
+      },
+      {
+        "term": "Finis Poloniae",
+        "note": "Latin: ‘the end of Poland,’ the phrase used as a title for Ilić's poem about Poland. Skerlić contrasts its attitude with his Russophile poetry."
+      },
+      {
+        "term": "Rudnik",
+        "note": "Mountain and locality in central Serbia; the masquerade ball is the title of a satirical piece."
+      },
+      {
+        "term": "unmarried women",
+        "note": "Devojke literally means girls or unmarried young women, and the qualification 'especially those advanced in years' makes Skerlić's comment pointedly dismissive. Such gendered judgements are retained as part of his historical argument."
+      },
+      {
+        "term": "race and language",
+        "note": "Skerlić’s period-specific language of ethnic kinship, employed in his argument for Serbian-Croatian literary cooperation; it is not contemporary biological classification."
+      },
+      {
+        "term": "Serbo-Croatian question",
+        "note": "A debate about national, cultural, linguistic and political relations among Serbs and Croats in the late nineteenth and early twentieth centuries."
+      },
+      {
+        "term": "salon language",
+        "note": "The original verb salonizuje se suggests refinement or adaptation to cultivated urban salons; Begović contrasted such language with rural vernacular speech."
+      },
+      {
+        "term": "Šumadija",
+        "note": "Region of central Serbia, often evoked as a centre of Serbian vernacular culture."
+      },
+      {
+        "term": "old Vojvodina",
+        "note": "The Serbian cultural communities north of the Danube and Sava, at the time predominantly within Austria-Hungary."
+      },
+      {
+        "term": "André Chénier",
+        "note": "French poet (1762–1794) associated with classical forms. The other alleged influences are the Roman poets Horace and Ovid, German poet Heinrich Heine, and Italian poets Giacomo Leopardi and Giosuè Carducci."
+      },
+      {
+        "term": "Pushkin and Lermontov",
+        "note": "Alexander Pushkin (1799–1837) and Mikhail Lermontov (1814–1841), Russian Romantic-era poets. Skerlić regards Russian literary mediation as central to Ilić's work."
+      },
+      {
+        "term": "Luka Zima",
+        "note": "Slavic philologist and literary scholar (1830–1908), whose assessment of Ilić's classical knowledge Skerlić invokes."
+      },
+      {
+        "term": "Tatyana",
+        "note": "Tatyana Larina, Vladimir Lensky and Eugene Onegin are characters of Pushkin's verse novel Eugene Onegin (published in instalments, 1825–1832)."
+      },
+      {
+        "term": "Orthodox, Eastern Church",
+        "note": "The ensuing contrast between Christianity's Eastern and Western traditions is Skerlić's polemical historical assessment, not a neutral description of either confession."
+      },
+      {
+        "term": "sevdalinkas",
+        "note": "Urban lyric songs, particularly associated with Bosnia, expressing love, longing and melancholy."
+      },
+      {
+        "term": "Jovan Ilić",
+        "note": "Serbian poet (1824–1901) and father of Vojislav Ilić; known for poems drawing on folk and Oriental motifs."
+      },
+      {
+        "term": "Stevan Sremac",
+        "note": "Serbian writer (1855–1906), especially known for his stories of provincial urban life, including Niš."
+      },
+      {
+        "term": "Borisav Stanković",
+        "note": "Serbian prose writer and dramatist (1876–1927), associated with the distinctive cultural life of Vranje."
+      }
+    ]
   },
   {
     "id": "T226",
@@ -8564,11 +8695,149 @@
     "bytes": 42055,
     "sha256": "b9298cbfe583caa24dc472be0971fdec56dcfd6fcb4f3fe1a3e38d2bcf4f8f6f",
     "sr_path": "corpus/sr/T207.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T207.txt",
+    "translation_status": "complete",
     "source_sha256": "b9298cbfe583caa24dc472be0971fdec56dcfd6fcb4f3fe1a3e38d2bcf4f8f6f",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Agrarian Policy of the Bosnian Government",
+    "translation_source_sha256": "b9298cbfe583caa24dc472be0971fdec56dcfd6fcb4f3fe1a3e38d2bcf4f8f6f",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Gentlemen of the Assembly!",
+        "note": "Speech of Petar Kočić in the Bosnian-Herzegovinian Assembly, first session, 80th sitting (27 March 1911), as dated by the cited source. The Assembly had been constituted in 1910 under Austro-Hungarian rule.",
+        "source": "https://sr.wikisource.org/wiki/Аграрна_политика_босанске_владе"
+      },
+      {
+        "term": "the Muslim gentlemen",
+        "note": "The Assembly’s electoral arrangements distinguished religious communities. Kočić is criticising representatives in a specific legislative debate, not describing all Muslims of Bosnia and Herzegovina."
+      },
+      {
+        "term": "kmet",
+        "note": "A dependent cultivator occupying another person’s estate under the Bosnian agrarian tenure system. The term has a specific legal and economic meaning here and is retained rather than equated exactly with medieval European serfdom."
+      },
+      {
+        "term": "agas",
+        "note": "Landlords to whom the kmet owed a stipulated share or dues. Aga is a title of Ottoman origin; the landholding system survived under Austro-Hungarian administration."
+      },
+      {
+        "term": "Safar Ordinance",
+        "note": "The Ottoman regulation of agrarian relations promulgated in 1859, named for the Islamic month of Safar; retained as a foundation of the Bosnian land-tenure regime after occupation."
+      },
+      {
+        "term": "the occupation",
+        "note": "Austria-Hungary occupied Bosnia and Herzegovina in 1878 under the Treaty of Berlin and formally annexed it in 1908."
+      },
+      {
+        "term": "hak",
+        "note": "From Turkish hak, “right” or entitlement: the landlord’s customary or legal claim to a portion of the peasant’s produce or its value."
+      },
+      {
+        "term": "hundreds, indeed thousands, of families",
+        "note": "The numerical phrase in the Serbian source is awkward and may contain a transcription error; this rendering preserves the general claim of many dispossessed families without asserting a precise total."
+      },
+      {
+        "term": "lex Jankijević",
+        "note": "A bill designated by the proposing representative’s name; lex is Latin for law. Kočić contrasts it with the Stojanović and Halilbašić proposals."
+      },
+      {
+        "term": "compulsory redemption",
+        "note": "The compulsory buyout of kmet tenure to turn dependent cultivators into free landholders, financed from public funds. Kočić opposes optional or piecemeal reforms."
+      },
+      {
+        "term": "Posavina",
+        "note": "The region along the Sava River; the name denotes a larger geographical zone, including northern Bosnia."
+      },
+      {
+        "term": "dönüms",
+        "note": "Dunum, an Ottoman-derived unit of land area. In Bosnia the metric dunum is commonly 1,000 square metres, or one tenth of a hectare."
+      },
+      {
+        "term": "okas",
+        "note": "The oka is a traditional Ottoman unit of weight; in this region generally about 1.28 kilograms, although local conventions could vary."
+      },
+      {
+        "term": "loads",
+        "note": "Tovar, a traditional load unit, whose exact weight could depend on local and commodity-specific practice."
+      },
+      {
+        "term": "thirty-two loads and twenty okas",
+        "note": "The original speaker’s reckoning is preserved as printed, rather than recalculated or silently updated."
+      },
+      {
+        "term": "671 agas",
+        "note": "The source first states 671, then uses 670 in the subsequent figures. This numerical inconsistency is retained."
+      },
+      {
+        "term": "crowns and sixteen hellers",
+        "note": "The Austro-Hungarian crown (krone/korona) was divided into 100 hellers in the Austrian part of the empire."
+      },
+      {
+        "term": "Kosta Majkić",
+        "note": "The source records an interjection by this fellow assembly representative, which is retained in parentheses."
+      },
+      {
+        "term": "the former tithe",
+        "note": "A levy on agricultural produce, traditionally understood as a tenth, later assessed through a lump-sum taxation arrangement."
+      },
+      {
+        "term": "Potemkin enterprises",
+        "note": "Potemkiniade evokes the legend of Potemkin villages, denoting showpiece institutions that conceal an unsatisfactory reality."
+      },
+      {
+        "term": "Krajina",
+        "note": "Here Bosanska Krajina, the region of northwestern Bosnia associated with Kočić, not the other historical borderlands called Krajina."
+      },
+      {
+        "term": "Omer Effendi Čirkinagić",
+        "note": "A fellow representative. Effendi is an Ottoman-derived honorific."
+      },
+      {
+        "term": "a Serbian good-for-nothing",
+        "note": "The original phrase srpski arsuz is a colloquial insult of Ottoman Turkish origin; the preceding rezil indicates humiliation or disgrace."
+      },
+      {
+        "term": "Musala",
+        "note": "A mosque prayer-ground name applied to a locality in Sarajevo, evoked here as the seat of remote government administration."
+      },
+      {
+        "term": "“Agriculture is the foundation of manufacture and commerce.”",
+        "note": "The wording corresponds to the historic motto on the seal of the United States Department of Agriculture."
+      },
+      {
+        "term": "right of forest servitude",
+        "note": "A legally established right to use another party’s forest, particularly for household timber, without thereby owning it."
+      },
+      {
+        "term": "state land",
+        "note": "Erarno zemljište, land belonging to the state treasury or fisc."
+      },
+      {
+        "term": "chiflik",
+        "note": "Čitluk, from Ottoman Turkish çiftlik: a privately controlled agrarian estate or holding."
+      },
+      {
+        "term": "bey",
+        "note": "An Ottoman-derived title of rank, often associated locally with landed proprietors."
+      },
+      {
+        "term": "Musterwirtschaft",
+        "note": "German: a model farm or exemplary agricultural undertaking. Kočić uses the untranslated official term ironically."
+      },
+      {
+        "term": "a gratuity",
+        "note": "Bakšiš, a tip or informal payment; here the implication is bribery."
+      },
+      {
+        "term": "Simo Eraković",
+        "note": "A fellow representative cited for figures from the preceding year’s budget debate."
+      },
+      {
+        "term": "John Locke",
+        "note": "John Locke (1632–1704), English philosopher and political economist. The assertion about taxes ultimately falling on land is a rendering of an argument in his economic writings, not a claim endorsed as universal economic fact."
+      }
+    ]
   },
   {
     "id": "T119",
