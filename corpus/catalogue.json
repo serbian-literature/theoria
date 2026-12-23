@@ -2365,11 +2365,68 @@
     "bytes": 16419,
     "sha256": "9915c6399458dff96040c3960d1901680e34184e4f7c8058f06b41f760083a98",
     "sr_path": "corpus/sr/T172.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T172.txt",
+    "translation_status": "complete",
     "source_sha256": "8e447bb879f95b6dc0bb92966f71586d6e6007963a522fcb2666a96f60576f09",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "Borisav Stanković's God's People",
+    "translation_source_sha256": "9915c6399458dff96040c3960d1901680e34184e4f7c8058f06b41f760083a98",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "God's poor",
+        "note": "Božjaci, an older term for beggars and holy or deranged mendicants, is rendered variously as God's poor or beggars depending on context."
+      },
+      {
+        "term": "All Souls' Saturdays",
+        "note": "Zadušnice, traditional Orthodox memorial Saturdays dedicated to the dead."
+      },
+      {
+        "term": "Mrtvica",
+        "note": "The OCR reads mrtvichkim; probably slopes near Mrtvica. The geographical reading is provisional pending print collation."
+      },
+      {
+        "term": "raskovnik",
+        "note": "A magical herb or plant said in Balkan tradition to open locks and reveal hidden treasure. In some narratives a tortoise can procure it."
+      },
+      {
+        "term": "beylerbeyi",
+        "note": "Ottoman title of a provincial governor or high official, rendered from the Serbian begler-beg."
+      },
+      {
+        "term": "war of liberation",
+        "note": "In this Vranje context, reference is to the Serbian–Ottoman conflict in the late 1870s and Vranje’s incorporation into Serbia in 1878."
+      },
+      {
+        "term": "hans",
+        "note": "Traditional inns or caravanserais."
+      },
+      {
+        "term": "Turkish quarters",
+        "note": "Mahalas, neighbourhoods of a Balkan town, here identified as Muslim or Turkish quarters. The narrative reflects historical language and anxieties, not a characterization of every community member."
+      },
+      {
+        "term": "fourth, working-class estate",
+        "note": "Nineteenth-century conception of the industrial proletariat as a social estate following the clergy, nobility and bourgeoisie."
+      },
+      {
+        "term": "Chanson des Gueux",
+        "note": "Jean Richepin’s 1876 collection La Chanson des gueux (Song of the Beggars), whose title is cited in shortened form."
+      },
+      {
+        "term": "si parva licet",
+        "note": "Latin for 'if it is permissible to compare small things [with great],' from Virgil, Georgics 4.176."
+      },
+      {
+        "term": "Lika",
+        "note": "A mountainous region of present-day Croatia."
+      },
+      {
+        "term": "hadžika",
+        "note": "A title for a woman associated with a pilgrimage to Jerusalem in the Orthodox Balkan milieu, from hadži."
+      }
+    ]
   },
   {
     "id": "T073",
@@ -2644,11 +2701,64 @@
     "bytes": 10734,
     "sha256": "7f67fca92e3d98dfd7d15c5c242970c13dfa7d93be344c81016499094eb98c03",
     "sr_path": "corpus/sr/T177.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T177.txt",
+    "translation_status": "complete",
     "source_sha256": "2eae173828d79cd18f7a273a25e18707ea7b182b7417050daad504e1ab76d37b",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "Ilarion Ruvarac",
+    "translation_source_sha256": "7f67fca92e3d98dfd7d15c5c242970c13dfa7d93be344c81016499094eb98c03",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "bishop-elect",
+        "note": "Ruvarac (1832–1905) was an Orthodox archimandrite and a founder of critical Serbian historiography. The notice was written in the aftermath of his death."
+      },
+      {
+        "term": "Hopovo",
+        "note": "An Orthodox monastery on Fruška Gora associated with Dositej Obradović’s early monastic life."
+      },
+      {
+        "term": "Grgeteg",
+        "note": "Another Fruška Gora monastery, of which Ruvarac was archimandrite."
+      },
+      {
+        "term": "Teutomania",
+        "note": "A polemical name for intense enthusiasm for the Germanic past, here associated with the patriotic Romantic movement."
+      },
+      {
+        "term": "Danica",
+        "note": "A Serbian literary journal published in Novi Sad in the 1860s."
+      },
+      {
+        "term": "Vuk Branković",
+        "note": "A medieval nobleman whom later Kosovo epic tradition represented as a traitor; the passage contrasts the legend with documentary history."
+      },
+      {
+        "term": "Dušan jackets",
+        "note": "The dušanka was a garment named after the medieval Serbian ruler Stefan Dušan and associated with nineteenth-century national Romantic dress."
+      },
+      {
+        "term": "Song of Roland",
+        "note": "The Old French epic about Roland, used in the lecture as an occasion to defend the autonomy of scholarship from national passions. The English quotation here translates Skerlić’s Serbian wording."
+      },
+      {
+        "term": "covenant ideal",
+        "note": "Zavetna misao, evoking the national covenant associated with Kosovo in Serbian historical memory."
+      },
+      {
+        "term": "microcephalic minds",
+        "note": "Skerlić’s insulting metaphor is preserved as part of the period polemic; not a medical diagnosis."
+      },
+      {
+        "term": "Panta Srećković",
+        "note": "Serbian historian associated with the national Romantic historical school opposed by Ruvarac."
+      },
+      {
+        "term": "Miloš Milojević",
+        "note": "Serbian historian and writer whose historical reconstructions Skerlić sharply rejects."
+      }
+    ]
   },
   {
     "id": "T031",
@@ -3332,11 +3442,72 @@
     "bytes": 12642,
     "sha256": "ffe765521b12e2b373adcfe6a59ee7a6ce2b4ab50231f4568c9ce15e8af9b2bf",
     "sr_path": "corpus/sr/T176.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T176.txt",
+    "translation_status": "complete",
     "source_sha256": "3b802fd790497a78f716650e2e7e9c2d4abd87b075ff4c419c68c3921b2ab483",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "The National Integration of Muslims",
+    "translation_source_sha256": "ffe765521b12e2b373adcfe6a59ee7a6ce2b4ab50231f4568c9ce15e8af9b2bf",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "National Integration",
+        "note": "The title translates nacionalizovanje as national integration, in the sense of developing or adopting a national identity rather than state ownership of property. The essay is a historical South Slav nationalist argument, not an endorsement of its claims."
+      },
+      {
+        "term": "Sonderbund",
+        "note": "An alliance of seven Swiss Catholic cantons whose conflict with the federal government ended in 1847."
+      },
+      {
+        "term": "Catholic Centre",
+        "note": "The German political Centre Party, representing Catholic interests, particularly in conflict with Prussian policy."
+      },
+      {
+        "term": "Muslim flood from Asia",
+        "note": "Polemical religious and ethnic language belongs to the 1914 author and should not be mistaken for a neutral historical characterization."
+      },
+      {
+        "term": "our people",
+        "note": "Skerlić’s terminology assumes a shared Serbo-Croatian national community; it does not represent the diverse self-identifications of Bosnian and other Muslims then or now."
+      },
+      {
+        "term": "new frontiers of Serbia",
+        "note": "The frontiers after the Balkan Wars of 1912–1913; the numbers are contemporary estimates rather than present-day demographics."
+      },
+      {
+        "term": "Osman Đikić",
+        "note": "Bosnian Muslim poet, playwright and advocate of Serbian national identification (1879–1912)."
+      },
+      {
+        "term": "Barnumesque rarity",
+        "note": "An allusion to P. T. Barnum and conspicuous exhibition of curiosities for spectacle."
+      },
+      {
+        "term": "1878 and formally in 1908",
+        "note": "Austria-Hungary occupied and administered Bosnia and Herzegovina in 1878 and formally annexed it in 1908."
+      },
+      {
+        "term": "Mongol conquerors",
+        "note": "The ethnographic claim is retained as a historical polemic quoted by Skerlić; Ottoman Turks are not thereby correctly classified as Mongols."
+      },
+      {
+        "term": "Husein Captain",
+        "note": "Husein Gradaščević, the Bosnian leader of an autonomy movement against Ottoman central authority in 1831–1832."
+      },
+      {
+        "term": "beys",
+        "note": "Bey and agha were Ottoman titles; in Bosnia both could denote groups of landholders, although historically these categories were more complex."
+      },
+      {
+        "term": "rite and faith",
+        "note": "The historical term zakon here denotes religious confession or religious law rather than a statute."
+      },
+      {
+        "term": "Turkish Bosnians and Herzegovinians",
+        "note": "Obradović uses “Turk” in this quotation as a confessional designation for local Muslims, while distinguishing it from Turkish language and descent. The quotation is from his 1783 Letter to Haralampije."
+      }
+    ]
   },
   {
     "id": "T200",
@@ -4010,11 +4181,72 @@
     "bytes": 16791,
     "sha256": "d378e52abcec587cb0c82d4d1e15657224d83257513b181ee292fd6de5026efe",
     "sr_path": "corpus/sr/T070.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T070.txt",
+    "translation_status": "complete",
     "source_sha256": "280eb5d09fcf90cefca1744c56a23d3aa735deb242292ceae8d49cebcb5b94dd",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "Simo Matavulj",
+    "translation_source_sha256": "d378e52abcec587cb0c82d4d1e15657224d83257513b181ee292fd6de5026efe",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Bakonja Fra-Brne",
+        "note": "Matavulj’s 1892 novel, usually styled Bakonja fra Brne, centres on a Franciscan monastery in Dalmatia."
+      },
+      {
+        "term": "Gypsies",
+        "note": "The period exonym used by Skerlić for Roma is retained in translation, rather than silently changing the language of his historical social portrait."
+      },
+      {
+        "term": "Pirot rugs",
+        "note": "Traditional woven wool rugs associated with Pirot, in southeastern Serbia."
+      },
+      {
+        "term": "Poor Sinner",
+        "note": "The title as transmitted by OCR is damaged; the translation gives the apparent reading Sirotica grešna, pending collation."
+      },
+      {
+        "term": "Torlak",
+        "note": "A designation for dialects of southeastern Serbian and neighbouring areas; here the critic identifies rural migrants living near Belgrade."
+      },
+      {
+        "term": "tepeluks and braids",
+        "note": "A tepeluk was an ornate traditional women’s headpiece. The second item is uncertain in OCR, rendering the apparent pletenice (braids); check print."
+      },
+      {
+        "term": "Willow Saturday",
+        "note": "Vrbica, the Serbian Orthodox celebration on the Saturday before Palm Sunday, traditionally involving willow branches and children’s bells."
+      },
+      {
+        "term": "Čukur Fountain",
+        "note": "One of the old public fountains in Ottoman-era Belgrade. The other fountain names are transcribed from damaged OCR and await collation."
+      },
+      {
+        "term": "Homeric tussles",
+        "note": "The OCR in this phrase is exceptionally corrupt; the translation follows the probable reading of a reference to Homeric fights between neighbourhoods."
+      },
+      {
+        "term": "Aromanian",
+        "note": "The Cincars, a Balkan Romance-speaking community prominent in regional commerce."
+      },
+      {
+        "term": "kolo",
+        "note": "A traditional communal circle or chain dance."
+      },
+      {
+        "term": "Old Serbians",
+        "note": "Staro­srbijanci, the period designation for inhabitants of territories referred to as Old Serbia, not an assertion about present political boundaries."
+      },
+      {
+        "term": "Prečani",
+        "note": "Serbs from across the Sava or Danube, principally the Habsburg lands."
+      },
+      {
+        "term": "historian of manners",
+        "note": "Moralni istoričar means a historian or chronicler of a society’s character, customs and habits, not a historian dispensing moral judgments."
+      }
+    ]
   },
   {
     "id": "T061",
@@ -4371,8 +4603,8 @@
     "bytes": 21171,
     "sha256": "c87ad0f339beabdf2cb52dd6280333ba6b9ca1297ae137c7b8657278f8e10bb3",
     "sr_path": "corpus/sr/T113.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T113.txt",
+    "translation_status": "complete",
     "source_sha256": "e715adebf5097b7e23ed82b3da6de620df176fc5dd14bd9ccb3a1071d672781a",
     "editorial_status": "manual_transcription_pending_second_collation",
     "editorial_note": "Manual visual transcription from all nine original journal pages, collated in first pass with previous transcription. Complete missing page 352 (311 words) restored; epigraph, all quoted verse, section dividers and signature retained. Original historical orthography maintained; printed running headers and page numbers removed. Independent second collation pending.",
@@ -4382,7 +4614,124 @@
     "reading_words": 2276,
     "reading_source_url": "https://archive.org/details/srpskiknjizevnig11beoguoft",
     "reading_scope": "Complete original 1904 journal text (Srpski književni glasnik XI, issue 5, 1 March, printed pp. 346–354; PDF physical pages 358–366). All nine pages, Goethe epigraph, verse quotations, three section breaks and signature. Restores the entire missing text on p. 352 (311 words). Independent second collation pending.",
-    "reading_scope_sr": "Целовит изворни текст из Српског књижевног гласника XI, бр. 5, 1. март 1904, штампане стр. 346–354 (девет страна). Обновљена цела изостављена стр. 352 (311 речи), Гетеов мото, стихови, одељци и потпис. Друга колација предстоји."
+    "reading_scope_sr": "Целовит изворни текст из Српског књижевног гласника XI, бр. 5, 1. март 1904, штампане стр. 346–354 (девет страна). Обновљена цела изостављена стр. 352 (311 речи), Гетеов мото, стихови, одељци и потпис. Друга колација предстоји.",
+    "title_en": "Milan Rakić’s Poems",
+    "translation_source_sha256": "6c1615c8964ae205d5f609e2ea1594c51e0bc2d37da30d14c9d751a85c776219",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Goethe",
+        "note": "Johann Wolfgang von Goethe (1749–1832). The epigraph frames Skerlić’s insistence that art express the human relation to the world; this rendering follows the Serbian wording quoted in the 1904 article."
+      },
+      {
+        "term": "the forties of the last century",
+        "note": "The 1840s, a phase of Serbian national revival and Romantic poetry. The article appeared in 1904; the sixties mentioned immediately afterward are the 1860s."
+      },
+      {
+        "term": "Country Girls",
+        "note": "Seljančice, a collection by Milorad Petrović (1875–1921), known as Milorad Petrović Seljančica for his verses on village life."
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, influential Belgrade literary periodical founded in 1901; this review first appeared in volume XI, issue 5, on 1 March 1904."
+      },
+      {
+        "term": "unknown Z",
+        "note": "Milan Rakić (1876–1938) published early poems under the signature Z before issuing his first collection, Pesme (Poems), in 1903."
+      },
+      {
+        "term": "Vojislav Ilić",
+        "note": "Serbian poet (1860–1894), a major formative figure in the movement away from Romantic verse toward formal precision and descriptiveness."
+      },
+      {
+        "term": "Vauvenargues",
+        "note": "Luc de Clapiers, marquis de Vauvenargues (1715–1747), French moralist. Skerlić invokes his praise of clarity; the wording follows the Serbian article rather than claiming a verified verbatim French quotation."
+      },
+      {
+        "term": "Buddhist vein",
+        "note": "Skerlić invokes Buddhism through a European fin-de-siècle vocabulary of transience, suffering and pessimism; his characterization is not a neutral exposition of Buddhist teaching."
+      },
+      {
+        "term": "The Death of the Wolf",
+        "note": "La Mort du loup, a poem by Alfred de Vigny (1797–1863), in which the dying wolf embodies a stoic ideal of silent dignity."
+      },
+      {
+        "term": "Leconte de Lisle",
+        "note": "Charles-Marie Leconte de Lisle (1818–1894), leading poet of the French Parnassian movement. Dies irae is Latin for 'day of wrath'."
+      },
+      {
+        "term": "Pascal",
+        "note": "Blaise Pascal's Pensées famously characterize man as a thinking reed, both frail and conscious of his frailty."
+      },
+      {
+        "term": "Epictetus",
+        "note": "Stoic philosopher, formerly enslaved (c. 50–c. 135 CE); the story of his injured leg illustrates his composure under coercion in ancient biographical tradition."
+      },
+      {
+        "term": "three hundred Spartans",
+        "note": "The Spartan force led by Leonidas at Thermopylae in 480 BCE, a conventional emblem of sacrifice for duty."
+      },
+      {
+        "term": "Chateaubriand",
+        "note": "François-René de Chateaubriand (1768–1848), French Romantic writer. The quotation is translated here from Skerlić’s Serbian rendering."
+      },
+      {
+        "term": "Decadent West",
+        "note": "A sarcastic reference to the polemical stereotype of a morally corrupt Western Europe, contrasted here with the restrictions of life in Serbia."
+      },
+      {
+        "term": "Sava bridge",
+        "note": "In 1904 the railway bridge over the Sava linked Belgrade with Zemun, then within Austria-Hungary; the river was the frontier toward Central Europe."
+      },
+      {
+        "term": "Danube",
+        "note": "The Sava meets the Danube at Belgrade. The flat wetlands and broad river landscapes are the setting of the poem Skerlić quotes."
+      },
+      {
+        "term": "Isolde",
+        "note": "The heroine of the medieval Tristan and Isolde romance; the legendary lovers became a recurrent Romantic motif, notably through Wagner’s opera."
+      },
+      {
+        "term": "Parnassians",
+        "note": "French poetic movement associated with Le Parnasse contemporain (first collection 1866), emphasizing formal craft, impersonality and restraint."
+      },
+      {
+        "term": "Jovan Dučić",
+        "note": "Serbian poet (1874–1943), a leading figure of Serbian modernism. Skerlić criticizes the turn toward Symbolist aesthetics."
+      },
+      {
+        "term": "Nirvana",
+        "note": "A term from Indian religious traditions, here used polemically for the fin-de-siècle European fascination with renunciation and philosophical pessimism."
+      },
+      {
+        "term": "fable of the old man",
+        "note": "Aesop’s fable known as The Old Man and Death, also retold by La Fontaine: the exhausted woodcutter calls upon Death but then asks only for help with his burden."
+      },
+      {
+        "term": "Book of Ecclesiastes",
+        "note": "Biblical wisdom book traditionally attributed to Solomon, opening with the theme of vanity or transience."
+      },
+      {
+        "term": "Schopenhauer",
+        "note": "Arthur Schopenhauer (1788–1860), German philosopher whose account of will and suffering had a profound influence on nineteenth-century European aesthetics."
+      },
+      {
+        "term": "Alexandrian age",
+        "note": "The Hellenistic literary culture associated with Alexandria, stereotyped by some later critics as learned, excessively refined and detached from civic life."
+      },
+      {
+        "term": "Quattrocentists",
+        "note": "A reference to devotees of fifteenth-century Italian Renaissance art (the Quattrocento), here grouped polemically with other contemporary aesthetic movements."
+      },
+      {
+        "term": "mens divinior",
+        "note": "Latin: 'a more divine mind'; Horace, Satires 1.4.43, on the qualities constituting a true poet."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet and statesman; the final quotation is translated from the Serbian wording in Skerlić’s article."
+      }
+    ]
   },
   {
     "id": "T112",
@@ -4637,9 +4986,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "165dd29c97c52f123fc11a5269408f7a623b43f1ec2c6c9722f12e9bf8413e0e",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source contains ellipses and editorial uncertain readings; check manuscript or first edition for complete scope. Original complete journal scan located in Srpski književni glasnik XIII, https://archive.org/details/srpskiknjizevnig13beoguoft, physical PDF 48–56, printed pp.36–44; all editors’ notes included in scan. Manual collation pending.",
-    "ocr_review_priority": "source_check"
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed against all nine journal pages. Restored all 15 original notes (omitted from previous transcription), corrected word breaks, OCR substitutions and typography; original incomplete sentences and ellipses are intrinsic to this posthumously edited manuscript, not missing digital pages. Independent second collation pending.",
+    "ocr_review_priority": "source_check",
+    "sr_reading_path": "corpus/sr_reading/T128.txt",
+    "reading_sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+    "reading_words": 2441,
+    "reading_source_url": "https://archive.org/details/srpskiknjizevnig13beoguoft",
+    "reading_scope": "Full posthumously published text from Srpski književni glasnik XIII, issue 1, 1 September 1904, printed pp. 36–44 (PDF physical pp. 48–56). All five sections, editorial divisions, manuscript fragments, and 15 original editorial notes restored. Notes uniquely renumbered for reading; original ellipses and bracketed interpolations retained. Independent second collation pending.",
+    "reading_scope_sr": "Целовит постхумно објављен текст из Српског књижевног гласника XIII, бр. 1, 1. септембар 1904, штампане стр. 36–44. Сачувано свих пет одељака, недовршени фрагменти рукописа и 15 изворних редакцијских бележака, које су нумерисане редом. Друга колација предстоји."
   },
   {
     "id": "T107",
@@ -6303,11 +6658,76 @@
     "bytes": 17375,
     "sha256": "f597a2a5eae459c40cdaac8950614413fdb468d54813cd90e12709dcd9938d94",
     "sr_path": "corpus/sr/T231.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T231.txt",
+    "translation_status": "complete",
     "source_sha256": "42091be4a8999f0225f581fb92a2319e618ca4e9a9fc9703835eea08fc68bc6f",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "Two Ancient Cases of Asylia",
+    "translation_source_sha256": "f597a2a5eae459c40cdaac8950614413fdb468d54813cd90e12709dcd9938d94",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "places of inviolability",
+        "note": "Asylia (Greek asylia) means immunity from seizure or violation. In this essay it refers especially to the religiously protected right of sanctuary."
+      },
+      {
+        "term": "primitive peoples",
+        "note": "The comparative-evolutionary terminology is Čajkanović’s historical usage, not a modern scholarly ranking of societies."
+      },
+      {
+        "term": "Numbers 35:6",
+        "note": "The biblical command concerning cities of refuge for manslayers; the passage makes a distinction between intentional and unintentional killing."
+      },
+      {
+        "term": "blood vengeance",
+        "note": "A customary family or kin-group obligation to avenge a homicide or grave wrong, not merely individual revenge."
+      },
+      {
+        "term": "Shala",
+        "note": "A region and traditional tribal community in northern Albania. The source uses the Serbian form Šalja."
+      },
+      {
+        "term": "SEZ",
+        "note": "Srpski etnografski zbornik (Serbian Ethnographic Collection)."
+      },
+      {
+        "term": "cranes of Ibycus",
+        "note": "A classical story in which the murderers of the Greek poet Ibycus inadvertently reveal their crime when cranes appear."
+      },
+      {
+        "term": "Anthrōpos anthrōpou daimonion",
+        "note": "The Greek proverb and its explanatory phrase are presented in transliteration; the source has imperfect Latin-letter encoding of the Greek. The author’s own gloss follows below."
+      },
+      {
+        "term": "Zenob. Par.",
+        "note": "Zenobius, a compiler of Greek proverbs (paroimiai)."
+      },
+      {
+        "term": "Metamorphoses",
+        "note": "Also known as The Golden Ass, Apuleius’s Latin novel. The Latin quotation follows the wording transmitted in the Serbian source."
+      },
+      {
+        "term": "numen",
+        "note": "Latin term for divine power or presence, particularly as manifested at a place."
+      },
+      {
+        "term": "lar familiaris",
+        "note": "The Roman guardian spirit of a household."
+      },
+      {
+        "term": "the grateful dead",
+        "note": "Folktales in which a deceased person repays a good deed, often the kindness shown in providing burial. The bibliographic title’s obvious OCR errors have been corrected."
+      },
+      {
+        "term": "BV",
+        "note": "Bosanska vila, a Sarajevo literary and cultural periodical."
+      },
+      {
+        "term": "Kaisara epikaloumai",
+        "note": "Greek for “I appeal to Caesar” (Acts 25:11); the alternative Serbian wording in the original note is rendered literally."
+      }
+    ]
   },
   {
     "id": "T138",
