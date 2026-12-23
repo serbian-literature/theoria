@@ -6826,11 +6826,248 @@
     "bytes": 27055,
     "sha256": "125cd77eb8c1abdbc23b6ca78d1979f5ae832178d639fa278cee5d6652a4fe57",
     "sr_path": "corpus/sr/T220.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T220.txt",
+    "translation_status": "complete",
     "source_sha256": "44744e5468299a466be4c2cdafb0a3a87986d9014e5d7204e671eb17fd3f8c70",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Whole historical review transcribed; quotations and printed bibliographic/date irregularities retained and explained. Independent scholarly review pending.",
+    "sr_reading_path": "corpus/sr_reading/T220.txt",
+    "reading_sha256": "86c632d188cfdd411a397785f6be66c312d01345ee9dfb4db0fdea023c506a2e",
+    "reading_words": 2387,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Complete Pisci i knjige VI (Belgrade, 1913), printed pp. 129–141, aggregate physical pp. 473–485. Whole article manually transcribed; all quoted passages and original lexical forms retained. Independent second collation pending.",
+    "reading_scope_sr": "Целовито издање Писци и књиге VI (Београд, 1913), штампане стр. 129–141 (снимци 473–485). Ручно преписан цео текст, цитати и историјски језички облици. Друга колација предстоји.",
+    "title_en": "Nikola Velimirović",
+    "translation_source_sha256": "86c632d188cfdd411a397785f6be66c312d01345ee9dfb4db0fdea023c506a2e",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Dr Nik. Velimirović",
+        "note": "Nikola (later Bishop Nikolaj) Velimirović (1881–1956), Serbian Orthodox theologian and writer. Skerlić discusses his early 1911 study, not his later ecclesiastical career."
+      },
+      {
+        "term": "Njegoš's Religion",
+        "note": "Religija Njegoševa, the 1911 study reviewed here."
+      },
+      {
+        "term": "Delo",
+        "note": "Serbian journal of literature, science and public affairs founded in Belgrade in 1894."
+      },
+      {
+        "term": "Svetolik Ranković",
+        "note": "Serbian novelist and former theology student and teacher (1863–1899), best known for his realist prose."
+      },
+      {
+        "term": "dogmatics and homiletics",
+        "note": "Dogmatics systematises religious doctrine; homiletics studies the composition and delivery of sermons."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac, Njegoš's major dramatic poem published in 1847, combining history, dramatic dialogue and philosophy."
+      },
+      {
+        "term": "Njegoš",
+        "note": "Petar II Petrović-Njegoš (1813–1851), Montenegrin prince-bishop, poet and thinker."
+      },
+      {
+        "term": "heterodox",
+        "note": "Departing from established or officially accepted religious doctrine; the term is central to Skerlić's argument."
+      },
+      {
+        "term": "Bishop Petar I",
+        "note": "Petar I Petrović-Njegoš (1748–1830), predecessor of Petar II, canonised and venerated as Saint Peter of Cetinje."
+      },
+      {
+        "term": "Prince Danilo",
+        "note": "Danilo I Petrović-Njegoš (1826–1860), successor of Petar II who established secular princely government instead of the prince-bishopric."
+      },
+      {
+        "term": "Voltaire",
+        "note": "French Enlightenment writer and philosopher (1694–1778) noted for criticism of religious dogma and intolerance."
+      },
+      {
+        "term": "By the yardstick of faith he measures man's folly",
+        "note": "The Serbian original uses lakat, the cubit, a traditional measure based on the forearm. The metaphor connects faith and the measure of human folly."
+      },
+      {
+        "term": "Prince Miloš",
+        "note": "Miloš Obrenović (1780–1860), leader of the Second Serbian Uprising and prince of Serbia."
+      },
+      {
+        "term": "Dositej Obradović",
+        "note": "Serbian Enlightenment writer and educator (died 1811), advocate of rational understanding and widely accessible education."
+      },
+      {
+        "term": "a poem of 1858",
+        "note": "The printed review gives 1858, although Njegoš died in 1851. This apparent chronological error is retained as printed; it may refer to a posthumous publication, but the particular edition has not been established."
+      },
+      {
+        "term": "Turkish blood",
+        "note": "Historical anti-Ottoman martial imagery quoted by Skerlić to illustrate a contradiction he sees between the prince-bishop's poetry and Christian teachings of forgiveness, not an endorsement."
+      },
+      {
+        "term": "votive lamp and myrrh from the censer",
+        "note": "Kandilo is a devotional oil lamp; izmirna is myrrh, an aromatic resin used in religious ritual."
+      },
+      {
+        "term": "Sima Milutinović",
+        "note": "Sima Milutinović Sarajlija (1791–1847), poet and Njegoš's teacher, to whom The Ray of the Microcosm was dedicated."
+      },
+      {
+        "term": "Bishop Danilo, Abbot Stevan and Teodosije",
+        "note": "Figures through whose speeches Njegoš explores religious and political questions in his literary works. Bishop Danilo in The Mountain Wreath is the earlier prince-bishop Danilo Petrović, not the nineteenth-century Prince Danilo I."
+      },
+      {
+        "term": "Innocent III",
+        "note": "Pope from 1198 to 1216, associated with the consolidation of papal authority and repression of heresy."
+      },
+      {
+        "term": "bound to God",
+        "note": "The unusual Serbian wording religiran s Bogom evokes religare ('to bind') and distinguishes religiosity from conventional piety."
+      },
+      {
+        "term": "Calvin",
+        "note": "John Calvin (1509–1564), Protestant Reformation theologian. The quoted description also evokes Hebrews 11:1."
+      },
+      {
+        "term": "Max Müller",
+        "note": "Friedrich Max Müller (1823–1900), philologist and scholar of comparative religion, whose account of religion emphasised human apprehension of the infinite."
+      },
+      {
+        "term": "Spencer",
+        "note": "Herbert Spencer (1820–1903), British philosopher whose synthetic philosophy considered religion, science and the unknowable."
+      },
+      {
+        "term": "Božidar Knežević",
+        "note": "Serbian philosopher and writer (1862–1905), author of Principles of History and Thoughts."
+      },
+      {
+        "term": "Schopenhauer",
+        "note": "Arthur Schopenhauer (1788–1860), German philosopher; his distinction between popular religion and philosophical metaphysics underlies the quotation."
+      },
+      {
+        "term": "sacerdotalist",
+        "note": "One who emphasises priestly authority and the mediating importance of religious ritual."
+      },
+      {
+        "term": "Impressionism to theology",
+        "note": "Skerlić applies the concept of impressionist criticism, which privileges the critic's own impressions and responses, to Velimirović's approach to religious thought."
+      },
+      {
+        "term": "Cetinje",
+        "note": "Historic political and ecclesiastical centre of Montenegro and former seat of its bishops."
+      },
+      {
+        "term": "more scholarly than scientific",
+        "note": "Skerlić quotes the Serbian distinction between naučnička and naučna; the former here suggests the habits or manner of scholars, the latter genuinely scientific knowledge."
+      },
+      {
+        "term": "liberal Protestant theology",
+        "note": "An intellectual tendency that interprets religious doctrine in the light of critical scholarship, historical inquiry and modern thought."
+      },
+      {
+        "term": "pantheism",
+        "note": "A philosophical conception identifying divine reality with the universe or nature rather than regarding God as a wholly separate being."
+      },
+      {
+        "term": "Kopaonik",
+        "note": "A major mountain range in Serbia, juxtaposed with the Danube and celestial phenomena in Velimirović's quotation."
+      },
+      {
+        "term": "radiolarians",
+        "note": "Microscopic marine protists, often distinguished by elaborate mineral skeletons."
+      },
+      {
+        "term": "Lavoisier",
+        "note": "Antoine-Laurent de Lavoisier (1743–1794), French chemist central to the development of modern chemistry."
+      },
+      {
+        "term": "Gustave Le Bon",
+        "note": "French physician and writer (1841–1931), known for works on collective psychology."
+      },
+      {
+        "term": "Maeterlinck",
+        "note": "Maurice Maeterlinck (1862–1949), Belgian Francophone Symbolist playwright and essayist."
+      },
+      {
+        "term": "Giordano Bruno",
+        "note": "Italian philosopher (1548–1600) whose cosmological and theological views brought him before the Roman Inquisition."
+      },
+      {
+        "term": "Vatican typikon",
+        "note": "Typikon is an Eastern Christian term for a rulebook governing worship and practice. Its application to the Vatican is deliberately ironic."
+      },
+      {
+        "term": "Pope Pius IX",
+        "note": "The 1913 text prints Pius IX. He opposed liberal religious ideas, but the contemporary anti-modernist measures, including the 1907 encyclical Pascendi, were promulgated by Pius X. The source designation is retained.",
+        "source": "https://www19.unigre.it/en/la-gregoriana/62-building-the-future/from-aeterni-patris-to-the-crisis-of-modernity-1879-1910/"
+      },
+      {
+        "term": "Russian Holy Synod",
+        "note": "The Russian Church's governing body, which in 1901 declared Leo Tolstoy outside communion with the Orthodox Church after his criticism of doctrine and institutions."
+      },
+      {
+        "term": "cosmogony",
+        "note": "An account of the origin of the cosmos; here Skerlić expresses his own critical view of the biblical creation narrative."
+      },
+      {
+        "term": "deism",
+        "note": "A belief in a creator or divine principle generally distinguished from reliance on revelation and continuing supernatural intervention."
+      },
+      {
+        "term": "theism",
+        "note": "Belief in the existence of God, especially a personal divine being; Skerlić argues Njegoš's thinking cannot be reduced to it."
+      },
+      {
+        "term": "The Ray of the Microcosm",
+        "note": "Luča mikrokozma, Njegoš's 1845 philosophical-religious poem about the human soul, creation and fall.",
+        "source": "https://rastko.rs/knjizevnost/umetnicka/njegos-luca_mikrokozma.html"
+      },
+      {
+        "term": "Derzhavin",
+        "note": "Gavriil Derzhavin (1743–1816), Russian poet whose philosophical and religious odes influenced later writers."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet and statesman."
+      },
+      {
+        "term": "Paradise Lost",
+        "note": "John Milton's epic poem, first published in 1667. The extent of its influence on Njegoš is raised here as a question for textual and comparative research."
+      },
+      {
+        "term": "Catholic altar in the month of May",
+        "note": "In Roman Catholic tradition May is particularly associated with Marian devotion, flowers and altar decoration."
+      },
+      {
+        "term": "Rococo period",
+        "note": "Eighteenth-century style characterised by ornate and elaborate decoration; the author applies it metaphorically to rhetoric."
+      },
+      {
+        "term": "The Imitation of Christ",
+        "note": "The influential late medieval Christian devotional text traditionally attributed to Thomas à Kempis, known for its emphasis on humility and inward piety."
+      },
+      {
+        "term": "“имакулата љубазница”",
+        "note": "The critic deliberately quotes foreign-derived, affected Serbian forms, reproduced here with glosses because their register is part of his argument."
+      },
+      {
+        "term": "Soit!",
+        "note": "French: 'So be it!'"
+      },
+      {
+        "term": "nota bene",
+        "note": "Latin: 'note well.'"
+      },
+      {
+        "term": "panegyrikos and elogium",
+        "note": "Greek and Latin terms for formal eulogy or praise. The critic uses them to distinguish celebratory rhetoric from rigorous textual criticism."
+      },
+      {
+        "term": "Renan",
+        "note": "Ernest Renan (1823–1892), French scholar and author of the controversial Life of Jesus (1863), a work combining historical inquiry and criticism of traditional dogma. Skerlić's conclusion is ironic."
+      }
+    ]
   },
   {
     "id": "T219",
