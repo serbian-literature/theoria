@@ -1194,11 +1194,128 @@
     "bytes": 36991,
     "sha256": "95225e33ce52fe9487afe32cf48e3d9c517c8064ab5138a652c2e8440d265603",
     "sr_path": "corpus/sr/T247.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T247.txt",
+    "translation_status": "complete",
     "source_sha256": "83f19665d2442f9f0ace2973e7e455460e40b1a7dd47ce8ff1053d8c97d10a44",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On History and the Remembrance of Remarkable People",
+    "translation_source_sha256": "95225e33ce52fe9487afe32cf48e3d9c517c8064ab5138a652c2e8440d265603",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Chapter Six",
+        "note": "This is a complete chapter of Obradović’s 1793 collection, not a translation of the whole collection. The wording and anecdotes belong to the author’s eighteenth-century account; many are legendary or transmitted through later compilations."
+      },
+      {
+        "term": "Sophroniscus",
+        "note": "Father of Socrates, traditionally described as a sculptor or stonecutter."
+      },
+      {
+        "term": "Phaenarete",
+        "note": "Socrates’ mother, a midwife, named in Plato’s Theaetetus."
+      },
+      {
+        "term": "Three Graces",
+        "note": "The Charites, Greek goddesses associated with grace and beauty. The traditional attribution of sculptures to Socrates is uncertain."
+      },
+      {
+        "term": "midwife of minds",
+        "note": "The metaphor of intellectual midwifery, developed in Plato’s Theaetetus, describes helping another person bring forth ideas through questioning."
+      },
+      {
+        "term": "Crito",
+        "note": "A wealthy Athenian friend of Socrates; Plato’s dialogue Crito dramatizes their discussion of justice and escape from prison."
+      },
+      {
+        "term": "Archelaus who",
+        "note": "Archelaus of Athens, a philosopher associated with Anaxagoras; the tradition that he taught Socrates is distinct from the later king of the same name."
+      },
+      {
+        "term": "Cicero's words",
+        "note": "Cicero, Tusculan Disputations 5.10, credits Socrates with calling philosophy down from heaven and into the cities and households to investigate life and morals."
+      },
+      {
+        "term": "Archelaus, the Macedonian king",
+        "note": "Archelaus I of Macedon (reigned c. 413–399 BCE); accounts of a royal invitation to Socrates belong to the ancient biographical tradition."
+      },
+      {
+        "term": "Seneca",
+        "note": "Lucius Annaeus Seneca, Roman Stoic philosopher and writer; Obradović invokes him as a witness to Socratic independence."
+      },
+      {
+        "term": "Antisthenes",
+        "note": "A follower of Socrates traditionally associated with the origins of Cynic philosophy."
+      },
+      {
+        "term": "Xanthippe",
+        "note": "Socrates’ wife; ancient portrayals of her ill temper are part of a literary tradition and do not establish her actual character."
+      },
+      {
+        "term": "Delphic oracle",
+        "note": "In Plato’s Apology, Chaerephon asks the oracle at Delphi whether anyone is wiser than Socrates and receives the answer that none is."
+      },
+      {
+        "term": "Thirty Tyrants",
+        "note": "The oligarchic regime established in Athens after its defeat in the Peloponnesian War (404–403 BCE)."
+      },
+      {
+        "term": "Xenophon",
+        "note": "Athenian soldier, historian and author of Memorabilia, a substantial ancient source for Socrates’ teachings."
+      },
+      {
+        "term": "the comedy performed to ridicule him",
+        "note": "Aristophanes’ Clouds, first performed in 423 BCE, caricatures Socrates as an eccentric teacher."
+      },
+      {
+        "term": "Alcibiades",
+        "note": "Athenian politician and general (c. 450–404 BCE) associated with Socrates."
+      },
+      {
+        "term": "Attica",
+        "note": "The historical region around Athens."
+      },
+      {
+        "term": "he knew nothing",
+        "note": "Socrates’ profession of ignorance, familiar from Plato’s Apology; Obradović interprets it as an acknowledgement of the relative limits of human knowledge."
+      },
+      {
+        "term": "Abbé Fraguier",
+        "note": "Claude-François Fraguier (1666–1728), French scholar and member of the Académie des inscriptions."
+      },
+      {
+        "term": "Sophists",
+        "note": "Teachers of rhetoric and argument in fifth-century BCE Greece; the polemical portrayal in this account follows a Socratic and Platonic tradition rather than describing every Sophist."
+      },
+      {
+        "term": "A physiognomist",
+        "note": "Physiognomy is the historical belief that character can be inferred from facial appearance. The anecdote emphasizes self-discipline; such inferences are not scientifically reliable."
+      },
+      {
+        "term": "his angel, counsellor and guide",
+        "note": "The Socratic daimonion, a divine sign or inner voice, described in Plato and Xenophon. The identification with enlightened sound reason is Obradović’s interpretation."
+      },
+      {
+        "term": "His enemies hired the comic poet Aristophanes",
+        "note": "Obradović reproduces the traditional hostile account. Aristophanes’ Clouds predates the 399 BCE trial by over twenty years; a paid conspiracy is not established historical fact."
+      },
+      {
+        "term": "Meletus",
+        "note": "One of the three prosecutors at Socrates’ trial in 399 BCE, alongside Anytus and Lycon."
+      },
+      {
+        "term": "Lysias",
+        "note": "An Athenian speechwriter (c. 445–380 BCE), traditionally said to have offered Socrates a defence speech."
+      },
+      {
+        "term": "Here is part of his reply:",
+        "note": "The following speech is Obradović’s adaptation of Socratic self-defence, sharing themes with Plato’s Apology. It is not presented here as a verbatim historical transcript of the trial."
+      },
+      {
+        "term": "a martyr for truth",
+        "note": "A Christian reception of Socrates as a righteous pagan and witness to truth. The assertion of subsequent civic repentance and a shrine reflects later ancient traditions, not securely documented events."
+      }
+    ]
   },
   {
     "id": "T255",
@@ -1377,11 +1494,104 @@
     "bytes": 40030,
     "sha256": "b4e3211899952f1dc46f36e1a7238a05ee5bf09dfbf115bbbb2180bbfdc7fe75",
     "sr_path": "corpus/sr/T254.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T254.txt",
+    "translation_status": "complete",
     "source_sha256": "5d3aa7127abd69d2ada770a56880bfd1791aebe9ed915a746f0bb32c86c6f237",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On Certain Diverse Matters, and First on Taste",
+    "translation_source_sha256": "b4e3211899952f1dc46f36e1a7238a05ee5bf09dfbf115bbbb2180bbfdc7fe75",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Chapter Twenty-One",
+        "note": "Complete catalogued chapter of Obradović’s 1793 work; this is not a translation of the complete parent volume."
+      },
+      {
+        "term": "moral taste",
+        "note": "Nravni vkus: the aesthetic and ethical faculty of distinguishing what is beautiful, noble and good from what is base or ugly. The author’s use of “moral” encompasses manners, feelings and aesthetic judgement."
+      },
+      {
+        "term": "“Taste and see that the Lord is good.”",
+        "note": "Psalm 34:8 in common modern English numbering (Psalm 33:9 in the Septuagint tradition)."
+      },
+      {
+        "term": "dragons carried off kings' daughters",
+        "note": "A typical motif of oral fairy tales. Obradović contrasts the satisfaction of an acquired taste with the cultivated taste he recommends."
+      },
+      {
+        "term": "a unified imaginative apprehension",
+        "note": "The Serbian celost voobraženija denotes the imaginative grasp of a thing as a complete whole, a prerequisite of beauty in this account."
+      },
+      {
+        "term": "fine arts are called",
+        "note": "Obradović distinguishes the fine arts by ingenuity rather than manual exertion, employing an eighteenth-century classification that differs from some modern conceptions of art."
+      },
+      {
+        "term": "rational soul",
+        "note": "Slovesna duša, literally the soul endowed with reason or logos."
+      },
+      {
+        "term": "unity of intention",
+        "note": "Jednoobrazije namerenija means unity or consistency of the governing purpose, one of the author’s universal rules of composition."
+      },
+      {
+        "term": "mathematical truths",
+        "note": "The examples of the whole and equal subtractions recall Euclid’s Common Notions. Obradović appeals to them by analogy in arguing for objective grounds of aesthetic judgement."
+      },
+      {
+        "term": "Homer and Virgil, Demosthenes and Cicero, Pindar and Horace",
+        "note": "Greek and Roman exemplars of epic poetry, oratory and lyric verse. Their juxtaposition illustrates the author’s classical and broadly humanist literary canon."
+      },
+      {
+        "term": "Aristotle and Horace",
+        "note": "Aristotle’s Poetics and Horace’s Ars Poetica are foundational treatises on poetic composition and criticism; Obradović argues that aesthetic rules are drawn from existing exemplary writing."
+      },
+      {
+        "term": "all its idioms",
+        "note": "The source term idiotizme denotes characteristic idiomatic expressions of a language, not foolishness."
+      },
+      {
+        "term": "period or verse",
+        "note": "A period is a sentence or rhetorical unit with a carefully articulated rhythm and syntactic structure."
+      },
+      {
+        "term": "Francis I",
+        "note": "Francis I of France (1494–1547) was captured at Pavia in 1525 and held prisoner by Charles V. The exchange appears as an exemplary anecdote rather than a securely documented conversation."
+      },
+      {
+        "term": "wearing an order",
+        "note": "A visible insignia of an order of honour, worn as a decoration. The reply likens it to a donkey’s halter."
+      },
+      {
+        "term": "Alfonso, King of Aragon",
+        "note": "The attribution probably concerns Alfonso V of Aragon (1396–1458), celebrated in Renaissance humanist accounts. Obradović does not give a regnal number."
+      },
+      {
+        "term": "Cardinal de Retz",
+        "note": "Jean-François Paul de Gondi (1613–1679), French cardinal and author of memoirs."
+      },
+      {
+        "term": "Cardinal Chigi",
+        "note": "The anecdote as transmitted gives the family name Chigi; it does not specify which member of that ecclesiastical family is meant."
+      },
+      {
+        "term": "eyes of Lynceus",
+        "note": "Lynceus, a figure of Greek mythology associated with extraordinarily penetrating sight."
+      },
+      {
+        "term": "sublunary world",
+        "note": "Literally the world beneath the Moon, an inherited cosmological expression for the mutable earthly sphere."
+      },
+      {
+        "term": "Bona mixta malis",
+        "note": "Latin: good things mixed with bad. The author gives a Serbian gloss alongside the Latin, preserved in English here."
+      },
+      {
+        "term": "“Let the unjust be unjust still, and let him who does righteousness do righteousness still.”",
+        "note": "A rendering of the passage cited from Revelation 22:11; the Serbian wording is Church Slavonic and does not contain every clause of that verse."
+      }
+    ]
   },
   {
     "id": "T252",
@@ -2860,8 +3070,8 @@
     "bytes": 27600,
     "sha256": "8ce5bbc092c8693b1340130155e21d4598eae947dd0e360e567da7c5a3d995c4",
     "sr_path": "corpus/sr/T005.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T005.txt",
+    "translation_status": "complete",
     "source_sha256": "55cc77961bf3ffc1c17c1b487d1d33bbee560c6c119ed3e6a4190adfca62e19c",
     "editorial_status": "manual_transcription_pending_second_collation",
     "editorial_note": "Entire authorial work manually transcribed from the 1837 BMS first edition, motto and printed pages 3–15, with old orthography, Greek, Latin, German and Russian quotations, both substantive headings and both author footnotes. Page numbers and library stamps removed. Independent second-pass collation of historical glyphs, diacritics and foreign quotations pending; not a certified critical edition.",
@@ -2871,7 +3081,186 @@
     "reading_words": 2515,
     "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1142",
     "reading_scope": "Complete manual working transcription of original 1837 BMS scan, motto and printed pages 3–15, with both original author footnotes. Historical orthography retained rather than modernized; an independent second collation of historical glyphs and multilingual quotations remains necessary.",
-    "reading_scope_sr": "Целовит ручни радни препис према изворном издању БМС из 1837, мото и штампане стр. 3–15, са обе ауторове фусноте. Сачувана је историјска ортографија уместо осавремењивања. Неопходна је независна друга колација старих знакова и вишејезичних цитата."
+    "reading_scope_sr": "Целовит ручни радни препис према изворном издању БМС из 1837, мото и штампане стр. 3–15, са обе ауторове фусноте. Сачувана је историјска ортографија уместо осавремењивања. Неопходна је независна друга колација старих знакова и вишејезичних цитата.",
+    "title_en": "Philological Miscellanies I",
+    "translation_source_sha256": "400fc151f1d2418d7ce682b2464472c6152ba09a540ce0da46af836df98f9e6d",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Adde parum modico!",
+        "note": "Latin motto, literally ‘Add a little to the little’; evokes the incremental accumulation of knowledge."
+      },
+      {
+        "term": "Schlözer",
+        "note": "August Ludwig von Schlözer (1735–1809), German historian who studied Russian chronicles. Hadžić invokes source criticism as a model for linguistics."
+      },
+      {
+        "term": "Heyne",
+        "note": "Christian Gottlob Heyne (1729–1812), Göttingen classical scholar and editor of the Göttingische Anzeigen von gelehrten Sachen (the Göttingen scholarly review)."
+      },
+      {
+        "term": "Serbian Chronicle",
+        "note": "Letopis Srbski, later Letopis Matice srpske, first published in 1824; Hadžić served as an early editor."
+      },
+      {
+        "term": "Gottsched or Adelung",
+        "note": "Johann Christoph Gottsched (1700–1766) and Johann Christoph Adelung (1732–1806), influential codifiers of the German language."
+      },
+      {
+        "term": "Ardelio della Bella",
+        "note": "Ardelio Della Bella (1655–1737), Jesuit lexicographer; his 1728 Italian–Latin–Illyrian dictionary contains grammatical material."
+      },
+      {
+        "term": "Relković's Slavonian Grammar",
+        "note": "Matija Antun Relković (1732–1798), Nova slavonska i nimačka gramatika (1767), a grammar of Slavonian and German."
+      },
+      {
+        "term": "Lanosović",
+        "note": "Marijan Lanosović (1742–1812), author of an Illyrian grammar published in 1778."
+      },
+      {
+        "term": "Josip Voltiggi",
+        "note": "Josip Voltić (1750–1825), whose trilingual dictionary and grammar were published in Vienna in 1803."
+      },
+      {
+        "term": "Serbs of the Western Church",
+        "note": "Hadžić's nineteenth-century confessional and national terminology for Catholic speakers of the language he regarded as Serbian. This classification is historical, not a modern ethnolinguistic identification."
+      },
+      {
+        "term": "Berlić",
+        "note": "Ignjat Alojzije Brlić (1795–1855), author of a German-language grammar of Illyrian, printed in 1833; Hadžić uses the name Berlić."
+      },
+      {
+        "term": "V. St. Karadžić",
+        "note": "Vuk Stefanović Karadžić (1787–1864), reformer of the Serbian literary language and orthography. The grammar rule concerns the alternation known today as nepostojano a (fleeting a)."
+      },
+      {
+        "term": "кнезъ",
+        "note": "Knez: a title meaning prince, local ruler or headman. Modern comparative etymology generally derives Proto-Slavic *kъnędzь from a Germanic term akin to *kuningaz (king); Hadžić's alternative etymology from kon is historically significant but not accepted as established fact.",
+        "source": "https://www.cambridge.org/core/books/abs/kingdom-of-rus/what-was-a-kniaz/1873F1ACA0E5DB2021133AA7C53B0643"
+      },
+      {
+        "term": "за-конъ",
+        "note": "Zakon means law; Hadžić's division of the word into constituent parts is part of his own etymological argument."
+      },
+      {
+        "term": "наконче",
+        "note": "A young boy handed to the bride on arrival at the groom's household, formerly while she was still mounted, as a fertility rite. Hadžić disputes an etymology associated with the horse.",
+        "source": "https://museumns.rs/wp-content/uploads/2019/01/srpski-svadbeni-obicaji-u-vojvodini.pdf#page=112"
+      },
+      {
+        "term": "доконалость",
+        "note": "Czech dokonalost, perfection; printed in Cyrillic as part of the comparative discussion."
+      },
+      {
+        "term": "Šafárik",
+        "note": "Pavel Jozef Šafárik (1795–1861), Slovak-born Slavist. His work Serbische Lesekörner (1833) collects examples from older Serbian writing."
+      },
+      {
+        "term": "Damjan's Apostle",
+        "note": "An Apostolos is a liturgical collection of readings from Acts and the Epistles, not the name of an apostle."
+      },
+      {
+        "term": "Dabiša",
+        "note": "Stefan Dabiša, king of Bosnia (reigned 1391–1395). The manuscript expression following his name is uncertain in the working transcription."
+      },
+      {
+        "term": "Stefan Tomaš",
+        "note": "King of Bosnia from 1443 to 1461."
+      },
+      {
+        "term": "Mileševa",
+        "note": "Serbian Orthodox monastery founded in the thirteenth century, once the resting place of Saint Sava's relics."
+      },
+      {
+        "term": "Dobrovský",
+        "note": "Josef Dobrovský (1753–1829), Czech philologist and founder of modern Slavic studies. The work cited is Institutiones linguae slavicae dialecti veteris (1822)."
+      },
+      {
+        "term": "yerik and payerik",
+        "note": "Traditional small marks used in older Cyrillic manuscripts in place of reduced-vowel letters (ъ and ь, the yers); the orthographic quotations are preserved rather than modernized."
+      },
+      {
+        "term": "Puchmajer",
+        "note": "Antonín Jaroslav Puchmajer (1769–1820), Czech writer and author of a Russian grammar (1820)."
+      },
+      {
+        "term": "Ofen",
+        "note": "Historical German name of Buda, now part of Budapest."
+      },
+      {
+        "term": "Mr S. S.",
+        "note": "The author is cited by initials in the printed text; no unverified expansion of those initials has been supplied."
+      },
+      {
+        "term": "the seventy translators",
+        "note": "The traditional translators of the Greek Septuagint Bible."
+      },
+      {
+        "term": "Stephanus of Byzantium",
+        "note": "Sixth-century Byzantine grammarian and author of a geographical lexicon, Ethnica."
+      },
+      {
+        "term": "Gná",
+        "note": "In Norse mythology, a goddess associated with Frigg; Hadžić uses this as an example of the dangers of unconstrained sound associations."
+      },
+      {
+        "term": "Gehenna",
+        "note": "Biblical term associated with the Valley of Hinnom and, subsequently, punishment or hell."
+      },
+      {
+        "term": "Solarić",
+        "note": "Pavle Solarić (1779–1821), Serbian writer and philologist interested in etymological relationships between languages."
+      },
+      {
+        "term": "Yuri Venelin",
+        "note": "Yury Ivanovich Venelin (1802–1839), historian and philologist who studied Bulgarian history and culture."
+      },
+      {
+        "term": "Царь arose from Цесарь",
+        "note": "The historical title tsar is derived through Slavic forms of the Roman title Caesar; Venelin uses that example in his conjecture about knez."
+      },
+      {
+        "term": "Sinensibus libri sacri dicuntur King",
+        "note": "Refers to Chinese jīng (經), a term for the canonical classics. Similarity of sound is not evidence of a historical relationship to Slavic kniga."
+      },
+      {
+        "term": "Asiatic Khans",
+        "note": "Khan is a title of rulers in the Eurasian steppe; the suggested relationship with knez is conjectural and not a demonstrated derivation."
+      },
+      {
+        "term": "Cons-u-l",
+        "note": "Hadžić conjectures a relationship with Romanian postposed definite article -ul (domnul, ‘the lord’) and Slavic knez. The proposed Latin derivation does not reflect established historical linguistic evidence."
+      },
+      {
+        "term": "cunæ, cun-abula",
+        "note": "Latin cunae and cunabula mean cradle or cradle-bedding and, figuratively, beginnings. Hadžić's claim about their relationship with kon and iskoni belongs to the history of etymological speculation."
+      },
+      {
+        "term": "Mount Athos",
+        "note": "A centre of Orthodox monasticism in present-day Greece, with important manuscripts of the Slavic literary tradition."
+      },
+      {
+        "term": "Pavlović",
+        "note": "Teodor Pavlović (1804–1854), editor of the Serbian Chronicle, here criticised for neglecting reports of Slavic scholarship."
+      },
+      {
+        "term": "Magarašević",
+        "note": "Georgije Magarašević (1793–1830), founder and first editor of the Serbian Chronicle."
+      },
+      {
+        "term": "reciprocity (Wechselseitigkeit)",
+        "note": "A concept of mutual literary and cultural exchange among Slavic peoples rather than simply the publication of Serbian writing."
+      },
+      {
+        "term": "Cicero",
+        "note": "Marcus Tullius Cicero (106–43 BCE), Roman statesman and writer. The Latin quotation is retained as printed, with an English rendering."
+      },
+      {
+        "term": "reading uncertain",
+        "note": "The historical transcription contains some uncertain glyphs and manuscript quotations; those doubtful readings have been retained explicitly rather than silently reconstructed."
+      }
+    ]
   },
   {
     "id": "T007",
@@ -4495,7 +4884,7 @@
     "death": 1914,
     "title_sr": "Милан Савић",
     "title_latn": "Milan Savić",
-    "date_or_collection": "1926",
+    "date_or_collection": "1898 (collected 1926)",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -4512,11 +4901,161 @@
     "bytes": 21218,
     "sha256": "7cc9f52372a80f97043d28fb2bc29799d6b101f6224a505b55603092ef769f57",
     "sr_path": "corpus/sr/T225.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T225.txt",
+    "translation_status": "complete",
     "source_sha256": "2f887fa4a0204209f4eeb334440c2ae95ada29abc9d47c5273077d870117811e",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "sr_reading_path": "corpus/sr_reading/T225.txt",
+    "reading_sha256": "6c24ae50ad2c5e9af9dd50fc7f709c52cd1c7dd0082b7264834d5eb4dac07925",
+    "reading_words": 1953,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
+    "reading_scope": "Complete review originally published in Zvezda (1898), from Pisci i knjige VIII (1926), printed pp. 144–151, digital images 146–153. Restored bibliographical subtitle, quotations and both original author footnotes, including the continuation of note 2 on p. 148. Historical forms and printed anomalies preserved; independent scholarly review pending.",
+    "reading_scope_sr": "Целовит приказ први пут објављен у Звезди 1898, према Писцима и књигама VIII (1926), штампане стр. 144–151, дигиталне слике 146–153. Обновљени библиографски поднаслов, цитати и обе изворне фусноте, укључујући наставак друге фусноте на стр. 148. Сачуване историјске форме и штампарске особености; друга стручна колација предстоји.",
+    "title_en": "Milan Savić",
+    "translation_source_sha256": "6c24ae50ad2c5e9af9dd50fc7f709c52cd1c7dd0082b7264834d5eb4dac07925",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Nedić",
+        "note": "Ljubomir Nedić (1858–1902), Serbian philosopher and literary critic; his Iz novije srpske lirike appeared in 1893."
+      },
+      {
+        "term": "Mr Car",
+        "note": "Marko Car (1859–1953), literary critic and essayist. Simpatije (Sympathies) is his collection of literary and artistic essays."
+      },
+      {
+        "term": "Mr Savić",
+        "note": "Milan Savić (1845–1930), critic, writer, translator and secretary of Matica Srpska. This review was originally published in Zvezda in 1898; the text here follows the 1926 collected edition.",
+        "source": "https://digital.bms.rs/ebiblioteka/publications/view/6496"
+      },
+      {
+        "term": "Themis",
+        "note": "Greek personification of divine order and justice; the image anticipates Skerlić’s metaphor of the literary scales."
+      },
+      {
+        "term": "Carlyle",
+        "note": "Thomas Carlyle (1795–1881), Scottish historian and essayist. His 1841 collection On Heroes, Hero-Worship, and the Heroic in History includes the fifth lecture, on the hero as man of letters.",
+        "source": "https://www.gutenberg.org/files/1091/1091-h/1091-h.htm"
+      },
+      {
+        "term": "Börne [as printed]",
+        "note": "The Serbian edition prints Berne (Бернеу), apparently Ludwig Börne; Carlyle's lecture actually names Samuel Johnson, Jean-Jacques Rousseau and Robert Burns. This apparent authorial or printing mistake is not silently corrected.",
+        "source": "https://www.gutenberg.org/files/1091/1091-h/1091-h.htm"
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Serbian socialist thinker (1846–1875); his literary polemics Pevanje i mišljenje (1868) and Realnost u poeziji (1870) were central to the debate over realism."
+      },
+      {
+        "term": "Javor and Stražilovo",
+        "note": "Serbian literary journals published in Novi Sad in the nineteenth century."
+      },
+      {
+        "term": "Matica Srpska",
+        "note": "Serbian cultural and scholarly society founded in Pest in 1826 and transferred to Novi Sad in 1864."
+      },
+      {
+        "term": "Letopis Matice srpske",
+        "note": "Literary and scholarly periodical founded in 1824, issued by Matica Srpska; Savić edited it from 1896 to 1911/12."
+      },
+      {
+        "term": "Vojvodina",
+        "note": "At the time of Skerlić's review the Serbian communities in present-day Vojvodina were within Austria-Hungary."
+      },
+      {
+        "term": "Quot capita tot sensus",
+        "note": "Latin: ‘as many heads, so many opinions’; an aphorism related to Terence's quot homines tot sententiae."
+      },
+      {
+        "term": "tradesman's yardstick",
+        "note": "The original čaršijski aršin combines the commercial town district and aršin, a traditional unit of length; the phrase suggests crude, narrow standards."
+      },
+      {
+        "term": "genius of a race",
+        "note": "A historically situated category of nineteenth-century criticism, not an endorsement of racial essentialism."
+      },
+      {
+        "term": "positivism",
+        "note": "The philosophical approach associated with Auguste Comte, which sought to ground knowledge in observation and empirical enquiry."
+      },
+      {
+        "term": "Brandes",
+        "note": "Georg Brandes (1842–1927), Danish literary critic whose Main Currents in Nineteenth-Century Literature traced European intellectual and literary movements."
+      },
+      {
+        "term": "Bourget",
+        "note": "Paul Bourget (1852–1935), French novelist and critic, author of Essais de psychologie contemporaine (1883)."
+      },
+      {
+        "term": "Gartenlaube",
+        "note": "Die Gartenlaube, influential German illustrated family magazine founded in 1853; Skerlić invokes it disparagingly as a popular source of second-hand literary ideas."
+      },
+      {
+        "term": "psycholigical",
+        "note": "The printed word is the anomalous psiholigiski (психолигиски), rather than psihologiski; the apparent typographical irregularity has been retained in the translation."
+      },
+      {
+        "term": "cochonnerie",
+        "note": "French for filth or vulgarity, borrowed in Serbian as košonerija; Skerlić mocks the fashionable critical terminology."
+      },
+      {
+        "term": "Stevan Stevanović",
+        "note": "Early Serbian playwright (1807–1826), author of the tragedy The Death of Uroš V."
+      },
+      {
+        "term": "cloak-maker",
+        "note": "Kabaničar: maker or seller of kabanice, coarse protective outer cloaks."
+      },
+      {
+        "term": "Szeged",
+        "note": "Szeged, Eger and Pest are Hungarian cities where many Serbian intellectuals of the nineteenth century received their education."
+      },
+      {
+        "term": "Kamila",
+        "note": "Literally ‘Camel’; an apparently local Novi Sad establishment invoked satirically. Its precise historical identity has not been verified."
+      },
+      {
+        "term": "blamirati se",
+        "note": "The expressions here illustrate colloquialisms and borrowings, especially from German: sich blamieren, Witz, lüften. They are retained because the stylistic criticism depends on their wording."
+      },
+      {
+        "term": "đuture",
+        "note": "A Turkish-derived colloquial expression meaning in a lump, all together or wholesale."
+      },
+      {
+        "term": "idealni ćor",
+        "note": "The source reads идеални ћор, twice. Ćor is a colloquial word of Ottoman origin connected with blindness or being one-eyed. The deeper context of Savić's wording is not established here, so the literal gloss and the original phrase are retained."
+      },
+      {
+        "term": "Jaša Ignjatović",
+        "note": "Jakov (Jaša) Ignjatović (1822–1889), Serbian realist novelist, remembered for his depictions of Serbian urban and mercantile life in Hungary."
+      },
+      {
+        "term": "printed sheet",
+        "note": "A unit of publication and remuneration based on the number of printed pages. Skerlić satirises the incentive to pad historical or critical writing."
+      },
+      {
+        "term": "Mića Savić",
+        "note": "A familiar form of Milan Savić's first name, used in the satirical conclusion."
+      },
+      {
+        "term": "La Fontaine's pigeon",
+        "note": "Allusion to the fable Les Deux Pigeons (The Two Pigeons) by Jean de La Fontaine."
+      },
+      {
+        "term": "Sarcey",
+        "note": "Francisque Sarcey (1827–1899), French theatre critic. Skerlić cites his study of Ibsen as an illustration of an impression-based critical method."
+      },
+      {
+        "term": "Cosmopolis",
+        "note": "Multilingual international literary review active in the late nineteenth century."
+      },
+      {
+        "term": "he who cuts with the sword shall perish by the sword",
+        "note": "Echoes Matthew 26:52; Skerlić uses it to justify the frankness of his criticism without repeating Savić's personal attacks."
+      }
+    ]
   },
   {
     "id": "T069",
