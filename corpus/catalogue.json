@@ -1138,11 +1138,52 @@
     "bytes": 23848,
     "sha256": "f421dad371701d10c65db389d446913bc0bb4db3b82490f9ed19f149c48c514b",
     "sr_path": "corpus/sr/T245.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T245.txt",
+    "translation_status": "complete",
     "source_sha256": "10a82649b0ebee0b9593f682b8e00c438992e178a2eff75455c070b9f164092a",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On the Discord of Our Desires",
+    "notes_en": [
+      {
+        "term": "divine Providence",
+        "note": "Obradović’s Enlightenment account of an ordered natural and moral world governed by providence."
+      },
+      {
+        "term": "twice five makes ten",
+        "note": "The analogy uses the regularity of arithmetic to argue for predictable moral causes and consequences."
+      },
+      {
+        "term": "marketplace of this world",
+        "note": "An extended metaphor that distinguishes the moral goods sought by one person from worldly goods sought by another."
+      },
+      {
+        "term": "Socrates, Aristides, Phocion",
+        "note": "Athenian exemplars of wisdom, justice and incorruptibility in classical moral biography."
+      },
+      {
+        "term": "Leaena",
+        "note": "A woman in Athenian tradition said to have mutilated herself rather than betray the tyrannicides’ associates."
+      },
+      {
+        "term": "Agesilaus",
+        "note": "Agesilaus II, king of Sparta; the moral anecdote praises courage while condemning its misuse."
+      },
+      {
+        "term": "Lacedaemonian",
+        "note": "Spartan; Lacedaemon is an ancient name for Sparta and its territory."
+      },
+      {
+        "term": "Demosthenes",
+        "note": "Athenian orator and statesman. Obradović draws on the traditional portrayal of Demosthenes as a poor soldier."
+      },
+      {
+        "term": "measuring rod",
+        "note": "Serbian aršin, an Ottoman-era unit and the tailor’s rod used for measuring cloth."
+      }
+    ],
+    "translation_source_sha256": "f421dad371701d10c65db389d446913bc0bb4db3b82490f9ed19f149c48c514b",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T249",
@@ -1990,7 +2031,7 @@
     "topic": "",
     "acquisition_status": "full_text",
     "status": "Complete source transcription; not independently collated",
-    "quality": "Existing Wikisource transcription; not checked line by line against print",
+    "quality": "INCOMPLETE SOURCE: the available transcription explicitly omits material or contains only part of the original. Do not cite as the complete work; restoration from the original edition is pending. Existing Wikisource transcription; not checked line by line against print",
     "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%88%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D0%B8_%D0%BD%D0%B0%D1%88%D0%B8_%D1%87%D0%B8%D1%82%D0%B0%D0%BE%D1%86%D0%B8",
     "source_edition": "Политика, 26. април 1908. Бр. 1535. Стр. 3.",
     "revision_urls": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D1%88%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D0%B8_%D0%BD%D0%B0%D1%88%D0%B8_%D1%87%D0%B8%D1%82%D0%B0%D0%BE%D1%86%D0%B8&oldid=145091",
@@ -2004,7 +2045,7 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "d908a00578cf164d26e12e5590f2b54d0c8cb3a20e93e9b8875a9f471e85bdd8",
-    "editorial_status": "formatting_pass_complete",
+    "editorial_status": "incomplete_source",
     "editorial_note": "Text presentation normalized; original transcription not independently collated. Source explicitly contains missing passages marked […]; locate complete original before translating."
   },
   {
@@ -4334,7 +4375,7 @@
     "translation_status": "not_started",
     "source_sha256": "e715adebf5097b7e23ed82b3da6de620df176fc5dd14bd9ccb3a1071d672781a",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source has apparent missing text before a mid-sentence paragraph; collate against original printed edition.",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source has apparent missing text before a mid-sentence paragraph; collate against original printed edition. Complete original scan located in Srpski književni glasnik XI, https://archive.org/details/srpskiknjizevnig11beoguoft, physical PDF pages 358–366 (printed pages 346–354; contrary to Wikisource citation beginning at p.345). Manual collation pending.",
     "ocr_review_priority": "source_check"
   },
   {
@@ -4591,7 +4632,7 @@
     "translation_status": "not_started",
     "source_sha256": "165dd29c97c52f123fc11a5269408f7a623b43f1ec2c6c9722f12e9bf8413e0e",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source contains ellipses and editorial uncertain readings; check manuscript or first edition for complete scope.",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source contains ellipses and editorial uncertain readings; check manuscript or first edition for complete scope. Original complete journal scan located in Srpski književni glasnik XIII, https://archive.org/details/srpskiknjizevnig13beoguoft, physical PDF 48–56, printed pp.36–44; all editors’ notes included in scan. Manual collation pending.",
     "ocr_review_priority": "source_check"
   },
   {
@@ -5732,17 +5773,154 @@
     "bytes": 39583,
     "sha256": "30304dbfaddf11d3fffbd0cf13ee7552a02a90efdd54ac4f179ac179e0f29fd9",
     "sr_path": "corpus/sr/T008.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T008.txt",
+    "translation_status": "complete",
     "source_sha256": "d4a86d489d9a0ad35db83b99ae2844dd857bdbe1592af1bebffe228a054e1096",
     "editorial_status": "manual_transcription_pending_second_collation",
-    "editorial_note": "All twelve original print pages visually transcribed and compared with the earlier Wikisource transcription; recovered subtitle and signature, restored corrupted text and historical orthography. Running heads, page numbers and journal continuation notices omitted; adjacent articles excluded. Verse lineation retained. A few faint page-edge readings are tentative; independent second review pending. No author footnotes occur in the original.",
+    "editorial_note": "All twelve original print pages visually transcribed and compared with the earlier Wikisource transcription; recovered subtitle and signature, restored corrupted text and historical orthography. Running heads, page numbers and journal continuation notices omitted; adjacent articles excluded. Verse lineation retained. A few faint page-edge readings are tentative; independent second review pending. No author footnotes occur in the original. Second visual review of faint edge readings undertaken during complete translation; uncertain poetic wording and quotation boundary identified in explanatory notes.",
     "sr_reading_path": "corpus/sr_reading/T008.txt",
     "reading_sha256": "c04181db95d7ffdd84e55986a5f34b3962a6502de576496a56733d4629e6d62a",
     "reading_words": 3678,
     "reading_source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Matica-_list_za_knji%C5%BEevnost_i_zabavu_%28IA_maticalistzaknj02serbgoog%29.pdf",
     "reading_scope": "Complete original journal text, Matica III, nos. 32–34, 20 November, 30 November and 10 December 1868, pp. 745–749, 769–772 and 793–795; four sections, subtitle, verse quotations and signature. Independent second collation pending, especially faint letters at page edges.",
-    "reading_scope_sr": "Целовит изворни текст: Матица III, бр. 32–34, 20. и 30. новембар и 10. децембар 1868, стр. 745–749, 769–772 и 793–795; четири одељка, поднаслов, стихови и потпис. Предстоји друга колација, нарочито слабо видљивих слова на ивицама страница."
+    "reading_scope_sr": "Целовит изворни текст: Матица III, бр. 32–34, 20. и 30. новембар и 10. децембар 1868, стр. 745–749, 769–772 и 793–795; четири одељка, поднаслов, стихови и потпис. Предстоји друга колација, нарочито слабо видљивих слова на ивицама страница.",
+    "title_en": "Singing and Thinking",
+    "notes_en": [
+      {
+        "term": "belles-lettres",
+        "note": "Serbian lepa književnost, imaginative or artistic literature (poetry, drama and fiction), contrasted here with scholarly or scientific writing."
+      },
+      {
+        "term": "dualism of human nature",
+        "note": "The view that mind or soul and the material body are distinct. Marković's polemic is grounded instead in nineteenth-century materialist and realist thought."
+      },
+      {
+        "term": "three unities",
+        "note": "The classical and neoclassical dramatic rules of unity of action, time and place."
+      },
+      {
+        "term": "Dobrolyubov",
+        "note": "Nikolay Dobrolyubov (1836–1861), Russian radical literary critic, associated with the social and realist criticism that influenced Marković."
+      },
+      {
+        "term": "Dr Andrejević",
+        "note": "Jovan Andrejević (1833–1864), Serbian physician and aesthetic writer; the Serbian title cited here is Estetički odlomci (Aesthetic Fragments)."
+      },
+      {
+        "term": "The Bride of Bajo Pivljanin",
+        "note": "Nevesta Pivljanina Baje, a poem by Đura Jakšić (1832–1878), the Serbian Romantic poet and painter. Bajo Pivljanin was a celebrated seventeenth-century hajduk, or outlaw fighter. The ellipsis is in Marković’s printed quotation."
+      },
+      {
+        "term": "Pisarev",
+        "note": "Dmitry Pisarev (1840–1868), Russian radical critic. The quotation is translated from Marković’s Serbian rendering; the 1868 journal print opens the quotation but lacks an unambiguous closing mark. The translator places it after the first occurrence of ‘pale images drawn from nature’ in the quotation."
+      },
+      {
+        "term": "Kuno Fischer",
+        "note": "Kuno Fischer (1824–1907), German historian of philosophy and interpreter of the idealist tradition."
+      },
+      {
+        "term": "Šumadija",
+        "note": "Central Serbian region from which the nineteenth-century Serbian national uprisings and the restored Serbian principality emerged."
+      },
+      {
+        "term": "Chernyshevsky",
+        "note": "Nikolay Chernyshevsky (1828–1889), Russian radical thinker and author of The Aesthetic Relations of Art to Reality (1855). The passage follows Marković’s Serbian quotation."
+      },
+      {
+        "term": "Mita Popović",
+        "note": "Dimitrije (Mita) Popović (1841–1888), Serbian poet, lawyer and journalist."
+      },
+      {
+        "term": "Aberdar",
+        "note": "Pen name of Milan Kujundžić (1842–1893), Serbian poet, philosopher and politician."
+      },
+      {
+        "term": "painted little light",
+        "note": "Luče molovano: luče is a poetic term of endearment, literally a little light or ray; molovano means painted. The intentionally affected image is preserved."
+      },
+      {
+        "term": "Danica, Vila and Matica",
+        "note": "Serbian literary periodicals of the 1860s. Danica and Matica were published in Novi Sad; Vila was published in Belgrade."
+      },
+      {
+        "term": "literary soirées",
+        "note": "Serbian besede, public literary and cultural gatherings combining recitation, speeches, music and social activity; sela denotes evening social gatherings, not villages in this context."
+      },
+      {
+        "term": "L. Kostić",
+        "note": "Laza Kostić (1841–1910), Serbian Romantic poet, playwright and critic."
+      },
+      {
+        "term": "M. P. Šapčanin",
+        "note": "Milorad Popović Šapčanin (1841–1895), Serbian writer and dramatist, also cited as Milorad Popović below."
+      },
+      {
+        "term": "Komplimentierbuch",
+        "note": "German, a book of compliments or flattering addresses. Marković transliterated the word into Serbian Cyrillic."
+      },
+      {
+        "term": "Liebesbriefe",
+        "note": "German for love letters. Marković mocks the use of literary journals as channels for private courtship."
+      },
+      {
+        "term": "The nightingale will startle (?)",
+        "note": "The question mark in parentheses is Marković’s own mocking punctuation. In the preceding stanza the printed ‘бујна’ is syntactically awkward; the translation renders the apparent image of a swelling wave."
+      },
+      {
+        "term": "Karavelov",
+        "note": "Lyuben Karavelov (1834–1879), Bulgarian writer and revolutionary who spent time in Serbia and criticized contemporary Serbian literature in Matica."
+      },
+      {
+        "term": "Dorćol",
+        "note": "Historic neighbourhood of Belgrade, whose name derives from Turkish for a crossroads."
+      },
+      {
+        "term": "Jaša Ignjatović",
+        "note": "Jakov (Jaša) Ignjatović (1822–1889), Serbian novelist and pioneer of Serbian realist prose."
+      },
+      {
+        "term": "Vladan",
+        "note": "Vladan Đorđević (1844–1930), Serbian writer, physician and statesman. Srbija (Serbia) was a newspaper."
+      },
+      {
+        "term": "fragrant Fruška",
+        "note": "Fruška Gora, a mountain range in Srem (Syrmia), a historical region between the Sava and Danube rivers. The journal appears to print врушке; the place-name reading agrees with the later online transcription."
+      },
+      {
+        "term": "daguerreotype-like",
+        "note": "A daguerreotype was an early photographic image made on a sensitized metal plate. Marković uses it as a metaphor for the realist novel’s detailed fidelity to observed life."
+      },
+      {
+        "term": "Austria",
+        "note": "The Habsburg lands, now Austria-Hungary following the 1867 Compromise, included Serbian communities outside the autonomous Principality of Serbia."
+      },
+      {
+        "term": "zadruga",
+        "note": "A traditional extended-family household or kinship-based communal arrangement in which property and labour could be shared; Marković considered its decline a significant social and economic question."
+      },
+      {
+        "term": "kolo",
+        "note": "Serbian and South Slavic communal circle dance, prominent in traditional festivities."
+      },
+      {
+        "term": "Jókai",
+        "note": "Mór Jókai (1825–1904), Hungarian novelist; the parenthetical question mark is present in the 1868 text."
+      },
+      {
+        "term": "burgher",
+        "note": "The German-derived Serbian word purgerski denotes bourgeois or urban middle-class respectability; the underlying moral outlook is the object of Marković's satire."
+      },
+      {
+        "term": "Jovanović",
+        "note": "Jovan Jovanović Zmaj (1833–1904), Serbian poet and satirist."
+      },
+      {
+        "term": "St Petersburg",
+        "note": "The signature is dated U Petrogradu 24. septembra. Marković studied in Russia in the 1860s; the printed date is retained without imposing a Gregorian conversion."
+      }
+    ],
+    "translation_source_sha256": "c04181db95d7ffdd84e55986a5f34b3962a6502de576496a56733d4629e6d62a",
+    "translation_attribution": "Complete AI-assisted English working translation of the 1868 original journal reading edition. Reread against all four sections and 24 original structural blocks, including verse and signature. English-reader annotations identify ambiguities and historical references; awaiting independent human scholarly review."
   },
   {
     "id": "T009",
@@ -6028,11 +6206,72 @@
     "bytes": 13644,
     "sha256": "b6e59af2bf822febde3314f7c70db1f86befa2133c4a43573c71f8bbe8ec12ed",
     "sr_path": "corpus/sr/T166.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T166.txt",
+    "translation_status": "complete",
     "source_sha256": "06345c48a2958e15c5ab093224ec6d1259d60c15d1de8f937094239114023779",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "The Underworld in a Pit",
+    "notes_en": [
+      {
+        "term": "Vuk’s tale of Cinderella",
+        "note": "The Serbian tale Pepeljuga in Vuk Karadžić’s collection Srpske narodne pripovijetke, no. 32."
+      },
+      {
+        "term": "Frau Holle",
+        "note": "Mother Holle, Grimm tale no. 24; the girl descends through a well into another world."
+      },
+      {
+        "term": "Bolte–Polivka",
+        "note": "Johannes Bolte and Jiří Polívka compiled extensive comparative annotations to the Brothers Grimm’s tales."
+      },
+      {
+        "term": "Pentamerone",
+        "note": "Giambattista Basile’s seventeenth-century collection of Neapolitan folktales, also known as Lo cunto de li cunti."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac, the 1847 verse drama by Petar II Petrović-Njegoš. The verse quotation is translated from the Serbian citation."
+      },
+      {
+        "term": "Ninča pit",
+        "note": "A pit in Gacko Polje, Bosnia and Herzegovina, cited here from the Sarajevo journal Školski Vjesnik."
+      },
+      {
+        "term": "chthonic",
+        "note": "Associated with the earth and subterranean realm, particularly deities or forces linked to death and fertility."
+      },
+      {
+        "term": "black hornbeam",
+        "note": "The local tree name crnograbić; its identification as chthonic is the author’s interpretation."
+      },
+      {
+        "term": "Saint Elijah",
+        "note": "Ilija, associated with thunder and lightning in South Slavic folk religion."
+      },
+      {
+        "term": "RJA",
+        "note": "Rječnik hrvatskoga ili srpskoga jezika, the historical dictionary of the Yugoslav Academy."
+      },
+      {
+        "term": "Katabasis",
+        "note": "Greek term for descent, especially a journey to the underworld."
+      },
+      {
+        "term": "Gilgamesh",
+        "note": "Hero of the Mesopotamian epic; in the familiar version a serpent steals the plant of rejuvenation. The demon interpretation belongs to the author’s cited historical analysis."
+      },
+      {
+        "term": "Peppercorn",
+        "note": "Biberče, a Serbian folk tale about a small hero."
+      },
+      {
+        "term": "Panchatantra",
+        "note": "An ancient Indian collection of moral and animal tales; Čajkanović uses it to compare a motif across traditions."
+      }
+    ],
+    "translation_source_sha256": "b6e59af2bf822febde3314f7c70db1f86befa2133c4a43573c71f8bbe8ec12ed",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T231",
@@ -6200,7 +6439,7 @@
     "topic": "",
     "acquisition_status": "ocr_draft",
     "status": "Whole work, source text acquired; not independently collated",
-    "quality": "PDF conversion; transcription seems readable, not collated",
+    "quality": "INCOMPLETE SOURCE: the available transcription explicitly omits material or contains only part of the original. Do not cite as the complete work; restoration from the original edition is pending. PDF conversion; transcription seems readable, not collated",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
     "revision_urls": "",
@@ -6214,8 +6453,8 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "9458608999bf1cccffbb3e17168b80c53667554b4659cd4186284fdb8acfea5a",
-    "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_status": "incomplete_source",
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR. Anthology transcription omits proverb sections explicitly; locate full original before translation."
   },
   {
     "id": "T144",
@@ -6725,11 +6964,76 @@
     "bytes": 16009,
     "sha256": "4819788637ee15818ea2983aabe67ab69768fb80a18cc36d256732b01d92aaea",
     "sr_path": "corpus/sr/T169.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T169.txt",
+    "translation_status": "complete",
     "source_sha256": "ca9a02ec1086fea8950a2f8b92971b0e7c19196c7cbb9431cfcfc01de06bebea",
     "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
+    "title_en": "Oil and Effort (Oleum et Opera)",
+    "notes_en": [
+      {
+        "term": "Oleum et operam perdere",
+        "note": "Latin idiom, literally ‘to waste oil and effort’; the essay explores the historical origin rather than assuming the conventional origin in study by lamplight."
+      },
+      {
+        "term": "Plaut. Poen.",
+        "note": "Plautus, Poenulus (The Little Carthaginian), a Roman comedy."
+      },
+      {
+        "term": "by Pollux",
+        "note": "A Roman oath invoking Pollux, one of the divine twins."
+      },
+      {
+        "term": "palaestra",
+        "note": "A facility for training in wrestling and other athletics; athletes were commonly anointed with oil."
+      },
+      {
+        "term": "unguenta",
+        "note": "Latin plural of unguentum, fragrant ointments or perfumes."
+      },
+      {
+        "term": "baetyls",
+        "note": "Sacred stones; derived from a Semitic phrase meaning ‘house of God’."
+      },
+      {
+        "term": "tent of meeting",
+        "note": "The portable sanctuary described in Exodus; biblical quotations are translated from the Serbian wording."
+      },
+      {
+        "term": "heaps of Hermes",
+        "note": "Stones or cairns placed beside roads and at crossroads, associated with the Greek god Hermes."
+      },
+      {
+        "term": "Babrius",
+        "note": "Greek versifier of Aesopic fables, active in the Roman imperial period."
+      },
+      {
+        "term": "Gospel according to Luke, 16:1 and 14:8",
+        "note": "The supplied transcription has these references, but neither describes anointing a corpse; compare Mark 16:1 and 14:8. The citation is retained pending collation."
+      },
+      {
+        "term": "apotropaic",
+        "note": "Intended to avert evil or misfortune."
+      },
+      {
+        "term": "theurgic act",
+        "note": "A religious or magical act intended to secure supernatural agency."
+      },
+      {
+        "term": "res divina",
+        "note": "Latin religious rite or sacred business."
+      },
+      {
+        "term": "maslo",
+        "note": "Serbian word for fat, butter or oil, depending on historical and regional usage."
+      },
+      {
+        "term": "nihil utilius sale et sole",
+        "note": "Latin: ‘nothing more useful than salt and sun’; the Serbian note glosses the other examples but not this one."
+      }
+    ],
+    "translation_source_sha256": "4819788637ee15818ea2983aabe67ab69768fb80a18cc36d256732b01d92aaea",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T150",
@@ -6755,11 +7059,52 @@
     "bytes": 13979,
     "sha256": "fac3d16dcb6e24143d110aeaf203d5135a59d9934005ba4a16333071dc6ef35d",
     "sr_path": "corpus/sr/T150.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T150.txt",
+    "translation_status": "complete",
     "source_sha256": "ced2746e25137e5f924ec3d10b24766041691bc1496ec1108b32fb4201b66d82",
     "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
+    "title_en": "The Origin of the Family Patron Saint’s Day",
+    "notes_en": [
+      {
+        "term": "krsno ime",
+        "note": "Literally ‘baptismal name’; in this context the inherited family patron saint’s festival, also called slava. The author interprets it as a survival of ancestor worship, a historical hypothesis rather than an established fact."
+      },
+      {
+        "term": "Vladislav Skarić",
+        "note": "Bosnian historian and ethnographic researcher (1869–1943); the essay is a review of his 1920 article."
+      },
+      {
+        "term": "koljivo",
+        "note": "Boiled wheat, commonly sweetened, used in Orthodox commemorations of the dead and celebrations of the family saint."
+      },
+      {
+        "term": "funus",
+        "note": "Latin for funeral or burial rites."
+      },
+      {
+        "term": "Lar",
+        "note": "A Roman household tutelary deity; Čajkanović compares it to a family ancestor."
+      },
+      {
+        "term": "church slava",
+        "note": "The patronal festival of a church or community, distinguished here from an inherited household celebration."
+      },
+      {
+        "term": "Drobnjaci",
+        "note": "A historic tribal community centred in the northern Montenegrin highlands."
+      },
+      {
+        "term": "mati, brat, dva, tri",
+        "note": "Serbian: mother, brother, two, three. Their similarities to Latin reflect a common Indo-European inheritance rather than borrowing."
+      },
+      {
+        "term": "prislavljati",
+        "note": "Serbian verb for celebrating an additional patronal festival alongside one’s principal slava."
+      }
+    ],
+    "translation_source_sha256": "fac3d16dcb6e24143d110aeaf203d5135a59d9934005ba4a16333071dc6ef35d",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T143",
@@ -6774,7 +7119,7 @@
     "topic": "",
     "acquisition_status": "ocr_draft",
     "status": "Whole work, source text acquired; not independently collated",
-    "quality": "PDF conversion; transcription seems readable, not collated",
+    "quality": "INCOMPLETE SOURCE: the available transcription explicitly omits material or contains only part of the original. Do not cite as the complete work; restoration from the original edition is pending. PDF conversion; transcription seems readable, not collated",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
     "revision_urls": "",
@@ -6788,8 +7133,8 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "a9f7f8c0481ae524bce061e018c754b6ab020f136acab3edea606aeaff7b069c",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "incomplete_source",
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations. Anthology transcription omits proverb sections explicitly; locate full original before translation."
   },
   {
     "id": "T140",
@@ -7044,11 +7389,60 @@
     "bytes": 13584,
     "sha256": "7139c363c6b98bcd3490bdbae5f7bd433893c2d7b512e11bb1bbc80615a2f264",
     "sr_path": "corpus/sr/T168.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T168.txt",
+    "translation_status": "complete",
     "source_sha256": "c7e770158428647f934a9de38e1fb6a23ac9a3e457ab1446d9f82772f10b692d",
     "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
+    "title_en": "Another Person’s Funeral",
+    "notes_en": [
+      {
+        "term": "Homolje",
+        "note": "A mountainous region in eastern Serbia, here the district described by ethnographer Sava Milosavljević."
+      },
+      {
+        "term": "SEZ",
+        "note": "Srpski etnografski zbornik, the Serbian Ethnographic Collection."
+      },
+      {
+        "term": "Fustel de Coulanges",
+        "note": "French historian Numa Denis Fustel de Coulanges (1830–1889), author of La Cité antique (The Ancient City)."
+      },
+      {
+        "term": "Solon",
+        "note": "Athenian lawgiver of the early sixth century BCE; Plutarch’s Life discusses regulations of funerary display."
+      },
+      {
+        "term": "Pittacus",
+        "note": "Pittacus of Mytilene, one of the traditionally enumerated Seven Sages of Greece."
+      },
+      {
+        "term": "Gaius’s Institutes",
+        "note": "A second-century Roman legal textbook; the term religiosum refers here to a legally sacred burial place."
+      },
+      {
+        "term": "memorial feast",
+        "note": "Serbian daća, a meal offered or held in commemoration of the deceased."
+      },
+      {
+        "term": "Twelve Tables",
+        "note": "Rome’s early codification of law, traditionally dated to the mid-fifth century BCE; Table X deals with funerary rules."
+      },
+      {
+        "term": "Labyadai",
+        "note": "A Delphic kinship association whose surviving inscription regulates rituals including funerary practices. The Greek diplomatic reading and Rohde reference in the available text need verification against the inscription."
+      },
+      {
+        "term": "Ibn Fadlan",
+        "note": "Tenth-century Arabic traveller whose report contains a famous account of a Rus funeral."
+      },
+      {
+        "term": "Darko Todorović",
+        "note": "Translator of the classical-language quotations in the modern Serbian edition; the English renderings here follow those Serbian translations, with quotations retained."
+      }
+    ],
+    "translation_source_sha256": "7139c363c6b98bcd3490bdbae5f7bd433893c2d7b512e11bb1bbc80615a2f264",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T141",
@@ -7503,7 +7897,7 @@
     "topic": "",
     "acquisition_status": "full_text",
     "status": "Complete source transcription; not independently collated",
-    "quality": "Existing Wikisource transcription; not checked line by line against print",
+    "quality": "INCOMPLETE SOURCE: the available transcription explicitly omits material or contains only part of the original. Do not cite as the complete work; restoration from the original edition is pending. Existing Wikisource transcription; not checked line by line against print",
     "source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D1%83_%D0%88%D0%B5%D0%BB%D0%B8%D1%81%D0%B8%D1%98%D1%83%D0%BC%D1%83%E2%80%9C_%D0%BE%D0%B4_%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%92%D0%B8%D0%B4%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_%28%D0%91%D1%83%D0%B4%D0%B8%D0%BC%2C_1814%29",
     "source_edition": "",
     "revision_urls": "https://sr.wikisource.org/w/index.php?title=%E2%80%9E%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D1%83_%D0%88%D0%B5%D0%BB%D0%B8%D1%81%D0%B8%D1%98%D1%83%D0%BC%D1%83%E2%80%9C_%D0%BE%D0%B4_%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%92%D0%B8%D0%B4%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_(%D0%91%D1%83%D0%B4%D0%B8%D0%BC,_1814)&oldid=139956",
@@ -7517,8 +7911,8 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "aea3bc1ba6a3edef1b731e00ee39e33ee879dc0263176215cac0e4a23acd1236",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Further review flagged likely corrupted or missing text; compare with print source before declaring a full English translation."
+    "editorial_status": "incomplete_source",
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Further review flagged likely corrupted or missing text; compare with print source before declaring a full English translation. Confirmed that the Wikisource text is only the introduction to Druga recenzija srbska (1817), published in Novine Srbske in Vienna nos. 57–68; the full historical text begins on printed p. 116 of Skupljeni gramatički i polemički spisi, I (see https://archive.org/details/skupljenigramati01karauoft). Full transcription pending."
   },
   {
     "id": "T131",
