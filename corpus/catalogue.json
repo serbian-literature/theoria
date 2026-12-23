@@ -2498,11 +2498,140 @@
     "bytes": 60905,
     "sha256": "c5713310cc758a275ef6b0230c0225dfe34bb5b73f7337013fe78ea38f8d64f8",
     "sr_path": "corpus/sr/T185.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T185.txt",
+    "translation_status": "complete",
     "source_sha256": "e01b8ad593cce694a51432b8e3b24af80bee859335f3a1f34cb6fc107f7e54ed",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "To Serbian Mothers",
+    "translation_source_sha256": "c5713310cc758a275ef6b0230c0225dfe34bb5b73f7337013fe78ea38f8d64f8",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "my dear sisters",
+        "note": "Draga Dimitrijević Dejanović addresses her Serbian women readers directly in this essay published in Mlada Srbadija (1871). Her advocacy of women’s education is intertwined with nineteenth-century nationalism and maternal duty."
+      },
+      {
+        "term": "the most wise Solomon",
+        "note": "The passage paraphrases Ecclesiastes 2:8–11, traditionally attributed to King Solomon, on riches, wisdom, pleasure and vanity."
+      },
+      {
+        "term": "the state of motherhood",
+        "note": "Motherhood is presented here as the author’s ideal of women’s happiness and national responsibility. It is an historical moral argument, not a general assessment of women’s worth or a prescription for present-day women."
+      },
+      {
+        "term": "Zacharias's Elizabeth and Abraham's Sarah",
+        "note": "Elizabeth bears John the Baptist after long childlessness (Luke 1); Sarah bears Isaac in old age (Genesis 18, 21)."
+      },
+      {
+        "term": "Their descendants inherited",
+        "note": "The passage alludes to Jewish biblical figures and makes a sweeping ethnic comparison characteristic of nineteenth-century nationalist rhetoric; it is not an established generalisation about a people."
+      },
+      {
+        "term": "accursed foreign, Western civilisation",
+        "note": "The author distinguishes what she regards as valuable domestic traditions from imported fashions. These are polemical historical judgements, not endorsements of hostility to foreigners."
+      },
+      {
+        "term": "we women alone are the cause",
+        "note": "The claim assigns sole responsibility for national demographic change to women. It expresses the author’s argument, not an empirical conclusion."
+      },
+      {
+        "term": "scion of the fruit tree",
+        "note": "A horticultural metaphor for nurture and inherited character."
+      },
+      {
+        "term": "Iselin",
+        "note": "Isaak Iselin (1728–1782), Swiss Enlightenment philosopher and historian, associated with moral and historical reflection. The numerical claim is reproduced as attributed by the author, not independently established."
+      },
+      {
+        "term": "Pestalozzi",
+        "note": "Johann Heinrich Pestalozzi (1746–1827), Swiss educational reformer who emphasised the development of the whole child and the domestic environment."
+      },
+      {
+        "term": "Jevrosima, mother of Prince Marko",
+        "note": "Jevrosima is the mother of Marko Kraljević in Serbian epic tradition. The first quotation recalls the song Marko Kraljević ploughs (Marko Kraljević ore); the quotations here are translated from the Serbian lines the author gives."
+      },
+      {
+        "term": "division of the Serbian Empire",
+        "note": "The epic song Uroš i Mrnjavčevići depicts a dispute over the imperial inheritance. The quoted episodes belong to oral epic tradition, rather than a literal historical record."
+      },
+      {
+        "term": "the Field of Kosovo",
+        "note": "Kosovo Polje, a major symbolic setting in Serbian epic poetry and the site of the historic 1389 battle."
+      },
+      {
+        "term": "“evil will bring no good,”",
+        "note": "The maxim expresses the moral authority of Jevrosima’s advice in the author’s reading of the Marko epic cycle."
+      },
+      {
+        "term": "by the justice of the true God",
+        "note": "Jevrosima’s well-known injunction to Marko to judge according to justice rather than family loyalty. The emphasis on motherhood is the author’s pedagogical interpretation."
+      },
+      {
+        "term": "Uroš",
+        "note": "Stefan Uroš V (1336–1371), son and successor of Emperor Stefan Dušan. The passage is the epic assertion of his dynastic right."
+      },
+      {
+        "term": "the great French Revolution",
+        "note": "The claim blaming the revolution’s violence on women’s supposed moral failings expresses the author’s polemical comparison rather than an established causal explanation."
+      },
+      {
+        "term": "fashion plates",
+        "note": "Printed illustrations of contemporary fashions, frequently circulating in nineteenth-century European periodicals."
+      },
+      {
+        "term": "“your children shall be your judges!”",
+        "note": "Compare Matthew 12:27 and Luke 11:19. The author adapts scriptural language to the responsibility of mothers and children."
+      },
+      {
+        "term": "the mother of the nine Jugović brothers",
+        "note": "An exemplary mother in the Serbian epic song Smrt majke Jugovića (The Death of the Mother of the Jugović Brothers)."
+      },
+      {
+        "term": "Empress Milica",
+        "note": "Princess Milica (c. 1335–1405), wife of Prince Lazar and regent following his death at Kosovo; popularly styled empress in epic tradition."
+      },
+      {
+        "term": "Petar Mrkonjić",
+        "note": "An uncertain historical allusion in this 1871 essay. The name also became a later military pseudonym of the future King Peter I in 1875, so that later identification should not be assumed here."
+      },
+      {
+        "term": "institutions of higher education for girls",
+        "note": "The author’s demand for women’s access to education reflects the limited educational opportunities for girls in the Serbian communities of her time."
+      },
+      {
+        "term": "a priest or a lawyer",
+        "note": "Fields from which women were commonly excluded in the nineteenth century. The author rejects exclusion from learning while still grounding education primarily in maternal responsibilities."
+      },
+      {
+        "term": "A human being, whether man or woman",
+        "note": "A formulation of practical intellectual independence for both sexes, notable alongside the work’s gendered account of the household."
+      },
+      {
+        "term": "“tie them, untie them,”",
+        "note": "Serbian sveži, odreši, a colloquial characterisation of dependent people who cannot manage without someone else’s care."
+      },
+      {
+        "term": "Jean Paul",
+        "note": "Johann Paul Friedrich Richter (1763–1825), German writer whose Levana, or On Education (1807) was influential in nineteenth-century educational thought."
+      },
+      {
+        "term": "scrofulous",
+        "note": "Scrofula was a historical name for certain swellings of lymph nodes, commonly associated with tuberculosis. The author invokes it as a consequence of restrictive clothing; this is an historical medical claim, not a modern clinical assertion."
+      },
+      {
+        "term": "“old little adults”",
+        "note": "Serbian star-male, a colloquial expression for prematurely adult-seeming children."
+      },
+      {
+        "term": "social estates",
+        "note": "Staleži denotes social orders or status groups; the writer objects to teaching children social contempt before they can judge for themselves."
+      },
+      {
+        "term": "its toys as with living beings",
+        "note": "The author recognises imaginative play as preparation for social life and warns against prematurely destroying it."
+      }
+    ]
   },
   {
     "id": "T209",
@@ -3286,8 +3415,8 @@
     "bytes": 75621,
     "sha256": "b6150caca0d669e986efbeeac5d053f64d10046d3bd50e1502d81a39cc5b716f",
     "sr_path": "corpus/sr/T007.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T007.txt",
+    "translation_status": "complete",
     "source_sha256": "9ec7e3db60c071af502ae22ecfe6158cb907d0ed12735a40c751c2d1f9971f14",
     "editorial_status": "manual_transcription_pending_second_collation",
     "editorial_note": "Complete manual working transcription of original 1839 BMS scan, motto and entire printed pp. 3–29. Historical spelling, grammatical examples, Latin/German/Greek quotations, verse and numbered arguments retained. Printed page numbers, signatures and library stamps omitted. Independent second collation of historical typography and foreign quotations remains necessary.",
@@ -3297,7 +3426,242 @@
     "reading_words": 7404,
     "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2618",
     "reading_scope": "Complete manual working transcription from 1839 first edition, motto and printed pp. 3–29. Historical orthography retained; independent second collation of examples, glyphs and quotations pending.",
-    "reading_scope_sr": "Целовит ручни радни препис према издању БМС из 1839, мото и штампане стр. 3–29. Сачувани стари правопис, граматички примери, цитати и стихови. Неопходна је независна друга колација старих знакова и цитата."
+    "reading_scope_sr": "Целовит ручни радни препис према издању БМС из 1839, мото и штампане стр. 3–29. Сачувани стари правопис, граматички примери, цитати и стихови. Неопходна је независна друга колација старих знакова и цитата.",
+    "title_en": "A Rejoinder, or Reply to the Reply to the Philological Miscellanies",
+    "translation_source_sha256": "319ae351a42d80795ff074aa7bec54c779f23b99922bf6b956ec036247d2f91f",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "The owl said to the titmouse",
+        "note": "Serbian proverb (Rekla sova senici: Ugursuze glavatý!), equivalent in force to the pot calling the kettle black. Ugursuz is a Turkish-derived term for an ill-omened or wretched person."
+      },
+      {
+        "term": "Reply to the Philological Miscellanies",
+        "note": "Vuk Karadžić's Odgovor na Sitnice jezikoslovne (1839), replying to Jovan Hadžić's Sitnice jezikoslovne (1837). Hadžić's rejoinder, Utuk (1839), belongs to the controversy over the codification of the literary language."
+      },
+      {
+        "term": "V. S. K.",
+        "note": "Initials of Vuk Stefanović Karadžić (1787–1864), the Serbian language reformer."
+      },
+      {
+        "term": "that dog which crossed the water",
+        "note": "A reference to the fable of the dog and its reflection: the dog loses its piece of meat while trying to seize the reflected morsel."
+      },
+      {
+        "term": "Svetić",
+        "note": "Miloš Svetić, the literary pseudonym of Jovan Hadžić (1799–1869), the author of this rejoinder."
+      },
+      {
+        "term": "Schlözer",
+        "note": "August Ludwig von Schlözer (1735–1809), German historian and scholar of Russian chronicles. Hadžić invoked him in the first section of Sitnice."
+      },
+      {
+        "term": "Spanish villages",
+        "note": "Španska sela, an idiom for something utterly incomprehensible or unfamiliar to a person."
+      },
+      {
+        "term": "rattling like a fetter against a wagon rack",
+        "note": "Literally lúpati kao puto o lotru; a rustic expression for senseless, noisy talking. Puto is a tether or fetter, lotra a ladder-like wagon side."
+      },
+      {
+        "term": "Heyne",
+        "note": "Christian Gottlob Heyne (1729–1812), Göttingen classical scholar and reviewer."
+      },
+      {
+        "term": "Gottsched or Adelung",
+        "note": "Johann Christoph Gottsched (1700–1766) and Johann Christoph Adelung (1732–1806), influential codifiers of the German language."
+      },
+      {
+        "term": "Della Bella, Relković, Lanosović and Voltiggi",
+        "note": "Authors of earlier grammars and lexicographic works which Hadžić discusses by name in his 1837 Miscellanies."
+      },
+      {
+        "term": "Serbs of the Western Church",
+        "note": "Hadžić's historical national and confessional classification of Catholic speakers whom he regarded as Serbian. The terminology is preserved as part of his nineteenth-century argument, not presented as a contemporary ethnolinguistic identification."
+      },
+      {
+        "term": "Mr Brlić",
+        "note": "Ignjat Alojzije Brlić (1795–1855), author of a German-language Illyrian grammar (1833). Hadžić had criticised his adoption and supplementation of Vuk's rule on fleeting a."
+      },
+      {
+        "term": "Danica for 1828",
+        "note": "Danica, Vuk Karadžić's annual literary almanac, in which he published grammatical observations. The alternation concerns the phenomenon now called nepostojano a."
+      },
+      {
+        "term": "Mr Kopitar",
+        "note": "Jernej (Bartholomäus) Kopitar (1780–1844), Slovene philologist and an important adviser and supporter of Vuk Karadžić. Hadžić repeatedly invokes him with polemical irony."
+      },
+      {
+        "term": "иди кукавицо синьа [reading uncertain]",
+        "note": "The source's unusual historical form has been retained rather than silently normalised; the phrase illustrates a vocative ending in -o."
+      },
+      {
+        "term": "beam in his own eye",
+        "note": "An allusion to Matthew 7:3–5, the injunction to recognise one's own greater faults before criticising another's."
+      },
+      {
+        "term": "Dobrovský",
+        "note": "Josef Dobrovský (1753–1829), Czech philologist. The two disputants refer to his Slovanka (1814) and later grammar."
+      },
+      {
+        "term": "Šafárik and Puchmajer",
+        "note": "Pavel Jozef Šafárik (1795–1861) and Antonín Jaroslav Puchmajer (1769–1820), Slavic philologists whose works Hadžić cited in his Miscellanies."
+      },
+      {
+        "term": "Formation of Serbian Words",
+        "note": "Hadžić's article Obražavanje srbskih rečij in the 1829 Serbian Chronicle, a topic of his dispute over scholarly priority with Vuk Karadžić."
+      },
+      {
+        "term": "Николић",
+        "note": "The passage distinguishes formative endings and meaning in personal names: Nikola, Nikolić, Nikolica, and corresponding formations from Pavao."
+      },
+      {
+        "term": "Glagolita",
+        "note": "Kopitar's Glagolita Clozianus (1836), an edition and study of early Slavic manuscript material."
+      },
+      {
+        "term": "kuning",
+        "note": "Modern comparative linguistic scholarship generally derives Proto-Slavic *kъnędzь (knez, prince) from a Germanic word related to *kuningaz (king). Hadžić's proposed native derivation from kon is a historical conjecture.",
+        "source": "https://www.cambridge.org/core/books/abs/kingdom-of-rus/what-was-a-kniaz/1873F1ACA0E5DB2021133AA7C53B0643"
+      },
+      {
+        "term": "пенязь",
+        "note": "A historical Slavic term for a coin, compared with German Pfennig (the source prints Pfening); усерязь is a word for an ear ornament, compared with Gothic ausahrings."
+      },
+      {
+        "term": "αυτος εφα",
+        "note": "Greek, conventionally αὐτὸς ἔφα (‘he himself said it’), the formula of appeal to an authority, equivalent to Latin ipse dixit. The printed unaccented form is retained."
+      },
+      {
+        "term": "Diruit, ædificat, mutat quadrata rotundis",
+        "note": "Horace, Epistles I.1.100: ‘He demolishes, builds, changes square things into round.’ Hadžić applies the line to Vuk's alleged inconsistency."
+      },
+      {
+        "term": "наконче",
+        "note": "The child, usually a boy, placed with the bride in a Serbian wedding fertility custom. The two authors dispute the derivation from na konja (‘upon a horse’) versus kon (‘beside’).",
+        "source": "https://museumns.rs/wp-content/uploads/2019/01/srpski-svadbeni-obicaji-u-vojvodini.pdf#page=112"
+      },
+      {
+        "term": "коншія",
+        "note": "Modern komšija (‘neighbour’), generally regarded as a loan from Turkish komşu. Hadžić leaves the proposed native derivation as a possibility."
+      },
+      {
+        "term": "King",
+        "note": "The Chinese term jīng (經), ‘classic, canonical text,’ is invoked in the historical conjecture about the origin of Slavic kniga (‘book’); phonetic resemblance alone does not establish a historical relationship."
+      },
+      {
+        "term": "Grimm",
+        "note": "Jacob Grimm (1785–1863), German philologist and grammarian; his studies of Germanic language history form the comparative background to the dispute."
+      },
+      {
+        "term": "Gallina multorum pullorum sollicita mater",
+        "note": "Latin primer example, ‘The hen is the solicitous mother of many chicks’; Sententia morum roughly means ‘a maxim concerning morals.’ Hadžić is mocking Vuk's Latin education."
+      },
+      {
+        "term": "People's Gazette",
+        "note": "Narodni list, the periodical cited by Hadžić; the 5 June 1838 publication was a reply in verse to an editor's earlier verse reproach."
+      },
+      {
+        "term": "My Muse",
+        "note": "Moya Muza (1838), Hadžić's poem, reproduced in Vuk's 1839 Reply and defended here. The original poem is preserved in the reconstructed Serbian and translated English editions of Vuk's Reply."
+      },
+      {
+        "term": "little groš",
+        "note": "Groš (groschen), a historical small coin; the diminutive grošić is used disparagingly in the passage about paying children to notice printing errors."
+      },
+      {
+        "term": "Veniam petimus, damusque vicissim",
+        "note": "Horace, Ars poetica 11: ‘We ask and grant indulgence in turn.’"
+      },
+      {
+        "term": "syllables containing “ѣ,”",
+        "note": "The old Cyrillic letter yat (ѣ) has distinct reflexes in South Slavic speech, notably e (Ekavian), ije/je (Ijekavian) and i (Ikavian). The passage concerns their representation in a proposed literary standard."
+      },
+      {
+        "term": "Homer",
+        "note": "The ancient Greek epic poems traditionally attributed to Homer employ a literary mixture of dialectal forms; Hadžić adduces this as an analogy for Serbian."
+      },
+      {
+        "term": "речію",
+        "note": "A historical instrumental form, as is властію; Vuk's preferred forms belong to the vernacular system he sought to codify. The Cyrillic examples and historical suffix ю are preserved because the argument rests on their exact shapes."
+      },
+      {
+        "term": "променули",
+        "note": "Past participle of promenuti, contrasted with promenili from promeniti (both ‘changed’). The polemic turns on dialect forms and verbal derivation rather than an English semantic distinction."
+      },
+      {
+        "term": "мѣ’-ме’",
+        "note": "Hadžić's proposed historical roots and derivational patterns are retained in the original notation. They represent his nineteenth-century grammatical theory, rather than established modern historical analysis."
+      },
+      {
+        "term": "додаваюћи and предаваюћи",
+        "note": "Forms of the adverbial present participle, roughly ‘while adding’ and ‘while handing over.’ Hadžić argues for a durative formative syllable -va-; Vuk prefers the forms derived directly from the accepted present paradigm."
+      },
+      {
+        "term": "Montenegrin Song Collection of 1839",
+        "note": "Pjevanija crnogorska i hercegovačka, associated with Sima Milutinović Sarajlija; the printed collection is cited here for a dialect usage."
+      },
+      {
+        "term": "Vila",
+        "note": "A supernatural female figure of South Slavic folklore, often associated with mountains, forests and heroic songs."
+      },
+      {
+        "term": "complete action",
+        "note": "Hadžić's grammatical terminology anticipates aspects of the modern distinction between perfective and imperfective verbs, though his historical system and individual derivations differ from modern analyses."
+      },
+      {
+        "term": "little worm",
+        "note": "Hadžić's ironic term for the apostrophe-like punctuation mark (’). The debate concerns when a written letter may properly be omitted."
+      },
+      {
+        "term": "wolf may change its coat",
+        "note": "Serbian proverb vuk dlaku mijenja, ali ćud nikada (‘the wolf changes its coat but never its nature’), punning on the reformer's given name Vuk, ‘wolf’."
+      },
+      {
+        "term": "Luka Milovanović",
+        "note": "The author prints Milovanović, apparently referring to Luka Milovanov Georgijević (1784–1828), a Serbian philologist and associate of Vuk. Hadžić's claims of authorship and plagiarism are polemical allegations, not established by their appearance in the text."
+      },
+      {
+        "term": "Pismenica",
+        "note": "Vuk's Pismenica serbskoga jezika (1814), an early grammar of Serbian vernacular speech."
+      },
+      {
+        "term": "Sima Milutinović",
+        "note": "Sima Milutinović Sarajlija (1791–1847), Serbian poet, historian and collector of folk songs."
+      },
+      {
+        "term": "Serbian-German-Latin Dictionary",
+        "note": "Vuk's Srpski rječnik (1818), with German and Latin glosses prepared with the important assistance of Jernej Kopitar. Hadžić's accusations about others' contributions are his own polemical claims."
+      },
+      {
+        "term": "The Kosovo Maiden",
+        "note": "Kosovka djevojka, a famous Serbian epic song concerning a young woman's search for the wounded and fallen in the aftermath of the Battle of Kosovo."
+      },
+      {
+        "term": "Tirol",
+        "note": "Dimitrije P. Tirol (1793–1857), Serbian writer and cultural worker."
+      },
+      {
+        "term": "Talvj",
+        "note": "Pseudonym of Therese Albertine Luise von Jakob (1797–1870), who translated Serbian folk poetry into German."
+      },
+      {
+        "term": "Mušicki",
+        "note": "Lukijan Mušicki (1777–1837), Serbian poet and Orthodox bishop, credited with helping shape the letter ђ."
+      },
+      {
+        "term": "Posilović's Spiritual Delight",
+        "note": "Pavle Posilović, Naslađenje duhovno (Spiritual Delight), cited by Hadžić in an edition of 1682 as evidence for the older use of the letter ћ."
+      },
+      {
+        "term": "another's feathers",
+        "note": "The proverbial figure of a person adorning himself with someone else's feathers, i.e. claiming credit for the accomplishments of others."
+      },
+      {
+        "term": "a return in kind",
+        "note": "Milo za drago, an idiom for repaying like with like. Utuk is a forceful reply or rejoinder; the author's closing paragraph contrasts constructive criticism with personal abuse."
+      }
+    ]
   },
   {
     "id": "T218",
@@ -4206,11 +4570,187 @@
     "bytes": 22182,
     "sha256": "edff57925882be481dcc84961814282f7d85c808c19eca6e57260aa0810fa12f",
     "sr_path": "corpus/sr/T178.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T178.txt",
+    "translation_status": "complete",
     "source_sha256": "b875d756e1038a7323394ad923f36e6bddb6647bcaf1c6658e905760e28fe182",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "sr_reading_path": "corpus/sr_reading/T178.txt",
+    "reading_sha256": "ede051bc94bd9688a1f9cdb9aa9910c14ada06460767ea01bceb75c3d98df438",
+    "reading_words": 1878,
+    "reading_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+    "reading_scope": "Complete 1922 posthumous Pisci i knjige VII, printed pp. 71–80 (PDF physical pp. 73–82). Reviewed book first published in 1912; source prints 1922, an apparent bibliographic error preserved and annotated. Restored all multilingual quotations and criticised lexical examples; original irregularities retained. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовито посмртно издање Писци и књиге VII (1922), штампане стр. 71–80 (ПДФ 73–82). Косићева књига први пут објављена 1912; у штампаном поднаслову стоји 1922, очигледна библиографска грешка сачувана и објашњена. Обновљени страни цитати и језички примери; задржане штампарске особености. Друга стручна колација предстоји.",
+    "title_en": "A Vojvodina Sociologist",
+    "translation_source_sha256": "ede051bc94bd9688a1f9cdb9aa9910c14ada06460767ea01bceb75c3d98df438",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Mirko M. Kosić",
+        "note": "Serbian sociologist and economist (1892–1956). He was only about twenty when Modern Germany was first published in Velika Kikinda in 1912.",
+        "source": "https://staro.ssd.org.rs/index.php?Itemid=41&catid=35%3A2011-12-11-16-36-13&id=281%3A2012-10-22-15-32-45&option=com_content&view=article"
+      },
+      {
+        "term": "1922 [as printed; 1912 first edition]",
+        "note": "The posthumous 1922 collected edition prints 1922 for the book being reviewed, but Kosić's work was first published in 1912 and Skerlić died in 1914. The printed bibliographical error is preserved and identified."
+      },
+      {
+        "term": "sui generis",
+        "note": "Latin, ‘of its own kind.’"
+      },
+      {
+        "term": "Reichstag",
+        "note": "The parliament of the German Empire (1871–1918)."
+      },
+      {
+        "term": "Wilhelm II",
+        "note": "German emperor from 1888 to 1918."
+      },
+      {
+        "term": "Alsace-Lorraine",
+        "note": "The annexed territory incorporated into the German Empire after the Franco-Prussian War in 1871, returned to France after the First World War."
+      },
+      {
+        "term": "Germanisation",
+        "note": "The policies and cultural pressures encouraging or enforcing German language and identity among non-German populations, here especially Poles."
+      },
+      {
+        "term": "Barrett Wendell",
+        "note": "American literary scholar (1855–1921); The France of Today was published in 1907."
+      },
+      {
+        "term": "Henri Lichtenberger",
+        "note": "French scholar of German culture (1864–1941); L'Évolution de l'Allemagne moderne appeared in 1907."
+      },
+      {
+        "term": "Jules Huret",
+        "note": "French journalist (1863–1915), known for investigative interviews and books on contemporary Germany."
+      },
+      {
+        "term": "Kant",
+        "note": "Immanuel Kant (1724–1804), German philosopher."
+      },
+      {
+        "term": "Sombart",
+        "note": "Werner Sombart (1863–1941), German economist and sociologist."
+      },
+      {
+        "term": "Lamprecht",
+        "note": "Karl Lamprecht (1856–1915), German historian."
+      },
+      {
+        "term": "Levasseur",
+        "note": "Probably Émile Levasseur (1828–1911), French economic historian, geographer and statistician. The review does not give first names for Sorel, Clément or Félix; those names have not been conjecturally expanded."
+      },
+      {
+        "term": "Gustave Le Bon",
+        "note": "French social psychologist (1841–1931), known for Psychologie des foules (1895)."
+      },
+      {
+        "term": "Milenko Vesnić",
+        "note": "Serbian diplomat, jurist and politician (1863–1921), who was active in French-Serbian intellectual exchange."
+      },
+      {
+        "term": "Gospođa Staelka",
+        "note": "Kosić's alleged rendering of Madame de Staël (1766–1817), the French-language writer. Skerlić uses such examples to criticise his command of French."
+      },
+      {
+        "term": "Moris Bare",
+        "note": "Maurice Barrès (1862–1923), French novelist and nationalist intellectual; Skerlić quotes the form Bare in Serbian."
+      },
+      {
+        "term": "Suzana Desire",
+        "note": "The name is reproduced in the form Skerlić quotes. The intended French name or identity is not securely established; no speculative correction is made."
+      },
+      {
+        "term": "la Fille Elise",
+        "note": "The correct title of Edmond de Goncourt's 1877 novel is La Fille Élisa. The inaccurate title is retained because it is evidence in Skerlić's linguistic criticism."
+      },
+      {
+        "term": "fair un livre à allemande",
+        "note": "Skerlić quotes this erroneous French as printed; idiomatic French would be faire un livre à l’allemande (‘write a book in the German manner’). Similarly, culte de passé would normally be culte du passé. The errors are integral to his criticism."
+      },
+      {
+        "term": "Srpstvo",
+        "note": "Serbian-language periodical in Novi Sad; its title means ‘Serbdom’."
+      },
+      {
+        "term": "Svetislav Stefanović",
+        "note": "Serbian physician, poet and critic (1877–1944). Brankovo Kolo was an important Serbian literary periodical in Sremski Karlovci."
+      },
+      {
+        "term": "Laza Kostić",
+        "note": "Serbian Romantic poet and dramatist (1841–1910), noted for daring lexical innovation."
+      },
+      {
+        "term": "Reality, in 1912",
+        "note": "Skerlić alludes to Serbia's political and military successes and heightened international standing in the period of the First Balkan War."
+      },
+      {
+        "term": "Prečani",
+        "note": "Historical term for Serbs living ‘across’ the rivers Sava and Danube from Serbia, notably in Austria-Hungary; sometimes used pejoratively in the Kingdom of Serbia."
+      },
+      {
+        "term": "Kuferaši",
+        "note": "Literally ‘suitcase people’; a disparaging term for newcomers, especially officials and settlers in Austro-Hungarian Bosnia and Herzegovina."
+      },
+      {
+        "term": "literary neuropaths",
+        "note": "A period-specific pathologising description of writers associated with nervous or fragmented literary style; it is the critic's rhetoric, not a clinical diagnosis."
+      },
+      {
+        "term": "Kintopp",
+        "note": "Colloquial German name for early cinema, often used for the moving-picture show itself."
+      },
+      {
+        "term": "Lehár has conquered Liszt, Fall Mendelssohn",
+        "note": "Franz Lehár and Leo Fall were popular operetta composers; Franz Liszt and Felix Mendelssohn were central figures of nineteenth-century concert music. The contrasts exemplify Kosić's concern with popular entertainment."
+      },
+      {
+        "term": "Đura Jakšić",
+        "note": "Serbian poet and painter (1832–1878). Skerlić mocks excessive familiarity with authors, listing Jakov Ignjatović, Laza Lazarević and Pavle Marković-Adamov by their familiar names."
+      },
+      {
+        "term": "Branko and Vojislav",
+        "note": "Likely Branko Radičević and Vojislav Ilić; Dragotin Kette is a Slovenian poet. The given-name-only quotation is retained without conjecturally identifying all of them, precisely because it is the object of Skerlić's criticism."
+      },
+      {
+        "term": "Karadžić and Daničić",
+        "note": "Vuk Stefanović Karadžić (1787–1864) and Đura Daničić (1825–1882), key figures in the codification of modern Serbian literary language. Skerlić opposes both mechanical imitation of early reform language and unrestrained innovation."
+      },
+      {
+        "term": "Jovan Živanović",
+        "note": "Serbian philologist (1841–1916), associated with language instruction and normative grammar."
+      },
+      {
+        "term": "Trosavez",
+        "note": "The Triple Alliance of Germany, Austria-Hungary and Italy. The subsequent terms are retained in transliteration because the review criticises their specific lexical forms."
+      },
+      {
+        "term": "dežica",
+        "note": "An uncommon regional word for a water vessel; the example is quoted because Skerlić questions its intelligibility."
+      },
+      {
+        "term": "cipom",
+        "note": "This unusual expression is quoted and questioned by Skerlić. Its exact meaning in Kosić’s phrase has not been established; the original form and the critic’s question are retained."
+      },
+      {
+        "term": "žas, žur, vap, gud, tez, kiv and duj",
+        "note": "Examples of shortened or coined forms attributed to Laza Kostić. The review uses them to illustrate what Skerlić considers excessive invention; the original lexical forms are preserved in transliteration."
+      },
+      {
+        "term": "pohtev, rastap, tvrđa",
+        "note": "Kosić's unusual forms, some of them normal in other South Slavic varieties or later usage. Skerlić's judgement is situated within contemporary disputes about literary standardisation."
+      },
+      {
+        "term": "views on education, religion and morality",
+        "note": "The 1922 text prints regiliju, apparently a typographical transposition for religiju (‘religion’). The original form is preserved in Serbian and its intended meaning is translated."
+      },
+      {
+        "term": "a politics of adventures",
+        "note": "The quoted form avantira appears to be a printing variant or error for avantura (‘adventures’). It is retained in the Serbian edition."
+      }
+    ]
   },
   {
     "id": "T212",
@@ -11946,8 +12486,8 @@
     "bytes": 42691,
     "sha256": "bcffa5de2011df3b101907098672267533d6ee35d108e3c18b8af916e2f9a6a8",
     "sr_path": "corpus/sr/T006.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T006.txt",
+    "translation_status": "complete",
     "source_sha256": "fd9220eedd8e94bc00b1f40351258448a830e079154893f83c7e6a4f0406c42c",
     "editorial_status": "manual_transcription_pending_second_collation",
     "editorial_note": "All printed pages manually transcribed from the 1839 facsimile. Both author footnotes, including the entire verse quotation, and original accent and dialect examples preserved. Some historical accents and typographic glyphs remain subject to independent scholarly review.",
@@ -11957,7 +12497,200 @@
     "reading_scope_sr": "Целовит ручни радни препис свих 18 ауторских страна из првог издања БМС 1839, штампане стр. 2–19, дигиталне слике 4–21. Ручно преписане преостале стр. 7–16; обе ауторске фусноте, цела песма Моја муза од 28 стихова, историјски облици и акценти. Друга стручна колација дијакритика и старих графема предстоји.",
     "sr_reading_path": "corpus/sr_reading/T006.txt",
     "reading_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
-    "reading_words": 4364
+    "reading_words": 4364,
+    "title_en": "Reply to the Philological Miscellanies",
+    "translation_source_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "February 1839",
+        "note": "Written in September 1838; printed in February 1839 after illness delayed publication. This translation follows the complete manually restored first-edition reading text, not the earlier machine OCR."
+      },
+      {
+        "term": "Philological Miscellanies",
+        "note": "Sitnice jezikoslovne I (1837), by Jovan Hadžić (1799–1869), who also used the pen name Miloš Svetić. See the translation of that work in Theoria (T005)."
+      },
+      {
+        "term": "octavo sheet",
+        "note": "A printer’s sheet folded to yield eight leaves, sixteen pages."
+      },
+      {
+        "term": "Schlözer",
+        "note": "August Ludwig von Schlözer (1735–1809), German historian and investigator of the Russian chronicles."
+      },
+      {
+        "term": "Gottsched or Adelung",
+        "note": "Johann Christoph Gottsched (1700–1766) and Johann Christoph Adelung (1732–1806), influential German grammarians."
+      },
+      {
+        "term": "Ardelio della Bella",
+        "note": "Ardelio Della Bella (1655–1737), Jesuit lexicographer; his dictionary with grammatical material appeared in 1728."
+      },
+      {
+        "term": "Relković's Slavonian Grammar",
+        "note": "Matija Antun Relković (1732–1798), author of a grammar of Slavonian and German (1767)."
+      },
+      {
+        "term": "Lanosović",
+        "note": "Marijan Lanosović (1742–1812), author of a grammar of Illyrian (1778)."
+      },
+      {
+        "term": "Josip Voltiggi",
+        "note": "Josip Voltić (1750–1825), whose trilingual dictionary and grammar appeared in 1803."
+      },
+      {
+        "term": "Serbs of the Western Church",
+        "note": "Historical national and confessional terminology used by the two polemicists: Western or Roman means Catholic, Eastern or Greek means Orthodox. The terminology does not establish modern national self-identification."
+      },
+      {
+        "term": "Mr Berlić",
+        "note": "Ignjat Alojzije Brlić (1795–1855), author of a German-language grammar of Illyrian, 1833. His name is retained as written: Berlić in Hadžić’s quotation, Brlić elsewhere."
+      },
+      {
+        "term": "many others",
+        "note": "The disputed rule concerns nepostojano a, or fleeting a, present in certain inflected forms and absent in others."
+      },
+      {
+        "term": "daß alle in ac",
+        "note": "German quotation reproduced as transmitted, with English rendering following."
+      },
+      {
+        "term": "Danica for the year 1828",
+        "note": "Karadžić’s literary almanac, Danica."
+      },
+      {
+        "term": "ъ or ь",
+        "note": "Cyrillic yers, letters historically representing reduced vowels. Vuk compares their reflexes among Slavic languages."
+      },
+      {
+        "term": "Carniolan language",
+        "note": "Speech of Carniola, a historically Slovenian-speaking region."
+      },
+      {
+        "term": "Karavlachs",
+        "note": "A historical term for Vlach communities. The comparison concerns a vowel sound."
+      },
+      {
+        "term": "Dobrota",
+        "note": "Coastal settlement on the Bay of Kotor, in present-day Montenegro."
+      },
+      {
+        "term": "пе́так пе́тка",
+        "note": "Accented examples are retained in historical Cyrillic rather than regularised; some diacritics in the working transcription await scholarly collation."
+      },
+      {
+        "term": "кон, and from this",
+        "note": "Hadžić’s proposed root for various words. The dispute illustrates early comparative philology; similar sounds alone do not establish etymological relationships."
+      },
+      {
+        "term": "Dobrovský",
+        "note": "Josef Dobrovský (1753–1829), Czech philologist. Slovanka was his Slavic-studies publication."
+      },
+      {
+        "term": "Kopitar",
+        "note": "Jernej Kopitar (1780–1844), Slovenian philologist and Vuk’s mentor. Glagolita Clozianus (1836) is his edition of the Clozian Glagolitic manuscript. The Germanic origin of knez is broadly accepted in modern historical linguistics."
+      },
+      {
+        "term": "пенязь",
+        "note": "Historical Slavic term for money or a coin, compared with a Germanic word for penny."
+      },
+      {
+        "term": "наконче",
+        "note": "A boy handed to the bride on arrival at her groom’s household, formerly while mounted, in a fertility rite. Vuk derives it from na konja, onto the horse."
+      },
+      {
+        "term": "коншија",
+        "note": "Neighbour; borrowed via Ottoman Turkish komşu, as argued here."
+      },
+      {
+        "term": "king (which in the Chinese language means book)",
+        "note": "Historical conjecture relating Slavic kniga to Chinese jīng (經), the canonical classics. This is not an established etymology."
+      },
+      {
+        "term": "Grimm and Šafárik",
+        "note": "Jacob Grimm (1785–1863), German philologist, and Pavel Jozef Šafárik (1795–1861), Slovak Slavist."
+      },
+      {
+        "term": "сообштавамъ",
+        "note": "Variable historical Cyrillic spellings are kept because they are the evidence being discussed."
+      },
+      {
+        "term": "the letter ѣ",
+        "note": "Yat, representing a historical Slavic vowel. The author’s eastern, western and southern dialects correspond broadly to Ekavian, Ikavian and Ijekavian reflexes respectively; these are descriptions of pronunciation, not modern territorial or national boundaries."
+      },
+      {
+        "term": "Little Russia",
+        "note": "Historical name for Ukraine in the Russian Empire. The quotation is from a Church Slavonic prayer as pronounced in local speech."
+      },
+      {
+        "term": "Bay of Kotor",
+        "note": "Boka Kotorska, historical region in present-day Montenegro."
+      },
+      {
+        "term": "the urban—the genteel—speech",
+        "note": "Vuk distinguishes southern-dialect pronunciation with the unpalatalised sequences dj and tj, particularly in towns."
+      },
+      {
+        "term": "Биоград",
+        "note": "Historical variant of the name of Belgrade, analysed as a consequence of the phonetic environment."
+      },
+      {
+        "term": "Syrmia, Bačka and Banat",
+        "note": "Historical regions in the southern Pannonian plain, with substantial Serbian-speaking communities in Habsburg lands."
+      },
+      {
+        "term": "пребити and прибити",
+        "note": "Among other senses, to break or beat, versus to nail or attach; the distinction of prefixes pre- and pri- may alter meaning."
+      },
+      {
+        "term": "the speech of Dubrovnik",
+        "note": "Karadžić explains the linguistic choice of the present work, contrasting Dubrovnik speech with his earlier Herzegovinian usage."
+      },
+      {
+        "term": "Miloš Obrenović, Prince of Serbia",
+        "note": "Miloš Obrenović (1780–1860), leader of the Second Serbian Uprising and prince of Serbia. The cited history appeared at Buda in 1828."
+      },
+      {
+        "term": "Kotari and Bukovica",
+        "note": "Northern Dalmatian regions. The correlation with confessional affiliation is Vuk’s historical account of particular local speech communities."
+      },
+      {
+        "term": "instrumental case",
+        "note": "Tvorni padež, the older grammatical name of the instrumental case."
+      },
+      {
+        "term": "the participle",
+        "note": "Here the present adverbial participle or verbal adverb (glagolski prilog sadašnji)."
+      },
+      {
+        "term": "People's Journal",
+        "note": "Narodni list, the publication where Hadžić’s poem appeared on 5 June 1838."
+      },
+      {
+        "term": "Original wording as transcribed",
+        "note": "The entire 28-line poem is reproduced in historical orthography from the restored reading text and followed by its line-for-line English translation, because Vuk adduces its exact spelling as evidence."
+      },
+      {
+        "term": "George the Chronicler",
+        "note": "Georgije Magarašević (1793–1830), founder and editor of the Serbian Chronicle, succeeded by Hadžić."
+      },
+      {
+        "term": "Emperor Francis",
+        "note": "Francis I of Austria (1768–1835), formerly Francis II, Holy Roman Emperor."
+      },
+      {
+        "term": "Lukijan",
+        "note": "Lukijan Mušicki (1777–1837), Serbian poet and Orthodox bishop. Urania is a classical Muse; the phrase following her name is difficult in the historical wording."
+      },
+      {
+        "term": "Crossed the waters of the Sava",
+        "note": "The Sava was part of the frontier between the Habsburg lands and Serbia; the verse evokes Hadžić’s public career in Serbia."
+      },
+      {
+        "term": "my own Tršić",
+        "note": "Vuk’s native village near Loznica in western Serbia."
+      }
+    ]
   },
   {
     "id": "T106",
