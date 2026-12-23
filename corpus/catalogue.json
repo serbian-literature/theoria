@@ -2105,15 +2105,15 @@
     "death": 1811,
     "title_sr": "Обзнањеније",
     "title_latn": "Obznanjenije",
-    "date_or_collection": "",
+    "date_or_collection": "1783",
     "tier": "Context / programmatic paratext",
     "category": "Enlightenment and poetics",
     "topic": "",
     "acquisition_status": "full_text",
-    "status": "Complete source transcription; not independently collated",
+    "status": "Complete separately headed chapter (not the entire autobiography); source text not independently collated.",
     "quality": "Existing Wikisource transcription; not checked line by line against print",
     "source_url": "https://sr.wikisource.org/wiki/%D0%9E%D0%B1%D0%B7%D0%BD%D0%B0%D1%9A%D0%B5%D0%BD%D0%B8%D1%98%D0%B5",
-    "source_edition": "Антологија српске књижевности [1]",
+    "source_edition": "Complete separately headed Obznanjenije chapter of Život i priključenija (Leipzig, 1783); Wikisource transcription from Antologija srpske književnosti.",
     "revision_urls": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%B1%D0%B7%D0%BD%D0%B0%D1%9A%D0%B5%D0%BD%D0%B8%D1%98%D0%B5&oldid=46151",
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — Обзнањеније.txt",
@@ -2122,11 +2122,188 @@
     "bytes": 39978,
     "sha256": "d0e43e733735ca946c776391b7d8356fa6bb991c1bef840819910a3392c902ad",
     "sr_path": "corpus/sr/T103.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T103.txt",
+    "translation_status": "complete",
     "source_sha256": "d0e43e733735ca946c776391b7d8356fa6bb991c1bef840819910a3392c902ad",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Announcement (from Life and Adventures)",
+    "translation_source_sha256": "d0e43e733735ca946c776391b7d8356fa6bb991c1bef840819910a3392c902ad",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "three hundred copies",
+        "note": "An announcement to prospective readers in the first edition of Život i priključenija (Life and Adventures, Leipzig, 1783). This separately headed chapter, Obznanjenije, is translated in full; the ensuing chapters of the autobiography are not part of this text."
+      },
+      {
+        "term": "large octavo",
+        "note": "A book format using a sheet folded to produce eight leaves (sixteen pages)."
+      },
+      {
+        "term": "Čakovo",
+        "note": "Present-day Ciacova in Timiș County, Romania, then in the Habsburg Banat."
+      },
+      {
+        "term": "Banat of Temesvár",
+        "note": "The historical Habsburg territory centred on Temesvár (today Timișoara); its population was multilingual and multiconfessional."
+      },
+      {
+        "term": "furrier",
+        "note": "The Serbian ćurčija manufactured fur or sheepskin garments."
+      },
+      {
+        "term": "Semarton",
+        "note": "The historical settlement name, from the Hungarian Szentmárton (Saint Martin), preserved in the Serbian form used by Dositej."
+      },
+      {
+        "term": "Vlachs",
+        "note": "In this Banat setting, the historical Serbian designation for Romanian-speaking inhabitants, not a claim about all people historically called Vlachs."
+      },
+      {
+        "term": "Đuka",
+        "note": "A familiar form of his father’s name Đurađ."
+      },
+      {
+        "term": "new vessel",
+        "note": "The vessel retaining the flavour of its first contents recalls the ancient educational metaphor found in Horace, Epistles I.2.69–70."
+      },
+      {
+        "term": "Varadin",
+        "note": "Petrovaradin, the Habsburg fortress town across the Danube from Novi Sad."
+      },
+      {
+        "term": "Buda or Pest",
+        "note": "Separate towns on opposite sides of the Danube, united in 1873 as Budapest."
+      },
+      {
+        "term": "Tamiš",
+        "note": "A river of the Banat, known in Romanian as Timiș."
+      },
+      {
+        "term": "primer",
+        "note": "Bukvar, a first reading book, normally used in church-linked elementary schools."
+      },
+      {
+        "term": "ferule",
+        "note": "A rod or flat implement historically used to strike pupils’ hands."
+      },
+      {
+        "term": "Books of Hours",
+        "note": "Časlovac, the Orthodox Horologion containing the texts of the daily cycle of services, used also in elementary reading instruction."
+      },
+      {
+        "term": "Psalter",
+        "note": "The Book of Psalms, a principal reading text in traditional Orthodox schooling."
+      },
+      {
+        "term": "uncle by marriage",
+        "note": "Tetаk, the husband of one’s aunt; distinct from stric, a father’s brother."
+      },
+      {
+        "term": "ordained a priest",
+        "note": "Orthodox parish priests may be married before ordination; the uncle envisages parish priesthood, not celibate monastic life."
+      },
+      {
+        "term": "lord magister",
+        "note": "The learned Latin-derived title magister contrasted with the colloquial mešter (master, from German Meister). Dositej gently mocks the teacher’s preference for a more prestigious title."
+      },
+      {
+        "term": "Orthodox Confession",
+        "note": "A catechetical exposition of Orthodox doctrine; the Orthodox Confession is conventionally associated with Metropolitan Peter Mohyla."
+      },
+      {
+        "term": "sanctuary",
+        "note": "The altar area behind the iconostasis in an Orthodox church."
+      },
+      {
+        "term": "Vlach book of sermons",
+        "note": "Kazaniјe or poučenije, a collection of homilies or religious instructions, here in Romanian."
+      },
+      {
+        "term": "Prologues",
+        "note": "The Orthodox Prolog, a calendar-organized collection of saints’ lives and instructive readings, not a literary prologue."
+      },
+      {
+        "term": "become a saint",
+        "note": "Dositej’s repeated посветити се means to attain sanctity or become holy, in this context through withdrawal from the world."
+      },
+      {
+        "term": "Senđurađ, Partoš or Bezdin",
+        "note": "Orthodox monasteries in the historical Banat: Saint George (Sângeorge), Partoș and Bezdin."
+      },
+      {
+        "term": "Saint Anthony",
+        "note": "Anthony the Great, the early Christian ascetic traditionally regarded as a father of desert monasticism."
+      },
+      {
+        "term": "Euthymius",
+        "note": "Euthymius the Great, fifth-century monastic founder in Palestine."
+      },
+      {
+        "term": "Pachomius",
+        "note": "Fourth-century Egyptian ascetic associated with the organization of communal monastic life."
+      },
+      {
+        "term": "Onuphrius",
+        "note": "A desert hermit venerated in Eastern Christian tradition; details of his life derive primarily from hagiography."
+      },
+      {
+        "term": "Saint Sava of Serbia",
+        "note": "First archbishop of the autocephalous Serbian Orthodox Church, who earlier took monastic vows on Mount Athos."
+      },
+      {
+        "term": "Mount Athos",
+        "note": "The autonomous Orthodox monastic peninsula in Greece."
+      },
+      {
+        "term": "baba",
+        "note": "An affectionate paternal form of address here, not the modern Serbian word for grandmother."
+      },
+      {
+        "term": "abbot from Dečani",
+        "note": "Iguman, the superior of an Orthodox monastery; Dečani is a medieval Serbian Orthodox monastery in Kosovo."
+      },
+      {
+        "term": "Turkey",
+        "note": "Here the Ottoman Empire, across the Habsburg frontier, not the modern Republic of Turkey."
+      },
+      {
+        "term": "out of Egypt",
+        "note": "An allusion to the Exodus, when Moses led the Israelites out of Egypt."
+      },
+      {
+        "term": "dervishes",
+        "note": "Muslim devotees associated with Sufi religious orders and ascetic practices."
+      },
+      {
+        "term": "Who shall separate me",
+        "note": "Romans 8:35; the youthful author likens himself to the Apostle Paul, a comparison he retrospectively treats as presumption."
+      },
+      {
+        "term": "soft wax",
+        "note": "A longstanding metaphor of education as forming pliable habits in the young; the author emphasizes early impressions and the difficulty of changing them."
+      },
+      {
+        "term": "not everything yellow is gold",
+        "note": "A form of the proverb “All that glitters is not gold.” Its point here is critical examination of authoritative books."
+      },
+      {
+        "term": "truth, being naked",
+        "note": "The allegory of naked Truth hiding in a well emphasizes the need to abandon preconceptions before judging."
+      },
+      {
+        "term": "next world",
+        "note": "The uncle’s reference to divine recompense grounds his worldly prudence in Christian morality rather than irreligion."
+      },
+      {
+        "term": "all-seeing eye of God",
+        "note": "The author presents retrospective self-criticism as a moral duty, not an abandonment of religious conscience."
+      },
+      {
+        "term": "little history that follows",
+        "note": "The next separately headed chapter of Life and Adventures is Početak grečeske knjige (Beginning of Greek Learning). This is the source boundary, not evidence that the translated chapter has been truncated."
+      }
+    ]
   },
   {
     "id": "T244",
@@ -14646,7 +14823,7 @@
     "category": "Philology and folklore",
     "topic": "Language and identity",
     "acquisition_status": "full_text",
-    "status": "Digital text acquired; source lacunae require collation before release of a complete translation.",
+    "status": "Complete source-collated reading edition, independent scholarly review pending.",
     "quality": "Existing Wikisource transcription; not checked line by line against print",
     "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%B1%D0%B8_%D1%81%D0%B2%D0%B8_%D0%B8_%D1%81%D0%B2%D1%83%D0%B4%D0%B0",
     "source_edition": "",
@@ -14661,8 +14838,14 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "88272208e38e4aa68a55e5745a12f96df4bf93db02687344a723c95148d85d5f",
-    "editorial_status": "incomplete_source",
-    "editorial_note": "Digital source omits several philological examples after introductory colons; original scan needed to restore quotations and verify completeness."
+    "editorial_status": "source_collated_pending_second_collation",
+    "editorial_note": "Complete historical article; restored patriarchal title and two comparative reprint specimens from the first edition, including historical script. Original footnotes preserved and verse regrouped. Inherited minor orthographic normalization retained. The author’s nineteenth-century language-based identity scheme is historical, not a present-day definition of national identity.",
+    "sr_reading_path": "corpus/sr_reading/T088.txt",
+    "reading_sha256": "bf9bf7e6a8810e0c5d4e90375bf4c519e36a82d9e5a335b16b21a059e2f3f9dc",
+    "reading_words": 7113,
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/645",
+    "reading_scope": "Complete chapter I of Kovčežić (Vienna 1849), printed pp. 1–27, physical pp. 11–37; all 27 pages compared with source, three omitted illustrative passages restored, all 17 original notes retained and numbered. Independent second collation pending.",
+    "reading_scope_sr": "Цела глава I Ковчежића (Беч, 1849), стр. 1–27, снимци 11–37. Свих 27 страница упоређено с оригиналом, враћена три испуштена примера, свих 17 ауторових напомена нумерисано и сачувано. Друга колација предстоји."
   },
   {
     "id": "T002",
