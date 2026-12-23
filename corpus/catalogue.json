@@ -7998,11 +7998,208 @@
     "bytes": 27134,
     "sha256": "f6021aed0668d606f896a9139cb2c6a33fae4506381a725125e34000e35471cf",
     "sr_path": "corpus/sr/T213.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T213.txt",
+    "translation_status": "complete",
     "source_sha256": "3b2cb46d5b7df0745cb3fee1d62a07753bbf16fe3f4c00025b9ddc1262ca27dd",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed original historical pages, preserving original wording, historic expressions, all verse and footnote. Independent scholarly review pending.",
+    "sr_reading_path": "corpus/sr_reading/T213.txt",
+    "reading_sha256": "af5be16efa3fbe6798098400b5c40362f8f6f66a646ab24759d4eea057128346",
+    "reading_words": 2467,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Complete Pisci i knjige V (Belgrade, 1911), printed pp. 35–48, aggregate physical pp. 207–220. Entire article, its four section breaks, all verse quotations and author note manually transcribed. Independent second collation pending.",
+    "reading_scope_sr": "Целовито издање Писци и књиге V (Београд, 1911), штампане стр. 35–48 (снимци 207–220). Ручно преписан цео текст, четири разделника, сви стихови и ауторова напомена. Друга колација предстоји.",
+    "title_en": "Vasa Živković",
+    "translation_source_sha256": "af5be16efa3fbe6798098400b5c40362f8f6f66a646ab24759d4eea057128346",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Vasa Živković",
+        "note": "Vasilije Živković (1819–1891), Serbian lyric poet, translator and Orthodox priest in Pančevo. His popular songs entered oral and musical traditions.",
+        "source": "https://snp.org.rs/enciklopedija/?p=17591"
+      },
+      {
+        "term": "Aleksandar Sandić",
+        "note": "Serbian writer, historian and teacher (1836–1908), active in the cultural life of Vojvodina."
+      },
+      {
+        "term": "Est deus in nobis agitante calescimus illo",
+        "note": "Ovid, Fasti VI.5: 'There is a god within us; when he stirs us, we glow.' Živković modestly declines to claim divine poetic inspiration."
+      },
+      {
+        "term": "hypertrophy of the ego",
+        "note": "The excessive enlargement of the self or individual consciousness, here used figuratively in a critique of the Romantic cult of personality."
+      },
+      {
+        "term": "Branko Radičević",
+        "note": "Serbian Romantic poet (1824–1853), whose Poems of 1847 are conventionally associated with the triumph of vernacular Serbian literary expression."
+      },
+      {
+        "term": "Jovan Jovanović Zmaj",
+        "note": "Serbian lyric poet (1833–1904), famous for love poetry, patriotic verse, satire and children's poems."
+      },
+      {
+        "term": "Đura Jakšić",
+        "note": "Serbian Romantic poet, painter and dramatist (1832–1878)."
+      },
+      {
+        "term": "poëta minor",
+        "note": "Latin for 'minor poet'; the phrase denotes a poet of lesser stature, not necessarily negligible talent."
+      },
+      {
+        "term": "Gladly the Serb Goes to Be a Soldier",
+        "note": "Rado ide Srbin u vojnike, Živković's well-known patriotic song, discussed at greater length later in the essay."
+      },
+      {
+        "term": "The Eagle Cries from the Heights",
+        "note": "Or'o klikće sa visine, a patriotic song particularly associated with Svetozar Miletić."
+      },
+      {
+        "term": "Hajduks",
+        "note": "Historical Balkan outlaws or insurgents, frequently popular heroes in South Slavic folk poetry."
+      },
+      {
+        "term": "Grow, Grow, White Lily",
+        "note": "Niči, niči, krine beli, a popular song by Živković."
+      },
+      {
+        "term": "Szeged",
+        "note": "Hungarian city called Segedin in Serbian; a centre of education and commerce in the Habsburg period."
+      },
+      {
+        "term": "Pressburg",
+        "note": "Historical German name of Bratislava, called Požun in Serbian and Pozsony in Hungarian."
+      },
+      {
+        "term": "Vršac",
+        "note": "Town in the Banat with a Serbian Orthodox seminary, where Živković pursued theology."
+      },
+      {
+        "term": "Arnot's Magazine of Art and Fashion",
+        "note": "Magazin za hudožestvo i modu, edited by Petar Arnot; the title reflects early nineteenth-century terminology for art."
+      },
+      {
+        "term": "Serbski Narodni List",
+        "note": "Serbian People's Gazette, a literary periodical edited by Teodor Pavlović in Pest."
+      },
+      {
+        "term": "Bačka Fairy",
+        "note": "Bačka Vila, a literary periodical of the early nineteenth-century Serbian revival, edited by Petar Jovanović."
+      },
+      {
+        "term": "Pest-Buda Courier",
+        "note": "Peštansko-Budimska Skoroteča, a Serbian periodical named for the two cities that later united as Budapest."
+      },
+      {
+        "term": "Podunavka",
+        "note": "Literary supplement of the Serbian press in Belgrade; the name refers to the Danube region."
+      },
+      {
+        "term": "Golubica and Zimzelen",
+        "note": "Serbian literary almanacs whose titles mean 'Dove' and 'Evergreen' respectively."
+      },
+      {
+        "term": "Lukijan Mušicki",
+        "note": "Serbian poet and bishop (1777–1837), known for learned classical odes and metrical experimentation."
+      },
+      {
+        "term": "Parnassus",
+        "note": "A mountain sacred to Apollo and the Muses in Greek mythology, conventionally symbolising literary and artistic inspiration."
+      },
+      {
+        "term": "The Diver",
+        "note": "Der Taucher, Schiller's ballad of 1797, translated into Serbian by Živković as Gnjurač."
+      },
+      {
+        "term": "Horace",
+        "note": "Roman poet (65–8 BCE), a model for neoclassical verse."
+      },
+      {
+        "term": "Slavonic-Serbian",
+        "note": "A literary idiom drawing on Church Slavonic, Russian and Serbian vernacular elements. Skerlić challenges the notion that all pre-Radičević poetry employed it."
+      },
+      {
+        "term": "The Schoolboys' Farewell",
+        "note": "Đački rastanak, Branko Radičević's long poem evoking youthful life and parting in Sremski Karlovci."
+      },
+      {
+        "term": "“the heart's sorrow” and “love's grief.”",
+        "note": "The Serbian text quotes the markedly archaic Slavonic-Serbian phrases 'печал сердца' and 'љубве жалост', which contrast with the vernacular poetry praised by Skerlić."
+      },
+      {
+        "term": "pseudo-classicism",
+        "note": "Skerlić's critical designation for the learned imitation of ancient classical models, contrasted here with modern German lyric poetry."
+      },
+      {
+        "term": "objective lyric poetry",
+        "note": "A historical critical category here associated with restraint, impersonal feeling and didactic purpose, in opposition to the subjective expression of Romantic emotion."
+      },
+      {
+        "term": "Đorđe Maletić",
+        "note": "Serbian poet, critic and educator (1816–1888), an advocate of measured, didactic poetry."
+      },
+      {
+        "term": "Vukašin Radišić",
+        "note": "Serbian poet and translator of ancient Greek literature (1810–1843), the subject of Maletić's review cited in the author's footnote."
+      },
+      {
+        "term": "Werther-like weeping",
+        "note": "Allusion to Goethe's novel The Sorrows of Young Werther (1774), whose emotionally intense hero became a model for literary sentimentality."
+      },
+      {
+        "term": "Jovan Sterija Popović",
+        "note": "Serbian dramatist and poet (1806–1856), associated with classical and Enlightenment literary traditions."
+      },
+      {
+        "term": "Nikanor Grujić",
+        "note": "Serbian poet, orator and later Bishop of Pakrac (1810–1887), another important figure of the transitional generation."
+      },
+      {
+        "term": "George Sand",
+        "note": "Pen name of the French novelist Amantine Lucile Aurore Dupin (1804–1876), whose novels examine passion, freedom and social conventions."
+      },
+      {
+        "term": "Abbé Mouret",
+        "note": "The priest in Émile Zola's La Faute de l'abbé Mouret (1875), a novel about conflict between religious vocation, love and desire."
+      },
+      {
+        "term": "Lenka",
+        "note": "A familiar form of the Serbian given name Jelena; here the beloved whose departure Živković mourns."
+      },
+      {
+        "term": "Srbska Sloga Banatska",
+        "note": "Serbian Concord of the Banat, a literary society in Vršac; Živković was a leading participant.",
+        "source": "https://snp.org.rs/enciklopedija/?p=17591"
+      },
+      {
+        "term": "Military Frontier",
+        "note": "Habsburg frontier administrative and military region, populated partly by Serbian communities whose military obligations shaped their political and social life."
+      },
+      {
+        "term": "people's liberal party",
+        "note": "The Serbian liberal national political movement in southern Hungary, associated with Svetozar Miletić and resistance to clerical dominance."
+      },
+      {
+        "term": "Avala",
+        "note": "Mountain south of Belgrade, a familiar landmark invoked in the prologue as an emblem of Serbia."
+      },
+      {
+        "term": "Magenta and Solferino",
+        "note": "Battles in northern Italy in 1859 in the war between Austria and the French-Sardinian alliance."
+      },
+      {
+        "term": "Serbian Vojvodina",
+        "note": "The Serbian autonomous territorial aspirations of the 1848 revolution; the subsequent Habsburg Voivodeship of Serbia and Banat of Temeschwar was abolished in 1860."
+      },
+      {
+        "term": "Svetozar Miletić",
+        "note": "Serbian liberal politician and journalist (1826–1901), a leader of the Serbian national movement in Hungary."
+      },
+      {
+        "term": "Vác",
+        "note": "Hungarian town on the Danube, known in Serbian as Vac, where Miletić was imprisoned."
+      }
+    ]
   },
   {
     "id": "T179",
