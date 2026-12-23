@@ -3670,7 +3670,7 @@
     "death": 1914,
     "title_sr": "Анте Старчевић",
     "title_latn": "Ante Starčević",
-    "date_or_collection": "1909",
+    "date_or_collection": "1913",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -3678,7 +3678,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 392–427; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige VI (1913), printed pp. 48–83; aggregate Pretraživa scan physical pp. 392–427. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Анте Старчевић (OCR).txt",
@@ -4182,7 +4182,7 @@
     "death": 1914,
     "title_sr": "Г. др. Светислав Стефановић као драматичар",
     "title_latn": "G. dr. Svetislav Stefanović kao dramatičar",
-    "date_or_collection": "1909",
+    "date_or_collection": "1911",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "Dramaturgy",
@@ -4190,7 +4190,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 295–305; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige V (1911), printed pp. 123–133; aggregate Pretraživa scan physical pp. 295–305. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Г. др. Светислав Стефановић као драматичар (OCR).txt",
@@ -4199,11 +4199,153 @@
     "bytes": 23277,
     "sha256": "41416d9c54bd0d1866c86e3ef0b4c3374a42da12c6f4592ed942f6c03de9d13e",
     "sr_path": "corpus/sr/T063.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T063.txt",
+    "translation_status": "complete",
     "source_sha256": "fbf72a7906ac03b4416c71add98c8e4c015539d1b3432ae0117737696ac3b6b8",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited historical pages; dialogue and original wording preserved. Independent second collation pending.",
+    "sr_reading_path": "corpus/sr_reading/T063.txt",
+    "reading_sha256": "3e3b1b3e6ee2666d4499e0957ad44ea72ec53f41eb26c7b32e857873959643e1",
+    "reading_words": 2119,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Complete Pisci i knjige V (Belgrade, 1911), printed pp. 123–133, aggregate scan physical pp. 295–305. Entire review, bibliographic subtitle and all dramatic dialogue transcribed; printed irregularities retained, one incomplete word supplemented in brackets. Independent second collation pending.",
+    "reading_scope_sr": "Целовито издање Писци и књиге V (Београд, 1911), штампане стр. 123–133 (дигитални снимци 295–305). Преписани цео приказ, библиографски поднаслов и сви драмски дијалози; штампарске особености задржане, једна непотпуна реч допуњена у угластим заградама. Друга стручна колација предстоји.",
+    "title_en": "Dr Svetislav Stefanović as a Playwright",
+    "translation_source_sha256": "3e3b1b3e6ee2666d4499e0957ad44ea72ec53f41eb26c7b32e857873959643e1",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Svetislav Stefanović",
+        "note": "Serbian physician, poet, playwright, literary critic and translator (1877–1944). This essay reviews his 1911 play Sukobi (Conflicts)."
+      },
+      {
+        "term": "Matica Srpska",
+        "note": "Serbian literary and cultural society founded in Pest in 1826 and moved to Novi Sad in 1864. Its literary competitions and journal were important to Serbian cultural life.",
+        "source": "https://digitalizacija.ns.rs/lat/institucije/matica-srpska-0"
+      },
+      {
+        "term": "700 crowns",
+        "note": "The Austro-Hungarian krone (or crown) was the currency in Novi Sad, then part of the Kingdom of Hungary within Austria-Hungary."
+      },
+      {
+        "term": "Jovan Naka of Veliki Szentmiklós",
+        "note": "Jovan Nako (1814–1889), a Banat landowner and Matica Srpska’s first literary benefactor; Veliki Semikluš is today's Sânnicolau Mare in Romania. The printed review abbreviates the territorial title V. S. Mikluški.",
+        "source": "https://www.maticasrpska.org.rs/stariSajt/casopisi/temisvarski_zbornik_4.pdf#page=77"
+      },
+      {
+        "term": "Laza Kostić",
+        "note": "Serbian Romantic poet, dramatist and theorist (1841–1910), known for bold linguistic invention and philosophical poetry. The comparison here reflects Stefanović's supporters' view, not Skerlić's."
+      },
+      {
+        "term": "positive-minded",
+        "note": "Serbian pozitivna here evokes practical, empirically minded and rational habits of thought, rather than simply optimism."
+      },
+      {
+        "term": "Slavic soul",
+        "note": "A cultural and literary stereotype of expansive spiritual or emotional life, often associated with Russian literature. Skerlić is mocking its vague use as a justification for implausible characters."
+      },
+      {
+        "term": "Aleksinac and Prokuplje",
+        "note": "Towns in central and southern Serbia. The critic finds the familiar nickname Nile strikingly provincial beside the supposedly Russian-sounding names."
+      },
+      {
+        "term": "Sasha",
+        "note": "A Russian diminutive of Aleksandr; Vanya (below) is the familiar form of Ivan. The Serbian surnames ending in -ović resemble Russian patronymics in this setting."
+      },
+      {
+        "term": "St Petersburg",
+        "note": "The Serbian print says Petrograd, a Slavic name for the Russian capital; its official Russian name in 1911 was Sankt-Peterburg."
+      },
+      {
+        "term": "Königsberg",
+        "note": "Then a city of East Prussia; now Kaliningrad, Russia."
+      },
+      {
+        "term": "Wiener Neustadt",
+        "note": "A town in Lower Austria, south of Vienna."
+      },
+      {
+        "term": "Cape of Good Hope",
+        "note": "A rocky headland at the southern end of Africa's Cape Peninsula. The Serbian source uses a literal expression meaning the reef or ridge of Good Hope."
+      },
+      {
+        "term": "Obrenovac",
+        "note": "Town near Belgrade. The geography of this joke contrasts the author's actual surroundings with the foreign settings and cultures he claims to depict."
+      },
+      {
+        "term": "Ibsen",
+        "note": "Henrik Ibsen (1828–1906), Norwegian dramatist whose plays explored individual freedom, social convention, marriage and responsibility. Skerlić repeatedly suggests the play imitates Ibsen without grasping him."
+      },
+      {
+        "term": "great aria",
+        "note": "An operatic term used sarcastically for an excessively heightened central scene."
+      },
+      {
+        "term": "Platonic feelings",
+        "note": "Affection without physical sexual fulfilment; the contrast is between idealised and bodily love."
+      },
+      {
+        "term": "living chimera",
+        "note": "A chimera is a fantastical creature and figuratively an impossible, unreal or delusive conception. Agnesa accuses Ivan of embodying an impossible ideal."
+      },
+      {
+        "term": "Dragojla Jarnević",
+        "note": "Croatian writer, educator and diarist (1812–1875). Skerlić invokes her diary to explain that the deliberately vague 'it is done' implies consummation of a sexual relationship."
+      },
+      {
+        "term": "Great love kills Ours does not",
+        "note": "The abrupt transition without punctuation after 'kills' is printed on p. 129 of the 1911 edition; the awkward sentence is deliberately retained rather than silently revised."
+      },
+      {
+        "term": "thesis play",
+        "note": "Drama organised around a proposition or social or philosophical argument (French pièce à thèse). The critic questions whether Conflicts has any coherent proposition at all."
+      },
+      {
+        "term": "Nietzsche",
+        "note": "Friedrich Nietzsche (1844–1900), German philosopher. The ironic reference to 'greater' people may evoke the reception of Nietzsche's ideas about human self-overcoming."
+      },
+      {
+        "term": "Commercial Academy",
+        "note": "Vocational secondary or advanced training in commerce. The printed Serbian text breaks off at 'Akade-' before 'and bank clerks'; the evidently missing ending is supplied in brackets in the reading transcription."
+      },
+      {
+        "term": "National Theatre",
+        "note": "The National Theatre in Belgrade, established in 1868, ran competitions for dramatic works."
+      },
+      {
+        "term": "On a seeming speck",
+        "note": "The printed Serbian quotation has irregular wording ('О једну на очи трунку, један наприметан гребен ... лађу'). The translation renders the likely sense without concealing the irregularities in the Serbian reading text."
+      },
+      {
+        "term": "drive man out of Paradise",
+        "note": "Allusion to Genesis 3:24, where cherubim guard the way to the tree of life after the expulsion from Eden."
+      },
+      {
+        "term": "crescendo",
+        "note": "Italian musical direction meaning gradually growing louder; here a metaphor for mounting stylistic excess."
+      },
+      {
+        "term": "Ivo Ćipiko",
+        "note": "Dalmatian Serbian prose writer and dramatist (1869–1923). Volja naroda (The Will of the People) is the play compared with Stefanović's."
+      },
+      {
+        "term": "Aleksa Šantić",
+        "note": "Poet and dramatist from Mostar (1868–1924). His Hasanaginica is a dramatic adaptation of the South Slavic ballad about Hasan Aga's wife."
+      },
+      {
+        "term": "Spiders",
+        "note": "Pauci, Ćipiko's novel of 1909, dealing with rural poverty and social exploitation."
+      },
+      {
+        "term": "Uskoković's Newcomers",
+        "note": "Milutin Uskoković (1884–1915), author of Došljaci (1910), a novel exploring young newcomers' experiences in Belgrade."
+      },
+      {
+        "term": "Antonije Hadžić",
+        "note": "Serbian writer, theatrical organiser and president of Matica Srpska (1831–1916); he directed the Serbian National Theatre in Novi Sad and edited a series of plays. Skerlić's reference to adaptation is pointed irony.",
+        "source": "https://digitalizacija.ns.rs/lat/institucije/matica-srpska-0"
+      }
+    ]
   },
   {
     "id": "T177",
@@ -6028,7 +6170,7 @@
     "death": 1914,
     "title_sr": "Милорад П. Шапчанин",
     "title_latn": "Milorad P. Šapčanin",
-    "date_or_collection": "1909",
+    "date_or_collection": "1913",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -6036,7 +6178,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 345–391; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige VI (1913), printed pp. 1–47; aggregate Pretraživa scan physical pp. 345–391. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Милорад П. Шапчанин (OCR).txt",
@@ -6427,7 +6569,7 @@
     "death": 1914,
     "title_sr": "Никанор Грујић",
     "title_latn": "Nikanor Grujić",
-    "date_or_collection": "1909",
+    "date_or_collection": "1911",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -6435,7 +6577,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 221–232; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige V (1911), printed pp. 49–60; aggregate Pretraživa scan physical pp. 221–232. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Никанор Грујић (OCR).txt",
@@ -6457,7 +6599,7 @@
     "death": 1914,
     "title_sr": "Никола Велимировић",
     "title_latn": "Nikola Velimirović",
-    "date_or_collection": "1909",
+    "date_or_collection": "1913",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -6465,7 +6607,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 473–485; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige VI (1913), printed pp. 129–141; aggregate Pretraživa scan physical pp. 473–485. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Никола Велимировић (OCR).txt",
@@ -6487,7 +6629,7 @@
     "death": 1914,
     "title_sr": "Нови омладински листови и наш нови нараштај",
     "title_latn": "Novi omladinski listovi i naš novi naraštaj",
-    "date_or_collection": "1909",
+    "date_or_collection": "1913",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -6495,7 +6637,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 449–472; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige VI (1913), printed pp. 105–128; aggregate Pretraživa scan physical pp. 449–472. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Нови омладински листови и наш нови нараштај (OCR).txt",
@@ -6517,7 +6659,7 @@
     "death": 1914,
     "title_sr": "Нови песници",
     "title_latn": "Novi pesnici",
-    "date_or_collection": "1909",
+    "date_or_collection": "1913",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -6525,7 +6667,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 486–502; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige VI (1913), printed pp. 142–158; aggregate Pretraživa scan physical pp. 486–502. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Нови песници (OCR).txt",
@@ -6713,7 +6855,7 @@
     "death": 1914,
     "title_sr": "О нашем књижевном језику",
     "title_latn": "O našem književnom jeziku",
-    "date_or_collection": "1909",
+    "date_or_collection": "1911",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "Literary standard",
@@ -6721,7 +6863,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 328–336; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige V (1911), printed pp. 156–164; aggregate Pretraživa scan physical pp. 328–336. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — О нашем књижевном језику (OCR).txt",
@@ -6966,7 +7108,7 @@
     "death": 1914,
     "title_sr": "Павле Марковић-Адамов",
     "title_latn": "Pavle Marković-Adamov",
-    "date_or_collection": "1909",
+    "date_or_collection": "1911",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -6974,7 +7116,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 233–254; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige V (1911), printed pp. 61–82; aggregate Pretraživa scan physical pp. 233–254. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Павле Марковић-Адамов (OCR).txt",
@@ -7297,7 +7439,7 @@
     "death": 1914,
     "title_sr": "Прве српске позоришне представе",
     "title_latn": "Prve srpske pozorišne predstave",
-    "date_or_collection": "1909",
+    "date_or_collection": "1911",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "Performance history",
@@ -7305,7 +7447,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 191–206; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige V (1911), printed pp. 19–34; aggregate Pretraživa scan physical pp. 191–206. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Прве српске позоришне представе (OCR).txt",
@@ -7418,7 +7560,7 @@
     "death": 1914,
     "title_sr": "Србија, њена култура и њена књижевност",
     "title_latn": "Srbija, njena kultura i njena književnost",
-    "date_or_collection": "1909",
+    "date_or_collection": "1911",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "Literary institutions",
@@ -7426,7 +7568,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 173–190; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige V (1911), printed pp. 1–18; aggregate Pretraživa scan physical pp. 173–190. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Србија, њена култура и њена књижевност (OCR).txt",
@@ -7479,7 +7621,7 @@
     "death": 1914,
     "title_sr": "Стеван Луковић",
     "title_latn": "Stevan Luković",
-    "date_or_collection": "1909",
+    "date_or_collection": "1911",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -7487,7 +7629,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 255–269; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige V (1911), printed pp. 83–97; aggregate Pretraživa scan physical pp. 255–269. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Стеван Луковић (OCR).txt",
@@ -7629,7 +7771,7 @@
     "death": 1914,
     "title_sr": "Васа Живковић",
     "title_latn": "Vasa Živković",
-    "date_or_collection": "1909",
+    "date_or_collection": "1911",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
@@ -7637,7 +7779,7 @@
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 207–220; verified article boundaries against printed titles",
+    "source_edition": "Pisci i knjige V (1911), printed pp. 35–48; aggregate Pretraživa scan physical pp. 207–220. Volume title page verified.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Васа Живковић (OCR).txt",
@@ -10275,11 +10417,220 @@
     "bytes": 65259,
     "sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
     "sr_path": "corpus/sr/T052.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T052.txt",
+    "translation_status": "complete",
     "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Manifesto of the Expressionist School",
+    "translation_source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "We are all Expressionists",
+        "note": "Stanislav Vinaver’s Manifest ekspresionističke škole appeared in Progres in 1920. Expressionism here means artistic creation as active transformation or construction of reality. The translation preserves the author’s deliberately paradoxical language and neologisms."
+      },
+      {
+        "term": "the hundred-sensed pluralism",
+        "note": "Stočulni pluralizam, a metaphor for manifold experience."
+      },
+      {
+        "term": "James and Morris",
+        "note": "James almost certainly refers to William James (1842–1910), author of A Pluralistic Universe (1909); the text alone does not establish the precise identity of Morris."
+      },
+      {
+        "term": "Verhaeren",
+        "note": "Émile Verhaeren (1855–1916), Belgian French-language poet of modernity and expansive consciousness."
+      },
+      {
+        "term": "Van Lerberghe",
+        "note": "Charles Van Lerberghe (1861–1907), Belgian symbolist poet, author of La Chanson d’Ève (1904)."
+      },
+      {
+        "term": "Spinoza's geometrical monster",
+        "note": "Spinoza’s Ethics uses geometrical exposition and treats God and nature as one substance. Vinaver’s phrase is polemical."
+      },
+      {
+        "term": "Bosch",
+        "note": "Hieronymus Bosch (c. 1450–1516), Netherlandish painter of visionary worlds. The source Бох is read as Bosch."
+      },
+      {
+        "term": "Ariel, Prospero, Puck",
+        "note": "Ariel and Prospero appear in Shakespeare’s The Tempest, Puck in A Midsummer Night’s Dream."
+      },
+      {
+        "term": "trochees, ionics, chorees",
+        "note": "Classical poetic feet or metrical patterns. Trochee and choree can refer to the same foot; the source’s terminology is retained."
+      },
+      {
+        "term": "law of dialectics",
+        "note": "An allusion to Hegel (1770–1831) and historically unfolding relations of concepts; antithesis designates the reaction to earlier artistic movements."
+      },
+      {
+        "term": "personal equation",
+        "note": "A subjective factor by which an observer’s individuality affects perception; a metaphor for Impressionist mediation."
+      },
+      {
+        "term": "Vyacheslav Ivanov and Merezhkovsky",
+        "note": "Vyacheslav Ivanov (1866–1949) and Dmitry Merezhkovsky (1865–1941), Russian symbolist writers and critics."
+      },
+      {
+        "term": "Hauptmann's play",
+        "note": "Gerhart Hauptmann’s Die Weber (The Weavers, 1892), dramatizing the Silesian weavers’ uprising."
+      },
+      {
+        "term": "Carrière-like",
+        "note": "Eugène Carrière (1849–1906), French painter known for soft, hazy, near-monochromatic imagery."
+      },
+      {
+        "term": "the Maya of India and Schopenhauer",
+        "note": "Māyā is an Indian philosophical concept associated in different traditions with illusion, appearance or phenomenal creative power. Arthur Schopenhauer drew on the image of a veil of Māyā."
+      },
+      {
+        "term": "one more helium",
+        "note": "A figurative new element in the universe of art, not a chemical assertion."
+      },
+      {
+        "term": "omnia vanitas",
+        "note": "Latin: all is vanity. Evokes Ecclesiastes 1:2 and its Vulgate formula."
+      },
+      {
+        "term": "the Spirit of the Universe",
+        "note": "Duh Vaseljene, capitalised as a hypothetical metaphysical agency."
+      },
+      {
+        "term": "Maeterlinck",
+        "note": "Maurice Maeterlinck (1862–1949), Belgian symbolist playwright and essayist of hidden forces and destiny."
+      },
+      {
+        "term": "Pythagoras's music",
+        "note": "The harmony of the spheres in ancient Pythagorean thought, ordinarily inaudible to human beings."
+      },
+      {
+        "term": "Leibniz and Newton",
+        "note": "Gottfried Wilhelm Leibniz (1646–1716) and Isaac Newton (1643–1727), independently associated with infinitesimal calculus, invoked here by analogy."
+      },
+      {
+        "term": "Debussy, Dukas",
+        "note": "Claude Debussy (1862–1918) and Paul Dukas (1865–1935), French composers. The source Дика is interpreted as the French-pronounced surname Dukas."
+      },
+      {
+        "term": "differential dust of feelings",
+        "note": "A calculus- and physics-inspired metaphor for fine divisions of feeling and sensation."
+      },
+      {
+        "term": "Pascal",
+        "note": "Blaise Pascal (1623–1662), whose Pensées meditate on humanity between the infinitely great and infinitely small."
+      },
+      {
+        "term": "Kandinsky",
+        "note": "Wassily Kandinsky (1866–1944), pioneer of abstract painting and theorist of spiritual expression."
+      },
+      {
+        "term": "Hokusai",
+        "note": "Katsushika Hokusai (1760–1849), Japanese artist. The source Хоксе is read as Hokusai, pending collation."
+      },
+      {
+        "term": "Pelion of impression upon Ossa of impression",
+        "note": "In Greek mythology, giants sought to reach heaven by piling mountains one upon another; here a metaphor for Walt Whitman’s cumulative poetry."
+      },
+      {
+        "term": "Kant attributed to Copernicus",
+        "note": "Kant’s analogy between his philosophical revolution and the Copernican shift, in the preface to the second edition of Critique of Pure Reason (1787)."
+      },
+      {
+        "term": "Manfred and Faust",
+        "note": "Protagonists of Byron’s Manfred (1817) and Goethe’s Faust."
+      },
+      {
+        "term": "the Lord of the Ring",
+        "note": "Magical ring and servant in the Thousand and One Nights, notably Aladdin; not a reference to Tolkien’s later work."
+      },
+      {
+        "term": "Noah's Ark",
+        "note": "Genesis 6–9. Artistic form is likened to a vessel crossing experience without fully understanding it."
+      },
+      {
+        "term": "the Orphics",
+        "note": "Ancient Greek religious traditions associated with Orpheus and ritual poetry."
+      },
+      {
+        "term": "Greek Anthology",
+        "note": "Collection of ancient and Byzantine Greek short poems and epigrams."
+      },
+      {
+        "term": "Leyden jar",
+        "note": "Early device accumulating electrical charge; here a metaphor for artistic forms storing natural forces."
+      },
+      {
+        "term": "Swinburne",
+        "note": "Algernon Charles Swinburne (1837–1909), English poet noted for musical verse."
+      },
+      {
+        "term": "Browning",
+        "note": "Robert Browning (1812–1889), English poet associated with the dramatic monologue."
+      },
+      {
+        "term": "Zola",
+        "note": "Émile Zola (1840–1902), French novelist and theorist of Naturalism."
+      },
+      {
+        "term": "Balzac",
+        "note": "Honoré de Balzac (1799–1850), novelist of interconnected social worlds."
+      },
+      {
+        "term": "Ibsen",
+        "note": "Henrik Ibsen (1828–1906), Norwegian dramatist."
+      },
+      {
+        "term": "Dučić",
+        "note": "Jovan Dučić (1871–1943), Serbian lyric poet."
+      },
+      {
+        "term": "unfortunate interweaving of forces",
+        "note": "The source in this passage contains typographic/OCR damage, especially врло нажалост and Вог ... бити Дост. The English renders the apparent sense conservatively, pending independent collation."
+      },
+      {
+        "term": "Baš Čelik",
+        "note": "Powerful captive in the Serbian fairy tale Baš Čelik. The hero releases him from chains by granting water."
+      },
+      {
+        "term": "Brownian trembling",
+        "note": "Brownian motion, irregular movement of suspended particles; an analogy for independently dynamic words and concepts."
+      },
+      {
+        "term": "the old French alexandrine",
+        "note": "Traditional twelve-syllable French poetic line."
+      },
+      {
+        "term": "Jacob and the Angel",
+        "note": "Genesis 32:22–32, where Jacob wrestles with a mysterious opponent traditionally interpreted as an angel."
+      },
+      {
+        "term": "Loti's Japanese woman",
+        "note": "Pierre Loti (1850–1923), whose Madame Chrysanthème (1887) depicts Japan through a European narrator."
+      },
+      {
+        "term": "Wells",
+        "note": "H. G. Wells (1866–1946), English novelist of speculative fiction."
+      },
+      {
+        "term": "Sumatraism",
+        "note": "Sumatraizam, poetic concept of Miloš Crnjanski (1893–1977) associated with his 1920 poem Sumatra and its explanation, evoking remote correspondences across the world."
+      },
+      {
+        "term": "Krleža, Crnjanski and Andrić",
+        "note": "Miroslav Krleža (1893–1981), Miloš Crnjanski (1893–1977) and Ivo Andrić (1892–1975), writers associated with early Yugoslav modernism."
+      },
+      {
+        "term": "Klingsor's garden",
+        "note": "Enchanted garden of Klingsor in Richard Wagner’s Parsifal (1882), destroyed when its spell is broken."
+      },
+      {
+        "term": "the phantom of the sun",
+        "note": "Analogy of artistic illusion: a representation of the sun might seem to animate nature even without a new sun."
+      }
+    ]
   },
   {
     "id": "T008",
@@ -10546,7 +10897,7 @@
     "category": "Social and political theory",
     "topic": "",
     "acquisition_status": "full_text",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Digital text acquired; source lacunae require collation before release of a complete translation.",
     "quality": "Existing online transcription; verify spelling, source edition and notes",
     "source_url": "https://www.marxists.org/srpshrva/biblioteka/markovic/index2.htm",
     "source_edition": "MIA Serbian Latin-script edition, all source-listed chapters collected",
@@ -10561,8 +10912,8 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "e7d05e59d60086661aa8f492dde2b73f7d37a076280df4d55cadd9ccc5ea8677",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_status": "incomplete_source",
+    "editorial_note": "Five original footnote markers are present without their note bodies; original edition needed to restore notes and paragraph structure."
   },
   {
     "id": "T198",
@@ -12851,7 +13202,7 @@
     "category": "Philology and folklore",
     "topic": "Language and identity",
     "acquisition_status": "full_text",
-    "status": "Complete source transcription; not independently collated",
+    "status": "Digital text acquired; source lacunae require collation before release of a complete translation.",
     "quality": "Existing Wikisource transcription; not checked line by line against print",
     "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%B1%D0%B8_%D1%81%D0%B2%D0%B8_%D0%B8_%D1%81%D0%B2%D1%83%D0%B4%D0%B0",
     "source_edition": "",
@@ -12866,8 +13217,8 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "88272208e38e4aa68a55e5745a12f96df4bf93db02687344a723c95148d85d5f",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_status": "incomplete_source",
+    "editorial_note": "Digital source omits several philological examples after introductory colons; original scan needed to restore quotations and verify completeness."
   },
   {
     "id": "T002",
