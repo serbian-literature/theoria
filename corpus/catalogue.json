@@ -117,11 +117,48 @@
     "bytes": 23481,
     "sha256": "a266a16029eacdb66e4487e122edceb10802c8051ebb6e7ee40c11582b3abf99",
     "sr_path": "corpus/sr/T195.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T195.txt",
+    "translation_status": "complete",
     "source_sha256": "a266a16029eacdb66e4487e122edceb10802c8051ebb6e7ee40c11582b3abf99",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Albanian Question",
+    "notes_en": [
+      {
+        "term": "Young Turks",
+        "note": "Reformist political movement whose 1908 revolution restored the Ottoman constitution."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "Historical Serbian geographical designation, used here in the author's period sense, not as a statement about contemporary borders."
+      },
+      {
+        "term": "Albanians far too little developed culturally",
+        "note": "Tucović uses the prejudiced developmental vocabulary of his period. The essay explicitly rejects racial explanations and denounces the proposed extermination of Albanians, defending their right to national aspirations and a Balkan alliance."
+      },
+      {
+        "term": "praetorians",
+        "note": "An analogy to the Praetorian Guard of ancient Rome; here it denotes perceived loyal retainers of the Sultan."
+      },
+      {
+        "term": "März",
+        "note": "German cultural and political periodical published in Munich; the quotation follows Tucović's rendering."
+      },
+      {
+        "term": "Salonica",
+        "note": "Present-day Thessaloniki, in 1910 part of the Ottoman Empire."
+      },
+      {
+        "term": "Paul Rohrbach",
+        "note": "German political writer (1869–1956), known for advocacy of imperial expansion. The quotations are translated from the Serbian text."
+      },
+      {
+        "term": "its alphabet",
+        "note": "The Albanian alphabet question was debated at the Congress of Manastir in 1908 and remained politically contested in the following years."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "a266a16029eacdb66e4487e122edceb10802c8051ebb6e7ee40c11582b3abf99"
   },
   {
     "id": "T188",
@@ -613,11 +650,44 @@
     "bytes": 22647,
     "sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
     "sr_path": "corpus/sr/T190.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T190.txt",
+    "translation_status": "complete",
     "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "The Labour Movement in Serbia",
+    "notes_en": [
+      {
+        "term": "Chernyshevsky",
+        "note": "Nikolay Chernyshevsky (1828–1889), Russian socialist thinker and literary critic."
+      },
+      {
+        "term": "zadrugas",
+        "note": "Zadruga: extended-family cooperative household sharing property and labour; compare the Russian mir, the peasant village commune."
+      },
+      {
+        "term": "lucidae intervallae",
+        "note": "Latin: lucid intervals; the source uses this grammatical form."
+      },
+      {
+        "term": "Radical Party",
+        "note": "People's Radical Party in Serbia, founded in 1881; Tucović contrasts its historical programme with its evolution in government."
+      },
+      {
+        "term": "Radničke novine",
+        "note": "Workers' Newspaper, the organ of the Serbian Social Democratic Party and a vehicle for trade-union organization."
+      },
+      {
+        "term": "King Milan",
+        "note": "Milan I Obrenović, king of Serbia 1882–1889; the 1888 constitution preceded his abdication the following year."
+      },
+      {
+        "term": "Wir leiden nicht nur von den Lebenden",
+        "note": "Marx, Capital, volume I, preface to the first German edition; the source gives its own reference and spelling."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9"
   },
   {
     "id": "T191",
@@ -1098,11 +1168,48 @@
     "bytes": 21132,
     "sha256": "9ca3fdb552c1f6ef94e1b3821476dae53572556017250bfe5496c873f6349402",
     "sr_path": "corpus/sr/T249.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T249.txt",
+    "translation_status": "complete",
     "source_sha256": "798342beeacf7078b9495df0350b4e2b21b91b2092b2256fb29b960afb88fc79",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On Friends and Friendship",
+    "notes_en": [
+      {
+        "term": "Alcibiades",
+        "note": "Athenian statesman and general of the fifth century BCE. Obradović presents traditional moral exempla, rather than claiming to establish the historical accuracy of each anecdote."
+      },
+      {
+        "term": "Peripatetic school",
+        "note": "The philosophical school associated with Aristotle and his successor Theophrastus."
+      },
+      {
+        "term": "Damon",
+        "note": "Damon and Pythias are a traditional ancient example of friendship and self-sacrifice."
+      },
+      {
+        "term": "sequins",
+        "note": "A gold coin historically used in Mediterranean commerce, also known as a zecchino."
+      },
+      {
+        "term": "Sully",
+        "note": "Maximilien de Béthune, Duke of Sully (1560–1641), statesman and minister of Henry IV of France."
+      },
+      {
+        "term": "Richard Mead",
+        "note": "English physician (1673–1754); John Freind (1675–1728) was a physician and parliamentarian."
+      },
+      {
+        "term": "Voiture",
+        "note": "Vincent Voiture (1597–1648), French poet and letter-writer, celebrated for his correspondence; Pierre Costar was his friend and correspondent."
+      },
+      {
+        "term": "bond",
+        "note": "A written undertaking to repay a debt; Costar refuses to require a formal guarantee between friends."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "9ca3fdb552c1f6ef94e1b3821476dae53572556017250bfe5496c873f6349402"
   },
   {
     "id": "T250",
@@ -1158,11 +1265,36 @@
     "bytes": 22116,
     "sha256": "a87fce91fab122a27133135a8ef4c550a6fdc581bb6c30074ab23fbfefc33448",
     "sr_path": "corpus/sr/T248.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T248.txt",
+    "translation_status": "complete",
     "source_sha256": "78dbd89df8c3c0bc37fa24df1899859182739de788f2098305066fabd731c2af",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "On the Pleasure of Reflection",
+    "notes_en": [
+      {
+        "term": "Cicero",
+        "note": "Roman orator and philosopher (106–43 BCE), whose On Old Age discusses the satisfactions of later life."
+      },
+      {
+        "term": "Slavonic-Serbian peoples",
+        "note": "An eighteenth-century designation used by Obradović for Serbian-speaking communities in various states, not the name of a modern state."
+      },
+      {
+        "term": "Apostle Paul",
+        "note": "The allusion is to 1 Corinthians 13:12, contrasting present partial understanding and future knowledge face to face."
+      },
+      {
+        "term": "nothing is so secret that it shall not be made manifest",
+        "note": "Allusion to Luke 8:17 and related Gospel passages."
+      },
+      {
+        "term": "Women, who care so much",
+        "note": "The passage expresses the author's historical gender assumptions in an argument about the relation between thought and outward expression."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "a87fce91fab122a27133135a8ef4c550a6fdc581bb6c30074ab23fbfefc33448"
   },
   {
     "id": "T246",
@@ -1430,11 +1562,32 @@
     "bytes": 14092,
     "sha256": "8bafba81338168c4b9e9f2412c8e16d594f0ef33d4f1b229578361fede11f323",
     "sr_path": "corpus/sr/T243.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T243.txt",
+    "translation_status": "complete",
     "source_sha256": "af1d7ce689cb2bb7632aca045eba64fad0cb87f42741c9203eea4ae620fc824a",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Sobranije — Preface",
+    "notes_en": [
+      {
+        "term": "national printing press",
+        "note": "Obradović is referring to the Serbian-language printing enterprise of his period, essential to the spread of Enlightenment literature."
+      },
+      {
+        "term": "twenty sheets",
+        "note": "Printed sheets, a unit of book production rather than the same number of modern pages."
+      },
+      {
+        "term": "Addison",
+        "note": "Joseph Addison (1672–1719), English essayist and co-founder of The Spectator, whose short periodical essays influenced Enlightenment prose."
+      },
+      {
+        "term": "calf or an idol",
+        "note": "An allusion to biblical idolatry, especially the golden calf of Exodus 32."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "8bafba81338168c4b9e9f2412c8e16d594f0ef33d4f1b229578361fede11f323"
   },
   {
     "id": "T241",
@@ -1936,11 +2089,52 @@
     "bytes": 24549,
     "sha256": "bfa792eeab503fde790555ff347b03c3eb3bfa94a2e27879fcdc4e7b6b40649f",
     "sr_path": "corpus/sr/T202.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T202.txt",
+    "translation_status": "complete",
     "source_sha256": "bfa792eeab503fde790555ff347b03c3eb3bfa94a2e27879fcdc4e7b6b40649f",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "A Monument to Vojislav",
+    "notes_en": [
+      {
+        "term": "Vojislav",
+        "note": "Vojislav Ilić (1860–1894), Serbian poet associated with the transition from Romanticism towards Parnassian and modern poetry."
+      },
+      {
+        "term": "Antaeus",
+        "note": "In Greek myth a giant whose strength was renewed whenever he touched the earth; the simile contrasts native soil with universal aesthetic beauty."
+      },
+      {
+        "term": "Leconte de Lisle",
+        "note": "French poet (1818–1894), prominent representative of Parnassianism."
+      },
+      {
+        "term": "sevdah",
+        "note": "A word of Ottoman Turkish origin suggesting longing and passionate melancholy; Dučić's negative assessment reflects his polemical Western orientation."
+      },
+      {
+        "term": "Parnassians",
+        "note": "Nineteenth-century French poetic movement associated with cultivated form, impersonality, visual description and artistic precision."
+      },
+      {
+        "term": "Symbolists and Decadents",
+        "note": "Overlapping late nineteenth-century literary currents emphasizing suggestion, musicality, sensory nuance and symbolic expression."
+      },
+      {
+        "term": "Maeterlinck",
+        "note": "Maurice Maeterlinck (1862–1949), Belgian Francophone Symbolist. The other names are Richard Dehmel, Hugo von Hofmannsthal and Stefan George."
+      },
+      {
+        "term": "Puvis de Chavannes",
+        "note": "French painter (1824–1898), associated with monumental, symbolically suggestive compositions."
+      },
+      {
+        "term": "Ich weiss nicht was soll das bedeuten",
+        "note": "The opening line of Heine's poem Lorelei: ‘I do not know what it means.’"
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations for English readers supplied; awaiting independent human scholarly review.",
+    "translation_source_sha256": "bfa792eeab503fde790555ff347b03c3eb3bfa94a2e27879fcdc4e7b6b40649f"
   },
   {
     "id": "T005",
@@ -2190,11 +2384,110 @@
     "bytes": 44774,
     "sha256": "2f975c98cfaff1c910ea2eb5d8531d505a7318248b2faaff2ccbf5a77fb5ca75",
     "sr_path": "corpus/sr/T034.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T034.txt",
+    "translation_status": "complete",
     "source_sha256": "e0439210c7ad87b1d206422230d4a581a4c3367553f92ac7effa3ceb24f66889",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Further review flagged likely corrupted or missing text; compare with print source before declaring a full English translation."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Complete manual transcription of original 1902 journal edition (Srpski književni glasnik V, February 1 and 16, printed pp. 208–213 and 290–298, all 15 pages), from source scan. Both installments, four sections, verse, eight original author notes, signatures and printed ellipses retained. Original typography and original spelling maintained, running headers and page numbers removed. Printed typo их нижих corrected to из нижих (confirmed 1909 revision). The later 1909 scan lacks printed pp. 12–13; this reading edition is the complete 1902 version, not a reconstruction of the later revision. Independent second review pending.",
+    "sr_reading_path": "corpus/sr_reading/T034.txt",
+    "reading_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+    "reading_words": 4131,
+    "reading_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
+    "reading_scope": "Complete 1902 original journal text, both installments, printed pp. 208–213 and 290–298; all eight original notes. Not the later 1909 revision, whose online scan lacks pp. 12–13.",
+    "reading_scope_sr": "Целовит изворни текст из Српског књижевног гласника 1902, оба наставка, штампане стр. 208–213 и 290–298, са свих осам ауторових фуснота. Није каснија редакција из 1909. (у доступном скену недостају стр. 12–13).",
+    "title_en": "Dogmatic and Impressionistic Criticism",
+    "notes_en": [
+      {
+        "term": "Diderot",
+        "note": "Denis Diderot (1713–1784), French Enlightenment philosopher and art critic. The quotations in this translation follow Skerlić’s Serbian wording, not a separately established original French edition."
+      },
+      {
+        "term": "dogmatist",
+        "note": "Skerlić uses the term for criticism that evaluates literature according to supposedly universal, prescriptive aesthetic rules, in contrast with impressionistic criticism."
+      },
+      {
+        "term": "impressionists",
+        "note": "In this essay, the French literary-critical school associated with Anatole France and Jules Lemaître; distinct from, though contemporaneous with, impressionist painting."
+      },
+      {
+        "term": "Fontenelle",
+        "note": "Bernard Le Bovier de Fontenelle (1657–1757), French writer of the Enlightenment."
+      },
+      {
+        "term": "Fustel de Coulanges",
+        "note": "Numa Denis Fustel de Coulanges (1830–1889), French historian, author of La Cité antique (The Ancient City)."
+      },
+      {
+        "term": "Cartesian seventeenth century",
+        "note": "The philosophical tradition inspired by René Descartes, privileging rational method and clear principles."
+      },
+      {
+        "term": "Brunetière",
+        "note": "Ferdinand Brunetière (1849–1906), French literary critic who proposed a theory of the evolution of literary genres."
+      },
+      {
+        "term": "Nisard",
+        "note": "Désiré Nisard (1806–1888), French literary historian and critic associated with classical taste."
+      },
+      {
+        "term": "milieu, race and moment",
+        "note": "Hippolyte Taine’s well-known explanatory triad (race, milieu, moment): inherited collective characteristics, environment and historical circumstances. His nineteenth-century categories are presented here as objects of Skerlić’s criticism, not as endorsed modern science."
+      },
+      {
+        "term": "scourge",
+        "note": "The Serbian print reads “фиргаз”; rendered contextually as a scourge. The point is that Brunetière judges authoritatively."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet. The three lines are translated from Skerlić’s Serbian rendering."
+      },
+      {
+        "term": "transcendental positivism",
+        "note": "Skerlić’s characterization of Hegel’s philosophical position; it is not the usual modern classification of Hegel's philosophy."
+      },
+      {
+        "term": "Pyrrhonian",
+        "note": "Relating to Pyrrhonism, an ancient sceptical tradition associated with Pyrrho of Elis, emphasizing suspension of judgment."
+      },
+      {
+        "term": "Sirius",
+        "note": "The brightest star in the night sky; here it represents a remote vantage point from which earthly controversies seem insignificant."
+      },
+      {
+        "term": "credo quia absurdum",
+        "note": "Latin: ‘I believe because it is absurd,’ a familiar expression traditionally, though not verbatim, attributed to Tertullian."
+      },
+      {
+        "term": "Spencer and Bain",
+        "note": "Herbert Spencer (1820–1903) and Alexander Bain (1818–1903), British thinkers whose work connected psychological inquiry to questions of style and aesthetics."
+      },
+      {
+        "term": "Helmholtz",
+        "note": "Hermann von Helmholtz (1821–1894), German physicist and physiologist known for physiological studies of vision and hearing."
+      },
+      {
+        "term": "peripeteia",
+        "note": "Reversal of fortune or situation in dramatic action, a term from Aristotle’s Poetics."
+      },
+      {
+        "term": "Proteus",
+        "note": "A shape-changing sea god in Greek mythology. The allusion expresses the critic’s capacity to enter different temperaments and viewpoints."
+      },
+      {
+        "term": "Sainte-Beuve",
+        "note": "Charles Augustin Sainte-Beuve (1804–1869), French critic known for biographical literary criticism."
+      },
+      {
+        "term": "Guyau",
+        "note": "Jean-Marie Guyau (1854–1888), French philosopher and aesthetician. Skerlić cites L’art au point de vue sociologique (Art from the Sociological Point of View), 1889."
+      },
+      {
+        "term": "Great School",
+        "note": "Velika škola in Belgrade, a predecessor of the University of Belgrade; this essay originated as the author’s 1901 lecture there."
+      }
+    ],
+    "translation_source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+    "translation_attribution": "Complete AI-assisted English working translation of the source-collated 1902 journal text, including all four sections, two installments, verse and eight original author notes. Reread against 1902 Serbian; all section, paragraph and note counts checked. Awaiting independent human scholarly review."
   },
   {
     "id": "T039",
@@ -2641,7 +2934,8 @@
     "translation_status": "not_started",
     "source_sha256": "1e0b21a4b3085c21b16591fda28300c074304d1666618248385c17ab538ba75d",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source contains a corrupt phrase in an Engels quotation and malformed words; collate against original before translation.",
+    "ocr_review_priority": "source_check"
   },
   {
     "id": "T036",
