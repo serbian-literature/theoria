@@ -5735,8 +5735,14 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "d4a86d489d9a0ad35db83b99ae2844dd857bdbe1592af1bebffe228a054e1096",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Further review flagged likely corrupted or missing text; compare with print source before declaring a full English translation."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All twelve original print pages visually transcribed and compared with the earlier Wikisource transcription; recovered subtitle and signature, restored corrupted text and historical orthography. Running heads, page numbers and journal continuation notices omitted; adjacent articles excluded. Verse lineation retained. A few faint page-edge readings are tentative; independent second review pending. No author footnotes occur in the original.",
+    "sr_reading_path": "corpus/sr_reading/T008.txt",
+    "reading_sha256": "c04181db95d7ffdd84e55986a5f34b3962a6502de576496a56733d4629e6d62a",
+    "reading_words": 3678,
+    "reading_source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Matica-_list_za_knji%C5%BEevnost_i_zabavu_%28IA_maticalistzaknj02serbgoog%29.pdf",
+    "reading_scope": "Complete original journal text, Matica III, nos. 32–34, 20 November, 30 November and 10 December 1868, pp. 745–749, 769–772 and 793–795; four sections, subtitle, verse quotations and signature. Independent second collation pending, especially faint letters at page edges.",
+    "reading_scope_sr": "Целовит изворни текст: Матица III, бр. 32–34, 20. и 30. новембар и 10. децембар 1868, стр. 745–749, 769–772 и 793–795; четири одељка, поднаслов, стихови и потпис. Предстоји друга колација, нарочито слабо видљивих слова на ивицама страница."
   },
   {
     "id": "T009",
@@ -6082,11 +6088,44 @@
     "bytes": 5058,
     "sha256": "c21dee0689f1e35cc3195a4c134f9c799078b1a60dad83476cf95627c2be89b0",
     "sr_path": "corpus/sr/T138.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T138.txt",
+    "translation_status": "complete",
     "source_sha256": "62d281610ed4173da547c2194ffa4e2dc2fcb3e4fdf7d436742ff5a7970c87cc",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "Philological Notes",
+    "notes_en": [
+      {
+        "term": "maslo",
+        "note": "Serbian maslo may mean butter or rendered fat; Čajkanović argues for an older religious sense of olive oil. The ambiguity is essential to the proverb."
+      },
+      {
+        "term": "ille auctor est",
+        "note": "Latin: “he is the author [or instigator] of it.”"
+      },
+      {
+        "term": "vigil lamp",
+        "note": "An oil lamp kept burning before an Orthodox Christian icon, Serbian kandilo."
+      },
+      {
+        "term": "Jova",
+        "note": "A familiar Serbian form of Jovan, corresponding to John."
+      },
+      {
+        "term": "Zona Zamfirova",
+        "note": "Stevan Sremac’s novel, set in the town of Niš; the scene cited illustrates the use of Greek in a ritual curse."
+      },
+      {
+        "term": "oleum atque operam perdidi",
+        "note": "Latin, literally “I have wasted oil and effort”; the oil can refer to oil consumed by a lamp during work."
+      },
+      {
+        "term": "Zabavnik",
+        "note": "A Serbian literary supplement issued on Corfu during the First World War."
+      }
+    ],
+    "translation_source_sha256": "c21dee0689f1e35cc3195a4c134f9c799078b1a60dad83476cf95627c2be89b0",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T157",
@@ -6262,11 +6301,68 @@
     "bytes": 12206,
     "sha256": "9190ffd6de4a0cd8086ed98a24208297696d75f05d9c7ce861fd4a4c952f62c4",
     "sr_path": "corpus/sr/T238.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T238.txt",
+    "translation_status": "complete",
     "source_sha256": "6d6f48410db8debba6bd26cffcd2ce219b250c7f949c8fa30643ca3529445052",
     "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
+    "title_en": "Calling upon the Ancestors",
+    "notes_en": [
+      {
+        "term": "RJA",
+        "note": "Rječnik hrvatskoga ili srpskoga jezika, the historical dictionary of the Yugoslav Academy; Petar Budmani was one of its principal editors."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac (1847), a verse drama by the Montenegrin prince-bishop and poet Petar II Petrović-Njegoš."
+      },
+      {
+        "term": "Svobodijada",
+        "note": "Early epic poem by Petar II Petrović-Njegoš celebrating Montenegrin struggles for freedom."
+      },
+      {
+        "term": "Jugovići",
+        "note": "The nine Jugović brothers, heroes of Serbian epic tradition associated with the Battle of Kosovo in 1389."
+      },
+      {
+        "term": "Osman",
+        "note": "Here the name signifies Ottoman rule or the Ottoman dynasty rather than necessarily a particular sultan."
+      },
+      {
+        "term": "Aeacids",
+        "note": "Descendants of the legendary Aeacus, including Ajax and other heroes; their assistance at Salamis belongs to ancient Greek religious tradition."
+      },
+      {
+        "term": "Locrians",
+        "note": "Inhabitants of the Greek regions called Locris; Ajax the Lesser was their local hero."
+      },
+      {
+        "term": "sworn brother",
+        "note": "Pobratim, a man bound to another by a ritual bond of brotherhood."
+      },
+      {
+        "term": "devotee",
+        "note": "The Serbian kršnjak here means a person whose household celebrates a particular patron saint, not simply any adherent."
+      },
+      {
+        "term": "theophany",
+        "note": "A manifestation of a deity; epiphany here means a visible appearance of a saint."
+      },
+      {
+        "term": "Slava",
+        "note": "The Serbian Orthodox celebration of a family’s inherited patron saint on the saint’s feast day."
+      },
+      {
+        "term": "BV",
+        "note": "Bosanska vila, a Sarajevo literary and cultural periodical."
+      },
+      {
+        "term": "SEZ",
+        "note": "Srpski etnografski zbornik (Serbian Ethnographic Collection)."
+      }
+    ],
+    "translation_source_sha256": "9190ffd6de4a0cd8086ed98a24208297696d75f05d9c7ce861fd4a4c952f62c4",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T161",
@@ -6352,11 +6448,48 @@
     "bytes": 8010,
     "sha256": "33d084762ec4e4cc6e591aeb4d068b2afbc55e0b4777e3717a8c012a5026aaeb",
     "sr_path": "corpus/sr/T142.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T142.txt",
+    "translation_status": "complete",
     "source_sha256": "75ece410938febe9e40fc2e5b06a282dc4592f9369e8d768b23bfc7482bcb9c4",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "In Lieu of a Commentary",
+    "notes_en": [
+      {
+        "term": "Meglen",
+        "note": "Meglen (also Moglena) is a historical region of Macedonia; the author connects the name with the Slavic word for mist."
+      },
+      {
+        "term": "epyllion",
+        "note": "A short narrative poem in the classical epic tradition."
+      },
+      {
+        "term": "Nereid",
+        "note": "A sea nymph in Greek mythology; Thetis is one of the Nereids."
+      },
+      {
+        "term": "Aristoph. Nub.",
+        "note": "Aristophanes, Clouds; scholia are ancient or medieval explanatory annotations on a text."
+      },
+      {
+        "term": "Kumovska Slama",
+        "note": "Literally “the godparent’s straw,” a traditional Serbian name for the Milky Way."
+      },
+      {
+        "term": "skovran",
+        "note": "A regional bird-name related to skovranak, “lark”; the original names of both birds are retained because their local referents require verification."
+      },
+      {
+        "term": "poeta doctus",
+        "note": "Latin for a learned poet, one whose poetry draws on scholarship."
+      },
+      {
+        "term": "Bizerte",
+        "note": "A city in Tunisia; Serbian soldiers and refugees were among those evacuated to North Africa during the First World War."
+      }
+    ],
+    "translation_source_sha256": "33d084762ec4e4cc6e591aeb4d068b2afbc55e0b4777e3717a8c012a5026aaeb",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T154",
@@ -6818,11 +6951,44 @@
     "bytes": 12120,
     "sha256": "735410d9d016353ce478f04097317938228427911227b2d78690d8d52b1c1553",
     "sr_path": "corpus/sr/T148.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T148.txt",
+    "translation_status": "complete",
     "source_sha256": "cb289cc0db4ee5861993732d015fbcc0b30a82ebc68c99a0a6121b8d0d0a9c3d",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "The Old and New Covenant",
+    "notes_en": [
+      {
+        "term": "Đura Daničić",
+        "note": "Serbian philologist (1825–1882), a collaborator of Vuk Karadžić, who translated the Old Testament."
+      },
+      {
+        "term": "zavjet",
+        "note": "The Serbian term in the traditional biblical title, also written zavet; it can mean a vow, pledge or testament."
+      },
+      {
+        "term": "diatheke",
+        "note": "Greek διαθήκη, which can mean a disposition or testament and also a covenant; the translation issue has a long history."
+      },
+      {
+        "term": "Tertullian",
+        "note": "Early Latin Christian writer of the late second and early third centuries. The attribution of the translation error is Čajkanović’s argument, not a modern editorial conclusion."
+      },
+      {
+        "term": "Ark of the Covenant",
+        "note": "The sacred chest described in Exodus. Its historical interpretation in this essay is the author’s reconstruction."
+      },
+      {
+        "term": "sworn brotherhood",
+        "note": "Serbian pobratimstvo, a ritualized relationship between men, not necessarily blood relatives."
+      },
+      {
+        "term": "Adolf Deissmann",
+        "note": "German Protestant theologian and scholar of New Testament Greek (1866–1937)."
+      }
+    ],
+    "translation_source_sha256": "735410d9d016353ce478f04097317938228427911227b2d78690d8d52b1c1553",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T159",
@@ -6968,11 +7134,60 @@
     "bytes": 12050,
     "sha256": "e46f8af4e6897e8497114cb2057c79a4bde7ba15553c9f001599f206d3240f77",
     "sr_path": "corpus/sr/T167.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T167.txt",
+    "translation_status": "complete",
     "source_sha256": "22e184464e87c9d9991b2f16ca3a623d58191961d067322b9f017b20a4841331",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
+    "title_en": "Wool and Flax",
+    "notes_en": [
+      {
+        "term": "Fifth Book of Moses",
+        "note": "Deuteronomy, here 22:9–11; the opening three injunctions concern mixed kinds of seed, draft animals and textile fibres."
+      },
+      {
+        "term": "Salomon Reinach",
+        "note": "French archaeologist and historian of religion (1858–1932); Orpheus is his history of religions."
+      },
+      {
+        "term": "Alfred Jeremias",
+        "note": "German scholar of the ancient Near East and biblical texts (1864–1935)."
+      },
+      {
+        "term": "Tammuz",
+        "note": "Mesopotamian deity also known as Dumuzi, associated with vegetation and seasonal cycles."
+      },
+      {
+        "term": "chthonic",
+        "note": "Pertaining to the earth, the underworld or its deities; here contrasted with deities of the upper world."
+      },
+      {
+        "term": "Seth",
+        "note": "Egyptian god, also called Set. The symbolic correspondences in this essay reflect the author’s historical comparative framework."
+      },
+      {
+        "term": "Nabu",
+        "note": "Mesopotamian god of writing and scribes; the original Serbian text has Nebo in the inflected form."
+      },
+      {
+        "term": "SEZ",
+        "note": "Srpski etnografski zbornik (Serbian Ethnographic Collection), a series of ethnographic studies."
+      },
+      {
+        "term": "babice",
+        "note": "In Serbian folklore, female supernatural beings believed to threaten mothers and infants after childbirth; not ordinary midwives in this context."
+      },
+      {
+        "term": "White Week",
+        "note": "Bela nedelja, the pre-Lenten week associated in traditional Serbian custom with remembrance of the dead."
+      },
+      {
+        "term": "Roman striges",
+        "note": "In Roman lore, supernatural nocturnal birds or witches associated with harm to infants."
+      }
+    ],
+    "translation_source_sha256": "e46f8af4e6897e8497114cb2057c79a4bde7ba15553c9f001599f206d3240f77",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review."
   },
   {
     "id": "T006",
