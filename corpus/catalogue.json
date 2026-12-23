@@ -9493,12 +9493,12 @@
     "death": 1914,
     "title_sr": "Вукова преписка",
     "title_latn": "Vukova prepiska",
-    "date_or_collection": "1922",
+    "date_or_collection": "1913",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "Letters as evidence",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete original review; source collation and manual transcription, independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
     "source_edition": "Pisci i knjige 7 - Jovan Skerlic.pdf; source volume 1922, printed pages 47–59; page boundaries checked against table of contents/headings",
@@ -9510,11 +9510,351 @@
     "bytes": 30124,
     "sha256": "07637d55a0831507c37e674b3cf9c06c14f4bddd3f8edde2de2d975a191d3bed",
     "sr_path": "corpus/sr/T065.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T065.txt",
+    "translation_status": "complete",
     "source_sha256": "048fb4c4ce4da90624301a66d087e0f4e8abc7da19596f1d6fccdae451f0e982",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Complete manual reading edition compared with journal original; restores omitted reference and signature, original name variants and scholarly treatise title; all quotations retained.",
+    "sr_reading_path": "corpus/sr_reading/T065.txt",
+    "reading_sha256": "f729eaf090a9e97054f5e444e004cf161ba7e6d1845e62c56ce57fdd70dfc55d",
+    "reading_words": 2741,
+    "reading_source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-01-01/796",
+    "reading_scope": "Complete 1913 original review in Srpski književni glasnik XXX, pp. 777–784 (scan 796–803), collated against 1922 Pisci i knjige VII, pp. 47–59 (PDF 49–61). Restored omitted reference to Belić and the author’s signature; corrected title of Milovanov’s treatise and OCR lacunae. Independent second collation pending.",
+    "reading_scope_sr": "Целовит приказ из Српског књижевног гласника XXX (1913), стр. 777–784 (снимци 796–803), упоређен са Писцима и књигама VII, 1922, стр. 47–59 (ПДФ 49–61). Враћена изостављена референца на Белића и ауторов потпис; исправљен наслов Миловановљевог трактата и пропусти OCR-а. Друга независна колација предстоји.",
+    "title_en": "Vuk’s Correspondence",
+    "translation_source_sha256": "f729eaf090a9e97054f5e444e004cf161ba7e6d1845e62c56ce57fdd70dfc55d",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Vuk’s Correspondence",
+        "note": "The edition under review is book six of the state-sponsored publication of Vuk Stefanović Karadžić's letters, edited by Ljubomir Stojanović. Skerlić's review dates from 1913, not the 1922 collected edition."
+      },
+      {
+        "term": "Octavo",
+        "note": "Book format in which a printed sheet is folded to produce eight leaves. The bibliographic figures give the front matter and main text pagination."
+      },
+      {
+        "term": "dinars",
+        "note": "The dinar was the currency of the Kingdom of Serbia; the price is that stated in the original review."
+      },
+      {
+        "term": "Vuk Stefanović Karadžić",
+        "note": "Serbian language reformer, lexicographer and collector of oral literature (1787–1864). His vast correspondence connected intellectuals throughout Europe."
+      },
+      {
+        "term": "Dositej Obradović",
+        "note": "Enlightenment author and educator (c. 1739–1811), a foundational figure of modern Serbian literature. Theoria contains his major theoretical writings."
+      },
+      {
+        "term": "Sima Milutinović",
+        "note": "Sima Milutinović Sarajlija (1791–1847), poet, historian and traveller, author of Serbianka and tutor of the young Njegoš."
+      },
+      {
+        "term": "Sava Tekelija",
+        "note": "Serbian lawyer, philanthropist and patron of education (1761–1842), founder of the Tekelijanum in Pest."
+      },
+      {
+        "term": "Telemak",
+        "note": "Stefan Živković (1780–1831), translator and political figure, was known by the name of his translation of Fénelon's Télémaque."
+      },
+      {
+        "term": "Platon Atanacković",
+        "note": "Serbian Orthodox bishop, writer and benefactor (1788–1867), associated with the founding of educational and cultural institutions."
+      },
+      {
+        "term": "Dimitrije Frušić",
+        "note": "Serbian physician and editor (1790–1838), co-founder with Dimitrije Davidović of the Serbian newspaper in Vienna in 1813."
+      },
+      {
+        "term": "Jernej Kopitar",
+        "note": "Slovene philologist and imperial censor (1780–1844), who encouraged Karadžić's vernacular reform and helped connect him with European scholars."
+      },
+      {
+        "term": "Jacob Grimm",
+        "note": "German philologist and collector of folklore (1785–1863), one of the brothers Grimm, an early champion of Karadžić and Serbian oral poetry."
+      },
+      {
+        "term": "Dimitrije Davidović",
+        "note": "Serbian journalist, diplomat and politician (1789–1838), principal drafter of the short-lived Sretenje Constitution of 1835."
+      },
+      {
+        "term": "Lukijan Mušicki",
+        "note": "Serbian Orthodox bishop and classical-style poet (1777–1837), whose learned poetry Skerlić discussed elsewhere."
+      },
+      {
+        "term": "Jakov Nenadović",
+        "note": "Leader of the First Serbian Uprising (1765–1836), prominent in the early Serbian governing council."
+      },
+      {
+        "term": "Pavle Solarić",
+        "note": "Serbian Enlightenment writer and philologist (1779–1821), active in Venice."
+      },
+      {
+        "term": "Đorđe Magarašević",
+        "note": "Serbian writer and editor (1793–1830), founder of the literary periodical that became Letopis Matice srpske."
+      },
+      {
+        "term": "Miloš Obrenović",
+        "note": "Leader of the Second Serbian Uprising of 1815, prince of Serbia (1780–1860), and a recurrent correspondent of Karadžić."
+      },
+      {
+        "term": "Jeremija Gagić",
+        "note": "Serbian-born Russian diplomat (1783–1859) and consul in Dubrovnik."
+      },
+      {
+        "term": "Russian Bible Society",
+        "note": "Founded in 1813 to promote the distribution and translation of the Bible; its correspondence belongs to Karadžić's international philological contacts."
+      },
+      {
+        "term": "A. S. Shishkov",
+        "note": "Aleksandr Shishkov (1754–1841), Russian admiral, conservative language theorist and president of the Russian Academy."
+      },
+      {
+        "term": "P. A. Köppen",
+        "note": "Peter von Köppen (1793–1864), a Russian scholar of Baltic German origin, known for geographical, statistical and ethnographic work."
+      },
+      {
+        "term": "Jovan Hadžić",
+        "note": "Jovan Hadžić (1799–1869), jurist, founding president of Matica srpska, and a major opponent of Karadžić's orthographic reform under the pseudonym Miloš Svetić."
+      },
+      {
+        "term": "nahija",
+        "note": "An administrative district inherited from Ottoman rule; a local prince governed it under the early Serbian administration."
+      },
+      {
+        "term": "Josif Milovuk",
+        "note": "Serbian bookseller, publisher and founding member of Matica srpska, active in Pest."
+      },
+      {
+        "term": "hegumen",
+        "note": "The superior of an Orthodox monastery, equivalent roughly to an abbot."
+      },
+      {
+        "term": "Karlovac",
+        "note": "Karlovac in Croatia, where Ilić taught and worked in the Orthodox eparchy. Not Sremski Karlovci.",
+        "source": "https://www.enciklopedija.hr/clanak/ilic-sevastijan"
+      },
+      {
+        "term": "Temišvar",
+        "note": "Timișoara, now in Romania, an important centre of the Banat's Serbian cultural life."
+      },
+      {
+        "term": "Václav Hanka",
+        "note": "Czech philologist and writer (1791–1861), a participant in the Czech national revival."
+      },
+      {
+        "term": "Pavol Jozef Šafárik",
+        "note": "Slovak-born Slavic philologist and historian (1795–1861), formerly headmaster of the Serbian gymnasium in Novi Sad."
+      },
+      {
+        "term": "Goethe",
+        "note": "Johann Wolfgang von Goethe (1749–1832); his engagement with South Slavic oral poetry helped bring it to European literary attention."
+      },
+      {
+        "term": "J. Vater",
+        "note": "Johann Severin Vater (1771–1826), German linguist and theologian, noted for comparative linguistic scholarship."
+      },
+      {
+        "term": "Talvj",
+        "note": "Therese Albertine Luise Robinson, née von Jakob (1797–1870), whose pseudonym uses her initials; she published German translations of Serbian folk songs in 1825–26."
+      },
+      {
+        "term": "Ignjat A. Brlić",
+        "note": "Ignjat Alojzije Brlić (1795–1855), Croatian and Slavonian linguist and writer, published a grammar of the South Slavic vernacular in 1833."
+      },
+      {
+        "term": "Vukites",
+        "note": "Supporters of Karadžić's vernacular-based standard and phonemic orthography (Serbian Vukovci)."
+      },
+      {
+        "term": "Jovan Sterija Popović",
+        "note": "Serbian playwright, poet and educational reformer (1806–1856); the source abbreviates his middle name as St."
+      },
+      {
+        "term": "John Bowring",
+        "note": "English polyglot, translator and political figure (1792–1872), whose 1827 anthology of Serbian popular poetry helped introduce it to English readers."
+      },
+      {
+        "term": "Njegoš",
+        "note": "Petar II Petrović-Njegoš (1813–1851), prince-bishop of Montenegro and poet, author of The Mountain Wreath (1847)."
+      },
+      {
+        "term": "Joksim Nović Otočanin",
+        "note": "Romantic Serbian poet (1807–1868), born in Otočac; his epic Lazarica deals with the Kosovo tradition."
+      },
+      {
+        "term": "Vuk Vrčević",
+        "note": "Collector of oral literature and customs (1811–1882), a collaborator and admirer of Karadžić."
+      },
+      {
+        "term": "Milan Đ. Milićević",
+        "note": "Serbian writer, historian and ethnographer (1831–1908), noted for descriptions of Serbia and biographical collections."
+      },
+      {
+        "term": "Jovan Stejić",
+        "note": "Serbian physician and writer (1803–1853), a supporter of Enlightenment educational ideals."
+      },
+      {
+        "term": "Marija Popović",
+        "note": "Marija Popović Milutinović (1810–1875), poet and literary collaborator, also called Maca and Marija Budimkinja."
+      },
+      {
+        "term": "Punktatorka",
+        "note": "A nickname meaning the woman who supplies punctuation, connected with Marija's work on Sima Milutinović's manuscripts."
+      },
+      {
+        "term": "Buda",
+        "note": "The historic town on the western bank of the Danube, united with Pest and Óbuda in 1873 to form Budapest."
+      },
+      {
+        "term": "Josif Rajačić",
+        "note": "Orthodox patriarch (1785–1861), a prominent leader of the Serbs of the Habsburg monarchy during the 1848 revolution."
+      },
+      {
+        "term": "jotists",
+        "note": "Supporters of the use of the letter j (jot) in Karadžić's reformed Serbian alphabet; the letter was controversial in ecclesiastical circles."
+      },
+      {
+        "term": "Bishop Danilo",
+        "note": "Danilo I Petrović-Njegoš, the historical prince-bishop who is the central figure of The Mountain Wreath; distinct from the author's nineteenth-century namesake."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Njegoš's major verse drama, published in Vienna in 1847 (Gorski vijenac). Skerlić compares the personal letter with the poem's meditation on responsibility and freedom."
+      },
+      {
+        "term": "Dušan’s greatness",
+        "note": "An allusion to the medieval Serbian empire of Stefan Dušan (r. 1331–1355), invoked as a historical and symbolic ideal in nineteenth-century Romantic writing."
+      },
+      {
+        "term": "Branko Radičević",
+        "note": "Serbian Romantic poet (1824–1853), associated with Karadžić's language reform. His 1847 collection Pesme demonstrated the literary potential of the new orthography."
+      },
+      {
+        "term": "Danica",
+        "note": "Karadžić's literary almanac (1826–34, with interruptions), containing material on history, language and popular traditions."
+      },
+      {
+        "term": "The Shepherds",
+        "note": "Jovan Ilić's narrative poem Pastiri, published in 1868."
+      },
+      {
+        "term": "Lazarica",
+        "note": "Nović's epic poem of 1847. The title invokes Prince Lazar and the Kosovo cycle."
+      },
+      {
+        "term": "Dušanija",
+        "note": "Nović's epic concerning Emperor Dušan, published in 1863."
+      },
+      {
+        "term": "marchande de mode",
+        "note": "French for a milliner or dealer in fashionable clothing and accessories; the Serbian loanword underwent phonetic simplification."
+      },
+      {
+        "term": "Luka Milovanov",
+        "note": "Luka Milovanov Georgijević (1784–1828), poet and early theorist of Serbian metre. Karadžić published his treatise posthumously."
+      },
+      {
+        "term": "An Attempt at Instruction in Serbian Rhyme and the Measurement of Syllables, or Prosody",
+        "note": "Original title: Opit nastavljenja k srbskoj sličnorečnosti i slogomjeriju ili prosodiji; an early Serbian analysis of versification and prosody, published in Vienna in 1833. The journal reading Opita corrects the collected edition’s misprinted Opšta.",
+        "source": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_6E4C23CB061D1661F548989BDF7688EA"
+      },
+      {
+        "term": "Serbianka",
+        "note": "Milutinović's epic cycle Serbianka (1826), treating the Serbian uprisings."
+      },
+      {
+        "term": "Gnaden-Gehalt",
+        "note": "German: a discretionary salary or allowance granted as a favour, rather than a secure regular appointment; Marija worries about financial dependence."
+      },
+      {
+        "term": "Čubro",
+        "note": "One of Sima Milutinović's literary nicknames, frequently used by his circle."
+      },
+      {
+        "term": "Nikanor Grujić",
+        "note": "Serbian Orthodox bishop and poet (1810–1887), who wrote under the name Srb-Milutin. A separate Skerlić study of him is included in Theoria."
+      },
+      {
+        "term": "Kuveždin",
+        "note": "Serbian Orthodox monastery in the Fruška Gora region of Srem, founded in the late medieval or early modern period."
+      },
+      {
+        "term": "Sirig and Dalj",
+        "note": "Patriarchal lands cited by Karadžić as prospective rewards for ecclesiastical advancement. Dalj is on the Danube in present-day Croatia."
+      },
+      {
+        "term": "Srb-Milutin",
+        "note": "Grujić's literary name, as distinct from his ecclesiastical identity."
+      },
+      {
+        "term": "Ljubomir Stojanović",
+        "note": "Serbian philologist, historian, editor and politician (1860–1930); he prepared the correspondence and published a major biography of Karadžić in 1924."
+      },
+      {
+        "term": "Đuro Daničić",
+        "note": "Serbian philologist (1825–1882), key collaborator in Karadžić's linguistic reforms and later editor of the South Slavic Academy's historical dictionary."
+      },
+      {
+        "term": "March movement",
+        "note": "The Hungarian Revolution of March 1848 against Habsburg rule, part of the wider European revolutions."
+      },
+      {
+        "term": "Serbian May movement",
+        "note": "The assembly in Sremski Karlovci in May 1848 proclaimed a Serbian Vojvodina within the Habsburg monarchy, amid conflict over national and constitutional rights."
+      },
+      {
+        "term": "lead the dance",
+        "note": "The Serbian idiom kolo vode, literally to lead the traditional circle dance, means to be the leaders or directors of affairs."
+      },
+      {
+        "term": "New Testament",
+        "note": "Karadžić's Serbian vernacular translation of 1847, a major milestone in his literary-language reform, strongly contested by church authorities."
+      },
+      {
+        "term": "Roman propaganda",
+        "note": "The period allegation of Catholic missionary influence, not a finding of this edition. The term refers to Roman Catholic ecclesiastical propaganda as conceived by opponents of the reform."
+      },
+      {
+        "term": "nationality",
+        "note": "Serbian narodnost here denotes belonging to a historical people, not the modern legal concept of citizenship. Daničić's claims reflect nineteenth-century nationalist thought rather than a modern consensus."
+      },
+      {
+        "term": "Kosovo",
+        "note": "An allusion to the battle of 1389 as a symbol of the loss of medieval political independence, not a claim about modern territorial status."
+      },
+      {
+        "term": "Austria-Hungary",
+        "note": "Skerlić uses the later name of the Dual Monarchy retrospectively; Daničić's letter was written in 1848, before the Austro-Hungarian Compromise of 1867."
+      },
+      {
+        "term": "trialist",
+        "note": "A supporter of a third, South Slavic political unit within the Habsburg imperial structure. Skerlić applies the later term retrospectively to Daničić's 1848 proposals."
+      },
+      {
+        "term": "acribia",
+        "note": "From Greek akribeia, exactness or meticulous precision. Skerlić uses it sarcastically of what he regards as sterile scholarly pedantry."
+      },
+      {
+        "term": "human documents",
+        "note": "A phrase associated with nineteenth-century literary naturalism and historical scholarship, emphasizing firsthand records of human life."
+      },
+      {
+        "term": "Aleksandar Belić",
+        "note": "Serbian linguist (1876–1960); the reference to his 1908 review of volume I was omitted in the 1922 reprint and is restored from the 1913 journal original.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-01-01/796"
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, a leading literary periodical. Skerlić’s original review appeared in its 1913 volume XXX, pp. 777–784.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-01-01/796"
+      },
+      {
+        "term": "J. S.",
+        "note": "Jovan Skerlić’s initials as signed in the 1913 periodical; the 1922 collected reprint omitted them.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-01-01/796"
+      }
+    ]
   },
   {
     "id": "T170",
