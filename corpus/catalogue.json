@@ -4374,9 +4374,15 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "e715adebf5097b7e23ed82b3da6de620df176fc5dd14bd9ccb3a1071d672781a",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source has apparent missing text before a mid-sentence paragraph; collate against original printed edition. Complete original scan located in Srpski književni glasnik XI, https://archive.org/details/srpskiknjizevnig11beoguoft, physical PDF pages 358–366 (printed pages 346–354; contrary to Wikisource citation beginning at p.345). Manual collation pending.",
-    "ocr_review_priority": "source_check"
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manual visual transcription from all nine original journal pages, collated in first pass with previous transcription. Complete missing page 352 (311 words) restored; epigraph, all quoted verse, section dividers and signature retained. Original historical orthography maintained; printed running headers and page numbers removed. Independent second collation pending.",
+    "ocr_review_priority": "source_check",
+    "sr_reading_path": "corpus/sr_reading/T113.txt",
+    "reading_sha256": "6c1615c8964ae205d5f609e2ea1594c51e0bc2d37da30d14c9d751a85c776219",
+    "reading_words": 2276,
+    "reading_source_url": "https://archive.org/details/srpskiknjizevnig11beoguoft",
+    "reading_scope": "Complete original 1904 journal text (Srpski književni glasnik XI, issue 5, 1 March, printed pp. 346–354; PDF physical pages 358–366). All nine pages, Goethe epigraph, verse quotations, three section breaks and signature. Restores the entire missing text on p. 352 (311 words). Independent second collation pending.",
+    "reading_scope_sr": "Целовит изворни текст из Српског књижевног гласника XI, бр. 5, 1. март 1904, штампане стр. 346–354 (девет страна). Обновљена цела изостављена стр. 352 (311 речи), Гетеов мото, стихови, одељци и потпис. Друга колација предстоји."
   },
   {
     "id": "T112",
