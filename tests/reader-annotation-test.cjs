@@ -15,7 +15,7 @@ const body=new Elem();
 const context=vm.createContext({document:{body,createTextNode:s=>s,createElement:()=>new Elem(),querySelector:s=>s==='#tip'?body.children.find(e=>e.id==='tip'):null},window:{innerWidth:1200,innerHeight:800}});
 vm.runInContext(app.slice(app.indexOf('function renderAnnotatedText'),app.indexOf('function reader(w,')),context);
 let total=0,rendered=0,missing=[];
-const cat=require('./corpus/catalogue.json');
+const cat=JSON.parse(fs.readFileSync('corpus/catalogue.json','utf8'));
 for(const w of cat.filter(w=>w.en_path)){
  const txt=fs.readFileSync(w.en_path,'utf8'),target=new Elem();
  context.renderAnnotatedText(target,txt,w.notes_en);
