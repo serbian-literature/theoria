@@ -2185,11 +2185,84 @@
     "bytes": 32541,
     "sha256": "6993a57a7f7a2ae17e9a821854be58ba1f06aa7be3951511f36c1584d27e7b2e",
     "sr_path": "corpus/sr/T026.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T026.txt",
+    "translation_status": "complete",
     "source_sha256": "6993a57a7f7a2ae17e9a821854be58ba1f06aa7be3951511f36c1584d27e7b2e",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Life and Adventures — Preface",
+    "translation_source_sha256": "6993a57a7f7a2ae17e9a821854be58ba1f06aa7be3951511f36c1584d27e7b2e",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "heavenly Providence",
+        "note": "Obradović's Enlightenment moral philosophy retains a providential Christian understanding of the world: divine goodness is compatible with human reason and responsibility."
+      },
+      {
+        "term": "know thyself",
+        "note": "The ancient Greek maxim (gnōthi seauton), inscribed at Delphi and central to the Socratic tradition of self-examination."
+      },
+      {
+        "term": "Pythagoras",
+        "note": "The Greek philosopher associated with the Pythagorean tradition of daily self-examination; the author presents the injunction as Pythagorean rather than citing a specific ancient text."
+      },
+      {
+        "term": "enlightenment of reason",
+        "note": "The archaic prosveštenije razuma is a recurrent Enlightenment formula, signifying education and the cultivation of rational judgement."
+      },
+      {
+        "term": "love of humanity",
+        "note": "Človekoljubije: humane benevolence or philanthropy, not merely charitable donations."
+      },
+      {
+        "term": "Moldavia",
+        "note": "The historical principality of Moldavia, much of which is now within Romania and the Republic of Moldova."
+      },
+      {
+        "term": "Pamela",
+        "note": "Samuel Richardson's Pamela; or, Virtue Rewarded (1740), an influential English epistolary novel centred on virtue and education."
+      },
+      {
+        "term": "Telemachus",
+        "note": "François Fénelon's Les Aventures de Télémaque (1699), a didactic novel teaching moral and political wisdom through the wanderings of Odysseus's son."
+      },
+      {
+        "term": "Marmontel's stories",
+        "note": "Jean-François Marmontel (1723–1799), French writer whose Contes moraux were widely circulated as exemplary moral tales."
+      },
+      {
+        "term": "ordinary dialect",
+        "note": "Prosti dijalekt means the accessible vernacular, contrasted here with the learned Church Slavonic and mixed literary idioms of the time."
+      },
+      {
+        "term": "the Turk",
+        "note": "A conventional eighteenth-century designation for a Muslim subject of the Ottoman Empire. The example attacks fatalistic reasoning; it is not evidence that every Ottoman Muslim held the view."
+      },
+      {
+        "term": "wretched peoples of Africa",
+        "note": "The derogatory comparison reflects an eighteenth-century Eurocentric hierarchy of civilisation; it is reproduced as the author's historical judgement, not endorsed as fact."
+      },
+      {
+        "term": "Smyrna",
+        "note": "Historical name of the port now known as İzmir, Türkiye."
+      },
+      {
+        "term": "Haralampije",
+        "note": "The author's friend Haralampije, addressed in Obradović's 1783 Letter to Haralampije, a programmatic appeal for publishing in the accessible language."
+      },
+      {
+        "term": "Counsels of Sound Reason",
+        "note": "Sovjeti zdravago razuma, a collection of moral and philosophical essays that Obradović would publish in Leipzig in 1784."
+      },
+      {
+        "term": "Slavonic-Serbian people",
+        "note": "The author's term slavenosrpski narod gathers his intended Serbian readers under a historical linguistic and cultural designation; it need not imply a modern political nation-state."
+      },
+      {
+        "term": "Syrmia, Banat and Bačka",
+        "note": "Historical regions in the southern Pannonian plain, home to substantial Serbian communities under Habsburg rule in Obradović's lifetime."
+      }
+    ]
   },
   {
     "id": "T185",
@@ -3672,11 +3745,106 @@
     "bytes": 11417,
     "sha256": "3a9dc8f1e2d5eead0909951981aa0aa0db31ee32db101d34c90ad49302ae5c78",
     "sr_path": "corpus/sr/T212.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T212.txt",
+    "translation_status": "complete",
     "source_sha256": "d56a0b1cac66634c58eaf04f91f3e6762cb6ea14c93bc6fbab56b762cad3f51b",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "sr_reading_path": "corpus/sr_reading/T212.txt",
+    "reading_sha256": "160e727b756686e696a5f9222786dba7de51af251888e2c6863583ef19363fb9",
+    "reading_words": 1045,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Complete 1909 Pisci i knjige IV (review of Dim. Gligorić Sokoljanin, Poems, part II, 1906), printed pp. 140–146, digital images 144–150; subtitle, all quoted verse and original footnote retained. Apparent typographical and grammatical anomalies retained. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит приказ друге књиге Песама Дим. Глигорића Сокољанина (1906), Писци и књиге IV, 1909, штампане стр. 140–146, дигиталне слике 144–150. Сачувани поднаслов, сви стихови и изворна фуснота. Задржане штампарске и граматичке особености; друга стручна колација предстоји.",
+    "title_en": "A Belated Poet",
+    "translation_source_sha256": "160e727b756686e696a5f9222786dba7de51af251888e2c6863583ef19363fb9",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Dim. Gligorić Sokoljanin",
+        "note": "Dimitrije Gligorić, writing under the name Sokoljanin; the review concerns his second collection of poems, published in 1906. Skerlić’s footnote gives the variant surname Gligorović, retained there as printed."
+      },
+      {
+        "term": "poëtae minores",
+        "note": "Latin: minor poets. Skerlić uses the term dismissively for prolific writers of undistinguished verse."
+      },
+      {
+        "term": "Auguste Barbier",
+        "note": "French satirical poet (1805–1882), known for Iambes (1831). Skerlić cites the maxim in Serbian translation."
+      },
+      {
+        "term": "Danica, Matica and Vila",
+        "note": "Serbian literary periodicals prominent in the 1860s. Skerlić contrasts their Romantic-era lyric conventions with contemporary poetry."
+      },
+      {
+        "term": "Vojislav Ilić",
+        "note": "Serbian poet (1860–1894), known for formal polish and classical themes; The Pupil to Cleon translates Učenik Kleonu."
+      },
+      {
+        "term": "Youth movement lyric poetry",
+        "note": "Omladinska lirika: the lyric poetry associated with the nineteenth-century Serbian Romantic generation and the United Serbian Youth movement."
+      },
+      {
+        "term": "Violets of Milorad P. Šapčanin",
+        "note": "Ljubičice, by the Serbian poet, dramatist and educator Milorad P. Šapčanin (1841–1895)."
+      },
+      {
+        "term": "Mita Popović",
+        "note": "Serbian poet Dimitrije (Mita) Popović (1841–1888), associated with nineteenth-century Romantic verse."
+      },
+      {
+        "term": "na krili",
+        "note": "An older regional grammatical form. The standard modern expression is na krilima, ‘on the wings’; the original wording is retained in brackets because Skerlić’s criticism depends on it."
+      },
+      {
+        "term": "Vardar",
+        "note": "River running through present-day North Macedonia into Greece; the Šar mountain range lies partly along the modern border with Kosovo."
+      },
+      {
+        "term": "Omer Bey",
+        "note": "Bey (Serbian beg) is an Ottoman title, here part of a character’s designation."
+      },
+      {
+        "term": "The valley sleeps",
+        "note": "The original line Spava dô is a deliberately cited example of weak versification; its accent and the questionable rhyme dô/svo cannot be conveyed fully in English."
+      },
+      {
+        "term": "Fruška Gora",
+        "note": "Mountain in the Srem region of Vojvodina, now in northern Serbia."
+      },
+      {
+        "term": "Himalayan Avala",
+        "note": "Ironic exaggeration: Avala, just south of Belgrade, rises to only 511 metres. Skerlić mocks the poet’s depiction of it reaching the clouds."
+      },
+      {
+        "term": "forced labourers",
+        "note": "Saraori: workers performing compulsory labour, especially in the construction of fortifications."
+      },
+      {
+        "term": "Bacchante",
+        "note": "A female devotee of Bacchus/Dionysus, an image from classical mythology that Skerlić regards as incongruous here."
+      },
+      {
+        "term": "dulcimers",
+        "note": "Santure, struck string instruments of the dulcimer family."
+      },
+      {
+        "term": "object teaching",
+        "note": "Očigledna nastava: teaching through direct observation and concrete examples."
+      },
+      {
+        "term": "Ripanj",
+        "note": "Village at the foot of Avala, near Belgrade."
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Serbian socialist thinker and literary critic (1846–1875), who in essays including Pevanje i mišljenje (Poetry and Thought) criticised the conventional sentimentality of contemporary verse."
+      },
+      {
+        "term": "Bogdan Popović",
+        "note": "Serbian literary critic (1863–1944). The original author's sole footnote gives the citation of his 1902 review."
+      }
+    ]
   },
   {
     "id": "T117",
@@ -4754,8 +4922,8 @@
     "bytes": 18571,
     "sha256": "1ce98b52675e871a31ba1b728f6d293e51efbc361c3c57c9724de7e0d1c07dc1",
     "sr_path": "corpus/sr/T111.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T111.txt",
+    "translation_status": "complete",
     "source_sha256": "ef4ca3ec9c36f7cc22478dfffd68bd10275d1a8b2ec23f11f4d1c2542e7fa9f3",
     "editorial_status": "manual_transcription_pending_second_collation",
     "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
@@ -4765,7 +4933,136 @@
     "reading_words": 1835,
     "reading_source_url": "https://pretraziva.rs/pregled/nova-iskra/1901-11-01",
     "reading_scope": "Complete original Nova iskra, year III, no. 11, November 1901, printed pp. 347–348 (digital images 27–28). Two-column article manually transcribed; dedication to Stevan Luković, Verlaine epigraph, folk verse, dialect quotations and signature retained. Source’s apparent truncated phrase sa velikim sve. kept as printed; likely intended svetom. Independent scholarly review pending.",
-    "reading_scope_sr": "Целовит изворни текст: Нова искра III, бр. 11, новембар 1901, стр. 347–348. Ручни препис оба ступца, посвета Стевану Луковићу, Верленов мото, стихови, дијалекатски цитати и потпис. Нејасно место „са великим све.“ сачувано као у штампи; вероватно „светом“. Друга стручна колација предстоји."
+    "reading_scope_sr": "Целовит изворни текст: Нова искра III, бр. 11, новембар 1901, стр. 347–348. Ручни препис оба ступца, посвета Стевану Луковићу, Верленов мото, стихови, дијалекатски цитати и потпис. Нејасно место „са великим све.“ сачувано као у штампи; вероватно „светом“. Друга стручна колација предстоји.",
+    "title_en": "On Koštana",
+    "translation_source_sha256": "361c52f0463bc47f215d74595864d9dc10a09731487386c040eae62e012e9fc5",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Stevan Luković",
+        "note": "Serbian poet (1877–1902), to whom Skerlić dedicated this early review."
+      },
+      {
+        "term": "Ariettes oubliées",
+        "note": "Paul Verlaine’s sequence ‘Forgotten Airs’ in Romances sans paroles (1874). The quoted lines mean: 'It is languorous ecstasy, it is the weariness of love... This soul that laments in this slumbering plaint, it is ours, is it not? Mine, say, and yours, from which the humble antiphon breathes forth on this mild evening, very softly?'"
+      },
+      {
+        "term": "Vranje",
+        "note": "Town in southern Serbia, long under Ottoman rule and incorporated into Serbia in 1878. Its distinctive dialect, songs, dress and social life are central to Stanković’s drama."
+      },
+      {
+        "term": "Shalvars",
+        "note": "Loose, baggy trousers of Ottoman origin; Serbian šalvare."
+      },
+      {
+        "term": "Shana, my darling Shana",
+        "note": "A traditional song associated with Vranje; the original refrain is Šano, dušo Šano."
+      },
+      {
+        "term": "Đido, Ribokosa, or Potera",
+        "note": "Examples of Serbian popular-life stage plays combining local customs, song and dance. The titles are retained as in the source."
+      },
+      {
+        "term": "Borisav Stanković",
+        "note": "Borisav (Bora) Stanković (1876–1927), major Serbian prose writer and dramatist from Vranje. Koštana premiered in 1900; this review predates later revisions of the play."
+      },
+      {
+        "term": "hadji",
+        "note": "Honorific for someone who has made a pilgrimage, here referring to Orthodox Christian pilgrimage to Jerusalem, rather than specifically the Muslim pilgrimage to Mecca."
+      },
+      {
+        "term": "What once was mine!",
+        "note": "The Vranje expression Beše moje! mourns youth and former happiness. Skerlić treats it as a leitmotif."
+      },
+      {
+        "term": "Gypsy girl",
+        "note": "Historical English rendering of Skerlić’s term Ciganka, now often considered offensive. The character is Roma; period terminology is retained in the translation rather than silently altering the author’s language."
+      },
+      {
+        "term": "the great world [reading uncertain]",
+        "note": "The printed source reads sa velikim sve. (an apparently truncated phrase). The likely intended wording is sa velikim svetom, ‘with the great world’; the edition preserves the original anomaly."
+      },
+      {
+        "term": "village headman",
+        "note": "Kmet, a local municipal or village official in this historical setting."
+      },
+      {
+        "term": "carnival season",
+        "note": "Mesnice: the period of eating meat and festivities before a fasting period."
+      },
+      {
+        "term": "Turkey",
+        "note": "At the time of the drama, the Ottoman Empire still controlled territory south of the Serbian frontier, including much of present-day North Macedonia and Kosovo."
+      },
+      {
+        "term": "Albanians",
+        "note": "The source uses Arnauti, a historical Ottoman-derived ethnonym for Albanians."
+      },
+      {
+        "term": "Salonica",
+        "note": "Historical English name for Thessaloniki."
+      },
+      {
+        "term": "black longing",
+        "note": "Kara-sevdah, from Turkish kara (black) and sevdâ (passionate love or longing), intensifies the sense of lovesickness."
+      },
+      {
+        "term": "Kara-kula",
+        "note": "Literally ‘black tower’; a place-name on Mitko’s remembered journey southwards."
+      },
+      {
+        "term": "Šar Mountains",
+        "note": "Šar Planina, the mountain range extending across Kosovo and North Macedonia."
+      },
+      {
+        "term": "Martini rifle",
+        "note": "Martinka, the vernacular name for the Martini-pattern rifle."
+      },
+      {
+        "term": "circle dance",
+        "note": "Oro, the southern Serbian and Macedonian form of the collective circle or chain dance."
+      },
+      {
+        "term": "a girl's first coquettish airs",
+        "note": "The dialect phrase prvo devojačko šikovanje is retained in sense provisionally; the precise local nuance may require specialist dialect review."
+      },
+      {
+        "term": "Banja",
+        "note": "Vranjska Banja, the spa settlement near Vranje."
+      },
+      {
+        "term": "the Fates",
+        "note": "Suđenice, female figures in South Slavic folklore believed to determine the newborn child’s destiny, often on the third night after birth."
+      },
+      {
+        "term": "Hamlet's advice to Ophelia",
+        "note": "Alludes to Shakespeare’s Hamlet, Act III, scene 1, where Hamlet urges Ophelia to go to a nunnery."
+      },
+      {
+        "term": "sevdalinkas",
+        "note": "Traditional urban lyric songs, especially associated with Bosnia, characteristically expressing love and longing."
+      },
+      {
+        "term": "Goethe",
+        "note": "Johann Wolfgang von Goethe took a keen interest in South Slavic folk poetry and translated the ballad Hasanaginica into German from an earlier Italian publication."
+      },
+      {
+        "term": "Slavic race",
+        "note": "Skerlić’s period-specific ethnic and gender essentialism is translated as written, not endorsed."
+      },
+      {
+        "term": "Aeolian winds",
+        "note": "The Aeolian harp sounds through the action of the wind without a human player; an image of spontaneous poetic feeling."
+      },
+      {
+        "term": "sevdah",
+        "note": "A South Slavic term for passionate love, longing and melancholy, borrowed through Ottoman Turkish."
+      },
+      {
+        "term": "Jovan Subotić and Milorad Šapčanin",
+        "note": "Nineteenth-century Serbian writers and playwrights (1817–1886 and 1841–1895, respectively). Skerlić contrasts their conventional dramatic craft with the vitality of Stanković’s drama."
+      }
+    ]
   },
   {
     "id": "T037",
@@ -5981,11 +6278,144 @@
     "bytes": 35268,
     "sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
     "sr_path": "corpus/sr/T112.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T112.txt",
+    "translation_status": "complete",
     "source_sha256": "aaee27b555ea79ff15ca1780fce34c282bdc95e973cabf0badc379bb9b98a226",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Jovan Dučić’s Poems",
+    "translation_source_sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Zora",
+        "note": "Serbian literary journal published in Mostar from 1896 to 1901."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904), a major Serbian lyric poet and writer for children."
+      },
+      {
+        "term": "Vojislav said of his oak",
+        "note": "Vojislav Ilić (1860–1894), whose formal innovations and descriptive poetry greatly influenced the next generation of Serbian poets. The quotation is rendered here from the Serbian."
+      },
+      {
+        "term": "The Fisherman",
+        "note": "Ribar, a poem by Vojislav Ilić. Poem titles throughout this review are translated for orientation, not necessarily established English titles."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet and statesman."
+      },
+      {
+        "term": "Verlaine's Songs Without Words",
+        "note": "Paul Verlaine’s Romances sans paroles (1874), a landmark collection of musical, impressionistic poetry."
+      },
+      {
+        "term": "Laras and Manfreds",
+        "note": "The brooding heroes of Byron’s Lara (1814) and Manfred (1817), invoked as stock Romantic personae."
+      },
+      {
+        "term": "Mitrović",
+        "note": "Dragutin J. Ilić is not intended here: Skerlić refers to the Serbian poet Milorad Mitrović (1866–1907)."
+      },
+      {
+        "term": "Ponte dei Sospiri",
+        "note": "Italian: Bridge of Sighs, the celebrated Venetian bridge connecting the Doge’s Palace with the prison."
+      },
+      {
+        "term": "chromolithographic reproductions",
+        "note": "Colour prints made by lithographic processes using multiple colours; here a metaphor for inexact second-hand impressions."
+      },
+      {
+        "term": "état d'âme",
+        "note": "French: a state of mind or soul. The conception of landscape as an expression of inward feeling is associated with nineteenth-century literary aesthetics."
+      },
+      {
+        "term": "Théophile Gautier",
+        "note": "French poet and critic (1811–1872), associated with art for art’s sake. Claude Lorrain and Jacob van Ruisdael were major seventeenth-century landscape painters."
+      },
+      {
+        "term": "Matavulj",
+        "note": "Simo Matavulj (1852–1908), Serbian realist novelist and short-story writer."
+      },
+      {
+        "term": "“the voice of the Lord upon the waters”",
+        "note": "Psalm 29:3, an allusion to a divine voice manifest in natural sound."
+      },
+      {
+        "term": "French Parnassians",
+        "note": "Nineteenth-century poets associated with Le Parnasse contemporain and an ideal of formal precision, artistic discipline and sculptural imagery."
+      },
+      {
+        "term": "Mileta Jakšić",
+        "note": "Serbian poet (1869–1935), known particularly for reflective lyric poetry and depictions of nature."
+      },
+      {
+        "term": "Alfred de Musset",
+        "note": "French Romantic poet and playwright (1810–1857), renowned for verse treating passion, disillusionment and suffering."
+      },
+      {
+        "term": "as Janko would put it",
+        "note": "Janko Veselinović (1862–1905), Serbian novelist and short-story writer."
+      },
+      {
+        "term": "Salève and the roaring of the Arve",
+        "note": "Mont Salève and the River Arve are geographical features near Geneva, where critic and poet knew one another personally."
+      },
+      {
+        "term": "Rue de Bretagne",
+        "note": "A Paris street; Skerlić recalls an evening shared with Dučić but does not specify the words or speaker they heard."
+      },
+      {
+        "term": "Stay Here",
+        "note": "Ostajte ovdje, a patriotic poem by Aleksa Šantić, urging his compatriots not to leave their native land."
+      },
+      {
+        "term": "the memory of Dušan",
+        "note": "Stefan Dušan (c. 1308–1355), Serbian ruler crowned emperor in 1346; nineteenth-century poetry invoked his empire as a symbol of national grandeur."
+      },
+      {
+        "term": "Béranger and Casimir Delavigne to Rostand",
+        "note": "Pierre-Jean de Béranger (1780–1857), Casimir Delavigne (1793–1843) and Edmond Rostand (1868–1918), French writers associated here with the poetic representation of Napoleon."
+      },
+      {
+        "term": "Bogdan Popović",
+        "note": "Serbian literary critic and aesthetician (1864–1944), a leading proponent of exacting standards of literary taste and form."
+      },
+      {
+        "term": "prebjen, bljeđan alongside plesak, sčitajem",
+        "note": "The cited Serbian expressions illustrate disputed or inconsistent poetic forms; they are transliterated rather than naturalised in English so that the grammatical criticism remains intelligible."
+      },
+      {
+        "term": "drva, drveta and drveća",
+        "note": "Related but distinct Serbian forms of words for trees or wood: their grammatical and semantic distinction is the point of Skerlić’s criticism."
+      },
+      {
+        "term": "Daudet",
+        "note": "Alphonse Daudet (1840–1897), French novelist and short-story writer."
+      },
+      {
+        "term": "miriti and maj",
+        "note": "The original words are retained because Skerlić objects to their diction, not merely their meanings; maj here is a poetic term for the month of May."
+      },
+      {
+        "term": "Bellerophon",
+        "note": "A Greek mythological hero. Compare Homer, Iliad 6, where he carries a message intended to procure his death and later wanders alone, eating his own heart in the sense of consuming himself with sorrow. Skerlić objects to the literal expression."
+      },
+      {
+        "term": "Western Mecca",
+        "note": "A figurative expression for the cultural centre towards which Dučić travelled, namely Western Europe rather than a literal pilgrimage."
+      },
+      {
+        "term": "Goethe",
+        "note": "Johann Wolfgang von Goethe (1749–1832), German poet and thinker. This wording is translated from Skerlić’s Serbian quotation."
+      },
+      {
+        "term": "[a] It goes without saying",
+        "note": "The author’s own note. The marker [a] is preserved at its point of reference and repeated here."
+      }
+    ]
   },
   {
     "id": "T035",
@@ -6189,11 +6619,100 @@
     "bytes": 32512,
     "sha256": "8143bafe66e99c77f779130fb350ab1bb2049f0c5e8e5b627570f0b30d73351e",
     "sr_path": "corpus/sr/T118.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T118.txt",
+    "translation_status": "complete",
     "source_sha256": "0c668a80ea097e88ab86bafa652647530d6caa430c593cb3593b365044671df8",
     "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_note": "Text presentation normalized; original transcription not independently collated.",
+    "title_en": "Remarks on “The Aesthetic Relations of Art to Reality”",
+    "translation_source_sha256": "8143bafe66e99c77f779130fb350ab1bb2049f0c5e8e5b627570f0b30d73351e",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Chernyshevsky",
+        "note": "Nikolay Chernyshevsky (1828–1889), Russian critic, novelist and radical thinker. Kostić comments on his 1855 dissertation, The Aesthetic Relations of Art to Reality. These are numbered replies to propositions of an earlier argument, rather than a continuous exposition."
+      },
+      {
+        "term": "a priori hypotheses",
+        "note": "Hypotheses formulated independently of observation or experiential evidence; Kostić accuses the author of employing precisely the reasoning he repudiates."
+      },
+      {
+        "term": "the German definition of beauty",
+        "note": "The idealist account of beauty associated with German philosophical aesthetics, notably Hegel. Kostić is disputing Chernyshevsky’s rejection of that account, not simply defending it unchanged."
+      },
+      {
+        "term": "“paint a beautiful face beautifully!”",
+        "note": "The older Serbian verb napisati here means to depict or paint. Kostić insists on the harmony of represented content and accomplished form."
+      },
+      {
+        "term": "golden fruit in a golden bowl",
+        "note": "An image of the correspondence between content and form; compare Proverbs 25:11, where a fitting word is likened to golden apples in silver settings."
+      },
+      {
+        "term": "De gustibus et gusteribus",
+        "note": "A humorous alteration of the Latin saying de gustibus non est disputandum (there is no disputing about tastes); the invented gusteribus plays on Serbian gušter, meaning lizard."
+      },
+      {
+        "term": "embryology",
+        "note": "Here a figurative extension of the study of embryonic development to the formation of an artistic conception."
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Serbian socialist thinker, publicist and literary critic (1846–1875), strongly influenced by Russian radical thought."
+      },
+      {
+        "term": "analytical Odyssey",
+        "note": "An allusion to Odysseus’s long wanderings, used as a metaphor for the circuitous route of scientific analysis."
+      },
+      {
+        "term": "“not a hair falls from your head without his knowledge,”",
+        "note": "A free rendering of the Gospel assurances concerning divine care, especially Luke 21:18 and Matthew 10:30."
+      },
+      {
+        "term": "tragic guilt",
+        "note": "The concept that the protagonist’s action, character or conflict bears a necessary relation to the disaster in tragedy; Kostić distinguishes it from the accidental suffering of any person."
+      },
+      {
+        "term": "Mercutio",
+        "note": "A friend of Romeo in Shakespeare’s Romeo and Juliet. Desdemona is from Othello."
+      },
+      {
+        "term": "Gustavus Adolphus",
+        "note": "Gustav II Adolf (1594–1632), King of Sweden, who died at the Battle of Lützen; the epithet “Alexander of the North” invokes Alexander the Great."
+      },
+      {
+        "term": "“semblance of the Idea”",
+        "note": "The German idealist formulation of the beautiful as the sensuous appearance or semblance of the Idea (especially Hegelian aesthetics)."
+      },
+      {
+        "term": "teleological",
+        "note": "Interpreting a process in terms of an end or purpose, rather than the causes governing its operation."
+      },
+      {
+        "term": "“hamartema.”",
+        "note": "Greek hamartēma, an error or transgression. Kostić retains the Greek-derived term in his Serbian text."
+      },
+      {
+        "term": "Mosaic account of Creation",
+        "note": "The traditional attribution of Genesis to Moses; the passage alludes to the tree of knowledge of good and evil and expulsion from Eden in Genesis 3."
+      },
+      {
+        "term": "“defender of the constitution”",
+        "note": "Ustavobranitelj also evokes the Serbian constitutionalist political faction of the nineteenth century. Kostić then explicitly puns on ustav (constitution) and usta (mouth)."
+      },
+      {
+        "term": "Raphael",
+        "note": "Raffaello Sanzio (1483–1520), Italian Renaissance painter; the allusion is to the difficulty of finding models of perfect beauty."
+      },
+      {
+        "term": "similis simili gaudet",
+        "note": "Latin: like delights in like. Kostić argues that the very appeal to likeness leads back to a feature shared by all, rather than wholly individual beauty."
+      },
+      {
+        "term": "Circulus vitiosus",
+        "note": "Latin: a vicious circle, circular reasoning."
+      }
+    ]
   },
   {
     "id": "T109",
