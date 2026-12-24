@@ -1241,6 +1241,61 @@
     }
   },
   {
+    "author": "Zaharije Orfelin",
+    "birth": "1726",
+    "death": "1785",
+    "portrait_path": "art/authors/zaharije-orfelin.png",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Zaharije_Orfelin_(1778).png",
+    "portrait_credit": "Zaharije Orfelin, prikaz iz Kaligrafije (1778), na izvoru označen kao autoportret.",
+    "portrait_credit_sr": "Zaharije Orfelin, prikaz iz Kaligrafije (1778), na izvoru označen kao autoportret.",
+    "portrait_credit_en": "Zaharije Orfelin, figure from his Calligraphy (1778), described as a self-portrait by the source.",
+    "portrait_license": "Public domain",
+    "portrait_license_sr": "Javno vlasništvo",
+    "portrait_license_en": "Public domain",
+    "lifespan_source_url": "https://pseudonimi.unilib.rs/browse/auth-7285863",
+    "biography_links": [
+      {
+        "url": "https://www.digitalizacija.ns.rs/sr/zaharije-stefanovitsh/tab-os-biografija",
+        "label_sr": "Vreme je za Novi Sad — Zaharije Stefanović, biografija",
+        "label_en": "City of Novi Sad digital heritage — Zaharije Stefanović, biography"
+      },
+      {
+        "url": "https://pseudonimi.unilib.rs/browse/auth-7285863",
+        "label_sr": "Univerzitetska biblioteka „Svetozar Marković”",
+        "label_en": "University Library “Svetozar Marković”"
+      },
+      {
+        "url": "https://www.enciklopedija.hr/clanak/orfelin-zaharija",
+        "label_sr": "Hrvatska enciklopedija — Zaharija Orfelin",
+        "label_en": "Croatian Encyclopaedia — Zaharija Orfelin"
+      }
+    ],
+    "biography_sr": {
+      "text": "Захарије Стефановић Орфелин (Вуковар, 1726 — Нови Сад, 19. јануар 1785) био је српски полихистор. Орфелин је био књижевник, публициста, историчар, бакрорезац, просветитељ, гравер, калиграф, енолог и православни теолог.\n\nЗахарије Орфелин је аутор првог српског буквара из 1767. по којем су училе бројне генерације деце. Друго издање било је 1797. Аутор је и првих уџбеника латинског језика. Његово најопсежније дело је „Житије Петра Великог“ (Венеција, 1772.) у коме је видео просвећеног монарха, филозофски идеал 18. века. Написао је и први српски „Вечити календар“ 1780, штампан у Бечу 1783, где уз стандардне календарске податке даје и обимно поглавље о астрономији.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31735681",
+      "source_label": "Vikipedija, „Zaharije Orfelin“, saradnici članka (revizija 31735681)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Захарије_Орфелин&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
+      "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
+    },
+    "biography_en": {
+      "text": "Zaharije Orfelin (Serbian Cyrillic: Захаријe Орфелин; 1726 – 19 January 1785) was a Serbian polymath who lived and worked in the Habsburg monarchy and Venice. Considered a Renaissance man, he is variously described as a theologist, scientist, poet, engraver, painter, lexicographer, herbalist, oenologist, historian, publisher and translator.\n\nHe is also the author of the first textbooks of the Latin language. His most extensive work is \"The Life of Peter the Great\" (Venice, 1772), in whom he saw an enlightened monarch. Zaharije Orfelin also wrote the first Serbian \"Perpetual Calendar\" in 1780, printed in Vienna in 1783.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1375876425",
+      "source_label": "Wikipedia, „Zaharije Orfelin“, article contributors (revision 1375876425)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Zaharije_Orfelin&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
+      "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
+    }
+  },
+  {
     "author": "Đura Daničić",
     "birth": "1825",
     "death": "1882",

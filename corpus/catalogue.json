@@ -37748,5 +37748,206 @@
     "type": "rasprava",
     "type_sr": "Rasprava",
     "type_en": "Treatise"
+  },
+  {
+    "id": "T293",
+    "author_sr": "Захарије Орфелин",
+    "author_latn": "Zaharije Orfelin",
+    "birth": 1726,
+    "death": 1785,
+    "title_sr": "Предисловије Славено-сербског магазина",
+    "title_latn": "Predislovije Slaveno-serbskog magazina",
+    "title_en": "Preface to the Slavonic-Serbian Magazine",
+    "date_or_collection": "1768",
+    "chronology_year": 1768,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1768 · prvo izdanje",
+    "chronology_label_en": "1768 · first edition",
+    "tier": "Core theory / philology",
+    "category": "Enlightenment, philosophy and aesthetics",
+    "topic": "Prosvetiteljstvo; obrazovanje; jezik; periodika; popularizacija nauke",
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface",
+    "acquisition_status": "source_transcription",
+    "translation_status": "complete",
+    "editorial_status": "full_manual_visual_collation_historical_orthography",
+    "historical_script": true,
+    "status": "Complete separately headed preface, visually transcribed, with historical orthography retained.",
+    "status_sr": "Celovit, zasebno naslovljen predgovor, ručno prepisan uz očuvanje istorijskog pravopisa.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Славено_сербский_магазин_01_1_1768.pdf",
+    "raw_source_url": "https://commons.wikimedia.org/wiki/File:Славено_сербский_магазин_01_1_1768.pdf",
+    "raw_source_kind": "scan",
+    "raw_source_additional_urls": [
+      "https://digitalna.nb.rs/view/URN:NB:RS:SD_08C23D85D7A42970A30A50DACC25A24F",
+      "https://digital.bms.rs/ebiblioteka/publications/view/2809"
+    ],
+    "source_edition": "Slaveno-serbskij magazin, vol. I, part I (Venice: Dimitrije Teodosije, 1768), “Predislovie”, printed pp. 3–16 (University of Michigan/Google Books PDF pp. 5–18; National Library of Serbia digitized copy, spreads 2–9). The next separately headed contribution begins on printed p. 17.",
+    "source_edition_sr": "Славено-сербскій магазинъ, том I, часть I (Венеција: Димитрије Теодосије, 1768), „Предисловіе”, стр. 3–16 (PDF Универзитета у Мичигену / Google Books, стр. 5–18; примерак Народне библиотеке Србије, снимци 2–9). Наредни засебно насловљен прилог почиње на стр. 17.",
+    "rights": "Author died 1785; 1768 original is public domain. Independent manual transcription from original scans, without use of modern Serbian translations or edited modern texts.",
+    "rights_sr": "Autor je umro 1785; izvorno izdanje iz 1768. je u javnom domenu. Samostalan ručni prepis izvornog izdanja, bez korišćenja savremenih prevoda na srpski ili priređenih savremenih tekstova.",
+    "coverage": "All 14 consecutive printed pages (3–16; PDF 5–18) manually transcribed from the original 1768 University of Michigan copy. Secondary witness NBS original copy spreads 2–9 visually checked throughout, confirming the start/end and readings including чимгодъ, оное, помѣху, initial Щастїе and misprinted running head НАСТАВЛЕНІЕ on page 13. Only the preface, not the entire magazine, is this separately headed work. Printing signatures, catchwords, running heads, page numbers and ownership stamps removed; words divided at line ends joined; paragraphing preserved; punctuation spacing normalized. Original historical Cyrillic letters ъ, ѣ, ы, ї/і, ю̂ etc. retained rather than systematically modernized, but incidental print accents and typographic variation are not comprehensively reproduced. Some fine old-script glyphs remain open to a specialist review; no source lacuna in this preface. English prose is an independent whole translation from the source, not a translation of a modern editor’s adaptation. Original Latin maxim and final maxim retained; no separate author footnotes in this section.",
+    "quality": "Full manual visual collation of 14 pages against scans of two copies; historical Cyrillic retained, fine typographic detail is not a diplomatic facsimile. Specialist philological review remains advisable.",
+    "quality_sr": "Potpuni ručni pregled 14 strana prema dva skenirana primerka; sačuvana istorijska ćirilica, ali nije diplomatski faksimil svih tipografskih pojedinosti. Poželjna stručna filološka provera.",
+    "source_pdf_sha256": "488785829d7863ab331d785ef1d5b22acbf1db7eae38791e1c92745e208f38d2",
+    "source_sha256": "7f2feeb2c75b5798d9da54a04bb6d706951e4c98b494cd92abd11b2b05c3a054",
+    "reading_sha256": "7f2feeb2c75b5798d9da54a04bb6d706951e4c98b494cd92abd11b2b05c3a054",
+    "translation_sha256": "0af4d1039f3c92f4efa06f9f0926a34fe39932d692cf213a9c5c8019e598b892",
+    "sr_words": 1895,
+    "en_words": 2321,
+    "notes_en_count": 19,
+    "printed_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "pdf_pages": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "nbs_spreads": {
+      "2": "2841a0cbb8d869188034cb69d497fda0431d17ea34f8acc0f101875b9292facf",
+      "3": "3bb464e54147ec13a3f05e3db3a34f8abaefdf2cffb503ae11c31056f0ec48d8",
+      "4": "305e58cb39fc48cd7802e71f054cfb8e00d0a836acf990d67b1bda3251b20c2f",
+      "5": "521a846029d799c4025041b0c794b5bb3c515ccef436556e89fe070f9fa39721",
+      "6": "c8fdc6690a198d170266ba14bb7b4906d48912a71f2d842247096c350c0a6d66",
+      "7": "7f334917591fecf06c46ee20d4b3b1b3bead153d1398299a1c71b2ed0399b78f",
+      "8": "7acccfff223fa9f03974c349df41c40fe9e66edd70465be469ad18642bb95def",
+      "9": "8e8fd0a7316fd75a3f3f2fca5ecc40a479d816f6f47debbb597d301ed1dc9c0c"
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Zaharije_Orfelin_(1778).png",
+    "portrait_sha256": "4031f324d98db5109d383fef2342e487be4624e858c5d7af8878f8fa5fc3c823",
+    "filename": "01 Full texts/Захарије Орфелин — Предисловије Славено-сербског магазина.txt",
+    "sr_path": "corpus/sr/T293.txt",
+    "en_path": "corpus/en/T293.txt",
+    "words": 1895,
+    "chars": 12620,
+    "bytes": 23005,
+    "sha256": "7f2feeb2c75b5798d9da54a04bb6d706951e4c98b494cd92abd11b2b05c3a054",
+    "notes_en": [
+      {
+        "term": "present century",
+        "note": "The text appeared in Venice in 1768. Orfelin addresses the eighteenth-century European movement for wider access to learning from the position of a Serbian writer working largely in the Habsburg and Venetian worlds."
+      },
+      {
+        "term": "milk of the schools",
+        "note": "A metaphor for the intellectual nourishment provided by schooling. Orfelin had already used 'milk' in the title of his religious teaching book Apostolskoe mleko (Apostolic Milk, 1763)."
+      },
+      {
+        "term": "Hungarian and Polish peoples",
+        "note": "Latin retained a particularly important role in administration and formal education in the lands of the Hungarian Crown and the Polish–Lithuanian Commonwealth. Orfelin's statement concerns that role, not an absence of Hungarian or Polish vernacular literature."
+      },
+      {
+        "term": "post days",
+        "note": "Printed news and periodicals could be distributed according to the days of scheduled postal dispatch, before daily mass circulation became widespread."
+      },
+      {
+        "term": "disinterested patriots",
+        "note": "Nekorystoljubivi patrioti: people who devote their literary and scholarly labour to the welfare of their countrymen rather than to personal advantage. The civic and educational sense is central to Orfelin's project."
+      },
+      {
+        "term": "Serbian Metropolitanate",
+        "note": "The Serbian Orthodox Metropolitanate of Karlovci in Sremski Karlovci was an important institution of the Serbs in the Habsburg monarchy, combining ecclesiastical leadership with educational and cultural patronage."
+      },
+      {
+        "term": "Free Royal City of Novi Sad",
+        "note": "Novi Sad obtained the status of a free royal city from Maria Theresa in 1748, providing greater municipal self-government within the Habsburg monarchy."
+      },
+      {
+        "term": "present Archbishop and Metropolitan",
+        "note": "Pavle Nenadović, metropolitan of Karlovci from 1749 until his death in 1768, supported Serbian schooling and printing initiatives and employed Orfelin in his chancery in the 1750s."
+      },
+      {
+        "term": "unus nullus",
+        "note": "Latin, literally 'one is none': one person alone cannot accomplish what requires a community. The proverb explains Orfelin's appeal for more contributors despite the efforts of the metropolitan."
+      },
+      {
+        "term": "number not exceeding three",
+        "note": "The preface presents the editors as a company of at most three people. The title page names no editor; modern bibliographic scholarship attributes the journal to Orfelin. The passage is left in his first-person plural rather than assigning names to unknown collaborators."
+      },
+      {
+        "term": "household management",
+        "note": "Domostroitelstvo and ekonomija here include practical management of a household and estate, not solely economics in the modern disciplinary sense."
+      },
+      {
+        "term": "engraving",
+        "note": "The phrase rěznoe hudožestvo refers to the art of cutting or engraving. Orfelin practised copperplate engraving and calligraphy, as well as writing and translation."
+      },
+      {
+        "term": "dreams",
+        "note": "Dream narratives are included among possible literary forms; eighteenth-century moral periodicals often employed fictitious visions alongside allegories and tales."
+      },
+      {
+        "term": "antiquities of the Serbian people",
+        "note": "The appeal covers collecting historical evidence from manuscript witnesses and authors writing in other languages. This anticipates the organized study and publication of Serbian historical sources."
+      },
+      {
+        "term": "governing state",
+        "note": "Orfelin's readership lived chiefly in Habsburg lands but his printing house was in Venice. The commitment to avoid material deemed contrary to the authorities reflects the legal and censorship environment of contemporary publishing."
+      },
+      {
+        "term": "SLAVONIC-SERBIAN MAGAZINE",
+        "note": "Slaveno-serbskij magazin was printed by Dimitrije Teodosije in Venice in 1768. The name denotes a repository of useful knowledge; the original compares the journal's divisions with compartments of a physical storehouse."
+      },
+      {
+        "term": "six sheets",
+        "note": "A printer's sheet (tabak) was folded into leaves and pages. This first issue comprises 96 printed pages, consistent with six sheets of sixteen pages each. The anticipated six-part bound volume never materialized: only the first part appeared."
+      },
+      {
+        "term": "great distance from the printing house",
+        "note": "The original issue identifies the Slaveno-Greek printing establishment of Dimitrije Teodosije in Venice. Orfelin's projected serial publication had to accommodate communication over distances."
+      },
+      {
+        "term": "render into Serbian",
+        "note": "The preface is itself written in a transitional Slavonic-Serbian register combining Russo-Church-Slavonic and vernacular Serbian elements, not in the standardized Serbian of later Vuk Karadžić reforms. The source script is therefore retained in the Serbian text."
+      }
+    ],
+    "translation_source_sha256": "7f2feeb2c75b5798d9da54a04bb6d706951e4c98b494cd92abd11b2b05c3a054",
+    "translation_attribution": "Complete AI-assisted English translation from the historical original, checked against the entire preface.",
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, upoređen sa istorijskim izvornikom.",
+    "edition_reference_sr": "Славено-сербскій магазинъ, том I, часть I (Венеција: Димитрије Теодосије, 1768), „Предисловіе”, стр. 3–16 (PDF Универзитета у Мичигену / Google Books, стр. 5–18; примерак Народне библиотеке Србије, снимци 2–9). Наредни засебно насловљен прилог почиње на стр. 17.",
+    "edition_reference_en": "Slaveno-serbskij magazin, vol. I, part I (Venice: Dimitrije Teodosije, 1768), “Predislovie”, printed pp. 3–16 (University of Michigan/Google Books PDF pp. 5–18; National Library of Serbia digitized copy, spreads 2–9). The next separately headed contribution begins on printed p. 17.",
+    "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Славено_сербский_магазин_01_1_1768.pdf",
+    "edition_reference_reading_sha256": "7f2feeb2c75b5798d9da54a04bb6d706951e4c98b494cd92abd11b2b05c3a054",
+    "facsimile_urls": [
+      "https://commons.wikimedia.org/wiki/File:Славено_сербский_магазин_01_1_1768.pdf",
+      "https://digitalna.nb.rs/view/URN:NB:RS:SD_08C23D85D7A42970A30A50DACC25A24F"
+    ],
+    "edition_additional_urls": [
+      "https://digitalna.nb.rs/view/URN:NB:RS:SD_08C23D85D7A42970A30A50DACC25A24F",
+      "https://digital.bms.rs/ebiblioteka/publications/view/2809"
+    ],
+    "raw_edition_reference_sr": "Славено-сербскій магазинъ, том I, часть I (Венеција: Димитрије Теодосије, 1768), „Предисловіе”, стр. 3–16 (PDF Универзитета у Мичигену / Google Books, стр. 5–18; примерак Народне библиотеке Србије, снимци 2–9). Наредни засебно насловљен прилог почиње на стр. 17.",
+    "raw_edition_reference_en": "Slaveno-serbskij magazin, vol. I, part I (Venice: Dimitrije Teodosije, 1768), “Predislovie”, printed pp. 3–16 (University of Michigan/Google Books PDF pp. 5–18; National Library of Serbia digitized copy, spreads 2–9). The next separately headed contribution begins on printed p. 17.",
+    "editorial_note": "All 14 consecutive printed pages (3–16; PDF 5–18) manually transcribed from the original 1768 University of Michigan copy. Secondary witness NBS original copy spreads 2–9 visually checked throughout, confirming the start/end and readings including чимгодъ, оное, помѣху, initial Щастїе and misprinted running head НАСТАВЛЕНІЕ on page 13. Only the preface, not the entire magazine, is this separately headed work. Printing signatures, catchwords, running heads, page numbers and ownership stamps removed; words divided at line ends joined; paragraphing preserved; punctuation spacing normalized. Original historical Cyrillic letters ъ, ѣ, ы, ї/і, ю̂ etc. retained rather than systematically modernized, but incidental print accents and typographic variation are not comprehensively reproduced. Some fine old-script glyphs remain open to a specialist review; no source lacuna in this preface. English prose is an independent whole translation from the source, not a translation of a modern editor’s adaptation. Original Latin maxim and final maxim retained; no separate author footnotes in this section.",
+    "editorial_note_sr": "Celovit predgovor, svih 14 uzastopnih strana (3–16) ručno prepisano sa prvog izdanja iz 1768. i provereno prema drugom primerku Narodne biblioteke Srbije. Sačuvan istorijski pravopis; pojedini sitni štamparski znaci i akcenti nisu u potpunosti preneti.",
+    "reading_scope": "All 14 consecutive printed pages (3–16; PDF 5–18) manually transcribed from the original 1768 University of Michigan copy. Secondary witness NBS original copy spreads 2–9 visually checked throughout, confirming the start/end and readings including чимгодъ, оное, помѣху, initial Щастїе and misprinted running head НАСТАВЛЕНІЕ on page 13. Only the preface, not the entire magazine, is this separately headed work. Printing signatures, catchwords, running heads, page numbers and ownership stamps removed; words divided at line ends joined; paragraphing preserved; punctuation spacing normalized. Original historical Cyrillic letters ъ, ѣ, ы, ї/і, ю̂ etc. retained rather than systematically modernized, but incidental print accents and typographic variation are not comprehensively reproduced. Some fine old-script glyphs remain open to a specialist review; no source lacuna in this preface. English prose is an independent whole translation from the source, not a translation of a modern editor’s adaptation. Original Latin maxim and final maxim retained; no separate author footnotes in this section.",
+    "reading_scope_sr": "Celovit predgovor, svih 14 uzastopnih strana (3–16) ručno prepisano sa prvog izdanja iz 1768. i provereno prema drugom primerku Narodne biblioteke Srbije. Sačuvan istorijski pravopis; pojedini sitni štamparski znaci i akcenti nisu u potpunosti preneti.",
+    "ocr_uncertain": true,
+    "ocr_severity": "moderate",
+    "chronology_source_url": "https://commons.wikimedia.org/wiki/File:Славено_сербский_магазин_01_1_1768.pdf"
   }
 ]

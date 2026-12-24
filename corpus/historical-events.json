@@ -1,5 +1,23 @@
 [
   {
+    "year": 1768,
+    "scope": "sr",
+    "event_sr": "Smrt mitropolita Pavla Nenadovića",
+    "event_en": "Death of Metropolitan Pavle Nenadović",
+    "source_url": "https://www.rts.rs/lat/radio/radio-beograd-2/5257596/pavle-nenadovic-karlovacki-mitropolit-1749-1768.html",
+    "source_label": "RTS, Radio Beograd",
+    "region": "Serbia"
+  },
+  {
+    "year": 1768,
+    "scope": "world",
+    "event_sr": "Početak Rusko-turskog rata",
+    "event_en": "Beginning of the Russo-Turkish War",
+    "source_url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/ottoman-political-writing-17681808/7776A1EEA43C6E39BAE0311EFBD526FB",
+    "source_label": "Cambridge University Press",
+    "region": "World"
+  },
+  {
     "year": 1783,
     "event_sr": "Austrijske vlasti započinju geografska istraživanja Srbije uoči rata s Osmanskim carstvom",
     "event_en": "The Habsburg authorities begin geographical surveys of Serbia in the lead-up to war with the Ottoman Empire",
