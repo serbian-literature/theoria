@@ -9358,16 +9358,16 @@
     "death": 1914,
     "title_sr": "Павле Марковић-Адамов",
     "title_latn": "Pavle Marković-Adamov",
-    "date_or_collection": "1911",
+    "date_or_collection": "1902 (1911 revised edition)",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete 1911 author-lifetime revised version, manually transcribed; earlier 1902 printing consulted; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
     "source_edition": "Pisci i knjige V (1911), printed pp. 61–82; aggregate Pretraživa scan physical pp. 233–254. Volume title page verified.",
-    "revision_urls": "",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1902-05-01/138",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Павле Марковић-Адамов (OCR).txt",
     "words": 4371,
@@ -9375,11 +9375,350 @@
     "bytes": 46395,
     "sha256": "e2d85b2d1023979ac31ebfc41f6bfcc45cad27cb8ef604d4fe778023e3f77e84",
     "sr_path": "corpus/sr/T215.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T215.txt",
+    "translation_status": "complete",
     "source_sha256": "a732c0e498c0b12e415d7603d77fcf8467390126aa63e84b888f1862c3a49696",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All 22 revised-edition pages manually transcribed, paragraph and quotation structure retained; title duplication, running heads, pagination and printer signatures removed. Earlier signed version inspected, including an author note omitted by the 1911 edition. Historical word forms and visible typographical slips are documented; no independent scholarly review claimed.",
+    "sr_reading_path": "corpus/sr_reading/T215.txt",
+    "reading_sha256": "9e91355c246264e0df05f9d2c7852049460aa7a1e5b0ecfef380d4237f5ca1ee",
+    "reading_words": 4272,
+    "reading_source_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/233",
+    "reading_scope": "Complete review in the author-lifetime revised edition, Pisci i knjige V (1911), pp. 61–82, physical pp. 233–254; all 22 pages manually transcribed. Earlier printing in Srpski književni glasnik VI (1902), pp. 765–779, physically pp. 138–152, was visually consulted; the author revised and shortened several passages. This reading preserves the 1911 version rather than conflating the two. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит приказ у прерађеном ауторском издању, Писци и књиге V (1911), стр. 61–82 (снимци 233–254); ручно преписане све 22 стране. Првобитни текст у Српском књижевном гласнику VI (1902), стр. 765–779 (снимци 138–152), прегледан ради поређења; аутор је мењао и скраћивао поједине пасусе. Читалачко издање задржава верзију из 1911, без мешања двају издања. Независна стручна редактура предстоји.",
+    "title_en": "Pavle Marković Adamov",
+    "translation_source_sha256": "9e91355c246264e0df05f9d2c7852049460aa7a1e5b0ecfef380d4237f5ca1ee",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "In the Village and at the Spinning Gathering",
+        "note": "Na selu i prelu: prelo was a traditional communal evening of spinning, work and sociability, at which songs and stories were exchanged. The accented form na sélu can also evoke an evening social gathering. Skerlić first published this review in Srpski književni glasnik, VI (1902), pp. 765–779, and revised it for Pisci i knjige V (1911), pp. 61–82. This translation uses the latter lifetime edition rather than conflating the two.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1902-05-01/138"
+      },
+      {
+        "term": "Paja Marković Adamov",
+        "note": "Pavle (Paja) Marković Adamov (1855–1907), Serbian writer and editor, associated particularly with Sremski Karlovci and village life in Syrmia. Adamov is his literary byname."
+      },
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga, founded in 1892 in Belgrade, publisher of accessible editions of Serbian literature. The number 69 is the series number, not a page reference."
+      },
+      {
+        "term": "old Vojvodina",
+        "note": "The Serbian-inhabited regions north of the Sava and Danube, then within the Habsburg monarchy, not simply the modern administrative province."
+      },
+      {
+        "term": "Bogoboj Atanacković",
+        "note": "Serbian romantic-era novelist and storyteller (1826–1858), author of Dva idola (Two Idols)."
+      },
+      {
+        "term": "Jakov Ignjatović",
+        "note": "Serbian novelist (1822–1889), celebrated for realistic representations of social life and changing fortunes in the Habsburg Serbian community."
+      },
+      {
+        "term": "Serbs beyond the Sava",
+        "note": "Prekosavski Srbi, a standpoint from the Kingdom of Serbia toward its Serbian-speaking neighbours in the Habsburg lands across the Sava."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Literary name of Jovan Jovanović Zmaj (1833–1904), prolific poet, translator and physician."
+      },
+      {
+        "term": "Jakšić",
+        "note": "Đura Jakšić (1832–1878), Serbian poet, prose writer and painter, associated with Romanticism."
+      },
+      {
+        "term": "Laza Kostić",
+        "note": "Serbian Romantic poet, dramatist and translator (1841–1910)."
+      },
+      {
+        "term": "hajduks",
+        "note": "Balkan outlaws and insurgents idealised in oral epic tradition as heroic opponents of Ottoman rule."
+      },
+      {
+        "term": "The Karlovci Student",
+        "note": "Karlovački đak, a sentimental narrative used as a shorthand for an established mode of patriotic and romantic storytelling."
+      },
+      {
+        "term": "Chernyshevsky",
+        "note": "Nikolai Chernyshevsky (1828–1889), Russian radical critic, philosopher and writer, author of the novel What Is to Be Done? (1863)."
+      },
+      {
+        "term": "Dobrolyubov",
+        "note": "Nikolai Dobrolyubov (1836–1861), Russian radical literary and social critic; his socially oriented criticism influenced Serbian intellectual life."
+      },
+      {
+        "term": "Laza Lazarević",
+        "note": "Lazar K. Lazarević (1851–1891), Serbian physician and major realist storyteller, known for psychological insight and depictions of family and community."
+      },
+      {
+        "term": "Milovan Glišić",
+        "note": "Serbian realist storyteller and translator (1847–1908), whose fiction often draws on village and provincial life."
+      },
+      {
+        "term": "Gogol",
+        "note": "Nikolai Gogol (1809–1852), writer whose satirical fiction strongly influenced Serbian realism."
+      },
+      {
+        "term": "Janko Veselinović",
+        "note": "Serbian novelist and storyteller (1862–1905), especially associated with idealised depictions of the Mačva countryside."
+      },
+      {
+        "term": "zadruga",
+        "note": "The traditional extended family household in the Balkans, with shared work, property and domestic authority."
+      },
+      {
+        "term": "Mačva",
+        "note": "Fertile region of western Serbia between the Drina and Sava rivers."
+      },
+      {
+        "term": "Šumadija",
+        "note": "Central Serbian region, associated in literature with peasant life and the political centre of the modern Serbian state."
+      },
+      {
+        "term": "Svetolik Ranković",
+        "note": "Serbian realist novelist and teacher (1863–1899), noted for darker accounts of village and clerical life."
+      },
+      {
+        "term": "Radoje Domanović",
+        "note": "Serbian satirist (1873–1908), author of allegorical indictments of political and social life."
+      },
+      {
+        "term": "Branislav Nušić",
+        "note": "Serbian playwright, prose writer and humorist (1864–1938), noted for comedies of bureaucracy, ambition and provincial manners."
+      },
+      {
+        "term": "Ilija Vukićević",
+        "note": "Serbian novelist and storyteller (1866–1899), whose short fiction includes realistic and fantastic modes."
+      },
+      {
+        "term": "Albanians",
+        "note": "Skerlić's historical Serbian term is Arnauti, an Ottoman-derived ethnonym, often derogatory in later usage; rendered here by the modern English ethnonym. This is a period literary-geographical survey, not a present-day political judgement."
+      },
+      {
+        "term": "Ivko's Patron-Saint Feast",
+        "note": "Iv­kova slava, Stevan Sremac's comic portrayal of a traditional Serbian household patron-saint celebration (slava) in old Niš."
+      },
+      {
+        "term": "Borisav Stanković",
+        "note": "Bora Stanković (1876–1927), Serbian writer from Vranje, admired for psychological intensity, sensuality and depictions of a changing patriarchal society."
+      },
+      {
+        "term": "Braničevo",
+        "note": "Eastern Serbian region along the Danube and lower Mlava, with distinctive historical and cultural traditions."
+      },
+      {
+        "term": "Crna Reka and the Timok",
+        "note": "Areas of eastern Serbia. Crna Reka (the Black River) belongs to the Timok river system."
+      },
+      {
+        "term": "race rich in energy",
+        "note": "Rasa in early twentieth-century literary and ethnological prose often designated a population or regional human type. Such typologies are historically situated and not modern scientific biological categories."
+      },
+      {
+        "term": "our Gascony",
+        "note": "Gascony in southwestern France has a literary reputation for energetic, enterprising, sometimes boastful figures, notably the Gascon d'Artagnan in Dumas. The comparison is figurative."
+      },
+      {
+        "term": "Ćorović",
+        "note": "Svetozar Ćorović (1875–1919), Serbian author from Mostar whose stories depict Herzegovinian life."
+      },
+      {
+        "term": "Mita Živković",
+        "note": "Serbian prose writer and translator associated with depictions of Bosnia."
+      },
+      {
+        "term": "Simo Matavulj",
+        "note": "Serbian realist storyteller (1852–1908), born in Šibenik, who wrote about Dalmatia, Montenegro and other regions."
+      },
+      {
+        "term": "Ljubiša",
+        "note": "Stefan Mitrov Ljubiša (1822–1878), writer and politician from Budva, known for stories drawing on coastal traditions."
+      },
+      {
+        "term": "rkaći",
+        "note": "A historically derogatory local designation for Orthodox Christians in Dalmatia; retained in quotation marks as in Skerlić, not endorsed."
+      },
+      {
+        "term": "Triune Kingdom",
+        "note": "Trojednica: the title associated with the Kingdom of Croatia, Slavonia and Dalmatia in the Habsburg monarchy, although Dalmatia and Croatia-Slavonia had different administrative status in the dual monarchy."
+      },
+      {
+        "term": "Lika",
+        "note": "Mountainous region of Croatia, then a part of the Habsburg lands, with a significant Serbian population and a history connected with the Military Frontier."
+      },
+      {
+        "term": "Father Ćira and Father Spira",
+        "note": "Pop Ćira i pop Spira, Stevan Sremac's comic novel of two priests and their families in a Vojvodina village."
+      },
+      {
+        "term": "Jaša Tomić",
+        "note": "Serbian politician, journalist and writer (1856–1922), active in the Serbian political and cultural life of Vojvodina."
+      },
+      {
+        "term": "Cromwell",
+        "note": "Victor Hugo's historical drama, published in 1827 with a famous preface advocating principles of Romantic drama."
+      },
+      {
+        "term": "Alexandre Dumas fils",
+        "note": "French playwright and novelist (1824–1895), son of Alexandre Dumas père, whose socially engaged plays were often accompanied by argumentative prefaces."
+      },
+      {
+        "term": "The Experimental Novel",
+        "note": "Le Roman expérimental (1880), Émile Zola's programmatic account of naturalist fiction and its analogy with scientific investigation."
+      },
+      {
+        "term": "Vladimir Jovanović",
+        "note": "The poet and advocate of realism in verse named by Skerlić here should not be automatically identified with better-known contemporaries of the same name; the identification remains to be established."
+      },
+      {
+        "term": "grafted on",
+        "note": "The repeated metaphor of grafting concerns cultural contact. Skerlić rejects Adamov's attempt to isolate an allegedly pure national character and argues for historical intermixture."
+      },
+      {
+        "term": "racial theory",
+        "note": "This argument rejects ethnic purity in the terms of early twentieth-century ethnology. Skerlić's vocabulary of races and ethnic psychology is historical and must not be confused with present-day population science."
+      },
+      {
+        "term": "Rousseauist",
+        "note": "An allusion to Jean-Jacques Rousseau (1712–1778) and the romantic idealisation of natural simplicity or uncorrupted rural existence."
+      },
+      {
+        "term": "Narodniks",
+        "note": "Russian populist intellectuals and activists of the nineteenth century, many of whom regarded the peasantry and rural commune as the foundation of a future social order. The doubled duhom (spirit) in the 1911 printing is preserved; the 1902 first printing has it once at this point.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1902-05-01/142"
+      },
+      {
+        "term": "Fruška Gora",
+        "note": "A wooded mountain range in Syrmia in present-day Vojvodina, known for its Serbian Orthodox monasteries. The author omitted this footnote from his 1911 revision; the 1902 original reads (translated): “Fairness requires mention of one truly beautiful passage in this travel sketch: ‘It was the clock from the church tower of Ledinci. Like a memory from the distant past, wistfully… each stroke echoed enchantingly through the evening silence in the mountains… like a memory of the past which has returned and waits for us, as we go to meet it’ (p. 62).” It is recorded here as an earlier-edition variant, not part of the revised text.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1902-05-01/143"
+      },
+      {
+        "term": "Ravanica",
+        "note": "Here the monastery of Vrdnik-Ravanica on Fruška Gora, associated with the relics and cult of Prince Lazar, rather than the original Ravanica monastery in central Serbia."
+      },
+      {
+        "term": "Vidovdan",
+        "note": "St Vitus's Day, commemorated on 28 June in the modern civil calendar, associated in Serbian tradition with the Battle of Kosovo (1389)."
+      },
+      {
+        "term": "Kosovo Maiden",
+        "note": "Kosovka devojka, heroine of Serbian oral epic poetry who tends wounded warriors after the Battle of Kosovo."
+      },
+      {
+        "term": "Slavujka",
+        "note": "A literary name evoking slavuj, the nightingale."
+      },
+      {
+        "term": "Branko Radičević",
+        "note": "Serbian Romantic poet (1824–1853), educated in Sremski Karlovci and strongly associated with the landscape of Fruška Gora."
+      },
+      {
+        "term": "Mažuranić",
+        "note": "Ivan Mažuranić (1814–1890), Croatian poet and political figure, author of The Death of Smail-aga Čengić."
+      },
+      {
+        "term": "Jovan Grčić Milenko",
+        "note": "Serbian Romantic poet and prose writer (1846–1875), associated with lyrical depictions of Fruška Gora and the Syrmian landscape."
+      },
+      {
+        "term": "Military Frontier",
+        "note": "Vojna krajina: Habsburg border territories with special military-administrative regimes. Their demilitarisation in the nineteenth century altered property arrangements and civic duties."
+      },
+      {
+        "term": "Kovilj marsh",
+        "note": "Wetland along the Danube near Kovilj, east of Novi Sad."
+      },
+      {
+        "term": "from '48",
+        "note": "The revolutions of 1848 and armed conflict involving Serbs and Hungarian revolutionary forces in the Habsburg lands."
+      },
+      {
+        "term": "Syrmia",
+        "note": "Srem, historical region between the Danube and Sava, today divided between Serbia and Croatia."
+      },
+      {
+        "term": "Magyarise",
+        "note": "The quoted accusation reflects the conflict over language and national rights in Hungary during the revolutionary period. It is narrative dialogue quoted by Skerlić, not a statement about modern Hungarians."
+      },
+      {
+        "term": "God help you",
+        "note": "Pomozbog, a traditional Serbian greeting with religious associations."
+      },
+      {
+        "term": "Varadin",
+        "note": "Petrovaradin, fortress across the Danube from Novi Sad. The bombardment of Novi Sad from the fortress in 1849 was a major disaster; the sequence here follows the fictional story's account."
+      },
+      {
+        "term": "basil and southernwood",
+        "note": "Bosiljak and božje drvce, traditional fragrant plants with domestic and devotional associations."
+      },
+      {
+        "term": "kolo",
+        "aliases": [
+          "Kolo"
+        ],
+        "note": "A traditional South Slav communal circle dance; a prominent form of village sociability, often associated with courtship."
+      },
+      {
+        "term": "golden calf",
+        "note": "Biblical allusion to the idol destroyed by Moses in Exodus 32; used colloquially in the story."
+      },
+      {
+        "term": "the calf has bawled",
+        "note": "An idiomatic rural image in a prophecy of household misfortune; retained rather than assigning it a more precise unverified meaning."
+      },
+      {
+        "term": "The First Time at Matins with My Father",
+        "note": "Prvi put s ocem na jutrenje, Laza Lazarević's celebrated story of family crisis, moral recovery and reconciliation."
+      },
+      {
+        "term": "The School Icon",
+        "note": "Školska ikona, a story by Laza Lazarević, likewise associated by Skerlić with reconciliation and moral optimism."
+      },
+      {
+        "term": "Thursday before Palm Sunday",
+        "note": "Cvetni četvrtak, Thursday in the week preceding Palm Sunday in Serbian Orthodox usage."
+      },
+      {
+        "term": "Romeo and Juliet",
+        "note": "Shakespeare's tragedy, Act III, scene v, where Juliet and Romeo dispute whether the bird they hear heralds dawn; the original Serbian review gives a translated paraphrase."
+      },
+      {
+        "term": "The Godfather's Straw",
+        "note": "Kumova slama, a traditional Serbian name for the Milky Way, connected with folklore about a man stealing straw from his godfather."
+      },
+      {
+        "term": "turned white as lungs",
+        "note": "Bela džigerica, literally 'white liver', a traditional Serbian term for an animal's lungs. The rustic comparison deliberately contrasts with Daudet's poetic image."
+      },
+      {
+        "term": "The Stars in Letters from My Windmill",
+        "note": "Les étoiles, a story in Alphonse Daudet's Lettres de mon moulin (1869), a gently lyrical encounter between a shepherd and a young woman beneath the Provençal night sky."
+      },
+      {
+        "term": "Youth movement romantics",
+        "note": "The Serbian United Youth (Ujedinjena omladina srpska), founded in 1866, associated with Romantic nationalist and literary enthusiasm."
+      },
+      {
+        "term": "Stražilovo and Javor",
+        "note": "Serbian literary periodicals of the nineteenth century, published in Novi Sad; Skerlić uses their former literary idiom as a foil to local dialect. Both the 1902 and 1911 prints read nikada ('never'), apparently a misprint for nekada ('formerly'); translated according to the context.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1902-05-01/151"
+      },
+      {
+        "term": "Brankovo Kolo",
+        "note": "Literary periodical published in Sremski Karlovci and edited by Marković Adamov, named for Branko Radičević; kolo also signifies a circle or literary association."
+      },
+      {
+        "term": "Johnson",
+        "note": "Samuel Johnson (1709–1784), English man of letters, lexicographer and moralist. Skerlić gives the maxim in Serbian; the English here translates his wording rather than asserting an exact original quotation."
+      },
+      {
+        "term": "stomach that naive old-fashioned optimism",
+        "note": "The 1911 edition prints stvаri, an apparent compositorial error; the 1902 first printing reads svari (“digest”), confirming the metaphor. The English follows this contextual reading.",
+        "source": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1902-05-01/147"
+      }
+    ]
   },
   {
     "id": "T067",
