@@ -40224,17 +40224,82 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Наша пјесма.txt",
     "sr_path": "corpus/sr/T320.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T320.txt",
     "words": 3071,
     "chars": 18792,
     "bytes": 33860,
     "sha256": "506b8199b120242f3e3b4c8901f016843bf7d3030bd61d0ccee5d6724b8ad38d",
     "source_sha256": "506b8199b120242f3e3b4c8901f016843bf7d3030bd61d0ccee5d6724b8ad38d",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Mr Milaković",
+        "note": "Josip Milaković (1861–1921), Croatian poet, teacher and compiler; the work reviewed is Naša pjesma, an anthology of Serbian and Croatian poetry published in Sarajevo in 1905."
+      },
+      {
+        "term": "Dike ter hvaljenja",
+        "note": "Opening words of Marko Marulić’s Judita, written in Croatian in 1501 and first printed in 1521; Kočić quotes the original archaic phrasing."
+      },
+      {
+        "term": "Illyrian movement",
+        "note": "The nineteenth-century Croatian cultural and national revival, which promoted a shared South Slavic literary language and national cultural institutions."
+      },
+      {
+        "term": "women's songs",
+        "note": "Vuk Karadžić used ženske pjesme as a generic term for lyrical folk poetry, not exclusively poetry performed or composed by women."
+      },
+      {
+        "term": "Hörmann",
+        "note": "Kosta Hörmann (1850–1921), collector and editor of Muslim South Slavic epic songs in Bosnia and Herzegovina, published in Sarajevo in 1888–1889."
+      },
+      {
+        "term": "Banović Strahinja",
+        "note": "One of the best-known Serbian oral epics, praised particularly for its hero’s moral independence and compassion; the quoted lines celebrate his prowess."
+      },
+      {
+        "term": "Fishing and Fishermen's Talk",
+        "note": "Petar Hektorović’s Ribanje i ribarsko prigovaranje (1568), a verse account that records oral songs and is significant for their early documentation."
+      },
+      {
+        "term": "Chakavian and Kajkavian",
+        "note": "Two major South Slavic dialect groups especially associated with Croatian language traditions. Kočić’s assessment is polemical and reflects his literary and national preferences."
+      },
+      {
+        "term": "sevdah",
+        "note": "A word for intense, often melancholic amorous longing, associated especially with the Bosnian urban lyric tradition known as sevdalinka."
+      },
+      {
+        "term": "dimije",
+        "note": "Loose, gathered trousers traditionally worn in Ottoman-influenced Balkan clothing, particularly by women in Bosnia."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904), Serbian lyric poet and author of celebrated children’s poetry. Kočić contrasts the prevailing estimation of Zmaj with that of Đura Jakšić."
+      },
+      {
+        "term": "Nedić",
+        "note": "Ljubomir Nedić (1858–1902), Serbian literary critic whose evaluative method influenced the turn-of-the-century debate over poetic merit."
+      },
+      {
+        "term": "Noćnik",
+        "note": "The second canto of Ivan Mažuranić’s Croatian epic Smrt Smail-age Čengića (1846) bears this title; the word evokes a night traveller or night wind. Kočić objects to the anthologist’s substitution of a character’s name."
+      },
+      {
+        "term": "Safvet-beg Bašagić Redžepašić",
+        "note": "Safvet-beg Bašagić (1870–1934), Bosnian poet, historian and scholar of Oriental languages. The contested national identifications in this passage reflect contemporary literary polemics."
+      },
+      {
+        "term": "Vuk's Dictionary",
+        "note": "Vuk Stefanović Karadžić’s Serbian Dictionary (Srpski rječnik), first published in 1818 and expanded in 1852, with German and Latin equivalents; Kočić invokes its authority in dialect vocabulary."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "94b02c3c9adfd0414ea7a6ba92f043d81d80f709dccaea84aa1624fad41a964c",
+    "translation_source_sha256": "506b8199b120242f3e3b4c8901f016843bf7d3030bd61d0ccee5d6724b8ad38d",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T321",
@@ -40244,10 +40309,10 @@
     "title_sr": "„Обрана“ г. Јосипа Милаковића",
     "title_latn": "„Obrana“ g. Josipa Milakovića",
     "title_en": "Mr Josip Milaković’s “Defence”",
-    "date_or_collection": "1905",
-    "chronology_year": 1905,
-    "chronology_label_sr": "1905",
-    "chronology_label_en": "1905",
+    "date_or_collection": "1906",
+    "chronology_year": 1906,
+    "chronology_label_sr": "1906",
+    "chronology_label_en": "1906",
     "chronology_basis": "first edition",
     "chronology_source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#3",
     "tier": "Applied criticism",
@@ -40260,9 +40325,9 @@
     "status": "Complete historical article from the cited digital transcription.",
     "status_sr": "Цео историјски текст према наведеном дигиталном препису.",
     "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#3",
-    "source_edition": "Petar Kočić, “Mr Josip Milaković’s “Defence””, Srpska riječ, 1905. Digital transcription: Project Rastko, Sabrana djela, 2002.",
-    "edition_reference_sr": "Петар Кочић, „„Обрана“ г. Јосипа Милаковића“, Српска ријеч, 1905. Дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
-    "edition_reference_en": "Petar Kočić, “Mr Josip Milaković’s “Defence””, Srpska riječ, 1905. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+    "source_edition": "Petar Kočić, Srpska riječ, year II (1906), nos. 32–36; Project Rastko digital transcription, Sabrana djela, 2002.",
+    "edition_reference_sr": "Петар Кочић, „Обрана“ г. Јосипа Милаковића, Српска ријеч, год. II, бр. 32–36 (1906); дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
+    "edition_reference_en": "Petar Kočić, “The Defence” of Mr Josip Milaković, Srpska riječ, year II, nos. 32–36 (1906); Project Rastko digital transcription, Sabrana djela, 2002.",
     "edition_reference_source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#3",
     "raw_source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#3",
     "raw_source_kind": "digital_transcription",
@@ -40274,17 +40339,82 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — „Обрана“ г. Јосипа Милаковића.txt",
     "sr_path": "corpus/sr/T321.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T321.txt",
     "words": 4261,
     "chars": 25164,
     "bytes": 44933,
     "sha256": "83045a137e7f13ca740346ffd44cf7d74cdc518e66f910462af9a898ff6b8fe1",
     "source_sha256": "83045a137e7f13ca740346ffd44cf7d74cdc518e66f910462af9a898ff6b8fe1",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "predavalište",
+        "note": "An unusual coinage quoted from Milaković’s defence, subsequently corrected to prodavalište (a place of selling). Kočić makes its ambiguity and unidiomatic construction the butt of his satire."
+      },
+      {
+        "term": "antreselj",
+        "note": "A regional, archaic expression retained because Kočić uses it repeatedly as a comic image of throwing his opponent into a predicament or snare; the final postscript extends the metaphor with a rope."
+      },
+      {
+        "term": "imperial-royal Lieutenancy",
+        "note": "The Habsburg provincial administration in Dalmatia, headquartered in Zadar. Kočić rejects official state approval of textbooks as distinct from independent literary judgement."
+      },
+      {
+        "term": "Matica",
+        "note": "A cultural and publishing society; in the South Slavic context, institutions such as Matica srpska and Matica hrvatska cultivated literature, scholarship and publishing."
+      },
+      {
+        "term": "Vijenac",
+        "note": "Croatian literary journal founded in Zagreb in 1869; its prominent place in literary life is the basis of Kočić’s argument about its silence."
+      },
+      {
+        "term": "Srpska riječ",
+        "note": "Sarajevo Serbian-language newspaper in which Kočić’s review and subsequent polemic appeared."
+      },
+      {
+        "term": "Hrvatsko kolo",
+        "note": "Literary and cultural annual published by Matica hrvatska in Zagreb, first issued in 1905."
+      },
+      {
+        "term": "Ranjina",
+        "note": "Dinko Ranjina (1536–1607), Renaissance lyric poet of Dubrovnik; the quoted assessment concerns his shorter forms and literary relationship to folk poetry."
+      },
+      {
+        "term": "Svetislav Vulović",
+        "note": "Serbian literary critic (1847–1898), noted for biographical and psychological studies of writers."
+      },
+      {
+        "term": "Kosta Hörmann",
+        "note": "Austro-Hungarian administrator and collector of Bosnian Muslim epic songs (1850–1921), and editor of the Sarajevo literary journal Nada."
+      },
+      {
+        "term": "Nachtwanderung",
+        "note": "German for a journey or walk by night; Kočić distinguishes this noun from a person who travels at night and from regional meanings of the South Slavic noćnik."
+      },
+      {
+        "term": "Shtokavian",
+        "note": "The major South Slavic dialect group on which the standard Serbian, Croatian, Bosnian and Montenegrin languages are chiefly based. Kočić’s claim that Kajkavian and Chakavian lack literary beauty or vitality is polemical rather than a linguistic conclusion."
+      },
+      {
+        "term": "white bread",
+        "note": "Na bijelom hljebu, a traditional phrase for the last meal or period granted to a condemned prisoner; used figuratively here of dialects Kočić predicts will disappear."
+      },
+      {
+        "term": "Drina",
+        "note": "The river that marked part of the boundary between Habsburg-administered Bosnia and the Kingdom of Serbia, giving the reference its political significance."
+      },
+      {
+        "term": "First or Second Uprising",
+        "note": "The Serbian uprisings of 1804 and 1815 against Ottoman authority. Kočić contends that their omission was intended to make the anthology acceptable to Habsburg authorities."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "b9784cdec5547d80fdefd6c66e6180c1867047af1be79642dc478a0a93522539",
+    "translation_source_sha256": "83045a137e7f13ca740346ffd44cf7d74cdc518e66f910462af9a898ff6b8fe1",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T322",
@@ -41399,17 +41529,62 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Историја имена Бање Луке.txt",
     "sr_path": "corpus/sr/T336.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T336.txt",
     "words": 2009,
     "chars": 11754,
     "bytes": 20234,
     "sha256": "9311871d0df1bff53079d75ea41d57bb79f073b497cffd314d7540a4d8542df6",
     "source_sha256": "9311871d0df1bff53079d75ea41d57bb79f073b497cffd314d7540a4d8542df6",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "exclusively Serbian element",
+        "note": "Kočić’s assertion belongs to the national historiography of his own period. Banja Luka and the surrounding region have a complex history of settlement and religious diversity; this should not be read as a verified modern demographic description."
+      },
+      {
+        "term": "the ban's meadow",
+        "note": "The name is generally understood as a possessive adjective from ban, a historical title of regional rulers or governors, plus luka, here a meadow or lowland beside a river rather than a maritime port."
+      },
+      {
+        "term": "Ban Kulin",
+        "note": "Kulin governed Bosnia in the late twelfth century. The 1189 charter regulating relations with Dubrovnik is a major surviving medieval Bosnian documentary monument."
+      },
+      {
+        "term": "Monumenta serbica",
+        "note": "Franz Miklosich’s Monumenta serbica spectantia historiam Serbiae, Bosnae, Ragusii (Vienna, 1858), an edition of medieval documents concerning Serbia, Bosnia and Dubrovnik."
+      },
+      {
+        "term": "Kajkavian",
+        "note": "One of the major South Slavic dialect groups, especially associated with northwestern Croatia. Kočić invokes a dialectal rearrangement of sounds to explain Bajna Luka."
+      },
+      {
+        "term": "Evliya Çelebi",
+        "note": "Ottoman traveller and author of the Seyahatname, an extensive seventeenth-century account of journeys throughout the Ottoman Empire."
+      },
+      {
+        "term": "Ferhad Pasha",
+        "note": "Ferhad Pasha Sokolović, Ottoman governor in Bosnia in the late sixteenth century, was associated with the urban development of Banja Luka and its monuments."
+      },
+      {
+        "term": "Eugene of Savoy",
+        "note": "Prince Eugene (1663–1736), Habsburg commander in wars against the Ottoman Empire; he led a campaign into Bosnia in 1697."
+      },
+      {
+        "term": "the occupation",
+        "note": "In this article, occupation refers to the 1878 Austro-Hungarian occupation of Bosnia and Herzegovina following the Congress of Berlin."
+      },
+      {
+        "term": "source spelling uncertain",
+        "note": "The digitised source contains apparent OCR or transcription errors in this inscription and several multilingual citations. Its uncertain readings are indicated rather than silently reconstructed without the original print witness."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "a5f276f35dc3c9f2922e71a58b122d3fefe4bc5186ed86c98d914d6a85cfb4d4",
+    "translation_source_sha256": "9311871d0df1bff53079d75ea41d57bb79f073b497cffd314d7540a4d8542df6",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T337",
@@ -41774,17 +41949,90 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Порези под Турцима.txt",
     "sr_path": "corpus/sr/T341.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T341.txt",
     "words": 2782,
     "chars": 17529,
     "bytes": 31671,
     "sha256": "a358e4af939b7682c6e4c5aac55bb75299bfa01135ab005c5b803b63ad32865a",
     "source_sha256": "a358e4af939b7682c6e4c5aac55bb75299bfa01135ab005c5b803b63ad32865a",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "objective taxes",
+        "note": "In contemporary fiscal terminology, objective or schedular taxes are assessed on the object or source of income, rather than on the taxpayer’s total personal circumstances."
+      },
+      {
+        "term": "Topal Pasha",
+        "note": "Şerif Osman Pasha, governor of Bosnia in the 1860s. The nickname Topal means lame; his period is associated with administrative and educational reforms."
+      },
+      {
+        "term": "Gazi Husrev-beg",
+        "note": "Ottoman governor and patron of major religious, educational and charitable foundations in Sarajevo in the sixteenth century."
+      },
+      {
+        "term": "Omer Pasha of Lika",
+        "note": "Ömer Lütfi Pasha (1806–1871), born Mihajlo Latas in the Habsburg Military Frontier; an Ottoman commander associated with enforcing reforms in Bosnia and suppressing opposition among local elites."
+      },
+      {
+        "term": "sipahi system",
+        "note": "An Ottoman system of allocating revenue rights, commonly associated with timar grants, to cavalrymen and other service holders. The nineteenth-century dissolution of these arrangements reshaped taxation and land tenure."
+      },
+      {
+        "term": "sülüs-vergi",
+        "note": "Sülüs denotes one third; the expression in the Bosnian fiscal context referred to the assessed portion of the vergi associated with landowners, after a reform intended to relieve cultivators of part of their tax burden."
+      },
+      {
+        "term": "blood tribute",
+        "note": "Devşirme, an Ottoman levy of Christian boys for imperial service, including the Janissaries. Historical scholarship describes considerable regional and chronological variation; Kočić’s exact figures, frequency, age limits and end date should be treated as his account, not universal rules."
+      },
+      {
+        "term": "Janissaries",
+        "note": "The Ottoman sultan’s elite infantry corps. Recruitment through the devşirme ceased gradually; the corps itself continued until its abolition in 1826."
+      },
+      {
+        "term": "the haraç",
+        "note": "The terms haraç and cizye were not used with identical precision in all official and popular settings; Kočić describes the Bosnian fiscal usage and his interpretation of the transition to the military exemption tax."
+      },
+      {
+        "term": "military exemption tax",
+        "note": "The bedel-i askerî, a payment introduced in the Tanzimat era in connection with the exemption of non-Muslims from military service; it succeeded the poll-tax arrangement."
+      },
+      {
+        "term": "hass estates",
+        "note": "Hass refers to high-revenue Ottoman land or revenue assignments, including those assigned to the ruler and senior officials."
+      },
+      {
+        "term": "joint household (zadruga)",
+        "note": "A form of household organisation in which multiple related families could maintain common property and economic activity. This article proposes a specific fiscal explanation of its development."
+      },
+      {
+        "term": "zwanzigers",
+        "note": "Austrian twenty-kreuzer coins, known colloquially as cvancike in the region."
+      },
+      {
+        "term": "dimnica or vladičarina",
+        "note": "Ecclesiastical household contributions for the support of Orthodox bishops; dimnica alludes to dim, the smoke of a household hearth."
+      },
+      {
+        "term": "Gavro Vučković Krajishnik",
+        "note": "Gavro Vučković (1826–1876), Orthodox communal representative and writer from the Bosnian Krajina, sent to Constantinople to participate in church and educational affairs."
+      },
+      {
+        "term": "Sublime Porte",
+        "note": "The Ottoman central government in Constantinople, especially the office of the grand vizier and associated administration."
+      },
+      {
+        "term": "emlak",
+        "note": "Ottoman Turkish term for properties or real estate; the tax reform involved valuation and recording of land and buildings."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "46f43a269b12a83a3ada1191c4fc0a4f6382a9f0159b5b4345db7dd2eea3bfac",
+    "translation_source_sha256": "a358e4af939b7682c6e4c5aac55bb75299bfa01135ab005c5b803b63ad32865a",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T342",
@@ -41893,17 +42141,126 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Рђави и штетни народни обичаји.txt",
     "sr_path": "corpus/sr/T343.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T343.txt",
     "words": 4022,
     "chars": 25026,
     "bytes": 45184,
     "sha256": "2a29a8dd364f225fcfe48c456577899da119c2a1261a300e7d6825e3357ede78",
     "source_sha256": "2a29a8dd364f225fcfe48c456577899da119c2a1261a300e7d6825e3357ede78",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Diocesan Administrative and Educational Council",
+        "note": "Administrative and educational bodies of the Serbian Orthodox Church in Habsburg Bosnia and Herzegovina."
+      },
+      {
+        "term": "church municipalities",
+        "note": "Crkvene opštine: local Serbian Orthodox church communities with lay administrative and educational responsibilities, distinct from civil municipalities."
+      },
+      {
+        "term": "Diocese of Dabar-Bosna",
+        "note": "The Serbian Orthodox eparchy centred in Sarajevo."
+      },
+      {
+        "term": "harambašas",
+        "note": "Historical term for leaders of brigand or irregular bands; pandurs were guards, buljubašas company commanders and serdars military or local leaders."
+      },
+      {
+        "term": "hieromonk",
+        "note": "A monk ordained to the priesthood."
+      },
+      {
+        "term": "slava",
+        "note": "A household’s annually observed Orthodox patron-saint feast, a central Serbian tradition."
+      },
+      {
+        "term": "jeđeci",
+        "note": "A regional Bosnian term for memorial meals for the departed, corresponding to daće or zadušnice."
+      },
+      {
+        "term": "Penates",
+        "note": "The ancient Roman protective household deities; the author invokes them by analogy."
+      },
+      {
+        "term": "manism",
+        "note": "A historical ethnological term for the veneration of ancestral spirits; the Latin manes corrects the evidently corrupted transcription “тапез”."
+      },
+      {
+        "term": "Bogomils",
+        "note": "Kočić’s association of medieval Bosnian tombstones with Bogomils reflects a once widespread but contested historical interpretation; the stones (stećci) are not confined to one confessional community."
+      },
+      {
+        "term": "mramorja",
+        "note": "Local name for the medieval monumental stone tombstones known as stećci."
+      },
+      {
+        "term": "gynocracy",
+        "note": "The description of universal prehistoric communal marriage and the transition from matriarchy to patriarchy reflects speculative nineteenth-century social evolutionism, not an established reconstruction of human prehistory."
+      },
+      {
+        "term": "Samoyeds",
+        "note": "A historical designation for Samoyedic-speaking peoples of northern Eurasia; historical ethnographic accounts frequently relied upon broad stereotypical generalisations."
+      },
+      {
+        "term": "Tungus and the Kamchadals",
+        "note": "Historical names for Tungusic-speaking and Kamchatkan peoples; the classification here reflects the terminology of the period."
+      },
+      {
+        "term": "Code of Emperor Dušan",
+        "note": "Medieval Serbian legal code proclaimed at assemblies in Skopje in 1349 and Serres in 1354; the quoted article distinguishes penalties according to social rank."
+      },
+      {
+        "term": "Bogišić",
+        "note": "Valtazar Bogišić (1834–1908), jurist and collector of South Slavic customary law. The reference is to his collection of folk legal customs."
+      },
+      {
+        "term": "mirba",
+        "note": "A post-betrothal or post-elopement reconciliation between prospective families, involving a visit and payments to the bride’s household."
+      },
+      {
+        "term": "extended communal households",
+        "note": "Zadruge, traditional extended-family households with pooled labour and property."
+      },
+      {
+        "term": "Sokol societies",
+        "note": "Associations promoting gymnastics, physical education, and national-cultural solidarity."
+      },
+      {
+        "term": "koljivo",
+        "note": "Boiled wheat, typically sweetened, prepared for Orthodox commemorations and some saints’ feasts."
+      },
+      {
+        "term": "slava loaf",
+        "note": "Slavski kolač, ritual bread blessed and broken at the household’s patron saint feast."
+      },
+      {
+        "term": "St George's Day",
+        "note": "Đurđevdan, celebrated on 6 May according to the modern Gregorian date of the Serbian Orthodox calendar."
+      },
+      {
+        "term": "zadruge",
+        "note": "Extended kinship households with shared labour, resources and household property."
+      },
+      {
+        "term": "forty days",
+        "note": "The fortieth-day memorial is an established Orthodox observance."
+      },
+      {
+        "term": "first archbishop and enlightener",
+        "note": "Saint Sava (c. 1174–1236), the first archbishop of the autocephalous Serbian Church."
+      },
+      {
+        "term": "first Sunday of the lunar month",
+        "note": "Mlada nedjelja, a customary designation for the first Sunday following the new moon."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "3b42dd12b3dac2bd630774e6504afe0671988125255fd5cea55851fef163f486",
+    "translation_source_sha256": "2a29a8dd364f225fcfe48c456577899da119c2a1261a300e7d6825e3357ede78",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T344",
@@ -42437,17 +42794,158 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Вук Стефановић Караџић — Бока Которска.txt",
     "sr_path": "corpus/sr/T347.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T347.txt",
     "words": 4343,
     "chars": 24517,
     "bytes": 43728,
     "sha256": "8cff27e71991c04319e44ce1a5f78b942e7e2bdcb40323e7af42cd86a5b4801b",
     "source_sha256": "8cff27e71991c04319e44ce1a5f78b942e7e2bdcb40323e7af42cd86a5b4801b",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Grlica",
+        "note": "A literary and historical almanac edited by Dimitrije Milaković and published at Cetinje."
+      },
+      {
+        "term": "Carniolan",
+        "note": "A historical designation for the Slovene dialects of Carniola, the Habsburg province centred on present-day Ljubljana."
+      },
+      {
+        "term": "Roman confession",
+        "note": "Vuk’s terminology for Roman Catholic Christianity; “Greek confession” means Eastern Orthodox Christianity, not Greek nationality."
+      },
+      {
+        "term": "Peroj",
+        "note": "An Istrian village historically associated with migrants from Montenegro and a Serbian Orthodox community."
+      },
+      {
+        "term": "knežina",
+        "note": "A traditional local district or community governed by a knez, often with institutions of customary self-government."
+      },
+      {
+        "term": "Novi",
+        "note": "Herceg Novi, the fortified town at the entrance to the Bay of Kotor."
+      },
+      {
+        "term": "queen Teuta",
+        "note": "Illyrian queen of the Ardiaean kingdom, associated in ancient accounts with Rhizon (Risan)."
+      },
+      {
+        "term": "Bajo Pivljanin",
+        "note": "A seventeenth-century hajduk leader from Piva associated with Venetian service and frontier warfare."
+      },
+      {
+        "term": "Verige",
+        "note": "The narrow strait connecting the inner and outer portions of the Bay of Kotor; its name means “chains”."
+      },
+      {
+        "term": "Emperor Stefan",
+        "note": "Stefan Dušan (r. 1331–1355), medieval Serbian king and emperor. The story of the fairy is a local legend, not a documented account of Kotor’s founding."
+      },
+      {
+        "term": "fairy",
+        "note": "Vila, a supernatural female being in South Slavic oral tradition."
+      },
+      {
+        "term": "Venetian Albania",
+        "note": "A historical Venetian administrative designation, later adapted under Habsburg administration, extending over coastal territories beyond the borders of present-day Albania."
+      },
+      {
+        "term": "genuine Serbs",
+        "note": "This reflects Karadžić’s nineteenth-century linguistic-national conception, which could count speakers of related dialects across confessions as Serbs; it is not a current population classification."
+      },
+      {
+        "term": "Marshal Marmont",
+        "note": "Auguste de Marmont (1774–1852), a Napoleonic military commander and governor-general of the French Illyrian Provinces."
+      },
+      {
+        "term": "St Tryphon",
+        "note": "The patron saint of Kotor; the Roman Catholic cathedral dedicated to him is a defining historic landmark of the town."
+      },
+      {
+        "term": "poisoned him and seventy-two monks",
+        "note": "A traditional account of the destruction of the Orthodox monastery on Prevlaka, related as oral tradition here, rather than independently established historical fact."
+      },
+      {
+        "term": "prosphoras",
+        "note": "Liturgical bread offerings for the Orthodox Eucharist; in this regional custom households donated substantial quantities."
+      },
+      {
+        "term": "okas",
+        "note": "An Ottoman customary unit of weight, roughly 1.28 kilograms; values varied by locality and period."
+      },
+      {
+        "term": "vira, lipo, dite, did",
+        "note": "Ikavian forms with /i/ corresponding to historical yat, compared in the text with Ijekavian forms vjera, lijepo, dijete, đed (“faith”, “beautifully”, “child”, “grandfather”)."
+      },
+      {
+        "term": "Miloš Obilić",
+        "note": "A figure of Serbian epic tradition associated with the Battle of Kosovo; the fanciful mace episode is an oral epic and local legend."
+      },
+      {
+        "term": "provveditore",
+        "note": "Italian designation for a Venetian administrative official; the general provveditore governed Venetian Dalmatia."
+      },
+      {
+        "term": "corpo nobile",
+        "note": "The patrician civic body of Kotor, with a historic tradition of municipal self-government."
+      },
+      {
+        "term": "communità",
+        "note": "Local self-administering communities under Venetian sovereignty."
+      },
+      {
+        "term": "Doge of Venice",
+        "note": "The chief magistrate of the Republic of Venice."
+      },
+      {
+        "term": "Kreishauptmann",
+        "note": "District chief officer in the Austrian administrative system."
+      },
+      {
+        "term": "nahiya",
+        "note": "An administrative subdivision of the Ottoman Empire, also used for districts in historical Montenegro."
+      },
+      {
+        "term": "kreuzers",
+        "note": "Austrian and Central European small-denomination coins, known in Serbian as krajcare."
+      },
+      {
+        "term": "uskoks",
+        "note": "Refugees and frontier fighters who fled Ottoman territories and settled in adjacent regions."
+      },
+      {
+        "term": "kružat",
+        "note": "A traditional waistcoat particular to the costume of the Bay of Kotor."
+      },
+      {
+        "term": "džamadan",
+        "note": "A sleeveless Eastern-style garment fastening or crossing over at the front."
+      },
+      {
+        "term": "dolama",
+        "note": "A long tunic or coat, frequently richly ornamented, in the region’s traditional dress."
+      },
+      {
+        "term": "džeferdan",
+        "note": "A richly decorated long firearm in Balkan traditional material culture and oral poetry."
+      },
+      {
+        "term": "Stojan Janković",
+        "note": "A seventeenth-century uskoks’ leader in Venetian service, a prominent figure in Serbian epic songs."
+      },
+      {
+        "term": "Peace of Karlowitz",
+        "note": "Treaty of 1699 that settled a major Ottoman–Habsburg war and adjusted Ottoman and Venetian frontiers."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "7b4b22ec630c1c5141df06272805cd1f29d6e84994c6dd5bd8e96ae6dd92245d",
+    "translation_source_sha256": "8cff27e71991c04319e44ce1a5f78b942e7e2bdcb40323e7af42cd86a5b4801b",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T348",
@@ -43056,17 +43554,90 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Петар Кочић — Критика аустријске управе у Босни.txt",
     "sr_path": "corpus/sr/T356.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T356.txt",
     "words": 3515,
     "chars": 20298,
     "bytes": 36309,
     "sha256": "52a432ffe3b1a82a1d3e412dbd17b3ecf03c59ddf4cda5d7c901ac640d384448",
     "source_sha256": "52a432ffe3b1a82a1d3e412dbd17b3ecf03c59ddf4cda5d7c901ac640d384448",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Diet",
+        "note": "Sabor, the Bosnian-Herzegovinian representative legislature established by the Austro-Hungarian provincial constitution of 1910."
+      },
+      {
+        "term": "Supreme Administration",
+        "note": "The central administration in Vienna supervised Bosnia and Herzegovina through the common Austro-Hungarian Ministry of Finance, alongside the Provincial Government based in Sarajevo."
+      },
+      {
+        "term": "crowns",
+        "note": "Kruna, the Austrian and Hungarian monetary unit introduced in 1892."
+      },
+      {
+        "term": "Baron Benko",
+        "note": "Isidor Benko, a senior official of the Austro-Hungarian administration in Bosnia and Herzegovina."
+      },
+      {
+        "term": "Feldzeugmeister",
+        "note": "A senior Austro-Hungarian general officer rank, equivalent to a general of infantry or artillery."
+      },
+      {
+        "term": "vali",
+        "note": "Ottoman provincial governor; Kočić uses the inherited title ironically for the Austro-Hungarian head of the province."
+      },
+      {
+        "term": "konak",
+        "note": "The governor’s official residence, a term retained from Ottoman administration."
+      },
+      {
+        "term": "two scripts, Serbian and Croatian",
+        "note": "Cyrillic and Latin scripts respectively; these were conventional political designations of the time."
+      },
+      {
+        "term": "Imperial Council",
+        "note": "Reichsrat, the parliament of the Austrian half of the Habsburg monarchy."
+      },
+      {
+        "term": "third curia",
+        "note": "The 1910 Bosnian electoral system divided voters into curiae according to social and property qualifications; the third predominantly comprised rural voters."
+      },
+      {
+        "term": "Gomionica",
+        "note": "Serbian Orthodox monastery in the vicinity of Banja Luka; Kočić’s father was a monk there."
+      },
+      {
+        "term": "harambašas",
+        "note": "Harambaša, literally a leader of a band of brigands or irregulars; Kočić turns the historically inherited official titles into a satirical argument about the budget."
+      },
+      {
+        "term": "buljubašas",
+        "note": "Buljubaša, from Ottoman military-administrative terminology, denoting a commander of a company; serdar similarly denoted a commander, and pandur a guard."
+      },
+      {
+        "term": "agha",
+        "note": "Aga, an Ottoman honorific used for landholders as well as other persons of rank."
+      },
+      {
+        "term": "kamilavkas",
+        "note": "Tall cylindrical headwear traditionally worn by clergy of the Eastern Orthodox Church."
+      },
+      {
+        "term": "paragraph of the law",
+        "note": "The original peasant dialect renders paragraf as paligrap; the joke contrasts written statutory law and customary ideas of justice."
+      },
+      {
+        "term": "tenant farmers",
+        "note": "Kmetovi in historical Bosnia, cultivators under agrarian obligations to landowners; the abolition or redemption of these obligations was a leading political issue in the Diet."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "7f9d98e397b7a1b72f92f2d848a7fae542c2a0ab16af7adf768a59afac4679c3",
+    "translation_source_sha256": "52a432ffe3b1a82a1d3e412dbd17b3ecf03c59ddf4cda5d7c901ac640d384448",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T357",
@@ -43795,5 +44366,150 @@
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+  },
+  {
+    "id": "T370",
+    "author_sr": "Димитрије Туцовић",
+    "author_latn": "Dimitrije Tucović",
+    "death": 1914,
+    "title_sr": "Србија и Арбанија",
+    "title_latn": "Srbija i Arbanija",
+    "title_en": "Serbia and Albania",
+    "date_or_collection": "1914",
+    "chronology_year": 1914,
+    "chronology_label_sr": "1914",
+    "chronology_label_en": "1914",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/146361",
+    "tier": "Core theory",
+    "category": "Social and political theory",
+    "topic": "Political critique; national question; Balkan political economy",
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical digital edition.",
+    "status_sr": "Целовито ауторско дело према наведеном дигиталном издању.",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/146361",
+    "source_edition": "Dimitrije Tucović, Srbija i Arbanija: jedan prilog kritici zavojevačke politike srpske buržoazije, Belgrade, New Press of Sava Radenković and Brother, 1914.",
+    "edition_reference_sr": "Димитрије Туцовић, Србија и Арбанија: један прилог критици завојевачке политике српске буржоазије, Београд, Нова штампарија Саве Раденковића и брата, 1914.",
+    "edition_reference_en": "Dimitrije Tucović, Srbija i Arbanija: jedan prilog kritici zavojevačke politike srpske buržoazije, Belgrade, New Press of Sava Radenković and Brother, 1914.",
+    "edition_reference_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/146361",
+    "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/146361",
+    "raw_source_kind": "digital_transcription",
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete book with all authorial sections and notes; source navigation and modern editorial material omitted.",
+    "reading_scope_sr": "Цела књига са свим ауторским одељцима и напоменама; без навигације и савремених редакторских прилога.",
+    "editorial_status": "digital_transcription_light_cleanup",
+    "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+    "rights_sr": "Историјски ауторски текст. Дигитални препис: сарадници Викизворника, CC BY-SA 4.0.",
+    "filename": "01 Full texts/Димитрије Туцовић — Србија и Арбанија.txt",
+    "sr_path": "corpus/sr/T370.txt",
+    "en_path": null,
+    "words": 26855,
+    "chars": 172509,
+    "bytes": 313588,
+    "sha256": "f226b4713e41e2679718f98511d8a09218f11008448c6b453298457667b94c34",
+    "source_sha256": "f226b4713e41e2679718f98511d8a09218f11008448c6b453298457667b94c34",
+    "translation_status": "not_started",
+    "notes_sr": [
+      {
+        "term": "Арбанаса",
+        "note": "Историјски назив за Албанце у српској публицистици и науци тог времена. У тексту су задржани изворна терминологија и историјски политички ставови."
+      }
+    ],
+    "notes_en": [],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "raw_source_additional_urls": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146268",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146269",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146270",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146271",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146272"
+    ],
+    "edition_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/webroot/index.php?url=publications/view/5638",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146268",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146269",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146270",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146271",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/146272"
+    ],
+    "facsimile_url": "https://digital.bms.rs/ebiblioteka/webroot/index.php?url=publications/view/5638"
+  },
+  {
+    "id": "T371",
+    "author_sr": "Стојан Новаковић",
+    "author_latn": "Stojan Novaković",
+    "death": 1915,
+    "title_sr": "Српска граматика",
+    "title_latn": "Srpska gramatika",
+    "title_en": "Serbian Grammar",
+    "date_or_collection": "1894",
+    "chronology_year": 1894,
+    "chronology_label_sr": "1894",
+    "chronology_label_en": "1894",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+    "tier": "Core theory",
+    "category": "Philology",
+    "topic": "Grammar; phonology; morphology; syntax; orthography",
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical digital edition.",
+    "status_sr": "Целовито ауторско дело према наведеном дигиталном издању.",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+    "source_edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+    "edition_reference_sr": "Стојан Новаковић, Српска граматика, прво целокупно издање, 1894; друго целокупно издање, Београд, Државна штампарија, 1902.",
+    "edition_reference_en": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+    "edition_reference_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+    "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+    "raw_source_kind": "digital_transcription",
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete second edition including both author prefaces, introduction, four main parts, appendix, author’s index, errata and original notes. Grammar rule numbers and table cells preserved in text.",
+    "reading_scope_sr": "Цело друго издање: оба ауторска предговора, приступ, четири главна дела, додатак, кључ, штампарске грешке и изворне напомене. Сачувани су бројеви правила и садржај табела.",
+    "editorial_status": "digital_transcription_light_cleanup",
+    "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+    "rights_sr": "Историјски ауторски текст. Дигитални препис: сарадници Викизворника, CC BY-SA 4.0.",
+    "filename": "01 Full texts/Стојан Новаковић — Српска граматика.txt",
+    "sr_path": "corpus/sr/T371.txt",
+    "en_path": null,
+    "words": 144595,
+    "chars": 819924,
+    "bytes": 1396006,
+    "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+    "source_sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+    "translation_status": "not_started",
+    "notes_sr": [],
+    "notes_en": [],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "raw_source_additional_urls": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48930",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48931",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48932",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48933",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/125220",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48925",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48926",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48927"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskagramatika02novagoog",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48930",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48931",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48932",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48933",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/125220",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48925",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48926",
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/48927"
+    ],
+    "facsimile_url": "https://archive.org/details/srpskagramatika02novagoog"
   }
 ]

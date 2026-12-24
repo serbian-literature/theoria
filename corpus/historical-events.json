@@ -558,6 +558,24 @@
     "region": "World"
   },
   {
+    "year": 1894,
+    "scope": "sr",
+    "event_sr": "Александар Обреновић враћа на снагу Устав из 1869. године",
+    "event_en": "Aleksandar Obrenović restores the Constitution of 1869",
+    "source_url": "https://www.prafak.ni.ac.rs/files/zbornik/sadrzaj/ZFull/PF_Zbornik_2024_102_lat.pdf",
+    "source_label": "University of Niš Faculty of Law",
+    "region": "Serbia"
+  },
+  {
+    "year": 1894,
+    "scope": "world",
+    "event_sr": "Почиње Драјфусова афера у Француској",
+    "event_en": "The Dreyfus Affair begins in France",
+    "source_url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/l-affaire-dreyfus",
+    "source_label": "Assemblée nationale",
+    "region": "World"
+  },
+  {
     "year": 1895,
     "scope": "sr",
     "event_sr": "Osnivanje Saveza srpskih zemljoradničkih zadruga",
