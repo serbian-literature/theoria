@@ -1,0 +1,610 @@
+[
+  {
+    "id": "mesanje-narecja",
+    "title_sr": "Mešanje narečja u književnom jeziku",
+    "title_en": "Mixing dialects in literary language",
+    "description_sr": "Da li pisac mora dosledno da se drži jednog narečja ili književna praksa sme da ih meša? Spor o refleksima jata u pismu, a ne o izboru konkretnog budućeg standarda.",
+    "description_en": "Must a writer consistently follow one dialect, or may literary practice mix dialects? The disagreement concerns written reflexes of yat, not which particular dialect should ultimately become standard.",
+    "sides": [
+      {
+        "claim_sr": "Pisac ne treba da meša narečja u istom tekstu.",
+        "claim_en": "Writers should avoid mixing dialects within one text.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "Сад, кад знамо ове разлике у језику нашему, можемо казати, да Г. Светић нема право, што у овијем ситницама пише не само, н. п. векъ по источноме нарјечију, дѣло по јужноме, а гди по западњему; него и једну ријеч двојако, н. п. старонѣмачко по јужноме, и немачкій по источноме!",
+            "quote_en": "Now that we know these differences in our language, we may say that Mr Svetić is not right in these Miscellanies to write not only, for example, векъ in the eastern dialect, дѣло in the southern and гди in the western, but even to write one word in two fashions, for example, старонѣмачко in the southern and немачкій in the eastern!",
+            "context_sr": "Vuk u Odgovoru iz 1839. smatra da je Hadžićeva nedoslednost pogrešna.",
+            "context_en": "In his 1839 Reply, Karadžić objects to Hadžić’s inconsistent dialect forms."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Mešanje narečja nije samo po sebi pogrešno; književna praksa određuje pobednički oblik.",
+        "claim_en": "Dialect mixing is not intrinsically wrong; literary practice will determine which form prevails.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "То првенство неће се ни моћи опредѣлити, него ће се писати, па ће остати оно нарѣчіє, было чисто было измешано, коє се отме, и како се отме.",
+            "quote_en": "Nor will this precedence be capable of being determined in advance; rather, people will write, and that dialect, whether pure or mixed, which prevails, and in whatever form it prevails, will remain.",
+            "context_sr": "Hadžić u Utuku izričito odbija strogo odvajanje narečja.",
+            "context_en": "Hadžić explicitly rejects strict segregation of dialects in his Rejoinder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "instrumental-na-iju",
+    "title_sr": "Instrumental oblika „rečiju“ i „vlastiju“",
+    "title_en": "Instrumental forms rečiju and vlastiju",
+    "description_sr": "Spor o legitimnosti dva konkretna gramatička oblika. Istorijski opis, ne savremena normativna preporuka.",
+    "description_en": "A dispute over the legitimacy of two particular grammatical forms. A historical account, not contemporary prescriptive advice.",
+    "sides": [
+      {
+        "claim_sr": "Oblici „rečiju“ i „vlastiju“ nisu srpski instrumental.",
+        "claim_en": "Rečiju and vlastiju are not Serbian instrumental forms.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "На страни 8. стоји речію, а на стр. 15. властію: а то ни једно није Српски твор. падеж;",
+            "quote_en": "On p. 8 there stands речію, and on p. 15, властію: neither is a Serbian instrumental case;",
+            "context_sr": "Vuk navodi primere iz Hadžićevih Sitnica.",
+            "context_en": "Karadžić cites examples from Hadžić’s Miscellanies."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Oba oblika pripadaju srpskom instrumentalu.",
+        "claim_en": "Both forms are Serbian instrumentals.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "Онъ вели речію и властію ніє ни єдно Срб. твор. падежъ; а я кажемъ да є обоє Србскій твор. падежъ.",
+            "quote_en": "He says neither речію nor властію is a Serbian instrumental case; but I say that both are Serbian instrumental forms.",
+            "context_sr": "Hadžić se poziva na analogiju deklinacije imenica.",
+            "context_en": "Hadžić appeals to analogy in noun declension."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "promenuti-promeniti",
+    "title_sr": "„Promenuti“ ili „promeniti“?",
+    "title_en": "Promenuti or promeniti?",
+    "description_sr": "Da li rasprostranjenost glagolskog oblika opravdava njegovu književnu upotrebu, ili ga pisac mora odbaciti u korist drugog oblika?",
+    "description_en": "Does established usage warrant a verb form in literary writing, or must a writer reject it in favour of another?",
+    "sides": [
+      {
+        "claim_sr": "Pisac treba da upotrebi „promeniti“, a ne „promenuti“.",
+        "claim_en": "A writer ought to use promeniti rather than promenuti.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "А променули (на стр. 10.), мјесто променили, поставља га у ред онијех, који не знаду спрезати глагола.",
+            "quote_en": "And променули (p. 10), instead of променили, places him among those who do not know how to conjugate verbs.",
+            "context_sr": "Vuk priznaje da neki govornici koriste promenuti, ali traži pravilniji oblik.",
+            "context_en": "Karadžić acknowledges dialect usage but demands the form he regards as more correct."
+          }
+        ]
+      },
+      {
+        "claim_sr": "„Promenuti“ je jednako, pa možda i više pravilno nego „promeniti“.",
+        "claim_en": "Promenuti is equally correct, perhaps more so, than promeniti.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "А да „променути“ не само ніє погрѣшно, но тако исто правилно, и може быти колико обичніє толико правилніє, него „променити“",
+            "quote_en": "That променути is not merely not wrong but just as correct as, and perhaps inasmuch as it is more usual also more correct than, променити",
+            "context_sr": "Hadžić navodi i etimološke razloge i živu upotrebu.",
+            "context_en": "Hadžić adduces etymological reasoning and existing usage."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "glagolski-prilog-dodavajuci",
+    "title_sr": "Glagolski prilog: „dodavajući“ i „predavajući“",
+    "title_en": "Adverbial participles: dodavajući and predavajući",
+    "description_sr": "Da li oblici na -vajući proizlaze iz stvarne govorne upotrebe ili su greška pri građenju glagolskog priloga?",
+    "description_en": "Are these forms in -vajući consistent with living speech, or errors in participle formation?",
+    "sides": [
+      {
+        "claim_sr": "„Dodavajući“ i „predavajući“ su greške; pravilno je od oblika daju/dodaju/predaju.",
+        "claim_en": "Dodavajući and predavajući are errors; the forms should follow the relevant third-person plural.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "онда су и додавајући и предавајући (на стр. 11.) погрјешке против спрезања глагола, јер се не говори додавам и додавају, предавам и предавају, него: додајем додају, и предајем предају.",
+            "quote_en": "then додавајући and предавајући (p. 11) are also mistakes against the conjugation of the verb, for people do not say додавам and додавају, предавам and предавају, but додајем додају, and предајем предају.",
+            "context_sr": "Vuk primenjuje pravilo o trećem licu množine prezenta.",
+            "context_en": "Karadžić applies the rule of third-person plural present formation."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Ti oblici nisu greške; jezik ih dopušta i traži.",
+        "claim_en": "These forms are not errors; the language allows and demands them.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "А я опетъ велимъ, да нису погрѣшке, но да єзыкъ Србскій не само то ображаванѣ причастія допушта, него и иште.",
+            "quote_en": "And I say in turn that they are not errors, but that the Serbian language not only permits but demands that formation of participles.",
+            "context_sr": "Hadžić se poziva na oblike iz govora, uključujući narodnu pesmu iz 1839.",
+            "context_en": "Hadžić cites speech forms including a folk song printed in 1839."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apostrof",
+    "title_sr": "Kada se piše apostrof?",
+    "title_en": "When should the apostrophe be written?",
+    "description_sr": "Da li apostrof može predstavljati slovo koje se izgovara, ili se pisana elizija mora poklapati s govornom?",
+    "description_en": "Can an apostrophe represent a letter still pronounced, or must written elision match elision in speech?",
+    "sides": [
+      {
+        "claim_sr": "Apostrof pripada mestu slova izostavljenog u pisanju, ali izgovorenog u govoru.",
+        "claim_en": "The apostrophe marks a letter omitted in writing but not in speech.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "јер је његово мјесто само ондје, гдје се како слово изостави, које се у говору не изоставља.",
+            "quote_en": "for it has a place only where some letter is omitted which is not omitted in speech.",
+            "context_sr": "Vuk raspravlja o apostrofu u Hadžićevim nastavcima.",
+            "context_en": "Karadžić discusses apostrophes in Hadžić’s inflectional endings."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Izostaviti se u pisanju može samo slovo koje se izostavlja i u govoru.",
+        "claim_en": "Only a letter that can be omitted in speech may be omitted in writing.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "єръ се у писаню само оно слово изоставити може, коє се и у говору изоставля и изоставити може;",
+            "quote_en": "for in writing only a letter that is and can be omitted in speech can be omitted.",
+            "context_sr": "Hadžić odbacuje Vukovo pravilo i navodi protivprimer iz Vukove knjige.",
+            "context_en": "Hadžić rejects Karadžić’s rule and gives a counterexample from his book."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "etimologija-knez",
+    "title_sr": "Poreklo reči „knez“",
+    "title_en": "Origin of the word knez",
+    "description_sr": "Spor o tome da li knez pripada porodici reči kon ili je pozajmljen iz germanskog. Tvrdnje su deo filologije XIX veka.",
+    "description_en": "A dispute over whether knez belongs to the word family of kon or is a Germanic borrowing. These are historical philological arguments.",
+    "sides": [
+      {
+        "claim_sr": "Knez potiče od korena кън/кнъ, kasnije kon.",
+        "claim_en": "Knez derives from the root кън/кнъ, later kon.",
+        "evidence": [
+          {
+            "work_id": "T005",
+            "quote_sr": "Првобытный нѣнъ коренъ єсть Кън или Кнъ, коє се при постепенномъ єзыка развіянію изобразило у Кон",
+            "quote_en": "Its primordial root is Кън or Кнъ, which, in the gradual development of the language, took shape as Кон",
+            "context_sr": "Hadžić izlaže etimološku hipotezu o reči knez u Sitnicama.",
+            "context_en": "Hadžić sets out his etymological hypothesis for knez in the Miscellanies."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dovođenje reči knez od kon je sumnjivo: Kopitar navodi germansko kuning.",
+        "claim_en": "Derivation of knez from kon is doubtful: Kopitar adduces Germanic kuning.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "Г. Копитар каже и доказује (у Глаголити на страни XXI., XXXII. и 74.), да је ријеч кнез или князь начињена од Германске ријечи kuning",
+            "quote_en": "Mr Kopitar says and demonstrates (in Glagolita, pp. XXI, XXXII and 74) that the word кнез or князь was formed from the Germanic word kuning",
+            "context_sr": "Vuk izričito upućuje na Kopitara kao suprotan dokaz; ne predstavlja etimologiju kao svoje otkriće.",
+            "context_en": "Karadžić explicitly invokes Kopitar as contrary evidence; he does not present the etymology as his own discovery."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "etimologija-nakonce",
+    "title_sr": "Poreklo reči „nakonče“",
+    "title_en": "Origin of the word nakonče",
+    "description_sr": "Dva tumačenja naziva deteta koje se pri svadbenom obredu daje nevesti: sa stanovišta blizine ili konja.",
+    "description_en": "Two explanations of the term for a child handed to the bride during wedding rites: proximity or a horse.",
+    "sides": [
+      {
+        "claim_sr": "Naziv potiče od izraza „na konja“, s obzirom na obred.",
+        "claim_en": "The name derives from na konja (onto the horse), in view of the rite.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "Ја бих и сад прије рекао, да је ријеч наконче отуда постала, што се даје дјевојци на коња, него од кон;",
+            "quote_en": "I should even now sooner say that the word наконче arose from the fact that the child is given to the girl on horseback (на коња), than from кон.",
+            "context_sr": "Vuk izriče svoje alternativno etimološko tumačenje.",
+            "context_en": "Karadžić offers his alternative etymological account."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Naziv potiče od kon, jer se dete daje uz devojku.",
+        "claim_en": "The name derives from kon because the child is placed beside the bride.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "А Светићъ бы опетъ пре рекао и садъ, да є наконче одъ кон постало, што се дає узъ дѣвойку;",
+            "quote_en": "And Svetić, on the other hand, would still sooner say that наконче arose from кон because the child is placed beside the bride;",
+            "context_sr": "Hadžić direktno odgovara na Vukovo tumačenje.",
+            "context_en": "Hadžić directly replies to Karadžić’s account."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "etimologija-knjiga",
+    "title_sr": "Poreklo reči „knjiga“",
+    "title_en": "Origin of the word knjiga",
+    "description_sr": "Spor o zajedničkom korenu reči knjiga, knez i zakon naspram pretpostavljenog stranog porekla. Ni jedna istorijska pretpostavka nije ovde predstavljena kao potvrđena savremena etimologija.",
+    "description_en": "A dispute over a supposed shared root of knjiga, knez and zakon versus a proposed foreign origin. Neither historical conjecture is presented as established modern etymology.",
+    "sides": [
+      {
+        "claim_sr": "Knjiga ima zajednički koren s rečima knez i zakon.",
+        "claim_en": "Knjiga shares a root with knez and zakon.",
+        "evidence": [
+          {
+            "work_id": "T005",
+            "quote_sr": "да и книга (кньига) тай истый коренъ и постанѣ исто има, као и кнезъ и законъ;",
+            "quote_en": "книга (кньига, book) has that same root and formation as кнезъ and законъ (law);",
+            "context_sr": "Hadžić tvrdi da u rečima prepoznaje zajednički smisao određenosti.",
+            "context_en": "Hadžić suggests a shared sense of determination."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Pre se može prihvatiti Dobrovskijevo izvođenje od kineskog king.",
+        "claim_en": "Dobrovský’s derivation from Chinese king is preferable.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "за књигу пак ја волим вјеровати Добровскоме, да је од king (које у Хинеском језику значи књига), него Г. Светићу, да је од кон.",
+            "quote_en": "As for књига, I prefer to believe Dobrovský that it comes from king (which in the Chinese language means book), than Mr Svetić that it comes from кон.",
+            "context_sr": "Vuk prednost daje suparničkoj hipotezi, izričito pozivajući se na Dobrovskog.",
+            "context_en": "Karadžić prefers a rival hypothesis, expressly attributing it to Dobrovský."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dokazi-o-korenu",
+    "title_sr": "Dokazi o prvobitnom korenu reči",
+    "title_en": "Evidence for an original word root",
+    "description_sr": "Da li je analogija s prirodom jezika dovoljna za tvrdnju o najstarijem obliku, ili je potrebna potvrda u starim rukopisima?",
+    "description_en": "Is analogy with the rest of the language sufficient for claims about an original form, or is attestation in old manuscripts necessary?",
+    "sides": [
+      {
+        "claim_sr": "Za potvrdu najstarijeg oblika potrebni su stari rukopisi.",
+        "claim_en": "Old manuscripts are necessary to attest the earliest form.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "Кад би се то могло доказати (старијем рукописима, који се једини у томе могу примити за свједоке)",
+            "quote_en": "If this could be demonstrated (by old manuscripts, which alone may be accepted as witnesses in this matter)",
+            "context_sr": "Vuk zahteva dokaz da je kon najpre bilo кън ili кнъ.",
+            "context_en": "Karadžić demands evidence that kon was originally кън or кнъ."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Do korena se može doći analogijom sa ostalim jezikom.",
+        "claim_en": "The root can be inferred by analogy with the rest of the language.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "Светићъ є идући трагомъ узъ поточићъ дошао на изворъ, судећи по подобности, коя се у природи осталога єзыка налази.",
+            "quote_en": "Svetić, following the course of the little stream, has reached its source, judging by the analogy to be found in the nature of the rest of the language.",
+            "context_sr": "Hadžić brani zaključivanje po jezičkoj analogiji.",
+            "context_en": "Hadžić defends inference by linguistic analogy."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pesnik-pokretac-oslobodjenja",
+    "title_sr": "Da li pesnik pokreće narodno oslobođenje?",
+    "title_en": "Can a poet initiate national liberation?",
+    "description_sr": "Marković osporava pretpostavku iz poziva na pretplatu časopisa Matica da je neophodan veliki pojedinačni pesnički genije koji će pokrenuti narodne borbe.",
+    "description_en": "Marković challenges an assumption expressed in Matica’s subscription appeal: that a great individual poetic genius is needed to initiate popular struggles.",
+    "sides": [
+      {
+        "claim_sr": "Pesnički genije može pokrenuti narod u borbu za oslobođenje.",
+        "claim_en": "An individual poetic genius can rouse the people to struggle for liberation.",
+        "evidence": [
+          {
+            "work_id": "T009",
+            "quote_sr": "да код нас нема песничког генија који би могао покренути народ у борбу за ослобођење.",
+            "quote_en": "there is no poetic genius able to move the people to the struggle for liberation.",
+            "context_sr": "Stav uredništva Matice za 1869, kako ga prenosi Marković; ne Markovićev sopstveni stav.",
+            "context_en": "The Matica editors’ position as reported by Marković, not Marković’s own claim."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Narod je pokretač sopstvenog oslobođenja; pesnik izražava iskustvo kolektiva.",
+        "claim_en": "The people themselves initiate liberation; the poet expresses collective experience.",
+        "evidence": [
+          {
+            "work_id": "T009",
+            "quote_sr": "Таквог личног генија нити је икада било нити га може бити; такав је геније народ сам.",
+            "quote_en": "There has never been, nor can there ever be, such an individual genius; the people themselves are that genius.",
+            "context_sr": "Markovićev izričit odgovor.",
+            "context_en": "Marković’s explicit reply."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "realnost-fantazije",
+    "title_sr": "Da li je fantazija realna?",
+    "title_en": "Is imagination real?",
+    "description_sr": "Kostić u primedbama na Černiševskog razdvaja objektivnu fizičku dostupnost i psihičku stvarnost; Černiševskijev stav je predstavljen kroz Kostićevo kritičko čitanje.",
+    "description_en": "In his notes on Chernyshevsky, Kostić distinguishes physical accessibility from psychological reality; Chernyshevsky’s position is represented through Kostić’s critical reading.",
+    "sides": [
+      {
+        "claim_sr": "Fantazija nije realna, prema Kostićevom prikazu Černiševskog.",
+        "claim_en": "Imagination is not real, according to Kostić’s account of Chernyshevsky.",
+        "evidence": [
+          {
+            "work_id": "T118",
+            "quote_sr": "њему фантазија није реална.",
+            "quote_en": "for him imagination is not real.",
+            "context_sr": "Kostić prepričava Černiševskijevu polaznu pretpostavku; nije neposredan citat Černiševskog.",
+            "context_en": "Kostić paraphrases Chernyshevsky’s premise; this is not a direct quotation from Chernyshevsky."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Fantazija je realna kao funkcija ljudskog mozga.",
+        "claim_en": "Imagination is real as a function of the human brain.",
+        "evidence": [
+          {
+            "work_id": "T118",
+            "quote_sr": "Фантазија је исто тако реална, као ма каква друга функција човечијег мозга",
+            "quote_en": "Imagination is every bit as real as any other function of the human brain",
+            "context_sr": "Kostićev odgovor u prvoj primedbi.",
+            "context_en": "Kostić’s answer in the first note."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kritika-nauka-ili-umetnost",
+    "title_sr": "Da li je književna kritika nauka ili umetnost?",
+    "title_en": "Is literary criticism science or art?",
+    "description_sr": "Skerlić izlaže spor između dogmatičkog i impresionističkog pristupa i zastupa srednji stav: kritika mora da povezuje razumevanje i osećanje.",
+    "description_en": "Skerlić presents the disagreement between dogmatic and impressionist approaches and argues for a middle position integrating understanding and feeling.",
+    "sides": [
+      {
+        "claim_sr": "Kritika je nauka o objašnjenju i ocenjivanju književnosti.",
+        "claim_en": "Criticism is the science of explaining and evaluating literature.",
+        "evidence": [
+          {
+            "work_id": "T034",
+            "quote_sr": "За догматичара, она је наука о оцењивању, класификовању и објашњењу књижевних дела",
+            "quote_en": "For the dogmatist, it is the science of assessing, classifying and explaining literary works",
+            "context_sr": "Skerlićev prikaz dogmatičkog pravca; ne njegov konačni stav.",
+            "context_en": "Skerlić’s presentation of the dogmatic school, not his own final position."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Kritika je umetnost ličnih utisaka, a ne nauka.",
+        "claim_en": "Criticism is an art of personal impressions, not a science.",
+        "evidence": [
+          {
+            "work_id": "T034",
+            "quote_sr": "За импресионисте је само уметност којом се служимо да уживамо у књигама и да помоћу њих утанчавамо своје личне утиске.",
+            "quote_en": "For the impressionists, it is merely an art we practise in order to enjoy books and, with their aid, refine our own personal impressions.",
+            "context_sr": "Skerlićev prikaz impresionističkog pravca; ne njegov konačni stav.",
+            "context_en": "Skerlić’s presentation of the impressionist school, not his own final position."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Kritika je između umetnosti i nauke.",
+        "claim_en": "Criticism stands between art and science.",
+        "evidence": [
+          {
+            "work_id": "T034",
+            "quote_sr": "У ствари, књижевна критика стоји на среди између уметности и науке",
+            "quote_en": "In reality, literary criticism stands midway between art and science.",
+            "context_sr": "Skerlićev vlastiti odgovor na oba shvatanja.",
+            "context_en": "Skerlić’s own response to both views."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "umetnost-iskljucivo-ljudska",
+    "title_sr": "Mora li umetnost biti isključivo ljudska?",
+    "title_en": "Must art remain exclusively human?",
+    "description_sr": "Vinaver razmatra Geteovo načelo humanosti i tvrdi da novi umetnički oblici mogu prevazići zavisnost od ljudske dinamike.",
+    "description_en": "Vinaver examines Goethe’s principle of humanity and argues that new artistic forms can transcend reliance on specifically human dynamics.",
+    "sides": [
+      {
+        "claim_sr": "Umetnost mora biti ljudska.",
+        "claim_en": "Art must be human.",
+        "evidence": [
+          {
+            "work_id": "T052",
+            "quote_sr": "Гете је рекао, да уметност мора бити човечанска.",
+            "quote_en": "Goethe said that art must be human.",
+            "context_sr": "Geteov stav prema Vinaverovom navođenju; nije provereni neposredni nemački citat.",
+            "context_en": "Goethe’s view as reported by Vinaver; not an independently verified direct German quotation."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Umetnost može prevazići isključivo ljudsko.",
+        "claim_en": "Art can transcend the exclusively human.",
+        "evidence": [
+          {
+            "work_id": "T052",
+            "quote_sr": "ослободити тога, да буде искључиво човечанска.",
+            "quote_en": "art be able to liberate itself from being exclusively human.",
+            "context_sr": "Vinaverov stav u Manifestu ekspresionističke škole.",
+            "context_en": "Vinaver’s position in the Manifesto of the Expressionist School."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ekonomska-intervencija-drzave",
+    "title_sr": "Treba li država da uređuje ekonomske odnose?",
+    "title_en": "Should the state regulate economic relations?",
+    "description_sr": "Skerlić suprotstavlja načelo socijalne solidarnosti ekonomskom liberalizmu mančestarske škole.",
+    "description_en": "Skerlić contrasts social solidarity with the economic liberalism of the Manchester School.",
+    "sides": [
+      {
+        "claim_sr": "Država treba da prepusti ekonomske odnose njihovom prirodnom toku.",
+        "claim_en": "The state should allow economic relations to follow their natural course.",
+        "evidence": [
+          {
+            "work_id": "T200",
+            "quote_sr": "Држава има да пусти природном току економске односе, да остави одрешене руке производним силама у друштву",
+            "quote_en": "The State is to leave economic relations to their natural course, give free rein to the productive forces in society",
+            "context_sr": "Stav mančestarske škole koji Skerlić prepričava; nije njegov vlastiti stav.",
+            "context_en": "The Manchester School’s position as represented by Skerlić, not his own view."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Država treba da osigura osnovne uslove života i zaštitu slabih.",
+        "claim_en": "The state should guarantee basic living conditions and protect the vulnerable.",
+        "evidence": [
+          {
+            "work_id": "T200",
+            "quote_sr": "дужност људске целине да заштити слабе и бесправне од јаких и моћних, дужност државе да свакоме члану осигура најосновније услове људскога живота.",
+            "quote_en": "the duty of the human community to protect the weak and rightless against the strong and powerful, the duty of the State to secure to each member the most elementary conditions of human life.",
+            "context_sr": "Skerlić u izlaganju teorije solidarnosti Léona Bourgeoisa.",
+            "context_en": "Skerlić’s account of Léon Bourgeois’s theory of solidarity."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nepogresivost-naroda",
+    "title_sr": "Da li narodna volja garantuje ispravnost zakona?",
+    "title_en": "Does the popular will guarantee a law’s correctness?",
+    "description_sr": "Marković osporava pozivanje na nepogrešivost narodnog predstavništva kao razlog da se odluka izuzme od kritike.",
+    "description_en": "Marković rejects appeals to the infallibility of popular representation as a reason to exempt decisions from criticism.",
+    "sides": [
+      {
+        "claim_sr": "Zakon donet po volji naroda mora obezbediti njegov napredak.",
+        "claim_en": "A law enacted by the popular will must secure popular progress.",
+        "evidence": [
+          {
+            "work_id": "T256",
+            "quote_sr": "To je učinjeno po narodnoj volji, a narod je nepogrešan",
+            "quote_en": "This has been done according to the will of the people, and the people are infallible.",
+            "context_sr": "Rasprostranjeni argument koji Marković navodi da bi ga pobio.",
+            "context_en": "A prevalent argument quoted by Marković in order to refute it."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Narod može pogrešiti; nijedan zakon nije iznad kritike.",
+        "claim_en": "The people can err; no law is beyond criticism.",
+        "evidence": [
+          {
+            "work_id": "T256",
+            "quote_sr": "nikakav zakon ne može biti nad ljudskom kritikom.",
+            "quote_en": "no law can be above human criticism.",
+            "context_sr": "Markovićev odgovor na argument o narodnoj nepogrešivosti.",
+            "context_en": "Marković’s rejoinder to the argument from popular infallibility."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obrazovanje-devojaka",
+    "title_sr": "Obrazovanje devojaka: znanje ili samo domaćinstvo?",
+    "title_en": "Girls’ education: knowledge or housekeeping alone?",
+    "description_sr": "Dimitrijević Dejanović osporava rašireno shvatanje da devojkama škola nije potrebna, zasnivajući svoj odgovor na značaju njihovog znanja u porodici, a ne na savremenom pojmu polne ravnopravnosti.",
+    "description_en": "Dimitrijević Dejanović challenges the prevalent view that girls do not need schooling, grounding her answer in the importance of their knowledge within the family, not a modern conception of gender equality.",
+    "sides": [
+      {
+        "claim_sr": "Devojci nije potrebno školovanje izvan domaćinskih veština.",
+        "claim_en": "A girl need not be educated beyond domestic skills.",
+        "evidence": [
+          {
+            "work_id": "T185",
+            "quote_sr": "шта ће јој школа и толика наука, не ће моја ћерка попа ни адвокат бити.",
+            "quote_en": "What use are school and so much learning to her? My daughter is not going to be a priest or a lawyer.",
+            "context_sr": "Autorka navodi česti prigovor majki i potom ga pobija.",
+            "context_en": "The author quotes a common objection by mothers and then refutes it."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Devojčici je potrebno znanje jednako kao dečaku.",
+        "claim_en": "Girls need knowledge as much as boys.",
+        "evidence": [
+          {
+            "work_id": "T185",
+            "quote_sr": "Женском детету треба знања као и мушком",
+            "quote_en": "A girl needs knowledge just as a boy does",
+            "context_sr": "Autorka u odgovoru naglašava potrebu za obrazovanjem budućih vaspitačica.",
+            "context_en": "In her response, the author stresses the education of future educators."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emancipacija-zena-profesije",
+    "title_sr": "Da li profesionalna ravnopravnost iscrpljuje emancipaciju žena?",
+    "title_en": "Does professional equality exhaust women’s emancipation?",
+    "description_sr": "Tucović razdvaja mogućnost školovanja i pristupa profesijama od privatnopravne, političke i ekonomske ravnopravnosti.",
+    "description_en": "Tucović distinguishes access to education and professions from equality in private law, politics and economic life.",
+    "sides": [
+      {
+        "claim_sr": "Ravnopravan pristup školovanju i profesijama dovoljan je za emancipaciju.",
+        "claim_en": "Equal access to schooling and professions is sufficient for emancipation.",
+        "evidence": [
+          {
+            "work_id": "T197",
+            "quote_sr": "Буржоазија је склона да у том покрету гледа суштину женскога покрета и да сматра да је у њему исцрпљена тежња жена за еманципацијом.",
+            "quote_en": "The bourgeoisie is inclined to see in that movement the essence of the women's movement and to consider that women's aspirations for emancipation are exhausted by it.",
+            "context_sr": "Tucović opisuje stav koji pripisuje buržoaziji; ne izražava vlastito uverenje.",
+            "context_en": "Tucović describes a view he attributes to the bourgeoisie; this is not his own position."
+          }
+        ]
+      },
+      {
+        "claim_sr": "Profesionalna ravnopravnost je samo početak; potrebna je i pravna, politička i ekonomska ravnopravnost.",
+        "claim_en": "Professional equality is only a beginning; legal, political and economic equality are also necessary.",
+        "evidence": [
+          {
+            "work_id": "T197",
+            "quote_sr": "Женско питање је и сувише далеко од тога да остварењем ових захтева буде исцрпљено: оно је њиме само додирнуто.",
+            "quote_en": "The woman question is very far from being exhausted by the fulfilment of these demands; it is merely touched upon by them.",
+            "context_sr": "Tucovićev odgovor: profesionalni zahtevi obuhvataju samo mali broj žena.",
+            "context_en": "Tucović’s reply: professional demands concern only a small proportion of women."
+          }
+        ]
+      }
+    ]
+  }
+]

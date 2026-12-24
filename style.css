@@ -40,3 +40,21 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 2.45rem/1.14 var(--serif)}.hero h1{font
 .provenance .raw-input{margin:1.35rem 0;padding:.8rem 1rem;border:1px solid #d7ddd1;border-radius:6px;background:#f8f8f3}
 .provenance .raw-input summary{cursor:pointer;color:#3b5247;font-weight:600}
 .provenance .raw-input summary:focus-visible{outline:2px solid #758f7a;outline-offset:3px}
+
+/* Evidence-based concept and debate indexes */
+.badge.ocr{background:#fff2b6;color:#684600;border-color:#d9bd56}
+.word-count{font-size:.86rem}
+.reader-metadata:empty,.card-status:empty{display:none}
+nav{gap:clamp(14px,2.4vw,30px)}
+.evidence-list,.debate-sides{margin:24px 0}
+.evidence{padding:22px 25px;border-left:3px solid #9a8155;background:#fffefa;margin:20px 0;overflow-wrap:anywhere}
+.evidence blockquote{margin:0;color:#193e38;font:1.28rem/1.65 var(--serif);white-space:pre-wrap}
+.evidence .evidence-context,.evidence .excerpt-label{margin:10px 0;font:.94rem/1.55 Arial,sans-serif;color:var(--muted)}
+.evidence cite{display:block;margin-top:13px;font:.93rem/1.6 Arial,sans-serif;color:var(--red);font-style:normal}
+.claim-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:8px 0 15px}
+.claim-pair p{background:#f3f0e6;border-left:3px solid #b69b70;margin:0;padding:12px 16px;font:1.08rem/1.45 var(--serif)}
+.debate-sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:26px}
+.debate-side{min-width:0;border-top:3px solid #a48e67;padding-top:15px;overflow-wrap:anywhere}
+.debate-side h2{font-size:1.58rem;margin-top:10px}
+@media(max-width:1000px){nav{gap:14px;font-size:.86rem}}
+@media(max-width:800px){.claim-pair,.debate-sides{grid-template-columns:1fr}.evidence{padding:16px 17px}.evidence blockquote{font-size:1.12rem}nav{font-size:.97rem}}

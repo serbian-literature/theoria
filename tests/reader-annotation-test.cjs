@@ -30,7 +30,7 @@ for(const w of cat.filter(w=>w.en_path)){
   if(edge.test([...node.textContent][0]))assert(!/[\p{L}\p{M}\p{N}_]$/u.test(typeof prior==='string'?prior:prior?.textContent||''),w.id+' start '+node.textContent);
   if(edge.test([...node.textContent].at(-1)))assert(!/^[\p{L}\p{M}\p{N}_]/u.test(typeof next==='string'?next:next?.textContent||''),w.id+' end '+node.textContent);
  }
- const required={T121:['race'],T036:['Dis'],T220:['theism'],T073:['nad','pastiches'],T207:['kmet','kmets']}[w.id];
+ const required={T121:['race'],T036:['Dis'],T220:['Vatican typikon'],T073:['nad','stud'],T207:['kmet','kmets']}[w.id];
  if(required){for(const t of required)assert(terms.has(t),w.id+' missing '+t);const n=nodes.find(n=>n.textContent===required[0]);
  for(const event of ['mouseenter','focus','click']){n.events[event]();assert(body.children.some(e=>e.id==='tip'));n.events.keydown({key:'Escape'});assert(!body.children.some(e=>e.id==='tip'))}
  console.log(w.id,'actual renderer and event handlers passed');}

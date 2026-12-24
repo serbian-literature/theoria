@@ -9,3 +9,5 @@ Static Serbian-first reading room for theoretical works in the Serbian tradition
 - GitHub Pages: Settings → Pages → Deploy from a branch → main, / (root) → Save.
 
 Textual source attribution and rights notes are included per work in the corpus catalogue. The collection aims to reproduce public-domain authorial texts; source transcription contributions may be CC BY-SA. Modern translations with unresolved separate rights are excluded. Incomplete texts and OCR drafts are marked, and scholarly review is still needed.
+
+Browse separate **Categories** (catalogue classifications), **Concepts** (ideas with bilingual source excerpts), and **Debates** (specific opposing propositions with evidence). The evidence indexes are in `corpus/concepts.json` and `corpus/polemics.json`. They are working research indexes, expanded as texts are collated; only actual passages and correctly attributed claims qualify. Yellow tags are reserved for OCR uncertainty. Edition comments are bilingual, and English hover annotations provide missing reader context rather than dictionary definitions.
