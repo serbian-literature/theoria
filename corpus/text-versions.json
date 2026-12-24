@@ -3050,10 +3050,10 @@
   {
     "work_id": "T292",
     "lang": "sr",
-    "path": "corpus/sr/T292.txt",
-    "commit": "3acc0c702458af22ed6acc50ed21eec5b3163c69",
-    "sha256": "1d08e97cf980a6b81f66df28b7bafed0f2480700c8c211fdbe280c900182a85b",
-    "blob_sha": "d2778b7ae99272432dc3c983100fcd4fd4072f4d"
+    "path": "corpus/sr_reading/T292.txt",
+    "commit": "7ae22370dd7f9ae1f24a0b30eae0e3a57fb713c8",
+    "sha256": "9f5ab699a61dd726918ca8a420939262267a49186a16e86c95fdc444e3b27db4",
+    "blob_sha": "f73fe934acdaa8ee704bafa58f438a0cb3ea154f"
   },
   {
     "work_id": "T293",
