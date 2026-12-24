@@ -6520,16 +6520,16 @@
     "death": 1914,
     "title_sr": "Једна књижевна зараза",
     "title_latn": "Jedna književna zaraza",
-    "date_or_collection": "1909",
+    "date_or_collection": "1909 (author-revised edition)",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "Literary fashion",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete 1909 author-lifetime revised review, manually transcribed; signed first printing consulted; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
     "source_edition": "Historical volume 1909, PDF pages 101–116; verified article boundaries against printed titles",
-    "revision_urls": "",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1909-01-01/610",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Једна књижевна зараза (OCR).txt",
     "words": 3008,
@@ -6537,11 +6537,238 @@
     "bytes": 31628,
     "sha256": "ab5288e8685f8945c1b7813d06282757cd50fbc8f9e5a1e9301389141afe2710",
     "sr_path": "corpus/sr/T059.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T059.txt",
+    "translation_status": "complete",
     "source_sha256": "85231c0be58e6dba74fa663cb98c562e036fd28b520590531bed4ed9333f58f3",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All 16 pages manually transcribed. Repeated title and printed pagination removed; section dividers, paragraph structure, quoted verses, all three author notes retained. Earlier signed first printing inspected; confirmed typographical omissions corrected; revised text kept as coherent witness. Historical pathological, ethnoracial and gender rhetoric retained and contextualized in English notes. Independent human review pending.",
+    "sr_reading_path": "corpus/sr_reading/T059.txt",
+    "reading_sha256": "fd54f3581cacb8746b938ddfeb77538c3e797ca36fa178d6491334411fcfae18",
+    "reading_words": 2946,
+    "reading_source_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/101",
+    "reading_scope": "Complete author-revised 1909 review of Sima Pandurović’s Posthumous Honours in Pisci i knjige IV, pp. 97–112 (physical 101–116); all 16 pages manually transcribed. Signed first printing in Srpski književni glasnik XXII/8 (1909), pp. 589–598, visually consulted. The revised text, all verse extracts and all three authorial notes are preserved. Clear typographical omissions corrected against first printing; historical spelling and intentional oddities retained. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит приказ Посмртних почасти Симе Пандуровића у прерађеном ауторском издању Писци и књиге IV (1909), стр. 97–112 (снимци 101–116); ручно преписано свих 16 страна. Првобитни потписани приказ у Српском књижевном гласнику XXII/8 (1909), стр. 589–598, прегледан ради поређења. Сачувани прерађени текст, сви стиховани цитати и све три ауторске фусноте. Очигледни штампарски пропусти исправљени према првом издању; историјски правопис и необична ауторска места задржани. Независна стручна редактура предстоји.",
+    "title_en": "A Literary Contagion",
+    "translation_source_sha256": "fd54f3581cacb8746b938ddfeb77538c3e797ca36fa178d6491334411fcfae18",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Mostar",
+        "note": "A city in Herzegovina, then in Bosnia and Herzegovina under Austro-Hungarian administration. Its Serbian publishing circles reached readers beyond the borders of the Kingdom of Serbia."
+      },
+      {
+        "term": "Little Library",
+        "note": "Mala Biblioteka, the Mostar publishing series that issued Pandurović's first collection. The Serbian name is literally ‘Little Library’."
+      },
+      {
+        "term": "Sima Pandurović",
+        "note": "Sima Pandurović (1883–1960), Serbian poet and critic, an important representative of early twentieth-century Serbian modernism. Skerlić’s review appeared in Srpski književni glasnik in 1909; this translation follows the author's revised Pisci i knjige IV (1909), pp. 97–112."
+      },
+      {
+        "term": "Posthumous Honours",
+        "note": "Posmrtne počasti, Pandurović’s first collection of poetry, published in Mostar in 1908. The title sets the funerary register which Skerlić treats as an emblem of literary fashion."
+      },
+      {
+        "term": "Nirvana",
+        "note": "A Buddhist term for liberation or the cessation of craving and suffering, appropriated by European fin-de-siècle writers in expressions of metaphysical pessimism. Skerlić is discussing a literary title, not expounding Buddhist teaching."
+      },
+      {
+        "term": "De profundis",
+        "note": "Latin ‘out of the depths’, the opening of Psalm 130 (129 in the Vulgate), traditionally associated with penitence, mourning and prayer for the dead."
+      },
+      {
+        "term": "Finale",
+        "note": "Italian-derived musical and literary term for a concluding movement; the critic mocks the recurrence of titles suggesting a final end."
+      },
+      {
+        "term": "Miserere",
+        "note": "Latin ‘have mercy’, the opening of Psalm 51 (50 in the Vulgate) and the title of numerous penitential musical settings."
+      },
+      {
+        "term": "cuckoo's wail",
+        "note": "The Serbian kukavica is a cuckoo, whose name and call are closely associated in regional verse with lamentation; this helps explain Skerlić's wordplay on kuku (‘alas!’)."
+      },
+      {
+        "term": "Mr Pandurović's cocks",
+        "note": "The crowing and lament are treated in the Serbian with a pun on kuku, ‘alas’; the bird call becomes the prevailing mournful refrain."
+      },
+      {
+        "term": "flayed goat",
+        "note": "An allusion to a folk-song image, quoted allusively by Skerlić rather than identified by title. Its homely physical discomfort contrasts with the poet's elevated rhetoric."
+      },
+      {
+        "term": "immortelle",
+        "note": "Smilje, an aromatic everlasting flower, commonly associated with wreaths and with the preservation of dried flowers. The imagery juxtaposes spring roses with funerary flowers."
+      },
+      {
+        "term": "Alfred de Vigny",
+        "note": "Alfred de Vigny (1797–1863), French Romantic poet and novelist. The quoted conclusion is from La Mort du loup (The Death of the Wolf), whose vision of stoic endurance furnishes Skerlić's counterexample to decadent pessimism. The English is translated through Skerlić's Serbian quotation."
+      },
+      {
+        "term": "Leconte de Lisle",
+        "note": "Charles-Marie Leconte de Lisle (1818–1894), leading French Parnassian poet. The English rendering follows Skerlić's Serbian quotation rather than substituting a modern French edition."
+      },
+      {
+        "term": "world-sorrow",
+        "note": "Svetski bol, the equivalent of German Weltschmerz, the Romantic sense of disparity between ideals and the painful conditions of worldly existence."
+      },
+      {
+        "term": "neurasthenia",
+        "note": "A historical medical diagnosis associated with nervous exhaustion. Skerlić draws upon the period's medicalised literary criticism here; his judgments are rhetorical, not reliable psychiatric diagnoses of the poet or his readers."
+      },
+      {
+        "term": "neuropathy",
+        "note": "Used in an early twentieth-century broad sense of nervous disorder, and polemically paired with ‘neurasthenia’; it should not be equated here with a modern specific neurological diagnosis."
+      },
+      {
+        "term": "Celebration",
+        "note": "Svetkovina, a poem imagining lovers liberated from the ordinary constraints of reason; the title can carry the sense of a feast or festive observance."
+      },
+      {
+        "term": "Zmaj's angel",
+        "note": "An allusion to the popular poet Jovan Jovanović Zmaj (1833–1904), whose humorous and children’s verse often employs fantastic moral and comic figures. Skerlić evokes his angel's register of mortals' ‘mad wishes’."
+      },
+      {
+        "term": "cretin",
+        "note": "The period's medical and derogatory vocabulary is reproduced as part of the quoted historical verse, not as acceptable contemporary language for intellectual disability."
+      },
+      {
+        "term": "new shudder",
+        "note": "Compare the French frisson nouveau, ‘new shudder’, famously applied to Baudelaire's poetry by Victor Hugo. Skerlić uses the phrase ironically to question the pursuit of novelty at any price."
+      },
+      {
+        "term": "lunatic asylum",
+        "note": "Historical institutional language. Skerlić's contrast between supposedly normal readers and mental illness is part of his polemic and reflects the period’s stigma, not a medical conclusion."
+      },
+      {
+        "term": "Baudelaire",
+        "note": "Charles Baudelaire (1821–1867), French poet and critic whose experimentation with beauty, urban life, despair and correspondences among the senses profoundly influenced European Symbolism and modernism."
+      },
+      {
+        "term": "Flowers of Evil",
+        "note": "Les Fleurs du mal, Baudelaire’s celebrated collection, first published in 1857. It is invoked by Skerlić as an important model for later decadent poets."
+      },
+      {
+        "term": "pour épater le bon bourgeois",
+        "note": "French: ‘to shock or astonish the respectable bourgeois’. The maxim describes deliberate provocation of conventional taste; here the critic treats it as literary affectation."
+      },
+      {
+        "term": "Young France",
+        "note": "Jeune-France, the flamboyant younger French Romantic literary and artistic milieu of the early 1830s, associated with revolt against bourgeois conventions."
+      },
+      {
+        "term": "pure aestheticism",
+        "note": "Artizam, the doctrine or practice of treating art's aesthetic form as its primary end, associated here with art for art's sake rather than social engagement."
+      },
+      {
+        "term": "Brankovo Kolo",
+        "note": "A Serbian literary periodical published in Sremski Karlovci. The title refers to the poet Branko Radičević; Skerlić cites it as a venue for the young poets he criticises."
+      },
+      {
+        "term": "Štampa",
+        "note": "The name means ‘the Press’. It is cited as the periodical venue for Violet Letters."
+      },
+      {
+        "term": "the vowel o is black",
+        "note": "The same vowel o is printed twice, first black and later red, in both 1909 witnesses. The reading is intentionally retained. Compare Rimbaud's Voyelles, which actually opens ‘A noir, E blanc, I rouge, U vert, O bleu’. Skerlić's polemic does not accurately reproduce those associations."
+      },
+      {
+        "term": "spleen",
+        "note": "In nineteenth-century French literary usage, spleen means gloomy dissatisfaction or melancholy, particularly associated with Baudelaire; Skerlić objects here to the borrowing of such foreign words into Serbian verse."
+      },
+      {
+        "term": "foul weather (?)",
+        "note": "The question mark is Skerlić's own critical annotation of the awkward expression ‘nesnosnoga slota’, not an unresolved transcription mark."
+      },
+      {
+        "term": "foreign words",
+        "note": "The Serbian list consists of learned and foreign borrowings (e.g. dekor, komplot, pejzaž, splin, hipnoza). English uses many of the cognates naturally; the author's criticism concerns their conspicuous register in Serbian."
+      },
+      {
+        "term": "Banal life here has deformed",
+        "note": "The poet's words banalni, deformisao and principi are conspicuous learned borrowings in Serbian. Their English cognates cannot fully reproduce the register that Skerlić objects to."
+      },
+      {
+        "term": "lucida intervalla",
+        "note": "Latin, ‘lucid intervals’; the phrase continues Skerlić's play on the vocabulary of medicine and literary judgment."
+      },
+      {
+        "term": "nationalist youth",
+        "note": "Refers to patriotic youth organising in the years surrounding the 1908 annexation crisis. Skerlić emphasises the apparent contradiction between Pandurović's public activism and his poetic withdrawal."
+      },
+      {
+        "term": "our race",
+        "note": "Skerlić's era often employed rasa in the elastic sense of a nation or people imagined as a historical organism. The language of young and old races is his dated cultural-naturalistic rhetoric, not an accepted biological explanation of literary activity."
+      },
+      {
+        "term": "aquatic flower",
+        "note": "Vodeni cvet can also mean a mayfly; the image of something with ‘no tomorrow’ implies extreme transience. The English preserves the visible floral metaphor without excluding that possible association."
+      },
+      {
+        "term": "Near East",
+        "note": "The elastic geographical vocabulary of the period often placed even southeastern European countries on the margin of ‘the East’. It should not be read as a modern geopolitical classification."
+      },
+      {
+        "term": "rue de la Paix",
+        "note": "The Paris street long associated with luxury fashion, jewellery and couture. The analogy depicts imported literary styles as out-of-date fashion goods."
+      },
+      {
+        "term": "the Louvre",
+        "note": "Here the reference is to the Grands Magasins du Louvre, a famous Paris department store, not the Louvre Museum."
+      },
+      {
+        "term": "Au Bon Marché",
+        "note": "A pioneering Paris department store, now known as Le Bon Marché. Together with the Louvre store, it supplies a metaphor for fashion imported through catalogues."
+      },
+      {
+        "term": "vieux jeu",
+        "note": "French: old-fashioned, behind the times, literally ‘old game’."
+      },
+      {
+        "term": "countries of the Orient",
+        "note": "A historically situated East–West hierarchy. Skerlić imagines literary innovation circulating from Paris to peripheral countries; his sweeping cultural ranking should not be accepted as neutral description."
+      },
+      {
+        "term": "unintelligent feminine frivolity",
+        "note": "A sexist stereotype about women and fashion used in Skerlić’s analogy. It is retained in translation as evidence of the polemic’s period prejudices, not endorsed."
+      },
+      {
+        "term": "radiant South",
+        "note": "A rhetorical contrast between a supposedly vital, sunny southern culture and exhausted Western European literatures; this is Skerlić’s aesthetic and national ideology."
+      },
+      {
+        "term": "Milan Rakić",
+        "note": "Milan Rakić (1876–1938), Serbian poet and diplomat associated with early Serbian modernism. Skerlić credits him with introducing Baudelaire to Serbian poetry."
+      },
+      {
+        "term": "Heine",
+        "note": "Heinrich Heine (1797–1856), German poet, whose lyric verse and irony were influential among earlier generations of Serbian poets."
+      },
+      {
+        "term": "Dušan Malušev",
+        "note": "The young poet whom Skerlić cites from Delo. The Serbian source gives the journal volume and page as vol. 43, p. 147 (1907)."
+      },
+      {
+        "term": "Delo",
+        "note": "Literally ‘Work’, a Serbian literary, scientific and cultural periodical published in Belgrade."
+      },
+      {
+        "term": "Valjevo",
+        "note": "A city in western Serbia. Skerlić presents a local schoolboy’s publication as a possible illustration of Pandurović’s literary influence."
+      },
+      {
+        "term": "sixth-form grammar-school pupil",
+        "note": "A student in the sixth grade of the Serbian gimnazija, an academically oriented secondary school; the term does not mean a sixth-grade primary pupil."
+      },
+      {
+        "term": "Armand Duval",
+        "note": "The protagonist of Alexandre Dumas fils’s La Dame aux camélias (The Lady of the Camellias). Skerlić gives 1852, the year the theatrical adaptation was first performed; the original novel appeared in 1848. He does not disclose the poet’s two actual spelling mistakes here."
+      },
+      {
+        "term": "Lady of the Camellias",
+        "note": "The story of the courtesan Marguerite Gautier and Armand Duval, ending with her death from tuberculosis; the play also inspired Verdi’s La traviata (1853). Skerlić uses it as an example of supposedly old-fashioned pathos."
+      }
+    ]
   },
   {
     "id": "T201",
