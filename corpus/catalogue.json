@@ -1980,11 +1980,11 @@
     "category": "Enlightenment, philosophy and aesthetics",
     "topic": "",
     "acquisition_status": "full_text",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete authored text of all 18 chapters; localized source collation and formatting; not an independently reviewed critical edition.",
     "quality": "Author text transcribed by source; modernized edition, check historical print",
     "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=179",
     "source_edition": "Dositej Endowment / University Library digital TEI of Sabranа dela (2007); complete authored work or separately titled essay, digital pages 179–268; modern editorial notes removed",
-    "revision_urls": "",
+    "revision_urls": "https://digital.bms.rs/ebiblioteka/publications/view/4350",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Доситеј Обрадовић — Мезимац.txt",
     "words": 36043,
@@ -1992,11 +1992,1156 @@
     "bytes": 375212,
     "sha256": "17aab6acdeae1d8c20be86d88358dd5a355f066f58a77aca6cd6be6cc725e7c8",
     "sr_path": "corpus/sr/T242.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T242.txt",
+    "translation_status": "complete",
     "source_sha256": "0921586699f3e2b53369d27692016f50d1ad47962c800dcaed1be84e0c8192d6",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated."
+    "editorial_status": "localized_facsimile_collation_pending_full_review",
+    "editorial_note": "All 16 contiguous raw-text ranges verified; 195 page tokens, 193 pipe artifacts removed; line-break and localized source-verified corrections, original publisher note and missing words restored. Original table of contents recovered. Historic language retained; complete working text, not exhaustive independent collation.",
+    "sr_reading_path": "corpus/sr_reading/T242.txt",
+    "reading_sha256": "2a0a40ffd4bc0d77d2665434ec5445f7e2d60db984756a90ebf477932ee77bf2",
+    "reading_words": 35297,
+    "reading_source_url": "https://pretraziva.rs/browse/mezimac-dos%D1%96tea-obradovica",
+    "reading_scope": "Complete authored work: all 18 chapters, pp.37–230 of the 1818 original, authorial title, recovered original publisher note within Chapter VIII, original two-page table of contents. Digital TEI transcription with layout cleanup, localized comparison against 1818 facsimile and documented restorations. Separate publisher preface by Pavle Solarić, commemorative poem by Arsenije Teodorović, and original subscriber list are publisher/contributor apparatus, not part of Obradović’s authored text, and are not reproduced here. Not exhaustively collated.",
+    "reading_scope_sr": "Целовит Доситејев ауторски текст: свих 18 глава, стр. 37–230 издања 1818, наслов, враћена изворна издавачева напомена у VIII глави и изворни садржај на две стране. Дигитални препис очишћен од прелома и пагинације, делимично упоређен са факсимилом, са документованим допунама. Засебни предговор Павла Соларића, спомен-песма Арсенија Теодоровића и списак претплатника нису Доситејев ауторски текст и нису у овом издању. Потпуно упоређивање са изворником предстоји.",
+    "title_en": "Mezimac (The Favourite)",
+    "translation_source_sha256": "2a0a40ffd4bc0d77d2665434ec5445f7e2d60db984756a90ebf477932ee77bf2",
+    "translation_attribution": "Complete AI-assisted English working translation of Dositej’s 18 authored chapters; reread against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Mezimac (The Favourite)",
+        "note": "Serbian mezimac means a cherished or favourite child. The posthumous collection appeared in 1818 as Part Two of Obradović’s earlier collection of instructive writings; he died in 1811."
+      },
+      {
+        "term": "Pavle Solarić",
+        "note": "Serbian writer, translator and philologist (1779–1821), editor of the posthumous text. The 1818 facsimile places Chapter One after the separate editor’s preliminary material and commemorative poem (physical image 45, printed p. 37)."
+      },
+      {
+        "term": "vernacular",
+        "note": "Prosti dijalekt: the plain speech of the people, in contrast to learned Slavonic literary registers."
+      },
+      {
+        "term": "Quench not the Spirit",
+        "note": "1 Thessalonians 5:19; applied here to literary activity."
+      },
+      {
+        "term": "Homers",
+        "note": "Homer is the name traditionally associated with the Iliad and Odyssey; the author imagines comparable earlier poets whose writings did not survive."
+      },
+      {
+        "term": "Euripides",
+        "note": "Athenian tragic poet (c. 480–406 BCE); the anecdote exemplifies patient revision."
+      },
+      {
+        "term": "Pythagoras's pupils",
+        "note": "The five-year period of silence belongs to ancient traditions of Pythagorean initiation; compare Iamblichus, Life of Pythagoras, ch. 17."
+      },
+      {
+        "term": "my first fable",
+        "note": "The Eagle and the Fox opens Obradović’s Basne (Fables, 1788). The Serbian specimens are preserved because the point concerns their grammar, syntax and rhythm."
+      },
+      {
+        "term": "historical perfect",
+        "note": "Vreme soveršeno istoričesko or opredeljeno: the contrast lies chiefly between the analytic past (učinili su) and shorter narrative verb forms (učine, dogovore se), not between readily equivalent English tenses. The glosses are explanatory."
+      },
+      {
+        "term": "Banat",
+        "note": "Historical region now divided principally between Serbia and Romania, with a small portion in Hungary; Obradović was born in the Banat."
+      },
+      {
+        "term": "printing sheet",
+        "note": "Tabak: sheet of printed paper subsequently folded into a gathering."
+      },
+      {
+        "term": "Servia or Servians",
+        "note": "The older Western spellings reflect intermediary forms; Greek beta came to represent a /v/ sound, as the author explains."
+      },
+      {
+        "term": "Bosnians",
+        "note": "This reflects Obradović’s historical linguistic conception of a people before the formation of modern South Slav national categories; it is not a modern classification of Bosniaks, Croats, Serbs or Montenegrins."
+      },
+      {
+        "term": "Slavonians",
+        "note": "Source Slavi and Slavjani, both historical names for Slavs broadly; the latter does not mean inhabitants of the Croatian region of Slavonia."
+      },
+      {
+        "term": "Bohemians",
+        "note": "Czechs, named for the historical region of Bohemia."
+      },
+      {
+        "term": "Tots in Hungary",
+        "note": "Tót was a historical Hungarian designation commonly applied to Slovaks, and earlier more broadly to Slavic populations."
+      },
+      {
+        "term": "Slavonic language",
+        "note": "The passage blends a conception of common Slavic ancestry with the prestige of learned Slavonic and Russian writing. Modern linguistics distinguishes individual Slavic languages, their reconstructed ancestor and Church Slavonic."
+      },
+      {
+        "term": "Bačka",
+        "note": "Historical region between Danube and Tisza, now mainly within Serbia and Hungary."
+      },
+      {
+        "term": "Syrmia",
+        "note": "Historical region between Danube and Sava, now shared between Serbia and Croatia."
+      },
+      {
+        "term": "Eastern or Roman confession",
+        "note": "Eastern Orthodox or Roman Catholic Christianity. The author’s supra-confessional linguistic conception predates later national categories."
+      },
+      {
+        "term": "Terlaić",
+        "note": "Usually identified as Gavrilo Terlaić (1767–1813), Serbian scholar and writer who worked in the Russian Empire."
+      },
+      {
+        "term": "our bee and our Xenophon",
+        "note": "Xenophon (c. 430–354 BCE) was noted for the sweetness and clarity of his Greek prose and was traditionally called the Attic bee."
+      },
+      {
+        "term": "wondrous sights",
+        "note": "Probably refers to hopes associated with the Serbian national revival and the First Serbian Uprising (1804–1813); the work appeared posthumously in 1818."
+      },
+      {
+        "term": "The Christian law",
+        "note": "Historical rationalist Christian pedagogy; the discussion of childhood reflects the author’s ethical framework rather than modern developmental guidance."
+      },
+      {
+        "term": "Mount Taurus",
+        "note": "The Taurus range is in southern Anatolia; the scene belongs to an imagined Eastern literary setting."
+      },
+      {
+        "term": "the misanthrope",
+        "note": "A person who hates or distrusts humanity. Aza’s progression from injured benefactor to misanthrope to renewed social participation is a moral experiment."
+      },
+      {
+        "term": "para",
+        "note": "A small Ottoman monetary denomination, conventionally forty paras to a kuruş."
+      },
+      {
+        "term": "hodja",
+        "note": "Ottoman Turkish hoca, a teacher or religious scholar, often a Muslim cleric. The fictional character’s response satirises hypocrisy, not Islam generally."
+      },
+      {
+        "term": "tax collector",
+        "note": "Haračlija, a collector of haraç, historically tribute or a tax in the Ottoman polity."
+      },
+      {
+        "term": "Great Mogul",
+        "note": "Historical European term for the ruler of the Mughal Empire in the Indian subcontinent, emblematic here of enormous wealth."
+      },
+      {
+        "term": "ruspias",
+        "note": "Ruspija, a historical gold coin; exact coinage here unspecified."
+      },
+      {
+        "term": "Tartarus and Gehenna",
+        "note": "Tartarus: punitive underworld of Greek mythology; Gehenna: a term for divine punishment in biblical and related traditions. The fictional speaker draws on mixed literary vocabulary."
+      },
+      {
+        "term": "sequins",
+        "note": "Cekin, a historical gold coin associated with the Venetian zecchino and widely circulated in the Mediterranean. Cekini, gold coins (Italian zecchini), especially the celebrated Venetian sequin or ducat."
+      },
+      {
+        "term": "Sheikh al-Islam",
+        "note": "Ottoman title of the senior jurist and religious authority. The fictional assembly belongs to the tale’s satirical framework."
+      },
+      {
+        "term": "mollas",
+        "note": "Muslim scholars or clergy; kadis are judges, and dervishes are members of Sufi religious orders."
+      },
+      {
+        "term": "Koran",
+        "note": "The Qur’an, Islam’s sacred scripture. Emir uses appeals to divine authority to excuse selfishness; the dramatic target is hypocrisy and fatalism, not a factual account of Muslim belief."
+      },
+      {
+        "term": "the justifications of God",
+        "note": "Theodicy: reconciling divine goodness and omnipotence with the existence of evil. The angel appeals to human moral freedom."
+      },
+      {
+        "term": "passionless",
+        "note": "In the author’s moral psychology, emotions and passions make both wrongdoing and virtue possible; removing them eliminates moral merit as well as malice."
+      },
+      {
+        "term": "adoption as a son of God",
+        "note": "Christian theological idiom familiar from Romans 8:15 and Galatians 4:5."
+      },
+      {
+        "term": "their righteousness abideth for ever",
+        "note": "Echoes Psalm 112:3, 9 (Psalm 111 in the Septuagint) and 2 Corinthians 9:9. The source gives a Slavonic formula with a plural possessive."
+      },
+      {
+        "term": "free will",
+        "note": "The angel’s answer presents freedom to choose between good and evil as the ground of moral merit and responsibility."
+      },
+      {
+        "term": "The Book of the Sensitive Man",
+        "note": "This moral tale belongs to the Enlightenment tradition of fictional Eastern settings. It is associated with the French writer François-Thomas-Marie de Baculard d’Arnaud (1718–1805); Dr Nenad Krstić describes the question of whether Obradović translated directly from French or through Russian. The present translation is of Obradović’s Serbian version, not an attempted reconstruction of the French.",
+        "source": "https://digitalna.ff.uns.ac.rs/sites/default/files/db/books/GFF-29.pdf#page=183"
+      },
+      {
+        "term": "Tsu-I",
+        "aliases": [
+          "Tsu-Is",
+          "TSU-I"
+        ],
+        "note": "Cu-I (Цу-И; first edition Цу-Ѵ), Obradović’s transcription of the tale’s term for a philosopher. It is retained as a fictional literary designation rather than treated as an independently verified Chinese term."
+      },
+      {
+        "term": "Ching-Wang",
+        "note": "The hypothetical wise ruler is set in literary China. The names Ching-Wang and Wu-Wang resemble the old European romanizations of the Zhou kings Cheng and Wu, but the chronology, institutions and setting belong to a moral fable, not a historical account."
+      },
+      {
+        "term": "Domitian",
+        "note": "Roman emperor (81–96 CE). The anecdote of his killing flies during his private hours appears in Suetonius, Life of Domitian, 3."
+      },
+      {
+        "term": "viziers",
+        "note": "High officials or ministers in Ottoman and other Islamic governments. The Ottoman imagery illustrates arbitrary power and extortion and shifts the context away from literal Chinese history."
+      },
+      {
+        "term": "a thousand purses",
+        "note": "Kesa, a purse, used here as a monetary reckoning, not simply a bag of unspecified personal effects."
+      },
+      {
+        "term": "Cheu-Kong",
+        "note": "Literary name resembling the old Western romanization of the Duke of Zhou (Zhou Gong), renowned in Confucian tradition as an exemplary statesman. The narrative is not a reconstruction of his biography."
+      },
+      {
+        "term": "Confucius",
+        "note": "Chinese teacher and philosopher (traditionally 551–479 BCE). The tale presents him in the terms of Enlightenment rational morality."
+      },
+      {
+        "term": "bonzes",
+        "note": "An older European designation for Buddhist religious practitioners and monks, via Portuguese and Japanese. Obradović glosses the term as Chinese hermits. This passage is a satirical critique of extreme bodily mortification, not a reliable description of Buddhist practice."
+      },
+      {
+        "term": "faith of the white monkey",
+        "note": "A polemical motif in the imagined Eastern setting, not a verified name or account of a Chinese religious tradition."
+      },
+      {
+        "term": "mandarin",
+        "note": "An older European term for a Chinese civil official or scholar-official. Here Obradović explicitly glosses it as a man of letters."
+      },
+      {
+        "term": "one swallow does not make a spring",
+        "note": "Traditional proverb also found in Aristotle’s Nicomachean Ethics I.7, where a single day or brief period does not establish a happy life."
+      },
+      {
+        "term": "love of self",
+        "note": "This passage distinguishes prudent, far-sighted self-love from short-sighted selfishness, rather than rejecting self-regard in itself; compare Obradović’s treatment in Ethics."
+      },
+      {
+        "term": "most malignant and disastrous sore",
+        "note": "The healing example illustrates an analogy between hidden medicinal properties and unrecognised human capacities. It is a historical literary assertion, not medical guidance."
+      },
+      {
+        "term": "satraps",
+        "note": "Provincial governors in the ancient Persian empire; also a figurative term for oppressive local rulers. The story blends several political vocabularies."
+      },
+      {
+        "term": "aghas",
+        "note": "Aga, an Ottoman title for military or civil officials. The reference to rebellious local authorities also suggests a possible application to the Ottoman Balkans, rather than actual Chinese institutions."
+      },
+      {
+        "term": "Hercules",
+        "note": "The classical hero Heracles, invoked as a model of the liberating ruler who rids the world of dangerous oppressors."
+      },
+      {
+        "term": "Grizhalides",
+        "note": "The first edition reads Грыжалїде (p. 79, physical image 87). This rare form denotes predatory bands in context; it may evoke Balkan brigands, but its precise referent remains uncertain. The unusual historical name is retained."
+      },
+      {
+        "term": "Aferim",
+        "note": "Turkish aferin, a familiar exclamation of approval, 'well done'; widely adopted in Balkan speech."
+      },
+      {
+        "term": "the Emperor's Village",
+        "note": "Carevo Selo: literally 'the Emperor’s Village'. The name can also evoke the Russian Tsarskoye Selo, although that association is interpretative and the narrative is fictional."
+      },
+      {
+        "term": "zephyr",
+        "note": "In classical mythology the gentle west wind, conventionally associated with spring and mild breezes."
+      },
+      {
+        "term": "Peking",
+        "note": "Historical English spelling of Beijing, retained in keeping with the old European setting."
+      },
+      {
+        "term": "repay and render good for evil",
+        "note": "The moral recalls the Christian injunction not to repay evil for evil (Romans 12:17–21), incorporated into this philosophical tale."
+      },
+      {
+        "term": "Fancy",
+        "note": "Mečtanije: imagination or fancy, here personified as the seductive power of self-deception rather than the faculty of artistic imagination in general."
+      },
+      {
+        "term": "Heraclitus",
+        "note": "The tradition of Heraclitus as the weeping philosopher and Democritus as the laughing philosopher contrasts different responses to human folly; see Seneca, On Tranquillity of Mind, 15."
+      },
+      {
+        "term": "Delusion",
+        "note": "Prelest: deceptive charm or spiritual delusion, a term with a long tradition in Orthodox moral and ascetic writing."
+      },
+      {
+        "term": "Vanity",
+        "note": "Sujeta: vanity in the sense of emptiness and illusory worldly glory, not simply pride in outward appearance."
+      },
+      {
+        "term": "mitre",
+        "note": "The distinctive ceremonial headgear of senior clergy. The impostor’s mitre symbolises the abuse of religious and intellectual authority."
+      },
+      {
+        "term": "yardstick",
+        "note": "Aršin, a traditional measure of length, widespread in Ottoman lands; figuratively, the dogmatist measures all things by his own standard."
+      },
+      {
+        "term": "obols",
+        "note": "The 1818 print p. 93 has оболи, apparently referring to obols (small coins), in the rhyming sequence fabule, oboli, parabole. The precise intended sense of the playful phrase is uncertain."
+      },
+      {
+        "term": "old and young women and maidens",
+        "note": "The satire uses conventional gendered stereotypes of eighteenth-century moral literature. These are literary representations, not empirical claims about women."
+      },
+      {
+        "term": "girdle of the goddess Venus",
+        "note": "In Homer’s Iliad 14.214–221, Aphrodite lends Hera an embroidered band containing the powers of love and persuasion. Venus is the Roman equivalent of Aphrodite."
+      },
+      {
+        "term": "little gates of repentance",
+        "note": "The image of narrow gates may recall Matthew 7:13–14 and Luke 13:24; error is escapable through repentance and reason."
+      },
+      {
+        "term": "allegorical truth",
+        "note": "Inoskazajema istina, literally a truth expressed in other words, i.e. conveyed through allegory. The final sentence explicitly invites the reader to interpret rather than take the dream literally."
+      },
+      {
+        "term": "Respect Due to Learning",
+        "note": "Nauke is used in the broad Enlightenment sense of sciences, scholarship and cultivated knowledge; not exclusively the modern natural sciences."
+      },
+      {
+        "term": "rational faculty",
+        "note": "Slovesnost, rational or articulate nature, associated with logos; in this context rational capacity rather than literature."
+      },
+      {
+        "term": "the first and all-wise Cause",
+        "note": "Natural theology: reasoning from observed effects and causes towards a divine first cause."
+      },
+      {
+        "term": "persecution for religion and violent tyranny",
+        "note": "Obradović associates intellectual enlightenment with freedom from religious persecution and arbitrary rule, a central eighteenth-century Enlightenment concern."
+      },
+      {
+        "term": "belles-lettres",
+        "note": "Lepe nauke (“fine sciences”), the cultivated disciplines of literature, rhetoric and the fine arts in eighteenth-century usage."
+      },
+      {
+        "term": "the sun stands at the centre of its planets",
+        "note": "The heliocentric system furnishes an analogy for the enlightened ruler, who diffuses knowledge and justice outward rather than merely exercising power."
+      },
+      {
+        "term": "Lynceus",
+        "note": "A mythological Argonaut reputed to have extraordinarily penetrating sight; Dositej gives the story a rationalising interpretation as mineral prospecting. See Apollonius Rhodius, Argonautica 1.151–155."
+      },
+      {
+        "term": "Alexander, son of Philip",
+        "note": "Alexander the Great (356–323 BCE); traditions of his visit to Achilles’ tomb and envy of Homer are recorded in Plutarch, Alexander 15 and Arrian, Anabasis 1.12; this speech is a literary elaboration."
+      },
+      {
+        "term": "Mentor",
+        "note": "In the Odyssey, Mentor is an Ithacan entrusted with Odysseus’ household; Athena sometimes assumes his guise. The story of his benefactions to Homer belongs to the legendary biographical tradition, not secure history."
+      },
+      {
+        "term": "Minerva",
+        "note": "Roman name for Athena, goddess of wisdom, who guides Telemachus in Homer’s Odyssey."
+      },
+      {
+        "term": "Muse of history",
+        "note": "Clio, one of the nine Muses in Greek mythology. The image here personifies history as the preserver of worthy deeds."
+      },
+      {
+        "term": "Peter the First and Great",
+        "note": "Peter I of Russia (1672–1725), who reorganised the Russian ecclesiastical administration under the Holy Governing Synod in 1721."
+      },
+      {
+        "term": "He who has found wisdom has found life",
+        "note": "Proverbs 8:35. Rendered from Dositej’s wording rather than a modern biblical translation."
+      },
+      {
+        "term": "let your foot tread in his footsteps",
+        "note": "Sirach (Ecclesiasticus) 6:36, on seeking the company of the wise."
+      },
+      {
+        "term": "he who loves darkness hates light",
+        "note": "Compare John 3:19–20. The wording paraphrases the Johannine association of evil with darkness and hatred of the light."
+      },
+      {
+        "term": "Anacharsis, a Tatar by birth",
+        "note": "Anacharsis is described in ancient sources as Scythian; Dositej uses a later geographical ethnonym. The fatal encounter with his brother recalls Herodotus 4.76."
+      },
+      {
+        "term": "cartload of wisdom",
+        "note": "The Serbian proverb contrasts one cart of wisdom with two of folly, warning against the conceit of learning without virtue."
+      },
+      {
+        "term": "priest's piglets",
+        "note": "A satirical proverb about priests’ families, using the expectation that educated parents should have clever children and the comic comparison with livestock."
+      },
+      {
+        "term": "Tower of Babel",
+        "note": "Genesis 11:1–9; confusion of languages and dispersal of people."
+      },
+      {
+        "term": "when kings philosophise",
+        "note": "Plato, Republic 473c–d, on the conjunction of philosophical wisdom and political rule."
+      },
+      {
+        "term": "seven pillars",
+        "note": "Proverbs 9:1 personifies wisdom building a house with seven pillars; Obradović interprets these as practical foundations of public flourishing."
+      },
+      {
+        "term": "Pythagoras",
+        "note": "The tradition that Pythagoras first adopted the term philosopher rather than sage is reported by Diogenes Laertius, Lives 1.12; it is a traditional account, not demonstrable historical fact."
+      },
+      {
+        "term": "sophoi",
+        "note": "Greek plural of sophos, wise or skilled; philosophos literally denotes a lover of wisdom."
+      },
+      {
+        "term": "Isocrates",
+        "note": "Athenian rhetorician (436–338 BCE); compare To Demonicus 19, traditionally transmitted under his name."
+      },
+      {
+        "term": "Cicero",
+        "note": "Compare Tusculan Disputations 4.57 and On Duties 1.153 for definitions of wisdom as knowledge of divine and human things."
+      },
+      {
+        "term": "Harun",
+        "note": "Harun al-Rashid (r. 786–809), Abbasid caliph, celebrated in later literature for the splendour and learning of his court. The dialogue here is a traditional anecdote."
+      },
+      {
+        "term": "One thing I know, that I know nothing",
+        "note": "The traditional Socratic maxim summarises the argument of Plato, Apology 21b–d; not a literal sentence in that form in Plato."
+      },
+      {
+        "term": "I grow old, always learning",
+        "note": "A saying attributed to Solon (fragment 18 West), preserved in ancient literature."
+      },
+      {
+        "term": "Erasmus of Rotterdam",
+        "note": "Dutch humanist (c.1466–1536); Dositej explicitly qualifies the attribution, allowing another contemporary as the speaker. Desiderius Erasmus (c. 1466–1536), Christian humanist and scholar; Dositej repeatedly invokes the example of writers serving future generations."
+      },
+      {
+        "term": "Julius Scaliger",
+        "note": "Julius Caesar Scaliger (1484–1558), Renaissance humanist and author of Poetices libri septem; not his son Joseph Justus Scaliger."
+      },
+      {
+        "term": "the ninth ode in the fourth book and the fourth in the third book",
+        "note": "Horace, Odes 4.9 (to Lollius, on poetry and virtue) and 3.4 (to Calliope); Dositej cites Scaliger’s admiration for these poems."
+      },
+      {
+        "term": "comedies of Aristophanes",
+        "note": "The claim about their survival through a copy in Chrysostom’s library is a traditional learned anecdote, not a complete account of the Byzantine manuscript tradition."
+      },
+      {
+        "term": "Origen",
+        "note": "Christian scholar and theologian (c.185–c.253); his corpus survived only partially, in Greek and in translations. The statement attributing preservation to Chrysostom is Dositej’s account."
+      },
+      {
+        "term": "Greek Eastern Church",
+        "note": "The Eastern Orthodox Church; Dositej means the Greek-rite liturgical tradition."
+      },
+      {
+        "term": "St John of Damascus",
+        "note": "Eighth-century theologian and hymnographer (c.675–c.749), traditionally associated with the development of Byzantine hymnody."
+      },
+      {
+        "term": "Cosmas",
+        "note": "Cosmas of Maiuma, eighth-century hymnographer and bishop, traditionally associated with John of Damascus."
+      },
+      {
+        "term": "these two languages now remain only in books",
+        "note": "An eighteenth-century observation about classical literary Greek and Latin, not a denial of the existence of living Greek or of Latin’s continued scholarly and liturgical use."
+      },
+      {
+        "term": "Mikhani",
+        "note": "Modern Greek μηχανή (michaní), machine, contrivance; compare ancient Greek mēchanē."
+      },
+      {
+        "term": "wooden hand that writes in Vienna",
+        "note": "Mechanical writing automata were a familiar spectacle of eighteenth-century Europe; Friedrich von Knauss exhibited writing devices in Vienna. The allusion is not specific enough to identify the particular device."
+      },
+      {
+        "term": "wooden man who plays draughts",
+        "note": "Dama means draughts/checkers (from Italian dama). The text may refer broadly to celebrated automata such as Wolfgang von Kempelen’s chess-playing figure, but the specific game should not be silently altered."
+      },
+      {
+        "term": "automatic machine",
+        "note": "The debate recalls Enlightenment materialism, especially Julien Offray de La Mettrie’s L’Homme machine (1747); Dositej does not name an individual opponent."
+      },
+      {
+        "term": "machinists",
+        "note": "Dositej’s jocular makiniјani: proponents of the thesis that man is a machine, not machine operators."
+      },
+      {
+        "term": "Janissary",
+        "note": "A member of the Ottoman infantry corps; the hostile stereotype is rhetorical and specific to the author’s historical milieu."
+      },
+      {
+        "term": "sin against the Holy Spirit",
+        "note": "Compare Matthew 12:31–32, here applying the idea to the refusal to acknowledge known truth."
+      },
+      {
+        "term": "Harpax",
+        "note": "A speaking name derived from Greek harpax, meaning grasping or rapacious; the fictional miser represents bondage to avarice. The miser introduced in Chapter VII; the name recalls Greek harpax, rapacious or grasping. In this chapter the printed form is Arpagas."
+      },
+      {
+        "term": "Twelve per hundred",
+        "note": "A rate of twelve percent, as in the calculation of interest."
+      },
+      {
+        "term": "Kyr Damis",
+        "note": "Kyr, from Greek κύριος, a title of respect (Mr or Sir); Damis is a fictional portrait of indolent wealth."
+      },
+      {
+        "term": "sans façon",
+        "note": "French: informally, without ceremony or constraint."
+      },
+      {
+        "term": "Saprelot",
+        "note": "An antiquated French exclamation, saprelotte or sapristi; the passage satirises superficial acquisition of French manners."
+      },
+      {
+        "term": "Morbleu, parbleu, sacrebleu",
+        "note": "French minced oaths, euphemistic modifications of expressions invoking God."
+      },
+      {
+        "term": "Selinda",
+        "note": "A fictional young woman; the critique is directed at upbringing and vanity rather than the intrinsic capacity of women for reason."
+      },
+      {
+        "term": "Without toil there is no learning",
+        "note": "A Serbian proverbial rhyme: Bez muke nema nauke."
+      },
+      {
+        "term": "neither cold nor hot",
+        "note": "Revelation 3:15–16; the lukewarmness of the church of Laodicea metaphorically applied to indifference."
+      },
+      {
+        "term": "temperament",
+        "note": "Temperament here means constitution of the body, in the traditional physiological and moral sense, not a modern diagnostic category."
+      },
+      {
+        "term": "various humours",
+        "note": "Historical humoral physiology; the author mocks the pedant who theorises rather than helping the sick."
+      },
+      {
+        "term": "Nego majorem, probo minorem",
+        "note": "Latin scholastic disputation formula: “I deny the major premise; I prove the minor premise.” The pedant insists on syllogistic language regardless of circumstances."
+      },
+      {
+        "term": "philosophy of machines",
+        "note": "Makonomudrije/makinomudrije, a humorous coinage evoking philosophical wisdom and mechanical thinking."
+      },
+      {
+        "term": "black and red teeth",
+        "note": "An allusion to cultural traditions of tooth blackening and colouring, historically widespread in parts of Asia. The author's aesthetic judgement and assumption that tooth whiteness alone determines health are not modern dental or anthropological conclusions."
+      },
+      {
+        "term": "rational soul",
+        "note": "Slovesna duša, a term in the older Christian philosophical vocabulary for the soul endowed with reason."
+      },
+      {
+        "term": "tu brutto Matija",
+        "note": "Italian: 'you ugly/naughty Matija'; the author's example reflects Italian-speaking Trieste. The 1818 publisher's explanatory note, missing in the digital text, has been restored."
+      },
+      {
+        "term": "Gypsies lie",
+        "note": "A historical anti-Roma stereotype, reproduced to convey the author's words rather than as a factual claim. The Roma are an ethnic group; mendacity is not an ethnic characteristic."
+      },
+      {
+        "term": "He lies like a Gypsy",
+        "note": "A prejudicial historical Serbian expression quoted by the author; the modern self-designation Roma is preferred."
+      },
+      {
+        "term": "Zemun",
+        "note": "At the time a Habsburg frontier town across the Sava from Ottoman Belgrade, today within Belgrade."
+      },
+      {
+        "term": "Sheikh-ul-Islam",
+        "note": "The Ottoman empire's chief religious and legal authority, from Arabic shaykh al-islām."
+      },
+      {
+        "term": "Kizlar Agha",
+        "note": "Ottoman Turkish Kızlar Ağası, the chief eunuch of the imperial harem."
+      },
+      {
+        "term": "pashas of three tails",
+        "note": "Horse-tail standards (tuğ) denoted rank in Ottoman official and military hierarchy; three tails were a mark of high distinction."
+      },
+      {
+        "term": "Dardanelles",
+        "note": "The strait linking the Aegean to the Sea of Marmara, and by extension the fortified positions guarding its passage. The joke rests on the boaster mistaking this place-name for persons."
+      },
+      {
+        "term": "those who dig a pit for us",
+        "note": "Compare Proverbs 26:27 and Psalm 7:15–16, which express the principle that an evildoer may suffer his own intended harm."
+      },
+      {
+        "term": "exterminated by every means",
+        "note": "The text contains severe historical punitive imagery. It is the author's rhetoric about public wrongdoing, not a statement of modern criminal justice norms."
+      },
+      {
+        "term": "Telemachus",
+        "note": "François Fénelon's Les Aventures de Télémaque (1699), a prose work combining fable, instruction and political criticism."
+      },
+      {
+        "term": "Marmontel",
+        "note": "Jean-François Marmontel (1723–1799), French Enlightenment man of letters, author of Contes moraux and other didactic fiction."
+      },
+      {
+        "term": "Gil Blas de Santillane",
+        "note": "Alain-René Lesage's picaresque novel Histoire de Gil Blas de Santillane (1715–1735)."
+      },
+      {
+        "term": "Robinson",
+        "note": "Daniel Defoe's Robinson Crusoe (1719), frequently imitated and adapted for moral instruction."
+      },
+      {
+        "term": "Kotzebue",
+        "note": "August von Kotzebue (1761–1819), German playwright whose sentimental and moral comedies enjoyed widespread European popularity."
+      },
+      {
+        "term": "Draga Teodorović",
+        "note": "Trieste merchant Dragutin Teodorović, Dositej's close friend. This identity and the names of the children are supplied in the publisher's original footnote on printed p. 132."
+      },
+      {
+        "term": "old Aesop",
+        "note": "Aesop, legendary ancient Greek fabulist. Compare the traditional fable of the sheep and pig (Perry Index 505 in the broadly related tale of the pig and sheep), whose details circulate in variant forms."
+      },
+      {
+        "term": "Charon's boat",
+        "note": "In Greek mythology Charon ferries the dead across the waters of the underworld."
+      },
+      {
+        "term": "consumption, some flux or a putrid fever",
+        "note": "Historical disease vocabulary: jektika denotes wasting illness, especially tuberculosis; protisli suggests flux or purging, and putrid fever was an early modern category encompassing various serious febrile illnesses. The surrounding historical discussion should not be read as modern medical advice."
+      },
+      {
+        "term": "a frail, disabled and sickly life",
+        "note": "The author expresses a historical value judgement about illness and disability, not an objective assessment of the worth of a person's life."
+      },
+      {
+        "term": "savage and barbarous ones",
+        "note": "The author's Enlightenment-era hierarchy of societies, not a modern ethnographic classification."
+      },
+      {
+        "term": "wisdom is grey hair to men",
+        "note": "Wisdom of Solomon 4:9, in context associating venerable age with understanding rather than years."
+      },
+      {
+        "term": "honourable age",
+        "note": "Wisdom of Solomon 4:8. In Orthodox and Catholic Bibles the work is part of the Old Testament; it belongs to the Apocrypha in many Protestant editions."
+      },
+      {
+        "term": "Jesus Sirach",
+        "note": "Jesus ben Sirach, author of the Wisdom of Sirach (Ecclesiasticus); this quotation paraphrases Sirach 25:2."
+      },
+      {
+        "term": "Thy will be done",
+        "note": "Matthew 6:10, the Lord's Prayer; compare Matthew 26:42."
+      },
+      {
+        "term": "of light or of darkness",
+        "note": "Compare 1 Thessalonians 5:5 and Ephesians 5:8."
+      },
+      {
+        "term": "chosen vessels with Paul",
+        "note": "Acts 9:15 identifies Paul as a chosen vessel; compare 2 Timothy 2:20–21 on vessels of honour and dishonour."
+      },
+      {
+        "term": "Good and faithful servant",
+        "note": "Matthew 25:21, 23, in the parable of the talents. Dositej's adaptation contrasts temporal with eternal stewardship."
+      },
+      {
+        "term": "Better had it been for him never to have been born",
+        "note": "Compare Matthew 26:24 and Mark 14:21; the author adapts the biblical woe to his moral argument."
+      },
+      {
+        "term": "timely suspicion",
+        "note": "The author distinguishes prudent precautions against credible danger from excessive or groundless distrust, the vice discussed in the rest of the chapter."
+      },
+      {
+        "term": "may the Powers bind him",
+        "note": "A formula invoking the heavenly angelic Powers against Satan; the original reads sile ga sapele."
+      },
+      {
+        "term": "black bile",
+        "note": "Traditional humoral medicine associated an excess of black bile (Greek melaina cholē) with melancholy. The passage uses this historical model and should not be read as a modern diagnosis of distrust or mental illness."
+      },
+      {
+        "term": "The rider is the mind",
+        "note": "A longstanding analogy of reason governing bodily desires; compare Plato's charioteer image in Phaedrus 246a–254e, although no direct attribution is made here."
+      },
+      {
+        "term": "Love is strong as death",
+        "note": "Song of Songs 8:6–7. The author adapts the image of love which cannot be drowned or quenched by the waters."
+      },
+      {
+        "term": "brigands and robbers with a banner",
+        "note": "The reference invokes armed companies of brigands (haramije) in the historical Balkan setting. The author contrasts their potential conversion to public service with ingrained dishonesty."
+      },
+      {
+        "term": "bats and owls",
+        "note": "Traditional moral imagery of nocturnal animals. Their portrayal as cunning and deceitful reflects the author's metaphor, not literal moral characteristics of animals."
+      },
+      {
+        "term": "throne of Themis",
+        "note": "Themis, the Greek divinity personifying divine order and justice. The parenthetical interpretation of the name is the author's own."
+      },
+      {
+        "term": "contagious leprosy",
+        "note": "An historical figurative description of the spread of moral vice, not a medical description of Hansen's disease."
+      },
+      {
+        "term": "second decade of chapters",
+        "note": "The opening of Chapter XI, the second group of ten chapters envisioned by the author; the surviving work ends with Chapter XVIII."
+      },
+      {
+        "term": "laconic brevity",
+        "note": "Laconic derives from Laconia, the territory of Sparta, whose inhabitants were proverbial for terse, pointed speech."
+      },
+      {
+        "term": "Chivalrous gentleness",
+        "note": "Viteško nezlobije: literally knightly absence of malice, here the deliberate restraint of someone powerful enough to retaliate, rather than passivity born of fear."
+      },
+      {
+        "term": "Do not be a sheep to everyone",
+        "note": "A Serbian proverb warning against indiscriminate submissiveness: Ne budi svakom ovca, da te ne izede kurjak."
+      },
+      {
+        "term": "Woe to the feet beneath a foolish head",
+        "note": "Serbian proverb, Teško nogama pod ludom glavom. Dositej gives a humorous counterexample to illustrate how a maxim depends on its context."
+      },
+      {
+        "term": "roasted quails to fly into his dish",
+        "note": "A proverbial image of effortless gratification; compare the European folk motif of cooked birds flying into one's mouth in the land of plenty."
+      },
+      {
+        "term": "princess of Phrygia",
+        "note": "Phrygia was an ancient region of central Anatolia. The tale is didactic rather than a verified biographical incident."
+      },
+      {
+        "term": "Epidaurus",
+        "note": "Ancient city in the Peloponnese, renowned for the healing sanctuary of Asclepius."
+      },
+      {
+        "term": "Aesculapius",
+        "note": "Latin name of Asclepius, Greek god of medicine, traditionally son of Apollo and (through Apollo) grandson of Zeus, called Jupiter in Roman mythology."
+      },
+      {
+        "term": "You are healthy; I have nothing to cure in you",
+        "note": "A moral anecdote about failing to put knowledge into practice. The fictional physician's denial of illness is not a basis for dismissing actual symptoms or a substitute for medical care."
+      },
+      {
+        "term": "The prayer of a good patriot",
+        "note": "An example of balanced moral qualities: generosity without extravagance, religious devotion without superstition, and so on. Patriotism here is tied to the ethical character of citizens."
+      },
+      {
+        "term": "honey on the tongue, but venom in the heart",
+        "note": "A Serbian rhyming expression: U očima lep pogled, na jeziku med, a u srcu jed."
+      },
+      {
+        "term": "towards everyone, security",
+        "note": "Bezbedstvije, an older term for safety or security; the compressed maxim gives conduct that makes others safe or free of fear as the universal duty."
+      },
+      {
+        "term": "One hand washes the other",
+        "note": "A widely shared proverb (Latin manus manum lavat). The Serbian continuation, 'and both together wash the face,' stresses cooperation for mutual advantage."
+      },
+      {
+        "term": "an ass in a lion's skin",
+        "note": "Traditional Aesopic fable of the ass trying to pass itself off as a lion, exposed by its braying."
+      },
+      {
+        "term": "an imperial effigy",
+        "note": "The image of a sovereign stamped on a coin. Here the stamp cannot make counterfeit metal genuine, any more than rank confers intrinsic worth."
+      },
+      {
+        "term": "quicksilver",
+        "note": "Mercury, formerly used in medicine and chemical experiments. The analogy is historical; mercury is toxic."
+      },
+      {
+        "term": "A poor man, a ready lie",
+        "note": "The author interprets this old proverb (Ubog muž, gotova laž) as criticism of idleness, but the implication that poverty necessarily entails dishonesty is prejudicial."
+      },
+      {
+        "term": "Idleness and Negligence",
+        "note": "Personifications in an allegorical genealogy; the man's name Dangubac denotes a person who wastes time, rendered here as Idler."
+      },
+      {
+        "term": "God alone is at the perfect measure",
+        "note": "The expression Sam je bog na kararu uses karar, from Ottoman Turkish via Arabic qarār, connoting right measure, settledness or equilibrium. The author explains it as divine perfection."
+      },
+      {
+        "term": "Bosnian Turks",
+        "note": "A historical regional usage for Bosnian Muslims in the Ottoman period, not an assertion of their modern ethnic identity."
+      },
+      {
+        "term": "make gold out of other minerals",
+        "note": "The alchemical search for transmutation. Modern nuclear transformations can change elements, but the chemical techniques envisaged by early alchemists could not do so."
+      },
+      {
+        "term": "devour the houses of widows",
+        "note": "Compare Mark 12:40 and Luke 20:47, condemning those who exploit widows under a guise of piety."
+      },
+      {
+        "term": "sons of wrath, perdition",
+        "note": "Compare Ephesians 2:3 on children of wrath and John 17:12 on the son of perdition."
+      },
+      {
+        "term": "with interest and increase",
+        "note": "The author uses an inheritance metaphor: the knowledge and moral wisdom of a generation should be increased before transmission to descendants."
+      },
+      {
+        "term": "emulation leads to success",
+        "note": "Podražanije is positive imitation or emulation, distinguished from envy; compare the treatment of emulation and envy in Dositej's Ethics."
+      },
+      {
+        "term": "righteous Job",
+        "note": "Job 17:14. Dositej adapts the biblical words about corruption and worms into a three-part appeal to humility."
+      },
+      {
+        "term": "not on sand",
+        "note": "Matthew 7:24–27, the parable of the wise and foolish builders; compare Luke 6:47–49."
+      },
+      {
+        "term": "dew of heavenly wisdom",
+        "note": "Biblical imagery of the life-giving dew (compare Deuteronomy 32:2); the author combines this with the figure of spiritual treasures."
+      },
+      {
+        "term": "attributes of God",
+        "note": "The chapter draws a distinction between God's infinite attributes and humanity's capacity to participate in those attributes to a finite degree through rational and virtuous action."
+      },
+      {
+        "term": "a just and good emperor",
+        "note": "The example reflects Dositej's Enlightenment conception of legitimate monarchy as benevolent and just government."
+      },
+      {
+        "term": "brigands and extortioners",
+        "note": "The printed terms aramije and križalije evoke bandits; the second is an unusual historical designation of uncertain precise scope, rendered contextually."
+      },
+      {
+        "term": "male and female sex",
+        "note": "The author expressly addresses both young men and young women, notable in the context of early nineteenth-century programmes of national education."
+      },
+      {
+        "term": "a hundredfold saving fruit",
+        "note": "Matthew 13:8, 23, the parable of the sower. Compare Luke 8:8."
+      },
+      {
+        "term": "The Turks oppressed and tormented our forefathers",
+        "note": "The author is addressing Serbian youth in the context of struggle against Ottoman rule; the historical usage of Turks here concerns political oppression, not a judgement about people of Turkish ethnicity today."
+      },
+      {
+        "term": "Brood of vipers",
+        "note": "Matthew 3:7 and Luke 3:7 ('wrath to come'); compare Matthew 23:33. Dositej adapts the warning to a corrupted younger generation."
+      },
+      {
+        "term": "We went through fire and water",
+        "note": "Psalm 66:12 (65:12 in Septuagint/Orthodox numbering). The rendering follows the author's Church Slavonic wording, ending in repose."
+      },
+      {
+        "term": "Hector",
+        "note": "Hector, Patroclus and Achilles are principal figures of the Iliad; the siege of Troy is the remembered setting of the author’s youthful reading."
+      },
+      {
+        "term": "post-horses",
+        "note": "Horses changed periodically at post stations, enabling rapid travel without time to observe places carefully."
+      },
+      {
+        "term": "Saul among the prophets",
+        "note": "Biblical proverb arising from Saul unexpectedly prophesying among the prophets (1 Samuel 10:11–12). Dositej modestly disclaims expertise."
+      },
+      {
+        "term": "Terlajićs",
+        "note": "Grigorije Trlajić (1766–1811), Serbian author and scholar whose career was spent partly in Russia."
+      },
+      {
+        "term": "Stojkovićs",
+        "note": "Atanasije Stojković (1773–1832), Serbian writer, scientist and professor, also active in Russia."
+      },
+      {
+        "term": "man of Arad",
+        "note": "A reference by locality to a contemporary writer; the identity is not established here."
+      },
+      {
+        "term": "Great Events from Small Causes",
+        "note": "Dositej gives the German title in Serbian phonetic transcription; exact bibliographic identification of the little book remains unverified."
+      },
+      {
+        "term": "Genoese",
+        "note": "Genoa and Venice were medieval maritime republics and commercial rivals; the quarrel of the porters is presented as a remembered anecdote rather than an independently verified cause of their wars."
+      },
+      {
+        "term": "a million Persians",
+        "note": "The large figures traditionally associated with the Persian Wars vary widely; this is Dositej’s historical example, not an established modern numerical estimate."
+      },
+      {
+        "term": "dominus frater",
+        "note": "Latin for “lord brother,” used jocularly of a person who insists on speaking for everyone."
+      },
+      {
+        "term": "Phoenicians",
+        "note": "The Phoenician alphabet was highly influential in the history of writing; writing itself long predates it. Dositej reflects the historical understanding of his period."
+      },
+      {
+        "term": "Herodotus",
+        "note": "Greek historian of the fifth century BCE. His distinction here as father of history is traditional; the assertion that his contemporaneous reports are invariably reliable is Dositej’s historical judgement."
+      },
+      {
+        "term": "Schröckh",
+        "note": "Johann Matthias Schröckh (1733–1808), German historian and author of historical textbooks, including general histories."
+      },
+      {
+        "term": "Polybius",
+        "note": "Greek historian (c. 200–118 BCE), important source for Rome and Carthage. He was not a contemporary of Marcus Atilius Regulus in the strict chronological sense: Regulus died in the third century BCE. Dositej’s methodological point about source comparison remains clear."
+      },
+      {
+        "term": "Regulus",
+        "note": "Roman consul and commander captured by Carthage during the First Punic War. The story of his torture was transmitted through later Roman traditions, whose reliability Dositej questions."
+      },
+      {
+        "term": "Freinshemius",
+        "note": "Johann Freinsheim (1608–1660), classical scholar who composed Latin supplements reconstructing missing books of Livy."
+      },
+      {
+        "term": "Horace",
+        "note": "Roman poet (65–8 BCE); the story of Regulus is the subject of Odes 3.5."
+      },
+      {
+        "term": "contentment",
+        "note": "Zadovoljstvo includes both satisfaction or pleasure in particular actions and an enduring state of moral contentment. Context determines the nuance."
+      },
+      {
+        "term": "Petrarch",
+        "note": "Francesco Petrarca (1304–1374), Italian poet whose Canzoniere celebrates Laura."
+      },
+      {
+        "term": "destruction of Constantinople",
+        "note": "The conquest of Constantinople in 1453 and the movement of Byzantine scholars and manuscripts to western Europe; the development of Renaissance learning was a much broader process."
+      },
+      {
+        "term": "Guyet",
+        "note": "The text names a Frenchman Gjuje, here tentatively rendered Guyet. The story of the introduction of mulberries under Louis IX, and the claim of one ancestor for all European mulberries, belong to the author’s historical anecdote, not verified botanical history."
+      },
+      {
+        "term": "livres",
+        "note": "The livre was a pre-Revolutionary French monetary unit. Dositej supplies a contemporary conversion into florins. The sums are historical claims as printed."
+      },
+      {
+        "term": "Adam of the mulberry kind",
+        "note": "Biblical Adam serves as the emblematic first ancestor of a lineage."
+      },
+      {
+        "term": "Lord's Prayer",
+        "note": "The prayer beginning Our Father (Matthew 6:9–13); here the invocation illustrates gratitude for the tree’s imagined economic benefits."
+      },
+      {
+        "term": "He that formed the eye, shall he not see?",
+        "note": "Psalm 94:9 (93:9 in Septuagint numbering)."
+      },
+      {
+        "term": "count the drops of rain",
+        "note": "Compare Sirach 1:2, questioning who can number rain, sea sand and the days of eternity."
+      },
+      {
+        "term": "Nos poma natamus",
+        "note": "Latin, “We apples are swimming,” a jocular expression for self-importance, associated with a fable in which an inferior object floats alongside apples and claims kinship."
+      },
+      {
+        "term": "Tamerlane",
+        "note": "Timur (1336–1405), Central Asian conqueror. Dositej adduces a historical horror anecdote for a moral argument against vicious gratification; its factual detail is not independently verified."
+      },
+      {
+        "term": "as much as he desires",
+        "note": "These remarks on food, drink and health express period moral philosophy and are not present-day medical advice."
+      },
+      {
+        "term": "science of morals",
+        "note": "Nauka narava: systematic moral instruction, the teaching of character and conduct."
+      },
+      {
+        "term": "black as white",
+        "note": "The contrast establishes that comfortable sociability must not override moral truthfulness."
+      },
+      {
+        "term": "good-natured courtesy",
+        "note": "Dositej treats voluntary restraint and consideration for other speakers as practical virtues rather than as mere etiquette."
+      },
+      {
+        "term": "lead the dance",
+        "note": "Kolovođa, literally a leader of the kolo or circle dance; figuratively, the person who leads the company or dominates conversation."
+      },
+      {
+        "term": "What is truth?",
+        "note": "Compare Pilate’s question in John 18:38."
+      },
+      {
+        "term": "moral truthfulness",
+        "note": "Naravna istinost, sincerity or correspondence between what one thinks and what one says, distinguished here from the objective truth of a proposition."
+      },
+      {
+        "term": "I am that I am, and I change not",
+        "note": "A combination of language from Exodus 3:14 and Malachi 3:6."
+      },
+      {
+        "term": "fox with his tail cut off",
+        "note": "Aesopic fable: the tailless fox attempts to persuade others to cut off theirs."
+      },
+      {
+        "term": "Nathanael",
+        "note": "In John 1:47, Jesus describes Nathanael as an Israelite in whom there is no guile."
+      },
+      {
+        "term": "image and likeness of God",
+        "note": "Genesis 1:26–27; Dositej connects the divine image with reason and moral perfection."
+      },
+      {
+        "term": "Wish and do to others",
+        "note": "The Golden Rule, compare Matthew 7:12 and Luke 6:31; Dositej presents it as a universal moral principle beyond confessional divisions."
+      },
+      {
+        "term": "Show me thy faith by thy works!",
+        "note": "Compare James 2:18; Dositej insists that conduct rather than inherited confession establishes moral worth."
+      },
+      {
+        "term": "Galileo",
+        "note": "Galileo Galilei (1564–1642), astronomer and physicist, cited as an exemplar of reasoned rather than coerced assent."
+      },
+      {
+        "term": "Copernicus",
+        "note": "Nicolaus Copernicus (1473–1543), mathematician and astronomer associated with the heliocentric system."
+      },
+      {
+        "term": "Newton",
+        "note": "Isaac Newton (1642–1727), mathematician and natural philosopher."
+      },
+      {
+        "term": "Locke",
+        "note": "John Locke (1632–1704), English philosopher associated with empiricism and religious toleration."
+      },
+      {
+        "term": "My soul slumbered from despondency",
+        "note": "Psalm 119:28 (118:28 in Septuagint numbering); the wording follows the traditional Slavonic version."
+      },
+      {
+        "term": "mandrake",
+        "note": "A plant linked in older medical and folkloric tradition with soporific effects. The image here is proverbial, not advice for its use. The reference draws on proverbial beliefs about the plant’s soporific powers. The author’s remark is satirical, not medical advice."
+      },
+      {
+        "term": "lordly idlers",
+        "note": "Beglučki dembeli: Ottoman-derived vocabulary for idle persons living like begs or gentlemen."
+      },
+      {
+        "term": "thou hast much goods laid up for many years",
+        "note": "The parable of the rich fool, Luke 12:19–20; Dositej’s following line also paraphrases the divine answer."
+      },
+      {
+        "term": "demigods",
+        "note": "Classical heroes sometimes honoured as semidivine figures; courage alone is contrasted with morally justified courage."
+      },
+      {
+        "term": "Marcus Aurelius",
+        "note": "Roman emperor (161–180 CE) and Stoic philosopher; an emblem of humane government in Enlightenment moral discourse."
+      },
+      {
+        "term": "Nero, Caligula",
+        "note": "Roman emperors traditionally invoked as tyrants in moral exempla. The passage contrasts kinds of courage rather than presenting historical biographies."
+      },
+      {
+        "term": "good Titus",
+        "note": "Roman emperor Titus (79–81 CE), whose favourable reputation in Roman literature makes him an example of a good ruler here."
+      },
+      {
+        "term": "We wrestle not against flesh and blood",
+        "note": "Ephesians 6:12; the “rulers of darkness” are interpreted as moral evils."
+      },
+      {
+        "term": "Filelfo",
+        "note": "Francesco Filelfo (1398–1481), Italian humanist and scholar of Greek."
+      },
+      {
+        "term": "Theodore Gaza",
+        "note": "Byzantine Greek humanist (c. 1400–1475), active in Renaissance Italy; Dositej groups him with the disseminators of learning after Constantinople."
+      },
+      {
+        "term": "Epirote tyrant",
+        "note": "Almost certainly Ali Pasha of Ioannina (c. 1740–1822), a powerful Ottoman provincial ruler. The wealth attributed here is the author’s contemporary report."
+      },
+      {
+        "term": "Knox",
+        "note": "Vicesimus Knox (1752–1821), English essayist and moralist. The chapter cited is Essay 134, On the Genius of Erasmus."
+      },
+      {
+        "term": "rational bee",
+        "note": "A metaphor of gathering knowledge for posterity; the writer is valuable through benefit conferred on others even if personally imperfect."
+      },
+      {
+        "term": "uncreated Being",
+        "note": "Nesozdano jestestvo: theological description of God as uncreated, in contrast to created nature."
+      },
+      {
+        "term": "secular clergy",
+        "note": "Sveenštenstvo mirsko: here parish or non-monastic clergy, not clergy opposed to religion."
+      },
+      {
+        "term": "Wealth avails not a foolish son",
+        "note": "The original is an instructive two-line Slavonic verse; the translation preserves its couplet form."
+      },
+      {
+        "term": "Venetian Dalmatia",
+        "note": "Dalmatian territories under Venetian rule until the fall of the Venetian Republic in 1797, where Dositej spent some of his youth."
+      },
+      {
+        "term": "raise up nothing from the dunghill",
+        "note": "Compare 1 Samuel 2:8 and Psalm 113:7–8 (112:7–8 in Septuagint numbering)."
+      },
+      {
+        "term": "istina",
+        "note": "Dositej connects Serbian istina (truth) with jeste (“is”), using the apparent relationship to explain truth as correspondence to what is. This is his philosophical word derivation, not a complete historical etymology."
+      },
+      {
+        "term": "tower from close at hand",
+        "note": "The square tower appearing round from afar exemplifies the influence of position and perspective upon apparent contradictions."
+      },
+      {
+        "term": "two entirely different and discordant souls",
+        "note": "An ethical metaphor for internal conflict between reason and passion, not a literal assertion of two separate immaterial souls."
+      },
+      {
+        "term": "Posidippus",
+        "note": "Greek comic poet Posidippus, traditionally credited with the pessimistic epigram in Greek Anthology 9.359. Dositej presents a prose rendering in Serbian."
+      },
+      {
+        "term": "Metrodorus",
+        "note": "The answering optimistic poem is attributed to Metrodorus in the Greek Anthology 9.360. Dositej identifies him as an Athenian philosopher; the identification of the epigrammatist with a particular ancient philosopher is uncertain."
+      },
+      {
+        "term": "the smith of his own happiness or unhappiness",
+        "note": "Traditional proverb, comparable to the Latin dictum faber est suae quisque fortunae (each is the maker of his own fortune)."
+      },
+      {
+        "term": "grafted in different ways",
+        "note": "The gardener’s grafted tree illustrates the limits of a judgment based on only one aspect or point of view."
+      },
+      {
+        "term": "golden contentment",
+        "note": "In this concluding statement, all knowledge and enlightenment are subordinated to human happiness, humane feeling and good conduct."
+      },
+      {
+        "term": "Publisher's Preface",
+        "note": "The 1818 volume has a separate preface by publisher Pavle Solarić (printed pp. 1–32), a poem by Arsenije Teodorović (pp. 33–36), and a subscriber list after the table of contents. They are publisher/contributor apparatus rather than Obradović’s authored chapters. All eighteen chapters of the author, printed pp. 37–230, the authorial title and the original publisher note within Chapter VIII are included here; the original two-page table of contents is reproduced.",
+        "source": "https://pretraziva.rs/browse/mezimac-dos%D1%96tea-obradovica"
+      }
+    ]
   },
   {
     "id": "T247",
@@ -9048,11 +10193,11 @@
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete 1913 collected text manually transcribed; signed 1913 first print compared; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
     "source_edition": "Pisci i knjige VI (1913), printed pp. 105–128; aggregate Pretraživa scan physical pp. 449–472. Volume title page verified.",
-    "revision_urls": "",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-01-01/231",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Нови омладински листови и наш нови нараштај (OCR).txt",
     "words": 4408,
@@ -9060,11 +10205,478 @@
     "bytes": 49743,
     "sha256": "42c817b9b89fe75690ab8ba512a9416b938b776920ff54dba4d9194d89994d48",
     "sr_path": "corpus/sr/T219.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T219.txt",
+    "translation_status": "complete",
     "source_sha256": "7d3da2e5fea9742ea37e9c1844db791388ee5c5b6b5abac7a67dd53b7a23962e",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All 24 pages manually transcribed, 13 first-print pages compared; corrected corrupt OCR and several clear printing errors, retained revised dates and textual differences. Historical ethnonational claims and rhetoric contextualized in English notes.",
+    "sr_reading_path": "corpus/sr_reading/T219.txt",
+    "reading_sha256": "43d6eaa37526554c0d00206a55c23f13b3de6ef804edaac20a1aefac88f40d9f",
+    "reading_words": 4254,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Entire author-revised essay in Pisci i knjige VI (1913), pp.105–128 (physical 449–472), all 24 pages manually transcribed. All 13 pages of signed first printing (Srpski književni glasnik XXX, 1913, pp.212–224) compared; later authorial revisions retained. All four bibliographical headings, five section separators, quotations and verse preserved. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит ауторски прерађен оглед из Писци и књиге VI (1913), стр. 105–128 (снимци 449–472), ручно преписане све 24 стране. Упоређено свих 13 страна потписаног првотиска (Српски књижевни гласник XXX, 1913, стр. 212–224); сачуване ауторске измене. Сачувани библиографски наслови, раздели и цитати. Независна стручна редактура предстоји.",
+    "title_en": "New Youth Journals and Our New Generation",
+    "translation_source_sha256": "43d6eaa37526554c0d00206a55c23f13b3de6ef804edaac20a1aefac88f40d9f",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Srpska Omladina",
+        "note": "Serbian Youth, a Sarajevo periodical established in September 1912. The book edition of this essay is Pisci i knjige VI (1913), pp. 105–128; the signed first printing appeared in Srpski književni glasnik XXX (1913), pp. 212–224."
+      },
+      {
+        "term": "Smailaga Ćemalović",
+        "note": "The Muslim proprietor named in the journal's masthead; the suffix aga reflects an Ottoman honorific."
+      },
+      {
+        "term": "Đorđe Pejanović",
+        "note": "The editor named by Skerlić in the masthead."
+      },
+      {
+        "term": "Sarajevo",
+        "note": "Capital of Bosnia and Herzegovina, occupied by Austria-Hungary in 1878 and formally annexed in 1908."
+      },
+      {
+        "term": "Novi Srbin",
+        "note": "The New Serb, a periodical directed at Serbian secondary-school pupils educated in Hungary."
+      },
+      {
+        "term": "Sombor",
+        "note": "A town in Bačka, then in the Hungarian half of Austria-Hungary, now in Serbia."
+      },
+      {
+        "term": "Etudiants serbo-croates en Suisse",
+        "note": "The Geneva association of Serbian and Croatian students. The 1913 book dates Union to 1912, while the first printing of the essay gives 1913; the book's bibliographical heading is retained."
+      },
+      {
+        "term": "Milosch Stanoyévitch",
+        "note": "French rendering of Miloš Stanojević, identified in the masthead as a student of letters and the journal's editor."
+      },
+      {
+        "term": "Naprednjak",
+        "note": "The Progressive, published at Šibenik in Dalmatia from 1911, initially a Croatian Progressive party paper and subsequently associated with the united youth movement."
+      },
+      {
+        "term": "Nejunačkome vremenu u prkos",
+        "note": "The periodical's motto, ‘In defiance of an unheroic age!’, retained as printed in the bibliography."
+      },
+      {
+        "term": "Slavophilism",
+        "note": "An intellectual current emphasizing the affinity and distinctiveness of Slavic peoples; it took varied political and religious forms in nineteenth-century Europe."
+      },
+      {
+        "term": "Saint Vuk",
+        "note": "Vuk Stefanović Karadžić (1787–1864), reformer of Serbian literary language and orthography and collector of folk literature. The epithet reflects reverence among his youthful supporters."
+      },
+      {
+        "term": "liberty, equality and fraternity",
+        "note": "The three ideals associated with the French Revolution, adopted in various ways by European liberal and national movements."
+      },
+      {
+        "term": "Slavjanka",
+        "note": "An almanac of the Serbian youth in the 1840s; its title evokes the Slav world."
+      },
+      {
+        "term": "Neven-Sloge",
+        "note": "Literally ‘marigold of concord’ or ‘marigold of unity’, another early Serbian youth almanac."
+      },
+      {
+        "term": "Society for Serbian Progress",
+        "note": "Društvo Srpskog Napretka, an association active during the revolutionary period of 1848."
+      },
+      {
+        "term": "Napredak",
+        "note": "Progress, the journal listed by Skerlić as appearing in Karlovci and Zemun during the 1848–49 revolution."
+      },
+      {
+        "term": "Karlovci and Zemun",
+        "note": "Sremski Karlovci and Zemun, towns then in the Habsburg lands, important to Serbian cultural and political life."
+      },
+      {
+        "term": "Revolution",
+        "note": "The European revolutions of 1848–1849, including revolution in the Habsburg monarchy and the Serbian national movement in its southern territories."
+      },
+      {
+        "term": "Danilo Medaković",
+        "note": "Danilo Medaković (1819–1881), Serbian historian, publicist and editor."
+      },
+      {
+        "term": "Licejka",
+        "note": "Student almanac associated with the Belgrade Lyceum. The dates in this book edition are retained; they vary from the periodical first printing."
+      },
+      {
+        "term": "Preodnica",
+        "note": "A Serbian student literary publication listed by Skerlić both as an 1863 almanac and as a journal of 1873–1874."
+      },
+      {
+        "term": "Svetozar Miletić",
+        "note": "Svetozar Miletić (1826–1901), leading Serbian liberal politician and founder of the newspaper Zastava."
+      },
+      {
+        "term": "Zastava",
+        "note": "The Flag, influential Novi Sad newspaper founded in 1866."
+      },
+      {
+        "term": "Ljubomir Kaljević",
+        "note": "Ljubomir Kaljević (1841–1907), Serbian liberal politician and editor of Srbija."
+      },
+      {
+        "term": "Mlada Srbadija",
+        "note": "Young Serbia, the official journal of the United Serbian Youth."
+      },
+      {
+        "term": "Pobratimstvo",
+        "note": "Brotherhood, the title of several publications of Belgrade student associations."
+      },
+      {
+        "term": "Higher School",
+        "note": "Velika škola, the Belgrade institution established in 1863 and succeeded by the University of Belgrade in 1905."
+      },
+      {
+        "term": "United Serbian Youth",
+        "note": "Ujedinjena omladina srpska, a cultural and political movement founded in 1866. Later groups attempted to revive its organization and ideals."
+      },
+      {
+        "term": "Academic Youth",
+        "note": "University students, rather than academic faculty, are meant in the contemporary usage."
+      },
+      {
+        "term": "Narodna Misao",
+        "note": "National Thought, Zagreb publication of the united Croatian and Serbian academic youth."
+      },
+      {
+        "term": "Slovenski Jug",
+        "note": "Slavic South, a publication and movement concerned with South Slavic cooperation."
+      },
+      {
+        "term": "Omladinski Glasnik",
+        "note": "Youth Herald, a periodical of Serbian students in Vienna."
+      },
+      {
+        "term": "Pobeda",
+        "note": "Victory, a Radical student journal. Its book-edition dates are retained despite a variant in the periodical printing."
+      },
+      {
+        "term": "Oslobođenje and Demokrat",
+        "note": "Liberation and Democrat, political youth periodicals of 1908."
+      },
+      {
+        "term": "Nacionalna Borba",
+        "note": "National Struggle, a Nationalist youth periodical listed for 1908."
+      },
+      {
+        "term": "Zora",
+        "note": "Dawn, a recurrent name in Serbian student culture. Skerlić mentions several generations or local incarnations of student organizations and journals bearing it."
+      },
+      {
+        "term": "Croat-Serb Coalition",
+        "note": "The political alliance formed in 1905, advocating cooperation between Croatian and Serbian political groups in the Habsburg lands."
+      },
+      {
+        "term": "historic year 1912",
+        "note": "The First Balkan War began in 1912. Skerlić writes during that upheaval and celebrates Serbian military and political successes from a contemporary nationalist viewpoint; the judgments in this essay are not neutral accounts of the war."
+      },
+      {
+        "term": "Cross and Crescent",
+        "note": "Symbols of Christianity and Islam. Skerlić condemns religious interpretations of contemporary national conflicts, while advocating his own Serbian and Serbo-Croatian programme."
+      },
+      {
+        "term": "national orientation of Muslim youth",
+        "note": "The author advocates a particular Serbian national identification for Bosnian Muslims. This is a contested historical nationalist position, not a statement of modern identity. Bosniak, Serbian, Croatian and other identities cannot be assigned on the basis of faith, language or ancestry."
+      },
+      {
+        "term": "Osman Đikić",
+        "note": "Osman Đikić (1879–1912), Bosnian Muslim poet, writer and activist associated with the Serbian national movement and cultural and educational activity."
+      },
+      {
+        "term": "same blood",
+        "note": "The language of blood and stock belongs to Skerlić's historical nationalist rhetoric. It neither establishes common biological ancestry nor overrides the distinct self-identification of the groups he discusses."
+      },
+      {
+        "term": "beys",
+        "note": "Begovi, a social elite in Ottoman and post-Ottoman Bosnia. The title bey/beg was used for officials, notables and landholders."
+      },
+      {
+        "term": "Hadži Hamid Svrzo",
+        "note": "Hadži is an honorific indicating that its bearer has made a pilgrimage. The individual is cited as a contributor to Srpska Omladina."
+      },
+      {
+        "term": "national awakening of the Muslim part of our people",
+        "note": "Skerlić's formulation of an assimilationist aspiration; it represents his political programme in 1913, not the self-description of all Bosnian Muslims."
+      },
+      {
+        "term": "P. Slijepčević",
+        "note": "Pero Slijepčević (1888–1964), Serbian writer, literary historian and critic from Herzegovina."
+      },
+      {
+        "term": "more perfect eastern dialect",
+        "note": "The phrase alludes to advocacy of the Ekavian pronunciation associated with Belgrade. Claims of the greater perfection of a dialect are prescriptive historical judgments, not linguistic facts."
+      },
+      {
+        "term": "French-English punctuation",
+        "note": "The author contrasts punctuation guided by sense and rhetorical structure with grammatical conventions attributed to German usage; this is the period's characterization, not a universal modern distinction."
+      },
+      {
+        "term": "Borivoje Jevtić",
+        "note": "Borivoje Jevtić (1894–1959), writer and publicist associated with the Bosnian youth movement."
+      },
+      {
+        "term": "Carlyle",
+        "note": "Thomas Carlyle (1795–1881), Scottish essayist and historian. The translated aphorism is quoted as conveyed by Jevtić, rather than asserted as a verified English original."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "Stara Srbija was a historically variable Serbian political and geographic designation for Ottoman territories, commonly including Kosovo and adjacent districts. It is not a modern administrative designation."
+      },
+      {
+        "term": "systematically exterminated",
+        "note": "Skerlić's wartime characterization of violence and persecution against Serbs in Ottoman territory. It is retained as the author's claim, not independently verified here; the First Balkan War also involved grave violence and displacement affecting multiple communities."
+      },
+      {
+        "term": "Hungary",
+        "note": "The Kingdom of Hungary within Austria-Hungary; its pre-1918 territory and borders differed markedly from those of present-day Hungary."
+      },
+      {
+        "term": "gymnasia",
+        "note": "Academic secondary schools (gimnazije), not institutions for athletic training."
+      },
+      {
+        "term": "most numerous and nationally most conscious",
+        "note": "Skerlić's claim of Serbian primacy in Southeastern Europe is political rhetoric, not a verified demographic comparison."
+      },
+      {
+        "term": "Adam Pribićević",
+        "note": "Adam Pribićević (1880–1957), Serbian writer, politician and advocate of rural and democratic reform."
+      },
+      {
+        "term": "national upheaval of 1908",
+        "note": "Austria-Hungary's formal annexation of Bosnia and Herzegovina in October 1908 precipitated a diplomatic crisis and intensified mobilization among Serbs and South Slavic youth."
+      },
+      {
+        "term": "Auteuil and Longchamp",
+        "note": "Paris racecourses; their mention satirizes students' preoccupation with horse racing."
+      },
+      {
+        "term": "Vila",
+        "note": "Literally ‘fairy’, a name for a Geneva youth association or publication in Skerlić's account."
+      },
+      {
+        "term": "Milton",
+        "note": "John Milton (1608–1674), English poet and polemicist. The attribution is as quoted by the journal Union, not an independently authenticated Milton quotation."
+      },
+      {
+        "term": "Jovan Cvijić",
+        "note": "Jovan Cvijić (1865–1927), Serbian geographer whose work on the Balkan peninsula was influential in contemporary debates over ethnicity and borders."
+      },
+      {
+        "term": "Gaston Gravier",
+        "note": "French geographer and writer on Serbia and Balkan affairs."
+      },
+      {
+        "term": "Balkan Alliance",
+        "note": "The alliance of Serbia, Montenegro, Bulgaria and Greece against the Ottoman Empire formed in 1912."
+      },
+      {
+        "term": "Albanian Question",
+        "note": "The diplomatic dispute over Albanian independence and boundaries during the Balkan Wars. Competing claims in contemporary Serbian and European writing must not be understood as authoritative descriptions of Albanian identity or sovereign rights."
+      },
+      {
+        "term": "Third Italy",
+        "note": "A contemporary designation for modern unified Italy following ancient Rome and the medieval and Renaissance eras; here a symbol of vigorous national renewal."
+      },
+      {
+        "term": "Augustin Ujević",
+        "note": "Augustin (Tin) Ujević (1891–1955), Croatian poet and essayist."
+      },
+      {
+        "term": "Vladimir Čerina",
+        "note": "Vladimir Čerina (1891–1932), Croatian writer and publicist associated with radical South Slavic youth politics."
+      },
+      {
+        "term": "United National Youth",
+        "note": "A network of nationalist and South Slavic youth activists pursuing unity before the First World War; its participants and programmes were not uniform."
+      },
+      {
+        "term": "Val of Split",
+        "note": "Val (‘Wave’), a short-lived publication of the Dalmatian youth."
+      },
+      {
+        "term": "Biblioteka za naciju",
+        "note": "Library for the Nation, a series of pamphlets associated with Naprednjak."
+      },
+      {
+        "term": "Beograd bez maske",
+        "note": "Belgrade Without a Mask, Čerina's booklet about Belgrade in the autumn of 1912."
+      },
+      {
+        "term": "Dimitrije Mitrinović",
+        "note": "Dimitrije Mitrinović (1887–1953), Bosnian-born essayist and intellectual, active in the early South Slavic youth movement."
+      },
+      {
+        "term": "empty white columns",
+        "note": "Blank spaces can reflect press censorship and the removal of material; this is the implication of Skerlić's reference to obstacles."
+      },
+      {
+        "term": "Ivo Vojnović",
+        "note": "Ivo Vojnović (1857–1929), dramatist associated with Dubrovnik and South Slavic literary culture."
+      },
+      {
+        "term": "Dubrovačka Trilogija",
+        "note": "Dubrovnik Trilogy, Vojnović's dramatic cycle about the decline of the old Republic of Ragusa."
+      },
+      {
+        "term": "The Death of the Mother of the Jugovićs",
+        "note": "Smrt Majke Jugovića, Vojnović's play based on the Kosovo epic tradition, distinct from the traditional folk ballad."
+      },
+      {
+        "term": "New Sorbonne",
+        "note": "The reformed French university system attacked by conservative critics of contemporary higher education in the early twentieth century."
+      },
+      {
+        "term": "Agathon",
+        "note": "A collective pseudonym of Henri Massis and Alfred de Tarde, authors of Les Jeunes Gens d'aujourd'hui (1913), a survey of the young French generation."
+      },
+      {
+        "term": "Émile Henriot",
+        "note": "Émile Henriot (1889–1961), French novelist, poet and critic."
+      },
+      {
+        "term": "Gaston Riou",
+        "note": "Gaston Riou (1883–1958), French writer and later advocate of European cooperation; the essay discusses his Aux écoutes de la France qui vient."
+      },
+      {
+        "term": "Stradija",
+        "note": "Radoje Domanović's satirical fictional country (1902), emblematic of suffering and political absurdity; its name suggests ‘land of suffering’."
+      },
+      {
+        "term": "Božidar Knežević",
+        "note": "Božidar Knežević (1862–1905), Serbian philosophical writer; his Misli (Thoughts) appeared in 1902."
+      },
+      {
+        "term": "De Profundis",
+        "note": "Latin for ‘out of the depths’, opening words of Psalm 130 in the Vulgate (Psalm 129). Here among titles evoking fin-de-siècle pessimism."
+      },
+      {
+        "term": "Miserere",
+        "note": "Latin for ‘have mercy’, traditionally the opening of Psalm 51 (Psalm 50 in the Vulgate); a title evoking penitence and lament."
+      },
+      {
+        "term": "Nirvana",
+        "note": "The Buddhist concept of liberation from suffering and rebirth was frequently assimilated in European fin-de-siècle writing to imagery of extinction or withdrawal. Skerlić satirizes that literary usage."
+      },
+      {
+        "term": "Ivan Meštrović",
+        "note": "Ivan Meštrović (1883–1962), Croatian sculptor whose early Kosovo-inspired works became symbols of South Slavic political and artistic activism."
+      },
+      {
+        "term": "Prince Marko",
+        "note": "Marko Kraljević, a historical medieval ruler and epic hero. Skerlić refers to Meštrović's monumental sculptural representation."
+      },
+      {
+        "term": "Golgotha",
+        "note": "The site of Christ's crucifixion, here a metaphor for collective suffering and survival."
+      },
+      {
+        "term": "Nikolaj Velimirović",
+        "note": "Nikolaj Velimirović (1881–1956), Serbian Orthodox theologian, preacher and later bishop."
+      },
+      {
+        "term": "Milan Rakić",
+        "note": "Milan Rakić (1876–1938), Serbian poet and diplomat whose Kosovo poems draw upon historical and epic traditions."
+      },
+      {
+        "term": "Aleksa Šantić",
+        "note": "Aleksa Šantić (1868–1924), poet from Mostar praised for patriotic and socially engaged verse."
+      },
+      {
+        "term": "Veljko Petrović",
+        "note": "Veljko Petrović (1884–1967), Serbian poet and prose writer; Skerlić cites his Rodoljubive pesme (Patriotic Poems)."
+      },
+      {
+        "term": "Mirko Korolija",
+        "note": "Mirko Korolija (1886–1934), Dalmatian Serbian poet. Canzoni is the Italian plural of canzone, a song or lyric poem."
+      },
+      {
+        "term": "Pčinja, the Lab, the Ibar and the Vardar",
+        "note": "Rivers of the central and southern Balkans. Skerlić's celebratory description concerns the First Balkan War and expresses his contemporary patriotic outlook, not a general account of its consequences."
+      },
+      {
+        "term": "right of the fist",
+        "note": "A calque of Faustrecht, the principle that brute force determines right; the expression evokes medieval feuding and political violence."
+      },
+      {
+        "term": "Teutonic knights",
+        "note": "The medieval German military religious orders and the wider eastward expansion of German power are invoked polemically. The historical campaigns and identities of the affected Baltic and Slavic populations were complex."
+      },
+      {
+        "term": "four great wars",
+        "note": "A contemporary rhetorical reckoning rather than an enumerated list in the text; Skerlić stresses the instability preceding the First World War."
+      },
+      {
+        "term": "Heine",
+        "note": "Heinrich Heine (1797–1856), German poet and essayist; the paraphrase is Skerlić's."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet and politician. La Marseillaise de la paix (1841) advocates international human fraternity."
+      },
+      {
+        "term": "a stock capable of life",
+        "note": "Rasa (‘race’ or ‘stock’) and the metaphor of a national organism reflect the historical vocabulary of ethnonational thought, not a modern scientific category. The distinction between an author's historical nationalism and contemporary identities is crucial."
+      },
+      {
+        "term": "Lukijan Mušicki",
+        "note": "Lukijan Mušicki (1777–1837), Serbian poet, scholar and Orthodox bishop. Skerlić cites the maxim Teško meni bez mene!"
+      },
+      {
+        "term": "Sokol movement",
+        "note": "The ‘Falcon’ gymnastic and civic movement, founded in Prague in 1862 and influential among South Slavic national movements."
+      },
+      {
+        "term": "Dositej Obradović",
+        "note": "Dositej Obradović (c. 1739–1811), Serbian Enlightenment author, educational reformer and advocate of reason and learning."
+      },
+      {
+        "term": "Rotten West",
+        "note": "A polemical phrase for anti-Western cultural attitudes, rejected by Skerlić in favour of modernization."
+      },
+      {
+        "term": "eleven million people",
+        "note": "The book edition gives eleven million while the first printing gives ten and a half million. This historical estimate and the assertion of a single national soul are Skerlić's political argument, not validated demographic findings."
+      },
+      {
+        "term": "distinguo",
+        "note": "Latin ‘I distinguish’, a scholastic formula introducing a distinction in argument. Here it is used dismissively."
+      },
+      {
+        "term": "Moors, Jews and Papists",
+        "note": "A historically charged comparison with religious conflict and persecution in Iberia. ‘Papists’ is a derogatory designation for Roman Catholics; the analogy is Skerlić's polemic, not a balanced account of Spanish or Bosnian history."
+      },
+      {
+        "term": "Serbo-Croat is for them",
+        "note": "Skerlić insists on a single Serbo-Croatian national identity, expressed through an unhyphenated compound. The unusual juxtaposition/composition distinction appears in both printings. This is a historical political aspiration, not a modern ethnolinguistic fact: Serbian and Croatian identities and standard languages are recognized in their own right."
+      },
+      {
+        "term": "Serbocroatian-Slovenian public",
+        "note": "The deliberate compound spelling reflects the movement's ideology of Serbian-Croatian unity combined with solidarity with Slovenians."
+      },
+      {
+        "term": "Tadija of Senj",
+        "note": "Senjanin Tadija, a hero of the South Slavic oral epic tradition associated with the Adriatic town of Senj."
+      },
+      {
+        "term": "Jovan of Kotari",
+        "note": "Kotarac Jovane, an epic figure associated with Kotari in northern Dalmatia. The verse expresses attrition of a chosen band; it is quoted in the essay."
+      },
+      {
+        "term": "martyrs",
+        "note": "Skerlić's praise reflects his contemporary view of youth activism. The essay does not establish that later violent actions were justified; no specific identities are supplied in this passage."
+      },
+      {
+        "term": "Lazare Carnot",
+        "note": "Lazare Nicolas Marguerite Carnot (1753–1823), French revolutionary statesman, military administrator and mathematician, known as the ‘organizer of victory’."
+      }
+    ]
   },
   {
     "id": "T221",
@@ -9690,16 +11302,16 @@
     "death": 1914,
     "title_sr": "Обнова наше родољубиве поезије",
     "title_latn": "Obnova naše rodoljubive poezije",
-    "date_or_collection": "1909",
+    "date_or_collection": "1908 (1909 collected edition)",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "National lyric",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete revised 1909 collected text manually transcribed; signed 1908 first print compared; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 117–135; verified article boundaries against printed titles",
-    "revision_urls": "",
+    "source_edition": "Pisci i knjige IV (1909), pp. 113–131; aggregate scan physical 117–135.",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1908-07-01/849",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Обнова наше родољубиве поезије (OCR).txt",
     "words": 3518,
@@ -9707,11 +11319,318 @@
     "bytes": 36755,
     "sha256": "e72515274bc9746b9ec4e7749f8cd438780ca6622036df2448214557f77c80e1",
     "sr_path": "corpus/sr/T060.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T060.txt",
+    "translation_status": "complete",
     "source_sha256": "a91d078b839e8ff6b2d56f4488741c8aaae65678be2bc24c89bafee6692f3afc",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All 19 pages manually transcribed, all 13 first-print pages compared. Corrected corrupt Cyrillic, Russian epigraph, page citations (23–24, 67–68, 563), removed folios and running titles; preserved later revisions, historical language, quotations and notes. Historical rhetoric contextualized.",
+    "sr_reading_path": "corpus/sr_reading/T060.txt",
+    "reading_sha256": "4f975eb4d0adeec83e2ea715f9ab36481b90740cc33148835c9019788185ff7b",
+    "reading_words": 3482,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "reading_scope": "Entire author-revised essay in Pisci i knjige IV (1909), pp. 113–131 (physical 117–135), all 19 pages manually transcribed. All 13 pages of signed first printing (Srpski književni glasnik XXI, 1908, pp.826–838) compared; later authorial revisions retained. All quoted verse, section separators, printed omissions, and six author notes preserved. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит ауторски прерађен оглед из Писци и књиге IV (1909), стр. 113–131 (снимци 117–135), ручно преписано свих 19 страна. Упоређено свих 13 страна потписаног првотиска (Српски књижевни гласник XXI, 1908, стр. 826–838); сачуване ауторске измене. Сачувани стихови, раздели, означена изостављања и шест ауторских напомена. Независна стручна редактура предстоји.",
+    "title_en": "The Renewal of Our Patriotic Poetry",
+    "translation_source_sha256": "4f975eb4d0adeec83e2ea715f9ab36481b90740cc33148835c9019788185ff7b",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "sixties of the last century",
+        "note": "The 1860s. This essay was first printed in 1908; the date of the collection Pisci i knjige IV is 1909."
+      },
+      {
+        "term": "Italian and the German",
+        "note": "The processes of national unification: the Kingdom of Italy was proclaimed in 1861 and the German Empire in 1871."
+      },
+      {
+        "term": "Turkey",
+        "note": "In this historical context, the Ottoman Empire, whose rule still extended over much of southeastern Europe."
+      },
+      {
+        "term": "Young Serbia",
+        "note": "Mlada Srbadija is Skerlić's designation for the patriotic cultural generation surrounding the United Serbian Youth (Ujedinjena omladina srpska), established in 1866."
+      },
+      {
+        "term": "Dušan's God",
+        "note": "Stefan Dušan, king of Serbia from 1331 and emperor from 1346 to 1355. His reign was a recurring symbol of medieval greatness in nineteenth-century Serbian Romanticism. Here Skerlić criticizes its elevation into religious nationalism."
+      },
+      {
+        "term": "Golgotha",
+        "note": "The site of Christ's crucifixion. The four-century Serbian Golgotha is a religious metaphor for the period of Ottoman rule, not a precise chronology."
+      },
+      {
+        "term": "Ljubomir P. Nenadović",
+        "note": "Ljubomir Nenadović (1826–1895), poet, travel writer and diplomat."
+      },
+      {
+        "term": "Arise, Marko",
+        "note": "An invocation of Prince Marko (Marko Kraljević), a medieval ruler celebrated in South Slavic oral epic traditions."
+      },
+      {
+        "term": "Ognjeslav Utješenović Ostrožinski",
+        "note": "Ognjeslav Utješenović (1817–1890), poet, politician and public official in the Habsburg lands. His pen name refers to his native Ostrožin."
+      },
+      {
+        "term": "The hour... the hour",
+        "note": "Ora is an archaic borrowing for ‘hour’ or ‘time’; the cry urges immediate action."
+      },
+      {
+        "term": "Đura Jakšić",
+        "note": "Đura Jakšić (1832–1878), Serbian Romantic poet, dramatist and painter. Skerlić contrasts his early martial rhetoric with his later social verse."
+      },
+      {
+        "term": "Tyrtaeus",
+        "note": "Ancient Greek elegiac poet associated with Spartan martial poetry in the seventh century BCE; hence Skerlić's adjective ‘Tyrtaean’."
+      },
+      {
+        "term": "Serbdom",
+        "note": "Srpstvo, a nineteenth-century term denoting Serbian collective identity and solidarity. Skerlić is quoting a periodical's critique of stock patriotic vocabulary."
+      },
+      {
+        "term": "Vukalović",
+        "note": "Luka Vukalović (1823–1873), leader of uprisings against Ottoman rule in Herzegovina."
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Svetozar Marković (1846–1875), Serbian socialist thinker and literary critic who advocated socially engaged realism and criticized Romantic idealization."
+      },
+      {
+        "term": "misfortunes of 1876",
+        "note": "The Serbian–Ottoman war of 1876, whose military setbacks frustrated expectations of liberation."
+      },
+      {
+        "term": "Congress of Berlin",
+        "note": "The diplomatic congress of 1878 recognized Serbian independence while Austria-Hungary was authorized to occupy Bosnia and Herzegovina, among other territorial settlements."
+      },
+      {
+        "term": "year 1885",
+        "note": "The Serbo-Bulgarian War of 1885, a setback for Serbia."
+      },
+      {
+        "term": "Laza K. Lazarević",
+        "note": "Laza Lazarević (1851–1891), physician and major Serbian realist short-story writer."
+      },
+      {
+        "term": "Medo Pucić",
+        "note": "Medo Pucić (1821–1882), poet and intellectual from Dubrovnik, active in South Slavic cultural life."
+      },
+      {
+        "term": "Vojislav J. Ilić",
+        "note": "Vojislav Ilić (1862–1894), influential Serbian poet whose polished verse and satirical writing helped mark a departure from Romanticism.",
+        "aliases": [
+          "Vojislav Ilić"
+        ]
+      },
+      {
+        "term": "Jovan Dučić",
+        "note": "Jovan Dučić (1871–1943), Serbian poet and diplomat, associated with modernist aesthetics. The poem cited here is presented in the version quoted in Skerlić's 1909 essay."
+      },
+      {
+        "term": "Sima Pandurović",
+        "note": "Sima Pandurović (1883–1965), Serbian modernist poet and critic. The excerpts translated here are those already quoted in the public-domain 1908–1909 essay, not a later edition of his poetry."
+      },
+      {
+        "term": "Nationalist Youth",
+        "note": "The Nationalist Youth (Nacionalistička omladina) of the early twentieth century. Skerlić connects it to the patriotic liberal tradition of the 1860s; the historical party label should not be equated automatically with present-day movements."
+      },
+      {
+        "term": "Olympian indifference",
+        "note": "A figure of speech referring to the lofty remoteness of the Greek gods of Olympus."
+      },
+      {
+        "term": "Aleksa Šantić",
+        "note": "Aleksa Šantić (1868–1924), Serbian poet from Mostar in Herzegovina, praised here for his socially engaged and compassionate patriotic poetry."
+      },
+      {
+        "term": "our entire stock",
+        "note": "Skerlić's word rasa (‘race’ or ‘stock’) expresses an early twentieth-century ethnonational understanding of collective ancestry and culture, not modern biological or demographic knowledge. His regional essentialism is historically situated. The essay also explicitly repudiates ideas of ethnic supremacy and xenophobia.",
+        "aliases": [
+          "our stock",
+          "a people's stock",
+          "entire stock"
+        ]
+      },
+      {
+        "term": "Stay Here",
+        "note": "Ostajte ovdje, Šantić's poem urging people not to emigrate from their homeland, associated with the departures of Bosnian Muslims under Austro-Hungarian rule."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904), Serbian Romantic poet, physician and editor; Zmaj was his pen name."
+      },
+      {
+        "term": "this year in Mostar",
+        "note": "The reference is to 1908, the year of first publication of Skerlić's essay in Srpski književni glasnik XXI (pp. 826–838); the collected book appeared in 1909."
+      },
+      {
+        "term": "Nadson",
+        "note": "Semyon Yakovlevich Nadson (1862–1887), Russian lyric poet whose humanitarian verse and early death made him an emblem of suffering and moral commitment. Skerlić quotes the epigraph in pre-reform Russian spelling."
+      },
+      {
+        "term": "Before the Crucifix",
+        "note": "Pred Raspećem, Šantić's poem about Christ and solidarity with suffering humanity. The row of dashes is an omission already marked in Skerlić's quoted passage."
+      },
+      {
+        "term": "Victor Hugo",
+        "note": "Victor Hugo (1802–1885), French Romantic poet and novelist, whom Skerlić invokes for a humanitarian conception of poetic vocation."
+      },
+      {
+        "term": "people-as-nation",
+        "note": "Narod-nacija versus narod-puk: Skerlić deliberately distinguishes the nation as an abstraction from actual common people. This contrast is central to the essay."
+      },
+      {
+        "term": "The Ploughman and The Earth",
+        "note": "Ratar and Zemlja, poems by Đura Jakšić. Veljko Petrović's distinct poem also titled Ratar is discussed below."
+      },
+      {
+        "term": "Constantinople",
+        "note": "Carigrad, the traditional Serbian name for Constantinople (now Istanbul). Dušan's armies marching on the Byzantine capital represent the grand historical imagery Skerlić contrasts with present hardship."
+      },
+      {
+        "term": "Russian Populists",
+        "note": "Narodniki, Russian intellectuals who idealized or sought solidarity with the peasantry. Their movement crystallized in the 1860s and 1870s, with antecedents in the 1850s to which Skerlić refers."
+      },
+      {
+        "term": "muzhik",
+        "note": "Russian mužik, traditionally a peasant or rural commoner."
+      },
+      {
+        "term": "Before the Huts",
+        "note": "Pred kolibama, the Šantić poem cited by Skerlić in discussing labour and poverty."
+      },
+      {
+        "term": "The Fishermen",
+        "note": "Ribari, Šantić's poem pledging solidarity with fishermen."
+      },
+      {
+        "term": "Veljko Petrović",
+        "note": "Veljko Petrović (1884–1967), Serbian poet and fiction writer. His poems here are translated as quoted by Skerlić in 1908–1909; their later collected versions are not imported."
+      },
+      {
+        "term": "Mileta Jakšić",
+        "note": "Mileta Jakšić (1869–1935), Serbian poet celebrated for nature and intimate lyric poetry."
+      },
+      {
+        "term": "old Vojvodina",
+        "note": "The historical Serbian cultural region north of the Sava and Danube, then in the Hungarian part of Austria-Hungary, not the boundaries of the present autonomous province."
+      },
+      {
+        "term": "Letopis Matice Srpske",
+        "note": "Chronicle of Matica Srpska, a major Serbian cultural periodical founded in 1824."
+      },
+      {
+        "term": "Brankovo kolo",
+        "note": "Literary periodical published in Sremski Karlovci from 1895 to 1914, named for the Romantic poet Branko Radičević."
+      },
+      {
+        "term": "Savremenik",
+        "note": "Croatian literary journal founded in Zagreb in 1906."
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, a leading literary journal founded in Belgrade in 1901, and the venue of the original 1908 essay."
+      },
+      {
+        "term": "Southern Hungary",
+        "note": "The southern regions of the Kingdom of Hungary, within Austria-Hungary at the date of writing, which included much of present-day Vojvodina."
+      },
+      {
+        "term": "The New Antaeus",
+        "note": "Novi Antej. In Greek myth Antaeus regained strength on contact with his mother, the earth goddess Gaia, until Heracles lifted him off the ground. The poet likewise draws renewed strength from his native soil."
+      },
+      {
+        "term": "Titan",
+        "note": "The poem calls the mythological figure a Titan; Antaeus is usually described as a giant, a son of Gaia. The translation preserves the poet's term."
+      },
+      {
+        "term": "pigweed",
+        "note": "Štir, amaranth or pigweed, used figuratively here for the rank vegetation that thrives where more valued plants languish."
+      },
+      {
+        "term": "Millet",
+        "note": "Jean-François Millet (1814–1875), French painter whose depictions of agricultural labour include The Sower and The Gleaners. Hugo's sower evokes his poem Saison des semailles. Le soir."
+      },
+      {
+        "term": "Srbobran",
+        "note": "A Serbian political newspaper published in Zagreb (1884–1914)."
+      },
+      {
+        "term": "Stevan Bešević",
+        "note": "Serbian writer and poet mentioned here for occasional poems in the satirical press."
+      },
+      {
+        "term": "Vrač Pogađač",
+        "note": "A Serbian satirical periodical, its title roughly ‘The Soothsayer’."
+      },
+      {
+        "term": "Nestor Žučni",
+        "note": "The pen name Žučni (‘Bilious’ or ‘Bitter’) appears here as Skerlić's designation of a poet writing from America."
+      },
+      {
+        "term": "The Badger on Trial",
+        "note": "Jazavac pred sudom, Petar Kočić's satirical dramatic work exposing imperial bureaucracy and the grievances of Bosnian peasants."
+      },
+      {
+        "term": "Petar Kočić",
+        "note": "Petar Kočić (1877–1916), Bosnian Serbian writer and political activist."
+      },
+      {
+        "term": "Ivo Ćipiko",
+        "note": "Ivo Ćipiko (1869–1923), Dalmatian Serbian author whose fiction examines social injustice, labour and rural life."
+      },
+      {
+        "term": "In Quest of Bread and Spiders",
+        "note": "Za kruhom and Pauci, Ćipiko's socially engaged novels, cited together here."
+      },
+      {
+        "term": "Heine",
+        "note": "Heinrich Heine (1797–1856), German poet and critic, invoked for his satirical treatment of reactionary historical Romanticism."
+      },
+      {
+        "term": "Miloš and Marko",
+        "note": "Miloš Obilić, associated with the Battle of Kosovo in 1389, and Prince Marko, both icons of South Slavic epic lore."
+      },
+      {
+        "term": "gusle",
+        "note": "A single-string bowed instrument traditionally used to accompany the recitation of South Slavic epic poetry."
+      },
+      {
+        "term": "dušankas and lazaricas",
+        "note": "Historically evocative clothing or accoutrements named for Emperor Dušan and Prince Lazar, here symbolic of the antiquarian fashion in patriotic Romanticism."
+      },
+      {
+        "term": "Damascus sabre",
+        "note": "Skerlić lists familiar epic motifs and explicitly rejects their use as expressions of contemporary patriotism."
+      },
+      {
+        "term": "historical rights",
+        "note": "Claims grounded in historic dynastic charters and territorial titles. Skerlić rejects these as a sufficient basis for modern collective rights, arguing instead from lived experience and human solidarity."
+      },
+      {
+        "term": "Svetozar Pribićević",
+        "note": "Svetozar Pribićević (1875–1936), Croatian Serb politician active in the Croat-Serb Coalition during the period in which Skerlić wrote."
+      },
+      {
+        "term": "uskoks",
+        "note": "Fugitives and frontier warriors, historically associated with the Ottoman–Habsburg borderlands."
+      },
+      {
+        "term": "hajduks",
+        "note": "Outlaw bands or insurgents in the Balkans under Ottoman rule; often heroic figures in oral epics."
+      },
+      {
+        "term": "Insincere Songs and the Hymn to Indifference",
+        "note": "Neiskrene pesme and Himna ravnodušnosti, titles evoked as exemplars of a literary tendency Skerlić opposes."
+      },
+      {
+        "term": "Danica",
+        "note": "A nineteenth-century Serbian literary journal published in Novi Sad (1860–1872); Skerlić provides the original 1861 citation in his note."
+      },
+      {
+        "term": "From My Plains",
+        "note": "Sa mojih ravnica, the series of poems by Veljko Petrović cited in Skerlić's authorial references."
+      }
+    ]
   },
   {
     "id": "T184",
