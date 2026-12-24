@@ -573,5 +573,28 @@
         "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf"
       }
     ]
+  },
+  {
+    "id": "cvijic-glasnik-1914",
+    "author": "Jovan Cvijić",
+    "title_sr": "Glasnik Srpskog geografskog društva",
+    "title_en": "Bulletin of the Serbian Geographical Society",
+    "edition": "1914",
+    "source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1914-B003-04",
+    "sections": [
+      {
+        "label_sr": "God. III, sv. 3–4 (1914)",
+        "label_en": "Vol. III, nos. 3–4 (1914)",
+        "work_ids": [
+          "T430",
+          "T431",
+          "T432",
+          "T433",
+          "T434",
+          "T435"
+        ],
+        "source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1914-B003-04"
+      }
+    ]
   }
 ]
