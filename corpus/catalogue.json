@@ -51478,5 +51478,99 @@
     "category_en": "Philosophy of science and aesthetics",
     "category_latn": "Filozofija nauke i estetika",
     "category_sr": "Филозофија науке и естетика"
+  },
+  {
+    "id": "T428",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Нови трактат о физичкој географији",
+    "title_latn": "Novi traktat o fizičkoj geografiji",
+    "title_en": "A New Treatise on Physical Geography",
+    "title_original": "Un nouveau Traité de Géographie physique",
+    "original_language": "fr",
+    "original_language_sr": "француски",
+    "original_path": "corpus/original/T428.fr.txt",
+    "original_sha256": "4d9e7f8177d32cc29390ba03c2b1cf1d16085ea9eda684e49c99e37396edaa81",
+    "original_words": 2024,
+    "date_or_collection": "1909",
+    "chronology_year": 1909,
+    "chronology_label_sr": "1909",
+    "chronology_label_en": "1909",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://www.persee.fr/doc/geo_0003-4010_1909_num_18_102_2450",
+    "tier": "Scientific theory",
+    "category": "Geography",
+    "category_en": "Geography",
+    "category_latn": "Geografija",
+    "category_sr": "Географија",
+    "type": "prikaz",
+    "type_sr": "Приказ",
+    "type_en": "Review",
+    "topic": "Physical geography; geomorphology and geography methodology",
+    "acquisition_status": "full_text",
+    "status": "Complete original French authorial text and both translations, source collated.",
+    "status_sr": "Целовит француски ауторски текст и оба превода, извор сравњен са факсимилом.",
+    "source_url": "https://www.persee.fr/doc/geo_0003-4010_1909_num_18_102_2450",
+    "source_edition": "Annales de géographie, XVIII, no 102, 15 novembre 1909, pp. 385–389",
+    "edition_reference_sr": "Annales de géographie, XVIII, no 102, 15 novembre 1909, pp. 385–389",
+    "edition_reference_en": "Annales de géographie, XVIII, no 102, 15 novembre 1909, pp. 385–389",
+    "edition_reference_source_url": "https://archive.org/details/annalesdegeograp0018lgal/page/n410/mode/1up",
+    "raw_source_url": "https://archive.org/download/annalesdegeograp0018lgal/annalesdegeograp0018lgal_djvu.txt",
+    "raw_source_kind": "historical_scan_OCR",
+    "raw_source_incomplete": false,
+    "editorial_status": "manual_collation",
+    "rights": "1909 French original by Jovan Cvijić (d.1927), public-domain historical publication. No modern editorial apparatus reproduced.",
+    "rights_sr": "Изворно француско издање из 1909. године; дигитализација Persée и Internet Archive.",
+    "reading_scope": "Complete article, all five pages and all six original footnotes collated with the historical edition.",
+    "reading_scope_sr": "Целовит приказ; свих пет страница и шест изворних напомена проверени су у издању.",
+    "page_range": "385–389",
+    "facsimile_url": "https://archive.org/details/annalesdegeograp0018lgal/page/n410/mode/1up",
+    "filename": "corpus/sr/T428.txt",
+    "sr_path": "corpus/sr/T428.txt",
+    "en_path": "corpus/en/T428.txt",
+    "words": 1535,
+    "chars": 10447,
+    "bytes": 18393,
+    "sha256": "57f87cb4d2b07d68364a473b446740e7c3ea82c8c5aba4e4d4396a60ef4fb64e",
+    "source_sha256": "57f87cb4d2b07d68364a473b446740e7c3ea82c8c5aba4e4d4396a60ef4fb64e",
+    "translation_source_sha256": "57f87cb4d2b07d68364a473b446740e7c3ea82c8c5aba4e4d4396a60ef4fb64e",
+    "translation_sha256": "fe2a2a35a4198efe071e430e47e8a8c997e6b1bf7e4e9e50f5891b5b3341243a",
+    "translation_status": "complete",
+    "translation_attribution": "Direct Serbian and English machine translations by ChatGPT from the original 1909 French publication, not from a third-party translation.",
+    "translation_attribution_sr": "Српски и енглески текст су целовити машински преводи са француског изворника (ChatGPT, 2026).",
+    "translation_credit_en": "Serbian and English machine translations from French by ChatGPT (2026).",
+    "translation_credit_sr": "Машински преводи са француског: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "„физиографијом“",
+        "note": "У америчкој географији почетком двадесетог века, физиографија је обухватала научно описивање и објашњавање физичких облика Земљине површине; у великој мери одговара данашњој геоморфологији."
+      },
+      {
+        "term": "антропогеографији",
+        "note": "Историјски назив за људску географију. Цвијићево наглашавање утицаја природне средине одражава тадашње научне расправе, а не савремени консензус."
+      },
+      {
+        "term": "циклусом речне ерозије",
+        "note": "Вилијам Морис Дејвис (1850–1934) развио је теорију цикличног развоја рељефа услед ерозије. Теорија је била веома утицајна почетком XX века, али ју је каснији развој геоморфологије преиспитао."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "physiography",
+        "note": "In early twentieth-century American geography, physiography referred to the scientific description and explanation of the physical features of the Earth's surface. It substantially overlaps with what is now called geomorphology."
+      },
+      {
+        "term": "anthropogeography",
+        "note": "A historical name for human geography. Cvijić's emphasis on environmental factors reflects the disciplinary debates of his period, rather than modern consensus."
+      },
+      {
+        "term": "cycle of fluvial erosion",
+        "note": "William Morris Davis (1850–1934) proposed a model of the progressive evolution of landforms through stages of erosion; the model was influential in the early twentieth century, but later geomorphology has revised its assumptions."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false
   }
 ]
