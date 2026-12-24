@@ -1,0 +1,434 @@
+[
+  {
+    "year": 1783,
+    "event_sr": "Počinje Dositejev prosvetiteljski izdavački rad u Lajpcigu",
+    "event_en": "Dositej begins publishing his Enlightenment writings in Leipzig",
+    "source_url": "https://muzej-jugoslavije.org/pismo-haralampiju-bibliofilska-retkost/",
+    "source_label": "Muzej Jugoslavije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1784,
+    "event_sr": "Ustanak rumunskih seljaka u Transilvaniji",
+    "event_en": "Romanian peasant uprising in Transylvania",
+    "source_url": "https://www.habsburger.net/en/chapter/french-revolution-horea-and-romanian-peasants-revolt-1784",
+    "source_label": "Schönbrunn Group, Die Welt der Habsburger",
+    "region": "Balkans"
+  },
+  {
+    "year": 1788,
+    "event_sr": "Početak Kočine krajine",
+    "event_en": "Beginning of Koča’s Frontier uprising",
+    "source_url": "https://royalfamily.org/about-serbia/ottoman-serbia/",
+    "source_label": "Istorija Srbije, Kraljevski dvor",
+    "region": "Serbia"
+  },
+  {
+    "year": 1793,
+    "event_sr": "Sultan Selim III proširuje prava Srba u Beogradskom pašaluku",
+    "event_en": "Sultan Selim III extends Serb privileges in the Belgrade Pashalik",
+    "source_url": "https://royalfamily.org/about-serbia/ottoman-serbia/",
+    "source_label": "Istorija Srbije, Kraljevski dvor",
+    "region": "Serbia"
+  },
+  {
+    "year": 1803,
+    "event_sr": "Srpski knezovi pripremaju ustanak protiv dahija",
+    "event_en": "Serbian local leaders prepare an uprising against Janissary rulers",
+    "source_url": "https://www.serbianmedievalcoins.com/resources/Narodna%20Enciklopedija%201928.pdf#page=63",
+    "source_label": "Vladimir Ćorović, Narodna enciklopedija (1928), Nenadović Aleksa",
+    "region": "Serbia"
+  },
+  {
+    "year": 1817,
+    "event_sr": "Skupština proglašava Miloša Obrenovića za kneza",
+    "event_en": "The assembly proclaims Miloš Obrenović prince",
+    "source_url": "https://casopisi.junis.ni.ac.rs/index.php/FUVisArtMus/issue/viewFile/599/103#page=34",
+    "source_label": "Facta Universitatis, Univerzitet u Nišu",
+    "region": "Serbia"
+  },
+  {
+    "year": 1818,
+    "event_sr": "Objavljeno prvo izdanje Vukovog „Srpskog rječnika“",
+    "event_en": "First edition of Vuk’s Serbian Dictionary",
+    "source_url": "https://www.loc.gov/item/41030526/",
+    "source_label": "Library of Congress, prvo izdanje Srpskog rječnika",
+    "region": "Serbia"
+  },
+  {
+    "year": 1837,
+    "event_sr": "Velika Britanija imenuje prvog konzula u Srbiji",
+    "event_en": "Britain appoints its first consul to Serbia",
+    "source_url": "https://www.mfa.gov.rs/en/ministry/history",
+    "source_label": "Ministarstvo spoljnih poslova Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1839,
+    "event_sr": "Knez Miloš Obrenović napušta presto",
+    "event_en": "Prince Miloš Obrenović abdicates",
+    "source_url": "https://sharinghistory.museumwnf.org/hcr_result.php?endPeriod=1890&nccountry=sb&startPeriod=1800&theme=none",
+    "source_label": "Museum With No Frontiers, Sharing History",
+    "region": "Serbia"
+  },
+  {
+    "year": 1849,
+    "event_sr": "Osnovano Vojvodstvo Srbija i Tamiški Banat",
+    "event_en": "Establishment of the Voivodeship of Serbia and Banat of Temeswar",
+    "source_url": "https://muzejvojvodine.org.rs/wp-content/uploads/2013/RMV51/20.pdf#page=8",
+    "source_label": "Rad Muzeja Vojvodine, br. 51",
+    "region": "Serbia"
+  },
+  {
+    "year": 1852,
+    "event_sr": "Knjaz Danilo odvaja svetovnu od crkvene vlasti u Crnoj Gori",
+    "event_en": "Prince Danilo separates secular and ecclesiastical authority in Montenegro",
+    "source_url": "https://narodnimuzej.me/wp-content/uploads/2020/09/Istorijski-muzej-ENG.pdf#page=10",
+    "source_label": "Narodni muzej Crne Gore, Istorijski muzej",
+    "region": "Balkans"
+  },
+  {
+    "year": 1853,
+    "event_sr": "Početak Krimskog rata; Srbija ostaje neutralna",
+    "event_en": "Outbreak of the Crimean War; Serbia remains neutral",
+    "source_url": "https://www.balkaninstitut.com/pdf/izdanja/posebno/Neutralnost.pdf#page=7",
+    "source_label": "Balkanološki institut SANU, Neutrality as Independence",
+    "region": "Serbia"
+  },
+  {
+    "year": 1868,
+    "event_sr": "Kovanje prvog modernog srpskog novca",
+    "event_en": "Minting of modern Serbian coinage begins",
+    "source_url": "https://www.nbs.rs/export/sites/NBS_site/documents-eng/publikacije/konferencije/seemhn_dctf/download/pdf/VII._SERBIA.pdf#page=1",
+    "source_label": "Narodna banka Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1869,
+    "event_sr": "Donet Namesnički ustav",
+    "event_en": "Adoption of the Regency Constitution",
+    "source_url": "https://www.parlament.gov.rs/narodna-skup%C5%A1tina/istorijat/istorijat-1804---1918.937.html",
+    "source_label": "Narodna skupština Republike Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1870,
+    "event_sr": "Donet prvi poslovnik Narodne skupštine",
+    "event_en": "First rules of procedure of the National Assembly adopted",
+    "source_url": "https://www.parlament.gov.rs/narodna-skup%C5%A1tina/istorijat/istorijat-1804---1918.937.html",
+    "source_label": "Narodna skupština Republike Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1871,
+    "event_sr": "Svetozar Marković pokreće socijalistički list „Radenik“",
+    "event_en": "Svetozar Marković launches the socialist newspaper Radenik",
+    "source_url": "https://enciklopedija.hr/clanak/markovic-svetozar",
+    "source_label": "Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža",
+    "region": "Serbia"
+  },
+  {
+    "year": 1874,
+    "event_sr": "Narodna skupština prvi put obara vladu",
+    "event_en": "The National Assembly brings down a government for the first time",
+    "source_url": "https://www.parlament.gov.rs/narodna-skup%C5%A1tina/istorijat/istorijat-1804---1918.937.html",
+    "source_label": "Narodna skupština Republike Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1897,
+    "event_sr": "Vukovi posmrtni ostaci preneti iz Beča u Beograd",
+    "event_en": "Vuk Karadžić’s remains are transferred from Vienna to Belgrade",
+    "source_url": "https://www.sanu.ac.rs/en/about-the-academy/history-of-the-academy/chronology/serbian-royal-academy-1896-1900/",
+    "source_label": "SANU, hronologija 1896–1900",
+    "region": "Serbia"
+  },
+  {
+    "year": 1898,
+    "event_sr": "Srpska kraljevska akademija osniva Etnografski odbor",
+    "event_en": "Serbian Royal Academy establishes an ethnographic board",
+    "source_url": "https://www.sanu.ac.rs/en/about-the-academy/history-of-the-academy/chronology/serbian-royal-academy-1896-1900/",
+    "source_label": "SANU, hronologija 1896–1900",
+    "region": "Serbia"
+  },
+  {
+    "year": 1899,
+    "event_sr": "Srbija učestvuje na prvoj Haškoj mirovnoj konferenciji",
+    "event_en": "Serbia participates in the First Hague Peace Conference",
+    "source_url": "https://ogc.osd.mil/Portals/99/proceedings_of_the_hague_peace_conferences_the_conference_of_1899%20%281%29.pdf#page=46",
+    "source_label": "The Hague Peace Conferences, zvanični zapisnici",
+    "region": "Serbia"
+  },
+  {
+    "year": 1900,
+    "event_sr": "Kralj Aleksandar Obrenović ženi se Dragom Mašin",
+    "event_en": "King Aleksandar Obrenović marries Draga Mašin",
+    "source_url": "https://doi.org/10.1017/S0010417522000238",
+    "source_label": "Comparative Studies in Society and History, Cambridge University Press",
+    "region": "Serbia"
+  },
+  {
+    "year": 1901,
+    "event_sr": "Donet Oktroisani ustav Kraljevine Srbije",
+    "event_en": "Adoption of the Octroyed Constitution of the Kingdom of Serbia",
+    "source_url": "https://www.parlament.gov.rs/narodna-skup%C5%A1tina/istorijat/istorijat-1804---1918.937.html",
+    "source_label": "Narodna skupština Republike Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1902,
+    "event_sr": "Formirana vlada Dimitrija Cincar-Markovića",
+    "event_en": "Formation of Dimitrije Cincar-Marković’s government",
+    "source_url": "https://scindeks-clanci.ceon.rs/data/pdf/0350-8501/2024/0350-85012402163P.pdf#page=15",
+    "source_label": "Marija Pešić, Zbornik radova Pravnog fakulteta u Nišu",
+    "region": "Serbia"
+  },
+  {
+    "year": 1903,
+    "event_sr": "Smena dinastija; Petar I Karađorđević stupa na presto",
+    "event_en": "Dynastic change; Peter I Karađorđević takes the throne",
+    "source_url": "https://www.arhiva.serbia.gov.rs/enc/history/modern.html",
+    "source_label": "Vlada Republike Srbije, istorija moderne Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1904,
+    "event_sr": "Krunisanje kralja Petra I Karađorđevića",
+    "event_en": "Coronation of King Peter I Karađorđević",
+    "source_url": "https://www.npao.ni.ac.rs/files/1935/ZVN_III_2.7_Boric_c2dc5.pdf#page=28",
+    "source_label": "Byzantine Heritage and Serbian Art III, hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1905,
+    "event_sr": "Velika škola prerasta u Univerzitet u Beogradu",
+    "event_en": "The Great School becomes the University of Belgrade",
+    "source_url": "https://www.bg.ac.rs/wp-content/uploads/2024/04/StatutUni_eng.pdf#page=4",
+    "source_label": "Univerzitet u Beogradu, Statut",
+    "region": "Serbia"
+  },
+  {
+    "year": 1906,
+    "event_sr": "Početak Carinskog rata s Austro-Ugarskom",
+    "event_en": "Beginning of the customs war with Austria-Hungary",
+    "source_url": "https://www.mfa.gov.rs/en/ministry/history",
+    "source_label": "Ministarstvo spoljnih poslova Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1907,
+    "event_sr": "Srbija i Velika Britanija sklapaju ugovor o trgovini i plovidbi",
+    "event_en": "Serbia and Britain conclude a trade and navigation treaty",
+    "source_url": "https://www.iib.ac.rs/assets/files/IC52%282005%29-A.Rastovic-SrbijaNaLondonskojIzlozbi1907Godine.pdf#page=1",
+    "source_label": "Istorijski institut Beograd, Istorijski časopis",
+    "region": "Serbia"
+  },
+  {
+    "year": 1908,
+    "event_sr": "Austro-Ugarska anektira Bosnu i Hercegovinu",
+    "event_en": "Austria-Hungary annexes Bosnia and Herzegovina",
+    "source_url": "https://www.mfa.gov.rs/en/ministry/history",
+    "source_label": "Ministarstvo spoljnih poslova Srbije",
+    "region": "Balkans"
+  },
+  {
+    "year": 1909,
+    "event_sr": "Srbija prihvata aneksiju Bosne i Hercegovine",
+    "event_en": "Serbia accepts the annexation of Bosnia and Herzegovina",
+    "source_url": "https://tokovi.istorije.rs/eng/uploaded/Tokovi%20istorije%203%202021%2C%20CLANAK%2C%20JOHN%20ZAMETICA.pdf#page=9",
+    "source_label": "Tokovi istorije, Institut za noviju istoriju Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1910,
+    "event_sr": "Crna Gora proglašena kraljevinom",
+    "event_en": "Montenegro proclaimed a kingdom",
+    "source_url": "https://narodnimuzej.me/wp-content/uploads/2020/09/Istorijski-muzej-ENG.pdf#page=6",
+    "source_label": "Narodni muzej Crne Gore, Istorijski muzej",
+    "region": "Balkans"
+  },
+  {
+    "year": 1911,
+    "event_sr": "Završava se Carinski rat s Austro-Ugarskom",
+    "event_en": "End of the customs war with Austria-Hungary",
+    "source_url": "https://www.mfa.gov.rs/en/ministry/history",
+    "source_label": "Ministarstvo spoljnih poslova Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1912,
+    "event_sr": "Početak Prvog balkanskog rata",
+    "event_en": "Beginning of the First Balkan War",
+    "source_url": "https://www.npao.ni.ac.rs/files/1935/ZVN_III_2.7_Boric_c2dc5.pdf#page=28",
+    "source_label": "Byzantine Heritage and Serbian Art III, hronologija",
+    "region": "Balkans"
+  },
+  {
+    "year": 1913,
+    "event_sr": "Drugi balkanski rat",
+    "event_en": "Second Balkan War",
+    "source_url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/1059484/pdf/1914-1918-Online-war_in_the_balkans-2018-04-04-V1.1.pdf#page=6",
+    "source_label": "International Encyclopedia of the First World War",
+    "region": "Balkans"
+  },
+  {
+    "year": 1914,
+    "event_sr": "Austro-Ugarska objavljuje rat Srbiji; počinje Prvi svetski rat",
+    "event_en": "Austria-Hungary declares war on Serbia; the First World War begins",
+    "source_url": "https://www.arhiva.serbia.gov.rs/enc/history/modern.html",
+    "source_label": "Vlada Republike Srbije, istorija moderne Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1918,
+    "event_sr": "Proglašena Kraljevina Srba, Hrvata i Slovenaca",
+    "event_en": "Proclamation of the Kingdom of Serbs, Croats and Slovenes",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1919,
+    "event_sr": "Počinje rad Privremenog narodnog predstavništva",
+    "event_en": "The Provisional National Representation begins its work",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1920,
+    "event_sr": "Izbori za Ustavotvornu skupštinu Kraljevine SHS",
+    "event_en": "Constituent Assembly elections in the Kingdom of SCS",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1921,
+    "event_sr": "Donet Vidovdanski ustav",
+    "event_en": "Adoption of the Vidovdan Constitution",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1922,
+    "event_sr": "Kralj Aleksandar ženi se rumunskom princezom Marijom",
+    "event_en": "King Alexander marries Romania’s Princess Maria",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1923,
+    "event_sr": "Parlamentarni izbori u Kraljevini SHS",
+    "event_en": "Parliamentary elections in the Kingdom of SCS",
+    "source_url": "https://www.arhivyu.rs/biblioteka-arhiva/stampa/spisak-narodnih-poslanika-izabranih-18-marta-1923-godine",
+    "source_label": "Arhiv Jugoslavije, spisak izabranih poslanika 1923",
+    "region": "Serbia"
+  },
+  {
+    "year": 1924,
+    "event_sr": "Rimski sporazum Kraljevine SHS i Italije",
+    "event_en": "Treaty of Rome between the Kingdom of SCS and Italy",
+    "source_url": "https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2024/v24.pdf#page=33",
+    "source_label": "League of Nations Treaty Series, Rimski sporazum",
+    "region": "Serbia"
+  },
+  {
+    "year": 1925,
+    "event_sr": "Radikali i Hrvatska seljačka stranka formiraju zajedničku vladu",
+    "event_en": "The Radicals and Croatian Peasant Party form a coalition government",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1926,
+    "event_sr": "Smrt Nikole Pašića",
+    "event_en": "Death of Nikola Pašić",
+    "source_url": "https://arhivyu.rs/leksikon-jugoslavije/licnosti",
+    "source_label": "Arhiv Jugoslavije, ličnosti",
+    "region": "Serbia"
+  },
+  {
+    "year": 1927,
+    "event_sr": "Međunarodni kongres vizantologa u Beogradu",
+    "event_en": "International Congress of Byzantine Studies in Belgrade",
+    "source_url": "https://biblioteca-digitala.ro/reviste/Etudes-byzantines/14-Etudes-byzantines-et-post-byzantines-XIV_2025.pdf#page=193",
+    "source_label": "Études byzantines et post-byzantines, XIV",
+    "region": "Serbia"
+  },
+  {
+    "year": 1928,
+    "event_sr": "Parlamentarna kriza u Kraljevini SHS",
+    "event_en": "Parliamentary crisis in the Kingdom of SCS",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1929,
+    "event_sr": "Šestojanuarska diktatura; država dobija ime Kraljevina Jugoslavija",
+    "event_en": "Royal dictatorship and the renaming of the state as Yugoslavia",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1930,
+    "event_sr": "Prva balkanska konferencija u Atini",
+    "event_en": "First Balkan Conference in Athens",
+    "source_url": "https://doiserbia.nb.rs/img/doi/0350-7653/2020/0350-76532051143M.pdf#page=29",
+    "source_label": "Balcanica, Balkanološki institut SANU",
+    "region": "Balkans"
+  },
+  {
+    "year": 1932,
+    "event_sr": "Zagrebačke punktacije: zahtevi opozicije za preuređenje Jugoslavije",
+    "event_en": "Zagreb Points: opposition demands to restructure Yugoslavia",
+    "source_url": "https://enciklopedija.hr/clanak/zagrebacke-punktacije",
+    "source_label": "Hrvatska enciklopedija, Zagrebačke punktacije",
+    "region": "Balkans"
+  },
+  {
+    "year": 1935,
+    "event_sr": "Milan Stojadinović formira vladu",
+    "event_en": "Milan Stojadinović forms a government",
+    "source_url": "https://www.arhivyu.rs/biblioteka-arhiva/stampa/dosadanji-ministar-finansija-g-dr-milan-stojadinovic-obrazuje-novu-vladu",
+    "source_label": "Arhiv Jugoslavije, Pravda, 1935",
+    "region": "Serbia"
+  },
+  {
+    "year": 1938,
+    "event_sr": "Poslednji parlamentarni izbori u Kraljevini Jugoslaviji",
+    "event_en": "Last parliamentary elections in the Kingdom of Yugoslavia",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1941,
+    "event_sr": "Početak okupacije Jugoslavije u Drugom svetskom ratu",
+    "event_en": "Beginning of the occupation of Yugoslavia in the Second World War",
+    "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
+    "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1942,
+    "event_sr": "Prvo zasedanje AVNOJ-a u Bihaću",
+    "event_en": "First session of Yugoslavia’s Anti-Fascist Council (AVNOJ) in Bihać",
+    "source_url": "https://www.arhivyu.rs/en/leksikon-jugoslavije/konstitutivni_akti_jugoslavije",
+    "source_label": "Arhiv Jugoslavije, konstitutivni akti",
+    "region": "Balkans"
+  },
+  {
+    "year": 1967,
+    "event_sr": "Jezički spor u Jugoslaviji: „Deklaracija“ i „Predlog za razmišljanje“",
+    "event_en": "Language dispute in Yugoslavia: the Declaration and Proposal for Reflection",
+    "source_url": "https://istorija20veka.rs/josip-broz-tito-i-sporovi-oko-jezika-u-jugoslaviji-1967/",
+    "source_label": "Istorija 20. veka, Institut za savremenu istoriju",
+    "region": "Serbia"
+  }
+]

@@ -3,8 +3,6 @@
     "id": "mesanje-narecja",
     "title_sr": "Mešanje narečja u književnom jeziku",
     "title_en": "Mixing dialects in literary language",
-    "description_sr": "Da li pisac mora dosledno da se drži jednog narečja ili književna praksa sme da ih meša? Spor o refleksima jata u pismu, a ne o izboru konkretnog budućeg standarda.",
-    "description_en": "Must a writer consistently follow one dialect, or may literary practice mix dialects? The disagreement concerns written reflexes of yat, not which particular dialect should ultimately become standard.",
     "sides": [
       {
         "claim_sr": "Pisac ne treba da meša narečja u istom tekstu.",
@@ -14,8 +12,6 @@
             "work_id": "T006",
             "quote_sr": "Сад, кад знамо ове разлике у језику нашему, можемо казати, да Г. Светић нема право, што у овијем ситницама пише не само, н. п. векъ по источноме нарјечију, дѣло по јужноме, а гди по западњему; него и једну ријеч двојако, н. п. старонѣмачко по јужноме, и немачкій по источноме!",
             "quote_en": "Now that we know these differences in our language, we may say that Mr Svetić is not right in these Miscellanies to write not only, for example, векъ in the eastern dialect, дѣло in the southern and гди in the western, but even to write one word in two fashions, for example, старонѣмачко in the southern and немачкій in the eastern!",
-            "context_sr": "Vuk u Odgovoru iz 1839. smatra da je Hadžićeva nedoslednost pogrešna.",
-            "context_en": "In his 1839 Reply, Karadžić objects to Hadžić’s inconsistent dialect forms.",
             "direct_author_claim": true
           }
         ]
@@ -28,20 +24,18 @@
             "work_id": "T007",
             "quote_sr": "То првенство неће се ни моћи опредѣлити, него ће се писати, па ће остати оно нарѣчіє, было чисто было измешано, коє се отме, и како се отме.",
             "quote_en": "Nor will this precedence be capable of being determined in advance; rather, people will write, and that dialect, whether pure or mixed, which prevails, and in whatever form it prevails, will remain.",
-            "context_sr": "Hadžić u Utuku izričito odbija strogo odvajanje narečja.",
-            "context_en": "Hadžić explicitly rejects strict segregation of dialects in his Rejoinder.",
             "direct_author_claim": true
           }
         ]
       }
-    ]
+    ],
+    "description_sr": "Spor o refleksima jata u pisanju, ne o izboru budućeg standardnog narečja.",
+    "description_en": "The dispute concerns written reflexes of yat, not the choice of a future standard dialect."
   },
   {
     "id": "instrumental-na-iju",
     "title_sr": "Instrumental oblika „rečiju“ i „vlastiju“",
     "title_en": "Instrumental forms rečiju and vlastiju",
-    "description_sr": "Spor o legitimnosti dva konkretna gramatička oblika. Istorijski opis, ne savremena normativna preporuka.",
-    "description_en": "A dispute over the legitimacy of two particular grammatical forms. A historical account, not contemporary prescriptive advice.",
     "sides": [
       {
         "claim_sr": "Oblici „rečiju“ i „vlastiju“ nisu srpski instrumental.",
@@ -51,9 +45,9 @@
             "work_id": "T006",
             "quote_sr": "На страни 8. стоји речію, а на стр. 15. властію: а то ни једно није Српски твор. падеж;",
             "quote_en": "On p. 8 there stands речію, and on p. 15, властію: neither is a Serbian instrumental case;",
-            "context_sr": "Vuk navodi primere iz Hadžićevih Sitnica.",
-            "context_en": "Karadžić cites examples from Hadžić’s Miscellanies.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_after_sr": true,
+            "omitted_after_en": true
           }
         ]
       },
@@ -65,20 +59,20 @@
             "work_id": "T007",
             "quote_sr": "а я кажемъ да є обоє Србскій твор. падежъ.",
             "quote_en": "but I say that both are Serbian instrumental forms.",
-            "context_sr": "Hadžić se poziva na analogiju deklinacije imenica.",
-            "context_en": "Hadžić appeals to analogy in noun declension.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_before_sr": true,
+            "omitted_before_en": true
           }
         ]
       }
-    ]
+    ],
+    "description_sr": "Istorijski gramatički spor, ne savremena normativna preporuka.",
+    "description_en": "A historical grammatical dispute, not contemporary prescriptive advice."
   },
   {
     "id": "promenuti-promeniti",
     "title_sr": "„Promenuti“ ili „promeniti“?",
     "title_en": "Promenuti or promeniti?",
-    "description_sr": "Da li rasprostranjenost glagolskog oblika opravdava njegovu književnu upotrebu, ili ga pisac mora odbaciti u korist drugog oblika?",
-    "description_en": "Does established usage warrant a verb form in literary writing, or must a writer reject it in favour of another?",
     "sides": [
       {
         "claim_sr": "Pisac treba da upotrebi „promeniti“, a ne „promenuti“.",
@@ -88,8 +82,6 @@
             "work_id": "T006",
             "quote_sr": "А променули (на стр. 10.), мјесто променили, поставља га у ред онијех, који не знаду спрезати глагола.",
             "quote_en": "And променули (p. 10), instead of променили, places him among those who do not know how to conjugate verbs.",
-            "context_sr": "Vuk priznaje da neki govornici koriste promenuti, ali traži pravilniji oblik.",
-            "context_en": "Karadžić acknowledges dialect usage but demands the form he regards as more correct.",
             "direct_author_claim": true
           }
         ]
@@ -102,9 +94,9 @@
             "work_id": "T007",
             "quote_sr": "А да „променути“ не само ніє погрѣшно, но тако исто правилно, и може быти колико обичніє толико правилніє, него „променити“",
             "quote_en": "That променути is not merely not wrong but just as correct as, and perhaps inasmuch as it is more usual also more correct than, променити",
-            "context_sr": "Hadžić navodi i etimološke razloge i živu upotrebu.",
-            "context_en": "Hadžić adduces etymological reasoning and existing usage.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_after_sr": true,
+            "omitted_after_en": true
           }
         ]
       }
@@ -114,8 +106,6 @@
     "id": "glagolski-prilog-dodavajuci",
     "title_sr": "Glagolski prilog: „dodavajući“ i „predavajući“",
     "title_en": "Adverbial participles: dodavajući and predavajući",
-    "description_sr": "Da li oblici na -vajući proizlaze iz stvarne govorne upotrebe ili su greška pri građenju glagolskog priloga?",
-    "description_en": "Are these forms in -vajući consistent with living speech, or errors in participle formation?",
     "sides": [
       {
         "claim_sr": "„Dodavajući“ i „predavajući“ su greške; pravilno je od oblika daju/dodaju/predaju.",
@@ -125,9 +115,9 @@
             "work_id": "T006",
             "quote_sr": "онда су и додавајући и предавајући (на стр. 11.) погрјешке против спрезања глагола, јер се не говори додавам и додавају, предавам и предавају, него: додајем додају, и предајем предају.",
             "quote_en": "then додавајући and предавајући (p. 11) are also mistakes against the conjugation of the verb, for people do not say додавам and додавају, предавам and предавају, but додајем додају, and предајем предају.",
-            "context_sr": "Vuk primenjuje pravilo o trećem licu množine prezenta.",
-            "context_en": "Karadžić applies the rule of third-person plural present formation.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_before_sr": true,
+            "omitted_before_en": true
           }
         ]
       },
@@ -139,8 +129,6 @@
             "work_id": "T007",
             "quote_sr": "А я опетъ велимъ, да нису погрѣшке, но да єзыкъ Србскій не само то ображаванѣ причастія допушта, него и иште.",
             "quote_en": "And I say in turn that they are not errors, but that the Serbian language not only permits but demands that formation of participles.",
-            "context_sr": "Hadžić se poziva na oblike iz govora, uključujući narodnu pesmu iz 1839.",
-            "context_en": "Hadžić cites speech forms including a folk song printed in 1839.",
             "direct_author_claim": true
           }
         ]
@@ -151,8 +139,6 @@
     "id": "apostrof",
     "title_sr": "Kada se piše apostrof?",
     "title_en": "When should the apostrophe be written?",
-    "description_sr": "Da li apostrof može predstavljati slovo koje se izgovara, ili se pisana elizija mora poklapati s govornom?",
-    "description_en": "Can an apostrophe represent a letter still pronounced, or must written elision match elision in speech?",
     "sides": [
       {
         "claim_sr": "Apostrof pripada mestu slova izostavljenog u pisanju, ali izgovorenog u govoru.",
@@ -162,9 +148,9 @@
             "work_id": "T006",
             "quote_sr": "јер је његово мјесто само ондје, гдје се како слово изостави, које се у говору не изоставља.",
             "quote_en": "for it has a place only where some letter is omitted which is not omitted in speech.",
-            "context_sr": "Vuk raspravlja o apostrofu u Hadžićevim nastavcima.",
-            "context_en": "Karadžić discusses apostrophes in Hadžić’s inflectional endings.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_before_sr": true,
+            "omitted_before_en": true
           }
         ]
       },
@@ -176,9 +162,10 @@
             "work_id": "T007",
             "quote_sr": "єръ се у писаню само оно слово изоставити може, коє се и у говору изоставля и изоставити може;",
             "quote_en": "for in writing only a letter that is and can be omitted in speech can be omitted.",
-            "context_sr": "Hadžić odbacuje Vukovo pravilo i navodi protivprimer iz Vukove knjige.",
-            "context_en": "Hadžić rejects Karadžić’s rule and gives a counterexample from his book.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_before_sr": true,
+            "omitted_after_sr": true,
+            "omitted_before_en": true
           }
         ]
       }
@@ -188,8 +175,6 @@
     "id": "etimologija-knez",
     "title_sr": "Poreklo reči „knez“",
     "title_en": "Origin of the word knez",
-    "description_sr": "Hadžić izvodi knez iz korena kon, dok Vuk osporava tu etimologiju pozivajući se na Kopitarov protivdokaz. Reč je o istorijskoj filološkoj raspravi, ne o savremenom etimološkom sudu.",
-    "description_en": "Hadžić derives knez from kon, whereas Karadžić challenges that derivation by invoking Kopitar’s contrary evidence. The entry presents a historical philological dispute, not a modern etymological conclusion.",
     "sides": [
       {
         "claim_sr": "Knez potiče od korena кън/кнъ, kasnije kon.",
@@ -199,9 +184,9 @@
             "work_id": "T005",
             "quote_sr": "Првобытный нѣнъ коренъ єсть Кън или Кнъ, коє се при постепенномъ єзыка развіянію изобразило у Кон",
             "quote_en": "Its primordial root is Кън or Кнъ, which, in the gradual development of the language, took shape as Кон",
-            "context_sr": "Hadžić izlaže etimološku hipotezu o reči knez u Sitnicama.",
-            "context_en": "Hadžić sets out his etymological hypothesis for knez in the Miscellanies.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_after_sr": true,
+            "omitted_after_en": true
           }
         ]
       },
@@ -213,20 +198,18 @@
             "work_id": "T006",
             "quote_sr": "Ја мало прије рекох: кад би истина било, да је ријеч кнез или князь постала од Славенске ријечи кон; јер Г. Копитар каже и доказује (у Глаголити на страни XXI., XXXII. и 74.), да је ријеч кнез или князь начињена од Германске ријечи kuning, као и пенязь од Pfening, и усерязь од Готског ausahrings.",
             "quote_en": "A little while ago I said: if it were true that the word кнез or князь arose from the Slavonic word кон; for Mr Kopitar says and demonstrates (in Glagolita, pp. XXI, XXXII and 74) that the word кнез or князь was formed from the Germanic word kuning, just as пенязь from Pfening, and усерязь from the Gothic ausahrings.",
-            "context_sr": "Vuk sam osporava Hadžićev zaključak; za svoju primedbu poziva se na Kopitarov dokaz. Suprotstavljeni stav ovde je Vukova primedba, ne Kopitar kao treći učesnik.",
-            "context_en": "Karadžić himself challenges Hadžić’s conclusion and supports his objection by citing Kopitar. The opposing position is Karadžić’s own objection, not Kopitar treated as a third participant.",
             "direct_author_claim": true
           }
         ]
       }
-    ]
+    ],
+    "description_sr": "Istorijske etimološke pretpostavke, ne savremena etimologija.",
+    "description_en": "Historical etymological hypotheses, not modern etymology."
   },
   {
     "id": "etimologija-nakonce",
     "title_sr": "Poreklo reči „nakonče“",
     "title_en": "Origin of the word nakonče",
-    "description_sr": "Dva tumačenja naziva deteta koje se pri svadbenom obredu daje nevesti: sa stanovišta blizine ili konja.",
-    "description_en": "Two explanations of the term for a child handed to the bride during wedding rites: proximity or a horse.",
     "sides": [
       {
         "claim_sr": "Naziv potiče od izraza „na konja“, s obzirom na obred.",
@@ -236,9 +219,8 @@
             "work_id": "T006",
             "quote_sr": "Ја бих и сад прије рекао, да је ријеч наконче отуда постала, што се даје дјевојци на коња, него од кон;",
             "quote_en": "I should even now sooner say that the word наконче arose from the fact that the child is given to the girl on horseback (на коња), than from кон.",
-            "context_sr": "Vuk izriče svoje alternativno etimološko tumačenje.",
-            "context_en": "Karadžić offers his alternative etymological account.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_after_sr": true
           }
         ]
       },
@@ -250,20 +232,20 @@
             "work_id": "T007",
             "quote_sr": "А Светићъ бы опетъ пре рекао и садъ, да є наконче одъ кон постало, што се дає узъ дѣвойку;",
             "quote_en": "And Svetić, on the other hand, would still sooner say that наконче arose from кон because the child is placed beside the bride;",
-            "context_sr": "Hadžić direktno odgovara na Vukovo tumačenje.",
-            "context_en": "Hadžić directly replies to Karadžić’s account.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_after_sr": true,
+            "omitted_after_en": true
           }
         ]
       }
-    ]
+    ],
+    "description_sr": "Nakonce: dete koje se u svadbenom obredu daje nevesti.",
+    "description_en": "Nakonce: a child handed to the bride during a wedding ritual."
   },
   {
     "id": "etimologija-knjiga",
     "title_sr": "Poreklo reči „knjiga“",
     "title_en": "Origin of the word knjiga",
-    "description_sr": "Spor o zajedničkom korenu reči knjiga, knez i zakon naspram pretpostavljenog stranog porekla. Ni jedna istorijska pretpostavka nije ovde predstavljena kao potvrđena savremena etimologija.",
-    "description_en": "A dispute over a supposed shared root of knjiga, knez and zakon versus a proposed foreign origin. Neither historical conjecture is presented as established modern etymology.",
     "sides": [
       {
         "claim_sr": "Knjiga ima zajednički koren s rečima knez i zakon.",
@@ -273,9 +255,11 @@
             "work_id": "T005",
             "quote_sr": "да и книга (кньига) тай истый коренъ и постанѣ исто има, као и кнезъ и законъ;",
             "quote_en": "книга (кньига, book) has that same root and formation as кнезъ and законъ (law);",
-            "context_sr": "Hadžić tvrdi da u rečima prepoznaje zajednički smisao određenosti.",
-            "context_en": "Hadžić suggests a shared sense of determination.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_before_sr": true,
+            "omitted_after_sr": true,
+            "omitted_before_en": true,
+            "omitted_after_en": true
           }
         ]
       },
@@ -287,20 +271,19 @@
             "work_id": "T006",
             "quote_sr": "за књигу пак ја волим вјеровати Добровскоме, да је од king (које у Хинеском језику значи књига), него Г. Светићу, да је од кон.",
             "quote_en": "As for књига, I prefer to believe Dobrovský that it comes from king (which in the Chinese language means book), than Mr Svetić that it comes from кон.",
-            "context_sr": "Vuk prednost daje suparničkoj hipotezi, izričito pozivajući se na Dobrovskog.",
-            "context_en": "Karadžić prefers a rival hypothesis, expressly attributing it to Dobrovský.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_before_sr": true
           }
         ]
       }
-    ]
+    ],
+    "description_sr": "Istorijske etimološke pretpostavke, ne savremena etimologija.",
+    "description_en": "Historical etymological hypotheses, not modern etymology."
   },
   {
     "id": "dokazi-o-korenu",
     "title_sr": "Dokazi o prvobitnom korenu reči",
     "title_en": "Evidence for an original word root",
-    "description_sr": "Da li je analogija s prirodom jezika dovoljna za tvrdnju o najstarijem obliku, ili je potrebna potvrda u starim rukopisima?",
-    "description_en": "Is analogy with the rest of the language sufficient for claims about an original form, or is attestation in old manuscripts necessary?",
     "sides": [
       {
         "claim_sr": "Za potvrdu najstarijeg oblika potrebni su stari rukopisi.",
@@ -310,9 +293,9 @@
             "work_id": "T006",
             "quote_sr": "Кад би се то могло доказати (старијем рукописима, који се једини у томе могу примити за свједоке)",
             "quote_en": "If this could be demonstrated (by old manuscripts, which alone may be accepted as witnesses in this matter)",
-            "context_sr": "Vuk zahteva dokaz da je kon najpre bilo кън ili кнъ.",
-            "context_en": "Karadžić demands evidence that kon was originally кън or кнъ.",
-            "direct_author_claim": true
+            "direct_author_claim": true,
+            "omitted_after_sr": true,
+            "omitted_after_en": true
           }
         ]
       },
@@ -324,8 +307,6 @@
             "work_id": "T007",
             "quote_sr": "Светићъ є идући трагомъ узъ поточићъ дошао на изворъ, судећи по подобности, коя се у природи осталога єзыка налази.",
             "quote_en": "Svetić, following the course of the little stream, has reached its source, judging by the analogy to be found in the nature of the rest of the language.",
-            "context_sr": "Hadžić brani zaključivanje po jezičkoj analogiji.",
-            "context_en": "Hadžić defends inference by linguistic analogy.",
             "direct_author_claim": true
           }
         ]
@@ -336,8 +317,6 @@
     "id": "realizam-stvaralastvo",
     "title_sr": "Da li realizam stvara nešto novo?",
     "title_en": "Can realism create something new?",
-    "description_sr": "Uporedno sučeljavanje stavova o stvaralaštvu u realističkoj književnosti. Marković veliča stvaranje savremenog društvenog romana, a Dučić realiste vidi kao korisnike tuđeg stvaralaštva. Nije utvrđena neposredna polemika između ova dva teksta.",
-    "description_en": "A comparison of conflicting accounts of originality in realist literature. Marković celebrates the creation of the modern social novel; Dučić portrays realists as users of others’ creative achievements. No direct historical exchange between these texts is asserted.",
     "sides": [
       {
         "claim_sr": "Realistička književnost stvara novu umetničku formu — društveni roman.",
@@ -347,8 +326,6 @@
             "work_id": "T008",
             "quote_sr": "Ти даровити људи, образовани сувременом науком, створише сувремени друштвени роман — епос XIX. века као што га назваше критичари реалисте.",
             "quote_en": "Such gifted men, educated in contemporary science, created the contemporary social novel, the epic of the nineteenth century, as the realist critics called it.",
-            "context_sr": "Marković slavi književne stvaraoce koji su savremeno naučno razumevanje društvenog života pretvorili u novu književnu formu.",
-            "context_en": "Marković celebrates writers who turned modern scientific understanding of social life into a new literary form.",
             "direct_author_claim": true
           }
         ]
@@ -361,20 +338,18 @@
             "work_id": "T121",
             "quote_sr": "Реалисти нису ништа створили, они су само примењивали туђе стварање; а кад год су се одмакли од туђег узора, они су само кварили.",
             "quote_en": "Realists have created nothing; they have merely applied the creative work of others, and whenever they departed from another's model, they merely spoiled things.",
-            "context_sr": "Dučić u odeljku o poetskom idealizmu neposredno poriče stvaralačku originalnost realista; njegova tvrdnja nije odgovor Markoviću po imenu.",
-            "context_en": "In his account of poetic idealism, Dučić explicitly denies originality to realists; he is not replying to Marković by name.",
             "direct_author_claim": true
           }
         ]
       }
-    ]
+    ],
+    "description_sr": "Uporedno sučeljavanje; neposredna polemika između ovih tekstova nije utvrđena.",
+    "description_en": "Comparative contrast; no direct debate between these texts has been established."
   },
   {
     "id": "nauka-i-poezija",
     "title_sr": "Da li nauka i poezija dele duboke misaone postupke?",
     "title_en": "Do science and poetry share fundamental mental operations?",
-    "description_sr": "Uporedno sučeljavanje dva samostalna teksta: Dučić naglašava nespojivost nauke i poezije, dok Petrović uprkos različitosti njihovih ciljeva nalazi duboke zajedničke načine saznanja. Nije utvrđena neposredna razmena između pisaca.",
-    "description_en": "A comparison of two independent texts: Dučić stresses the irreconcilability of science and poetry, whereas Petrović identifies deep common ways of thinking despite their different aims. No direct exchange between the authors is asserted.",
     "sides": [
       {
         "claim_sr": "Naučno i pesničko gledanje na svet su nespojivi.",
@@ -384,8 +359,6 @@
             "work_id": "T121",
             "quote_sr": "Зато наука само констатује, а песник суди; наука о свету мисли, а песник о свету осећа. Због тога никад се наука и поезија неће измирити, као ни вода ни ватра.",
             "quote_en": "Hence science merely establishes facts, while the poet judges; science thinks about the world, while the poet feels the world. Thus science and poetry will never be reconciled, any more than water and fire.",
-            "context_sr": "Dučić u prvom odeljku izriče sopstvenu tvrdnju o nepomirljivim pristupima naučnika i pesnika.",
-            "context_en": "In the opening section, Dučić himself asserts that the scientific and poetic approaches cannot be reconciled.",
             "direct_author_claim": true
           }
         ]
@@ -398,12 +371,12 @@
             "work_id": "T260",
             "quote_sr": "Па ипак, остављајући на страну ону поезију која се своди на „кишу речи у пустињи мисли“, права поезија и истинска наука имају не само додирних тачака, већ чак и дубоких заједничких црта. Једна од таквих црта, и то баш она у којој је по кашто тешко и разазнати шта је ту наука, а шта поезија, јесте откривање и искоришћавање сличности међу диспаратним елементима и фактима.",
             "quote_en": "And yet, leaving aside the kind of poetry that amounts to a “rain of words in a desert of thought,” genuine poetry and true science have not only points of contact but even profound common features. One such feature, precisely the one in which it is sometimes difficult to distinguish what belongs to science and what to poetry, is the discovery and exploitation of similarities between disparate elements and facts.",
-            "context_sr": "Petrović najpre priznaje razlike između nauke i poezije, potom izdvaja otkrivanje analogija kao njihov zajednički postupak. Na kraju napominje da se potom razilaze, jedna u težnji ka lepom, druga ka istinitom.",
-            "context_en": "Petrović first recognises the differences between science and poetry and then identifies discovering analogies as a shared operation. He concludes that they subsequently part company, one pursuing beauty and the other truth.",
             "direct_author_claim": true
           }
         ]
       }
-    ]
+    ],
+    "description_sr": "Uporedno sučeljavanje; neposredna razmena između pisaca nije utvrđena.",
+    "description_en": "Comparative contrast; no direct exchange between the writers has been established."
   }
 ]

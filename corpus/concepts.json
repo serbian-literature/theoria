@@ -3,22 +3,16 @@
     "id": "slavism",
     "label_sr": "Slovenstvo",
     "label_en": "Slavism",
-    "description_sr": "Slovenska uzajamnost kao politička i kulturna ideja: između oslobođenja potisnutih naroda, interesa velikih država i zamisli o zajedničkom slovenskom jeziku.",
-    "description_en": "Slav solidarity as a political and cultural ideal, caught between the emancipation of subordinated peoples, the interests of great powers and proposals for a common Slavic language.",
     "evidence": [
       {
         "work_id": "T196",
         "quote_sr": "Као што је било и старо свесловенство, неословенство је рефлекс историјских и политичких прилика под којима живе национално потиснути словенски народи.",
-        "quote_en": "Like the old Pan-Slavism, Neo-Slavism is a reflection of the historical and political conditions under which the nationally oppressed Slav peoples live.",
-        "context_sr": "Tucović razmatra neoslovenstvo povodom kongresa u Sofiji.",
-        "context_en": "Tucović examines Neo-Slavism on the occasion of its congress in Sofia."
+        "quote_en": "Like the old Pan-Slavism, Neo-Slavism is a reflection of the historical and political conditions under which the nationally oppressed Slav peoples live."
       },
       {
         "work_id": "T272",
         "quote_sr": "Једна од таквих идеја била је она о свесловенском језику коју је Бан ревносно заступао у чланку о којем говоримо.",
-        "quote_en": "One such idea was that of a common Slavic language, which Ban ardently advocated in the article in question.",
-        "context_sr": "Popović opisuje i kritikuje ideju Matije Bana o jedinstvenom slovenskom jeziku. Ovo je izlaganje i kritika Banovog predloga, a ne Popovićevo zalaganje za njega.",
-        "context_en": "Popović describes and criticises Matija Ban’s proposal for a single Slavic language. This is an account and criticism of Ban’s proposal, not Popović’s endorsement."
+        "quote_en": "One such idea was that of a common Slavic language, which Ban ardently advocated in the article in question."
       }
     ]
   },
@@ -26,22 +20,20 @@
     "id": "nationhood",
     "label_sr": "Nacionalna pripadnost",
     "label_en": "Nationhood",
-    "description_sr": "Odnos narodnosti, jezika, vere i nacionalnog samoimenovanja u raspravama XIX i ranog XX veka. Istorijska shvatanja nisu savremena merila nečijeg identiteta.",
-    "description_en": "The relationship of nationality to language, religion and self-designation in nineteenth- and early twentieth-century debates. These historical notions are not criteria for present-day identities.",
     "evidence": [
       {
         "work_id": "T088",
         "quote_sr": "Само прва три милиона зову се Срби или Србљи, а остали овога имена не ће да приме",
         "quote_en": "Only the first three million call themselves Srbi or Srblji [Serbs]; the rest will not accept that name.",
-        "context_sr": "Vuk razlikuje sopstvenu jezičku klasifikaciju stanovništva od načina na koji se ljudi sami nazivaju.",
-        "context_en": "Vuk distinguishes his own linguistic classification from how people identify themselves."
+        "omitted_after_sr": true
       },
       {
         "work_id": "T176",
-        "quote_sr": "идеје верске сно-\nшљивости и истављања народности изнад ре-\nлигије",
+        "quote_sr": "идеје верске сно-\nшљивости и истављања народности изнад ре-\nлигије.",
         "quote_en": "the ideas of religious tolerance and of placing nationality above religion",
-        "context_sr": "Skerlić zastupa prevazilaženje verskih podela u okviru svog istorijskog pojma nacionalne zajednice.",
-        "context_en": "Skerlić advocates transcending confessional divisions within his historical idea of a national community."
+        "omitted_before_sr": true,
+        "omitted_before_en": true,
+        "omitted_after_en": true
       }
     ]
   },
@@ -49,22 +41,18 @@
     "id": "religious-tolerance",
     "label_sr": "Verska tolerancija",
     "label_en": "Religious tolerance",
-    "description_sr": "Mogućnost moralne i intelektualne zajednice bez uslovljavanja pripadnošću određenoj veri.",
-    "description_en": "The possibility of moral and intellectual community without making religious allegiance a precondition.",
     "evidence": [
       {
         "work_id": "T001",
         "quote_sr": "Нећу нимало гледати ко је кога закона и вере, нити се то гледа у данашњем веку просвештеном.",
-        "quote_en": "I shall pay no regard at all to what creed or religion anyone belongs, nor is such regard paid in the present enlightened age.",
-        "context_sr": "Dositej najavljuje knjigu namenjenu svim čitaocima koji razumeju jezik.",
-        "context_en": "Dositej announces a book for all who understand the language."
+        "quote_en": "I shall pay no regard at all to what creed or religion anyone belongs, nor is such regard paid in the present enlightened age."
       },
       {
         "work_id": "T176",
         "quote_sr": "данас се прелази\nпреко верске поделе и иде у народно јединство.",
         "quote_en": "today religious divisions are being transcended and national unity is being approached.",
-        "context_sr": "Skerlić versku toleranciju nalazi važnom za svoje shvatanje nacionalnog ujedinjenja.",
-        "context_en": "Skerlić connects religious tolerance to his conception of national integration."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       }
     ]
   },
@@ -72,29 +60,25 @@
     "id": "education",
     "label_sr": "Obrazovanje",
     "label_en": "Education",
-    "description_sr": "Obrazovanje kao razvoj sposobnosti pojedinca i zajednice; pitanje dostupnosti znanja i školske uprave.",
-    "description_en": "Education as development of individual and communal capacities, raising questions about access to knowledge and school governance.",
     "evidence": [
       {
         "work_id": "T001",
         "quote_sr": "А општи прости дијалект сви знаду и на њему сви, који само знаду читати, могу разум свој просветити, срце побољшати и нараве украсити.",
-        "quote_en": "But everyone knows the common plain vernacular, and in it all who merely know how to read can enlighten their reason, improve their hearts and adorn their morals.",
-        "context_sr": "Dositej povezuje razumljiv književni jezik s moralnim i umnim razvojem širokog kruga čitalaca.",
-        "context_en": "Dositej links intelligible literary language to moral and intellectual development among a broad readership."
+        "quote_en": "But everyone knows the common plain vernacular, and in it all who merely know how to read can enlighten their reason, improve their hearts and adorn their morals."
       },
       {
         "work_id": "T208",
         "quote_sr": "просвјетни је одбор одбацио владин принцип о непосредној власти полицајских органа и створио једну посебну школску власт, школски одбор",
         "quote_en": "the Education Committee rejected the government's principle of the immediate authority of the police and created a separate educational authority, the school board",
-        "context_sr": "Kočić razmatra ko treba da upravlja obaveznim osnovnim školstvom u Bosni i Hercegovini.",
-        "context_en": "Kočić considers who should administer compulsory elementary schooling in Bosnia and Herzegovina."
+        "omitted_before_sr": true,
+        "omitted_after_sr": true,
+        "omitted_before_en": true,
+        "omitted_after_en": true
       },
       {
         "work_id": "T251",
         "quote_sr": "За получити пристојеће ползовање од читања, најпре потреба је да је ово оном који чита пријатно.",
-        "quote_en": "To obtain appropriate benefit from reading, the first necessity is that it should be agreeable to him who reads.",
-        "context_sr": "Dositej upozorava na prekomerno učenje i ističe zadovoljstvo u čitanju.",
-        "context_en": "Dositej warns against excessive study and emphasises enjoyment in reading."
+        "quote_en": "To obtain appropriate benefit from reading, the first necessity is that it should be agreeable to him who reads."
       }
     ]
   },
@@ -102,22 +86,17 @@
     "id": "vernacular",
     "label_sr": "Narodni jezik",
     "label_en": "Vernacular",
-    "description_sr": "Narodni govor kao sredstvo književnog i prosvetnog rada, nasuprot jeziku pristupačnom samo obrazovanoj manjini.",
-    "description_en": "Everyday speech as the medium of literature and enlightenment, contrasted with language accessible only to an educated minority.",
     "evidence": [
       {
         "work_id": "T001",
         "quote_sr": "Језик има своју цену, од ползе коју узрокује. А који може више ползовати него општи целога народа језик?",
-        "quote_en": "A language derives its value from the benefit it produces. And what can be more beneficial than the language common to the whole people?",
-        "context_sr": "Dositej zasniva vrednost jezika na njegovoj koristi zajednici.",
-        "context_en": "Dositej bases the value of a language on its benefit to the community."
+        "quote_en": "A language derives its value from the benefit it produces. And what can be more beneficial than the language common to the whole people?"
       },
       {
         "work_id": "T104",
         "quote_sr": "Како кои зареже перо да пише, онъ већъ одма почне мыслити како ће езыкъ поправляти, а не како ће га учити",
-        "quote_en": "As soon as anyone cuts himself a pen with which to write, he starts thinking about how he is going to improve the language, not how he is going to learn it",
-        "context_sr": "Vuk kritikuje proizvoljne jezičke izmene pisaca koji nisu savladali postojeći jezik.",
-        "context_en": "Vuk criticises arbitrary linguistic changes by writers who have not mastered the existing language."
+        "quote_en": "As soon as anyone cuts himself a pen with which to write, he starts thinking about how he is going to improve the language, not how he is going to learn it.",
+        "omitted_after_sr": true
       }
     ]
   },
@@ -125,22 +104,20 @@
     "id": "language-standardisation",
     "label_sr": "Standardizacija jezika",
     "label_en": "Language standardisation",
-    "description_sr": "Izbor i dosledna primena zajedničkih pravila književnog jezika.",
-    "description_en": "The choice and consistent application of shared rules for literary language.",
     "evidence": [
       {
         "work_id": "T104",
         "quote_sr": "До данасъ се готово ни еданъ Списатель кодъ насъ не нађе, да постави себи правила по коима ће писати, него како му кадъ падне у паметъ.",
-        "quote_en": "To this day scarcely a single writer among us has been found to lay down for himself the rules by which he is to write. Rather, each writes according to whatever comes into his head at the time.",
-        "context_sr": "Vuk kritikuje nedoslednost u književnom jeziku.",
-        "context_en": "Vuk criticises inconsistency in literary language."
+        "quote_en": "To this day scarcely a single writer among us has been found to lay down for himself the rules by which he is to write. Rather, each writes according to whatever comes into his head at the time."
       },
       {
         "work_id": "T119",
         "quote_sr": "наш је дијалекат босанско-херцеговачки узет за заједнички књижевни језик два братска народа",
         "quote_en": "our Bosnian-Herzegovinian dialect was chosen as the common literary language of two fraternal peoples",
-        "context_sr": "Kočić govori iz istorijske perspektive o izboru osnovice srpskog i hrvatskog književnog jezika.",
-        "context_en": "Kočić discusses the historical basis of the Serbian and Croatian literary standard."
+        "omitted_before_sr": true,
+        "omitted_after_sr": true,
+        "omitted_before_en": true,
+        "omitted_after_en": true
       }
     ]
   },
@@ -148,29 +125,27 @@
     "id": "patriotism",
     "label_sr": "Patriotizam",
     "label_en": "Patriotism",
-    "description_sr": "U tekstovima se ljubav prema otadžbini ispituje kroz odgovornost prema stanovništvu, raspodelu tereta i kritiku vlastitih društvenih mana.",
-    "description_en": "In these works love of country is examined through responsibility to its people, the sharing of burdens and criticism of social failings.",
     "evidence": [
       {
         "work_id": "T192",
         "quote_sr": "Наш патриотизам и није патриотизам владајућих класа",
         "quote_en": "Our patriotism is not that of the ruling classes",
-        "context_sr": "Tucović razlikuje socijaldemokratsko shvatanje patriotizma od politike vladajućih klasa.",
-        "context_en": "Tucović distinguishes a Social Democratic conception of patriotism from ruling-class policy."
+        "omitted_after_sr": true,
+        "omitted_after_en": true
       },
       {
         "work_id": "T120",
         "quote_sr": "Но да се Књижевност српска, дорасло дјетенце народа нашег, васпита, да се његовом организму дадне правилан развитак, да се поставе границе његових дјетињских прохтијева и обиљежи пут напредовања, то је данас прва задаћа, најсветији позив нашег патриотизма.",
-        "quote_en": "But to educate Serbian literature, the growing child of our people, to give its organism a proper development, to set limits to its childish caprices and mark out the path of progress, is today the first task, the most sacred calling of our patriotism.",
-        "context_sr": "Dučić govori o književnoj kritici kao načinu usmeravanja kulturnog napretka.",
-        "context_en": "Dučić discusses literary criticism as a means of fostering cultural progress."
+        "quote_en": "But to educate Serbian literature, the growing child of our people, to give its organism a proper development, to set limits to its childish caprices and mark out the path of progress, is today the first task, the most sacred calling of our patriotism."
       },
       {
         "work_id": "T040",
         "quote_sr": "под видом родољубија сваку прилику за своју\n\nсебичност употребљавају",
         "quote_en": "seize every opportunity under the guise of patriotism to further their own selfish interests",
-        "context_sr": "Sterija u predgovoru Rodoljubaca razlikuje istinsku brigu za narod od sebičnosti prikrivene rodoljubljem.",
-        "context_en": "In the preface to The Patriots, Sterija distinguishes genuine concern for the people from selfishness disguised as patriotism."
+        "omitted_before_sr": true,
+        "omitted_after_sr": true,
+        "omitted_before_en": true,
+        "omitted_after_en": true
       }
     ]
   },
@@ -178,22 +153,18 @@
     "id": "cosmopolitanism",
     "label_sr": "Kosmopolitizam",
     "label_en": "Cosmopolitanism",
-    "description_sr": "Ideja međunarodne zajednice pisaca i misli, nasuprot nacionalnoj izolaciji književnosti.",
-    "description_en": "The ideal of international community among writers and thinkers, contrasted with literary isolation.",
     "evidence": [
       {
         "work_id": "T125",
         "quote_sr": "А живот је сам собом донео да данас постоји међусобна помоћ међу научницима и међусобни утицај међу уметницима.",
-        "quote_en": "And life itself has brought about the mutual assistance that now exists among scientists and the reciprocal influence among artists.",
-        "context_sr": "Dučić postavlja pitanje u eseju o međunarodnoj književnoj saradnji i nastanku PEN kluba.",
-        "context_en": "Dučić poses the question while discussing international literary cooperation and the founding of PEN."
+        "quote_en": "And life itself has brought about the mutual assistance that now exists among scientists and the reciprocal influence among artists."
       },
       {
         "work_id": "T120",
         "quote_sr": "чита се само у границама своје отаџбине.",
         "quote_en": "is read only within the borders of its homeland.",
-        "context_sr": "Dučić kritikuje izolovanost srpske književnosti od svetskog književnog života.",
-        "context_en": "Dučić criticises the isolation of Serbian literature from international literary life."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       }
     ]
   },
@@ -201,15 +172,13 @@
     "id": "federalism",
     "label_sr": "Federacija i konfederacija",
     "label_en": "Federation and confederation",
-    "description_sr": "Politička saradnja naroda putem zajedničkih ustanova i slobodno uređenih međusobnih odnosa.",
-    "description_en": "Cooperation among peoples through common institutions and the free arrangement of their relations.",
     "evidence": [
       {
         "work_id": "T193",
         "quote_sr": "нигде ваљда не постоје тако многобројни и тако повољни услови за једну конфедерацију народа као на Балкану.",
         "quote_en": "scarcely anywhere are there so many and so favourable conditions for a confederation of peoples as in the Balkans.",
-        "context_sr": "Tucović smatra istorijske, privredne i geografske veze pogodnim za balkansko političko udruživanje.",
-        "context_en": "Tucović sees historical, economic and geographical ties as favourable to Balkan political association."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       }
     ]
   },
@@ -217,22 +186,18 @@
     "id": "self-determination",
     "label_sr": "Samoopredeljenje naroda",
     "label_en": "National self-determination",
-    "description_sr": "Pravo naroda da uređuju svoj politički i privredni život, uključujući odnos prema susednim državama.",
-    "description_en": "The right of peoples to organise their political and economic life, including relations with neighbouring states.",
     "evidence": [
       {
         "work_id": "T189",
         "quote_sr": "за право народа да своје међусобне односе уреде слободно према својим потребама.",
         "quote_en": "for the right of peoples to arrange their mutual relations freely in accordance with their needs.",
-        "context_sr": "Tucović povezuje jugoslovensko kulturno jedinstvo sa političkim slobodama.",
-        "context_en": "Tucović connects South Slav cultural unity with political freedoms."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       },
       {
         "work_id": "T209",
         "quote_sr": "Србија је могла учинити да Арбанија дође до своје аутономије и националне државе.",
-        "quote_en": "Serbia could have enabled Albania to attain autonomy and national statehood.",
-        "context_sr": "Lapčević kritikuje srpsku politiku prema Albancima i zastupa albansku autonomiju.",
-        "context_en": "Lapčević criticises Serbian policy towards Albanians and supports Albanian autonomy."
+        "quote_en": "Serbia could have enabled Albania to attain autonomy and national statehood."
       }
     ]
   },
@@ -240,15 +205,13 @@
     "id": "solidarity",
     "label_sr": "Solidarnost",
     "label_en": "Solidarity",
-    "description_sr": "Uzajamna zavisnost ljudi kao temelj društvenih dužnosti šira od milosrđa ili pojedinačne pravde.",
-    "description_en": "Human interdependence as a foundation for social obligations beyond charity or individual justice.",
     "evidence": [
       {
         "work_id": "T200",
         "quote_sr": "Солидарност се данас више употребљује у смислу међузависности између појединих физичких, интелектуалних и моралних појава",
         "quote_en": "Solidarity is today more frequently employed in the sense of interdependence between individual physical, intellectual and moral phenomena",
-        "context_sr": "Skerlić izlaže i razmatra solidarizam francuskog državnika Léona Bourgeoisa.",
-        "context_en": "Skerlić presents and examines the solidarism of the French statesman Léon Bourgeois."
+        "omitted_after_sr": true,
+        "omitted_after_en": true
       }
     ]
   },
@@ -256,22 +219,18 @@
     "id": "class-struggle",
     "label_sr": "Klasna borba",
     "label_en": "Class struggle",
-    "description_sr": "Veza između društvenog položaja, organizovanja radnika i političke borbe u socijalističkoj teoriji.",
-    "description_en": "The relationship of social position, workers’ organisation and political struggle in socialist theory.",
     "evidence": [
       {
         "work_id": "T190",
         "quote_sr": "Социјализам у Србији постаје политички самосталан фактор тек када је добио у одељеној радничкој класи своју кичму.",
-        "quote_en": "Socialism in Serbia became an independent political factor only when it acquired its backbone in a distinct working class.",
-        "context_sr": "Tucović objašnjava nastanak politički samostalnog radničkog pokreta.",
-        "context_en": "Tucović explains the emergence of a politically independent workers’ movement."
+        "quote_en": "Socialism in Serbia became an independent political factor only when it acquired its backbone in a distinct working class."
       },
       {
         "work_id": "T186",
         "quote_sr": "Једина револуционарна класа у данашњем друштву јесте пролетеријат",
         "quote_en": "The sole revolutionary class in present-day society is the proletariat",
-        "context_sr": "Tucović iznosi svoj istorijski marksistički stav u raspravi o socijalizmu u Francuskoj.",
-        "context_en": "Tucović sets out his historical Marxist position in a debate about French socialism."
+        "omitted_after_sr": true,
+        "omitted_after_en": true
       }
     ]
   },
@@ -279,22 +238,16 @@
     "id": "womens-emancipation",
     "label_sr": "Emancipacija žena",
     "label_en": "Women’s emancipation",
-    "description_sr": "Obrazovna i profesionalna ravnopravnost, politička prava i društveni položaj žena u istorijskim raspravama.",
-    "description_en": "Educational and professional equality, political rights and women’s social position in historical debates.",
     "evidence": [
       {
         "work_id": "T197",
         "quote_sr": "У првим почецима, покрет жена за ослобођењем, за еманципацијом, добија облик борбе за право да се и женске школују свуда где и мушки и да могу заузимати исте положаје које и мушкарци: учитељски, професорски, лекарски, судијски, адвокатски итд.",
-        "quote_en": "At its very beginnings, the women's movement for liberation, for emancipation, takes the form of a struggle for the right of women to be educated wherever men are educated and to occupy the same posts as men: as teachers, professors, physicians, judges, lawyers, and so on.",
-        "context_sr": "Tucović obrazovnu i profesionalnu jednakost vidi kao fazu šireg pokreta oslobođenja.",
-        "context_en": "Tucović regards educational and professional equality as a stage in a wider liberation movement."
+        "quote_en": "At its very beginnings, the women's movement for liberation, for emancipation, takes the form of a struggle for the right of women to be educated wherever men are educated and to occupy the same posts as men: as teachers, professors, physicians, judges, lawyers, and so on."
       },
       {
         "work_id": "T250",
         "quote_sr": "Жена се рађа на свет да буде супруга, мати и воспитателница.",
-        "quote_en": "A woman is born into the world to be a wife, a mother, and an educator.",
-        "context_sr": "Raniji Dositejev tekst vrednuje žensko obrazovanje u granicama tadašnjih očekivanja o porodičnoj ulozi žene.",
-        "context_en": "Dositej’s earlier text values women’s learning within period expectations of domestic roles."
+        "quote_en": "A woman is born into the world to be a wife, a mother, and an educator."
       }
     ]
   },
@@ -302,15 +255,11 @@
     "id": "freedom-of-expression",
     "label_sr": "Sloboda izražavanja",
     "label_en": "Freedom of expression",
-    "description_sr": "Sloboda mišljenja, javnog govora i štampe i njihov značaj za razvoj građanskog života.",
-    "description_en": "Freedom of thought, public speech and the press and their significance for civic life.",
     "evidence": [
       {
         "work_id": "T256",
         "quote_sr": "Sloboda mišljenja i govora (dakle sloboda štampe i javnih zborova) i sloboda rada i udruživanja — to su prvi i neophodni uslovi za razvitak lične preduzimljivosti građana.",
-        "quote_en": "Freedom of thought and speech (hence freedom of the press and of public meetings), and freedom of labour and association—these are the first and indispensable conditions for the development of personal enterprise among the citizens.",
-        "context_sr": "Marković povezuje građanske slobode i razvoj lične inicijative.",
-        "context_en": "Marković connects civil liberties with the development of personal initiative."
+        "quote_en": "Freedom of thought and speech (hence freedom of the press and of public meetings), and freedom of labour and association—these are the first and indispensable conditions for the development of personal enterprise among the citizens."
       }
     ]
   },
@@ -318,15 +267,11 @@
     "id": "virtue",
     "label_sr": "Vrlina",
     "label_en": "Virtue",
-    "description_sr": "Moralno usavršavanje kao trajni rad na sebi i delovanje korisno drugima.",
-    "description_en": "Moral improvement as sustained cultivation of oneself and action beneficial to others.",
     "evidence": [
       {
         "work_id": "T089",
         "quote_sr": "Оно пак што человјечески ум к совершенству води, то је знање, наука и добродјетељ.",
-        "quote_en": "What leads the human mind towards perfection is knowledge, learning and virtue.",
-        "context_sr": "Dositej povezuje moralni napredak sa znanjem i obrazovanjem u Etici.",
-        "context_en": "Dositej links moral advancement with knowledge and education in his Ethics."
+        "quote_en": "What leads the human mind towards perfection is knowledge, learning and virtue."
       }
     ]
   },
@@ -334,22 +279,17 @@
     "id": "aesthetic-judgement",
     "label_sr": "Estetski sud",
     "label_en": "Aesthetic judgement",
-    "description_sr": "Odnos znanja, kriterijuma, ličnog ukusa i osećanja u proceni umetničkih dela.",
-    "description_en": "The relationship of knowledge, criteria, personal taste and feeling in assessing works of art.",
     "evidence": [
       {
         "work_id": "T034",
         "quote_sr": "она се у исти мах ослања и на разум и на осећање, због тога је и питање чињенице и питање укуса.",
         "quote_en": "It rests at once upon reason and upon feeling, and is consequently a question both of fact and of taste.",
-        "context_sr": "Skerlić književnu kritiku smešta između nauke i umetnosti.",
-        "context_en": "Skerlić situates literary criticism between science and art."
+        "omitted_before_sr": true
       },
       {
         "work_id": "T014",
         "quote_sr": "Укус је резултат личних искустава; јасно је да се лична искуства свих људи не могу потпуно поклапати.",
-        "quote_en": "Taste is the result of personal experiences; it is clear that the personal experiences of all people cannot coincide completely.",
-        "context_sr": "Bogdan Popović obrazlaže zašto i pažljiv antologijski izbor sadrži element subjektivnosti.",
-        "context_en": "Bogdan Popović explains why even a careful anthology contains an element of subjectivity."
+        "quote_en": "Taste is the result of personal experiences; it is clear that the personal experiences of all people cannot coincide completely."
       }
     ]
   },
@@ -357,15 +297,13 @@
     "id": "imagination",
     "label_sr": "Mašta",
     "label_en": "Imagination",
-    "description_sr": "Mašta kao stvarna sposobnost ljudskog uma i činilac umetničkog stvaranja.",
-    "description_en": "Imagination as a real capacity of the human mind and an element of artistic creation.",
     "evidence": [
       {
         "work_id": "T118",
         "quote_sr": "Фантазија је исто тако реална, као ма каква друга функција човечијег мозга, као ма каква друга појава у природи",
         "quote_en": "Imagination is every bit as real as any other function of the human brain, any other phenomenon in nature",
-        "context_sr": "Kostić osporava estetičku teoriju koja prema njegovom tumačenju maštu ne smatra stvarnom.",
-        "context_en": "Kostić disputes an aesthetic theory which, in his interpretation, denies imagination’s reality."
+        "omitted_after_sr": true,
+        "omitted_after_en": true
       }
     ]
   },
@@ -373,15 +311,11 @@
     "id": "expressionism",
     "label_sr": "Ekspresionizam",
     "label_en": "Expressionism",
-    "description_sr": "Umetničko stvaranje kao aktivno oblikovanje stvarnosti, umesto pukog oponašanja već stvorenog.",
-    "description_en": "Artistic creation as active transformation of reality rather than mere imitation of what already exists.",
     "evidence": [
       {
         "work_id": "T052",
         "quote_sr": "Ми смо сви експресионисте. Ми сви узимамо стварност за средство свога стварања. Нама је циљ стварање а не оно створено.",
-        "quote_en": "We are all Expressionists. We all take reality as the means of our creation. Our goal is creation, not what has been created.",
-        "context_sr": "Vinaver na početku manifesta izriče program stvaralačkog odnosa prema stvarnosti.",
-        "context_en": "At the opening of his manifesto, Vinaver declares a programme of creative engagement with reality."
+        "quote_en": "We are all Expressionists. We all take reality as the means of our creation. Our goal is creation, not what has been created."
       }
     ]
   },
@@ -389,15 +323,15 @@
     "id": "democratisation-of-art",
     "label_sr": "Demokratizacija umetnosti",
     "label_en": "Democratisation of art",
-    "description_sr": "Pravo širokog kruga ljudi da uživa u umetnosti i kulturi, bez nužnog odbacivanja estetike.",
-    "description_en": "The right of a broad public to art and culture without necessarily rejecting aesthetics.",
     "evidence": [
       {
         "work_id": "T228",
         "quote_sr": "демократизација уметности, тежња да уметност постане својина и радост свију створења људских",
         "quote_en": "the democratisation of art, the aspiration that art may become the property and joy of all human creatures",
-        "context_sr": "Skerlić predlaže pozitivnu ideju demokratizacije umesto negativnog gesla uništenja estetike.",
-        "context_en": "Skerlić proposes democratisation as a positive alternative to the negative slogan of destroying aesthetics."
+        "omitted_before_sr": true,
+        "omitted_after_sr": true,
+        "omitted_before_en": true,
+        "omitted_after_en": true
       }
     ]
   },
@@ -405,15 +339,13 @@
     "id": "artistic-beauty",
     "label_sr": "Umetnička lepota",
     "label_en": "Artistic beauty",
-    "description_sr": "Odnos lepote umetničkog dela i lepote prirode kao problema estetike.",
-    "description_en": "The relation between the beauty of works of art and natural beauty as a problem for aesthetics.",
     "evidence": [
       {
         "work_id": "T118",
         "quote_sr": "да је вештачка лепота научном сматрању естетике претежнија од природне.",
         "quote_en": "artistic beauty carries more weight than natural beauty in the scientific consideration of aesthetics.",
-        "context_sr": "Kostić u raspravi sa Černiševskim naglašava poseban značaj umetničke lepote za estetiku.",
-        "context_en": "In his argument with Chernyshevsky, Kostić emphasises the special relevance of artistic beauty to aesthetics."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       }
     ]
   },
@@ -421,15 +353,11 @@
     "id": "ancestral-cult",
     "label_sr": "Kult predaka",
     "label_en": "Ancestor cult",
-    "description_sr": "Religijski odnos prema preminulim i mitskim precima kao mogući izvor porodičnih običaja.",
-    "description_en": "Religious relations to deceased and mythical ancestors as a possible source of domestic customs.",
     "evidence": [
       {
         "work_id": "T150",
         "quote_sr": "Крсно име је култ предака, односно првог, фиктивног претка, домаћег »лара«.",
-        "quote_en": "The krsno ime is a cult of the ancestors, or rather of the first, fictitious ancestor, the domestic “Lar.”",
-        "context_sr": "Čajkanović iznosi komparativno-religijsku hipotezu o poreklu krsne slave, ne neospornu činjenicu o njenom nastanku.",
-        "context_en": "Čajkanović advances a comparative-religious hypothesis about the origin of the family patron saint’s day, not an established fact about its origin."
+        "quote_en": "The krsno ime is a cult of the ancestors, or rather of the first, fictitious ancestor, the domestic “Lar.”"
       }
     ]
   },
@@ -437,15 +365,13 @@
     "id": "sacred-objects",
     "label_sr": "Sakralni predmet",
     "label_en": "Sacred object",
-    "description_sr": "Razlikovanje svetog predmeta, fetiša i prikaza božanstva u tumačenju starih religijskih običaja.",
-    "description_en": "Distinguishing sacred objects, fetishes and representations of deities when interpreting old religious customs.",
     "evidence": [
       {
         "work_id": "T162",
         "quote_sr": "бадњак није фетиш, као што узима Нидерле, већ свето дрво — нешто као демон вегетације — одсечено ad hoc.",
         "quote_en": "the badnjak is not a fetish, as Niederle supposes, but a sacred tree — something akin to a vegetation spirit — cut down ad hoc.",
-        "context_sr": "Čajkanović osporava Niederleovo tumačenje badnjaka kao primitivnog idola i nudi svoju istorijsku hipotezu.",
-        "context_en": "Čajkanović disputes Niederle’s account of the badnjak as a primitive idol and offers his own historical hypothesis."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       }
     ]
   },
@@ -453,15 +379,13 @@
     "id": "analogy",
     "label_sr": "Analogija",
     "label_en": "Analogy",
-    "description_sr": "Poređenje raznorodnih pojava prema zajedničkom obrascu njihovih odnosa, ne samo spoljašnjoj sličnosti.",
-    "description_en": "The comparison of heterogeneous phenomena through shared relational patterns rather than mere outward resemblance.",
     "evidence": [
       {
         "work_id": "T260",
         "quote_sr": "Језгро аналогије између једне ритмичке физиолошке појаве, и лаганог кретања клатна, састоји се у осцилацијама нечега око једнога одређеног средњег стања",
         "quote_en": "The core of the analogy between a rhythmic physiological phenomenon and the gentle motion of a pendulum consists in the oscillations of something about a definite mean state",
-        "context_sr": "Petrović izdvaja zajedničko jezgro fiziološke pojave i kretanja klatna.",
-        "context_en": "Petrović isolates the common core of a physiological phenomenon and pendulum motion."
+        "omitted_after_sr": true,
+        "omitted_after_en": true
       }
     ]
   },
@@ -469,15 +393,13 @@
     "id": "comedy",
     "label_sr": "Komedija",
     "label_en": "Comedy",
-    "description_sr": "Komična radnja i smeh kao sredstvo prenošenja moralnih pouka.",
-    "description_en": "Comic action and laughter as vehicles for conveying moral lessons.",
     "evidence": [
       {
         "work_id": "T255",
         "quote_sr": "дали су человеческом роду у игри и у шали прекрасне и превисоке науке.",
         "quote_en": "through play and jest they have given mankind excellent and most exalted teachings.",
-        "context_sr": "Dositej uvodi Lesingovu komediju ističući poučavanje kroz zabavu.",
-        "context_en": "Dositej introduces Lessing’s comedy by emphasising instruction through amusement."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       }
     ]
   },
@@ -485,15 +407,11 @@
     "id": "literary-translation",
     "label_sr": "Književni prevod",
     "label_en": "Literary translation",
-    "description_sr": "Odnos kvaliteta prevoda prema književnoj recepciji dela u inostranstvu.",
-    "description_en": "The relationship between translation quality and the reception of literature abroad.",
     "evidence": [
       {
         "work_id": "T108",
         "quote_sr": "Како је преведено, добро или рђаво, то се у њима обично не каже.",
-        "quote_en": "Whether the translation is good or bad is not usually stated.",
-        "context_sr": "Nedić problematizuje novinske vesti koje samo konstatuju da je delo prevedeno, a ne procenjuju kvalitet prevoda.",
-        "context_en": "Nedić questions notices that merely report the existence of a translation without assessing its quality."
+        "quote_en": "Whether the translation is good or bad is not usually stated."
       }
     ]
   },
@@ -501,15 +419,11 @@
     "id": "historical-knowledge",
     "label_sr": "Istorijsko znanje",
     "label_en": "Historical knowledge",
-    "description_sr": "Učenje iz prošlosti kao način razumevanja ljudskih promena i razvijanja moralnog rasuđivanja.",
-    "description_en": "Learning from the past as a means of understanding human change and developing moral judgement.",
     "evidence": [
       {
         "work_id": "T247",
         "quote_sr": "Историја је једно весма нужно, преполезно, а, при том, радосно чело- веческому роду знање.",
-        "quote_en": "History is a very necessary, exceedingly useful, and at the same time delightful branch of knowledge for the human race.",
-        "context_sr": "Dositej ističe korist i zadovoljstvo koje pruža učenje istorije.",
-        "context_en": "Dositej emphasises the benefit and enjoyment derived from historical study."
+        "quote_en": "History is a very necessary, exceedingly useful, and at the same time delightful branch of knowledge for the human race."
       }
     ]
   },
@@ -517,22 +431,16 @@
     "id": "realism-in-poetry",
     "label_sr": "Realizam u poeziji",
     "label_en": "Realism in poetry",
-    "description_sr": "Pitanje kako se stvarni društveni život preobražava u pesničku sadržinu, i čemu služi umetničko predstavljanje stvarnosti.",
-    "description_en": "How actual social life becomes the subject matter of poetry, and the purpose of representing reality in art.",
     "evidence": [
       {
         "work_id": "T009",
         "quote_sr": "Живот народни, то је садржина — реалност поезије[1].",
-        "quote_en": "The life of the people is the content, the reality of poetry.[1]",
-        "context_sr": "Marković zahteva da se književno stvaranje okrene stvarnom životu naroda.",
-        "context_en": "Marković calls for literature to turn towards the actual life of the people."
+        "quote_en": "The life of the people is the content, the reality of poetry.[1]"
       },
       {
         "work_id": "T052",
         "quote_sr": "Ми сви узимамо стварност за средство свога стварања. Нама је циљ стварање а не оно створено.",
-        "quote_en": "We all take reality as the means of our creation. Our goal is creation, not what has been created.",
-        "context_sr": "Vinaver u manifestu kasnije naglašava stvaralačku preradu stvarnosti, a ne njeno oponašanje.",
-        "context_en": "Vinaver’s later manifesto emphasises the creative transformation of reality rather than imitation."
+        "quote_en": "We all take reality as the means of our creation. Our goal is creation, not what has been created."
       }
     ]
   },
@@ -540,22 +448,18 @@
     "id": "moral-education",
     "label_sr": "Moralno vaspitanje",
     "label_en": "Moral education",
-    "description_sr": "Oblikovanje karaktera i moralnog rasuđivanja kroz obrazovanje, književnost i porodične odnose.",
-    "description_en": "The formation of character and moral judgement through education, literature and family relationships.",
     "evidence": [
       {
         "work_id": "T185",
         "quote_sr": "Нема те школе, нема тога васпиталишта које би толико на детиње изображење утицаја имало, колико једна мајка!",
-        "quote_en": "There is no school, no educational institution which could have such influence upon a child's cultivation as a single mother!",
-        "context_sr": "Draga Dimitrijević Dejanović naglašava ulogu majke u vaspitanju u kontekstu tadašnjih rodnih očekivanja.",
-        "context_en": "Draga Dimitrijević Dejanović highlights maternal education within the gender expectations of her age."
+        "quote_en": "There is no school, no educational institution which could have such influence upon a child's cultivation as a single mother!"
       },
       {
         "work_id": "T001",
         "quote_sr": "могу разум свој просветити, срце побољшати и нараве украсити.",
         "quote_en": "can enlighten their reason, improve their hearts and adorn their morals.",
-        "context_sr": "Dositej smatra da čitanje na razumljivom jeziku unapređuje karakter i razum.",
-        "context_en": "Dositej argues that reading in an intelligible language improves character and reason."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       }
     ]
   },
@@ -563,15 +467,11 @@
     "id": "friendship",
     "label_sr": "Prijateljstvo",
     "label_en": "Friendship",
-    "description_sr": "Uzajamna dobra volja kao temelj bliskosti i ljudskog blagostanja.",
-    "description_en": "Mutual goodwill as a foundation of close relationships and human wellbeing.",
     "evidence": [
       {
         "work_id": "T249",
         "quote_sr": "Пријатељство је прво основаније свега человеческога временога жи- вота и благоденствија.",
-        "quote_en": "Friendship is the first foundation of all human temporal life and well-being.",
-        "context_sr": "Dositej prijateljstvo odvaja od pukog srodstva i ističe uzajamnu dobru volju.",
-        "context_en": "Dositej distinguishes friendship from mere kinship and emphasises mutual goodwill."
+        "quote_en": "Friendship is the first foundation of all human temporal life and well-being."
       }
     ]
   },
@@ -579,15 +479,13 @@
     "id": "biblical-covenant",
     "label_sr": "Biblijski savez",
     "label_en": "Biblical covenant",
-    "description_sr": "Razumevanje odnosa između Boga i ljudskog roda putem pojma saveza, u vezi sa prevodom biblijskog naslova.",
-    "description_en": "Understanding the relationship between God and humankind through the concept of covenant, in connection with translating the Bible’s title.",
     "evidence": [
       {
         "work_id": "T148",
         "quote_sr": "не Стари и Нови завет, већ\nСтари и Нови савез.",
         "quote_en": "not Old and New Testament but Old and New Covenant.",
-        "context_sr": "Čajkanović obrazlaže predlog drugačijeg prevoda naslova Biblije, polazeći od značenja grčkog izraza.",
-        "context_en": "Čajkanović argues for a different translation of the Bible’s title, based on the meaning of its Greek term."
+        "omitted_before_sr": true,
+        "omitted_before_en": true
       }
     ]
   }

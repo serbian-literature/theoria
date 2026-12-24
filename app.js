@@ -6,7 +6,7 @@ const readStored = (k,fallback) => {try{return JSON.parse(localStorage.getItem(k
 const store = (k,v) => {try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let en = readStored('theoria-language','sr') === 'en';
 let marks = new Set(readStored('theoria-bookmarks',[]));
-let works=[], concepts=[], polemics=[], authorProfiles=[], route='dela', key='', query='', category='', renderVersion=0, readerMode='sr';
+let works=[], concepts=[], polemics=[], authorProfiles=[], historicalEvents=[], route='dela', key='', query='', category='', renderVersion=0, readerMode='sr';
 let workView=readStored('theoria-work-view','grid')==='timeline'?'timeline':'grid';
 const textCache=new Map();
 const t=(sr,english)=>en?english:sr;
@@ -43,14 +43,6 @@ const categoryTaxonomy=[
 ];
 const groupName=g=>en?g.en:g.sr;
 
-const biographies={
- 'Dositej Obradović':['1739–1811','Prosvetitelj i filozof koji je obrazovanje povezivao s pisanjem na jeziku šire publike.','Enlightenment writer and philosopher who linked education to writing in a language accessible to a broad public.'],
- 'Vuk Stefanović Karadžić':['1787–1864','Reformator pravopisa, leksikograf i sakupljač usmene književnosti.','Spelling reformer, lexicographer and collector of oral literature.'],
- 'Petar Kočić':['1877–1916','Pisac i satiričar iz Bosanske Krajine koji je pisao o jeziku uprave i svakodnevnom govoru.','Writer and satirist from Bosanska Krajina who examined the language of officials and everyday speech.'],
- 'Jovan Hadžić':['1799–1869','Pravnik i filolog; pod imenom Miloš Svetić učestvovao je u raspravi o reformi pravopisa.','Lawyer and philologist who debated spelling reform under the name Miloš Svetić.'],
- 'Svetozar Marković':['1846–1875','Društveni mislilac i književni kritičar.','Social thinker and literary critic.'],
- 'Ljubomir Nedić':['1858–1902','Filozof i književni kritičar.','Philosopher and literary critic.']
-};
 const icons={
  book:'<path d="M5 4Q5 3 6 3H18Q19 3 19 4V21L12 16L5 21Z"/>',
  search:'<circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/>',
@@ -138,12 +130,26 @@ function writerCard(name){
  return '<div class="writer-card"><a class="writer-card-link" href="'+writerHref(name)+'">'+portraitMarkup(name,p)+
    '<div class="writer-card-body"><h3>'+esc(name)+'</h3><p class="author-dates">'+esc(lifetime(name,arr))+'</p><p class="author-work-count">'+esc(workCount(arr.length))+'</p></div></a>'+authorImageCredit(p)+'</div>';
 }
-function authorProfileHeader(name,arr,b){
+function biographyMarkup(p){
+ const preferred=en?p?.biography_en:p?.biography_sr;
+ const alternate=en?p?.biography_sr:p?.biography_en;
+ const valid=b=>b&&typeof b.text==='string'&&b.text.trim()&&safeUrl(b.source_url)&&b.source_label&&b.license;
+ const bio=valid(preferred)?preferred:valid(alternate)?alternate:null;
+ const links=(Array.isArray(p?.biography_links)?p.biography_links:[]).filter(l=>safeUrl(l.url)&&bilingual(l,'label'));
+ const sourceLinks=links.map(l=>link(l.url,bilingual(l,'label'))).filter(Boolean);
+ const attribution=bio?link(bio.source_url,bio.source_label)+' · '+(link(bio.license_url,bio.license)||esc(bio.license))+(safeUrl(bio.contributors_url)?' · '+link(bio.contributors_url,t('Istorija i saradnici','History and contributors')):''):'';
+ const extractNote=bio&&bilingual(bio,'extract_note')?' · '+esc(bilingual(bio,'extract_note')):'';
+ const body=bio?'<p class="biography-credit">'+t('Izvor: ','Source: ')+attribution+extractNote+'</p><div class="biography-text" lang="'+esc(bio.lang||((bio===p.biography_en)?'en':'sr'))+'">'+bio.text.trim().split(/\n\s*\n/).map(x=>'<p>'+esc(x.trim())+'</p>').join('')+'</div>':'';
+ const evidence=sourceLinks.length?'<p class="biography-links">'+sourceLinks.join(' · ')+'</p>':'';
+ const fallback=!bio&&!sourceLinks.length&&safeUrl(p?.lifespan_source_url)?'<p>'+link(p.lifespan_source_url,t('Biografski izvor','Biographical source'))+'</p>':'';
+ return body||evidence||fallback?'<section class="author-biography"><h2>'+t('Biografija','Biography')+'</h2>'+body+evidence+fallback+'</section>':'';
+}
+function authorProfileHeader(name,arr){
  const p=authorProfile(name);
  return '<div class="author-profile-header"><div class="author-profile-photo">'+portraitMarkup(name,p,'profile-portrait')+authorImageCredit(p)+'</div><div class="author-profile-identity"><h1>'+esc(name)+'</h1><p lang="sr-Cyrl" class="native-title">'+esc(arr[0].author_sr)+'</p><p class="author-dates">'+esc(lifetime(name,arr))+'</p>'+
    (p&&bilingual(p,'lifespan_note')?'<p class="author-life-source">'+esc(bilingual(p,'lifespan_note'))+'</p>':'')+
    (p?.lifespan_source_url?'<p class="author-life-source">'+link(p.lifespan_source_url,t('Izvor podataka o godinama života','Source for life dates'))+'</p>':'')+
-   (b?'<p class="desc">'+esc(b[en?2:1])+'</p>':'')+'</div></div>';
+   '</div></div>'+biographyMarkup(p);
 }
 // If a local portrait asset fails to load, reveal its neutral labelled placeholder.
 document.addEventListener('error',e=>{
@@ -242,9 +248,17 @@ function chronologicalGroups(arr){
  if(unknown.length)groups.push({year:null,works:order(unknown)});return groups;
 }
 function timelineCard(w){return '<div class="timeline-card card"><a href="'+href(w)+'"><div class="inner"><div class="meta">'+esc(cat(w.category))+'</div><h3>'+esc(title(w))+'</h3><p>'+esc(authorKey(w))+'</p><p class="chronology-basis" data-basis="'+esc(w.chronology_basis||'unknown')+'">'+esc(chronologyLabel(w))+'</p>'+(ocrUncertain(w)?'<div class="card-status">'+uncertaintyTag(w)+'</div>':'')+'</div></a>'+bookmark(w)+(safeUrl(w.chronology_source_url)?'<div class="chronology-source">'+link(w.chronology_source_url,t('Izvor datuma','Date source'))+'</div>':'')+'</div>'}
+const historicalEventFor=year=>historicalEvents.find(e=>e.year===year);
+function historicalEventMarkup(year){
+ const ev=historicalEventFor(year);
+ if(!ev)return '';
+ const event=bilingual(ev,'event');
+ const source=link(ev.source_url,event);
+ return event?'<p class="timeline-history">'+(source||esc(event))+'</p>':'';
+}
 function timelineMarkup(arr){
  const details=t('Godine su poređane prema najranijem utvrđenom datumu. Oznake razlikuju objavu, govor, datirano delo, raspon i godinu poznatog izdanja; datum izdanja ne mora biti datum prvog objavljivanja.','Works are ordered by the earliest supported date. Labels distinguish publication, speech, dated text, ranges and known editions; an edition year is not necessarily the first publication.');
- return '<p class="timeline-description muted">'+esc(details)+'</p>'+chronologicalGroups(arr).map(g=>'<section class="timeline-year'+(g.year===null?' undated':'')+'"><div class="timeline-marker"><h3>'+(g.year===null?t('Godina nije utvrđena','Undated'):esc(g.year))+'</h3><span>'+esc(workCount(g.works.length))+'</span></div><div class="timeline-events">'+g.works.map(timelineCard).join('')+'</div></section>').join('');
+ return '<p class="timeline-description muted">'+esc(details)+'</p>'+chronologicalGroups(arr).map(g=>'<section class="timeline-year'+(g.year===null?' undated':'')+'"><div class="timeline-marker"><h3>'+(g.year===null?t('Godina nije utvrđena','Undated'):esc(g.year))+'</h3>'+historicalEventMarkup(g.year)+'</div><div class="timeline-events">'+g.works.map(timelineCard).join('')+'</div></section>').join('');
 }
 function worksViewControls(){
  return '<div class="work-view-toggle" role="group" aria-label="'+t('Prikaz dela','Works view')+'"><button type="button" data-work-view="grid" aria-pressed="'+(workView==='grid')+'" class="'+(workView==='grid'?'active':'')+'">'+t('Kartice','Cards')+'</button><button type="button" data-work-view="timeline" aria-pressed="'+(workView==='timeline')+'" class="'+(workView==='timeline'?'active':'')+'">'+t('Hronološka linija','Timeline')+'</button></div>';
@@ -261,8 +275,8 @@ function listing(){
  $('.count').textContent='('+groups.length+')';return;
  }
  if(route==='pojmovi'){
- const idx=sortIndex(concepts,conceptName).filter(c=>match([c.label_sr,c.label_en,c.description_sr,c.description_en].join(' ')));
- $('.list').innerHTML=idx.map(c=>'<a class="item" href="'+conceptsHref(c.id)+'"><h3>'+esc(conceptName(c))+'</h3><span>'+attestationWorkCount(evidenceCount(c))+'</span><p>'+esc(bilingual(c,'description'))+'</p></a>').join('')||none();
+ const idx=sortIndex(concepts,conceptName).filter(c=>match([c.label_sr,c.label_en,...conceptEvidence(c).flatMap(e=>[e.quote_sr,e.quote_en])].join(' ')));
+ $('.list').innerHTML=idx.map(c=>'<a class="item" href="'+conceptsHref(c.id)+'"><h3>'+esc(conceptName(c))+'</h3><span>'+attestationWorkCount(evidenceCount(c))+'</span></a>').join('')||none();
  $('.count').textContent='('+idx.length+')';return;
  }
  if(route==='polemike'){
@@ -285,20 +299,22 @@ function home(){
 function evidenceCard(e){
  const w=byId(e.work_id);if(!w)return '';
  const translated=en&&typeof e.quote_en==='string'&&e.quote_en.trim();
- const quote=translated?e.quote_en:e.quote_sr;
  const language=translated?'en':'sr';
- return '<article class="evidence"><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+(bilingual(e,'context')?'<p class="evidence-context">'+esc(bilingual(e,'context'))+'</p>':'')+'<cite><a href="'+writerHref(authorKey(w))+'">'+esc(authorKey(w))+'</a> · <a href="'+href(w)+'">'+esc(title(w))+'</a></cite></article>';
+ const sourceQuote=translated?e.quote_en:e.quote_sr;
+ // Omission markers are presentation metadata: the stored quote is an exact source substring.
+ const quote=(e['omitted_before_'+language]?'... ':'')+sourceQuote+(e['omitted_after_'+language]?' ...':'');
+ return '<article class="evidence"><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite><a href="'+writerHref(authorKey(w))+'">'+esc(authorKey(w))+'</a> · <a href="'+href(w)+'">'+esc(title(w))+'</a></cite></article>';
 }
 function indexPage(){
  let content;
  if(['pisci','pojmovi','kategorije','polemike'].includes(route)){
- const pages={pisci:[t('Pisci','Writers'),''],kategorije:[t('Kategorije','Categories'),t('Šire predmetne oblasti i njihove potkategorije. Potkategorija može pripadati većem broju oblasti. Svako delo se unutar jedne oblasti broji samo jednom.','Broad subject families and their subcategories. A subcategory may belong to several families. Within each family a work is counted only once.')],pojmovi:[t('Pojmovi','Concepts'),t('Ideje i pojmovi utvrđeni u samim delima, uz izvorne citate. Indeks se dopunjuje paralelno sa redakturom.','Ideas and concepts identified in the works themselves, with source quotations. The index grows alongside the editorial work.')],polemike:[t('Polemike','Debates'),t('Sukobi stavova različitih autora zastupljenih u Theoriji, sa potvrdama iz njihovih sopstvenih dela. Svaka polemika predstavlja zasebno sporno pitanje.','Clashes between positions of different authors represented in Theoria, with evidence from their own works. Each debate treats a distinct disputed question.')]};
+ const pages={pisci:[t('Pisci','Writers'),''],kategorije:[t('Kategorije','Categories'),t('Potkategorija može pripadati većem broju oblasti.','Subcategories may belong to more than one subject family.')],pojmovi:[t('Pojmovi','Concepts'),''],polemike:[t('Polemike','Debates'),t('Suprotni stavovi različitih autora, uz citate iz njihovih dela.','Opposing views of different authors, quoted from their own works.')]};
  const [name,desc]=pages[route];
  content='<h1>'+name+'<span class="count"></span></h1>'+(desc?'<p class="desc">'+esc(desc)+'</p>':'')+searchBox(t('Pretraži...','Search...'))+'<div class="list"></div>';
  } else if(route==='pisac'){
- const arr=works.filter(w=>authorKey(w)===key),b=biographies[key];
+ const arr=works.filter(w=>authorKey(w)===key);
  if(!arr.length)content='<h1>'+t('Pisac nije pronađen','Writer not found')+'</h1><a href="#pisci">'+t('Svi pisci','All writers')+'</a>';
- else content='<a href="#pisci">'+t('Svi pisci','All writers')+'</a>'+authorProfileHeader(key,arr,b)+'<h2>'+t('Pojmovi','Concepts')+'</h2>'+shortIndexLinks(relatedConcepts(arr),conceptName,conceptsHref)+'<h2>'+t('Polemike','Debates')+'</h2>'+shortIndexLinks(relatedDebates(arr),polemicName,polemicHref)+'<h2>'+t('Kategorije','Categories')+'</h2><div class="category-tree writer-categories">'+categoryGroups(arr).map(g=>categoryGroupHTML(g,arr)).join('')+'</div><h2>'+t('Dela','Works')+' ('+arr.length+')</h2>'+arr.map(workRow).join('');
+ else content='<a href="#pisci">'+t('Svi pisci','All writers')+'</a>'+authorProfileHeader(key,arr)+'<h2>'+t('Pojmovi','Concepts')+'</h2>'+shortIndexLinks(relatedConcepts(arr),conceptName,conceptsHref)+'<h2>'+t('Polemike','Debates')+'</h2>'+shortIndexLinks(relatedDebates(arr),polemicName,polemicHref)+'<h2>'+t('Kategorije','Categories')+'</h2><div class="category-tree writer-categories">'+categoryGroups(arr).map(g=>categoryGroupHTML(g,arr)).join('')+'</div><h2>'+t('Dela','Works')+' ('+arr.length+')</h2>'+arr.map(workRow).join('');
  } else if(route==='kategorija'){
  const group=categoryGroupFor(key),arr=categoryWorks(key);
  const parentLinks=group?'':'<div class="subject-links">'+categoryParents(key).map(g=>'<a href="'+categoryHref(g.id)+'">'+esc(groupName(g))+'</a>').join('')+'</div>';
@@ -310,13 +326,13 @@ function indexPage(){
  } else if(route==='pojam'){
  // Preserve old subject URLs as links to the correctly named category, rather than treating them as concepts.
  const c=concepts.find(c=>c.id===key);
- if(!c&&categories().includes(key))content='<h1>'+esc(cat(key))+'</h1><p class="desc">'+t('Ovo je kategorija, ne pojam.','This is a category, not a concept.')+'</p><a href="'+categoryHref(key)+'">'+t('Otvori kategoriju','Open category')+'</a>';
+ if(!c&&categories().includes(key))content='<h1>'+esc(cat(key))+'</h1><a href="'+categoryHref(key)+'">'+t('Otvori kategoriju','Open category')+'</a>';
  else if(!c)content='<h1>'+t('Pojam nije pronađen','Concept not found')+'</h1><a href="#pojmovi">'+t('Svi pojmovi','All concepts')+'</a>';
- else content='<a href="#pojmovi">'+t('Svi pojmovi','All concepts')+'</a><h1>'+esc(conceptName(c))+'</h1><p class="desc">'+esc(bilingual(c,'description'))+'</p><h2>'+t('Potvrde u delima','Evidence in the works')+'</h2><div class="evidence-list">'+conceptEvidence(c).map(evidenceCard).join('')+'</div>';
+ else content='<a href="#pojmovi">'+t('Svi pojmovi','All concepts')+'</a><h1>'+esc(conceptName(c))+'</h1><div class="evidence-list">'+conceptEvidence(c).map(evidenceCard).join('')+'</div>';
  } else if(route==='polemika'){
  const p=polemics.find(p=>p.id===key&&validDebate(p));
  if(!p)content='<h1>'+t('Polemika nije pronađena','Debate not found')+'</h1><a href="#polemike">'+t('Sve polemike','All debates')+'</a>';
- else content='<a href="#polemike">'+t('Sve polemike','All debates')+'</a><h1>'+esc(polemicName(p))+'</h1><p class="desc">'+esc(bilingual(p,'description'))+'</p><div class="debate-sides">'+debateSides(p).map((s,i)=>'<section class="debate-side"><span class="label">'+t('Stav','Position')+' '+(i+1)+'</span><h2>'+esc(bilingual(s,'claim'))+'</h2>'+s.evidence.filter(validEvidence).map(evidenceCard).join('')+'</section>').join('')+'</div>';
+ else content='<a href="#polemike">'+t('Sve polemike','All debates')+'</a><h1>'+esc(polemicName(p))+'</h1>'+(bilingual(p,'description')?'<p class="desc">'+esc(bilingual(p,'description'))+'</p>':'')+'<div class="debate-sides">'+debateSides(p).map((s,i)=>'<section class="debate-side"><span class="label">'+t('Stav','Position')+' '+(i+1)+'</span><h2>'+esc(bilingual(s,'claim'))+'</h2>'+s.evidence.filter(validEvidence).map(evidenceCard).join('')+'</section>').join('')+'</div>';
  } else {
  const sr=works.filter(w=>!isOCR(w)).length,ocr=works.length-sr;
  const translated=works.filter(hasTranslation).length, incomplete=works.filter(isIncomplete).length, reading=works.filter(hasReadingEdition).length;
@@ -493,10 +509,11 @@ async function start(){
   const optional=async(path,validator)=>{
     try{const response=await fetch(path);if(!response.ok)return [];const d=await response.json();return Array.isArray(d)?d.filter(validator):[]}catch{return []}
   };
-  [concepts,polemics,authorProfiles]=await Promise.all([
+  [concepts,polemics,authorProfiles,historicalEvents]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
     optional('corpus/polemics.json',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json',p=>p&&typeof p.author==='string'&&authors().includes(p.author))
+    optional('corpus/authors.json',p=>p&&typeof p.author==='string'&&authors().includes(p.author)),
+    optional('corpus/historical-events.json',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url))
   ]);
   draw();
  }catch(e){main.innerHTML='<section class="wrap sub"><h1>'+t('Katalog nije dostupan','Catalogue unavailable')+'</h1><p>'+t('Pokušajte da osvežite stranicu.','Try refreshing the page.')+'</p></section>';console.error(e)}

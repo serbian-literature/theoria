@@ -143,3 +143,17 @@ nav{gap:clamp(14px,2.4vw,30px)}
 
 .sub .writer-card>a.writer-card-link{text-decoration:none}
 .sub .writer-card>a.writer-card-link:hover h3{text-decoration:underline;text-underline-offset:3px}
+
+/* Source-attributed biographies and brief historical anchors. */
+.author-biography{margin:0 0 36px;max-width:800px}
+.author-biography .biography-text{font-size:1.08rem;line-height:1.75;white-space:normal}
+.author-biography .biography-text p{margin:.7em 0 1em}
+.author-biography .biography-credit,.author-biography .biography-links{font:.8rem/1.55 Arial,sans-serif;color:var(--muted);overflow-wrap:anywhere;margin:10px 0}
+.timeline-history{font-size:.91rem;line-height:1.4;margin:9px 0 0;color:var(--muted);overflow-wrap:break-word}
+.timeline-history a{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}
+.timeline-history a:hover,.timeline-history a:focus{text-decoration:underline}
+.timeline-year{grid-template-columns:minmax(0,1fr) minmax(0,3fr)}
+.timeline-year::before{left:calc((100% - 29px)/4 + 14px)}
+.timeline-year::after{left:calc((100% - 29px)/4 + 10px)}
+@media(max-width:930px){.timeline-year{grid-template-columns:minmax(120px,1fr) minmax(0,3fr)}.timeline-year::before{left:calc((100% - 24px)/4 + 12px)}.timeline-year::after{left:calc((100% - 24px)/4 + 8px)}}
+@media(max-width:520px){.timeline-year{grid-template-columns:minmax(0,1fr)}.timeline-year::before{left:4px}.timeline-year::after{left:0}.timeline-history{display:inline;margin-left:4px}}
