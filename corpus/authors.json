@@ -1560,5 +1560,47 @@
       "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
       "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
     }
+  },
+  {
+    "author": "Ljubomir Stojanović",
+    "birth": "1860",
+    "death": "1930",
+    "portrait_path": "art/authors/ljubomir-stojanovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ljubomir_Stojanovi%C4%87_(cropped).png",
+    "portrait_credit": "Čedomir Antonijević, 1905; Wikimedia Commons.",
+    "portrait_credit_sr": "Čedomir Antonijević, 1905; Wikimedia Commons.",
+    "portrait_credit_en": "Čedomir Antonijević, 1905; Wikimedia Commons.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/stojanovic-ljubomir/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/stojanovic-ljubomir/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Љубомир Стојановић (понекад помињан као Љуба Стојановић; Ужице, 6/18. август 1860 — Праг, 16. јун 1930) био је српски филолог, политичар, професор и академик. Стојановић је био редовни члан Српске краљевске академије, оснивач Републиканске странке и први председник њеног Главног одбора.\n\nСтојановић је објавио издања великог броја старих рукописа, докумената, записа, натписа, родослова и писама: Мирослављево јеванђеље, Стари српски натписи и записи (6 књ.), Стари српски родослови и летописи, каталоге рукописа Српске краљевске академије, Народне библиотеке у Београду и друго. Стојановић је објављивао и критички приређена дела Вука Стефановића Караџића, укупно 17 томова, од којих је најзначајнија Вукова преписка. Писао је и приређивао уџбенике граматике за средње школе, студије о старим српским штампаријама, српским црквама од 15. до 16. века, о архиепископу Данилу, а као најзначајније дело издваја се биографија Живот и рад Вука Стефановића Караџића. Први је у научним круговима писао о Благајској плочи.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/30364676",
+      "source_label": "Vikipedija, „Љубомир Стојановић“, saradnici članka (revizija 30364676)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Љубомир_Стојановић&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani odlomci iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
+      "extract_note_en": "Selected passages from the cited source, without reference markers or wiki markup."
+    },
+    "biography_en": {
+      "text": "Ljubomir Stojanović (Serbian Cyrillic: Љубомир Стојановић, sometimes mentioned as Ljuba Stojanovic) (6 August 1860 – 16 June 1930) was a Serbian politician, philologist and academic.\n\nFrom 1913 to 1923 he was Secretary of the Serbian Royal Academy, future Serbian Academy of Sciences and Arts. Stojanović was very prolific in various scientific fields, publishing a dozen volumes of medieval Serbian manuscripts and documents including Miroslavljevo Jevandjelje (Miroslav Gospel), and Stari srpski zapisi i natpisi (Old Serbian inscriptions and records) (in six volumes), along with medieval Serbian charters and letters as well as medieval Serbian genealogies and annals. Stojanović published the catalogues of medieval Serbian manuscripts and old books in the National Library of Serbia in Belgrade as well as the catalogue of manuscript collection at the Serbian Royal Academy.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1367526048",
+      "source_label": "Wikipedia, “Ljubomir Stojanović”, article contributors (revision 1367526048)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Ljubomir_Stojanović&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani odlomci iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
+      "extract_note_en": "Selected passages from the cited source, without reference markers or wiki markup."
+    }
   }
 ]

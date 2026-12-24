@@ -516,5 +516,104 @@
     ],
     "description_sr": "Spor o mogućnosti budućeg sjedinjenja poezije i nauke, a ne o zajedničkim misaonim postupcima. Neposredna razmena između pisaca nije utvrđena.",
     "description_en": "The dispute concerns the possibility of a future union of poetry and science, not shared mental operations. No direct exchange between the writers has been established."
+  },
+  {
+    "id": "zeta-dukla-1929",
+    "title_sr": "Da li su Zeta i Duklja jedno isto?",
+    "title_en": "Are Zeta and Duklja the same?",
+    "description_sr": "Neposredna polemika Ljubomira Stojanovića i Jovana Dučića u Politici, 5–6. novembar 1929.",
+    "description_en": "Direct exchange between Ljubomir Stojanović and Jovan Dučić in Politika, 5–6 November 1929.",
+    "sides": [
+      {
+        "claim_sr": "Zeta i Duklja jesu dva imena iste oblasti.",
+        "claim_en": "Zeta and Duklja are two names for the same region.",
+        "evidence": [
+          {
+            "work_id": "T311",
+            "quote_sr": "(а обоје је једно исто!)",
+            "quote_en": "(and the two are one and the same!)",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Duklja je stariji, širi istorijski pojam od Zete.",
+        "claim_en": "Duklja is an older and broader historical concept than Zeta.",
+        "evidence": [
+          {
+            "work_id": "T312",
+            "quote_sr": "Дукља или Диоклеција је старији и шири појам, једна историска јединица страног порекла, чије се границе никад нису подударале са границама српске Зете, и њихове престонице нису увек биле на истом месту.",
+            "quote_en": "Duklja or Diocleia is an older and broader concept, a historical entity of foreign origin, whose borders never coincided with those of Serbian Zeta, and their capitals were not always in the same place.",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "starost-imena-srbija-1929",
+    "title_sr": "Starost državnog imena Srbija",
+    "title_en": "The antiquity of the name Serbia",
+    "description_sr": "Spor oko starine imena, od Dučićevog članka iz 30. oktobra do Stojanovićevog odgovora 5. novembra 1929.",
+    "description_en": "A direct dispute on the antiquity of the name Serbia, from Dučić’s article on 30 October to Stojanović’s reply of 5 November 1929.",
+    "sides": [
+      {
+        "claim_sr": "Ime Srbija je staro i dokumentovano u srednjem veku.",
+        "claim_en": "The name Serbia is ancient and attested in medieval sources.",
+        "evidence": [
+          {
+            "work_id": "T311",
+            "quote_sr": "Име Србија је врло старо. Грци су у почетку XIII века називали краља Стевана Првовенчаног и сина му Радослава „краљ све Србије и Диоклеје“, а у почетку XIV века „краљ и аутократор све Србије и Приморја“.",
+            "quote_en": "The name Serbia is very old. At the beginning of the thirteenth century the Greeks called King Stefan the First-Crowned and his son Radoslav “king of all Serbia and Diocleia”, and at the beginning of the fourteenth century, “king and autokrator of all Serbia and the Maritime Lands”.",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Naziv Srbija nije nastao u najznačajnijem periodu srednjovekovne državnosti, nego kasnije.",
+        "claim_en": "The name Serbia did not arise during the greatest period of medieval statehood, but later.",
+        "evidence": [
+          {
+            "work_id": "T309",
+            "quote_sr": "Реч Србија није поникла у наша највећа времена историје, него много доцније.",
+            "quote_en": "The word Serbia did not arise in the greatest periods of our history, but much later.",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "srpske-srednjovekovne-titule-1929",
+    "title_sr": "Ime države i srednjovekovne vladarske titule",
+    "title_en": "The state’s name and medieval royal titles",
+    "description_sr": "Neposredni spor oko toga koji izvori dokazuju naziv države; Stojanović navodi i grčku i liturgijsku građu, Dučić zahteva vladarske dokumente.",
+    "description_en": "A direct dispute about which sources establish the state’s name: Stojanović cites Greek titles and liturgical texts, while Dučić requires royal documents.",
+    "sides": [
+      {
+        "claim_sr": "Dvojstvo imena u tituli nije smetalo jedinstvu države; grčka i liturgijska svedočanstva relevantna su za starinu naziva.",
+        "claim_en": "Dual titulature did not prevent state unity; Greek and liturgical evidence attests the historical name.",
+        "evidence": [
+          {
+            "work_id": "T311",
+            "quote_sr": "и све то двојство у државном имену ништа није сметало државном јединству Немањићске државе.",
+            "quote_en": "all this duality in the name of the state was in no way an impediment to the unity of the Nemanjić state.",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Pri utvrđivanju naziva države odlučujuće su domaće carske i kraljevske titule, a ne liturgijski tekstovi.",
+        "claim_en": "The decisive evidence for the state’s name is domestic imperial and royal titulature, not liturgical texts.",
+        "evidence": [
+          {
+            "work_id": "T312",
+            "quote_sr": "Али ја нисам говорио о литургијским ирмосима него о царским и краљевским титулама.",
+            "quote_en": "But I was not speaking of liturgical irmoi, but of imperial and royal titles.",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]

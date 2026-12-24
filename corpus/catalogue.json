@@ -39272,5 +39272,542 @@
     "edition_reference_reading_sha256": "a68f66dc17e9a8d1567d3641e0c454121f56db227aceae9509198bc4ff1dad55",
     "raw_edition_reference_sr": "Владимир Р. Ђорђевић, Старо бугарско црквено певање, Дело, књ. 36, 1905, стр. 265–266.",
     "raw_edition_reference_en": "Vladimir R. Đorđević, Old Bulgarian Church Singing, Delo, vol. 36, 1905, pp. 265–266."
+  },
+  {
+    "id": "T308",
+    "author_sr": "Јован Дучић",
+    "author_latn": "Jovan Dučić",
+    "death": 1943,
+    "title_sr": "Словени и Босна",
+    "title_latn": "Sloveni i Bosna",
+    "title_en": "Slavs and Bosnia",
+    "date_or_collection": "1908",
+    "chronology_year": 1908,
+    "chronology_label_sr": "1908",
+    "chronology_label_en": "1908",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1908-10-03",
+    "tier": "Core theory",
+    "category": "Social and political theory",
+    "topic": "Pan-Slavism; the annexation of Bosnia",
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article",
+    "acquisition_status": "full_text",
+    "status": "Complete historically published article, including author signature.",
+    "status_sr": "Цео објављени чланак, са потписом аутора.",
+    "source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1908-10-03",
+    "source_edition": "Jovan Dučić, “Slavs and Bosnia”, Politika, no. 1693, 3 October 1908, p. 1.",
+    "edition_reference_sr": "Јован Дучић, „Словени и Босна“, Политика, бр. 1693, 3. октобар 1908., стр. 1.",
+    "edition_reference_en": "Jovan Dučić, “Slavs and Bosnia”, Politika, no. 1693, 3 October 1908, p. 1.",
+    "edition_reference_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1908-10-03",
+    "facsimile_urls": [
+      "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1908-10-03"
+    ],
+    "raw_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1908-10-03",
+    "raw_source_kind": "facsimile",
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete historically published article, including author signature.",
+    "reading_scope_sr": "Цео објављени чланак, са потписом аутора.",
+    "editorial_status": "source_collated_reading",
+    "rights": "Historical authorial text from the cited newspaper issue. Transcription credited to Wikisource contributors, CC BY-SA 4.0; corrected against original newspaper.",
+    "rights_sr": "Ауторски текст из наведеног броја листа. Препис: сарадници Викизворника, CC BY-SA 4.0; исправљен према изворном листу.",
+    "filename": "01 Full texts/Јован Дучић — Словени и Босна.txt",
+    "sr_path": "corpus/sr/T308.txt",
+    "en_path": "corpus/en/T308.txt",
+    "words": 607,
+    "chars": 3697,
+    "bytes": 6722,
+    "sha256": "5e6e13755f277bc82ef506de6d9c1ffd09f26a90fbe026f2f1b504b458372c42",
+    "source_sha256": "5e6e13755f277bc82ef506de6d9c1ffd09f26a90fbe026f2f1b504b458372c42",
+    "translation_sha256": "9f672ef41a00a41d96b4c0c49b7871800d2e9bdf89860e9ca2b23717ea8c8262",
+    "translation_source_sha256": "5e6e13755f277bc82ef506de6d9c1ffd09f26a90fbe026f2f1b504b458372c42",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation of the original Serbian prose.",
+    "translation_attribution_sr": "Целовит машински превод изворног српског текста.",
+    "notes_sr": [
+      {
+        "term": "Сан-Стефанским уговором",
+        "note": "Прелиминарним руско-турским миром из 1878. предвиђена је велика аутономна Бугарска, чему се српска политичка јавност противила. Његове одредбе измењене су Берлинским уговором."
+      },
+      {
+        "term": "Троједници",
+        "note": "Политички назив за Краљевину Хрватску, Славонију и Далмацију; њихов управни и уставни положај у Аустроугарској није био исти."
+      },
+      {
+        "term": "Кобурга",
+        "note": "Фердинанд I из династије Сакс-Кобург и Гота прогласио је независност Бугарске од Османског царства 1908. и узео титулу цара."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Pan-Slav congresses",
+        "note": "The Neo-Slav congress in Prague (July 1908) sought cooperation among Slavic political and cultural organisations; Dučić attacks the lack of concrete policy during the impending annexation of Bosnia and Herzegovina."
+      },
+      {
+        "term": "The annexation",
+        "note": "Austria-Hungary had occupied and administered Bosnia and Herzegovina since 1878 under the Treaty of Berlin. Its formal annexation in October 1908 provoked the Bosnian annexation crisis."
+      },
+      {
+        "term": "Treaty of San Stefano",
+        "note": "The preliminary Russo-Ottoman peace treaty of 1878 envisaged a large autonomous Bulgaria. Serbian nationalists opposed its territorial arrangements; the Treaty of Berlin superseded them."
+      },
+      {
+        "term": "Abyssinians",
+        "note": "A period European name for inhabitants of Ethiopia, invoked here rhetorically as a people outside the Slavic world."
+      },
+      {
+        "term": "Triune Kingdom",
+        "note": "The historical Croatian political name for the kingdoms of Croatia, Slavonia and Dalmatia. Their constitutional and administrative positions in Austria-Hungary differed."
+      },
+      {
+        "term": "the Coburg “tsar”",
+        "note": "Ferdinand I of Saxe-Coburg and Gotha proclaimed Bulgarian independence from Ottoman suzerainty in October 1908 and assumed the title tsar."
+      },
+      {
+        "term": "our race",
+        "note": "Rasa is Dučić’s period nationalist vocabulary for an imagined community of common Slavic descent, not a biological classification or an endorsement of the historical claims."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "edition_reference_reading_sha256": "5e6e13755f277bc82ef506de6d9c1ffd09f26a90fbe026f2f1b504b458372c42",
+    "raw_edition_reference_sr": "Јован Дучић, „Словени и Босна“, Политика, бр. 1693, 3. октобар 1908., стр. 1.",
+    "raw_edition_reference_en": "Jovan Dučić, “Slavs and Bosnia”, Politika, no. 1693, 3 October 1908, p. 1.",
+    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145865"
+  },
+  {
+    "id": "T309",
+    "author_sr": "Јован Дучић",
+    "author_latn": "Jovan Dučić",
+    "death": 1943,
+    "title_sr": "Реч Југославија",
+    "title_latn": "Reč Jugoslavija",
+    "title_en": "The Word Yugoslavia",
+    "date_or_collection": "1929",
+    "chronology_year": 1929,
+    "chronology_label_sr": "1929",
+    "chronology_label_en": "1929",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-10-30",
+    "tier": "Core theory",
+    "category": "Social and political theory",
+    "topic": "Yugoslavism; national unity; statehood",
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article",
+    "acquisition_status": "full_text",
+    "status": "Complete historically published article, including author signature.",
+    "status_sr": "Цео објављени чланак, са потписом аутора.",
+    "source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-10-30",
+    "source_edition": "Jovan Dučić, “The Word Yugoslavia”, Politika, no. 7719, 30 October 1929, p. 1.",
+    "edition_reference_sr": "Јован Дучић, „Реч Југославија“, Политика, бр. 7719, 30. октобар 1929., стр. 1.",
+    "edition_reference_en": "Jovan Dučić, “The Word Yugoslavia”, Politika, no. 7719, 30 October 1929, p. 1.",
+    "edition_reference_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-10-30",
+    "facsimile_urls": [
+      "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-10-30"
+    ],
+    "raw_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-10-30",
+    "raw_source_kind": "facsimile",
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete historically published article, including author signature.",
+    "reading_scope_sr": "Цео објављени чланак, са потписом аутора.",
+    "editorial_status": "source_collated_reading",
+    "rights": "Historical authorial text from the cited newspaper issue. Transcription credited to Wikisource contributors, CC BY-SA 4.0; corrected against original newspaper.",
+    "rights_sr": "Ауторски текст из наведеног броја листа. Препис: сарадници Викизворника, CC BY-SA 4.0; исправљен према изворном листу.",
+    "filename": "01 Full texts/Јован Дучић — Реч Југославија.txt",
+    "sr_path": "corpus/sr/T309.txt",
+    "en_path": "corpus/en/T309.txt",
+    "words": 1048,
+    "chars": 6254,
+    "bytes": 11345,
+    "sha256": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
+    "source_sha256": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
+    "translation_sha256": "c8b6524d8e5a9f5ba68a031e5e76fa69e94aefb383168000b1d4e6785d1ebf59",
+    "translation_source_sha256": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation of the original Serbian prose.",
+    "translation_attribution_sr": "Целовит машински превод изворног српског текста.",
+    "notes_sr": [
+      {
+        "term": "једна историја и једна држава",
+        "note": "Краљевина СХС 3. октобра 1929. преименована је у Краљевину Југославију и подељена на бановине, у раздобљу шестојануарске диктатуре краља Александра. Дучић овде заступа програм интегралног југословенства."
+      },
+      {
+        "term": "нашки",
+        "note": "Традиционални назив за сопствени народни говор, забележен и у Дубровнику."
+      },
+      {
+        "term": "Качић",
+        "note": "Андрија Качић Миошић (1704–1760), фрањевац и писац Разговора угодног народа словинског."
+      },
+      {
+        "term": "Паневропу",
+        "note": "Међуратни Паневропски покрет Рихарда фон Куденхове-Калергија залагао се за политичко зближавање европских држава."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "this month",
+        "note": "On 3 October 1929 the Kingdom of Serbs, Croats and Slovenes was renamed the Kingdom of Yugoslavia and reorganised into banovinas, during King Alexander’s royal dictatorship initiated in January 1929. Dučić defends the programme commonly called integral Yugoslavism."
+      },
+      {
+        "term": "One people and one name",
+        "note": "The doctrine of a single Yugoslav nation was a contested political programme: Serb, Croat, Slovene and other identities did not thereby cease to exist. The author’s formulation should be read in its 1929 political context."
+      },
+      {
+        "term": "naški",
+        "note": "Literally “in our way” or “our own language”, a vernacular designation attested in Dubrovnik, as opposed to the modern names of standard languages."
+      },
+      {
+        "term": "Slovin",
+        "note": "Slovinski was a historical literary and cultural designation used in Dalmatia and Dubrovnik; its meanings varied across writers and periods."
+      },
+      {
+        "term": "Gundulić",
+        "note": "Ivan Gundulić (1589–1638), a poet of the Republic of Ragusa (Dubrovnik). Dučić invokes the cultural legacy of Dubrovnik as evidence for his Yugoslav nationalist argument."
+      },
+      {
+        "term": "Kačić",
+        "note": "Andrija Kačić Miošić (1704–1760), Franciscan and author of the popular historical-poetic work Pleasant Conversation of the Slavic People."
+      },
+      {
+        "term": "Nemanja",
+        "note": "Stefan Nemanja (c. 1113–1199), founder of the Nemanjić dynasty. Dučić’s sweeping statements about medieval state names reflect the historical argument of his essay, not a modern account of medieval political identity."
+      },
+      {
+        "term": "Prince Lazar",
+        "note": "Lazar Hrebeljanović (c. 1329–1389), a medieval Serbian ruler who died at the Battle of Kosovo in 1389."
+      },
+      {
+        "term": "Pan-Europe",
+        "note": "The interwar Paneuropean movement, promoted by Richard von Coudenhove-Kalergi, advocated European political unity and cooperation."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "edition_reference_reading_sha256": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
+    "raw_edition_reference_sr": "Јован Дучић, „Реч Југославија“, Политика, бр. 7719, 30. октобар 1929., стр. 1.",
+    "raw_edition_reference_en": "Jovan Dučić, “The Word Yugoslavia”, Politika, no. 7719, 30 October 1929, p. 1.",
+    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145831"
+  },
+  {
+    "id": "T310",
+    "author_sr": "Јован Дучић",
+    "author_latn": "Jovan Dučić",
+    "death": 1943,
+    "title_sr": "Два Рибникара",
+    "title_latn": "Dva Ribnikara",
+    "title_en": "The Two Ribnikars",
+    "date_or_collection": "1924",
+    "chronology_year": 1924,
+    "chronology_label_sr": "1924",
+    "chronology_label_en": "1924",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1924-01-06",
+    "tier": "Core theory",
+    "category": "Social and political theory",
+    "topic": "Journalism; civic culture; national unity",
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article",
+    "acquisition_status": "full_text",
+    "status": "Complete historically published article, including author signature.",
+    "status_sr": "Цео објављени чланак, са потписом аутора.",
+    "source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1924-01-06",
+    "source_edition": "Jovan Dučić, “The Two Ribnikars”, Politika, no. 5898, 6–8 January 1924, p. 1–2.",
+    "edition_reference_sr": "Јован Дучић, „Два Рибникара“, Политика, бр. 5898, 6–8. јануар 1924., стр. 1–2.",
+    "edition_reference_en": "Jovan Dučić, “The Two Ribnikars”, Politika, no. 5898, 6–8 January 1924, p. 1–2.",
+    "edition_reference_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1924-01-06",
+    "facsimile_urls": [
+      "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1924-01-06"
+    ],
+    "raw_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1924-01-06",
+    "raw_source_kind": "facsimile",
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete historically published article, including author signature.",
+    "reading_scope_sr": "Цео објављени чланак, са потписом аутора.",
+    "editorial_status": "source_collated_reading",
+    "rights": "Historical authorial text from the cited newspaper issue. Transcription credited to Wikisource contributors, CC BY-SA 4.0; corrected against original newspaper.",
+    "rights_sr": "Ауторски текст из наведеног броја листа. Препис: сарадници Викизворника, CC BY-SA 4.0; исправљен према изворном листу.",
+    "filename": "01 Full texts/Јован Дучић — Два Рибникара.txt",
+    "sr_path": "corpus/sr/T310.txt",
+    "en_path": "corpus/en/T310.txt",
+    "words": 2077,
+    "chars": 12477,
+    "bytes": 22656,
+    "sha256": "ebef94e0cc4acb0c1bfed30499b9a93940f4fec8ad0b46e19b01d85c727d3625",
+    "source_sha256": "ebef94e0cc4acb0c1bfed30499b9a93940f4fec8ad0b46e19b01d85c727d3625",
+    "translation_sha256": "10af4eb08499a0a75008050e5e84cb4c0326a3a11e053e7d237b47c6c42e6bc2",
+    "translation_source_sha256": "ebef94e0cc4acb0c1bfed30499b9a93940f4fec8ad0b46e19b01d85c727d3625",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation of the original Serbian prose.",
+    "translation_attribution_sr": "Целовит машински превод изворног српског текста.",
+    "notes_sr": [
+      {
+        "term": "Два брата Рибникара",
+        "note": "Владислав (1871–1914) и Дарко (1878–1914) Рибникар били су оснивачи и уредници Политике. Текст је објављен у јубиларном броју поводом двадесетогодишњице листа."
+      },
+      {
+        "term": "Форгача и Фридјунга",
+        "note": "Јанош Форгач, аустроугарски посланик у Београду, и историчар Хајнрих Фридјунг повезани су са фалсификованим документима разоткривеним на Фридјунговом процесу у Бечу 1909."
+      },
+      {
+        "term": "1875. Србија објавила Турској рат",
+        "note": "Година је задржана према изворном тексту. Херцеговачки устанак почео је 1875, а Србија је Османском царству објавила рат 1876. године."
+      },
+      {
+        "term": "Извољског",
+        "note": "Александар Извољски (1856–1919), руски министар спољних послова у време анексионе кризе."
+      },
+      {
+        "term": "На Пинчу у Риму",
+        "note": "На римском брду Пинчо налази се споменик браћи Каироли, учесницима у борби за уједињење Италије."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Terazije",
+        "note": "A central Belgrade square and thoroughfare."
+      },
+      {
+        "term": "Bregalnica",
+        "note": "The Bregalnica and Kolubara are rivers associated with major Serbian military victories in the Second Balkan War (1913) and the First World War (1914), respectively."
+      },
+      {
+        "term": "the Crna River",
+        "note": "The Crna (Black River) in Macedonia, associated with fighting on the Salonika Front in the First World War."
+      },
+      {
+        "term": "The two Ribnikar brothers",
+        "note": "Vladislav (1871–1914) and Darko (1878–1914) Ribnikar established and edited the Belgrade newspaper Politika, founded by Vladislav in 1904. This commemorative essay appeared in its twentieth-anniversary issue."
+      },
+      {
+        "term": "a Serb from Serbia",
+        "note": "Srbijanac denotes a person from Serbia, rather than Serb in the broader ethnic sense; Dučić uses the geographic term to express a political and cultural ideal."
+      },
+      {
+        "term": "Forgách and Friedjung",
+        "note": "János Forgách, Austro-Hungarian envoy in Belgrade, and historian Heinrich Friedjung were associated with the forged documentary evidence exposed in the 1909 Friedjung trial in Vienna."
+      },
+      {
+        "term": "uljudnost",
+        "note": "Civility with connotations of humane conduct and cultivated courtesy; Dučić explicitly distinguishes it from mere politeness or social refinement."
+      },
+      {
+        "term": "Radić",
+        "note": "Stjepan Radić (1871–1928), Croatian Peasant Party leader; Nikola Pašić (1845–1926) was a leading Serbian and Yugoslav politician."
+      },
+      {
+        "term": "K. Kumanudi",
+        "note": "Kosta Kumanudi (1874–1962), Yugoslav lawyer, professor and politician."
+      },
+      {
+        "term": "Milovan Milovanović",
+        "note": "Milovan Milovanović (1863–1912), Serbian diplomat, prime minister and foreign minister during the annexation crisis. Miroslav Spalajković (1869–1951) was a Serbian diplomat."
+      },
+      {
+        "term": "in 1875 Serbia had declared war",
+        "note": "Dučić’s date is preserved as printed. The Herzegovinian uprising began in 1875; Serbia’s formal declaration of war on the Ottoman Empire was in 1876. The assertion about Bosnia is the author’s nationalist historical interpretation."
+      },
+      {
+        "term": "Izvolsky",
+        "note": "Alexander Izvolsky (1856–1919), Russian foreign minister during the Bosnian annexation crisis."
+      },
+      {
+        "term": "Strossmayer",
+        "note": "Josip Juraj Strossmayer (1815–1905), Croatian Catholic bishop and prominent proponent of South Slav cultural cooperation."
+      },
+      {
+        "term": "Pincian Hill",
+        "note": "The Pincio in Rome. The monument to the Cairoli brothers commemorates supporters of Italian unification; the “Third Italy” refers to the modern unified Italian state."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "edition_reference_reading_sha256": "ebef94e0cc4acb0c1bfed30499b9a93940f4fec8ad0b46e19b01d85c727d3625",
+    "raw_edition_reference_sr": "Јован Дучић, „Два Рибникара“, Политика, бр. 5898, 6–8. јануар 1924., стр. 1–2.",
+    "raw_edition_reference_en": "Jovan Dučić, “The Two Ribnikars”, Politika, no. 5898, 6–8 January 1924, p. 1–2.",
+    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145866"
+  },
+  {
+    "id": "T311",
+    "author_sr": "Љубомир Стојановић",
+    "author_latn": "Ljubomir Stojanović",
+    "death": 1930,
+    "title_sr": "Југославија (Поводом чланка г. Дучића у Политици од 30. октобра)",
+    "title_latn": "Jugoslavija (Povodom članka g. Dučića u Politici od 30. oktobra)",
+    "title_en": "Yugoslavia (On Mr Dučić’s Article in Politika of 30 October)",
+    "date_or_collection": "1929",
+    "chronology_year": 1929,
+    "chronology_label_sr": "1929",
+    "chronology_label_en": "1929",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-05",
+    "tier": "Core theory",
+    "category": "Social and political theory",
+    "topic": "Historical terminology; medieval Serbian state",
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article",
+    "acquisition_status": "full_text",
+    "status": "Complete published version in the newspaper; the suppressed draft is not reproduced.",
+    "status_sr": "Целокупна верзија објављена у листу; необјављени нацрт није реконструисан.",
+    "source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-05",
+    "source_edition": "Ljubomir Stojanović, “Yugoslavia (On Mr Dučić’s Article in Politika of 30 October)”, Politika, no. 7725, 5 November 1929, p. 4.",
+    "edition_reference_sr": "Љубомир Стојановић, „Југославија (Поводом чланка г. Дучића у Политици од 30. октобра)“, Политика, бр. 7725, 5. новембар 1929., стр. 4.",
+    "edition_reference_en": "Ljubomir Stojanović, “Yugoslavia (On Mr Dučić’s Article in Politika of 30 October)”, Politika, no. 7725, 5 November 1929, p. 4.",
+    "edition_reference_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-05",
+    "facsimile_urls": [
+      "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-05"
+    ],
+    "raw_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-05",
+    "raw_source_kind": "facsimile",
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete published version in the newspaper; the suppressed draft is not reproduced.",
+    "reading_scope_sr": "Целокупна верзија објављена у листу; необјављени нацрт није реконструисан.",
+    "editorial_status": "source_collated_reading",
+    "rights": "Historical authorial text from the cited newspaper issue.",
+    "rights_sr": "Ауторски текст из наведеног броја листа.",
+    "filename": "01 Full texts/Љубомир Стојановић — Југославија (Поводом чланка г. Дучића у Политици од 30. октобра).txt",
+    "sr_path": "corpus/sr/T311.txt",
+    "en_path": "corpus/en/T311.txt",
+    "words": 222,
+    "chars": 1299,
+    "bytes": 2357,
+    "sha256": "1b9d32d612831856afa162b52232cc4a2938bfa9f2b24117e7c970d792c5513e",
+    "source_sha256": "1b9d32d612831856afa162b52232cc4a2938bfa9f2b24117e7c970d792c5513e",
+    "translation_sha256": "b9dc49607dbc3bed63be5f4dd235d122cfa0f2edf22688dfbbf2017f5b15104e",
+    "translation_source_sha256": "1b9d32d612831856afa162b52232cc4a2938bfa9f2b24117e7c970d792c5513e",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation of the original Serbian prose.",
+    "translation_attribution_sr": "Целовит машински превод изворног српског текста.",
+    "notes_sr": [
+      {
+        "term": "ирмосу",
+        "note": "У православном богослужењу, почетна строфа песме канона. Стојановић овде наводи стих службе Светом Сави као потврду старине имена Србија."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Raška",
+        "note": "Raška, Duklja (also Zeta in later usage), Travunia and Zachlumia were medieval polities or regions in the western Balkans. The geographical and titulary relationship between them is precisely what the two authors dispute in this 1929 exchange."
+      },
+      {
+        "term": "Stefan the First-Crowned",
+        "note": "Stefan Nemanjić (c. 1166–1228) was crowned king in 1217; his son Stefan Radoslav succeeded him."
+      },
+      {
+        "term": "autokrator",
+        "note": "A Greek title meaning sovereign or self-ruling ruler, employed by Byzantine and other medieval rulers."
+      },
+      {
+        "term": "irmos",
+        "note": "The opening hymn of an ode in the canon of Orthodox liturgical poetry. Stojanović cites a hymn to St Sava as evidence for the historical name Srbija."
+      },
+      {
+        "term": "Danube region",
+        "note": "The Church Slavonic titulary expression Подунавију refers to the lands along the Danube."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "edition_reference_reading_sha256": "1b9d32d612831856afa162b52232cc4a2938bfa9f2b24117e7c970d792c5513e",
+    "raw_edition_reference_sr": "Љубомир Стојановић, „Југославија (Поводом чланка г. Дучића у Политици од 30. октобра)“, Политика, бр. 7725, 5. новембар 1929., стр. 4.",
+    "raw_edition_reference_en": "Ljubomir Stojanović, “Yugoslavia (On Mr Dučić’s Article in Politika of 30 October)”, Politika, no. 7725, 5 November 1929, p. 4."
+  },
+  {
+    "id": "T312",
+    "author_sr": "Јован Дучић",
+    "author_latn": "Jovan Dučić",
+    "death": 1943,
+    "title_sr": "Реч Југославија (Одговор г. Љуби Стојановићу)",
+    "title_latn": "Reč Jugoslavija (Odgovor g. Ljubi Stojanoviću)",
+    "title_en": "The Word Yugoslavia (Reply to Mr Ljuba Stojanović)",
+    "date_or_collection": "1929",
+    "chronology_year": 1929,
+    "chronology_label_sr": "1929",
+    "chronology_label_en": "1929",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-06",
+    "tier": "Core theory",
+    "category": "Social and political theory",
+    "topic": "Medieval terminology; historical criticism",
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article",
+    "acquisition_status": "full_text",
+    "status": "Complete historically published article, including author signature. One passage is difficult to read in the scan; uncertainty is indicated in a note.",
+    "status_sr": "Цео објављени чланак, са потписом аутора. Једно место у отиску је теже читљиво; могуће грешке назначене су напоменом.",
+    "source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-06",
+    "source_edition": "Jovan Dučić, “The Word Yugoslavia (Reply to Mr Ljuba Stojanović)”, Politika, no. 7726, 6 November 1929, p. 4.",
+    "edition_reference_sr": "Јован Дучић, „Реч Југославија (Одговор г. Љуби Стојановићу)“, Политика, бр. 7726, 6. новембар 1929., стр. 4.",
+    "edition_reference_en": "Jovan Dučić, “The Word Yugoslavia (Reply to Mr Ljuba Stojanović)”, Politika, no. 7726, 6 November 1929, p. 4.",
+    "edition_reference_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-06",
+    "facsimile_urls": [
+      "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-06"
+    ],
+    "raw_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_2F6F6602455A67B1B521D786232CBF4A-1929-11-06",
+    "raw_source_kind": "facsimile",
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete historically published article, including author signature. One passage is difficult to read in the scan; uncertainty is indicated in a note.",
+    "reading_scope_sr": "Цео објављени чланак, са потписом аутора. Једно место у отиску је теже читљиво; могуће грешке назначене су напоменом.",
+    "editorial_status": "source_collated_reading",
+    "rights": "Historical authorial text from the cited newspaper issue.",
+    "rights_sr": "Ауторски текст из наведеног броја листа.",
+    "filename": "01 Full texts/Јован Дучић — Реч Југославија (Одговор г. Љуби Стојановићу).txt",
+    "sr_path": "corpus/sr/T312.txt",
+    "en_path": "corpus/en/T312.txt",
+    "words": 412,
+    "chars": 2437,
+    "bytes": 4413,
+    "sha256": "2b0b54e16fc4b6da70bdfae99c75f4a5c5de3f9aa7bdaf7839b3765b63efe0a2",
+    "source_sha256": "2b0b54e16fc4b6da70bdfae99c75f4a5c5de3f9aa7bdaf7839b3765b63efe0a2",
+    "translation_sha256": "f081002e77614b53f6e4767819badeca2dd820caec59080f0a4ce0d70faca2db",
+    "translation_source_sha256": "2b0b54e16fc4b6da70bdfae99c75f4a5c5de3f9aa7bdaf7839b3765b63efe0a2",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation of the original Serbian prose.",
+    "translation_attribution_sr": "Целовит машински превод изворног српског текста.",
+    "notes_sr": [
+      {
+        "term": "јучерашњој исправци",
+        "note": "Непосредна полемика са чланком Љубомира Стојановића „Југославија“, Политика, 5. новембар 1929, стр. 4."
+      },
+      {
+        "term": "хрисовуље",
+        "note": "Свечане повеље оверене златним печатом, познате из византијског и средњовековног српског права."
+      },
+      {
+        "term": "одзвижди оно што сам ја одсвирао",
+        "note": "Читање овог места у штампаном извору вероватно је, али због квалитета снимка није сасвим сигурно."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "yesterday's correction",
+        "note": "The immediate reference is to Ljubomir Stojanović’s Yugoslavia, Politika, 5 November 1929, p. 4."
+      },
+      {
+        "term": "Diocleia",
+        "note": "The Latin and Greek names of medieval Duklja, derived from ancient Doclea; Dučić distinguishes the territorial names here, disputing Stojanović’s account."
+      },
+      {
+        "term": "chrysobull",
+        "note": "A charter authenticated by a golden seal, particularly associated with Byzantine and medieval Serbian rulers."
+      },
+      {
+        "term": "irmos",
+        "note": "In Byzantine Orthodox hymnography, the opening stanza of an ode of the canon. The disagreement concerns which genres of historical evidence establish the use of a name."
+      },
+      {
+        "term": "whistles back what I have played",
+        "note": "A musical metaphor in Dučić’s polemical response. This reading of the heavily speckled print is probable, but the precise wording is uncertain."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "edition_reference_reading_sha256": "2b0b54e16fc4b6da70bdfae99c75f4a5c5de3f9aa7bdaf7839b3765b63efe0a2",
+    "raw_edition_reference_sr": "Јован Дучић, „Реч Југославија (Одговор г. Љуби Стојановићу)“, Политика, бр. 7726, 6. новембар 1929., стр. 4.",
+    "raw_edition_reference_en": "Jovan Dučić, “The Word Yugoslavia (Reply to Mr Ljuba Stojanović)”, Politika, no. 7726, 6 November 1929, p. 4."
   }
 ]

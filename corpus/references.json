@@ -1829,5 +1829,31 @@
     "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
     "en_path": "corpus/en/T269.txt",
     "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+  },
+  {
+    "id": "ref-t311-0dde2c127be5",
+    "source_author": "Ljubomir Stojanović",
+    "target_author": "Jovan Dučić",
+    "work_id": "T311",
+    "kind": "citation",
+    "quote_sr": "Г. Дучић је у „Политици“ писао о речи „Југославија“ и ја бих желео да у напису г. Дучића исправим неке историске нетачности које наводи.",
+    "quote_en": "Mr Dučić has written in Politika about the word “Yugoslavia”, and I should like to correct certain historical inaccuracies he adduces in his article.",
+    "source_path": "corpus/sr/T311.txt",
+    "source_sha256": "1b9d32d612831856afa162b52232cc4a2938bfa9f2b24117e7c970d792c5513e",
+    "en_path": "corpus/en/T311.txt",
+    "en_sha256": "b9dc49607dbc3bed63be5f4dd235d122cfa0f2edf22688dfbbf2017f5b15104e"
+  },
+  {
+    "id": "ref-t312-7658615c3ae5",
+    "source_author": "Jovan Dučić",
+    "target_author": "Ljubomir Stojanović",
+    "work_id": "T312",
+    "kind": "citation",
+    "quote_sr": "Ово није пожурио да исправи ни један наш историчар него граматичар г. Љуба Стојановић.",
+    "quote_en": "Not one of our historians hurried to correct this, but the grammarian Mr Ljuba Stojanović did.",
+    "source_path": "corpus/sr/T312.txt",
+    "source_sha256": "2b0b54e16fc4b6da70bdfae99c75f4a5c5de3f9aa7bdaf7839b3765b63efe0a2",
+    "en_path": "corpus/en/T312.txt",
+    "en_sha256": "f081002e77614b53f6e4767819badeca2dd820caec59080f0a4ce0d70faca2db"
   }
 ]
