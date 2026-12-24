@@ -38064,5 +38064,352 @@
       "https://poincare.matf.bg.ac.rs/~ncd/Bogdan_Gavrilovic_VirtBibl/NaucniStrucniRadovi/03_RedoviJednogrFja.pdf"
     ],
     "translation_attribution_sr": "Celovit mašinski prevod na engleski, upoređen sa istorijskim izvornikom."
+  },
+  {
+    "id": "T295",
+    "author_sr": "Никола Тесла",
+    "author_latn": "Nikola Tesla",
+    "birth": 1856,
+    "death": 1943,
+    "title_sr": "Моји изуми",
+    "title_latn": "Moji izumi",
+    "title_en": "My Inventions",
+    "date_or_collection": "1919",
+    "tier": "Scientific and intellectual autobiography",
+    "category": "History of science and technology",
+    "topic": "Autobiography; intellectual history; history of invention and electrical engineering",
+    "acquisition_status": "abridged_text",
+    "status": "Abridged reading edition in the original English and Serbian translation with four marked omissions.",
+    "status_sr": "Skraćeno čitalačko izdanje na izvornom engleskom i srpskom jeziku, sa četiri označena izostavljanja.",
+    "quality": "The cited historical print issues were compared with the Wikisource transcription; English reading text and Serbian translation retain four explicit omissions.",
+    "quality_sr": "Štampana izdanja upoređena su sa prepisom na Wikisource-u; engleski tekst i srpski prevod sadrže četiri označena izostavljanja.",
+    "original_language": "en",
+    "translation_language": "sr",
+    "translation_status": "abridged",
+    "unabridged": false,
+    "abridgement_count": 4,
+    "source_url": "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-02.pdf#page=18",
+    "source_edition": "Nikola Tesla, My Inventions, The Electrical Experimenter, February, March, April, May, June and October 1919. Six installments originally in English; abridged digital edition with four marked omissions.",
+    "revision_urls": "https://en.wikisource.org/wiki/My_Inventions",
+    "rights": "English Wikisource transcription contributors: CC BY-SA 4.0; original historical print sources attributed. Theoria reading edition, compared to the six print issues. Serbian translation by ChatGPT (2026), based on the 1919 original.",
+    "rights_sr": "Doprinosi prepisu na Wikisource-u: CC BY-SA 4.0; navedeni izvori istorijskih štampanih izdanja. Prevod sa engleskog: ChatGPT (2026), prema izvornom izdanju iz 1919.",
+    "filename": "corpus/sr/T295.txt",
+    "sr_path": "corpus/sr/T295.txt",
+    "en_path": "corpus/en/T295.txt",
+    "words": 21619,
+    "chars": 132703,
+    "bytes": 240338,
+    "sha256": "a3226400db546ff4aa765d6e7f8a4f6ada98dbe102392502051492089f6bde6a",
+    "sr_sha256": "a3226400db546ff4aa765d6e7f8a4f6ada98dbe102392502051492089f6bde6a",
+    "en_sha256": "dbae4482c5453424be697dee25adbf6f4d76ac1d8f56b5ce559839e5b292fffa",
+    "source_sha256": "dbae4482c5453424be697dee25adbf6f4d76ac1d8f56b5ce559839e5b292fffa",
+    "translation_attribution": "Serbian translation by ChatGPT (2026), based on the original 1919 edition.",
+    "translation_attribution_sr": "Prevod sa engleskog: ChatGPT (2026), prema izvornom izdanju iz 1919.",
+    "translation_credit_en": "Serbian translation by ChatGPT (2026), based on the original 1919 edition.",
+    "translation_credit_sr": "Prevod sa engleskog: ChatGPT (2026), prema izvornom izdanju iz 1919.",
+    "translation_source_sha256": "dbae4482c5453424be697dee25adbf6f4d76ac1d8f56b5ce559839e5b292fffa",
+    "translation_sha256": "a3226400db546ff4aa765d6e7f8a4f6ada98dbe102392502051492089f6bde6a",
+    "notes_en": [
+      {
+        "term": "prohibition movement",
+        "note": "Tesla was writing in the United States on the eve of national Prohibition, which took effect in 1920 under the Eighteenth Amendment and its implementing legislation."
+      },
+      {
+        "term": "Alcohol in small quantities",
+        "note": "The medical and physiological claims in this passage are Tesla’s views from 1919, not current medical advice. His comparative assertions about alcohol, caffeine and chewing gum are not endorsed here."
+      },
+      {
+        "term": "bitter decoction",
+        "note": "This is Tesla’s personal historical account, not a medically established treatment for cholera or medical advice."
+      },
+      {
+        "term": "550 miles",
+        "note": "The distances and physiological conclusions in this passage are Tesla’s retrospective account, not independently established measurements."
+      },
+      {
+        "term": "Magnifying Transmitter",
+        "note": "Tesla’s term for his resonant transmitter, developed in Colorado and at Wardenclyffe. His claims and projections concerning worldwide energy transmission in this instalment should be read as historical proposals rather than established capabilities.",
+        "source": "https://teslasciencecenter.org/history/tower/"
+      },
+      {
+        "term": "function of lightning",
+        "note": "Tesla is advancing a historical conjecture about the electrical triggering of precipitation here, not an established meteorological explanation of rainfall."
+      },
+      {
+        "term": "darkies",
+        "note": "This is a historical racial slur, here used by Tesla in a stereotypical generalization. The 1919 wording is preserved as historical evidence, not endorsed."
+      },
+      {
+        "term": "some toxic agent",
+        "note": "Tesla explicitly speculates outside his own field. His explanation of this state of sleep is a historical personal hypothesis, not established medicine."
+      },
+      {
+        "term": "companion of Timotheus",
+        "note": "An allusion to Schiller’s ballad The Cranes of Ibycus (Die Kraniche des Ibykus), in which the utterance of one of the murderers among spectators betrays the crime.",
+        "source": "https://www.friedrich-schiller-archiv.de/gedichte-schillers/highlights/die-kraniche-des-ibykus/"
+      },
+      {
+        "term": "Flivvers",
+        "note": "A colloquial American term for inexpensive motorcars, especially associated with the Ford Model T. The heading alludes jokingly to Tesla’s encounters with Ford engineers."
+      },
+      {
+        "term": "\"cosmic\" pain",
+        "note": "This is Tesla’s personal term and retrospective conjecture, not a medically or scientifically established causal phenomenon."
+      },
+      {
+        "term": "The proposed League",
+        "note": "The League of Nations, proposed in connection with the 1919 peace settlement, which the United States ultimately did not join."
+      },
+      {
+        "term": "least insignificant observations",
+        "note": "The original print uses this wording (October 1919, p. 508). The immediate context suggests Tesla means even the least significant observations; the Serbian translation follows that sense.",
+        "source": "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-10.pdf#page=20"
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "Electrical Experimenter",
+        "note": "Амерички илустровани часопис посвећен науци, електрицитету и проналазаштву, чији је уредник био Хјуго Гернсбек. У њему је 1919. објављено шест наставака Теслиних успомена."
+      },
+      {
+        "term": "Абрахама а Санкта Клара",
+        "note": "Абрахам а Санкта Клара (1644–1709), аустријски католички проповедник и писац познат по духовитим, сатиричним беседама."
+      },
+      {
+        "term": "рефлексног дејства мозга на мрежњачу",
+        "note": "Тесла овде износи сопствену физиолошку претпоставку из 1919. године, а не медицински потврђено објашњење описаних појава."
+      },
+      {
+        "term": "телеаутоматике",
+        "note": "Теслин назив за управљање аутоматским уређајима на даљину; овај појам развија у шестом наставку."
+      },
+      {
+        "term": "„Абафи“",
+        "note": "Мађарски историјски роман Abafi (1836) Миклоша Јошике (Miklós Jósika), чије је читање Тесла повезао с развојем самодисциплине."
+      },
+      {
+        "term": "Политехничком институту и универзитету",
+        "note": "Тесла је студирао на Политехници у Грацу и касније похађао предавања у Прагу; није стекао факултетску диплому. Текст преноси његово аутобиографско казивање."
+      },
+      {
+        "term": "покрет за прохибицију",
+        "note": "Тесла пише у САД о забрани производње и продаје алкохолних пића, пред увођење федералне прохибиције 1920. године."
+      },
+      {
+        "term": "Алкохол у малим количинама",
+        "note": "Ово су Теслина лична медицинска уверења из 1919. године, а не савремени медицински савети. Његове тврдње о кафи, чају, жвакаћој гуми и алкохолу нису овде потврђене."
+      },
+      {
+        "term": "152 фунте",
+        "note": "152 америчке фунте износе приближно 69 килограма, а 142 око 64 килограма."
+      },
+      {
+        "term": "реалну гимназију",
+        "note": "Реална гимназија у Хабзбуршкој монархији давала је већи значај природним наукама, математици и савременим језицима него класична гимназија."
+      },
+      {
+        "term": "Марка Твена",
+        "note": "Марка Твена (1835–1910), америчког писца чије је право име било Семјуел Ленгхорн Клеменс, Тесла је упознао у Њујорку."
+      },
+      {
+        "term": "сведочанство о зрелости",
+        "note": "Матурско сведочанство које је омогућавало наставак образовања у одговарајућој високошколској установи."
+      },
+      {
+        "term": "горак увар",
+        "note": "Тесла приповеда о сопственом оздрављењу од колере; ово није проверено лечење колере нити савремена медицинска препорука."
+      },
+      {
+        "term": "Грамову динамо-машину",
+        "note": "Зеноб Грам (Zénobe Gramme), белгијски проналазач, усавршио је динамо-машину за једносмерну струју. Теслин опис односи се на рани подстицај његовом раду на моторима наизменичне струје."
+      },
+      {
+        "term": "Гетеов „Фауст“",
+        "note": "Цитирани стихови из првог дела Гетеовог Фауста, из призора Пред градским вратима, говоре о сунцу које одлази и Фаустовој чежњи да га прати. Часопис је уз немачки цитат штампао и енглеске стихове, које задржавамо у напоменама."
+      },
+      {
+        "term": "Америчким институтом електроинжењера",
+        "note": "American Institute of Electrical Engineers (AIEE), стручна организација пред којом је Тесла 1888. представио свој рад о новом систему мотора и трансформатора наизменичне струје."
+      },
+      {
+        "term": "550 миља",
+        "note": "Удаљености и физиолошки закључци овог пасуса пренети су како их Тесла наводи. То су његова ретроспективна запажања, а не независно проверена мерења."
+      },
+      {
+        "term": "чизмама од седам миља",
+        "note": "Мотив из европских бајки: чаробне чизме којима се у једном кораку прелази седам миља."
+      },
+      {
+        "term": "Пушкаш",
+        "note": "Браћа Ференц и Тивадар Пушкаш били су повезани с развојем телефоније у Будимпешти и Паризу; Тесла је радио у будимпештанској телефонској служби пре одласка у Париз. У тексту презиме није праћено личним именом.",
+        "source": "https://www.ubnt.ni.ac.rs/legacy/images/pdf/digitalna%20biblioteka/pdf/Biblioteka_Monografije/NOVO/M_002_Tesla_i_Nis_M.Matic.pdf#page=26"
+      },
+      {
+        "term": "Алзасу",
+        "note": "Стразбур је након Француско-пруског рата 1870–1871. био под немачком управом до 1918. године."
+      },
+      {
+        "term": "circulus vitiosus",
+        "note": "Зачарани круг; Тесла описује пребацивање одговорности за исплату с једног управника на другог."
+      },
+      {
+        "term": "дворац у Шпанији",
+        "note": "Израз за неоствариво маштање, од француског château en Espagne."
+      },
+      {
+        "term": "Principia",
+        "note": "Исак Њутн, Philosophiae naturalis principia mathematica (1687), дело о математичким начелима класичне механике."
+      },
+      {
+        "term": "Теслине завојнице",
+        "note": "Резонантни трансформатор за стварање високофреквентних напона; Тесла овде описује историју свог открића, не упутство за практичан рад с високим напоном."
+      },
+      {
+        "term": "Појачавајући предајник",
+        "note": "Теслин назив за посебан високофреквентни резонантни предајник (Magnifying Transmitter), развијан у Колораду и у лабораторији Ворденклиф. Поједине тврдње у наставку представљају Теслине историјске претпоставке и пројекције, а не утврђене могућности данашње електротехнике.",
+        "source": "https://teslasciencecenter.org/history/tower/"
+      },
+      {
+        "term": "Чарлса Ф. Скота",
+        "note": "Charles F. Scott (1864–1944), амерички електроинжењер, сарадник Вестингхауса и професор на Јејлу.",
+        "source": "https://ead-pdfs.library.yale.edu/3136.pdf#page=3"
+      },
+      {
+        "term": "сер Џејмс Дјуар",
+        "note": "James Dewar (1842–1923), шкотски физичар и хемичар, познат по истраживању ниских температура; био је професор Краљевске институције у Лондону.",
+        "source": "https://www.rigb.org/explore-science/explore/person/james-dewar-1842-1923"
+      },
+      {
+        "term": "лорд Рејли",
+        "note": "John William Strutt, трећи барон Рејли (1842–1919), британски физичар и добитник Нобелове награде за физику 1904. године.",
+        "source": "https://www.nobelprize.org/prizes/physics/1904/strutt/facts/"
+      },
+      {
+        "term": "улога муње",
+        "note": "Ово је Теслина хипотеза о утицају електрицитета на падавине, а не утврђено метеоролошко објашњење настанка кише."
+      },
+      {
+        "term": "Т. К. Мартина",
+        "note": "Thomas Commerford Martin (1856–1924), амерички електроинжењер, уредник и аутор књиге о Теслиним проналасцима из 1894. године.",
+        "source": "https://www.si.edu/object/inventions-researches-and-writings-nikola-tesla-special-reference-his-work-polyphase-currents-and%3Asiris_sil_110421"
+      },
+      {
+        "term": "Лонг Ајленду",
+        "note": "Реч је о постројењу Ворденклиф у месту Шорам у држави Њујорк. Теслино финансирање тог пројекта почело је 1901. године, а торањ је срушен 1917.",
+        "source": "https://teslasciencecenter.org/history/tower/"
+      },
+      {
+        "term": "Џ. Пирпонт Морган",
+        "note": "John Pierpont Morgan (1837–1913), амерички финансијер који је делимично финансирао Теслин пројекат Ворденклиф."
+      },
+      {
+        "term": "берзанских апарата за пренос котација",
+        "note": "Stock tickers, електромеханички телеграфски апарати који су на хартијској траци штампали ажуриране берзанске цене."
+      },
+      {
+        "term": "црнчуге",
+        "note": "Изворни енглески текст користи расистички погрдан израз darkies и расни стереотип. У преводу је сачуван историјски регистар ауторових речи, а не преузето или одобрено његово гледиште."
+      },
+      {
+        "term": "неке отровне материје",
+        "note": "Тесла износи сопствену претпоставку о умном замору и стању сна; то није савремено медицинско објашњење."
+      },
+      {
+        "term": "Стив Броди",
+        "note": "Steve Brodie (1863–1901), Њујорчанин који се прославио тврдњом да је 1886. скочио с Бруклинског моста и преживео. Његова тврдња није поуздано потврђена.",
+        "source": "https://www.bklynlibrary.org/blog/2021/07/19/steve-brodie-jumped"
+      },
+      {
+        "term": "Тимотејев сапутник",
+        "note": "Алузија на Шилерову баладу Die Kraniche des Ibykus („Ибикови ждралови“), у којој се злочинац неопрезном изјавом одаје пред окупљеном публиком.",
+        "source": "https://www.friedrich-schiller-archiv.de/gedichte-schillers/highlights/die-kraniche-des-ibykus/"
+      },
+      {
+        "term": "дванаестопроцентно пиће",
+        "note": "Ово је алузија на алкохолни напитак у контексту америчке прохибиције. Тесла пише 1919, непосредно пред ступање на снагу националне забране алкохолних пића."
+      },
+      {
+        "term": "министар Данијелс",
+        "note": "Josephus Daniels (1862–1948), амерички министар морнарице од 1913. до 1921, залагао се за државну контролу бежичних комуникација.",
+        "source": "https://www.history.navy.mil/content/history/nhhc/browse-by-topic/people/sec-nav/daniels/josephus-daniels.html"
+      },
+      {
+        "term": "Свете алијансе",
+        "note": "Историјски савез Русије, Аустрије и Пруске образован 1815. године после Наполеонових ратова. Тесла га овде користи као аналогију за савез великих сила."
+      },
+      {
+        "term": "председникових напора",
+        "note": "Мисли се на америчког председника Вудроа Вилсона и његово залагање за оснивање Друштва народа по завршетку Првог светског рата."
+      },
+      {
+        "term": "Феликс Ле Дантек",
+        "note": "Félix Le Dantec (1869–1917), француски биолог и аутор дела о механистичком и материјалистичком тумачењу живота."
+      },
+      {
+        "term": "Жак Леб",
+        "note": "Jacques Loeb (1859–1924), немачко-амерички физиолог познат по проучавању тропизама. Тесла се позива на књигу Forced Movements, Tropisms, and Animal Conduct (1918).",
+        "source": "https://www.biodiversitylibrary.org/bibliography/941"
+      },
+      {
+        "term": "оног човека из Детроита",
+        "note": "Мисли се на Хенрија Форда, оснивача компаније Ford Motor Company. Flivver у енглеском поднаслову је колоквијални назив за јефтин аутомобил, нарочито повезан с Фордовим моделом T."
+      },
+      {
+        "term": "сер Вилијамом Круксом",
+        "note": "William Crookes (1832–1919), британски хемичар и физичар познат по истраживању катодних зрака и разређених гасова. Његово занимање за спиритизам било је предмет расправа."
+      },
+      {
+        "term": "„космичким“",
+        "note": "Теслин лични назив за осећај који је доводио у везу с неправдом. Наведена тумачења представљају његову ретроспективну претпоставку, а не доказану научну законитост."
+      },
+      {
+        "term": "Предложена Лига",
+        "note": "Мисли се на Друштво народа, предвиђено Версајским мировним уговором 1919. године. Сједињене Државе нису постале његов члан."
+      }
+    ],
+    "editorial_status": "abridged_edition",
+    "editorial_note": "The six installments of Tesla’s 1919 autobiography are presented as one work. The English reading text and the Serbian translation contain four explicitly marked omissions of technical descriptions in Parts II and VI; this is not an unabridged edition. The original print issues and pages are identified for each installment.",
+    "editorial_note_sr": "Šest nastavaka iz 1919. objedinjeno je u jedno delo. Engleski izvornik i srpski prevod sadrže četiri označena izostavljanja; izdanje nije neskraćeno.",
+    "ocr_uncertain": false,
+    "chronology_year": 1919,
+    "chronology_label_sr": "1919 · objava",
+    "chronology_label_en": "1919 · publication",
+    "chronology_basis": "publication",
+    "first_publication_year": 1919,
+    "chronology_source_url": "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-02.pdf#page=18",
+    "chronology_source_note": "The six original print issues of The Electrical Experimenter (February, March, April, May, June and October 1919).",
+    "edition_reference_sr": "Nikola Tesla, My Inventions, The Electrical Experimenter, februar, mart, april, maj, jun i oktobar 1919. Šest nastavaka izvorno na engleskom jeziku; skraćeno digitalno izdanje sa četiri označena izostavljanja.",
+    "edition_reference_en": "Nikola Tesla, My Inventions, The Electrical Experimenter, February, March, April, May, June and October 1919. Six installments originally in English; abridged digital edition with four marked omissions.",
+    "edition_reference_source_url": "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-02.pdf#page=18",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-03.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-04.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-05.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-06.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-10.pdf#page=18"
+    ],
+    "facsimile_urls": [
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-02.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-03.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-04.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-05.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-06.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-10.pdf#page=18"
+    ],
+    "raw_source_url": "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-02.pdf#page=18",
+    "raw_source_revisions": "https://en.wikisource.org/wiki/My_Inventions",
+    "raw_source_kind": "scan",
+    "raw_source_incomplete": false,
+    "raw_source_additional_urls": [
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-03.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-04.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-05.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-06.pdf#page=18",
+      "https://www.worldradiohistory.com/Archive-Electrical-Experimenter/EE-1919-10.pdf#page=18"
+    ],
+    "type": "autobiografija",
+    "type_sr": "Autobiografija",
+    "type_en": "Autobiography"
   }
 ]

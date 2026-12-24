@@ -20,7 +20,7 @@ previous={(x["work_id"],x["lang"]):x for x in json.loads(file.read_text("utf-8")
 out=[]
 for w in rows:
     for lang,path in [("sr",w.get("sr_reading_path") or w.get("sr_path")),("en",w.get("en_path"))]:
-        if not path or (lang=="en" and w.get("translation_status") not in {"complete","reviewed","published"}):continue
+        if not path or (lang=="en" and w.get("translation_status") not in {"complete","reviewed","published","abridged"}):continue
         source=root/path
         if not source.is_file():raise FileNotFoundError(source)
         raw=source.read_bytes()

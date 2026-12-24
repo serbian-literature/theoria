@@ -627,3 +627,7 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 /* The corpus rationale is a right-hand text column, not an indented paragraph. */
 @media(min-width:800px){.collection-sources.design-card{display:grid;grid-template-columns:minmax(15rem,36%) minmax(0,1fr);gap:0 clamp(2rem,4vw,4rem);align-items:start}.collection-sources>h2{grid-column:1;margin:0}.collection-sources>p{grid-column:2;margin:0 0 1.5rem;text-indent:0;max-width:none}.collection-sources>h3,.collection-sources>.collection-source-list{grid-column:1/-1}}
 @media(max-width:799px){.collection-sources>p{margin-left:0;text-indent:0}}
+
+/* Abridged bilingual readings have a scope badge, not a complete-translation badge. */
+.badge.abridged-edition{background:#f3eadc;color:#76552c;border-color:#d2b48c}
+.reader-abridged-notice{text-align:center;color:var(--muted);font-size:.85rem;margin:10px 0}

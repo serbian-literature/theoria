@@ -113,8 +113,8 @@ function translateScript(value,script){
  if(Array.isArray(value))return value.map(v=>translateScript(v,script));
  if(typeof value!=='string')return value;
  // URLs, source links, Latin alphanumerical abbreviations and formal font/brand names retain their spelling.
- return value.replace(/https?:\/\/[^\s<>"'„“”]+|(?:Wikimedia Commons|Marxists Internet Archive|Internet Archive|Google Arts & Culture|World Radio History|The Electrical Experimenter|Vitae fragmenta|Oleum et opera|Public Domain Mark|PD-(?:Serbia|old(?:-70)?(?:-expired)?)|CC0(?: 1\.0)?)|(?:Knjiga|knjiga|str\.|vek|poglavlje|mitologije|književnosti|spisi|zbornik|Petar|Aleksandar|Milan|Mihailo|Nikola|Stefan|Uroš|Simeon|Pavle|Selim)\s+[IVXLCDM]+(?!\p{L})|\p{L}[\p{L}\p{M}]*/gu,word=>{
-  if(word.includes('://')||/^(?:Public Domain Mark|PD-|CC0)/.test(word)||['Wikimedia Commons','Marxists Internet Archive','Internet Archive','Google Arts & Culture','World Radio History','The Electrical Experimenter'].includes(word)||word==='Vitae fragmenta'||word==='Oleum et opera')return word;
+ return value.replace(/https?:\/\/[^\s<>"'„“”]+|(?:Wikimedia Commons|Marxists Internet Archive|Internet Archive|Google Arts & Culture|World Radio History|The Electrical Experimenter|Electrical Experimenter|My Inventions|Library of Congress|George Grantham Bain Collection|George Grantham Bain|Napoleon Sarony|Vitae fragmenta|Oleum et opera|Public Domain Mark|PD-(?:Serbia|old(?:-70)?(?:-expired)?)|CC0(?: 1\.0)?)|(?:Knjiga|knjiga|str\.|vek|poglavlje|mitologije|književnosti|spisi|zbornik|Petar|Aleksandar|Milan|Mihailo|Nikola|Stefan|Uroš|Simeon|Pavle|Selim)\s+[IVXLCDM]+(?!\p{L})|\p{L}[\p{L}\p{M}]*/gu,word=>{
+  if(word.includes('://')||/^(?:Public Domain Mark|PD-|CC0)/.test(word)||['Wikimedia Commons','Marxists Internet Archive','Internet Archive','Google Arts & Culture','World Radio History','The Electrical Experimenter','Electrical Experimenter','My Inventions','Library of Congress','George Grantham Bain Collection','George Grantham Bain','Napoleon Sarony'].includes(word)||word==='Vitae fragmenta'||word==='Oleum et opera')return word;
   const numeral=word.match(/^(.+?)(\s+[IVXLCDM]+)$/);
   if(numeral)return translateScript(numeral[1],script)+numeral[2];
   return script==='Cyrl'?latinWordToCyrillic(word):cyrillicWordToLatin(word);
@@ -141,14 +141,14 @@ const categorySr={
  'Literary history and methodology':'Istorija književnosti i metodologija','Literary theory and history':'Teorija i istorija književnosti',
  'Folklore and poetics':'Folklor i poetika','Social thought and education':'Društvena misao i obrazovanje',
  'Intellectual history':'Intelektualna istorija','Dramaturgy':'Dramaturgija',
- 'Mathematics':'Matematika','Complex analysis':'Kompleksna analiza','Geometry':'Geometrija','Number theory':'Teorija brojeva','Mathematical analysis':'Matematička analiza','Applied mathematics':'Primenjena matematika','Physics':'Fizika','Mechanics':'Mehanika','Astronomy':'Astronomija','Optics':'Optika','Natural sciences':'Prirodne nauke','Biology':'Biologija','Botany':'Botanika','Geology':'Geologija','Chemistry':'Hemija','Medicine':'Medicina','Music theory':'Teorija muzike','Music history':'Istorija muzike','Musicology':'Muzikologija',
+ 'Mathematics':'Matematika','Complex analysis':'Kompleksna analiza','Geometry':'Geometrija','Number theory':'Teorija brojeva','Mathematical analysis':'Matematička analiza','Applied mathematics':'Primenjena matematika','Physics':'Fizika','Mechanics':'Mehanika','Astronomy':'Astronomija','Optics':'Optika','Natural sciences':'Prirodne nauke','Biology':'Biologija','Botany':'Botanika','Geology':'Geologija','Chemistry':'Hemija','Medicine':'Medicina','Music theory':'Teorija muzike','Music history':'Istorija muzike','Musicology':'Muzikologija','History of science and technology':'Istorija nauke i tehnike',
 };
 const cat=c=>en?c:displaySr(categorySr[c]||c);
 // Broad subject families share the same original catalogue subcategory keys.
 // A cross-disciplinary subcategory belongs to every applicable family; it is never cloned.
 const categoryTaxonomy=[
  {id:'@matematika',sr:'Matematika',en:'Mathematics',children:['Mathematics','Complex analysis','Geometry','Number theory','Mathematical analysis','Applied mathematics']},
- {id:'@fizika',sr:'Fizika i astronomija',en:'Physics and astronomy',children:['Physics','Mechanics','Astronomy','Optics','Applied mathematics']},
+ {id:'@fizika',sr:'Fizika i astronomija',en:'Physics and astronomy',children:['Physics','Mechanics','Astronomy','Optics','Applied mathematics','History of science and technology']},
  {id:'@priroda',sr:'Prirodne nauke',en:'Natural sciences',children:['Natural sciences','Biology','Botany','Geology','Chemistry','Medicine','Astronomy']},
  {id:'@muzika',sr:'Muzika',en:'Music',children:['Music theory','Music history','Musicology']},
  {id:'@filologija',sr:'Filologija',en:'Philology',children:['Philology','Philology and language politics','Philology and language reform','Philology and language polemics','Philology and folklore','Literary criticism and philology']},
@@ -208,6 +208,8 @@ const relatedConcepts=arr=>sortIndex(concepts.filter(c=>conceptEvidence(c).some(
 const relatedDebates=arr=>sortIndex(polemics.filter(p=>validDebate(p)&&debateSides(p).some(s=>s.evidence.some(e=>arr.some(w=>w.id===e.work_id)))),polemicName);
 const shortIndexLinks=(items,name,href)=>items.length?'<div class="subject-links">'+items.map(c=>'<a href="'+href(c.id)+'">'+esc(name(c))+'</a>').join('')+'</div>':'<p class="muted">'+t('Još nije utvrđeno u obrađenim izvorima.','Not yet established in the indexed sources.')+'</p>';
 const hasTranslation=w=>['complete','reviewed','published'].includes(String(w.translation_status||'').toLowerCase())||w.translation?.status==='complete'||w.translation?.status==='reviewed'||w.translation?.status==='published';
+const hasAbridgedEdition=w=>String(w.translation_status||'').toLowerCase()==='abridged'&&w.unabridged===false&&w.sr_path==='corpus/sr/'+w.id+'.txt'&&w.en_path==='corpus/en/'+w.id+'.txt';
+const hasReaderLanguages=w=>hasTranslation(w)||hasAbridgedEdition(w);
 const englishDraft=w=>String(w.translation_status||w.translation?.status||'').toLowerCase()!=='reviewed';
 const isOCR=w=>w.acquisition_status==='ocr_draft';
 const rawPath=w=>'corpus/sr/'+encodeURIComponent(w.id)+'.txt';
@@ -343,7 +345,7 @@ const severeOCR=w=>w.ocr_uncertain!==false&&(w.ocr_severity==='severe'||(w.id===
 const isCurrentDraft=w=>isIncomplete(w)||ocrUncertain(w)||severeOCR(w);
 const ocrLabel=w=>severeOCR(w)?t('OCR - teško nečitljiv','OCR - severely corrupted'):t('OCR - moguće greške','OCR - possible errors');
 const uncertaintyTag=w=>ocrUncertain(w)||severeOCR(w)?'<span class="badge ocr'+(severeOCR(w)?' severe':'')+'">'+esc(ocrLabel(w))+'</span>':'';
-const translationTag=w=>hasTranslation(w)?'':'<span class="badge translation-pending">'+esc(t('Engleski prevod nije dostupan','English translation unavailable'))+'</span>';
+const translationTag=w=>hasAbridgedEdition(w)?'<span class="badge abridged-edition">'+esc(t('Skraćeno izdanje','Abridged edition'))+'</span>':hasTranslation(w)?'':'<span class="badge translation-pending">'+esc(t('Engleski prevod nije dostupan','English translation unavailable'))+'</span>';
 const workStatusTags=w=>uncertaintyTag(w)+translationTag(w);
 const editorialComment=w=>{
  if(hasReadingEdition(w))return t(w.reading_scope_sr||w.editorial_note_sr||'Čitalačko izdanje; opis i izvor dostupni su u podacima o delu.',w.reading_scope||w.editorial_note||'');
@@ -664,11 +666,21 @@ function chapterPaneContext(w,lang){
  return parentRelations(w).map(r=>'<div class="pane-chapter-context">'+esc(parentRelationLabel(r,lang==='en'))+' <a href="'+esc(r.url)+'">'+esc(lang==='en'?r.en:displaySr(r.sr))+'</a></div>').join('');
 }
 function pane(lang,w={}){const label=lang==='sr'?displaySr('Srpski'):'English';return '<article class="text-pane" lang="'+(lang==='sr'?'sr':'en')+'"><div class="label pane-language">'+label+'</div>'+chapterPaneContext(w,lang)+'<div class="pane-title-notes"></div><div class="reading-text" data-pane="'+lang+'" role="region" aria-label="'+esc(label)+'" tabindex="0" aria-busy="true">'+t('Učitavanje teksta…','Loading text…')+'</div></article>'}
+function readerAbridgedNotice(w){
+ if(!hasAbridgedEdition(w))return '';
+ const omitted=w.abridgement_count===4?t('Izvornik i prevod sadrže četiri označena izostavljanja.','The original-language reading text and translation contain four marked omissions.'):t('Ovo izdanje sadrži označena izostavljanja.','This edition contains marked omissions.');
+ return '<p class="reader-abridged-notice">'+esc(omitted)+'</p>';
+}
 function readerTranslationNotice(w,mode){
- if(!hasTranslation(w))return '';
+ if(!hasReaderLanguages(w))return '';
  const original=w.original_language||'sr',translated=original==='en'?'sr':'en';
  if(mode!==translated&&mode!=='split')return '';
  return '<p class="reader-translation-notice">'+(translated==='en'?t('Mašinski prevod na engleski','Machine translation into English'):t('Mašinski prevod na srpski','Machine translation into Serbian'))+'</p>';
+}
+function readerAnnotations(w,lang){
+ const notes=Array.isArray(w['notes_'+lang])?w['notes_'+lang]:[];
+ if(lang!=='sr'||effectiveReaderScript(w)!=='Latn')return notes;
+ return notes.map(n=>({...n,note:translateScript(n.note,'Latn'),aliases:[...new Set([...(Array.isArray(n.aliases)?n.aliases:[]),translateScript(n.term,'Latn'),...(Array.isArray(n.aliases)?n.aliases.map(a=>translateScript(a,'Latn')):[])])].filter(a=>a&&a!==n.term)}));
 }
 function renderAnnotatedText(target,txt,notes,prepared=null){
  target.replaceChildren();
@@ -781,7 +793,12 @@ function editionReference(w){
 }
 const distinctUrls=(...items)=>[...new Set(items.flat().filter(x=>safeUrl(x)))];
 const revisionList=v=>String(v||'').match(/https?:\/\/[^\s,;]+/g)||[];
-const sourceLinkLabel=u=>u.includes('wikisource.org')?(u.includes('oldid=')?t('Verzija na Vikizvorniku','Wikisource revision'):t('Vikizvornik','Wikisource')):u.includes('digitalna.nb.rs')?t('Digitalna Narodna biblioteka Srbije','Digital National Library of Serbia'):u.includes('digital.bms.rs')?t('Digitalna Biblioteka Matice srpske','Digital Matica Srpska Library'):u.includes('pretraziva.rs')?t('Pretraživa (digitalni snimak)','Pretraživa (digitized scan)'):u.includes('archive.org')?'Internet Archive':u.includes('commons.wikimedia.org')||u.includes('upload.wikimedia.org')?'Wikimedia Commons':u.includes('etno.pmf.ukim.mk')?t('Institut za etnologiju i antropologiju, Skoplje','Institute of Ethnology and Anthropology, Skopje'):u.includes('dositej.unilib.rs')?t('Digitalna zbirka Dositeja Obradovića','Dositej Obradović digital collection'):u.includes('svetlostistine.org')?t('Svetlost istine (digitalno izdanje)','Svetlost istine (digital edition)'):u.includes('marxists.org')?'Marxists Internet Archive':u.includes('sofiografskaskola.com')?t('Sofiografska škola (PDF)','Sofiografska škola (PDF)'):t('Digitalni izvor','Digital source');
+function originalIssueLabel(u){
+ const month=String(u).match(/worldradiohistory\.com\/Archive-Electrical-Experimenter\/EE-1919-(02|03|04|05|06|10)\.pdf(?:#|$)/i)?.[1];
+ const labels={'02':['februar','February'],'03':['mart','March'],'04':['april','April'],'05':['maj','May'],'06':['jun','June'],'10':['oktobar','October']};
+ return month?'The Electrical Experimenter · '+t(labels[month][0],labels[month][1])+' 1919'+(en?'':'.'):'';
+}
+const sourceLinkLabel=u=>originalIssueLabel(u)|| (u.includes('en.wikisource.org')?'Wikisource':u.includes('wikisource.org')?(u.includes('oldid=')?t('Verzija na Vikizvorniku','Wikisource revision'):t('Vikizvornik','Wikisource')):u.includes('digitalna.nb.rs')?t('Digitalna Narodna biblioteka Srbije','Digital National Library of Serbia'):u.includes('digital.bms.rs')?t('Digitalna Biblioteka Matice srpske','Digital Matica Srpska Library'):u.includes('pretraziva.rs')?t('Pretraživa (digitalni snimak)','Pretraživa (digitized scan)'):u.includes('archive.org')?'Internet Archive':u.includes('commons.wikimedia.org')||u.includes('upload.wikimedia.org')?'Wikimedia Commons':u.includes('etno.pmf.ukim.mk')?t('Institut za etnologiju i antropologiju, Skoplje','Institute of Ethnology and Anthropology, Skopje'):u.includes('dositej.unilib.rs')?t('Digitalna zbirka Dositeja Obradovića','Dositej Obradović digital collection'):u.includes('svetlostistine.org')?t('Svetlost istine (digitalno izdanje)','Svetlost istine (digital edition)'):u.includes('marxists.org')?'Marxists Internet Archive':u.includes('sofiografskaskola.com')?t('Sofiografska škola (PDF)','Sofiografska škola (PDF)'):t('Digitalni izvor','Digital source'));
 function provenanceLinks(urls){
  return urls.map((u)=>link(u,sourceLinkLabel(u))).filter(Boolean).join(' · ');
 }
@@ -789,7 +806,7 @@ function conditionsOfUse(w){
  let sr='',english='',links=[];
  const src=sourceUrl(w)||'',rights=String(w.rights||'');
  if(rights.includes('CC BY-SA')||src.includes('wikisource.org')){
-  sr='Autorski tekst i doprinosi digitalnom prepisu imaju zaseban pravni status. '+(hasReadingEdition(w)?'Raniji prepis sa Vikizvornika':'Prepis sa Vikizvornika')+' koristi se prema licenci CC BY-SA; navode se autor, izvor i verzija prepisa.';
+  sr='Autorski tekst i doprinosi digitalnom prepisu imaju zaseban pravni status. '+(w.original_language==='en'?'Engleski prepis sa Wikisource-a':hasReadingEdition(w)?'Raniji prepis sa Vikizvornika':'Prepis sa Vikizvornika')+' koristi se prema licenci CC BY-SA; navode se autor, izvor i verzija prepisa.';
   english='The authorial text and contributions to its digital transcription have distinct rights. '+(hasReadingEdition(w)?'The earlier Wikisource transcription':'The Wikisource transcription')+' is governed by CC BY-SA; the author, source and transcription revision are attributed.';
   links.push(link('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0'),link('https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use',t('Uslovi Vikimedije','Wikimedia Terms of Use')));
  }else if(rights.includes('NBS digital-object terms')){
@@ -824,10 +841,13 @@ function workProvenance(w){
  const rawCitation=t(w.raw_edition_reference_sr||'',w.raw_edition_reference_en||w.raw_edition_reference_sr||'')||t('Digitalni izvor','Digital source');
  const archiveKind={wikisource:t('Digitalni prepis sa Vikizvornika','Wikisource digital transcription'),archive:t('Digitalizovano izdanje iz Internet Archive-a','Internet Archive digitized edition'),dositej:t('Digitalna TEI transkripcija','TEI digital transcription'),svetlostistine:t('Prepis digitalnog izdanja','Transcription of digital edition'),marxists:t('Digitalni prepis','Digital transcription'),scan:t('Prepis digitalnog snimka','Transcription of digitized edition')}[w.raw_source_kind]||t('Digitalni prepis','Digital transcription');
  const rawArchive=hasReading?'<details class="raw-input"><summary>'+t('Ranija tekstualna verzija (TXT)','Earlier text version (TXT)')+'</summary><p>'+esc(archiveKind)+'</p><p>'+esc(rawCitation)+'</p>'+((w.raw_source_incomplete||String(w.quality||'').includes('INCOMPLETE SOURCE'))?'<p class="archive-scope">'+t('Raniji prepis sadrži samo deo dela.','The earlier transcription contains only part of the work.')+'</p>':'')+'<p class="source-links">'+provenanceLinks(rawLinks)+'</p><p><a href="'+rawPath(w)+'" download>'+t('Preuzmi raniju tekstualnu verziju (TXT)','Download earlier text version (TXT)')+'</a></p></details>':'';
- const textType=hasReading?t('Čitalačko izdanje','Reading edition'):t('Digitalni prepis','Digital transcription');
+ const reverse=w.original_language==='en',abridged=hasAbridgedEdition(w);
+ const textType=reverse?t('Izvorni engleski tekst','English original')+(abridged?t(' (sa izostavljanjima)',' (abridged)'):''):hasReading?t('Čitalačko izdanje','Reading edition'):t('Digitalni prepis','Digital transcription');
  const colophon=en?(w.source_colophon_en||w.source_colophon_display_en||w.source_colophon_sr||''):displaySr(w.source_colophon_sr||w.source_colophon_en||'');const originalPublication=colophon&&!w.source_colophon_in_edition?'<p class="source-colophon">'+esc(colophon)+'</p>':'';
- const tx=hasTranslation(w)?'<h3>'+t('Engleski prevod','English translation')+'</h3><p>'+esc(/AI-assisted/i.test(w.translation_attribution||'')?t('Theoria; digitalni prevod uz pomoć veštačke inteligencije.','Theoria; AI-assisted digital translation.'):t('Theoria; engleski prevod.','Theoria; English translation.'))+' '+link('https://github.com/serbian-literature/theoria/blob/main/corpus/editorial-methodology.md',t('Urednička metodologija','Editorial methodology'))+'</p><p><a href="'+workPath(w,'en')+'" download>'+t('Preuzmi prevod (TXT)','Download translation (TXT)')+'</a></p>':'';
- return '<section class="provenance"><h2>'+t('Izvor i izdanje','Source and edition')+'</h2><h3>'+textType+'</h3><p class="edition-reference">'+esc(editionReference(w))+'</p>'+originalPublication+(workDate(w)?'<p class="dating-basis">'+t('Datovanje: ','Dating: ')+esc(chronologyLabel(w))+'</p>':'')+'<p class="source-links">'+sourceLinks+'</p><p><a href="'+workPath(w,'sr')+'" download>'+t('Preuzmi srpski tekst (TXT)','Download Serbian text (TXT)')+'</a></p>'+rawArchive+tx+'<h3>'+t('Uslovi korišćenja','Terms of use')+'</h3>'+conditionsOfUse(w)+(globalThis.TheoriaSearch?globalThis.TheoriaSearch.citationButtons(w,searchOptions()):'')+'</section>';
+ const credit=reverse?(bilingual(w,'translation_credit')||t('Theoria; srpski prevod.','Theoria; Serbian translation.')):/AI-assisted/i.test(w.translation_attribution||'')?t('Theoria; digitalni prevod uz pomoć veštačke inteligencije.','Theoria; AI-assisted digital translation.'):t('Theoria; engleski prevod.','Theoria; English translation.');
+ const tx=hasReaderLanguages(w)?'<h3>'+(reverse?t('Srpski prevod','Serbian translation'):t('Engleski prevod','English translation'))+(abridged?t(' (sa izostavljanjima)',' (abridged)'):'')+'</h3><p>'+esc(credit)+' '+link('https://github.com/serbian-literature/theoria/blob/main/corpus/editorial-methodology.md',t('Urednička metodologija','Editorial methodology'))+'</p><p><a href="'+workPath(w,reverse?'sr':'en')+'" download>'+ (abridged?t('Preuzmi prevod sa izostavljanjima (TXT)','Download abridged translation (TXT)'):t('Preuzmi prevod (TXT)','Download translation (TXT)'))+'</a></p>':'';
+ const originalDownload=reverse?(abridged?t('Preuzmi engleski izvornik sa izostavljanjima (TXT)','Download abridged English original (TXT)'):t('Preuzmi engleski izvornik (TXT)','Download English original (TXT)')):t('Preuzmi srpski tekst (TXT)','Download Serbian text (TXT)');
+ return '<section class="provenance"><h2>'+t('Izvor i izdanje','Source and edition')+'</h2><h3>'+textType+'</h3><p class="edition-reference">'+esc(editionReference(w))+'</p>'+originalPublication+(workDate(w)?'<p class="dating-basis">'+t('Datovanje: ','Dating: ')+esc(chronologyLabel(w))+'</p>':'')+'<p class="source-links">'+sourceLinks+'</p><p><a href="'+workPath(w,reverse?'en':'sr')+'" download>'+originalDownload+'</a></p>'+rawArchive+tx+'<h3>'+t('Uslovi korišćenja','Terms of use')+'</h3>'+conditionsOfUse(w)+(globalThis.TheoriaSearch?globalThis.TheoriaSearch.citationButtons(w,searchOptions()):'')+'</section>';
 }
 
 // Content-addressed references are independent of text order, UI script and reader layout.
@@ -955,7 +975,7 @@ function openSourceFootnote(trigger,context,key,extra=[],focus=false,selectedPar
  const title=document.createElement('b');title.textContent=sourceNoteTitle(context);tip.append(title);
  const body=document.createElement('div');body.className='source-footnote-body';body.textContent=note.body;tip.append(body);
  const noteByTerm=new Map();
- const prepared=context.lang==='en'?annotationPattern(context.w.notes_en):null;
+ const prepared=annotationPattern(readerAnnotations(context.w,context.lang));
  for(const n of [...extra,...sourceNoteContextualEntries(note.body,prepared)])noteByTerm.set(n.term,n);
  if(noteByTerm.size){
   const section=document.createElement('div');section.className='source-footnote-context';const label=document.createElement('b');label.textContent=t('Napomene za čitaoca','Contextual notes');section.append(label);
@@ -1106,19 +1126,19 @@ function renderReaderPassages(target,w,lang,raw,version=null){
   // Never assign the wrong raw identity if a formatter changes the block
   // structure. In this uncommon case preserve the canonical raw block structure.
   target.replaceChildren();let cursor=0;
-  const prepared=lang==='en'?annotationPattern(w.notes_en):null;
+  const notes=readerAnnotations(w,lang),prepared=notes.length?annotationPattern(notes):null;
   for(const p of original){
    if(p.start>cursor){const gap=raw.slice(cursor,p.start);target.append(frontmatterEnd&&p.start<=frontmatterEnd?hiddenSourceSpan(gap):document.createTextNode(gap));}
    const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
    const text=lang==='sr'?sourceDisplayText(w,p.text):p.text;
    if(isChapterHeading(text,original[original.indexOf(p)-1]?.text,w))span.classList.add('chapter-heading');
-   if(isSourceApparatus(w,lang,p,frontmatterEnd)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(lang==='en')renderAnnotatedText(span,text,w.notes_en,prepared);else span.textContent=text;span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
+   if(isSourceApparatus(w,lang,p,frontmatterEnd)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(prepared)renderAnnotatedText(span,text,notes,prepared);else span.textContent=text;span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
   }
   if(cursor<raw.length)target.append(document.createTextNode(raw.slice(cursor)));
   return {target,raw,display:target.textContent,rendered,offsetsComparable:false};
  }
  target.replaceChildren();let cursor=0;
- const prepared=lang==='en'?annotationPattern(w.notes_en):null;
+ const notes=readerAnnotations(w,lang),prepared=notes.length?annotationPattern(notes):null;
  for(let i=0;i<blocks.length;i++){
   const b=blocks[i],p=original[i];if(b.start>cursor){const gap=display.slice(cursor,b.start);if(frontmatterEnd&&p.start<=frontmatterEnd)target.append(hiddenSourceSpan(gap));else if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
   const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
@@ -1126,7 +1146,7 @@ function renderReaderPassages(target,w,lang,raw,version=null){
   const entirelyHidden=isSourceApparatus(w,lang,p,frontmatterEnd)||sourceNotes?.plan.hidden.some(h=>h.start<=b.start&&h.end>=b.end);
   if(entirelyHidden){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=b.text;}
   else if(sourceNotes)appendSourceNoteText(span,b.text,b.start,sourceNotes,prepared);
-  else if(lang==='en')renderAnnotatedText(span,b.text,w.notes_en,prepared);else span.textContent=b.text;
+  else if(prepared)renderAnnotatedText(span,b.text,notes,prepared);else span.textContent=b.text;
   const markerOnly=sourceNotes?.plan.refs.some(r=>r.title&&r.marker&&r.start<=b.start&&r.end>=b.end);
   if(markerOnly){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');}
   if(!entirelyHidden&&!markerOnly)span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),visibleCopyParagraph(b.text,b.start,sourceNotes)));target.append(span);rendered.push({p,displayText:b.text,span,start:b.start,end:b.end});cursor=b.end;
@@ -1221,12 +1241,13 @@ function facsimileToolbar(w){
 }
 
 function reader(w,version){
- if(!hasTranslation(w))readerMode='sr';
- const modes=[['sr',t('Izvornik','Original')],['en',t('Engleski','English')],['split',t('Uporedo','Side by side')]];
+ if(!hasReaderLanguages(w))readerMode='sr';
+ const reverse=w.original_language==='en';
+ const modes=[['sr',reverse?t('Srpski prevod','Serbian translation'):t('Izvornik','Original')],['en',reverse?t('Engleski izvornik','English original'):t('Engleski','English')],['split',t('Uporedo','Side by side')]];
  const warn=isCurrentDraft(w);
  const notice=isIncomplete(w)?t('Izvor nije potpun. Ne citirajte ovaj tekst kao celovito delo.','The source is incomplete. Do not cite this text as the complete work.'):severeOCR(w)?t('Teško oštećen OCR. Za doslovno citiranje koristite digitalni snimak.','Severely corrupted OCR. Use the digitized scan for exact quotation.'):t('Moguće greške u prepisu; za doslovno citiranje pogledajte izvor.','Possible transcription errors; consult the source for exact quotation.');
  const readerNotice=esc(notice)+' '+link(sourceUrl(w),t('Izvor','Source'));
- main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela">'+t('Zbirka dela','Collection')+'</a>'+bookmark(w,'outline')+'</div><span class="label"><a href="'+categoryHref(w.category)+'">'+esc(cat(w.category))+'</a>'+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h1>'+esc(title(w))+'</h1>'+(en&&title(w)!==w.title_sr?'<p class="native-title" lang="sr-Cyrl">'+esc(w.title_sr)+'</p>':'')+'<p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p>'+chapterParent(w,true)+'<div class="reader-metadata">'+(w.words?'<span class="muted word-count">'+wordCount(w.reading_words||w.words)+' '+t('(približno)','(approx.)')+'</span>':'')+workStatusTags(w)+'</div>'+facsimileToolbar(w)+'<div id="citation-status" class="citation-status" role="status" hidden></div>'+(warn?'<div class="source-note'+(severeOCR(w)?' severe':ocrUncertain(w)?' warn':'')+'">'+readerNotice+'</div>':'')+'<div class="tabs" role="group" aria-label="'+t('Način čitanja','Reading mode')+'">'+modes.map(([m,label])=>'<button type="button" data-mode="'+m+'"'+(m!=='sr'&&!hasTranslation(w)?' disabled title="'+t('Nema engleskog prevoda','No English translation')+'"':'')+' aria-pressed="'+(m===readerMode)+'" class="'+(m===readerMode?'active':'')+'">'+label+'</button>').join('')+'</div>'+(readerMode==='split'?'<div class="normal-reader-view"><button type="button" class="normal-view" data-mode="sr">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button></div>':'')+(readerMode==='en'?'':readerScriptControls(w))+readerTranslationNotice(w,readerMode)+'<div class="spread '+(readerMode==='split'?'parallel':'single')+'">'+(readerMode!=='en'?pane('sr',w):'')+(readerMode!=='sr'?pane('en',w):'')+'</div>'+workProvenance(w)+'</section>';
+ main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela">'+t('Zbirka dela','Collection')+'</a>'+bookmark(w,'outline')+'</div><span class="label"><a href="'+categoryHref(w.category)+'">'+esc(cat(w.category))+'</a>'+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h1>'+esc(title(w))+'</h1>'+(en&&title(w)!==w.title_sr?'<p class="native-title" lang="sr-Cyrl">'+esc(w.title_sr)+'</p>':'')+'<p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p>'+chapterParent(w,true)+'<div class="reader-metadata">'+(w.words?'<span class="muted word-count">'+wordCount(w.reading_words||w.words)+' '+t('(približno)','(approx.)')+'</span>':'')+workStatusTags(w)+'</div>'+facsimileToolbar(w)+'<div id="citation-status" class="citation-status" role="status" hidden></div>'+(warn?'<div class="source-note'+(severeOCR(w)?' severe':ocrUncertain(w)?' warn':'')+'">'+readerNotice+'</div>':'')+'<div class="tabs" role="group" aria-label="'+t('Način čitanja','Reading mode')+'">'+modes.map(([m,label])=>'<button type="button" data-mode="'+m+'"'+(m!=='sr'&&!hasReaderLanguages(w)?' disabled title="'+t('Nema engleskog prevoda','No English translation')+'"':'')+' aria-pressed="'+(m===readerMode)+'" class="'+(m===readerMode?'active':'')+'">'+label+'</button>').join('')+'</div>'+(readerMode==='split'?'<div class="normal-reader-view"><button type="button" class="normal-view" data-mode="sr">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button></div>':'')+(readerMode==='en'?'':readerScriptControls(w))+readerAbridgedNotice(w)+readerTranslationNotice(w,readerMode)+'<div class="spread '+(readerMode==='split'?'parallel':'single')+'">'+(readerMode!=='en'?pane('sr',w):'')+(readerMode!=='sr'?pane('en',w):'')+'</div>'+workProvenance(w)+'</section>';
  const langs=readerMode==='split'?['sr','en']:[readerMode];
  if(readerMode==='split')synchronizeReaderPanes($('[data-pane="sr"]'),$('[data-pane="en"]'));
  const request=parseReaderPassage(globalThis.location?.hash||''),loaded=new Map();
@@ -1253,11 +1274,12 @@ function draw(){
  const hash=location.hash;
  let raw=hash.slice(1).split('/');
  route=raw[0]||'dela';try{key=decodeURIComponent(raw.slice(1).join('/'))}catch{key=''}
+ if(route==='spoljna-dela'&&key==='Nikola Tesla'&&byId('T295')){route='delo';key='T295';}
  // A shareable reader/timeline link sets its requested view once. Subsequent clicks
  // on the reader controls or view buttons are not overwritten by redraws.
  if(route==='delo'&&raw.length>=3&&['sr','en','split'].includes(raw[2])){
   key=decodeURIComponent(raw[1]);
-  if(hash!==lastDrawHash&&(raw[2]==='sr'||hasTranslation(works.find(w=>w.id===key)||{})))readerMode=raw[2];
+  if(hash!==lastDrawHash&&(raw[2]==='sr'||hasReaderLanguages(works.find(w=>w.id===key)||{})))readerMode=raw[2];
  }
  if(route==='dela'&&key==='chronology'&&hash!==lastDrawHash)workView='timeline';
  lastDrawHash=hash;

@@ -822,6 +822,58 @@
     "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
+    "author": "Nikola Tesla",
+    "birth": "1856",
+    "death": "1943",
+    "portrait_path": "art/authors/nikola-tesla.jpg",
+    "portrait_source_url": "https://www.loc.gov/item/2014684845/",
+    "portrait_credit_sr": "Napoleon Sarony, portret Nikole Tesle, oko 1890. godine, Library of Congress, zbirka George Grantham Bain.",
+    "portrait_credit_en": "Napoleon Sarony, portrait of Nikola Tesla, c. 1890, Library of Congress, George Grantham Bain Collection.",
+    "portrait_credit": "Napoleon Sarony, portret Nikole Tesle, oko 1890. godine, Library of Congress, zbirka George Grantham Bain.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/tesla-nikola/",
+    "biography_links": [
+      {
+        "url": "https://tesla-museum.org/en/extraordinary-world/birthplace/",
+        "label_sr": "Muzej Nikole Tesle — mesto rođenja",
+        "label_en": "Nikola Tesla Museum — Birthplace"
+      },
+      {
+        "url": "https://tesla-museum.org/en/extraordinary-world/museum/",
+        "label_sr": "Muzej Nikole Tesle — život i zaostavština",
+        "label_en": "Nikola Tesla Museum — Life and legacy"
+      },
+      {
+        "url": "https://www.sanu.ac.rs/en/member/tesla-nikola/",
+        "label_sr": "SANU — podaci o Nikoli Tesli",
+        "label_en": "Serbian Academy of Sciences and Arts — Nikola Tesla"
+      }
+    ],
+    "biography_sr": {
+      "text": "Никола Тесла (Смиљан, 10. јул 1856 — Њујорк, 7. јануар 1943) био је српски и амерички проналазач, инжењер електротехнике и машинства и футуриста. Тесла је најпознатији по свом доприносу у пројектовању модерног система напајања наизменичном струјом.\n\nНајзначајнији Теслини проналасци су полифазни систем, обртно магнетско поље, асинхрони мотор, синхрони мотор и Теслин трансформатор. Такође, открио је један од начина за генерисање високофреквентне струје, дао је значајан допринос у преносу и модулацији радио-сигнала, а остали су запажени и његови радови у области рендгенских зрака. Његов систем наизменичних струја је омогућио знатно лакши и ефикаснији пренос електричне енергије на даљину. Био је кључни човек у изградњи прве хидроцентрале на Нијагариним водопадима.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31750454",
+      "source_label": "Vikipedija, „Nikola Tesla“, saradnici članka (revizija 31750454)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Никола_Тесла&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Prva dva pasusa iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
+      "extract_note_en": "The first two paragraphs from the cited source, without inline reference markers or wiki markup."
+    },
+    "biography_en": {
+      "text": "Nikola Tesla (10 July 1856 – 7 January 1943) was a Serbian-American engineer, futurist, and inventor. He is known for his contributions to the design of the modern alternating current (AC) electricity supply system.\n\nBorn and raised in the Austro-Hungarian Empire, Tesla first studied engineering and physics in the 1870s without receiving a degree. He then gained practical experience in the early 1880s working in telephony and at Continental Edison in the new electric power industry. In 1884, he migrated to the United States, where he became a naturalized citizen. He worked for a short time at the Edison Machine Works in New York City before he struck out on his own. With the help of partners to finance and market his ideas, Tesla set up laboratories and companies in New York to develop a range of electrical and mechanical devices. His AC induction motor and related polyphase AC patents, licensed by Westinghouse Electric in 1888, earned him a considerable amount of money and became the cornerstone of the polyphase system, which Westinghouse marketed.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1392972792",
+      "source_label": "Wikipedia, “Nikola Tesla”, article contributors (revision 1392972792)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Nikola_Tesla&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Prva dva pasusa iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
+      "extract_note_en": "The first two paragraphs from the cited source, without inline reference markers or wiki markup."
+    }
+  },
+  {
     "author": "Pavle Popović",
     "birth": "1868",
     "death": "1939",

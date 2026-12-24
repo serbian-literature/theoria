@@ -61,7 +61,8 @@
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const oneLine=s=>String(s??'').replace(/[\r\n\t]+/gu,' ').replace(/\s+/gu,' ').trim();
  const safeUrl=s=>{try{const u=new URL(String(s));return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
- const translated=w=>Boolean(w?.en_path&&['complete','reviewed','published'].includes(String(w.translation_status||'').toLowerCase()));
+ const translated=w=>Boolean(w?.en_path&&w.original_language!=='en'&&['complete','reviewed','published'].includes(String(w.translation_status||'').toLowerCase()));
+ const englishAvailable=w=>Boolean(w?.en_path&&(['complete','reviewed','published'].includes(String(w.translation_status||'').toLowerCase())||String(w.translation_status)==='abridged'&&w.unabridged===false&&w.sr_path));
  const hasReading=w=>w?.sr_reading_path==='corpus/sr_reading/'+w.id+'.txt';
  const source=w=>safeUrl(hasReading(w)?w.reading_source_url||w.source_url:w.source_url);
  const edition=(w,lang)=>{
@@ -95,11 +96,12 @@
   const date=/^\d{4}-\d{2}-\d{2}$/.test(now)?now:new Date().toISOString().slice(0,10);
   const id=String(w.id||'').match(/^T\d+$/)?.[0]||'unknown';
   const author=oneLine(w.author_latn||w.author_sr);
-  return {id,author,authorBib:bibliographicAuthor(author),originalTitle:oneLine(w.title_sr||w.title_latn),latinTitle:oneLine(w.title_latn),englishTitle:translated(w)?oneLine(w.title_en):'',verifiedYear,yearDisplay,basis,edition:edition(w,lang),source:source(w),url:base+'#delo/'+id+'/sr',date,lang};
+  const originalLanguage=w.original_language==='en'?'en':'sr',abridged=w.translation_status==='abridged'&&w.unabridged===false;
+  return {id,author,authorBib:bibliographicAuthor(author),originalLanguage,abridged,originalTitle:oneLine(originalLanguage==='en'?w.title_en:w.title_sr||w.title_latn),latinTitle:oneLine(w.title_latn),englishTitle:translated(w)?oneLine(w.title_en):'',serbianTitle:originalLanguage==='en'?oneLine(w.title_sr||w.title_latn):'',verifiedYear,yearDisplay,basis,edition:edition(w,lang),source:source(w),url:base+'#delo/'+id+'/'+originalLanguage,date,lang};
  }
  function details(r){
   const t=(s,e)=>r.lang==='en'?e:s;
-  return [r.yearDisplay?t('Datovanje: ','Dating: ')+r.yearDisplay:'',r.edition?t('Izdanje / prepis: ','Edition / transcription: ')+r.edition:'',r.source?t('Izvor: ','Source: ')+r.source:'',r.englishTitle&&r.englishTitle!==r.originalTitle?t('Naslov engleskog prevoda: ','English translation title: ')+r.englishTitle:''].filter(Boolean);
+  return [r.yearDisplay?t('Datovanje: ','Dating: ')+r.yearDisplay:'',r.edition?t('Izdanje / prepis: ','Edition / transcription: ')+r.edition:'',r.source?t('Izvor: ','Source: ')+r.source:'',r.englishTitle&&r.englishTitle!==r.originalTitle?t('Naslov engleskog prevoda: ','English translation title: ')+r.englishTitle:'',r.serbianTitle?t('Naslov srpskog prevoda: ','Serbian translation title: ')+r.serbianTitle:'',r.abridged?t('Skraćeno izdanje','Abridged edition'):''].filter(Boolean);
  }
  function citation(w,opt={}){
   const r=record(w,opt),t=(s,e)=>r.lang==='en'?e:s;
@@ -107,7 +109,7 @@
  }
  const risEscape=oneLine;
  function ris(w,opt={}){
-  const r=record(w,opt),out=['TY  - GEN','AU  - '+risEscape(r.authorBib),'TI  - '+risEscape(r.originalTitle),'T2  - Theoria','LA  - Serbian','ID  - '+r.id];
+  const r=record(w,opt),out=['TY  - GEN','AU  - '+risEscape(r.authorBib),'TI  - '+risEscape(r.originalTitle),'T2  - Theoria','LA  - '+(r.originalLanguage==='en'?'English':'Serbian'),'ID  - '+r.id];
   if(r.verifiedYear)out.push('PY  - '+r.verifiedYear);
   out.push('UR  - '+r.url,'Y2  - '+r.date.replace(/-/g,'/')+'/');
   if(r.source)out.push('L2  - '+r.source);
@@ -119,7 +121,7 @@
  function bibtex(w,opt={}){
   const r=record(w,opt);const fields=[
    ['author',bibEscape(r.authorBib)],['title','{'+bibEscape(r.originalTitle)+'}'],
-   ['howpublished','{Theoria, digital edition}'],['language','{Serbian}'],
+   ['howpublished','{Theoria, digital edition}'],['language',r.originalLanguage==='en'?'{English}':'{Serbian}'],
    ['url',bibUrl(r.url)],['urldate',r.date]
   ];
   if(r.verifiedYear)fields.splice(2,0,['year',r.verifiedYear]);
@@ -133,5 +135,5 @@
   if(format==='bib')return items.map(w=>bibtex(w,opt)).join('\n');
   return items.map(w=>citation(w,opt)).join('\n\n')+'\n';
  }
- return {normalize,findHits,fallbackParagraphs,esc,translated,record,citation,ris,bibtex,serialize};
+ return {normalize,findHits,fallbackParagraphs,esc,translated,englishAvailable,record,citation,ris,bibtex,serialize};
 });
