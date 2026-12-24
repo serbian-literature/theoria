@@ -538,3 +538,12 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .dating-basis{font-size:.88rem;color:var(--muted)}
 
 .painting-byline{font-size:.86rem;color:var(--muted);font-family:var(--serif)}
+
+
+/* Shared design subheadings and a balanced editorial column index. */
+.project-design .design-art-credit h3,.project-design .design-typography h3{font:600 clamp(1.36rem,2.1vw,1.7rem)/1.35 var(--serif);color:var(--ink);letter-spacing:normal;margin:0 0 12px}
+.design-art-grid{display:block;columns:250px;column-gap:30px;column-fill:balance;column-rule:1px solid var(--line)}
+.design-art-grid>section{margin:0 0 20px;break-inside:auto}
+.design-art-grid h4{break-after:avoid-column;margin:0 0 6px}
+.design-art-grid li{break-inside:avoid-column}
+@media(max-width:620px){.design-art-grid{columns:1;column-rule:none}.design-art-grid>section{margin-bottom:17px}}
