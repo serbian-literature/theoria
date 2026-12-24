@@ -2018,7 +2018,22 @@
       "excerpt": true,
       "extract_note_sr": "Engleski prevod kratkog odlomka iz navedenog izvora.",
       "extract_note_en": "English translation of a short extract from the cited source."
-    }
+    },
+    "portrait_path": "art/authors/aleksa-ivic-titlepage.jpg",
+    "portrait_blob_sha": "f5309bdc7ae8b9fc4a911c44ee9ec5e32359da55",
+    "portrait_sha256": "28af0483df8d5f4609ca670e9330f0210c05c86aadbc6724b03a8ffa071854d9",
+    "portrait_source_url": "https://archive.org/details/osrpskomihrvatsk00iviauoft/page/n4/mode/1up",
+    "portrait_credit_sr": "Насловна страна књиге О српском и хрватском имену (Београд, 1922), Универзитет у Торонту / Internet Archive. Ово није портрет.",
+    "portrait_credit_en": "Title page of On the Serbian and Croatian Name (Belgrade, 1922), University of Toronto / Internet Archive. This is not a portrait.",
+    "portrait_license": "",
+    "portrait_changes_sr": "Смањена резолуција, без кадрирања.",
+    "portrait_changes_en": "Reduced resolution, no cropping.",
+    "portrait_is_facsimile": true,
+    "document_facsimile": true,
+    "portrait_reference_url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/nbs/226401804",
+    "portrait_rights_verified": "PD original publication (pre-1931)",
+    "portrait_kind": "document_facsimile",
+    "portrait_identity_source_url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/nbs/226401804"
   },
   {
     "author": "Jovan Erdeljanović",
@@ -2211,9 +2226,21 @@
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short source extract; English translation where applicable."
     },
-    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:NikodimMilas.jpg",
-    "portrait_credit_sr": "Фотографија с краја XIX века, непознати аутор.",
-    "portrait_credit_en": "Photograph from the end of the nineteenth century, unknown photographer."
+    "portrait_source_url": "https://archive.org/details/pravoslavnadalma00mila/page/n4/mode/1up",
+    "portrait_credit_sr": "Насловна страна књиге Православна Далмација (Нови Сад, 1901), Универзитет у Торонту / Internet Archive. Ово није портрет.",
+    "portrait_credit_en": "Title page of Orthodox Dalmatia (Novi Sad, 1901), University of Toronto / Internet Archive. This is not a portrait.",
+    "portrait_path": "art/authors/nikodim-milas-titlepage.jpg",
+    "portrait_blob_sha": "202775b6278808fd60de07c90686138e4d85e3cb",
+    "portrait_sha256": "5d64a3de79cb66d3e19967c88e44304f90e5302dc415efadeae6aa480c2d835f",
+    "portrait_license": "",
+    "portrait_changes_sr": "Смањена резолуција, без кадрирања.",
+    "portrait_changes_en": "Reduced resolution, no cropping.",
+    "portrait_is_facsimile": true,
+    "document_facsimile": true,
+    "portrait_reference_url": "https://commons.wikimedia.org/wiki/File:NikodimMilas.jpg",
+    "portrait_rights_verified": "PD original publication (pre-1931)",
+    "portrait_kind": "document_facsimile",
+    "portrait_identity_source_url": "https://commons.wikimedia.org/wiki/File:NikodimMilas.jpg"
   },
   {
     "author": "Milan Grol",
@@ -2749,7 +2776,17 @@
       "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
       "lang": "en",
       "excerpt": true
-    }
+    },
+    "portrait_path": "art/authors/djordje-pavlovic.jpg",
+    "portrait_blob_sha": "c827508578c0434268ae329ca18a7c2a35318a00",
+    "portrait_sha256": "7fc8d5222a4efc4a5d147915c5eb20d885a12d7ffbd111782a1c9d78f99b6389",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Djordje_Pavlovic.jpg",
+    "portrait_credit_sr": "Архивска фотографија, Министарство спољних послова Србије.",
+    "portrait_credit_en": "Archival photograph, Serbian Ministry of Foreign Affairs.",
+    "portrait_license": "",
+    "portrait_changes_sr": "Изворна датотека без измена.",
+    "portrait_changes_en": "Original file unmodified.",
+    "portrait_rights_verified": "PD-Serbia / PD-US"
   },
   {
     "author": "Gligorije Geršić",
@@ -2762,7 +2799,27 @@
         "label_sr": "SANU – Gligorije Geršić",
         "label_en": "SANU – Gligorije Geršić"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Правник, публициста и политичар; професор Велике школе у Београду; државни саветник и министар правде",
+      "source_url": "https://www.sanu.ac.rs/clan/gersic-gligorije/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Jurist, commentator and politician; professor at the Great School in Belgrade; state councillor and minister of justice.",
+      "source_url": "https://www.sanu.ac.rs/clan/gersic-gligorije/",
+      "source_label": "САНУ",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   },
   {
     "author": "Toma Živanović",
@@ -2942,7 +2999,39 @@
         "label_sr": "Leksikografski zavod Miroslav Krleža – Miloje Milojević",
         "label_en": "Leksikografski zavod Miroslav Krleža – Miloje Milojević"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Композитор, музиколог, први српски доктор музичких наука - Милоје Милојевић.",
+      "source_url": "https://www.rts.rs/lat/radio/radio-beograd-2/4222027/miloje-milojevic.html",
+      "source_label": "Радио-телевизија Србије",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Composer, musicologist and the first Serbian doctorate holder in musicology: Miloje Milojević.",
+      "source_url": "https://www.rts.rs/lat/radio/radio-beograd-2/4222027/miloje-milojevic.html",
+      "source_label": "Радио-телевизија Србије",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "portrait_path": "art/authors/miloje-milojevic.jpg",
+    "portrait_blob_sha": "4f6db56f371785696e4329b4971e9e4a5d82ef4f",
+    "portrait_sha256": "069c85a4a9f29c83b1e6ae4eb12272e55f19751268689c3e17b0ebdf9d12fbca",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Miloje_Milojevi%C4%87_2009_Serbian_stamp.jpg",
+    "portrait_credit_sr": "Портрет на поштанској марки, Пошта Србије, 2009. (ознака WNS RS036.09); дизајн Ј. Ј. Влаховић.",
+    "portrait_credit_en": "Portrait on a Serbian postage stamp, 2009 (WNS RS036.09); design J. J. Vlahović.",
+    "portrait_license": "",
+    "portrait_changes_sr": "Смањена резолуција, без кадрирања.",
+    "portrait_changes_en": "Reduced resolution, no cropping.",
+    "portrait_is_facsimile": true,
+    "portrait_rights_verified": "PD-SerbiaGov",
+    "portrait_kind": "document_facsimile"
   },
   {
     "author": "Vladimir Karić",
@@ -2999,7 +3088,27 @@
         "label_sr": "RTS – Živko Topalović",
         "label_en": "RTS – Živko Topalović"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Pisac više knjiga, monografija, članaka, rasprava, prikaza i osvrta iz oblasti prava, politike, socijalne politike i dr.",
+      "source_url": "https://epub.ius.bg.ac.rs/index.php/crimenjournal/article/download/612/645/1232#page=2",
+      "source_label": "Crimen, Правни факултет Универзитета у Београду",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Author of numerous books, monographs, articles, studies, reviews and commentaries in law, politics, social policy and other fields.",
+      "source_url": "https://epub.ius.bg.ac.rs/index.php/crimenjournal/article/download/612/645/1232#page=2",
+      "source_label": "Crimen, Правни факултет Универзитета у Београду",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   },
   {
     "author": "Đorđe Tasić",
@@ -3017,7 +3126,27 @@
         "label_sr": "Grad Vranje – Đorđe Tasić",
         "label_en": "City of Vranje – Đorđe Tasić"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Među dva svetska rata važio za jednog od najvećih jugoslovenskih pravnih pisaca. Bavio se pravnom filozofijom, sociologijom, politikologijom i drugim naučnim disciplinama.",
+      "source_url": "https://www.vranje.org.rs/sr/loktekst/djordje-tasic",
+      "source_label": "Град Врање",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Between the two world wars, he was regarded as one of the leading Yugoslav legal writers. His fields included philosophy of law, sociology, political science and other disciplines.",
+      "source_url": "https://www.vranje.org.rs/sr/loktekst/djordje-tasic",
+      "source_label": "Град Врање",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   },
   {
     "author": "Čedomir Marković",
@@ -3031,7 +3160,27 @@
         "label_sr": "Pravni fakultet u Subotici 1920–1941 – Čedomir Marković",
         "label_en": "Pravni fakultet u Subotici 1920–1941 – Čedomir Marković"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Od 1920. godine je bio izvanredni profesor, a od 1922. godine do smrti, redoviti profesor građanskog prava – opći dio.",
+      "source_url": "https://www.had.org.rs/knjiznica/Pravni_Fakultet_Knjiga_Final.pdf#page=45",
+      "source_label": "Правни факултет, монографија",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "From 1920 he was an associate professor and from 1922 until his death a full professor of civil law, general part.",
+      "source_url": "https://www.had.org.rs/knjiznica/Pravni_Fakultet_Knjiga_Final.pdf#page=45",
+      "source_label": "Правни факултет, монографија",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   },
   {
     "author": "Aleksandar Arnautović",
@@ -3045,7 +3194,27 @@
         "label_sr": "Muzej pozorišne umetnosti Srbije – Aleksandar Arnautović",
         "label_en": "Muzej pozorišne umetnosti Srbije – Aleksandar Arnautović"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Био управник Државне архиве у Београду (1939–1941).",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-a/page/arnautovic-aleksandar",
+      "source_label": "Српска енциклопедија",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "He was director of the State Archives in Belgrade (1939–1941).",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-a/page/arnautovic-aleksandar",
+      "source_label": "Српска енциклопедија",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   },
   {
     "author": "Krsta Cicvarić",
@@ -3064,7 +3233,27 @@
         "label_sr": "Udruženje novinara Srbije – Krsta Cicvarić",
         "label_en": "Journalists' Association of Serbia – Krsta Cicvarić"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Objavljivao je članke u brojnim novinama i časopisima, kao i knjige iz oblasti filozofije i politike.",
+      "source_url": "https://pseudonimi.unilib.rs/pregled-lat/auth-cicvarick",
+      "source_label": "Универзитетска библиотека „Светозар Марковић“",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "He published articles in many newspapers and periodicals, as well as books on philosophy and politics.",
+      "source_url": "https://pseudonimi.unilib.rs/pregled-lat/auth-cicvarick",
+      "source_label": "Универзитетска библиотека „Светозар Марковић“",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   },
   {
     "author": "Ninko Perić",
@@ -3127,7 +3316,28 @@
         "label_sr": "Izložba Biblioteke Matice srpske – Dimitrije Kirilović",
         "label_en": "Matica Srpska Library exhibition – Dimitrije Kirilović"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Др Димитрије Кириловић (Кумане, 1894 — Нови Сад, октобар 1956) био је библиотекар, архивиста и историчар, чији се рад започео и завршио у библиотеци.",
+      "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/6476",
+      "source_label": "Библиотека Матице српске",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Dr Dimitrije Kirilović (Kumane, 1894 – Novi Sad, October 1956) was a librarian, archivist and historian whose career began and ended in the library.",
+      "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/6476",
+      "source_label": "Библиотека Матице српске",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "portrait_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/6476"
   },
   {
     "author": "Aleksandar Belić",
@@ -3140,7 +3350,37 @@
         "label_sr": "Revue des études slaves — биографски запис",
         "label_en": "Revue des études slaves — biographical notice"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Заједно са Љубомиром Стојановићем основао је часопис Јужнословенски филолог (1913), а такође је оснивач часописа Наш језик (1932).",
+      "source_url": "https://www.sanu.ac.rs/clan/belic-aleksandar/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Together with Ljubomir Stojanović, he founded the journal South Slavic Philologist (1913), and he also founded the journal Our Language (1932).",
+      "source_url": "https://www.sanu.ac.rs/clan/belic-aleksandar/",
+      "source_label": "САНУ",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "portrait_path": "art/authors/aleksandar-belic.jpg",
+    "portrait_blob_sha": "aa033f36a006b72ea0dd0213623116b066c70ff8",
+    "portrait_sha256": "d2119c1d04f72910660776780e7ff9c20d3e6c99a99b33dad2c2620f7c8b5954",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Aleksandar_Beli%C4%87_(1).jpg",
+    "portrait_credit_sr": "Анонимна фотографија, објављена у листу Večer, 1. марта 1960, стр. 3; Дигитална библиотека Словеније.",
+    "portrait_credit_en": "Anonymous photograph published in Večer, 1 March 1960, p. 3; Digital Library of Slovenia.",
+    "portrait_license": "",
+    "portrait_changes_sr": "Смањена резолуција, без кадрирања.",
+    "portrait_changes_en": "Reduced resolution, no cropping.",
+    "portrait_rights_verified": "PD-Slovenia / PD-US"
   },
   {
     "author": "Nikola Banašević",
@@ -3153,7 +3393,27 @@
         "label_sr": "Revue des études slaves — биографски запис",
         "label_en": "Revue des études slaves — biographical notice"
       }
-    ]
+    ],
+    "biography_sr": {
+      "text": "Studirao francuski jezik i književnost na sveučilištima u Dijonu i Beogradu, doktorirao u Parizu 1923. temom iz francuskoga renesansnog pjesništva.",
+      "source_url": "https://enciklopedija.hr/clanak/banasevic-nikola",
+      "source_label": "Hrvatska enciklopedija, LZMK",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "He studied French language and literature at the universities of Dijon and Belgrade and received his doctorate in Paris in 1923 with a dissertation on French Renaissance poetry.",
+      "source_url": "https://enciklopedija.hr/clanak/banasevic-nikola",
+      "source_label": "Hrvatska enciklopedija, LZMK",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   },
   {
     "author": "Mihajlo Pupin",
@@ -3815,7 +4075,6 @@
     "author_sr": "Сава Мркаљ",
     "birth": "1783",
     "death": "1833",
-    "person_only": true,
     "portrait_path": "art/authors/sava-mrkalj-facsimile.jpg",
     "portrait_blob_sha": "65c7bc6614cda58573e8b474f50cd02a6970c7f5",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:14_and_15_page_of_Azbukoprotres.png",

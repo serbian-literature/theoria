@@ -59387,5 +59387,293 @@
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
     "page_range": "63–71"
+  },
+  {
+    "id": "T464",
+    "author_sr": "Павле Соларић",
+    "author_latn": "Pavle Solarić",
+    "birth": 1779,
+    "death": 1821,
+    "title_sr": "Азбука славенска изјаснена римском, по правописанију далматскому, хорватскому, славонскому и крајнскому",
+    "title_latn": "Azbuka slavenska izjasnena rimskom, po pravopisaniju dalmatskomu, horvatskomu, slavonskomu i krajnskomu",
+    "title_en": "The Slavonic Alphabet Explained by the Roman Alphabet, According to Dalmatian, Croatian, Slavonian and Carniolan Orthography",
+    "date_or_collection": "1814",
+    "chronology_year": 1814,
+    "chronology_label_sr": "1814",
+    "chronology_label_en": "1814",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4814",
+    "tier": "Philology",
+    "category": "Philology and language polemics",
+    "category_en": "Philology and language polemics",
+    "category_latn": "Filologija i jezičke polemike",
+    "category_sr": "Филологија и језичке полемике",
+    "topic": "History of the Serbian alphabet",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "acquisition_status": "full_text",
+    "status": "Manually transcribed from the complete 1814 edition, pp. 1–16, including examples in both alphabets and all tables. Historical type represented by corresponding Unicode characters, with approximate treatment of titla. A few uncertain readings are marked in translation; the facsimile is authoritative.",
+    "status_sr": "Ручни препис из издања из 1814. (стр. 1–16), с очуваним примерима оба писма и таблицама. Стари типографски облици представљени су одговарајућим Unicode знацима, а титле приближно пренете. Појединачна нејасна читања означена у преводу; факсимил је меродаван.",
+    "quality": "Manually transcribed from the complete 1814 edition, pp. 1–16, including examples in both alphabets and all tables. Historical type represented by corresponding Unicode characters, with approximate treatment of titla. A few uncertain readings are marked in translation; the facsimile is authoritative.",
+    "quality_sr": "Ручни препис из издања из 1814. (стр. 1–16), с очуваним примерима оба писма и таблицама. Стари типографски облици представљени су одговарајућим Unicode знацима, а титле приближно пренете. Појединачна нејасна читања означена у преводу; факсимил је меродаван.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4814",
+    "source_edition": "У Млетках: У Славенској књигопечатни Пане Теодосиева, 1814.",
+    "edition_reference_sr": "У Млетках: У Славенској књигопечатни Пане Теодосиева, 1814.",
+    "edition_reference_en": "У Млетках: У Славенској књигопечатни Пане Теодосиева, 1814.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4814",
+    "facsimile_url": "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?id=4814&m=2&type=publications",
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4814",
+    "raw_source_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?id=4814&m=2&type=publications"
+    ],
+    "raw_source_kind": "historical_facsimile_manual_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "manual_transcription_review",
+    "rights": "Solarić died 1821. Original historical editions (1810/1814), public-domain text; modern editorial apparatus not reproduced.",
+    "rights_sr": "Изворно историјско издање, наведено уз дело.",
+    "reading_scope": "First edition, all 16 printed pages; title page recorded as metadata, dedication, reader preface, all tables and examples, abbreviations, numerals, final bibliography/signature, physical scans 9–24. Scan 25 blank.",
+    "reading_scope_sr": "Ручни препис из издања из 1814. (стр. 1–16), с очуваним примерима оба писма и таблицама. Стари типографски облици представљени су одговарајућим Unicode знацима, а титле приближно пренете. Појединачна нејасна читања означена у преводу; факсимил је меродаван.",
+    "filename": "corpus/sr/T464.txt",
+    "sr_path": "corpus/sr/T464.txt",
+    "en_path": "corpus/en/T464.txt",
+    "words": 2129,
+    "chars": 9748,
+    "bytes": 14628,
+    "sha256": "6583f324e71feb26e5a2d789dc1b1ec8002a62dc51a1b7a57545f7ad52d4adae",
+    "source_sha256": "6583f324e71feb26e5a2d789dc1b1ec8002a62dc51a1b7a57545f7ad52d4adae",
+    "source_witness_sha256": "6583f324e71feb26e5a2d789dc1b1ec8002a62dc51a1b7a57545f7ad52d4adae",
+    "translation_source_sha256": "6583f324e71feb26e5a2d789dc1b1ec8002a62dc51a1b7a57545f7ad52d4adae",
+    "translation_sha256": "a532824a1f91b7a8ff7c6d9bf9557ff58672f3dff83b850254d1a6e3f57a4c42",
+    "en_sha256": "a532824a1f91b7a8ff7c6d9bf9557ff58672f3dff83b850254d1a6e3f57a4c42",
+    "original_language": "sr",
+    "source_language": "Slavonic-Serbian (historical Latin and Cyrillic)",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete English machine translation from the historical original (ChatGPT, 2026).",
+    "translation_attribution_sr": "Целовит машински превод са историјског изворника на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "Ss. Kyrill i Methodij",
+        "note": "Соларићево изједначавање старословенског са српским језиком одражава филолошке представе његовог времена. Савремена славистика разликује старословенски језик од каснијих српскословенских редакција."
+      },
+      {
+        "term": "tretju S. Hieronyma",
+        "note": "Традиционално приписивање глагољице Светом Јерониму данас се не прихвата у науци."
+      },
+      {
+        "term": "Krajnski",
+        "note": "Крањска је историјска покрајина на подручју данашње Словеније."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Saints Cyril and Methodius",
+        "note": "Solarić’s identification of Old Church Slavonic with Serbian reflects the philological theories of his time. Modern Slavistics distinguishes Old Church Slavonic from later Serbian recensions."
+      },
+      {
+        "term": "third, that of St Jerome",
+        "note": "The traditional attribution of the Glagolitic alphabet to Saint Jerome is no longer accepted in modern scholarship."
+      },
+      {
+        "term": "Carniolan",
+        "note": "Carniola was a historical region largely in present-day Slovenia."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": true,
+    "preserve_original_script": true,
+    "edition_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?id=4814&m=2&type=publications"
+    ]
+  },
+  {
+    "id": "T466",
+    "author_sr": "Сава Мркаљ",
+    "author_latn": "Sava Mrkalj",
+    "birth": 1783,
+    "death": 1833,
+    "title_sr": "Сало дебелога јера либо азбукопротрес",
+    "title_latn": "Salo debeloga jera libo azbukoprotres",
+    "title_en": "The Fat of the Hard Yer, or an Examination of the Alphabet",
+    "date_or_collection": "1810",
+    "chronology_year": 1810,
+    "chronology_label_sr": "1810",
+    "chronology_label_en": "1810",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4107",
+    "tier": "Philology",
+    "category": "Philology and language polemics",
+    "category_en": "Philology and language polemics",
+    "category_latn": "Filologija i jezičke polemike",
+    "category_sr": "Филологија и језичке полемике",
+    "topic": "History of the Serbian alphabet",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "acquisition_status": "full_text",
+    "status": "Manual transcription of the entire first edition (1810), including all examples, preface, author's notes and errata. Historical typographical forms approximated in Unicode; consult the facsimile for particular archaic glyphs. Orthographic examples are not modernized.",
+    "status_sr": "Ручни препис из првог издања (1810), са свим примерима, предговором, напоменама и поправкама аутора. Стари типографски облици пренети приближним Unicode знацима; неопходно проверити изворни факсимил за појединачна архаична слова. Примери писма не осавремењују се.",
+    "quality": "Manual transcription of the entire first edition (1810), including all examples, preface, author's notes and errata. Historical typographical forms approximated in Unicode; consult the facsimile for particular archaic glyphs. Orthographic examples are not modernized.",
+    "quality_sr": "Ручни препис из првог издања (1810), са свим примерима, предговором, напоменама и поправкама аутора. Стари типографски облици пренети приближним Unicode знацима; неопходно проверити изворни факсимил за појединачна архаична слова. Примери писма не осавремењују се.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4107",
+    "source_edition": "У Будиму граду: Писменама Краљевскога свеучилишта венгерскога, 1810.",
+    "edition_reference_sr": "У Будиму граду: Писменама Краљевскога свеучилишта венгерскога, 1810.",
+    "edition_reference_en": "У Будиму граду: Писменама Краљевскога свеучилишта венгерскога, 1810.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4107",
+    "facsimile_url": "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?id=4107&m=2&type=publications",
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4107",
+    "raw_source_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?id=4107&m=2&type=publications"
+    ],
+    "raw_source_kind": "historical_facsimile_manual_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "manual_transcription_review",
+    "rights": "Author died 1833; original first edition 1810; no modern editorial work reproduced.",
+    "rights_sr": "Изворно историјско издање, наведено уз дело.",
+    "reading_scope": "Original BMS witness physical 5 title, 7 dedication, 9–10 preface, 11–28 printed pp. 1–18 including errata. All prose, sample alphabets and notes.",
+    "reading_scope_sr": "Ручни препис из првог издања (1810), са свим примерима, предговором, напоменама и поправкама аутора. Стари типографски облици пренети приближним Unicode знацима; неопходно проверити изворни факсимил за појединачна архаична слова. Примери писма не осавремењују се.",
+    "filename": "corpus/sr/T466.txt",
+    "sr_path": "corpus/sr/T466.txt",
+    "en_path": "corpus/en/T466.txt",
+    "words": 3337,
+    "chars": 18374,
+    "bytes": 32127,
+    "sha256": "1c123d78f98c36d71be97b6abe3cbda4cf32290be2702ca19bec7fa00d6c804e",
+    "source_sha256": "1c123d78f98c36d71be97b6abe3cbda4cf32290be2702ca19bec7fa00d6c804e",
+    "source_witness_sha256": "32e05543f734298679b2ec2ab60cc8b4b90821e6c9968bad3478486345fbf81e",
+    "translation_source_sha256": "1c123d78f98c36d71be97b6abe3cbda4cf32290be2702ca19bec7fa00d6c804e",
+    "translation_sha256": "2e60fd4569f6f27eb7ad9d176e8cb91a749f109c8e11eff2413c7ace09d532df",
+    "en_sha256": "2e60fd4569f6f27eb7ad9d176e8cb91a749f109c8e11eff2413c7ace09d532df",
+    "original_language": "sr",
+    "source_language": "Slavonic-Serbian (historical Cyrillic)",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete English machine translation from the historical original (ChatGPT, 2026).",
+    "translation_attribution_sr": "Целовит машински превод са историјског изворника на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "дебело ер (ъ)",
+        "note": "Дебело јер (ъ) и танко јер (ь) су историјска ћирилична слова. Мркаљ предлаже изостављање првог и привремено задржавање другог ради обележавања умекшавања сугласника."
+      },
+      {
+        "term": "Пиши како што говориш.",
+        "note": "Начело фонемског правописа које је Вук Караџић касније спроводио у реформи српске ћирилице."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "hard yer (ъ)",
+        "note": "The hard yer (ъ) and soft yer (ь) are historical Cyrillic letters. Mrkalj proposes dropping the former and temporarily retaining the latter to denote consonant palatalization."
+      },
+      {
+        "term": "Write as you speak.",
+        "note": "The phonemic principle Vuk Karadžić subsequently applied in his reform of the Serbian Cyrillic alphabet."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": true,
+    "preserve_original_script": true,
+    "edition_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?id=4107&m=2&type=publications"
+    ]
+  },
+  {
+    "id": "T465",
+    "author_sr": "Михајло Пупин",
+    "author_latn": "Mihailo Pupin",
+    "birth": 1854,
+    "death": 1935,
+    "title_sr": "Рендгенски зраци",
+    "title_latn": "Rendgenski zraci",
+    "title_en": "Röntgen Rays",
+    "date_or_collection": "1896",
+    "chronology_year": 1896,
+    "chronology_label_sr": "1896",
+    "chronology_label_en": "1896",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://archive.org/details/jstor-1623596",
+    "tier": "Natural sciences",
+    "category": "Natural sciences",
+    "category_en": "Natural sciences",
+    "category_latn": "Prirodne nauke",
+    "category_sr": "Природне науке",
+    "topic": "Early x-ray physics",
+    "type": "naucni-rad",
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "acquisition_status": "full_text",
+    "status": "Complete historical English author text and Serbian translation; OCR reviewed for obvious artifacts.",
+    "status_sr": "Целовит историјски енглески изворник и српски превод; отклоњене очигледне OCR грешке.",
+    "source_url": "https://archive.org/details/jstor-1623596",
+    "source_edition": "Science, New Series, vol. 3, no. 59, 14 February 1896, pp. 231–235, Plate III, Fig. 1.",
+    "edition_reference_sr": "М. И. Пупин, Science, New Series, vol. 3, no. 59, 14 February 1896, pp. 231–235, Plate III, Fig. 1.",
+    "edition_reference_en": "M. I. Pupin, Science, New Series, vol. 3, no. 59, 14 February 1896, pp. 231–235, Plate III, Fig. 1.",
+    "edition_reference_source_url": "https://archive.org/details/jstor-1623596",
+    "facsimile_url": "https://archive.org/download/jstor-1623596/1623596.pdf",
+    "raw_source_url": "https://archive.org/download/jstor-1623596/1623596_djvu.txt",
+    "raw_source_kind": "JSTOR Early Journal Content historical scan OCR",
+    "raw_source_incomplete": false,
+    "editorial_status": "ocr_light_cleanup",
+    "rights": "Historical article published 1896; author died 1935. JSTOR Early Journal Content; no modern editorial additions.",
+    "rights_sr": "Историјски изворник из 1896. године, JSTOR Early Journal Content.",
+    "reading_scope": "Complete authorial article, including the author's own plate caption. The figure and original page scan are available via the facsimile. Adjacent papers and other contributors’ captions excluded.",
+    "reading_scope_sr": "Целовит ауторски рад, укључујући легенду ауторовог снимка. Слика и оригиналне стране доступне су у факсимилу; суседни радови и легенде других аутора изостављени су.",
+    "filename": "corpus/sr/T465.txt",
+    "sr_path": "corpus/sr/T465.txt",
+    "en_path": "corpus/en/T465.txt",
+    "words": 1728,
+    "chars": 11450,
+    "bytes": 20906,
+    "sha256": "d3621dc1654cd227a364a5b59fccfae065be3dc3df4fbc76ba8bea83dbc81916",
+    "sr_sha256": "d3621dc1654cd227a364a5b59fccfae065be3dc3df4fbc76ba8bea83dbc81916",
+    "en_sha256": "d8a2e2c1c7f1e4b4a57e9184b74007cfbedd97dca43f9fda41fd1458a878927b",
+    "source_sha256": "d8a2e2c1c7f1e4b4a57e9184b74007cfbedd97dca43f9fda41fd1458a878927b",
+    "translation_source_sha256": "d8a2e2c1c7f1e4b4a57e9184b74007cfbedd97dca43f9fda41fd1458a878927b",
+    "translation_sha256": "d3621dc1654cd227a364a5b59fccfae065be3dc3df4fbc76ba8bea83dbc81916",
+    "original_language": "en",
+    "translation_language": "sr",
+    "translation_status": "complete",
+    "translation_attribution": "Complete Serbian machine translation from the original English (ChatGPT, 2026).",
+    "translation_attribution_sr": "Целовит машински превод са изворног енглеског на српски (ChatGPT, 2026).",
+    "translation_credit_en": "Serbian machine translation by ChatGPT (2026); English is the original.",
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026); енглески је изворник.",
+    "notes_sr": [
+      {
+        "term": "уздужна осцилација етра",
+        "note": "Пупин овде излаже тадашњу хипотезу. Данас се рендгенско зрачење описује као електромагнетно зрачење које се у вакууму простире брзином светлости; за то није потребан етар."
+      },
+      {
+        "term": "четврто стање материје",
+        "note": "Круксова историјска хипотеза претходи открићу електрона. Катодни зраци су снопови електрона, а овај опис није савремена дефиниција плазме."
+      },
+      {
+        "term": "један сат",
+        "note": "Ово је историјски опис раних огледа, не савремена препорука за излагање јонизујућем зрачењу. Савремена радиографија подлеже строгим мерама заштите."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "longitudinal vibration of the ether",
+        "note": "Pupin reports a contemporary hypothesis. X-rays are now understood as electromagnetic radiation propagating at the speed of light in vacuum, without a luminiferous ether."
+      },
+      {
+        "term": "fourth state of matter",
+        "note": "Crookes’s historical hypothesis preceded the discovery of the electron. Cathode rays are electron beams; this is not the modern definition of plasma."
+      },
+      {
+        "term": "an hour",
+        "note": "This is a historical account of early experiments, not modern radiation exposure guidance. Contemporary radiography is governed by strict radiation protection requirements."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "edition_additional_urls": [
+      "https://archive.org/download/jstor-1623596/1623596.pdf"
+    ]
   }
 ]

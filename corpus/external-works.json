@@ -3816,32 +3816,5 @@
         "label_en": "Digitised edition (1810)"
       }
     ]
-  },
-  {
-    "id": "bms-4814-solaric",
-    "author_sr": "Павле Соларић",
-    "author_latn": "Pavle Solarić",
-    "birth": 1779,
-    "death": 1821,
-    "title_sr": "Азбука славенска изјаснена римском, по правописанију далматскому, хорватскому, славонскому и крајнскому",
-    "title_en": "The Slavonic Alphabet Explained by the Roman Alphabet, According to Dalmatian, Croatian, Slavonian and Carniolan Orthography",
-    "year": 1814,
-    "type": "rasprava",
-    "type_sr": "Расправа",
-    "type_en": "Treatise",
-    "category": "Philology",
-    "institution_sr": "Библиотека Матице српске",
-    "institution_en": "Matica Srpska Library",
-    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4814",
-    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
-    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
-    "access_verified": "Full historical BMS original facsimile",
-    "links": [
-      {
-        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?id=4814&m=2&type=publications",
-        "label_sr": "У Млетках: У Славенској књигопечатни Пане Теодосиева, 1814.",
-        "label_en": "Digitised edition (1814)"
-      }
-    ]
   }
 ]
