@@ -25,7 +25,7 @@ class Element{
  setAttribute(k,v){this.attributes[k]=v} getAttribute(k){return this.attributes[k]}
  addEventListener(k,fn){this.events[k]=fn}
  getBoundingClientRect(){return {top:50,left:50,bottom:70}} closest(sel){return sel==='.text-pane'?this.pane||null:null}
- querySelector(sel){return sel==='.label'?this.label:null}
+ querySelector(sel){return sel==='.pane-title-notes'?this.label:null}
  matches(){return false}contains(x){return this===x||this.children.some(c=>typeof c!=='string'&&c.contains(x))}
  remove(){if(this.parentNode)this.parentNode.children=this.parentNode.children.filter(x=>x!==this)}
  focus(){}

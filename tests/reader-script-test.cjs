@@ -18,6 +18,8 @@ assert.equal(init('sr-Latn').e('uiLang()'),'sr-Latn');assert.equal(init('en').e(
 e('renderHeader();home()');assert.equal(document.documentElement.lang,'sr-Cyrl');
 assert(el('header').innerHTML.includes('ЋИР</button>'));
 assert(el('header').innerHTML.includes('data-lang="sr-Cyrl"'));
+assert(el('header').innerHTML.includes('class="lang-sr"'));
+assert(el('header').innerHTML.includes('class="lang-en"'));
 assert(el('header').innerHTML.includes('Дела</a>'));
 assert(el('main').innerHTML.includes('Откријте теоријску прозу српских писаца'));
 assert.equal(e("title(byId('T158'))"),'Магични смеј');

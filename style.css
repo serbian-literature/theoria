@@ -583,4 +583,20 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 
 .passage-card{cursor:pointer;transition:background-color .15s,border-color .15s,box-shadow .15s}
 .passage-card:hover,.passage-card:focus-within{background:#fffdf7;border-color:#a4704f;box-shadow:0 4px 13px #39292013}
-.passage-card blockquote{cursor:text}
+.passage-card,.passage-card *{cursor:pointer}
+.passage-card .passage-citation{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.passage-card .passage-source{display:flex;flex-direction:column;gap:5px;min-width:0}
+.passage-card .passage-source a{display:block;overflow-wrap:anywhere}
+.passage-card .citation-field{font-size:.78rem;font-weight:500;color:var(--muted)}
+.passage-card .citation-work i{font:italic 1.07rem/1.45 var(--serif)}
+.reader .pane-language{text-transform:none;letter-spacing:0;font-size:1.05rem}
+.pane-title-notes:empty{display:none}
+.pane-title-notes{margin:.3rem 0;font-size:.85rem}
+.reader-translation-notice{text-align:center;color:var(--muted);font-size:.8rem;margin:8px 0}
+.writer-work-grid{margin-top:12px;margin-bottom:28px}
+
+/* Serbian script variants are one choice group; English is a separate language. */
+.lang{background:transparent;border:0;padding:0;gap:7px}
+.lang-sr,.lang-en{display:flex;gap:2px;align-items:center;background:#ede6d6;border:1px solid #c9bba2;border-radius:4px;padding:3px}
+.lang-en{background:var(--sheet,#fffefa)}
+@media(max-width:460px){.lang{gap:4px}.lang-sr,.lang-en{padding:2px}}

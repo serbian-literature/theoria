@@ -30,6 +30,10 @@ for(const lang of ['sr','en']){
  if(data?.birth&&data?.death)assert(el('.list').innerHTML.includes(run('lifetime("Vuk Stefanović Karadžić")')));
  run('route="pisac";key="Vuk Stefanović Karadžić";query="";indexPage()');
  assert(main.innerHTML.includes('author-profile-header'));
+ assert(main.innerHTML.includes('writer-work-grid'));
+ assert(main.innerHTML.indexOf('writer-references')<main.innerHTML.indexOf('writer-work-grid'));
+ assert(main.innerHTML.indexOf('writer-work-grid')<main.innerHTML.indexOf(lang==='en'?'<h2>Concepts':'<h2>Pojmovi'));
+ assert(main.innerHTML.includes('class="card"'));
  assert(main.innerHTML.includes(lang==='en'?'Concepts':'Pojmovi'));
  assert(main.innerHTML.includes(lang==='en'?'Debates':'Polemike'));
  assert(main.innerHTML.includes(lang==='en'?'Categories':'Kategorije'));

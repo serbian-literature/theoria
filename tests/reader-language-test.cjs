@@ -17,11 +17,12 @@ assert.equal(run('writerCount(21)'),'21 writers');assert.equal(run('writerCount(
 assert.equal(run('workCount(1)'),'1 work');assert.equal(run('workCount(2)'),'2 works');
 assert.equal(run('ocrLabel({})'),'OCR - possible errors');
 console.log('Serbian counts (including 21/11–14/22–24/101/111), English counterparts, and OCR badge passed.');
-assert(run("pane('en',{})").includes('English · machine translation'));
-assert(run("pane('sr',{})").includes('Serbian · reading text'));
-assert(run("pane('en',{original_language:'en'})").includes('English · original'));
-assert(run("pane('sr',{original_language:'en'})").includes('Serbian · machine translation'));
+assert(run("pane('en',{})").includes('pane-language">English</div>'));
+assert(!run("pane('en',{})").includes('machine translation'));
+assert(run("pane('en',{original_language:'en'})").includes('pane-language">English</div>'));
 run("en=false;srScript='Cyrl'");
-assert(run("pane('en',{})").includes('Енглески · машински превод'));
+assert(run("pane('sr',{})").includes('pane-language">Српски</div>'));
+assert(run("pane('en',{})").includes('pane-language">English</div>'));
 run("srScript='Latn'");
-assert(run("pane('en',{})").includes('Engleski · mašinski prevod'));
+assert(run("pane('sr',{})").includes('pane-language">Srpski</div>'));
+assert(run("pane('en',{})").includes('pane-language">English</div>'));
