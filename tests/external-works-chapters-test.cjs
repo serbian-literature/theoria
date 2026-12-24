@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
+const app=fs.readFileSync('app.js','utf8').replace(/\nstart\(\);\s*$/,'\n');
+const rows=JSON.parse(fs.readFileSync('corpus/catalogue.json')),pubs=JSON.parse(fs.readFileSync('corpus/publications.json')),ext=JSON.parse(fs.readFileSync('corpus/external-works.json'));
+const elements=new Map(),el=s=>{if(!elements.has(s))elements.set(s,{innerHTML:'',textContent:'',className:'',value:''});return elements.get(s)};
+const c=vm.createContext({document:{querySelector:el,addEventListener(){},documentElement:{}},window:{addEventListener(){}},location:{hash:'#o'},localStorage:{getItem:()=>null},URL,console,rows,pubs,ext});
+vm.runInContext(app,c);const e=x=>vm.runInContext(x,c);
+e('works=rows;publications=pubs;externalWorks=ext;srScript="Latn"');
+assert.equal(e('externalWorkCount()'),ext.length);assert.equal(new Set(ext.map(x=>x.id)).size,ext.length);
+assert(e('externalWorkListing("Isidora Sekulić")').includes('Beogradski stil'));
+assert(e('externalAuthorIndex()').includes('Slobodan Jovanović'));
+for(const lang of [false,true]){e('en='+lang+';route="o";key="";indexPage()');const html=el('main').innerHTML;
+assert(html.includes((lang?'Works: ':'Dela: ')+(rows.length+ext.length)));assert(html.includes((lang?'Translations: ':'Prevodi: ')+rows.filter(w=>w.translation_status==='complete'&&w.en_path).length));
+const chapter=e('chapterParent(byId("T250"),true)');assert(chapter.includes(lang?'Chapter 14 of':'14. poglavlje dela'));assert(chapter.includes('#publikacija/dositej-sobranije'));assert(e('workCard(byId("T250"))').includes(lang?'Collection of Various Moral':'Sobranije raznih'));
+}
+assert.equal(e('Object.keys(chapterNumbers).length'),12);console.log('External verified-link counts and chapter parent names pass in Serbian and English.');
