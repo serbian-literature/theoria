@@ -1,0 +1,39 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
+const rows=JSON.parse(fs.readFileSync('corpus/catalogue.json'));
+const app=fs.readFileSync('app.js','utf8').replace(/\nstart\(\);\s*$/,'\n');
+const main={innerHTML:''}, el={innerHTML:'',textContent:'',value:'',classList:{remove(){},toggle(){}}};
+const document={querySelector:s=>s==='main'?main:s==='#q'||s.startsWith('[data-pane=')?null:el,addEventListener(){},documentElement:{}};
+const context=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,fetch:async()=>({ok:true,headers:new Map([['content-type','text/plain']]),text:async()=>'fixture text'}),console,rows});
+vm.runInContext(app,context);
+vm.runInContext('works=rows;',context);
+for(const lang of ['sr','en']){
+ vm.runInContext('en='+String(lang==='en'),context);
+ for(const id of ['T104','T146']){
+  vm.runInContext('reader(works.find(w=>w.id==="'+id+'"),0)',context);
+  const h=main.innerHTML, before=h.slice(0,h.indexOf('<div class="spread'));
+  assert.match(before,lang==='en'?/Incomplete source/:/Nepotpun izvor/);
+  assert.match(before,lang==='en'?/Do not cite this as the complete work/:/Ne citirajte ovu verziju kao celovito delo/);
+  assert.match(before,/source-note warn/);
+  assert.equal((before.match(/ disabled title=/g)||[]).length,2);
+ }
+ for(const id of ['T122','T143']){
+  vm.runInContext('reader(works.find(w=>w.id==="'+id+'"),0)',context);
+  const h=main.innerHTML,before=h.slice(0,h.indexOf('<div class="spread'));
+  assert.match(before,lang==='en'?/Readable digital edition/:/Čitljivo digitalno izdanje/);
+  assert(!before.includes('INCOMPLETE SOURCE'));assert(!before.includes('source-note warn'));
+  const details=h.slice(h.indexOf('<details class="raw-input"'));
+  assert.match(details,/INCOMPLETE SOURCE/);
+  assert.match(details,lang==='en'?/not the reading edition/:/ne o čitalačkom izdanju/);
+  assert.match(details,new RegExp('corpus/sr/'+id+'.txt'));
+  assert.match(h,new RegExp('corpus/sr_reading/'+id+'.txt'));
+  assert.equal((before.match(/ disabled title=/g)||[]).length,0);
+  vm.runInContext('readerMode="split";reader(works.find(w=>w.id==="'+id+'"),0)',context);
+  assert.match(main.innerHTML,/data-pane="sr"/);assert.match(main.innerHTML,/data-pane="en"/);
+ }
+ vm.runInContext('route="o";indexPage()',context);
+ const n=rows.filter(w=>w.editorial_status==='incomplete_source').length;assert(main.innerHTML.includes(lang==='en'?n+' sources remain incomplete':n+' izvora i dalje su nepotpuna'));
+ assert(!main.innerHTML.includes('contains complete acquired texts'));
+}
+assert(!rows.some(w=>w.id==='T145'));assert(!fs.existsSync('corpus/sr/T145.txt'));
+assert(rows.some(w=>w.translation_status==='complete'));
+console.log('Bilingual incomplete status, primary reading-edition provenance, archived raw warning, split mode, About count, and rights withdrawal passed.');

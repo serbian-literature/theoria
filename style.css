@@ -35,3 +35,8 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 2.45rem/1.14 var(--serif)}.hero h1{font
 @media(min-width:801px){.reader:has(.parallel){width:min(94%,1500px)}}
 @media(max-width:800px){.parallel .reading-text{max-height:65vh;overflow-y:auto}.reading-text{font-size:1.17rem;line-height:1.75}.reader .text-pane{padding:24px 12px}.tabs{max-width:100%;height:auto}.tabs button{white-space:normal}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Keep the raw-input caveat visibly separate from the current reading edition. */
+.provenance .raw-input{margin:1.35rem 0;padding:.8rem 1rem;border:1px solid #d7ddd1;border-radius:6px;background:#f8f8f3}
+.provenance .raw-input summary{cursor:pointer;color:#3b5247;font-weight:600}
+.provenance .raw-input summary:focus-visible{outline:2px solid #758f7a;outline-offset:3px}
