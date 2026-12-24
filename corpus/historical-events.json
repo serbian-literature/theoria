@@ -1,10 +1,10 @@
 [
   {
     "year": 1783,
-    "event_sr": "Počinje Dositejev prosvetiteljski izdavački rad u Lajpcigu",
-    "event_en": "Dositej begins publishing his Enlightenment writings in Leipzig",
-    "source_url": "https://muzej-jugoslavije.org/pismo-haralampiju-bibliofilska-retkost/",
-    "source_label": "Muzej Jugoslavije",
+    "event_sr": "Austrijske vlasti započinju geografska istraživanja Srbije uoči rata s Osmanskim carstvom",
+    "event_en": "The Habsburg authorities begin geographical surveys of Serbia in the lead-up to war with the Ottoman Empire",
+    "source_url": "https://www.cacakmuzej.org.rs/files/FRAGMENTI_O_CACKU_I.pdf#page=41",
+    "source_label": "Narodni muzej Čačak, Fragmenti o Čačku I",
     "region": "Serbia",
     "scope": "sr"
   },
@@ -20,10 +20,10 @@
   {
     "year": 1784,
     "scope": "sr",
-    "event_sr": "Objavljeni Dositejevi „Sovjeti zdravago razuma“",
-    "event_en": "Dositej Obradović’s Counsels of Sound Reason is published",
-    "source_url": "https://www.enciklopedija.hr/clanak/obradovic-dositej",
-    "source_label": "Hrvatska enciklopedija",
+    "event_sr": "Petar I Petrović Njegoš hirotonisan za mitropolita u Sremskim Karlovcima",
+    "event_en": "Petar I Petrović-Njegoš is consecrated metropolitan at Sremski Karlovci",
+    "source_url": "https://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=1523",
+    "source_label": "Leibniz-Institut für Ost- und Südosteuropaforschung",
     "region": "Serbia"
   },
   {
@@ -109,20 +109,20 @@
   },
   {
     "year": 1818,
-    "event_sr": "Objavljeno prvo izdanje Vukovog „Srpskog rječnika“",
-    "event_en": "First edition of Vuk’s Serbian Dictionary",
-    "source_url": "https://www.loc.gov/item/41030526/",
-    "source_label": "Library of Congress, prvo izdanje Srpskog rječnika",
+    "event_sr": "Kragujevac postaje prestonica Kneževine Srbije",
+    "event_en": "Kragujevac becomes the capital of the Principality of Serbia",
+    "source_url": "https://www.petotri1941.rs/lat/istorijski-dogadjaji/kragujevac---prestonica-knezevine-srbije",
+    "source_label": "Spomen-park Kragujevački oktobar",
     "region": "Serbia",
     "scope": "sr"
   },
   {
     "year": 1818,
     "scope": "world",
-    "event_sr": "Objavljen roman „Frankenštajn“ Meri Šeli",
-    "event_en": "Mary Shelley’s novel Frankenstein is published",
-    "source_url": "https://www.nlm.nih.gov/exhibition/frankenstein/exhibition1.html",
-    "source_label": "U.S. National Library of Medicine",
+    "event_sr": "Kongres u Ahenu donosi odluku o okončanju savezničke okupacije Francuske",
+    "event_en": "The Congress of Aachen resolves to end the Allied occupation of France",
+    "source_url": "https://catalogue.bnf.fr/ark:/12148/cb15111512v",
+    "source_label": "Bibliothèque nationale de France",
     "region": "World"
   },
   {
@@ -182,10 +182,10 @@
   {
     "year": 1852,
     "scope": "sr",
-    "event_sr": "U Beču objavljeno drugo izdanje Vukovog „Srpskog rječnika“",
-    "event_en": "The second edition of Vuk’s Serbian Dictionary is published in Vienna",
-    "source_url": "https://pretraziva.rs/durchsuchen/srpski-rjecnik-1852",
-    "source_label": "University Library / Digital National Library of Serbia",
+    "event_sr": "Ilija Garašanin postaje predsednik vlade Kneževine Srbije",
+    "event_en": "Ilija Garašanin becomes head of government of the Principality of Serbia",
+    "source_url": "https://leks.canu.ac.me/web/ldcg.php?OID=2615",
+    "source_label": "Crnogorska akademija nauka i umjetnosti",
     "region": "Serbia"
   },
   {
@@ -992,8 +992,8 @@
   {
     "year": 1967,
     "scope": "sr",
-    "event_sr": "Srpski pisci objavljuju „Predlog za razmišljanje“ povodom hrvatske jezičke deklaracije",
-    "event_en": "Serbian writers publish the Proposal for Reflection in response to the Croatian language declaration",
+    "event_sr": "U Jugoslaviji izbija politički spor oko jezičke politike i naziva jezika",
+    "event_en": "A political dispute over language policy and the name of the language breaks out in Yugoslavia",
     "source_url": "https://istorija20veka.rs/josip-broz-tito-i-sporovi-oko-jezika-u-jugoslaviji-1967/",
     "source_label": "Istorija 20. veka, Institut za savremenu istoriju",
     "region": "Serbia"
