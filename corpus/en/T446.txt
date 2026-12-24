@@ -1,0 +1,67 @@
+In the periodic system of the chemical elements[1] (see the table in the text representing that system), gallium belongs to the fourth group, in which boron and aluminium are the first two elements. The principal properties of gallium are these. It is a bluish-white metal which melts at a low temperature, crystallises in octahedra, and is difficult to oxidise; it is rare in nature, where we find it associated with zinc.
+
+Gallium has two discoverers: as an actual substance it was first identified by the French chemist Lecoq de Boisbaudran (1838–1912), but its properties had been predicted before that by the Russian chemist D. I. Mendeleev.[2]
+
+To see how Mendeleev succeeded in predicting the properties of gallium, we must acquaint ourselves in the broadest outline with the periodic system of the chemical elements, which was also a discovery of Mendeleev's.[3]
+
+The periodic system of the chemical elements, represented in the table below (in its present form), can be derived as follows. If the chemical elements are arranged in a series according to the magnitude of their atomic weights, it is observed that in this series, after a certain number of elements differing in their properties, there appears an element similar to one of the earlier elements, and that the entire series of chemical elements contains several such sub-series. Thus in the first of these sub-series (containing the elements Li, Be, B, C, N, O, F, i.e. lithium, beryllium, boron, carbon, nitrogen, oxygen and fluorine), after lithium appear elements increasingly different from it until fluorine is reached, whose properties are almost opposite to those of lithium. But the element that follows fluorine in the entire series of elements, sodium, is more similar to lithium than any of the elements between it and lithium. Consequently a new — second — sub-series begins with sodium (containing the elements Na, Mg, Al, Si, P, S, Cl), in which every element following sodium is similar to one of the elements of the first sub-series (magnesium to beryllium, aluminium to boron, etc.). Accordingly, the entire series of chemical elements contains not only several sub-series of dissimilar elements but also several groups of similar elements.
+
+The sub-series composed of dissimilar elements are called periods, and the groups composed of similar elements natural families (or simply groups). In the following table the periods are arranged in horizontal and the groups in vertical rows.
+
+The periodic system of the chemical elements.
+
+[Original table, p. 1750; historical symbols and numbers.]
+
+Period | 0 | I R₂O | II RO | III R₂O₃ | IV RH₄/RO₂ | V RH₃/R₂O₅ | VI RH₂/RO₃ | VII RH₁/R₂O₇ | VIII RO₄
+1 | — | — | — | — | H 1 | — | — | — | —
+2 | He 4 | Li 7 | Be 9 | B 11 | C 12 | N 14 | O 16 | F 19 | —
+3 | Ne 20 | Na 23 | Mg 24.5 | Al 27 | Si 28 | P 31 | S 32 | Cl 35.5 | —
+4 | Ar 40 | K 39 | Ca 40 | Sc 44 | Ti 48 | V 51 | Cr 52 | Mn 55 | Fe 56, Co 59, Ni 59
+5 | — | Cu 63.5 | Zn 65 | Ga 70 | Ge 72 | As 75 | Se 79 | Br 80 | —
+6 | K 83 | Rb 85.5 | Sr 87.5 | Y 89 | Zr 90.5 | Nb 93.5 | Mo 96 | — | Ru 101.5, Rh 103, Pd 106.5
+7 | — | Ag 108 | Cd 112.5 | In 115 | Sn 119 | Sb 120 | Te 127.5 | I 127 | —
+8 | X 130 | Cs 133 | Ba 137 | La 139 | Ce 140 | Pr 140.5 | Nd 144 | Sm 150.5 | (Eu 152, Gd 157, Tb 159)
+9 | — | — | Dy 162.5 | Ho 163.5 | Er 167.5 | Tm 168.5 | — | — | —
+10 | — | — | — | Yb 172 | — | Ta 181.5 | W 184 | — | Os 191, Ir 193, Pt 195
+11 | — | Au 197 | Hg 200 | Tl 204 | Pb 207 | Bi 208 | — | — | —
+12 | Nt 222 | — | Ra 226 | — | Th 232 | — | Ur 238.5 | — | —
+
+On the basis of the periodic system of the chemical elements, Mendeleev predicted the properties of three then unknown elements, to which he had given the names ekaboron, eka-aluminium and ekasilicon. Eka-aluminium was the first of these elements to be discovered; as we said, the French chemist Boisbaudran discovered it (1875) and gave it the name gallium. Ekaboron was discovered (1879) by the Swedish chemist Nilson, who gave it the name scandium, and ekasilicon by the German chemist Winkler (1886), who named it germanium.
+
+It turned out that the properties observed in the discovered elements agreed down to the smaller details with the properties predicted by Mendeleev. That agreement was especially great in the case of germanium, as the following table shows.
+
+I. Ekasilicon (Mendeleev)
+Atomic weight 72. Specific weight 5.5. Es will be a metal. Oxide EsO₂. Specific weight of oxide 4.7. Chloride EsCl₄. The chloride will also be a liquid. Etc.
+
+II. Germanium (Winkler)
+Atomic weight 72.32. Specific weight 5.46. Ge is a metal. Oxide GeO₂. Specific weight of oxide 4.7. Chloride GeCl₄. The chloride is a liquid. Etc.
+
+Agreement was also great in the case of eka-aluminium and gallium:
+
+I. Eka-aluminium (Mendeleev)
+Atomic weight 45. Specific weight 5.9. Ea will be discovered by spectrum analysis. Oxide Ea₂O₃. Etc.
+
+II. Gallium (Lecoq de Boisbaudran)
+Atomic weight 45. Specific weight 5.95. Ga was discovered by spectrum analysis. Oxide Ga₂O₃. Etc.
+
+But although the discovery of germanium, owing to the very great number of agreements between the predicted and discovered properties of this metal, signified the definitive triumph of the periodic system, the discovery of gallium was in fact of greater importance for the periodic system. Not only because gallium was the first element discovered, but because of a historical fact which is little known even in specialist chemical circles. This fact relates to the determination of the specific weight (density) of gallium.
+
+In his first communication to the Paris Academy concerning the discovery of the new substance (Comptes rendus, 1875, vol. 81, pp. 493–95), Lecoq de Boisbaudran emphasises, among other things, the similarity of the new substance to aluminium and the violet line in its spectrum. Merely two months later Mendeleev informs the Paris Academy, on the basis of these properties of the new metal, that this metal will be identical to his eka-aluminium. At the same time, in this communication (Comptes rendus, 1875, vol. 81, p. 959), he repeats and supplements his earlier description of the properties of this hypothetical element of his (from the years 1870 and 1871), properties which he predicts chiefly on the basis of the properties of aluminium, indium, zinc and ekasilicon, in such detail and with such precision that he even determines its density (= 5.9).
+
+In his first reply to this communication of Mendeleev's (Comptes rendus, 1875, vol. 81, pp. 1104–5), Lecoq de Boisbaudran was not at all disposed to attach importance to Mendeleev's ideas and his description of the properties of the new substance; what is more, he speaks of Mendeleev with a certain condescension, indeed expressing astonishment at the impudence of a Russian who dares give a Frenchman instructions in his scientific investigations. Proclaiming himself in this reply an independent discoverer of the periodic system of chemical elements as well, in a later communication (Comptes rendus, 1876, vol. 82, p. 1037) he determines the density of gallium as 4.7 (at 15°) and finds in this number confirmation of his theoretical views on the periodic system. But in the same communication he also establishes the very low melting point of the new metal (29.5°) and remarks that it is an unexpected fact, whereas Mendeleev in his own communication had foreseen even that unexpected property of gallium.
+
+It was probably this last circumstance that, after some time, led the French chemist to doubt his determination of the density of the new substance. And indeed a new determination of this density, carried out on a much greater quantity of metal, confirmed the number which Mendeleev had predicted (5.956 at 24.45°). At the conclusion of his communication of this new number to the Paris Academy (Comptes rendus, vol. 83, p. 613), L. de Boisbaudran adds: “I think there is no need particularly to emphasise the immense importance of the confirmation of Mendeleev's theoretical views concerning the density of the new element.” In a later communication (Comptes rendus, 1878, vol. 86, pp. 941–43) he confirms, in the main, the atomic weight of the new metal as Mendeleev had predicted it. Although here too he mentions his own periodic system of the elements again, and although he finds that the number obtained (69.698) is in greater agreement with his own determination than with that of the “learned Russian physicist,” nevertheless he never published this periodic system of his, surely because he eventually realised that Mendeleev's system was the only possible periodic system.
+
+As the history of the determination of the density of gallium just set out shows us, a theory — and moreover the theory of a Slavic scientist — was able to measure the weight of a substance which it had never seen better than the man who first weighed that substance itself! Indeed, this fact represents one of the most significant episodes in the history of human thought. Truly, Mendeleev's genius was marvellous in this instance.
+
+Mendeleev's discovery of the three elements mentioned above (gallium, scandium and germanium) has been compared with Le Verrier's discovery of Neptune. But however great and unexpected the latter discovery was, Mendeleev's discovery is greater still. For while Le Verrier's discovery is the result of the application of already known principles of celestial mechanics, Mendeleev had to discover the very principles on the basis of which he predicted the properties of unknown elements. Le Verrier's intellectual courage was great, but that of Mendeleev was incomparably greater. Had Mendeleev lived in earlier, more superstitious times, he would have been declared a magician able to see invisible things. In our fortunately more enlightened age we have only to regard him as one of the boldest minds humanity has had.
+
+Dr. Branislav Petronijević.
+
+AUTHOR'S NOTES
+
+[1] Public lecture delivered in the hall of the Second Belgrade Gymnasium.
+
+[2] Dmitri Ivanovich Mendeleev was born at Tobolsk in Siberia in 1834. He was professor of chemistry at the University of Petrograd from 1866 to 1890; from 1893 until his death (20 January 1907) he was director of the Institute of Weights and Measures in Petrograd. For a fuller account of his life and work, see my study Sloveni u višoj nauci (translated from English), Belgrade, 1920.
+
+[3] A little later than Mendeleev, but independently of him, the German chemist Lothar Meyer also discovered the periodic system.

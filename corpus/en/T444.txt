@@ -1,0 +1,103 @@
+Mars is the only planet[1] visible in our sky at this time of year. It is now in Pisces. Pisces can readily be found: the constellation lies below Pegasus. Pegasus is to the right of Andromeda and below Cassiopeia, which is easy to locate by starting from the Pole Star in Ursa Minor. Mars still shines like a star of the first magnitude, but much less brightly than it shone at the end of August.
+
+Because of its red light, among the ancient peoples who believed in the influence of the stars on human life Mars was regarded as a star bringing war, a belief of no significance to us moderns any longer.
+
+Mars is the fourth planet in the solar system: the first, nearest the Sun, is Mercury, the second Venus, the third the Earth and the fourth Mars. Mars is 220 million kilometres distant from the Sun and the Earth 148 million kilometres. These, however, are only their mean distances, since their paths around the Sun are ellipses; an ellipse is an elongated circle which has two centres instead of one (the so-called foci of the ellipse), in one of which the Sun lies. Hence both Mars and the Earth have a greatest and a least distance from the Sun. In the case of the Earth the difference between these two distances does not exceed nine million kilometres, whereas in the case of Mars it amounts to forty-two million kilometres. The ellipse of Mars's orbit is therefore much more elongated (its eccentricity is much greater) than the ellipse of the Earth's orbit.
+
+Mars varies in apparent diameter (of course, it has an apparent diameter only in the telescope and otherwise appears without a diameter); changes in diameter correspond to changes in brightness for the naked eye. The apparent diameter of Mars reaches 25″ when it is nearest the Earth, and falls to 4″ when it is farthest away.
+
+Mars is nearest the Earth when it is in so-called opposition: a planet is said to be in opposition when the Earth is between the planet and the Sun. When Mars is in opposition it can approach the Earth to within 56 million kilometres, and it can also be as much as 400 million kilometres away from it. Opposition of Mars occurs every two years, but only every fifteen years does the so-called great (perihelion) opposition occur, when Mars is relatively nearest to the Earth. The last great opposition of Mars took place at the end of August 1924: Mars was then closer to the Earth than at any time during the preceding 120 years, and shone four times as brightly as a star of the first magnitude, attaining a maximum diameter of 25″.
+
+[Fig. 1]
+
+When Mars is in opposition its disc is seen in its entirety (see figs. 1 and 2); otherwise it is in a phase (see fig. 3). But the phase of Mars is of an entirely specific kind, a phase which no other planet displays.
+
+The planets lying between the Sun and the Earth have various phases, just like the Moon. The Moon can come directly between the Earth and the Sun: in that case the Moon is invisible, because its unilluminated side is turned toward us. Two days later the Moon appears as a bright crescent (New Moon). A few days later the Moon is seen half illuminated: the First Quarter. It then continues to move, so that seven days later it lies opposite the Sun and turns its fully illuminated side toward us (Full Moon). A few days later the Moon is again half illuminated (Last Quarter).
+
+Phases such as the Moon shows us are also found in the inferior planets (Mercury and Venus).
+
+The superior planets, however, beginning with Jupiter, display no phases whatsoever, simply because those planets are so far from the Sun that it is quite a matter of indifference to an observer whether he looks at them from the Earth or the Sun; and since, looking at them from the Sun, he would always see them complete, he sees them complete from the Earth as well (that is, they always turn toward us their entire sunlit side).
+
+Mars, however, can neither come between the Earth and the Sun, like the inferior planets and the Moon, nor is it so far from the Sun as to make it a matter of indifference to an observer whether he is on the Earth or the Sun. Consequently Mars has a phase, but this phase is only one: when in phase, it is seen as a truncated disc whose unilluminated segment can amount to no more than a quarter of its illuminated side. Mars turns upon its axis in 24 hours and 37 minutes; the day on Mars is therefore somewhat longer than on the Earth. This was established long ago on the basis of the movement of the dark spots visible on Mars, of which we shall speak in greater detail below.
+
+Mars's equator is inclined at 25° to the plane of its orbit, while the Earth's is inclined at 23½°. Mars revolves around the Sun in 688 terrestrial days, or 668 Martian days.
+
+Owing to the inclination of the axis, on Mars as on the Earth there are seasons. And owing to the more elongated ellipse of Mars the difference between the duration of the summer and winter halves of its year is great, since Mars requires more time to traverse the half of its orbit containing its aphelion (its greatest distance from the Sun) than the half containing its perihelion (its least distance from the Sun).
+
+This difference also exists on the Earth: the Earth's northern hemisphere has a somewhat longer summer and the southern hemisphere a shorter summer; conversely, the northern hemisphere has a shorter winter and the southern hemisphere a longer one. But whereas the difference between the summer (spring + summer) and winter (autumn + winter) halves of the year on Earth is only seven days, on Mars this difference is much greater. On Mars spring and summer last 372 Martian days (in the northern hemisphere), and winter and autumn only 296 days. Hence the southern hemisphere on Mars has a much more severe winter than the northern.
+
+[Fig. 2]
+
+How large is Mars? The diameter of Mars is somewhat greater than half the Earth's diameter: it amounts to 6,800 kilometres. Hence the circumference of Mars is smaller by one half than that of the Earth, its surface area amounts to one third of the Earth's surface, and its volume is seven times smaller than the Earth's, that is, seven Martian spheres could fit inside the sphere of the Earth.
+
+The mass of Mars is nine times smaller than the Earth's mass, and a body that weighs 100 kg on Earth weighs 38 kg on Mars.
+
+Mars has two moons, and these moons of its may be said to be the strangest bodies in the solar system. The first is only 6,000 kilometres from the surface of Mars, whereas the second is distant by 20,000 kilometres. The first moon is much more interesting, for it revolves about Mars three times daily, as a result of which (for inhabitants of Mars) it rises in the west and sets in the east. Since this moon passes through all its phases in the course of seven hours, the inhabitants of Mars could use those phases to measure time, so that they need no clocks.
+
+What is the surface of the planet Mars like? There are only two celestial bodies whose surfaces we undoubtedly see: the Moon and Mars. There is nothing more impressive to an observer of celestial bodies than the first view of the Moon's surface through a telescope: the broad, dark hollows (the beds of former seas), the bright regions covered with round craters and here and there intersected by entire mountain chains consisting of pointed peaks, which often cast long shadows! The view of Mars through a telescope is no less interesting. The first things seen on it are dark and bright spots (the former usually bluish and the latter yellow), and ever since the invention of the telescope the dark places were regarded as seas and the bright ones as dry land.
+
+On Mars (see fig. 4) there is much less water than land: one may say that the ratio of water to land is the reverse of that on Earth. Certain dark spots on Mars are undoubtedly seas, whereas of others which frequently change their colour it may more readily be asserted that they are marshes, forests and the like rather than seas. Among the seas the first place is held by the so-called Great Syrtis (Syrtis Major, see fig. 5), which is triangular in shape and which (on the right in fig. 5) extends into the long Sinus Sabaeus, ending in the so-called “forked bay” (Sinus furcosus), a dark spot of such striking form that astronomers take its meridian as the prime meridian on Mars. The most interesting region on Mars is the so-called “Lake of the Sun” (Solis Lacus). It is a round dark spot surrounded by a bright region across which several dark bands run (see fig. 1). The greatest changes in detail have been established in this region.
+
+What most distinguishes the surface of Mars from the surfaces of the Moon and Earth is that there are no mountains on Mars, or if there are, they are not higher than 2,000 metres. When one looks at the Moon through a telescope, it is noticed that the edge (terminator) separating the illuminated from the unilluminated part of its surface (for example at First Quarter) is irregular, owing to the unevenness and protuberances on its surface. Such protuberances, however, have not been observed on the Martian terminator.
+
+Besides the dark and bright regions, two further bright spots have been established on Mars which are much brighter than the rest of the surface and lie at the poles of Mars: the so-called polar spots. They can be seen only through rather large telescopes. These spots consist of snow and ice. That they consist of snow and ice is inferred with certainty from the fact that they are connected with the Martian seasons. At the end of winter they are greatest in extent; with the onset of spring they begin to diminish, and at the end of summer they either disappear entirely or diminish greatly. Moreover, owing to the longer winter on the southern hemisphere, the southern polar spot is relatively larger than the northern one, but owing to the warmer summer it sometimes disappears completely at the end of summer. This year the southern polar spot of Mars was larger than usual; in fig. 1, however, we clearly see that it had begun to melt (shown by the irregular dark bands visible in it), while fig. 3 shows the southern spot much diminished.
+
+[Fig. 3]
+
+The existence of the polar spots in connection with the seasons shows us that there is water and water vapour on Mars, and consequently an atmosphere (the existence of water vapour has also been directly established by spectral methods). The existence of an atmosphere also follows from the existence of clouds, of which there are more on Mars than was formerly thought, although incomparably fewer than on Earth (there are even clouds of dust raised by winds from the deserts). Finally, the existence of an atmosphere is also deduced from the fact that the regions of Mars are generally seen more clearly in the centre than near the periphery, which is not the case with the Moon, which has no atmosphere. Mars's atmosphere is, however, thinner than the Earth's and therefore allows the Sun's rays to pass through much more readily.
+
+What is the temperature on Mars? There are three answers to this question:
+
+1. The temperature on Mars is far below zero, so that the snowy spots cannot consist of water but of some other chemical substance which melts at a much lower temperature than water. This opinion, however, has been abandoned by the great majority of astronomers.
+
+2. The second answer was given by the American astronomer Lowell. According to him the temperature on Mars is not much lower than on Earth: whereas the mean temperature on Earth amounts to 12°, according to Lowell on Mars it is 9°C.
+
+3. The third opinion is held by my esteemed friend and colleague Professor Milanković. According to Milanković the mean annual temperature of the surface of Mars amounts to −17°C. Generally speaking, according to Milanković, the nights on Mars are very cold and the days (especially at the equator) warm. According to him the difference between summer and winter is greatest at the Martian poles: long warm summers without night and long winter nights of extraordinary cold. The great differences in daily and annual temperature on Mars make organic life on it resembling life on Earth impossible, according to Milanković. At the poles, however, the conditions for organic life would, in his view, be more favourable than on the rest of the Martian surface. Finally, it should be mentioned that Milanković established another interesting fact concerning the climate on Mars, namely that direct solar radiation is stronger on Mars than on Earth, that is to say, owing to the thinner atmosphere, it is warmer “in the sun” on Mars than on Earth.
+
+Finally, we come to the question of the so-called canals on Mars and, in connection with them, to the question of the possibility of organic life there.
+
+Canals are the name given to dark straight lines (that is, lines coinciding with the great circles of the Martian sphere) that pass through the bright regions and connect the dark regions with one another (see fig. 6).
+
+[Fig. 4]
+
+There are three views of the nature of the canals. According to the first of these three views, the canals do not exist; they are an optical illusion. According to the second, the canals exist, but not as continuous lines, rather as linear groups of isolated points. According to the third, the canals are continuous lines. The first view is no longer tenable; the canals can be seen even with instruments of medium size, and several of them have also been photographed. It is difficult to say which of the other two views accords with the truth. With large instruments it appears that the canals no longer exist as continuous lines, but this need not yet mean that they do not indicate the existence of real, actual canals. For one might suppose that the actual continuous canal is so narrow that we do not see it, and that the isolated spots we see are isolated regions of vegetation situated on both sides of the canal (even those who maintain that the canals as we see them are continuous lines often assert that the real canals must be much narrower).
+
+The following evidence might be adduced for the conclusion that the dark lines which we call canals are connected with actual artificial canals:
+
+1. The canals begin and end in dark regions and never in bright regions;
+
+2. The canals are perfectly straight and often exceedingly long (they can be even thousands of kilometres long);
+
+3. Different canals have different widths [fig. 5], but one and the same canal is of the same width throughout;
+
+4. Several canals often meet, or start from individual dark, usually round, spots which some regard as lakes and others as oases covered with vegetation in the deserts (the American astronomer Lowell, the greatest advocate of the idea of artificial canals, holds that there are towns in those oases);
+
+5. There are canals which also pass through the dark regions of Mars (such dark regions are either shallow seas that dry up entirely in summer or forests and the like);
+
+6. Certain canals are double, that is to say, composed of two parallel canals (see fig. 6).
+
+Although it is difficult to find any other explanation for the enumerated regularities displayed by the canals, the supposition of actual artificial canals on Mars and highly cultured inhabitants who would have created them is, nevertheless, only a supposition.
+
+But a general reason may also be advanced for the truth of that hypothesis. It is a reason based on the general law of the development of every planet.
+
+A planet, namely, passes through these five phases in its development:
+
+1. The stage of a liquid crust: the body of the planet is still hot but without its own light (example: Jupiter).
+
+2. The stage of the formation of a solid crust: in this phase, characterised by intense volcanic activity, the crust has as yet no permanent hydrosphere (example: Venus?).
+
+3. The stage of a solid crust with a permanent hydrosphere and atmosphere (example: our Earth).
+
+4. The stage of a solid crust without a permanent hydrosphere but with an atmosphere.
+
+5. The stage of a solid crust without a hydrosphere or atmosphere; this is the stage in which our Moon finds itself.
+
+In which of these five stages is Mars? Mars is a planet older than Earth (according to the Kant–Laplace theory it must have separated from the Sun before the Earth) and smaller than Earth, and must therefore have advanced further than Earth in its development.
+
+Lowell believes that Mars is in the fourth stage of development, because according to him seas no longer exist on Mars; all the dark regions of Mars, in his view, are only temporarily saturated with water, which otherwise exists on Mars only as water vapour in the atmosphere and in the solid state at the poles. More probable, however, is the assertion that Mars is between the third and fourth stages of its development, that is, that there still exists a hydrosphere on it, although greatly reduced. In either case, the canals would serve to convey water from the poles in the direction of the equator through the bright regions or deserts, which become fertile in places through irrigation.
+
+[Fig. 6]
+
+AUTHOR'S NOTES
+
+[1] Public lecture given at the People's University in Belgrade on 14 December 1924.
