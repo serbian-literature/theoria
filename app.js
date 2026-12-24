@@ -704,6 +704,8 @@ function readerAbridgedNotice(w){
  return '<p class="reader-abridged-notice">'+esc(omitted)+'</p>';
 }
 function readerTranslationNotice(w,mode){
+ if(w.historical_translation)return '<p class="reader-translation-notice">'+esc(mode==='en'?t('Istorijski engleski prevod iz 1917. sa francuskog rukopisa (prevodilac nije imenovan).','Historical English translation (1917) from French manuscript; translator unnamed.'):mode==='sr'?t('Mašinski prevod na srpski na osnovu engleskog izdanja iz 1917: ChatGPT.','Serbian machine translation by ChatGPT from the historical 1917 English edition.'):t('Engleski: istorijski prevod iz 1917. sa francuskog; srpski: novi mašinski prevod, ChatGPT.','English: historical 1917 translation from French; Serbian: new machine translation by ChatGPT.'))+'</p>';
+
  if(!hasReaderLanguages(w))return '';
  const original=w.original_language||'sr',translated=original==='en'?'sr':'en';
  if(w.original_path&&original==='fr')return '<p class="reader-translation-notice">'+t(mode==='split'?'Mašinski prevodi sa francuskog na srpski i engleski':mode==='sr'?'Mašinski prevod sa francuskog na srpski':'Mašinski prevod sa francuskog na engleski',mode==='split'?'Machine translations from French into Serbian and English':mode==='sr'?'Machine translation from French into Serbian':'Machine translation from French into English')+'</p>';
@@ -887,6 +889,7 @@ function workProvenance(w){
 }
 
 // Content-addressed references are independent of text order, UI script and reader layout.
+function appendSourceFigure(target,w,lang,text){for(const item of w.source_figures||[]){const sourceMark=item['match_'+lang];const mark=lang==='sr'&&effectiveReaderScript(w)==='Latn'?translateScript(sourceMark,'Latn'):sourceMark;if(!String(text).trim().startsWith(mark)||!/^art\/source\/T\d+-[a-z0-9-]+\.jpg$/.test(item.path))continue;const figure=document.createElement('figure');figure.className='source-figure';figure.style.cssText='margin:1em auto;text-align:center;max-width:100%'; const img=document.createElement('img');img.src=item.path;img.alt=lang==='en'?item.alt_en:displaySr(item.alt_sr);img.width=item.width;img.height=item.height;img.loading='lazy';img.style.cssText='max-width:100%;height:auto;object-fit:contain';figure.append(img);target.append(figure);}}
 function paragraphPassages(raw){return globalThis.TheoriaPassages.paragraphPassages(raw)}
 function passageHref(w,lang,id){return globalThis.TheoriaPassages.passageHref(w,lang,id)}
 function evidencePassageHref(w,lang,quote,paragraphId=''){
@@ -1168,7 +1171,7 @@ function renderReaderPassages(target,w,lang,raw,version=null){
    const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
    const text=lang==='sr'?sourceDisplayText(w,p.text):p.text;
    if(isChapterHeading(text,original[original.indexOf(p)-1]?.text,w))span.classList.add('chapter-heading');
-   if(isSourceApparatus(w,lang,p,frontmatterEnd)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(prepared)renderAnnotatedText(span,text,notes,prepared);else span.textContent=text;globalThis.TheoriaMath?.renderParagraph(span,w.id,lang,p.id,text);span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
+   if(isSourceApparatus(w,lang,p,frontmatterEnd)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(prepared)renderAnnotatedText(span,text,notes,prepared);else span.textContent=text;globalThis.TheoriaMath?.renderParagraph(span,w.id,lang,p.id,text);span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);if(!span.hidden)appendSourceFigure(target,w,lang,text);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
   }
   if(cursor<raw.length)target.append(document.createTextNode(raw.slice(cursor)));
   return {target,raw,display:target.textContent,rendered,offsetsComparable:false};
@@ -1185,7 +1188,7 @@ function renderReaderPassages(target,w,lang,raw,version=null){
   else if(prepared)renderAnnotatedText(span,b.text,notes,prepared);else span.textContent=b.text;
   const markerOnly=sourceNotes?.plan.refs.some(r=>r.title&&r.marker&&r.start<=b.start&&r.end>=b.end);
   if(markerOnly){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');}
-  if(!entirelyHidden&&!markerOnly){globalThis.TheoriaMath?.renderParagraph(span,w.id,lang,p.id,b.text);span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),visibleCopyParagraph(b.text,b.start,sourceNotes)));}target.append(span);rendered.push({p,displayText:b.text,span,start:b.start,end:b.end});cursor=b.end;
+  if(!entirelyHidden&&!markerOnly){globalThis.TheoriaMath?.renderParagraph(span,w.id,lang,p.id,b.text);span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),visibleCopyParagraph(b.text,b.start,sourceNotes)));}target.append(span);if(!span.hidden)appendSourceFigure(target,w,lang,b.text);rendered.push({p,displayText:b.text,span,start:b.start,end:b.end});cursor=b.end;
  }
  if(cursor<display.length){const gap=display.slice(cursor);if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
  appendTitleSourceNotes(target,sourceNotes);
@@ -1366,7 +1369,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261225-0310',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261225-0334',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1375,14 +1378,14 @@ async function start(){
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261225-0310',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json?v=20261225-0310',p=>p&&typeof p.author==='string'),
-    optional('corpus/historical-events.json?v=20261225-0310',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
+    optional('corpus/polemics.json?v=20261225-0334',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/authors.json?v=20261225-0334',p=>p&&typeof p.author==='string'),
+    optional('corpus/historical-events.json?v=20261225-0334',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261225-0310',validTextVersion),
+    optional('corpus/text-versions.json?v=20261225-0334',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
-    optional('corpus/references.json?v=20261225-0310',validReference),
+    optional('corpus/references.json?v=20261225-0334',validReference),
     optional('corpus/external-works.json',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat)
   ]);

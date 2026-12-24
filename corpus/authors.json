@@ -2538,5 +2538,42 @@
       "lang": "en",
       "excerpt": true
     }
+  },
+  {
+    "author": "Branislav Petronijević",
+    "birth": "1875",
+    "death": "1954",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/petronijevic-branislav/",
+    "portrait_path": "art/authors/branislav-petronijevic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Predi%C4%87_-_Portret_Brane_Petronijevi%C4%87a,_1911.jpg",
+    "portrait_credit": "Урош Предић, Портрет Бране Петронијевића, 1911; репродукција: 100 најзнаменитијих Срба, Принцип.",
+    "portrait_credit_sr": "Урош Предић, Портрет Бране Петронијевића, 1911; репродукција: 100 најзнаменитијих Срба, Принцип.",
+    "portrait_credit_en": "Uroš Predić, Portret Brane Petronijevića, 1911; reproduction from 100 najznamenitijih Srba, Princip.",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/petronijevic-branislav/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+        "label_sr": "Математички институт САНУ — дигитална збирка радова",
+        "label_en": "Mathematical Institute — collected mathematical works"
+      }
+    ],
+    "biography_sr": {
+      "text": "Филозоф, математичар и палеонтолог; др филозофије, професор Универзитета у Београду.",
+      "source_url": "https://www.sanu.ac.rs/clan/petronijevic-branislav/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Philosopher and mathematician, full professor at the Grande École and, from its founding, at the Faculty of Philosophy of the University of Belgrade.",
+      "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+      "source_label": "Mathematical Institute of SASA",
+      "lang": "en",
+      "excerpt": true
+    }
   }
 ]

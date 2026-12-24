@@ -51572,5 +51572,180 @@
     ],
     "ocr_uncertain": false,
     "historical_script": false
+  },
+  {
+    "id": "T429",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Словени у вишој науци",
+    "title_latn": "Sloveni u višoj nauci",
+    "title_en": "Slav Achievement in Advanced Science",
+    "date_or_collection": "1917",
+    "chronology_year": 1917,
+    "chronology_label_sr": "1917",
+    "chronology_label_en": "1917",
+    "chronology_basis": "first published English edition",
+    "chronology_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/59.pdf",
+    "tier": "Scientific theory",
+    "category": "Philosophy of science and aesthetics",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика",
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "topic": "History and philosophy of science; Copernicus, Boscovich, Lobachevsky, Mendeleev",
+    "acquisition_status": "full_text",
+    "status": "Complete 1917 historical English translation and fresh Serbian machine translation.",
+    "status_sr": "Целовит енглески превод из 1917. и нови српски машински превод.",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/59.pdf",
+    "source_edition": "Dr. Branislav Petronievics, Slav Achievement in Advanced Science. London: The American Book Supply Co., Ltd., 1917. Printed pp. 5–32.",
+    "edition_reference_sr": "Dr. Branislav Petronievics, Slav Achievement in Advanced Science. London: The American Book Supply Co., Ltd., 1917. Стр. 5–32.",
+    "edition_reference_en": "Dr. Branislav Petronievics, Slav Achievement in Advanced Science. London: The American Book Supply Co., Ltd., 1917. Printed pp. 5–32.",
+    "edition_reference_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/59.pdf",
+    "raw_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/59.pdf",
+    "raw_source_additional_urls": [
+      "https://dlib.si/details/URN:NBN:SI:DOC-FS66TQLA"
+    ],
+    "raw_source_kind": "historical_scan_OCR",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_ocr_manual_collation",
+    "rights": "Historical English edition, anonymous translation published 1917, author died 1954. Fresh Serbian machine translation; protected 1920 Serbian translation excluded.",
+    "rights_sr": "Историјско енглеско издање из 1917. године, дигитализација Математичког института САНУ.",
+    "reading_scope": "Complete historical English edition, all five sections, six original footnotes, original figures and tables; complete Serbian translation.",
+    "reading_scope_sr": "Целовит историјски енглески текст, свих пет одељака, шест изворних напомена, слике и табеле; целовит српски превод.",
+    "page_range": "5–32",
+    "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/59.pdf",
+    "filename": "corpus/sr/T429.txt",
+    "sr_path": "corpus/sr/T429.txt",
+    "en_path": "corpus/en/T429.txt",
+    "words": 7434,
+    "chars": 50649,
+    "bytes": 88547,
+    "sha256": "7c2faf390bb5bd343aa4cca514b4c3feb89025fde27c85041924b02fa8dd47ed",
+    "sr_sha256": "7c2faf390bb5bd343aa4cca514b4c3feb89025fde27c85041924b02fa8dd47ed",
+    "en_sha256": "30f125ff369386d66f61ab5885dea1e0a70983733930b81ad338371c8ccc43f9",
+    "source_sha256": "30f125ff369386d66f61ab5885dea1e0a70983733930b81ad338371c8ccc43f9",
+    "translation_source_sha256": "30f125ff369386d66f61ab5885dea1e0a70983733930b81ad338371c8ccc43f9",
+    "translation_sha256": "7c2faf390bb5bd343aa4cca514b4c3feb89025fde27c85041924b02fa8dd47ed",
+    "translation_status": "complete",
+    "original_language": "en",
+    "historical_translation": true,
+    "source_language_note_en": "English: anonymous 1917 translation from the author’s French manuscript, as credited in the edition. Serbian: fresh machine translation by ChatGPT (2026).",
+    "source_language_note_sr": "Енглески: неименовани преводилац, 1917, са француског рукописа, према напомени у издању. Српски: нови машински превод, ChatGPT (2026).",
+    "translation_language": "sr",
+    "translation_attribution": "English: anonymous historical 1917 translation from French manuscript; Serbian: new complete machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Енглески: историјски превод неименованог преводиоца из 1917. са француског рукописа; српски: целовит нови машински превод (ChatGPT, 2026).",
+    "translation_credit_en": "English: anonymous 1917 translation from French. Serbian: new machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Енглески: неименовани преводилац, 1917, са француског. Српски: нови машински превод, ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "земљама наших непријатеља",
+        "note": "Брошура је објављена у Лондону 1917, током Првог светског рата, када је Србија била савезница Британије, Француске и Русије. Петронијевић се обраћа тадашњој британској публици."
+      },
+      {
+        "term": "словенска раса",
+        "note": "Израз „раса“ и приписивање колективних интелектуалних особина народима припадају историјском речнику аутора 1917. У савременој науци народи не представљају биолошке расе нити њихова припадност одређује интелектуалне способности."
+      },
+      {
+        "term": "Фрауенбургу",
+        "note": "Немачко историјско име града Фромборка у данашњој Пољској."
+      },
+      {
+        "term": "Рагузи (Дубровнику)",
+        "note": "Рагуза је била самостална поморска република у XVIII веку. Данашње национално одређивање Бошковића и порекла његове породице предмет је различитих тумачења; ауторов приказ припада историјском контексту рада."
+      },
+      {
+        "term": "закону континуитета",
+        "note": "Бошковић је користио Лајбницово начело континуитета против претпоставке о тренутним скоковима брзине. Његова теорија тачкастих атома представља историјски модел силе која зависи од растојања."
+      },
+      {
+        "term": "Две паралеле C'D'' и C''D'.",
+        "note": "Реч је о граничним паралелама хиперболичке геометрије, које се разликују од пресечних и непресечних дивергентних правих. Изворни цртеж под бројем 3 налази се на стр. 20."
+      },
+      {
+        "term": "систем малих периода",
+        "note": "Ово је историјски Мендељејевљев распоред са тадашњим атомским тежинама и ознакама. Савремени периодни систем распоређује елементе по атомском броју, а не по атомској тежини."
+      },
+      {
+        "term": "F₂O₇",
+        "note": "Формула је задржана из отиска 1917. Тај претпостављени флуоров оксид не представља савремено признат обичан оксид флуора; табела одражава историјску теорију валенце."
+      },
+      {
+        "term": "(Енглеско издање преведено је с француског рукописа.)",
+        "note": "У енглеском издању из 1917. преводилац није именован. Овај српски текст је нови машински превод који је ChatGPT израдио на основу енглеског историјског издања, а не препис превода Ксеније Атанасијевић из 1920."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "countries of our enemies",
+        "note": "The pamphlet was published in London in 1917 during the First World War, while Serbia was allied with Britain, France and Russia. Petronijević addresses the wartime British readership."
+      },
+      {
+        "term": "Slav race",
+        "note": "‘Race’ and collective national intellect are the author's historical vocabulary of 1917, in an argument against prejudices concerning Slavic nations. Such national groupings do not define biological races or measure intellectual capacity."
+      },
+      {
+        "term": "Thorn",
+        "note": "The historical German name of Toruń, in present-day Poland; Frauenburg is Frombork."
+      },
+      {
+        "term": "Ragusa (Dubrovnik)",
+        "note": "Ragusa was an independent maritime republic in the eighteenth century. The modern national categorisation of Boscovich and the origins of his family have been debated; Petronijević's presentation reflects his era and his argument."
+      },
+      {
+        "term": "The Law of Continuity",
+        "note": "Boscovich used Leibniz's continuity principle to argue against instantaneous changes of velocity, and his point-atom theory describes a force varying with distance. The figures show the author's historical formulation rather than a modern proof."
+      },
+      {
+        "term": "two parallels C'D\" and C\"D'",
+        "note": "These are the limiting parallels of hyperbolic geometry, distinguished from intersecting lines and nonintersecting divergent lines. The historical diagram is included from p. 20."
+      },
+      {
+        "term": "System of Small Periods",
+        "note": "These are Mendeleev's early periodic arrangements, with historical atomic weights and names; the modern periodic table orders elements by atomic number rather than atomic weight. The printed table is preserved as a facsimile."
+      },
+      {
+        "term": "F₂O₇",
+        "note": "Historical formula preserved verbatim from the 1917 printing. The extrapolated fluorine oxide in the table is not a modern accepted ordinary oxide of fluorine; the comparison reflects the historical theory of valency."
+      },
+      {
+        "term": "(Translated from the French Manuscript.)",
+        "note": "The 1917 edition ends with this notice and names no English translator. The present Serbian reading is a new ChatGPT translation from that published English historical edition, not a reproduction of Ksenija Atanasijević’s 1920 Serbian translation."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "source_figures": [
+      {
+        "path": "art/source/T429-figures-1-2.jpg",
+        "match_sr": "[Сл. 2:",
+        "match_en": "[Fig. 2:",
+        "alt_sr": "Изворне слике 1 и 2: два круга",
+        "alt_en": "Original figures 1 and 2: two circles",
+        "width": 206,
+        "height": 274
+      },
+      {
+        "path": "art/source/T429-figure-3.jpg",
+        "match_sr": "[Сл. 3:",
+        "match_en": "[Fig. 3:",
+        "alt_sr": "Изворна слика 3: паралеле Лобачевског",
+        "alt_en": "Original figure 3: Lobachevsky’s parallels",
+        "width": 751,
+        "height": 375
+      },
+      {
+        "path": "art/source/T429-periodic-table.jpg",
+        "match_sr": "[Систем малих периода — табела",
+        "match_en": "[System of Small Periods — Table",
+        "alt_sr": "Изворна Мендељејевљева табела",
+        "alt_en": "Original Mendeleev table",
+        "width": 835,
+        "height": 490
+      }
+    ]
   }
 ]
