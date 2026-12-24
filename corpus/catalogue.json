@@ -46836,7 +46836,7 @@
     "author_source_url": "https://etnografskimuzej.rs/en/directors/",
     "title_sr": "Мијачко племе",
     "title_latn": "Mijačko pleme",
-    "title_en": "The Miyak tribe",
+    "title_en": "The Mijak Tribe",
     "chronology_year": 1927,
     "date_or_collection": "1927",
     "category": "Ethnology and folklore",
@@ -46867,15 +46867,88 @@
     "raw_source_incomplete": false,
     "ocr_uncertain": true,
     "historical_script": false,
-    "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "editorial_status": "localized_OCR_cleanup",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1935. Original publication only; no contemporary editorial material.",
-    "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
-    "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
+    "reading_scope_sr": "Целокупан текст прилога, укључујући изворни резиме на француском; несигурна бројчана читања означена. Илустрације у повезаном факсимилу.",
+    "reading_scope": "Complete source article, including original French résumé; uncertain numerical OCR readings explicitly noted. Illustrations available in the linked facsimile.",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Serbian tribe of Mijaks",
+        "note": "Trojanović's national classification reflects the ethnographic and political debates of the 1920s. The Mijaks are a distinct ethnographic community in western North Macedonia; historical identities and classifications should not be equated with present-day national identification."
+      },
+      {
+        "term": "Aromanians",
+        "note": "An Eastern Romance-speaking people with a long tradition of pastoral mobility across the Central and Southern Balkans."
+      },
+      {
+        "term": "Radika",
+        "note": "A river in western North Macedonia which feeds the Black Drin; the region includes the Mavrovo National Park."
+      },
+      {
+        "term": "Galičnik",
+        "note": "A historic Mijak mountain village on the slopes of Bistra, in present-day North Macedonia."
+      },
+      {
+        "term": "Brejaks",
+        "note": "A neighbouring regional ethnographic group in western Macedonia. The author's account reflects his 1920s observations."
+      },
+      {
+        "term": "Rekan blood",
+        "note": "The author refers to inhabitants of the Reka region surrounding the Radika; the language of descent reflects historical ethnographic categories."
+      },
+      {
+        "term": "suvati",
+        "note": "High mountain grazing grounds used for seasonal transhumant pastoralism."
+      },
+      {
+        "term": "Salonica",
+        "note": "The historical English name for Thessaloniki, a major Aegean port now in Greece."
+      },
+      {
+        "term": "sadžak",
+        "note": "A metal tripod used to hold a cooking vessel over a traditional hearth."
+      },
+      {
+        "term": "Code of Emperor Dušan",
+        "note": "The medieval Serbian legal code promulgated in 1349 and supplemented in 1354. Its marriage rules concern historical social and pastoral groups; they do not establish modern ethnic boundaries."
+      },
+      {
+        "term": "gurbet",
+        "note": "Seasonal or prolonged labour migration, a longstanding economic practice in the Balkans."
+      },
+      {
+        "term": "starče",
+        "note": "The name used in this study for the traditional anthropomorphic hearth supports; the author's interpretation relates their ritual use to older household religious practices."
+      },
+      {
+        "term": "čerepnje",
+        "note": "Clay baking pans or dishes traditionally used in cooking over a domestic hearth."
+      },
+      {
+        "term": "Penates",
+        "note": "Ancient Roman household deities associated with the home's provisions and welfare."
+      },
+      {
+        "term": "Lares",
+        "note": "Roman guardian deities, associated among other things with households and family cult."
+      },
+      {
+        "term": "domovoi",
+        "note": "In East Slavic folklore the spirit associated with the house and its inhabitants."
+      },
+      {
+        "term": "krstjani",
+        "note": "Members of the medieval Bosnian Church called themselves krstjani; its precise relationship to Bogomilism remains a subject of historical debate."
+      },
+      {
+        "term": "djed or did",
+        "note": "The title borne by the head of the medieval Bosnian Church; Trojanović proposes a comparison with the address used for the hearth figures."
+      }
+    ],
     "id": "T392",
-    "en_path": null,
+    "en_path": "corpus/en/T392.txt",
     "filename": "01 Full texts/Сима Тројановић — Мијачко племе.txt",
     "tier": "Core theory",
     "status": "Complete authorial text in the cited historical edition.",
@@ -46883,7 +46956,19 @@
     "chronology_label_sr": "1927",
     "chronology_label_en": "1927",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://www.etno-muzej.si/files/etnolog/pdf/Etnolog_1_1926_1927_trojanovic_mijacko.pdf#page=1"
+    "chronology_source_url": "https://www.etno-muzej.si/files/etnolog/pdf/Etnolog_1_1926_1927_trojanovic_mijacko.pdf#page=1",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "sr_reading_path": "corpus/sr_reading/T392.txt",
+    "reading_sha256": "d058078923caeb2527c5f3a95613fa59de2142fdecd8ba54ad99bdd7bd61d380",
+    "reading_words": 2191,
+    "reading_chars": 12643,
+    "reading_bytes": 22360,
+    "reading_source_url": "https://www.etno-muzej.si/files/etnolog/pdf/Etnolog_1_1926_1927_trojanovic_mijacko.pdf#page=1",
+    "translation_source_sha256": "d058078923caeb2527c5f3a95613fa59de2142fdecd8ba54ad99bdd7bd61d380",
+    "translation_sha256": "44e63362adcbb714dbf4b85c937b869684ba4e01357275c1e8b928eab8c12a92"
   },
   {
     "slug": "zega-volovska",
@@ -47848,12 +47933,12 @@
     "source_sha256": "717f602039e0cde5461261004e25f73cd29895bcbb96dc056beb5e3869103ea6",
     "words": 4388,
     "chars": 27202,
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "ocr_uncertain": true,
     "historical_script": false,
     "id": "T404",
     "sr_path": "corpus/sr/T404.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T404.txt",
     "filename": "01 Full texts/Никодим Милаш — Брак између хришћана и нехришћана.txt",
     "bytes": 46819,
     "chronology_label_sr": "1907",
@@ -47861,8 +47946,91 @@
     "status": "Complete authorial text as in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
     "type_sr": "Monografija",
-    "notes_en": [],
-    "notes_sr": []
+    "notes_en": [
+      {
+        "term": "disparitas culpas",
+        "note": "The established canonical expression is disparitas cultus, disparity of worship or religion. The wording in the digital source is preserved here pending comparison with the original print."
+      },
+      {
+        "term": "Code civil",
+        "note": "The French Civil Code of 1804, commonly called the Napoleonic Code, treated civil marriage as a legal status apart from religious ceremonies."
+      },
+      {
+        "term": "Imperial-Royal Governor's Office in Trieste",
+        "note": "Trieste was part of the Austrian half of Austria-Hungary in 1906. The governor’s authority referred to here was a civil administrative authority distinct from the Roman Curia."
+      },
+      {
+        "term": "convalidation",
+        "note": "In marriage law, the act of validating a union which previously lacked legal or canonical validity. Milaš contrasts the ecclesiastical ceremony with recognition by the Austrian state."
+      },
+      {
+        "term": "I Cor. 7, 32",
+        "note": "The phrase “only in the Lord” is at 1 Corinthians 7:39; the cited verse number in the historical witness is preserved."
+      },
+      {
+        "term": "Tertullian",
+        "note": "Christian author from Roman North Africa, active around the turn of the third century; Ad uxorem is a treatise addressed to his wife."
+      },
+      {
+        "term": "Cyprian, Bishop of Carthage",
+        "note": "Third-century Christian bishop and theologian whose writings shaped later Western and Eastern discussions of church unity and discipline."
+      },
+      {
+        "term": "Council of Laodicea (343)",
+        "note": "The regional council’s date is uncertain, and is often placed later in the fourth century. The date 343 is that employed by Milaš."
+      },
+      {
+        "term": "Nomocanon of Fourteen Titles",
+        "note": "An important Byzantine compilation arranging canons and imperial legislation by subject, received into the Orthodox canonical tradition."
+      },
+      {
+        "term": "Council in Trullo in 691",
+        "note": "The Quinisext Council, conventionally dated 691–692, issued disciplinary canons to supplement the Fifth and Sixth Ecumenical Councils."
+      },
+      {
+        "term": "Basil the Great",
+        "note": "Fourth-century bishop of Caesarea, whose canonical letters became influential authorities on ecclesiastical discipline."
+      },
+      {
+        "term": "John Chrysostom",
+        "note": "Christian preacher and archbishop of Constantinople (c. 347–407), known for exegetical homilies on Pauline epistles."
+      },
+      {
+        "term": "Balsamon",
+        "note": "Theodore Balsamon, a twelfth-century Byzantine canonist and titular patriarch of Antioch, author of an influential commentary on Orthodox canons."
+      },
+      {
+        "term": "disparitas cultus",
+        "note": "The technical canonical term for disparity of worship, particularly the difference between baptised and unbaptised persons in the law of marriage."
+      },
+      {
+        "term": "prohibitory impediment",
+        "note": "Milaš’s summary uses inconsistent terminology: point 1 excludes merely prohibitory impediments, but point 2 calls this impediment prohibitory. The inconsistency has been retained from the source."
+      },
+      {
+        "term": "Gratian's Decretum",
+        "note": "A twelfth-century compilation of Western canon law that became foundational for its subsequent scholarly development."
+      },
+      {
+        "term": "Ehepatent of 1783",
+        "note": "Joseph II’s marriage patent subjected marriage in the Habsburg territories to a substantial degree of state regulation, part of the reforms known as Josephinism."
+      },
+      {
+        "term": "Prussian general Landrecht of 1791",
+        "note": "The Prussian General State Laws were promulgated in their final form in 1794; the earlier 1791 date in the author’s account is retained."
+      },
+      {
+        "term": "General Austrian Civil Code promulgated on 1 June 1811",
+        "note": "The Allgemeines bürgerliches Gesetzbuch (ABGB), introduced in the Austrian hereditary lands in 1812; the legal provisions described here belong to the historical text, and should not be assumed to represent current law."
+      }
+    ],
+    "notes_sr": [],
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "translation_sha256": "17d8d4deb72ff3c53ed3cfe1fb3de21f61c7ac23f8525b861291ef2104312444",
+    "translation_source_sha256": "717f602039e0cde5461261004e25f73cd29895bcbb96dc056beb5e3869103ea6"
   },
   {
     "author_sr": "Никодим Милаш",
@@ -47898,12 +48066,12 @@
     "source_sha256": "f13cd367b3f7bcd4c534d70df2293eb49490d395ff95d3cce8e7a9fc3cf77da9",
     "words": 2110,
     "chars": 13370,
-    "translation_status": "not_started",
-    "ocr_uncertain": false,
+    "translation_status": "complete",
+    "ocr_uncertain": true,
     "historical_script": false,
     "id": "T405",
     "sr_path": "corpus/sr/T405.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T405.txt",
     "filename": "01 Full texts/Никодим Милаш — Застарјелост у црквеном казненом праву.txt",
     "bytes": 23539,
     "chronology_label_sr": "1910",
@@ -47911,8 +48079,55 @@
     "status": "Complete authorial text as in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
     "type_sr": "Monografija",
-    "notes_en": [],
-    "notes_sr": []
+    "notes_en": [
+      {
+        "term": "praescriptio temporis",
+        "note": "Roman-law terminology for the effect of elapsed time on the enforceability of a claim or prosecution. Milaš contrasts secular limitation rules with a theological understanding of ecclesiastical discipline."
+      },
+      {
+        "term": "Liszt",
+        "note": "Franz von Liszt (1851–1919), influential Austrian-German criminal-law theorist and advocate of a sociologically informed approach to penal law."
+      },
+      {
+        "term": "R. Löning",
+        "note": "Richard Löning (1848–1913), German legal scholar; comparative penal-law scholarship forms part of the author’s legal framework."
+      },
+      {
+        "term": "Ragricidium",
+        "note": "Read as parricidium in the cited Digest passage. The erroneous spelling from the digital witness is retained here pending facsimile verification."
+      },
+      {
+        "term": "Suppositus partus",
+        "note": "The Latin charge concerns the fraudulent substitution or supposition of a child, not necessarily miscarriage. The author’s Serbian gloss and the cited Latin provision are both preserved, including their discrepancy."
+      },
+      {
+        "term": "Basilica",
+        "note": "A major Byzantine compilation of Roman imperial law, assembled under the Macedonian dynasty and largely transmitted in Greek."
+      },
+      {
+        "term": "Council of Antioch",
+        "note": "The fourth-century Council of Antioch (341) issued disciplinary canons, including provisions concerning the consequences of deposition and excommunication."
+      },
+      {
+        "term": "Fifth Ecumenical Council",
+        "note": "Constantinople II (553), whose condemnation of the so-called Three Chapters concerned Theodore of Mopsuestia and certain writings associated with Theodoret and Ibas."
+      },
+      {
+        "term": "Sixth Ecumenical Council",
+        "note": "Constantinople III (680–681) condemned Monothelitism, including Pope Honorius I among those anathematised."
+      },
+      {
+        "term": "autocephalous Metropolitanate of Sibiu",
+        "note": "The Romanian Orthodox metropolitanate in Transylvania, historically centred in Sibiu under the Habsburg monarchy; this reference concerns its contemporary disciplinary regulations before 1918."
+      }
+    ],
+    "notes_sr": [],
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "translation_sha256": "decf92bd94c050688eacb49b7c1bb7218cda625d81ad92a8f284ce011aaf528e",
+    "translation_source_sha256": "f13cd367b3f7bcd4c534d70df2293eb49490d395ff95d3cce8e7a9fc3cf77da9"
   },
   {
     "author_sr": "Никодим Милаш",
@@ -47948,12 +48163,12 @@
     "source_sha256": "f12394e28bbefa282a19f1b382e4e09bf83a6f16177151e8d8945680f2f6327c",
     "words": 1842,
     "chars": 11735,
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "ocr_uncertain": false,
     "historical_script": false,
     "id": "T406",
     "sr_path": "corpus/sr/T406.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T406.txt",
     "filename": "01 Full texts/Никодим Милаш — Самолични епископов суд над свештеницима.txt",
     "bytes": 21162,
     "chronology_label_sr": "1913",
@@ -47961,8 +48176,55 @@
     "status": "Complete authorial text as in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
     "type_sr": "Monografija",
-    "notes_en": [],
-    "notes_sr": []
+    "notes_en": [
+      {
+        "term": "Ecclesiastical Penal Law",
+        "note": "Milaš refers to his own systematic treatise on Orthodox ecclesiastical offences and their punishment, published in 1911."
+      },
+      {
+        "term": "Statute of the Russian Consistories of 1883",
+        "note": "The diocesan consistories were formal administrative and judicial bodies in the Russian Orthodox Church under the imperial synodal system. Milaš discusses their late imperial statute, not present-day Russian law."
+      },
+      {
+        "term": "Apostolic Constitutions",
+        "note": "A late antique collection of ecclesiastical regulations which circulated under apostolic attribution; it is a source for the history of early Christian discipline."
+      },
+      {
+        "term": "Sardica",
+        "note": "The fourth-century Council of Sardica, held in present-day Sofia, produced canons concerning episcopal authority and appeals."
+      },
+      {
+        "term": "N. Suvorov",
+        "note": "Nikolai Suvorov (1848–1909), Russian professor of canon law, whose comparative approach linked aspects of Russian church law to Western legal traditions."
+      },
+      {
+        "term": "Council of Trent",
+        "note": "The Roman Catholic council of 1545–1563, a central event in the Catholic Reformation, promulgated reforms in doctrine and ecclesiastical discipline."
+      },
+      {
+        "term": "Hinschius",
+        "note": "Paul Hinschius (1835–1898), German legal historian and authority on Roman Catholic ecclesiastical law."
+      },
+      {
+        "term": "Pistoia",
+        "note": "The Synod of Pistoia (1786) proposed reforms in Tuscan Catholicism; several of its propositions were condemned by Pius VI in the bull Auctorem fidei (1794)."
+      },
+      {
+        "term": "Zonaras",
+        "note": "John Zonaras, a twelfth-century Byzantine historian and canonist, whose commentaries are important sources for Orthodox canon law."
+      },
+      {
+        "term": "regional churches",
+        "note": "The author is discussing the jurisdiction of distinct Orthodox churches in the early twentieth century, not describing an internationally uniform current legal practice."
+      }
+    ],
+    "notes_sr": [],
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "translation_sha256": "61886b5e0a5bda6f6b7a7d3525593f3d143d7d64d1c076cdd82ab0508655e3fc",
+    "translation_source_sha256": "f12394e28bbefa282a19f1b382e4e09bf83a6f16177151e8d8945680f2f6327c"
   },
   {
     "author_sr": "Јевто Дедијер",
@@ -47980,18 +48242,18 @@
     "category": "Geography",
     "type": "monografija",
     "type_en": "Monograph",
-    "acquisition_status": "full_text",
+    "acquisition_status": "ocr_draft",
     "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/80108",
     "source_edition": "Jevto Dedijer, Dalmacija (kratak geografski pregled). Savremena pitanja, no. 5. Niš: State Printing House of the Kingdom of Serbia, 1915.",
     "edition_reference_sr": "Јевто Дедијер, Далмација (кратак географски преглед). Библиотека „Савремена питања“, 5. Ниш: Државна штампарија Краљевине Србије, 1915.",
     "edition_reference_en": "Jevto Dedijer, Dalmacija (kratak geografski pregled). Savremena pitanja, no. 5. Niš: State Printing House of the Kingdom of Serbia, 1915.",
-    "edition_reference_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/80108",
+    "edition_reference_source_url": "https://hdl.handle.net/2027/miun.baw7683.0001.001",
     "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/80108",
     "raw_source_kind": "digital_transcription",
-    "raw_source_incomplete": false,
-    "reading_scope": "Complete published text in cited witness; source navigation removed. Any quoted historical language and source notes retained.",
-    "reading_scope_sr": "Цео објављени текст према наведеном препису, без навигације; историјски наводи и ауторске напомене задржани.",
-    "editorial_status": "digital_transcription_light_cleanup",
+    "raw_source_incomplete": true,
+    "reading_scope": "The digital witness omits a passage, explicitly marked [...], on printed pp. 9–10. Original facsimile in HathiTrust.",
+    "reading_scope_sr": "У дигиталном препису изостављен је одломак са стр. 9–10, означен са [...]. Изворни факсимил у библиотеци HathiTrust.",
+    "editorial_status": "incomplete_source_witness",
     "rights": "Historical authorial text first printed before 1931; author died more than 70 years ago. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
     "rights_sr": "Историјски ауторски текст; препис: сарадници Викизворника, CC BY-SA 4.0.",
     "sha256": "57a7d0738183106d0d31bb05779fa5024021b897eb17990e0f1c7a7df1e5db23",
@@ -47999,7 +48261,7 @@
     "words": 3358,
     "chars": 20540,
     "translation_status": "not_started",
-    "ocr_uncertain": false,
+    "ocr_uncertain": true,
     "historical_script": false,
     "id": "T407",
     "sr_path": "corpus/sr/T407.txt",
@@ -48008,11 +48270,12 @@
     "bytes": 37096,
     "chronology_label_sr": "1915",
     "chronology_label_en": "1915",
-    "status": "Complete authorial text as in the cited historical edition.",
-    "status_sr": "Целовит ауторски текст према наведеном издању.",
+    "status": "Partial transcription: the source omits a passage in section II. Complete original edition is being sought.",
+    "status_sr": "Непотпун препис: у извору је изостављен одломак у одељку II.",
     "type_sr": "Monografija",
     "notes_en": [],
-    "notes_sr": []
+    "notes_sr": [],
+    "facsimile_url": "https://hdl.handle.net/2027/miun.baw7683.0001.001"
   },
   {
     "author_sr": "Димитрије Глигорић Сокољанин",
@@ -48133,12 +48396,12 @@
     "source_sha256": "f7193a75f093d2796686f64ae4a329103a43538dd8f78618c1a72029d47bb4ba",
     "words": 2792,
     "chars": 16265,
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "ocr_uncertain": true,
     "historical_script": false,
     "id": "T409",
     "sr_path": "corpus/sr/T409.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T409.txt",
     "filename": "01 Full texts/Бошко Ст. Петровић — Елеонора Дузе.txt",
     "bytes": 29011,
     "chronology_label_sr": "1896",
@@ -48146,8 +48409,75 @@
     "status": "Complete authorial text as in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
     "type_sr": "Esej",
-    "notes_en": [],
-    "notes_sr": []
+    "notes_en": [
+      {
+        "term": "boards that signify the world",
+        "note": "An allusion to the familiar German expression “Bretter, die die Welt bedeuten,” from Friedrich Schiller’s poem An die Freunde, used for the theatre stage."
+      },
+      {
+        "term": "Sturm und Drang",
+        "note": "A German literary movement of the late eighteenth century valuing powerful emotion and individual creative freedom. Petrović employs the term more broadly for an earlier theatrical manner."
+      },
+      {
+        "term": "Seydelmann",
+        "note": "Karl Seydelmann (1793–1843), German actor celebrated for moving theatrical performance away from conventional declamatory styles."
+      },
+      {
+        "term": "Rachel",
+        "note": "Elisabeth Rachel Félix (1821–1858), the famous French tragic actress principally associated with the Comédie-Française."
+      },
+      {
+        "term": "Wolter, Sonnenthal, Lewinsky",
+        "note": "Charlotte Wolter, Adolf von Sonnenthal and Josef Lewinsky were prominent actors of Vienna’s Burgtheater in the later nineteenth century."
+      },
+      {
+        "term": "Rossi and Salvini",
+        "note": "Ernesto Rossi (1827–1896) and Tommaso Salvini (1829–1915), internationally celebrated Italian actors."
+      },
+      {
+        "term": "Vigevano [the source reads Viacenza], in 1860",
+        "note": "Duse was actually born in Vigevano in 1858. The historical essay says Viacenza and 1860; the inaccurate year is preserved rather than silently modernised."
+      },
+      {
+        "term": "Bellotti Bon",
+        "note": "Luigi Bellotti Bon (1820–1883), Italian actor and theatrical entrepreneur whose company helped foster Duse’s early career."
+      },
+      {
+        "term": "The Wife of Claude",
+        "note": "La femme de Claude (1873), a drama by Alexandre Dumas fils."
+      },
+      {
+        "term": "Heimat (Homeland)",
+        "note": "Hermann Sudermann’s 1893 play, often performed in English as Magda, centres upon an independent singer returning to her family."
+      },
+      {
+        "term": "The Lady of the Camellias",
+        "note": "La Dame aux camélias, the play adapted in 1852 from Alexandre Dumas fils’s own novel. The heroine Marguerite Gautier is a courtesan; Petrović calls her an actress in the source."
+      },
+      {
+        "term": "Sarah Bernhardt",
+        "note": "French actress (1844–1923) whose international renown and expressive performance style provide Petrović’s principal foil for Duse."
+      },
+      {
+        "term": "Lessing",
+        "note": "Gotthold Ephraim Lessing’s 1769 essay How the Ancients Represented Death considered how ancient art pictured death through idealised figures."
+      },
+      {
+        "term": "Fedora",
+        "note": "A title role in the drama Fedora by Victorien Sardou (1882), among Duse’s repertory."
+      },
+      {
+        "term": "Carrière",
+        "note": "Moriz Carrière (1817–1895), German philosopher and aesthetician. The imperfect spelling of the German quotation is retained from the source witness, followed by the author’s own Serbian rendering translated into English."
+      }
+    ],
+    "notes_sr": [],
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "translation_sha256": "da95cf4ae1eb3bb5976eabcf9c0388f2412f50fa404c7923f9236c2dd86631b6",
+    "translation_source_sha256": "f7193a75f093d2796686f64ae4a329103a43538dd8f78618c1a72029d47bb4ba"
   },
   {
     "author_sr": "Павле Лагарић",
@@ -48268,12 +48598,12 @@
     "source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22",
     "words": 1350,
     "chars": 8321,
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "ocr_uncertain": false,
     "historical_script": false,
     "id": "T411",
     "sr_path": "corpus/sr/T411.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T411.txt",
     "filename": "01 Full texts/Павле Чубровић — Земљораднички кредити.txt",
     "bytes": 15076,
     "chronology_label_sr": "1928",
@@ -48281,8 +48611,39 @@
     "status": "Complete authorial text as in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
     "type_sr": "Članak",
-    "notes_en": [],
-    "notes_sr": []
+    "notes_en": [
+      {
+        "term": "cooperative labour and life, founded on kinship",
+        "note": "The traditional South Slav zadruga was a kin-based extended household sharing resources and work. Čubrović distinguishes that institution from modern agricultural cooperatives."
+      },
+      {
+        "term": "leather sandals",
+        "note": "Opanci are traditional leather peasant shoes; rawhide production belonged to the household economy the author describes as declining."
+      },
+      {
+        "term": "modern cooperative work",
+        "note": "Modern cooperative societies were promoted as a means of pooling credit, equipment and marketing capacity among smallholders."
+      },
+      {
+        "term": "daily wage",
+        "note": "The author contrasts the independent smallholding farmer with a landless agricultural worker paid for labour; this is central to his concern about rural proletarianisation."
+      },
+      {
+        "term": "state dues",
+        "note": "Interwar Yugoslavia was predominantly agricultural, and fiscal burdens on farmers and access to affordable agricultural credit were major political issues."
+      },
+      {
+        "term": "credit institutions",
+        "note": "Čubrović advocates state-backed institutions offering low-interest loans. The proposal illustrates an interwar debate in which public credit was seen as a way to reduce rural debt dependence."
+      }
+    ],
+    "notes_sr": [],
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "translation_sha256": "d373ef40e03cda78220c34bedf228daf93f6306d0c4d83023f4c4eaa9044891f",
+    "translation_source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22"
   },
   {
     "author_sr": "Милан Грол",
@@ -48819,6 +49180,354 @@
       {
         "term": "three hundred thousand persons",
         "note": "Tesla’s unverified rhetorical estimate of possible harm; not a report of an actual event."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false
+  },
+  {
+    "id": "T418",
+    "author_sr": "Никола Тесла",
+    "author_latn": "Nikola Tesla",
+    "birth": 1856,
+    "death": 1943,
+    "title_sr": "О Рендгеновим зрацима — најновији резултати",
+    "title_latn": "O Rendgenovim zracima — najnoviji rezultati",
+    "title_en": "On Roentgen Rays — Latest Results",
+    "date_or_collection": "1896",
+    "chronology_year": 1896,
+    "chronology_label_sr": "1896",
+    "chronology_label_en": "1896",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://en.wikisource.org/w/index.php?oldid=10797102",
+    "tier": "Scientific theory",
+    "category": "Natural sciences",
+    "topic": "Radiation physics",
+    "type": "naucni-rad",
+    "type_sr": "Naučni članak",
+    "type_en": "Scientific article",
+    "acquisition_status": "full_text",
+    "status": "Complete original authorial text and Serbian translation.",
+    "status_sr": "Целовит изворни ауторски текст и српски превод.",
+    "source_url": "https://en.wikisource.org/w/index.php?oldid=10797102",
+    "source_edition": "Electrical Review, 18 March 1896; distinct dated follow-up paper.",
+    "edition_reference_sr": "Nikola Tesla, On Roentgen Rays — Latest Results. Electrical Review, 18 March 1896; distinct dated follow-up paper.",
+    "edition_reference_en": "Nikola Tesla, On Roentgen Rays — Latest Results. Electrical Review, 18 March 1896; distinct dated follow-up paper.",
+    "edition_reference_source_url": "https://en.wikisource.org/wiki/On_Roentgen_Rays_(2)_-_Latest_Results",
+    "raw_source_url": "https://en.wikisource.org/w/index.php?oldid=10797102",
+    "raw_source_kind": "digital_transcription",
+    "revision_urls": "https://en.wikisource.org/w/index.php?oldid=10797102",
+    "raw_source_incomplete": false,
+    "editorial_status": "digital_transcription_light_cleanup",
+    "rights": "Original publication before 1931 in US; author died 1943, Serbian public domain. Wikisource transcription CC BY-SA 4.0; attribute revision history. https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_sr": "Историјски изворник; препис сарадника Wikisource-а, CC BY-SA 4.0.",
+    "reading_scope": "Complete original English authorial text from the cited historical publication and complete Serbian machine translation. Non-authorial editorial navigation excluded; source link retained.",
+    "reading_scope_sr": "Целовит ауторски текст на изворном енглеском и српски машински превод. Наведен је извор историјског издања.",
+    "filename": "corpus/sr/T418.txt",
+    "sr_path": "corpus/sr/T418.txt",
+    "en_path": "corpus/en/T418.txt",
+    "words": 1020,
+    "chars": 6450,
+    "bytes": 11715,
+    "sha256": "a1545dddfd2e7d5cf55a12f01e026d3eee01833818bded4aa7350f5b72f1d3fb",
+    "sr_sha256": "a1545dddfd2e7d5cf55a12f01e026d3eee01833818bded4aa7350f5b72f1d3fb",
+    "en_sha256": "786ab0426b9e84fc65bfbdae6a4cc0220a468034c3ce72f891ae4fc8b51f4e32",
+    "source_sha256": "786ab0426b9e84fc65bfbdae6a4cc0220a468034c3ce72f891ae4fc8b51f4e32",
+    "translation_source_sha256": "786ab0426b9e84fc65bfbdae6a4cc0220a468034c3ce72f891ae4fc8b51f4e32",
+    "translation_sha256": "a1545dddfd2e7d5cf55a12f01e026d3eee01833818bded4aa7350f5b72f1d3fb",
+    "original_language": "en",
+    "translation_language": "sr",
+    "translation_status": "complete",
+    "translation_attribution": "Complete Serbian machine translation from the original English (ChatGPT, 2026).",
+    "translation_attribution_sr": "Целовит машински превод са изворног енглеског на српски (ChatGPT, 2026).",
+    "translation_credit_en": "Serbian machine translation by ChatGPT (2026); English is the original.",
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026); енглески је изворник.",
+    "notes_sr": [
+      {
+        "term": "теорији материјалних честица у кретању",
+        "note": "Теслина хипотеза из 1896, пре утврђивања природе X-зрака. X-зраци су електромагнетно зрачење, а катодни зраци су снопови електрона."
+      },
+      {
+        "term": "болан потрес у оку",
+        "note": "Историјски опис непосредне изложености раним рендгенским цевима, пре успостављања савремене радиолошке заштите. Јонизујуће зрачење може оштетити ткива; ово није упутство за експеримент."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "theory of moving material particles",
+        "note": "Tesla’s early 1896 hypothesis predates the establishment of X-rays as electromagnetic radiation. Cathode rays are streams of electrons."
+      },
+      {
+        "term": "painful, shock in the eye",
+        "note": "This historical account predates modern radiation protection. Ionizing radiation can injure tissues; the historical experiment is not a safety recommendation."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false
+  },
+  {
+    "id": "T419",
+    "author_sr": "Никола Тесла",
+    "author_latn": "Nikola Tesla",
+    "birth": 1856,
+    "death": 1943,
+    "title_sr": "О прекидачима струје",
+    "title_latn": "O prekidačima struje",
+    "title_en": "On Current Interrupters",
+    "date_or_collection": "1899",
+    "chronology_year": 1899,
+    "chronology_label_sr": "1899",
+    "chronology_label_en": "1899",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://en.wikisource.org/w/index.php?oldid=15725310",
+    "tier": "Scientific theory",
+    "category": "Electrical engineering",
+    "topic": "Electrical physics and engineering",
+    "type": "naucni-rad",
+    "type_sr": "Naučni članak",
+    "type_en": "Scientific article",
+    "acquisition_status": "full_text",
+    "status": "Complete original authorial text and Serbian translation.",
+    "status_sr": "Целовит изворни ауторски текст и српски превод.",
+    "source_url": "https://en.wikisource.org/w/index.php?oldid=15725310",
+    "source_edition": "Electrical Review, 15 March 1899, p. 167.",
+    "edition_reference_sr": "Nikola Tesla, On Current Interrupters. Electrical Review, 15 March 1899, p. 167.",
+    "edition_reference_en": "Nikola Tesla, On Current Interrupters. Electrical Review, 15 March 1899, p. 167.",
+    "edition_reference_source_url": "https://en.wikisource.org/wiki/On_Current_Interrupters",
+    "raw_source_url": "https://en.wikisource.org/w/index.php?oldid=15725310",
+    "raw_source_kind": "digital_transcription",
+    "revision_urls": "https://en.wikisource.org/w/index.php?oldid=15725310",
+    "raw_source_incomplete": false,
+    "editorial_status": "digital_transcription_light_cleanup",
+    "rights": "Original publication before 1931 in US; author died 1943, Serbian public domain. Wikisource transcription CC BY-SA 4.0; attribute revision history. https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_sr": "Историјски изворник; препис сарадника Wikisource-а, CC BY-SA 4.0.",
+    "reading_scope": "Complete original English authorial text from the cited historical publication and complete Serbian machine translation. Non-authorial editorial navigation excluded; source link retained.",
+    "reading_scope_sr": "Целовит ауторски текст на изворном енглеском и српски машински превод. Наведен је извор историјског издања.",
+    "filename": "corpus/sr/T419.txt",
+    "sr_path": "corpus/sr/T419.txt",
+    "en_path": "corpus/en/T419.txt",
+    "words": 1180,
+    "chars": 7742,
+    "bytes": 14043,
+    "sha256": "60880f4304c8108c3f03c277df987aa606103a0275d56a7b74439fa6d857986f",
+    "sr_sha256": "60880f4304c8108c3f03c277df987aa606103a0275d56a7b74439fa6d857986f",
+    "en_sha256": "b87635d298d0bbc45f467e3a134dc6cea5b86db03959fd8cc8b45e7a128e20c0",
+    "source_sha256": "b87635d298d0bbc45f467e3a134dc6cea5b86db03959fd8cc8b45e7a128e20c0",
+    "translation_source_sha256": "b87635d298d0bbc45f467e3a134dc6cea5b86db03959fd8cc8b45e7a128e20c0",
+    "translation_sha256": "60880f4304c8108c3f03c277df987aa606103a0275d56a7b74439fa6d857986f",
+    "original_language": "en",
+    "translation_language": "sr",
+    "translation_status": "complete",
+    "translation_attribution": "Complete Serbian machine translation from the original English (ChatGPT, 2026).",
+    "translation_attribution_sr": "Целовит машински превод са изворног енглеског на српски (ChatGPT, 2026).",
+    "translation_credit_en": "Serbian machine translation by ChatGPT (2026); English is the original.",
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026); енглески је изворник.",
+    "notes_sr": [
+      {
+        "term": "обичан жарач",
+        "note": "Овим намерно апсурдним сликама Тесла исмева претерано одушевљење електролитичким прекидачем. Следећи пример са пилићима је сатира, не етички прихватљива нити безбедна пракса."
+      },
+      {
+        "term": "Киплинг",
+        "note": "Радјард Киплинг (1865–1936), британски писац. Тесла се позива на стихове као ироничан коментар међузависности."
+      },
+      {
+        "term": "електролитичком прекидачу",
+        "note": "Историјски прекидач струје за индукционе калемове; опис из 1899. укључује високе напоне, корозивне течности и живу и није савремено практично упутство."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "an ordinary poker",
+        "note": "Tesla is satirizing the enthusiasm surrounding the electrolytic interrupter; the subsequent example involving chickens is a deliberately absurd rhetorical device, not an ethical or safe experimental practice."
+      },
+      {
+        "term": "Kipling",
+        "note": "Rudyard Kipling (1865–1936), British writer; the verse is an ironic illustration of feedback."
+      },
+      {
+        "term": "electrolytic interrupter",
+        "note": "The historical current interrupter is discussed in the context of nineteenth-century induction coils. High voltage, corrosive liquids and mercury are dangerous; the historical description is not modern practical advice."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false
+  },
+  {
+    "id": "T420",
+    "author_sr": "Никола Тесла",
+    "author_latn": "Nikola Tesla",
+    "birth": 1856,
+    "death": 1943,
+    "title_sr": "Белешке о униполарном динаму",
+    "title_latn": "Beleške o unipolarnom dinamu",
+    "title_en": "Notes on a Unipolar Dynamo",
+    "date_or_collection": "1891",
+    "chronology_year": 1891,
+    "chronology_label_sr": "1891",
+    "chronology_label_en": "1891",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://en.wikisource.org/w/index.php?oldid=10797183",
+    "tier": "Scientific theory",
+    "category": "Electrical engineering",
+    "topic": "Electrical physics and engineering",
+    "type": "naucni-rad",
+    "type_sr": "Naučni članak",
+    "type_en": "Scientific article",
+    "acquisition_status": "full_text",
+    "status": "Complete original authorial text and Serbian translation.",
+    "status_sr": "Целовит изворни ауторски текст и српски превод.",
+    "source_url": "https://en.wikisource.org/w/index.php?oldid=10797183",
+    "source_edition": "Electrical Engineer (New York), 2 September 1891.",
+    "edition_reference_sr": "Nikola Tesla, Notes on a Unipolar Dynamo. Electrical Engineer (New York), 2 September 1891.",
+    "edition_reference_en": "Nikola Tesla, Notes on a Unipolar Dynamo. Electrical Engineer (New York), 2 September 1891.",
+    "edition_reference_source_url": "https://en.wikisource.org/wiki/Notes_on_a_Unipolar_Dynamo",
+    "raw_source_url": "https://en.wikisource.org/w/index.php?oldid=10797183",
+    "raw_source_kind": "digital_transcription",
+    "revision_urls": "https://en.wikisource.org/w/index.php?oldid=10797183",
+    "raw_source_incomplete": false,
+    "editorial_status": "digital_transcription_light_cleanup",
+    "rights": "Original publication before 1931 in US; author died 1943, Serbian public domain. Wikisource transcription CC BY-SA 4.0; attribute revision history. https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_sr": "Историјски изворник; препис сарадника Wikisource-а, CC BY-SA 4.0.",
+    "reading_scope": "Complete original English authorial text from the cited historical publication and complete Serbian machine translation. Non-authorial editorial navigation excluded; source link retained.",
+    "reading_scope_sr": "Целовит ауторски текст на изворном енглеском и српски машински превод. Наведен је извор историјског издања.",
+    "filename": "corpus/sr/T420.txt",
+    "sr_path": "corpus/sr/T420.txt",
+    "en_path": "corpus/en/T420.txt",
+    "words": 1966,
+    "chars": 11938,
+    "bytes": 21550,
+    "sha256": "543f6a0f589fb201219e0de6d15289ebe9e9044d7ef942e98f6e83d918edadd2",
+    "sr_sha256": "543f6a0f589fb201219e0de6d15289ebe9e9044d7ef942e98f6e83d918edadd2",
+    "en_sha256": "35c27d04f9211016e280df536831de73d3724f24cc88d662d24adbf2a312aced",
+    "source_sha256": "35c27d04f9211016e280df536831de73d3724f24cc88d662d24adbf2a312aced",
+    "translation_source_sha256": "35c27d04f9211016e280df536831de73d3724f24cc88d662d24adbf2a312aced",
+    "translation_sha256": "543f6a0f589fb201219e0de6d15289ebe9e9044d7ef942e98f6e83d918edadd2",
+    "original_language": "en",
+    "translation_language": "sr",
+    "translation_status": "complete",
+    "translation_attribution": "Complete Serbian machine translation from the original English (ChatGPT, 2026).",
+    "translation_attribution_sr": "Целовит машински превод са изворног енглеског на српски (ChatGPT, 2026).",
+    "translation_credit_en": "Serbian machine translation by ChatGPT (2026); English is the original.",
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026); енглески је изворник.",
+    "notes_sr": [
+      {
+        "term": "Фарадејев оглед",
+        "note": "Фарадејев диск из 1831. један је од првих хомополарних генератора; проводни диск који се окреће у магнетном пољу ствара електромоторну силу између осе и обода."
+      },
+      {
+        "term": "Форбсовог униполарног динама",
+        "note": "Џорџ Форбс (1849–1936), британски електроинжењер, развијао је хомополарне генераторе."
+      },
+      {
+        "term": "900 фунти",
+        "note": "Историјска мера силе на наведеној ременици, а не савремени исказ обртног момента у њутн-метрима."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "experiment of Faraday",
+        "note": "Faraday’s disk (1831) was an early homopolar generator, inducing electromotive force between the axle and rim of a conducting disk rotating in a magnetic field."
+      },
+      {
+        "term": "Forbes unipolar dynamo",
+        "note": "George Forbes (1849–1936), a British electrical engineer, developed homopolar generators."
+      },
+      {
+        "term": "900 lbs.",
+        "note": "Historical force reading at the specified pulley, not a direct modern SI torque figure."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false
+  },
+  {
+    "id": "T421",
+    "author_sr": "Никола Тесла",
+    "author_latn": "Nikola Tesla",
+    "birth": 1856,
+    "death": 1943,
+    "title_sr": "О Рендгеновим зрацима",
+    "title_latn": "O Rendgenovim zracima",
+    "title_en": "On Roentgen Rays",
+    "date_or_collection": "1896",
+    "chronology_year": 1896,
+    "chronology_label_sr": "1896",
+    "chronology_label_en": "1896",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://en.wikisource.org/w/index.php?oldid=10797103",
+    "tier": "Scientific theory",
+    "category": "Natural sciences",
+    "topic": "Radiation physics",
+    "type": "naucni-rad",
+    "type_sr": "Naučni članak",
+    "type_en": "Scientific article",
+    "acquisition_status": "full_text",
+    "status": "Complete original authorial text and Serbian translation.",
+    "status_sr": "Целовит изворни ауторски текст и српски превод.",
+    "source_url": "https://en.wikisource.org/w/index.php?oldid=10797103",
+    "source_edition": "Electrical Review, 11 March 1896.",
+    "edition_reference_sr": "Nikola Tesla, On Roentgen Rays. Electrical Review, 11 March 1896.",
+    "edition_reference_en": "Nikola Tesla, On Roentgen Rays. Electrical Review, 11 March 1896.",
+    "edition_reference_source_url": "https://en.wikisource.org/wiki/On_Roentgen_Rays_(1)",
+    "raw_source_url": "https://en.wikisource.org/w/index.php?oldid=10797103",
+    "raw_source_kind": "digital_transcription",
+    "revision_urls": "https://en.wikisource.org/w/index.php?oldid=10797103",
+    "raw_source_incomplete": false,
+    "editorial_status": "digital_transcription_light_cleanup",
+    "rights": "Original publication before 1931 in US; author died 1943, Serbian public domain. Wikisource transcription CC BY-SA 4.0; attribute revision history. https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_sr": "Историјски изворник; препис сарадника Wikisource-а, CC BY-SA 4.0.",
+    "reading_scope": "Complete original English authorial text from the cited historical publication and complete Serbian machine translation. Non-authorial editorial navigation excluded; source link retained.",
+    "reading_scope_sr": "Целовит ауторски текст на изворном енглеском и српски машински превод. Наведен је извор историјског издања.",
+    "filename": "corpus/sr/T421.txt",
+    "sr_path": "corpus/sr/T421.txt",
+    "en_path": "corpus/en/T421.txt",
+    "words": 2028,
+    "chars": 13194,
+    "bytes": 24100,
+    "sha256": "b09a9bbc50f72bb687e9eb7ce1028ae552e59fd9e019b87922268651a91da7df",
+    "sr_sha256": "b09a9bbc50f72bb687e9eb7ce1028ae552e59fd9e019b87922268651a91da7df",
+    "en_sha256": "2887c359eec102b5e44e0387aeeb1239c14fc7851d98682d890550b6fdb9cf28",
+    "source_sha256": "2887c359eec102b5e44e0387aeeb1239c14fc7851d98682d890550b6fdb9cf28",
+    "translation_source_sha256": "2887c359eec102b5e44e0387aeeb1239c14fc7851d98682d890550b6fdb9cf28",
+    "translation_sha256": "b09a9bbc50f72bb687e9eb7ce1028ae552e59fd9e019b87922268651a91da7df",
+    "original_language": "en",
+    "translation_language": "sr",
+    "translation_status": "complete",
+    "translation_attribution": "Complete Serbian machine translation from the original English (ChatGPT, 2026).",
+    "translation_attribution_sr": "Целовит машински превод са изворног енглеског на српски (ChatGPT, 2026).",
+    "translation_credit_en": "Serbian machine translation by ChatGPT (2026); English is the original.",
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026); енглески је изворник.",
+    "notes_sr": [
+      {
+        "term": "Асмодеја",
+        "note": "Асмодеј, демон у јеврејском и европском предању; овде књижевна алузија на натприродно биће ослобођено из тесног заточеништва."
+      },
+      {
+        "term": "Круксову сијалицу",
+        "note": "Круксова вакуумска цев, развијена у 19. веку за испитивање пражњења у разређеним гасовима."
+      },
+      {
+        "term": "млазом материјалних честица",
+        "note": "Тесла износи хипотезу из 1896. године, пре него што је утврђена електромагнетна природа X-зрака. Катодне зраке чини сноп електрона."
+      },
+      {
+        "term": "Излагањем главе снажном зрачењу",
+        "note": "Ово су историјска запажања из времена пре савремене радиолошке заштите, а не медицински потврђени ефекти или препорука. Излагање јонизујућем зрачењу може бити веома штетно."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "grateful Asmodeus",
+        "note": "Asmodeus is a supernatural figure of Jewish and European tradition; Tesla uses the literary image of a being freed from its confinement."
+      },
+      {
+        "term": "stream of material particles",
+        "note": "This is Tesla’s hypothesis from 1896. X-rays are electromagnetic radiation, whereas cathode rays are electron streams."
+      },
+      {
+        "term": "exposing the head to a powerful radiation",
+        "note": "The historical experiments predate modern radiation protection. The subjective effects reported here are not established medical effects or advice; exposure to ionizing radiation can harm tissues."
       }
     ],
     "ocr_uncertain": false,
