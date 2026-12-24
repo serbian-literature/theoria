@@ -1,11 +1,12 @@
 const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
 const registry=JSON.parse(fs.readFileSync('corpus/authors.json'));
 const catalogue=JSON.parse(fs.readFileSync('corpus/catalogue.json'));
+const external=JSON.parse(fs.readFileSync('corpus/external-works.json'));
 const app=fs.readFileSync('app.js','utf8').replace(/\nstart\(\);\s*$/,'\n');
 const nodes=new Map(),el=s=>{if(!nodes.has(s))nodes.set(s,{innerHTML:'',textContent:'',className:'',value:'',classList:{remove(){},toggle(){}}});return nodes.get(s)};
-const ctx=vm.createContext({document:{querySelector:el,addEventListener(){},documentElement:{}},window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,console,registry,catalogue});
+const ctx=vm.createContext({document:{querySelector:el,addEventListener(){},documentElement:{}},window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,console,registry,catalogue,external});
 vm.runInContext(app,ctx);
-const e=x=>vm.runInContext(x,ctx);e('works=catalogue;authorProfiles=registry');
+const e=x=>vm.runInContext(x,ctx);e('works=catalogue;authorProfiles=registry;externalWorks=external');
 let total=0;
 for(const p of registry){
  for(const [lang,script]of [['sr','Cyrl'],['sr','Latn'],['en','Latn']]){

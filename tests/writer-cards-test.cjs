@@ -52,6 +52,10 @@ assert(!run('portraitMarkup("Ime Prezime",null)').includes('<img'));
 if(actual){
  assert.equal(new Set(registry.map(p=>p.author)).size,registry.length);
  assert.deepEqual(new Set(registry.map(p=>p.author)),new Set(names));
+ for(const name of ['Isidora Sekulić','Bogdan Gavrilović']){
+  const p=registry.find(p=>p.author===name);assert(p?.portrait_path&&fs.existsSync(p.portrait_path));
+  assert(run('writerCard('+JSON.stringify(name)+')').includes('src="'+p.portrait_path+'"'));
+ }
  const images=registry.filter(p=>p.portrait_path);
  for(const p of images){
   assert.equal(run('portraitPath('+JSON.stringify(p)+')'),p.portrait_path);

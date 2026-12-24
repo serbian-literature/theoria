@@ -46,14 +46,11 @@
     "birth": "1864",
     "death": "1947",
     "lifespan_source_url": "https://poincare.matf.bg.ac.rs/~ncd/Bogdan_Gavrilovic_VirtBibl/Biografija-duga.htm",
-    "portrait_path": "",
-    "portrait_source_url": "https://misanuarc.omeka.net/items/show/119",
-    "portrait_credit": "SANU Library, SANU-F 199, 199/1; link only, rights not established for republication.",
-    "portrait_license": "Not cleared for republication; external link only",
-    "portrait_credit_sr": "Biblioteka SANU, SANU-F 199, 199/1; samo veza ka izvoru.",
-    "portrait_credit_en": "SASA Library, SASA-F 199, 199/1; external source only.",
-    "portrait_license_sr": "Nije utvrđeno pravo ponovnog objavljivanja",
-    "portrait_license_en": "Reuse clearance not established",
+    "portrait_path": "art/authors/bogdan-gavrilovic.jpg",
+    "portrait_source_url": "https://www.ncd.matf.bg.ac.rs/issues/33/NCD33001.pdf#page=2",
+    "portrait_credit": "Bela Čikoš-Sesija, Portret Bogdana Gavrilovića (1924); reprodukcija: Pregled NCD, 33 (2018), str. 2.",
+    "portrait_credit_sr": "Bela Čikoš-Sesija, Portret Bogdana Gavrilovića (1924); reprodukcija: Pregled NCD, 33 (2018), str. 2.",
+    "portrait_credit_en": "Bela Čikoš-Sesija, Portrait of Bogdan Gavrilović (1924); reproduction: Review of the NCD, 33 (2018), p. 2.",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/gavrilovic-bogdan/",
@@ -74,6 +71,11 @@
         "url": "https://misanuarc.omeka.net/items/show/119",
         "label_sr": "Biblioteka SANU — istorijski portret",
         "label_en": "SASA Library — historical portrait"
+      },
+      {
+        "url": "https://www.bg.ac.rs/files/sr/univerzitet/zaduzbine/Zaduzbinar/Br5.pdf#page=31",
+        "label_sr": "Univerzitet u Beogradu — autor i godina portreta",
+        "label_en": "University of Belgrade — portrait artist and date"
       }
     ],
     "biography_sr": {
@@ -319,11 +321,11 @@
     "author": "Isidora Sekulić",
     "birth": "1877",
     "death": "1958",
-    "portrait_path": "",
-    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Isidora_Sekulic.jpg",
-    "portrait_credit": "Isidora Sekulić, oko 1900, fotografija nepoznatog autora; Wikimedia Commons.",
-    "portrait_credit_sr": "Isidora Sekulić, oko 1900, fotografija nepoznatog autora; Wikimedia Commons.",
-    "portrait_credit_en": "Isidora Sekulić, c. 1900, photographer unknown; Wikimedia Commons.",
+    "portrait_path": "art/authors/isidora-sekulic.jpg",
+    "portrait_source_url": "https://archive.org/details/nylaende1920/page/n362/mode/1up",
+    "portrait_credit": "Nepotpisana fotografija, Nylænde, br. 23, 1. decembar 1920, str. 353; Nacionalna biblioteka Norveške (isečak).",
+    "portrait_credit_sr": "Nepotpisana fotografija, Nylænde, br. 23, 1. decembar 1920, str. 353; Nacionalna biblioteka Norveške (isečak).",
+    "portrait_credit_en": "Unattributed photograph, Nylænde, no. 23, 1 December 1920, p. 353; National Library of Norway (detail).",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/sekulic-isidora/",
     "biography_links": [
       {
