@@ -234,6 +234,24 @@
     "region": "World"
   },
   {
+    "year": 1866,
+    "scope": "sr",
+    "event_sr": "Osnivanje Ujedinjene omladine srpske u Novom Sadu",
+    "event_en": "The United Serbian Youth is founded in Novi Sad",
+    "source_url": "https://srpskaenciklopedija.rs/books/slovo-dj/page/djacke-druzine",
+    "source_label": "Srpska enciklopedija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1866,
+    "scope": "world",
+    "event_sr": "Pruska pobeđuje Austriju u bici kod Sadove",
+    "event_en": "Prussia defeats Austria at the Battle of Königgrätz",
+    "source_url": "https://www.dhm.de/en/exhibitions/archive/2016/focus-koeniggraetz/",
+    "source_label": "Deutsches Historisches Museum",
+    "region": "World"
+  },
+  {
     "year": 1868,
     "event_sr": "Kovanje prvog modernog srpskog novca",
     "event_en": "Minting of modern Serbian coinage begins",
@@ -339,6 +357,24 @@
     "event_en": "The General Act of the Berlin Conference on the colonisation of Africa is signed",
     "source_url": "https://sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885-0",
     "source_label": "South African History Online (General Act of the Berlin Conference)",
+    "region": "World"
+  },
+  {
+    "year": 1895,
+    "scope": "sr",
+    "event_sr": "Osnivanje Saveza srpskih zemljoradničkih zadruga",
+    "event_en": "The Association of Serbian Agricultural Cooperatives is founded",
+    "source_url": "https://publikacije.stat.gov.rs/G2025/pdf/G202512001.pdf#page=13",
+    "source_label": "Republički zavod za statistiku",
+    "region": "Serbia"
+  },
+  {
+    "year": 1895,
+    "scope": "world",
+    "event_sr": "Prva javna projekcija filmova braće Limijer uz naplatu ulaznica u Parizu",
+    "event_en": "The Lumière brothers hold their first paid public film screening in Paris",
+    "source_url": "https://visitmuseum.gencat.cat/en/museum/museu-del-cinema-col-leccio-tomas-mallol/tour/els-germans-lumiere",
+    "source_label": "Museu del Cinema",
     "region": "World"
   },
   {

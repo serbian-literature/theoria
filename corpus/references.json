@@ -205,9 +205,12 @@
     "target_author": "Dositej Obradović",
     "work_id": "T269",
     "kind": "mention",
-    "quote_sr": "Са изузетком Доситија и проте Матије који су\nдобили по један чланак или реценсију, може се\nрећи да ни о једном нашем књижевнику Вила\nније говорила с пажњом и студијом.",
-    "source_path": "corpus/sr/T269.txt",
-    "source_sha256": "776ca3b430d5109b4fae5e7e5fac18d614957d5f2aa8db98a58f43dafa23a9b2"
+    "quote_sr": "Са изузетком Доситија и проте Матије који су добили по један чланак или реценсију, може се рећи да ни о једном нашем књижевнику Вила није говорила с пажњом и студијом.",
+    "source_path": "corpus/sr_reading/T269.txt",
+    "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+    "quote_en": "With the exception of Dositej and Archpriest Matija, who received an article or review each, one might say that Vila discussed none of our men of letters with care and study.",
+    "en_path": "corpus/en/T269.txt",
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
   },
   {
     "id": "ref-t272-0c2d6ac97407",
@@ -475,9 +478,12 @@
     "target_author": "Jovan Hadžić",
     "work_id": "T269",
     "kind": "mention",
-    "quote_sr": "У то доба, класицизам је био\nсасвим одбачен; и то је ваљада био један од\nрезултата победе националног Вука над класи-\nчарем Светићем.",
-    "source_path": "corpus/sr/T269.txt",
-    "source_sha256": "776ca3b430d5109b4fae5e7e5fac18d614957d5f2aa8db98a58f43dafa23a9b2"
+    "quote_sr": "У то доба, класицизам је био сасвим одбачен; и то је ваљада био један од резултата победе националног Вука над класичарем Светићем.",
+    "source_path": "corpus/sr_reading/T269.txt",
+    "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+    "quote_en": "At that time classicism had been completely rejected; this was presumably one result of the victory of the national-minded Vuk over the classicist Svetić.",
+    "en_path": "corpus/en/T269.txt",
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
   },
   {
     "id": "ref-t272-7fd90ebe35f0",
@@ -1205,9 +1211,12 @@
     "target_author": "Svetozar Marković",
     "work_id": "T269",
     "kind": "mention",
-    "quote_sr": "Светозар\nМарковић није у њој написао ни једне речи, и\nако се већ почео јављати у другим листовима;\nисти је случај с Владимиром јовановићем, и Све-\nтозаром Милетићем.",
-    "source_path": "corpus/sr/T269.txt",
-    "source_sha256": "776ca3b430d5109b4fae5e7e5fac18d614957d5f2aa8db98a58f43dafa23a9b2"
+    "quote_sr": "Светозар Марковић није у њој написао ни једне речи, и ако се већ почео јављати у другим листовима; исти је случај с Владимиром Јовановићем, и Светозаром Милетићем.",
+    "source_path": "corpus/sr_reading/T269.txt",
+    "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+    "quote_en": "Svetozar Marković did not write a single word in it, although he had already begun to appear in other papers; the same was true of Vladimir Jovanović and Svetozar Miletić.",
+    "en_path": "corpus/en/T269.txt",
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
   },
   {
     "id": "ref-t275-e250908cabc9",
@@ -1417,9 +1426,12 @@
     "target_author": "Vuk Stefanović Karadžić",
     "work_id": "T269",
     "kind": "mention",
-    "quote_sr": "Познато је, међутим, колико је Вила\nбила присталица Вукова правописа.",
-    "source_path": "corpus/sr/T269.txt",
-    "source_sha256": "776ca3b430d5109b4fae5e7e5fac18d614957d5f2aa8db98a58f43dafa23a9b2"
+    "quote_sr": "Познато је, међутим, колико је Вила била присталица Вукова правописа.",
+    "source_path": "corpus/sr_reading/T269.txt",
+    "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+    "quote_en": "It is well known, however, how strongly Vila supported Vuk's orthography.",
+    "en_path": "corpus/en/T269.txt",
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
   },
   {
     "id": "ref-t270-8e278989e8c9",
@@ -1769,5 +1781,44 @@
     "quote_en": "Alongside this word, царинар is also spoken today; it is the word from which царинарница was derived. But Vuk chose цариник as the more usual and more pleasing form, and introduced it even into Holy Scripture.",
     "en_path": "corpus/en/T281.txt",
     "en_sha256": "3bafb213b5c65e35a5589b37e6f3348212887803015e3459269232da0e95efd8"
+  },
+  {
+    "id": "ref-t269-ad734d089fa3",
+    "source_author": "Pavle Popović",
+    "target_author": "Stojan Novaković",
+    "work_id": "T269",
+    "kind": "mention",
+    "quote_sr": "Почетком 1865, Стојан Новаковић је кренуо Вилу и држао је четири године, до краја 1868, кад је престала.",
+    "quote_en": "Early in 1865, Stojan Novaković launched Vila and kept it going for four years, until the end of 1868, when it ceased publication.",
+    "source_path": "corpus/sr_reading/T269.txt",
+    "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+    "en_path": "corpus/en/T269.txt",
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+  },
+  {
+    "id": "ref-t287-9e40f7b8fe94",
+    "source_author": "Milan Kujundžić Aberdar",
+    "target_author": "Dositej Obradović",
+    "work_id": "T287",
+    "kind": "citation",
+    "quote_sr": "1. — Није тако давно минуло пола века како је Доситије отворио прву школу београдску, отворио је расправом својом о „поштовању које смо науци дужни.“",
+    "quote_en": "1. — It is not so long since half a century elapsed from the time when Dositej opened the first school in Belgrade, inaugurating it with his discourse on “The Respect We Owe to Learning.”",
+    "source_path": "corpus/sr/T287.txt",
+    "source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
+    "en_path": "corpus/en/T287.txt",
+    "en_sha256": "fe3edf5197796be07d693ff78db810525a4bbcf15fe6229e6f1d594c2ce2a645"
+  },
+  {
+    "id": "ref-t269-977c99977f4d",
+    "source_author": "Pavle Popović",
+    "target_author": "Milan Kujundžić Aberdar",
+    "work_id": "T269",
+    "kind": "citation",
+    "quote_sr": "Три су професора уступила своја уводна предавања Вили у години 1866: Кујунџић Свет хармоније, Гершић Нешто о правништву уопште и М. Јовановић Природна наука у служби законодавства.",
+    "quote_en": "Three professors made their introductory lectures available to Vila in 1866: Kujundžić's The World of Harmony, Geršić's Something on Jurisprudence in General and M. Jovanović's Natural Science in the Service of Legislation.",
+    "source_path": "corpus/sr_reading/T269.txt",
+    "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+    "en_path": "corpus/en/T269.txt",
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
   }
 ]

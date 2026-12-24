@@ -458,5 +458,43 @@
         "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
       }
     ]
+  },
+  {
+    "id": "cvijic-govori-i-clanci",
+    "author": "Jovan Cvijić",
+    "title_sr": "Govori i članci",
+    "title_en": "Speeches and Articles",
+    "edition": "1921–1923",
+    "source_url": "https://archive.org/details/govoriilanci0000cvij",
+    "sections": [
+      {
+        "label_sr": "Knjiga IV · 1923",
+        "label_en": "Volume IV · 1923",
+        "work_ids": [
+          "T283",
+          "T284"
+        ],
+        "source_url": "https://archive.org/details/govoriilanci0000cvij"
+      }
+    ]
+  },
+  {
+    "id": "novakovic-balkanska-pitanja",
+    "author": "Stojan Novaković",
+    "title_sr": "Balkanska pitanja i manje istorijsko-političke beleške o Balkanskom poluostrvu",
+    "title_en": "Balkan Questions and Shorter Historical and Political Notes on the Balkan Peninsula",
+    "edition": "1906",
+    "source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf",
+    "sections": [
+      {
+        "label_sr": "Izdanje iz 1906. godine",
+        "label_en": "1906 edition",
+        "work_ids": [
+          "T285",
+          "T286"
+        ],
+        "source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf"
+      }
+    ]
   }
 ]

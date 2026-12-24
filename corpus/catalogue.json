@@ -23430,8 +23430,8 @@
     "category": "Literary history and methodology",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
-    "quality": "Complete OCR/text extraction of published work; verify against print",
+    "status": "Complete historical text, manually collated and translated.",
+    "quality": "Manual collation of complete historical printed edition.",
     "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
     "source_edition": "Из књижевности, collected independently published studies, 1926; PDF pages 207–229",
     "revision_urls": "",
@@ -23442,14 +23442,14 @@
     "bytes": 63186,
     "sha256": "776ca3b430d5109b4fae5e7e5fac18d614957d5f2aa8db98a58f43dafa23a9b2",
     "sr_path": "corpus/sr/T269.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T269.txt",
+    "translation_status": "complete",
     "source_sha256": "0b86796a4cc3eb9bb7e69b601feabc26df0a3e8c85db00308437e0b9e2877639",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
-    "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
-    "quality_sr": "Celovit OCR ili tekst izdvojen iz objavljenog dela; proveriti prema štampanom izdanju.",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "All 23 consecutive pages (printed 197–219; PDF 207–229), all four author notes, verse and colophon; indistinct note reference p. 213 resolved against Skerlić (1906), p. 252.",
+    "status_sr": "Celovito delo i prevod; prepis proveren prema istorijskom izdanju.",
+    "editorial_note_sr": "Svih 23 strane (štampane 197–219; PDF 207–229), sve četiri napomene autora, stihovi i podatak o prvom izdanju; nejasan bibliografski podatak na str. 213 potvrđen u Skerlićevom delu (1906), str. 252.",
+    "quality_sr": "Ručni pregled celovitog istorijskog izdanja.",
     "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
     "chronology_year": 1921,
     "chronology_label_sr": "1921 · objava",
@@ -23463,14 +23463,181 @@
     "raw_source_kind": "scan",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Из књижевности III, 1926, PDF str. 207–229.",
-    "edition_reference_en": "Iz književnosti III, 1926, PDF pp. 207–229.",
-    "edition_reference_reading_sha256": "",
+    "edition_reference_sr": "Павле Поповић, Из књижевности III, Београд, 1926, стр. 197–219; првобитно Српски књижевни гласник, н. с. IV, 16. септембра и 1. октобра 1921.",
+    "edition_reference_en": "Pavle Popović, From Literature III, Belgrade, 1926, pp. 197–219; originally Srpski književni glasnik, new series IV, 16 September and 1 October 1921.",
+    "edition_reference_reading_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "notes_en": [
+      {
+        "term": "Vila",
+        "note": "Vila (Fairy) was the Belgrade periodical founded and edited by Stojan Novaković, published from 1865 to 1868."
+      },
+      {
+        "term": "Youth movement",
+        "note": "The references are to the Serbian Omladina movement, notably the United Serbian Youth (Ujedinjena omladina srpska), founded in Novi Sad in 1866; it linked Serbian student and cultural societies across state borders."
+      },
+      {
+        "term": "Higher School",
+        "note": "The Belgrade Velika škola was the institutional predecessor of the University of Belgrade."
+      },
+      {
+        "term": "Pobratimstvo",
+        "note": "Here the name designates the Belgrade student association, not simply the customary institution of ritual brotherhood."
+      },
+      {
+        "term": "Pest",
+        "note": "Pest was then a separate city; it later united with Buda and Óbuda to form Budapest."
+      },
+      {
+        "term": "Gusle Players",
+        "note": "The gusle is a bowed, traditionally one-stringed instrument used to accompany the recitation of South Slavic epic poetry."
+      },
+      {
+        "term": "Pressburg",
+        "note": "The historical German name for present-day Bratislava, called Požun in the source."
+      },
+      {
+        "term": "gymnasium",
+        "note": "Here, a secondary school offering a classical academic curriculum, not a sports facility."
+      },
+      {
+        "term": "Bečkerek",
+        "note": "Veliki Bečkerek, now Zrenjanin in Serbia."
+      },
+      {
+        "term": "Serbian Learned Society",
+        "note": "Srpsko učeno društvo, established in 1864, succeeded the Society of Serbian Letters and preceded the Serbian Royal Academy."
+      },
+      {
+        "term": "syngellos",
+        "note": "A monastic ecclesiastical rank in the Eastern Orthodox Church. Karlovci was the seat of the Serbian Orthodox metropolitanate, then within the Habsburg lands."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj, Serbian poet, physician and editor. His literary pseudonym Zmaj (Dragon) is retained."
+      },
+      {
+        "term": "Sterija",
+        "note": "Jovan Sterija Popović, playwright and educator, one of the central figures of nineteenth-century Serbian literature and theatre."
+      },
+      {
+        "term": "Glasnik",
+        "note": "Here the journal of the Serbian Learned Society, not Srpski književni glasnik, a later literary periodical."
+      },
+      {
+        "term": "Prince Mihailo",
+        "note": "Mihailo Obrenović, ruler of the Principality of Serbia in 1839–1842 and 1860–1868. Serbia at this time was an autonomous principality under Ottoman suzerainty."
+      },
+      {
+        "term": "the last Obrenović",
+        "note": "King Aleksandar Obrenović (reigned 1889–1903); the subsequent kings Petar and Aleksandar were of the Karađorđević dynasty."
+      },
+      {
+        "term": "Regency",
+        "note": "After Mihailo’s death in 1868, a regency administered Serbia during Milan Obrenović’s minority until 1872."
+      },
+      {
+        "term": "Pančevo",
+        "note": "In the period under discussion, Pančevo was in the Habsburg lands rather than the Principality of Serbia."
+      },
+      {
+        "term": "Prince Nikola",
+        "note": "Nikola I Petrović-Njegoš, ruler of Montenegro from 1860 to 1918, initially as prince and later king."
+      },
+      {
+        "term": "Ljubiša",
+        "note": "Stefan Mitrov Ljubiša, writer whose tales draw on the Adriatic and Montenegrin oral traditions."
+      },
+      {
+        "term": "Starčević and Kvaternik",
+        "note": "Ante Starčević and Eugen Kvaternik, figures associated with Croatian Party of Rights politics. Popović’s appraisal of their theories reflects his own political judgement."
+      },
+      {
+        "term": "the language of Macedonia",
+        "note": "Popović describes a historical debate over the language and nationality of Macedonia. This passage is not a modern linguistic classification."
+      },
+      {
+        "term": "Vienac",
+        "note": "The Croatian literary and cultural periodical established in Zagreb in 1869, now generally written Vijenac."
+      },
+      {
+        "term": "Vuk's orthography",
+        "note": "Vuk Stefanović Karadžić’s phonemic Serbian spelling reform was the subject of a nineteenth-century dispute over literary language. The official restrictions described here were removed in 1868."
+      },
+      {
+        "term": "Marko Vovchok",
+        "note": "Literary pseudonym of Mariia Vilinska (1833–1907), a Ukrainian prose writer, whose tales about rural life travelled widely in translation."
+      },
+      {
+        "term": "Vidarbha Bhima",
+        "note": "The verse retells part of the Mahabharata tale of Nala and Damayanti, whose father is King Bhima of Vidarbha. The Serbian translation uses the forms Vidarf, Fim and Damajanta; the English uses their familiar Sanskrit-derived forms."
+      },
+      {
+        "term": "Svetić",
+        "note": "The pen name Miloš Svetić was used by Jovan Hadžić, prominent opponent of Vuk Karadžić’s orthographic and language reform."
+      },
+      {
+        "term": "Archpriest Matija",
+        "note": "Matija Nenadović (1777–1854), priest, diplomat and leader of the First Serbian Uprising, known for his memoirs."
+      },
+      {
+        "term": "Branko",
+        "note": "Branko Radičević, poet associated with Vuk’s literary-language reform."
+      },
+      {
+        "term": "Schleicher",
+        "note": "August Schleicher applied evolutionary analogies and family-tree models to the study of historical languages. The analogies with biological species are a nineteenth-century intellectual position."
+      },
+      {
+        "term": "Buckle",
+        "note": "Henry Thomas Buckle (1821–1862), author of the unfinished History of Civilization in England, sought regularities and principles governing historical development. Popović considers his considerable influence on nineteenth-century Serbian intellectual life."
+      },
+      {
+        "term": "Draper",
+        "note": "John William Draper (1811–1882), American scientist of English birth. Popović gives 1862 as the publication year; the English work is ordinarily catalogued as History of the Intellectual Development of Europe (1863). The source’s date is retained."
+      },
+      {
+        "term": "Taine",
+        "note": "Hippolyte Taine, French historian and critic, whose method linked literature to historical and social conditions; unlike Buckle, his work directly addressed literary history."
+      },
+      {
+        "term": "had no taste, nor much judgement",
+        "note": "The English quotations in this paragraph are rendered back into English from Popović’s Serbian wording, not presented as independently verified verbatim quotations from the English editions cited in his note."
+      },
+      {
+        "term": "monstrum scientiarum",
+        "note": "The Latin phrase signifies a prodigy of scholarly knowledge; here Popović invokes the extraordinary breadth of Buckle’s reading."
+      },
+      {
+        "term": "stara načela",
+        "note": "The Serbian translation means old principles, not old institutions. Popović keeps the original English wording to illustrate the translator’s error."
+      },
+      {
+        "term": "southern dialect",
+        "note": "Here Popović refers to the nineteenth-century Serbian literary-language debate about eastern (Ekavian) and southern (Ijekavian) pronunciation. The sardonic example contrasts two historical spellings of the adjective English. These forms are retained rather than replaced with modern equivalents."
+      }
+    ],
+    "title_en": "An Old Literary Periodical (Vila, 1865–1868)",
+    "reading_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+    "reading_scope": "All 23 consecutive pages (printed 197–219; PDF 207–229), all four author notes, verse and colophon; indistinct note reference p. 213 resolved against Skerlić (1906), p. 252.",
+    "reading_scope_sr": "Svih 23 strane (štampane 197–219; PDF 207–229), sve četiri napomene autora, stihovi i podatak o prvom izdanju; nejasan bibliografski podatak na str. 213 potvrđen u Skerlićevom delu (1906), str. 252.",
+    "ocr_uncertain": false,
+    "facsimile_urls": [
+      "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf"
+    ],
+    "translation_attribution": "Complete AI-assisted English translation, proofread against complete manually collated Serbian text; author’s apparatus retained.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora.",
+    "sr_reading_path": "corpus/sr_reading/T269.txt",
+    "reading_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+    "reading_words": 5950,
+    "reading_chars": 34801,
+    "reading_bytes": 62175,
+    "translation_source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+    "translation_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
   },
   {
     "id": "T278",
@@ -27580,8 +27747,8 @@
     "category": "Folklore, myth, religious theory",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
-    "quality": "PDF conversion; transcription seems readable, not collated",
+    "status": "Complete historical text, manually collated and translated.",
+    "quality": "Manual collation of complete historical printed edition.",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
     "revision_urls": "",
@@ -27592,14 +27759,14 @@
     "bytes": 105036,
     "sha256": "aa925873e453d258fb46547404166e96c1bf8f32b1d9ad6c367724a36abc5e4d",
     "sr_path": "corpus/sr/T157.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T157.txt",
+    "translation_status": "complete",
     "source_sha256": "69d88e9e819304d54b8ef189a79e66c8a88a58c339f7d4c7e3500cc7c2b90582",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
-    "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
-    "quality_sr": "Tekst konvertovan iz PDF-a; prepis deluje čitljivo, ali nije upoređen sa izdanjem.",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Complete first edition narrative pp. 1–24 and all 18 author notes on pp. 169–171; errata p. 180 checked. Blurred p. 16 checked against a later witness; Greek accents and certain printed references remain uncertain.",
+    "status_sr": "Celovito delo i prevod; prepis proveren prema istorijskom izdanju.",
+    "editorial_note_sr": "Celovito prvo izdanje, str. 1–24 i svih 18 napomena autora na str. 169–171; proveren spisak ispravki na str. 180. Pojedina mesta na str. 16 i grčki akcenti ostaju nesigurni.",
+    "quality_sr": "Ručni pregled celovitog istorijskog izdanja.",
     "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
     "chronology_year": 1924,
     "chronology_label_sr": "1924 · godina izdanja",
@@ -27616,16 +27783,328 @@
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
     ],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "edition_reference_en": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "edition_reference_reading_sha256": "",
-    "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "edition_additional_urls": [
-      "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ],
+    "edition_reference_sr": "Веселин Чајкановић, Студије из религије и фолклора, Српски етнографски зборник XXXI, Београд, 1924, стр. 1–24 и напомене стр. 169–171.",
+    "edition_reference_en": "Veselin Čajkanović, Studies in Religion and Folklore, Serbian Ethnographical Collection XXXI, Belgrade, 1924, pp. 1–24 and author notes pp. 169–171.",
+    "edition_reference_reading_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
+    "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "notes_en": [
+      {
+        "term": "primitive stage of development",
+        "note": "Čajkanović uses the comparative evolutionary vocabulary of early twentieth-century ethnology. The hierarchical designation is historical terminology, not a classification endorsed by contemporary anthropology.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Vuk's (Dictionary",
+        "note": "Vuk Stefanović Karadžić (1787–1864), the Serbian language reformer and collector of oral literature. His Srpski rječnik (Serbian Dictionary; first edition 1818, expanded edition 1852) includes substantial explanations of customs and customary law.",
+        "source": "Vuk Stefanović Karadžić, Srpski rječnik, s.v. крчма."
+      },
+      {
+        "term": "rakija",
+        "note": "A distilled fruit spirit customary in Serbian and wider Balkan hospitality, frequently offered to a guest on arrival.",
+        "source": "Vuk Stefanović Karadžić, Srpski rječnik, s.v. крчма."
+      },
+      {
+        "term": "the recent wars",
+        "note": "In the historical setting of the essay, the phrase refers to the recent Balkan and world wars of the early twentieth century. The author's generalisations about Albanians and Arabs reflect the ethnographic vocabulary and political context of his age; they should not be taken as factual descriptions of present-day populations.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "inhabitant of Šumadija",
+        "note": "Šumadija is the historical region of central Serbia, the setting of much of the country's nineteenth-century rural and patriarchal social life.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Prince Marko",
+        "note": "Marko Kraljević is both the historical late-medieval ruler Marko Mrnjavčević (d. 1395) and the hero of numerous South Slavic epic poems. Čajkanović here adduces the oral epic tradition recorded by Vuk Karadžić, not a documentary record of an event in Marko's life.",
+        "source": "Vuk Stefanović Karadžić, Srpske narodne pjesme, II, no. 71."
+      },
+      {
+        "term": "patron saint's feast day",
+        "note": "Slava (also krsno ime) is the hereditary celebration of a household's patron saint, with prayers, ritual food and hospitality. It differs from a person's birthday or individual name day.",
+        "source": "https://ich.unesco.org/en/RL/slava-celebration-of-family-saint-patron-s-day-01010"
+      },
+      {
+        "term": "pobratim",
+        "note": "A ritually sworn brother, often outside blood kinship. Calling on God to establish such a bond imposes a moral obligation of solidarity and protection in the folk-customary context.",
+        "source": "Vuk Stefanović Karadžić, Srpski rječnik, s.v. побратим."
+      },
+      {
+        "term": "Grbalj Code",
+        "note": "A customary-law code of Grbalj, the historical district between Kotor and Budva in what is now Montenegro, regulating communal duties and liabilities among other matters.",
+        "source": "Vuk Vrčević, Razni članci, Dubrovnik, 1891, 40."
+      },
+      {
+        "term": "krvnina",
+        "note": "Blood compensation, a customary-law payment connected with unlawful killing and the settlement of a feud.",
+        "source": "Vuk Stefanović Karadžić, Srpski rječnik, s.v. крвнина."
+      },
+      {
+        "term": "Godišnjica Nikole Čupića",
+        "note": "An annual learned journal published under the auspices of the Nikola Čupić Endowment, a Serbian literary and educational foundation. Here the author refers back to his own 1921 study of Christmas customs.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "godmother has given the godfather",
+        "note": "Kum and kuma denote the male and female participants in a form of ritual kinship—such as the sponsors at baptism or marriage—that imposes enduring mutual obligations. The saying concerns this reciprocal duty rather than ordinary friendship.",
+        "source": "Vuk Stefanović Karadžić, Srpske narodne poslovice, no. 3150."
+      },
+      {
+        "term": "Saint John, but he gave her neither para nor dinar",
+        "note": "The mention of Saint John refers to the sacred obligation of kumstvo, here contrasted with the failure to reciprocate a gift. The para is a smaller monetary denomination.",
+        "source": "Vuk Stefanović Karadžić, Srpske narodne pjesme, II, no. 4."
+      },
+      {
+        "term": "The Sins of Đura of Smederevo",
+        "note": "An epic song recorded by Vuk about the Serbian despot Đurađ Branković, whose capital was Smederevo; the epic name Đura is a familiar form of Đurađ.",
+        "source": "Vuk Stefanović Karadžić, Srpske narodne pjesme, VI, no. 30."
+      },
+      {
+        "term": "bringer of good luck",
+        "note": "Čajkanović's Serbian text has batlija, an Ottoman-era loanword denoting someone believed to be fortunate, or a person who brings good fortune to others.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Sitte unal Brauch [sic]",
+        "note": "The 1924 printing has the typographical error unal in the title. The work intended is Paul Sartori's Sitte und Brauch, vol. II (1911).",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "hajduks",
+        "note": "Armed outlaws or irregular fighters of the Ottoman-era Balkans, often presented as heroic opponents of oppression in Serbian oral tradition. Here the folktale contrasts their evil deeds with their practice of hospitality.",
+        "source": "Bosanska vila 9 (1894), p. 109, as cited by Čajkanović."
+      },
+      {
+        "term": "polaženik",
+        "note": "The first ceremonial guest on Christmas morning in Serbian folk custom, whose ritual greeting and good wishes are believed to bring fortune to the household. Čajkanović's related essay ‘Ljudski i životinjski polaženik’ discusses this figure at length.",
+        "source": "Veselin Čajkanović, Studije iz religije i folklora, 1924, pp. 150–156."
+      },
+      {
+        "term": "Maretić’s translation",
+        "note": "Tomislav Maretić (1854–1938), Croatian philologist, translated Homer into a South Slavic idiom in quantitative-style hexameters. Čajkanović quotes his Odyssey; the English follows the sense of that quotation.",
+        "source": "Homer, Odyssey 17.483 ff.; T. Maretić’s translation as quoted by Čajkanović, 1924, p. 10."
+      },
+      {
+        "term": "Philemon and Baucis",
+        "note": "Ovid’s account tells of a poor Phrygian couple who receive Jupiter and Mercury in disguise when their neighbours refuse them lodging. Their hospitality is rewarded.",
+        "source": "Ovid, Metamorphoses 8.616 ff."
+      },
+      {
+        "term": "Callimachus’ Hecale",
+        "note": "Hecale is a fragmentarily preserved Hellenistic poem in which an elderly woman offers shelter to Theseus before his encounter with the Marathonian bull. Theseus, though a hero rather than a god, belongs to the comparison of supernatural guests in Čajkanović’s argument.",
+        "source": "Callimachus, Hecale; Erwin Rohde, Der griechische Roman, 3rd ed., 539 ff."
+      },
+      {
+        "term": "Gavan’s Lake",
+        "note": "A South Slavic legend explains the formation of a lake by divine punishment of the rich Gavan’s inhospitable household. Čajkanović cites versions preserved by Vuk Karadžić and Dähnhardt.",
+        "source": "Vuk Karadžić, Srpske narodne pjesme 1, no. 207; Oskar Dähnhardt, Natursagen 2, p. 152 n. 1."
+      },
+      {
+        "term": "Tsar Stepan",
+        "note": "Stefan Dušan, king from 1331 and emperor from 1346 to 1355, in Serbian epic tradition. In the cited song his patron saint reproves him for sitting during the feast ritual.",
+        "source": "Vuk Karadžić, Srpske narodne pjesme 2, no. 19."
+      },
+      {
+        "term": "vilas",
+        "note": "Vile (singular vila) are female supernatural beings in South Slavic folklore, associated particularly with mountains, woods, springs and storms. They may assist or harm humans.",
+        "source": "Vuk Karadžić, Srpski rječnik, s.v. вила."
+      },
+      {
+        "term": "karakondžulas",
+        "note": "Karakondžula is a nocturnal supernatural being found in Balkan folklore; traditions differ as to its form and behaviour.",
+        "source": "Čajkanović, Studije iz religije i folklora, 1924, p. 12."
+      },
+      {
+        "term": "the Babylonian Gudea",
+        "note": "Gudea was a ruler of Lagash in southern Mesopotamia in the late third millennium BCE. Čajkanović’s grouping of rulers as gods incarnate reflects comparative-religion classifications of his period, not uniform evidence for the status of each ruler.",
+        "source": "Čajkanović, Studije iz religije i folklora, 1924, p. 13."
+      },
+      {
+        "term": "Mikado",
+        "note": "A historical term used in European writing for the Japanese emperor; here 'today' refers to 1924, when Čajkanović’s essay appeared.",
+        "source": "Čajkanović, 1924, p. 13."
+      },
+      {
+        "term": "flamen Dialis",
+        "note": "The Roman priest of Jupiter, subject to numerous ritual prohibitions; Čajkanović invokes the office as part of his argument about divine incarnation.",
+        "source": "Crawford Howell Toy, Introduction to the History of Religions (1913), p. 141 ff., as cited."
+      },
+      {
+        "term": "Alexius, the Man of God",
+        "note": "A Christian saint whose legend recounts a man of wealthy birth living in self-imposed poverty; in many versions he returns to his family as an unrecognised beggar. Veneration spread in both Eastern and Western Christianity.",
+        "source": "W. Bousset, Der verborgene Heilige, Archiv für Religionswissenschaft 21 (1922), 1 ff., as cited."
+      },
+      {
+        "term": "Apostle Paul",
+        "note": "Čajkanović follows the traditional Pauline attribution of the Epistle to the Hebrews, whose author is not named in the work; modern biblical scholarship generally treats its authorship as unknown.",
+        "source": "Hebrews 13:2; Čajkanović, 1924, p. 14."
+      },
+      {
+        "term": "Why the Turks Give Alms to Gypsies",
+        "note": "The historical title and quotation use the then-common exonym for Roma. Đorđević records a Muslim folktale from Niš in 1905; its generalisations are a historical informant's account, not universal descriptions of Turkish or Roma people.",
+        "source": "Tihomir R. Đorđević, Godišnjica Nikole Čupića 24 (1905), p. 281."
+      },
+      {
+        "term": "Jibril",
+        "note": "Jibrīl is Gabriel in Islamic tradition, the angel associated with divine revelation. The folk account imagines him testing a newly wealthy man.",
+        "source": "Đorđević, Godišnjica Nikole Čupića 24 (1905), p. 281, as quoted."
+      },
+      {
+        "term": "ubog or božjak",
+        "note": "Ubog ordinarily means poor, destitute or unfortunate; božjak is an older word for a beggar associated in usage with Bog (‘God’). Čajkanović infers a sacred status for beggars from these words; that inference is his own.",
+        "source": "Čajkanović, Studije iz religije i folklora, 1924, p. 14."
+      },
+      {
+        "term": "ornamental belt clasps",
+        "note": "Pavte (pafta in the singular) are decorative metal belt fasteners, often a valued item of women’s traditional clothing in the Balkans, which may be sold or pledged in a time of want.",
+        "source": "Milan Đ. Milićević, Život Srba seljaka, 2nd ed. (1894), p. 50."
+      },
+      {
+        "term": "law of Grbalj",
+        "note": "Grbalj is a historical district between Kotor and Budva in present-day Montenegro. Its traditional statutes, cited via the collection of Vuk Vrčević, are evidence of local customary law.",
+        "source": "Vuk Vrčević, Razni članci (Dubrovnik, 1891), p. 40, §107."
+      },
+      {
+        "term": "Eurycleia",
+        "note": "Nurse of Odysseus, who recognises him by a scar when she washes his feet on his return home in disguise.",
+        "source": "Homer, Odyssey 19."
+      },
+      {
+        "term": "guest-prostitution",
+        "note": "A historical anthropological label for reports of a host offering a woman of the household to a guest. Čajkanović reproduces early twentieth-century scholars’ generalisations and hearsay; these claims do not establish the prevalence or consensual nature of the alleged practices.",
+        "source": "Veselin Čajkanović, Studije iz religije i folklora, 1924, pp.15–16."
+      },
+      {
+        "term": "Sibinjanin Janko",
+        "note": "The name borne by John Hunyadi (c. 1406–1456), Hungarian military leader, in Serbian epic and folk tradition. Vuk's dictionary entry records narratives attached to this legendary figure.",
+        "source": "Vuk Karadžić, Srpski rječnik, s.v. Сибињанин Јанко."
+      },
+      {
+        "term": "primitive man takes no account of hygiene",
+        "note": "This is a sweeping assertion from the evolutionary anthropology of the author's period; it should not be accepted as an accurate description of historical or Indigenous hygiene practices.",
+        "source": "Čajkanović, 1924, p.16."
+      },
+      {
+        "term": "Maundy Thursday",
+        "note": "The Thursday of Holy Week, preceding Easter Sunday, commemorating the Last Supper. The ritual washing of feet is associated with Christ's washing of the disciples' feet in John 13.",
+        "source": "John 13:4 ff."
+      },
+      {
+        "term": "Robertson Smith’s familiar theory",
+        "note": "William Robertson Smith (1846–1894), a scholar of Semitic religion, interpreted sacrifice as a shared meal that bound worshippers and deity together. His influential theory is developed in Lectures on the Religion of the Semites (1889).",
+        "source": "W. Robertson Smith, Lectures on the Religion of the Semites (1889); Čajkanović, 1924, p.17."
+      },
+      {
+        "term": "soiljebnik",
+        "note": "An older Serbian word formed from so (‘salt’) and hljeb (‘bread’), denoting a friend with whom one shares a bond of hospitality.",
+        "source": "Vuk Karadžić, Srpski rječnik, s.v. соиљебник."
+      },
+      {
+        "term": "Miloš Obilić, Son of a Dragon",
+        "note": "Miloš Obilić is the legendary hero of the Battle of Kosovo in 1389; in epic and folk traditions his supernatural parentage explains extraordinary strength and bravery.",
+        "source": "Čajkanović, 1924, p.18."
+      },
+      {
+        "term": "Paulina and Mundus",
+        "note": "Josephus, Antiquities 18.3.4, relates that a Roman man bribed priests of Isis to deceive Paulina into believing she was meeting Anubis. The account is one of the historical or legendary reports used in Čajkanović’s comparison.",
+        "source": "Josephus, Antiquities 18.3.4."
+      },
+      {
+        "term": "vukodlak",
+        "note": "In Serbian folklore this term often designates a revenant or vampire rather than the wolf-shifting ‘werewolf’ of familiar English-language legend. The term is retained to avoid imposing that distinction.",
+        "source": "Vuk Karadžić, Srpski rječnik, s.v. вукодлак."
+      },
+      {
+        "term": "slava",
+        "note": "The family celebration of a patron saint, a distinctive Serbian Orthodox custom involving the ritual loaf, wine, candle and shared meal. Its derivation from ancestor worship is Čajkanović’s historical interpretation, rather than an established account of all slava customs.",
+        "source": "Čajkanović, 1924, pp.19–20."
+      },
+      {
+        "term": "memorial days for the dead",
+        "note": "Zadušnice are designated Orthodox days of remembrance when the faithful pray for the departed, visit graves and give food or alms in their memory.",
+        "source": "Čajkanović, 1924, p.19."
+      },
+      {
+        "term": "Fate a certain householder",
+        "note": "Usud, literally ‘Fate’, is personified in Serbian folk narrative as the power that assigns each person's fortune at birth. This tale is no. 13 in Vuk’s collection.",
+        "source": "Vuk Karadžić, Srpske narodne pripovijetke, ‘Усуд’."
+      },
+      {
+        "term": "manes",
+        "note": "The Latin divine dead, often invoked in Roman funerary inscriptions as Dis Manibus. Čajkanović compares them with Slavic household spirits; the etymological and religious equivalence proposed here is his interpretation.",
+        "source": "Čajkanović, 1924, p.20."
+      },
+      {
+        "term": "pogača",
+        "note": "A round loaf common in the Balkans, associated with both hospitality and life-cycle rites. Ritual versions may be baked for a family feast or an offering to the dead.",
+        "source": "Vuk, Crna Gora i Boka Kotorska (1922), p.78; Grbić, Srpski narodni običaji iz sreza boljevačkog, p.251."
+      },
+      {
+        "term": "čuma",
+        "note": "Personification of the plague in South Slavic folk belief, often imagined as a woman who might enter the home and be propitiated with food.",
+        "source": "S. Trojanović, Glavni srpski žrtveni običaji, Srpski etnografski zbornik 17, p.35."
+      },
+      {
+        "term": "memorial feast",
+        "note": "The Serbian word daća denotes a meal commemorating a deceased person, often held at burial or subsequent memorials. Čajkanović uses it for the analogous Romanian custom described here.",
+        "source": "Čajkanović, 1924, p.21."
+      },
+      {
+        "term": "Babrius, no. 74 Cr.",
+        "note": "Babrius was a Greek-language fabulist of the Roman imperial period. 'Cr.' refers to the numbering in Otto Crusius’ edition of his fables.",
+        "source": "Babrius, Fabulae Aesopeae, ed. Otto Crusius, no.74."
+      },
+      {
+        "term": "theriomorphic deities",
+        "note": "Deities represented in animal form. Čajkanović interprets the fable through a historical theory of religious development from animal-shaped to human-shaped gods.",
+        "source": "Čajkanović, 1924, pp.21–22."
+      },
+      {
+        "term": "The most shameful custom among the Babylonians",
+        "note": "This account of obligatory temple sex is Herodotus’ representation of Babylonian religious practice, not independent local documentation. Čajkanović follows the early comparative-religion literature in treating it as historical; the interpretation and historicity of so-called sacred prostitution remain disputed.",
+        "source": "Herodotus, Histories 1.199, as quoted in Čajkanović, 1924, p.23."
+      },
+      {
+        "term": "Mylitta",
+        "note": "The name by which Herodotus identifies a Babylonian goddess with Greek Aphrodite; the identification is part of Greek interpretation of Near Eastern religion.",
+        "source": "Herodotus, Histories 1.199."
+      },
+      {
+        "term": "sexual communism",
+        "note": "Lubbock’s and Frazer’s term for a hypothesised early stage in which sexual and marital rights were held communally. Čajkanović challenges its explanatory force for the rites discussed; the stage theory should not be treated as established history.",
+        "source": "Westermarck, The History of Human Marriage (1903), p.72; Frazer, Golden Bough, vol.5, p.40, cited at p.23."
+      },
+      {
+        "term": "ius primae noctis",
+        "note": "Literally the ‘right of the first night’, commonly invoked for an alleged right of sexual access to a bride; Čajkanović applies it hypothetically to divine privilege, not a documented universal institution.",
+        "source": "Gruppe, Griechische Mythologie, p.916, as cited."
+      },
+      {
+        "term": "sacred marriage",
+        "note": "Greek hieros gamos, a marriage or sexual union enacted or conceived between divine figures, or between divine and human representatives. The note quotes Jeremias’ interpretation of the stranger’s role.",
+        "source": "A. Jeremias, Handbuch der altorientalischen Geisteskultur (1913), p.341."
+      }
+    ],
+    "title_en": "Hospitality and Theophany",
+    "reading_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "reading_scope": "Complete first edition narrative pp. 1–24 and all 18 author notes on pp. 169–171; errata p. 180 checked. Blurred p. 16 checked against a later witness; Greek accents and certain printed references remain uncertain.",
+    "reading_scope_sr": "Celovito prvo izdanje, str. 1–24 i svih 18 napomena autora na str. 169–171; proveren spisak ispravki na str. 180. Pojedina mesta na str. 16 i grčki akcenti ostaju nesigurni.",
+    "ocr_uncertain": true,
+    "facsimile_urls": [
+      "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+    ],
+    "translation_attribution": "Complete AI-assisted English translation, proofread against complete manually collated Serbian text; author’s apparatus retained.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora.",
+    "sr_reading_path": "corpus/sr_reading/T157.txt",
+    "reading_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
+    "reading_words": 10445,
+    "reading_chars": 61543,
+    "reading_bytes": 103272,
+    "translation_source_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
+    "translation_sha256": "55f4ed639a3e665dc52280bab1480018725fac38e2585718e48a528da82f0131"
   },
   {
     "id": "T151",
@@ -35346,5 +35825,542 @@
     "type": "rasprava",
     "type_sr": "Rasprava",
     "type_en": "Scholarly essay"
+  },
+  {
+    "id": "T283",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "death": 1927,
+    "title_sr": "Имена река и потока у хрватским и српским земљама",
+    "title_latn": "Imena reka i potoka u hrvatskim i srpskim zemljama",
+    "title_en": "Names of Rivers and Streams in the Croatian and Serbian Lands",
+    "date_or_collection": "1895",
+    "tier": "Applied criticism / scientific methodology",
+    "category": "Philology",
+    "topic": "Hydronymy; toponymy; fieldwork; cartographic methods",
+    "acquisition_status": "full_text",
+    "status": "Complete independent scholarly review; manually collated against all four printed pages in the author’s 1923 collected edition.",
+    "quality": "Manually verified historical source transcription; source examples and original footnote retained.",
+    "source_url": "https://archive.org/details/govoriilanci0000cvij/page/97/mode/2up",
+    "source_edition": "Јован Цвијић, Говори и чланци, књ. IV, Београд, 1923, стр. 97–100; ауторово упућивање: „Из Прегледа Геоградске Литературе за 1894. г.“ Предметни преглед за 1894. објављен 1895.",
+    "revision_urls": "",
+    "rights": "Public domain: author died 1927; author’s collected edition published in 1923 (public domain in Serbia and United States). University of Toronto / Internet Archive scan; Serbian reading independently manually transcribed from facsimile.",
+    "filename": "corpus/sr/T283.txt",
+    "words": 1225,
+    "chars": 7245,
+    "bytes": 12776,
+    "sha256": "7c15fbfad908540a0c8f7b73ff7d107ef340c269bcd35ec1263e79b32faf5605",
+    "sr_path": "corpus/sr/T283.txt",
+    "en_path": "corpus/en/T283.txt",
+    "translation_status": "complete",
+    "source_sha256": "7c15fbfad908540a0c8f7b73ff7d107ef340c269bcd35ec1263e79b32faf5605",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "All four original printed pages visually transcribed; titles/references and hydronyms recovered from OCR corruption; one author footnote retained. Source contains apparent interchange of Bliznica and Misača (preserved, annotated) and printed title typo Геоградске (preserved); exact earliest imprint not independently collated.",
+    "reading_source_url": "https://archive.org/details/govoriilanci0000cvij/page/97/mode/2up",
+    "reading_scope": "Complete review in author’s Govori i članci IV, 1923 pp. 97–100 (PDF physical 103–106), author’s citation to the Review of Geographical Literature for 1894 retained.",
+    "reading_scope_sr": "Целовит приказ из ауторових Говора и чланака IV, 1923, стр. 97–100 (стр. ПДФ-а 103–106); сачувана ауторова одредница Прегледа географске литературе за 1894.",
+    "translation_source_sha256": "7c15fbfad908540a0c8f7b73ff7d107ef340c269bcd35ec1263e79b32faf5605",
+    "translation_sha256": "e6a3aa9d57f03544ac521099a92dc07b1ba13b918009a1961da9a4791b915535",
+    "translation_attribution": "Complete English translation from the visually proofread Serbian historical edition, retaining all quoted examples, hydronyms and the author’s footnote.",
+    "notes_en": [
+      {
+        "term": "Dr T. Maretić",
+        "note": "Tomo Maretić (1854–1938), Croatian philologist and lexicographer whose research on South Slavic grammar, lexicography and names helped shape the linguistic scholarship of the period."
+      },
+      {
+        "term": "Nastavni Vjesnik",
+        "note": "A Croatian educational and scholarly periodical published in Zagreb. Maretić’s article “Imena rijeka i potoka u hrvatskim i srpskim zemljama” appeared in its first volume (1892)."
+      },
+      {
+        "term": "Miklošič",
+        "note": "Franz Miklošič (1813–1891), Slovene philologist and professor at Vienna, a leading figure in comparative Slavic philology. His Die slavischen Ortsnamen aus Appellativen studied Slavic place names derived from common nouns."
+      },
+      {
+        "term": "Bliznica and Misača",
+        "note": "The 1923 Serbian reprint associates the second name with Misa and the third with the confluence of two streams, apparently interchanging Bliznica and Misača. The order is faithfully retained rather than silently emended."
+      },
+      {
+        "term": "Ljuba Stojanović",
+        "note": "Ljubomir Stojanović (1860–1930), Serbian philologist, historian and politician; author and editor of critical editions of medieval Serbian documents and Vuk Karadžić’s writings."
+      },
+      {
+        "term": "Miloš Obilić",
+        "note": "The legendary Serbian hero traditionally associated with the Kosovo battle in 1389. The author distinguishes a local etiological legend from secure documentary evidence."
+      },
+      {
+        "term": "Stari Vlah",
+        "note": "A historic mountainous region spanning southwestern Serbia; the name is not equivalent to a modern administrative territory."
+      },
+      {
+        "term": "sočanice",
+        "note": "Cvijić cites a vernacular term for streams fed by melting snow in order to contest Maretić’s derivation from sok (“juice” or “liquid”). The local word and hydronym are both preserved in transliteration."
+      },
+      {
+        "term": "Vlachs",
+        "note": "In historical South Slavic ethnographic usage, Vlachs may refer to Romance-speaking populations in eastern Serbia and other Balkan regions. This is the author’s tentative linguistic attribution, not a modern identification."
+      },
+      {
+        "term": "Milićević’s Principality and Kingdom of Serbia",
+        "note": "Milan Đ. Milićević (1831–1908), Serbian writer, ethnographer and historian, published descriptions of the Principality and Kingdom of Serbia that furnished early geographic and ethnographic scholarship with extensive local data."
+      },
+      {
+        "term": "General Staff map",
+        "note": "The Serbian military topographical survey; the author is advocating systematic cross-checking of hydronyms against contemporary detailed maps instead of relying solely on literary sources."
+      }
+    ],
+    "publication_id": "cvijic-govori-i-clanci",
+    "first_publication_year": 1895,
+    "first_publication_bibliography_url": "https://scindeks-clanci.ceon.rs/data/pdf/1450-7552/2019/1450-75521967021G.pdf#page=25",
+    "type": "kriticki-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review",
+    "chronology_year": 1895,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1895. · objava",
+    "chronology_label_en": "1895 · publication",
+    "chronology_source_url": "https://scindeks-clanci.ceon.rs/data/pdf/1450-7552/2019/1450-75521967021G.pdf#page=25",
+    "edition_reference_sr": "Јован Цвијић, Говори и чланци, књ. IV, Београд, 1923, стр. 97–100; ауторово упућивање: „Из Прегледа Геоградске Литературе за 1894. г.“ Предметни преглед за 1894. објављен 1895.",
+    "edition_reference_en": "Jovan Cvijić, Speeches and Articles, vol. IV, Belgrade, 1923, pp. 97–100; author’s reference to Review of Geographical Literature for 1894 (published 1895).",
+    "raw_edition_reference_sr": "Јован Цвијић, Говори и чланци, књ. IV, Београд, 1923, стр. 97–100; ауторово упућивање: „Из Прегледа Геоградске Литературе за 1894. г.“ Предметни преглед за 1894. објављен 1895.",
+    "raw_edition_reference_en": "Jovan Cvijić, Speeches and Articles, vol. IV, Belgrade, 1923, pp. 97–100; author’s reference to Review of Geographical Literature for 1894 (published 1895).",
+    "raw_source_url": "https://archive.org/details/govoriilanci0000cvij/page/97/mode/2up",
+    "raw_source_kind": "scan",
+    "raw_source_revisions": [],
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "edition_reference_source_url": "https://archive.org/details/govoriilanci0000cvij/page/97/mode/2up",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [],
+    "facsimile_urls": [
+      "https://archive.org/details/govoriilanci0000cvij/page/97/mode/2up"
+    ],
+    "ocr_uncertain": false,
+    "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
+    "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
+    "editorial_note_sr": "Целовит приказ из ауторових Говора и чланака IV, 1923, стр. 97–100 (стр. ПДФ-а 103–106); сачувана ауторова одредница Прегледа географске литературе за 1894.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora."
+  },
+  {
+    "id": "T284",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "death": 1927,
+    "title_sr": "О хрватској географској терминологији",
+    "title_latn": "O hrvatskoj geografskoj terminologiji",
+    "title_en": "On Croatian Geographical Terminology",
+    "date_or_collection": "1897",
+    "tier": "Applied criticism / scientific methodology",
+    "category": "Philology",
+    "topic": "Scientific terminology; geographic education; geographical fieldwork; lexicography",
+    "acquisition_status": "full_text",
+    "status": "Complete independent scholarly review; manually collated against all six printed pages in the author’s 1923 collected edition.",
+    "quality": "Manually verified historical source transcription; source examples and original footnote retained.",
+    "source_url": "https://archive.org/details/govoriilanci0000cvij/page/91/mode/2up",
+    "source_edition": "Јован Цвијић, Говори и чланци, књ. IV, Београд, 1923, стр. 91–96; ауторово упућивање: Преглед Геогр. Литературе о Балканском Полуострву, 1895–1897, с. 34–36 (1897).",
+    "revision_urls": "",
+    "rights": "Public domain: author died 1927; author’s collected edition published in 1923 (public domain in Serbia and United States). University of Toronto / Internet Archive scan; Serbian reading independently manually transcribed from facsimile.",
+    "filename": "corpus/sr/T284.txt",
+    "words": 1883,
+    "chars": 11892,
+    "bytes": 21287,
+    "sha256": "0f1a229fce18115fb619e290ae83d6e8a61a0ebe1d7ff67e2e1530efe76cbe89",
+    "sr_path": "corpus/sr/T284.txt",
+    "en_path": "corpus/en/T284.txt",
+    "translation_status": "complete",
+    "source_sha256": "0f1a229fce18115fb619e290ae83d6e8a61a0ebe1d7ff67e2e1530efe76cbe89",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "All six original printed pages manually transcribed and checked; original bibliography, technical vocabulary, tentative question marks, paragraph divisions and lengthy author footnote retained; repeated running titles and physical page numbers omitted. Original publication imprint cited in the author’s 1923 collected edition.",
+    "reading_source_url": "https://archive.org/details/govoriilanci0000cvij/page/91/mode/2up",
+    "reading_scope": "Complete independently titled review in Govori i članci IV, 1923 pp. 91–96 (PDF physical 97–102), author’s reference to Review of Geographical Literature on the Balkan Peninsula, 1895–1897, pp. 34–36 retained.",
+    "reading_scope_sr": "Целовит приказ из Говора и чланака IV, 1923, стр. 91–96 (стр. ПДФ-а 97–102); сачувана ауторова одредница Прегледа географске литературе о Балканском полуострву, 1895–1897, стр. 34–36.",
+    "translation_source_sha256": "0f1a229fce18115fb619e290ae83d6e8a61a0ebe1d7ff67e2e1530efe76cbe89",
+    "translation_sha256": "e7856376c9ae95104ece71f4be988ec9f82b0ae4fee7920019c2976f1bac3a61",
+    "translation_attribution": "Complete English translation from the visually proofread Serbian historical edition; all proposed terms, explanations, question marks, original references and author’s footnote retained.",
+    "notes_en": [
+      {
+        "term": "Nastavni Vjesnik",
+        "note": "A Croatian educational and academic journal published in Zagreb. These articles concern the standardisation of geographical terminology for secondary-school textbooks in the late nineteenth century."
+      },
+      {
+        "term": "Austrian special map",
+        "note": "The detailed military topographical Spezialkarte of Austria-Hungary (typically at 1:75,000). Its sheets supplied many place names but Cvijić stresses that map labels alone cannot reliably establish common-noun meanings."
+      },
+      {
+        "term": "Serbo-Croatian literature",
+        "note": "Cvijić is referring to the shared written linguistic tradition as he understood it during the late nineteenth century, in debates on technical terminology across Serbia and the Habsburg South Slav lands."
+      },
+      {
+        "term": "Vuk, Milićević, Ljubiša",
+        "note": "Vuk Stefanović Karadžić (1787–1864), language reformer and ethnographer; Milan Đ. Milićević (1831–1908), writer and ethnographer; Stefan Mitrov Ljubiša (1822–1878), author whose literary language preserves many local expressions."
+      },
+      {
+        "term": "Dragutin Hirc",
+        "note": "Croatian naturalist and travel writer (1853–1921), whose studies of the landscape and its inhabitants are a resource for local geographical vocabulary."
+      },
+      {
+        "term": "katun",
+        "note": "A term for a seasonal pastoral settlement or associated herding community, especially in the Dinaric mountain regions. Its derivatives preserved in toponyms can illuminate historical modes of land use."
+      },
+      {
+        "term": "karren",
+        "note": "Fine-scale solution grooves and furrows in exposed carbonate rock in karst terrain; here the English equivalent of škrape. Cvijić’s glosses for the provisional place names are rendered as his own hypotheses, including his question marks."
+      },
+      {
+        "term": "uvala",
+        "note": "A relatively large closed karst depression, differentiated by Cvijić from a generic hollow. The term entered international geomorphological terminology through the Dinaric karst literature."
+      },
+      {
+        "term": "Dragašević’s podnevci and polutarska daljina",
+        "note": "Jovan Dragašević (1836–1915), Serbian officer, geographer and professor, proposed more semantically transparent substitutes for inherited geographical terms. Cvijić’s objection illustrates his preference for settled scientific usage over individual reform."
+      }
+    ],
+    "publication_id": "cvijic-govori-i-clanci",
+    "first_publication_year": 1897,
+    "first_publication_bibliography_url": "https://imus.org.rs/wp-content/uploads/2016/09/z-267.pdf#page=10",
+    "type": "kriticki-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review",
+    "chronology_year": 1897,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1897. · objava",
+    "chronology_label_en": "1897 · publication",
+    "chronology_source_url": "https://imus.org.rs/wp-content/uploads/2016/09/z-267.pdf#page=10",
+    "edition_reference_sr": "Јован Цвијић, Говори и чланци, књ. IV, Београд, 1923, стр. 91–96; ауторово упућивање: Преглед Геогр. Литературе о Балканском Полуострву, 1895–1897, с. 34–36 (1897).",
+    "edition_reference_en": "Jovan Cvijić, Speeches and Articles, vol. IV, Belgrade, 1923, pp. 91–96; first publication: Review of Geographical Literature on the Balkan Peninsula, 1895–1897, pp. 34–36 (1897).",
+    "raw_edition_reference_sr": "Јован Цвијић, Говори и чланци, књ. IV, Београд, 1923, стр. 91–96; ауторово упућивање: Преглед Геогр. Литературе о Балканском Полуострву, 1895–1897, с. 34–36 (1897).",
+    "raw_edition_reference_en": "Jovan Cvijić, Speeches and Articles, vol. IV, Belgrade, 1923, pp. 91–96; first publication: Review of Geographical Literature on the Balkan Peninsula, 1895–1897, pp. 34–36 (1897).",
+    "raw_source_url": "https://archive.org/details/govoriilanci0000cvij/page/91/mode/2up",
+    "raw_source_kind": "scan",
+    "raw_source_revisions": [],
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "edition_reference_source_url": "https://archive.org/details/govoriilanci0000cvij/page/91/mode/2up",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [],
+    "facsimile_urls": [
+      "https://archive.org/details/govoriilanci0000cvij/page/91/mode/2up"
+    ],
+    "ocr_uncertain": false,
+    "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
+    "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
+    "editorial_note_sr": "Целовит приказ из Говора и чланака IV, 1923, стр. 91–96 (стр. ПДФ-а 97–102); сачувана ауторова одредница Прегледа географске литературе о Балканском полуострву, 1895–1897, стр. 34–36.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora."
+  },
+  {
+    "id": "T285",
+    "author_sr": "Стојан Новаковић",
+    "author_latn": "Stojan Novaković",
+    "death": 1915,
+    "title_sr": "Црква и школе у националној пропаганди на Балканском полуострву",
+    "title_latn": "Crkva i škole u nacionalnoj propagandi na Balkanskom poluostrvu",
+    "title_en": "Church and Schools in National Propaganda on the Balkan Peninsula",
+    "date_or_collection": "1899",
+    "tier": "Theoretical work",
+    "category": "Social and political theory",
+    "topic": "Nationality; church; education; historical statistics",
+    "acquisition_status": "full_text",
+    "status": "Complete independently published article, manually collated to the 1906 author’s collection.",
+    "quality": "Checked every text-bearing page against historical print facsimile; headings, page digits and typesetter marks excluded; original notes and figures retained.",
+    "source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=510",
+    "source_edition": "Стојан Новаковић, Балканска питања и мање историјско-политичке белешке о Балканском Полуострву 1886—1905, Београд: Државна штампарија Краљевине Србије, 1906, стр. 457–463. Први пут објављено у Новој искри, 1899, према ауторовом поднаслову.",
+    "revision_urls": "",
+    "rights": "Author died 1915; 1906 original-era author edition is in the public domain in Serbia and the United States; reading transcribed from facsimile, not redistributed scan.",
+    "filename": "corpus/sr/T285.txt",
+    "words": 1221,
+    "chars": 7336,
+    "bytes": 13181,
+    "sha256": "8bf7ef8264b974bfc76fdb5131c111aba9680fbfa8711ee0c46904e926477a8f",
+    "sr_path": "corpus/sr/T285.txt",
+    "en_path": "corpus/en/T285.txt",
+    "translation_status": "complete",
+    "source_sha256": "8bf7ef8264b974bfc76fdb5131c111aba9680fbfa8711ee0c46904e926477a8f",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Collated against the title and all five content pages. Historical lexical and orthographic forms retained; quotations and author notes preserved. Line wrapping, repeated headers and page numbers removed; table ditto marks expanded; source’s paragraph divisions retained.",
+    "reading_source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=510",
+    "reading_scope": "Full independently published review; title p. 457, text pp. 459–463, PDF pp. 510 and 512–516 (blank verso p. 511); first published in Nova iskra, 1899, as the author records.",
+    "reading_scope_sr": "Целовит текст издвојене расправе у ауторовом издању из 1906, стр. 457–463; наслов и свих пет страна текста проверени према факсимилу. Први пут објављено у Новој искри, 1899, према ауторовом поднаслову.",
+    "translation_source_sha256": "8bf7ef8264b974bfc76fdb5131c111aba9680fbfa8711ee0c46904e926477a8f",
+    "translation_sha256": "2ba43603781f31b2bb180c4f6b3cbc48d45562a691e16684c6dee4e235fb9d27",
+    "translation_attribution": "Complete working English translation of the manually collated Serbian source; original source references and footnotes retained, contextual reader notes supplied.",
+    "notes_en": [
+      {
+        "term": "Christian rayah",
+        "note": "In the Ottoman context, rayah (Serbian raja) designated the sultan’s tax-paying subjects and was commonly applied to non-Muslim subjects in the nineteenth-century Balkan context. It is not the name of an ethnic group."
+      },
+      {
+        "term": "Bulgarian Exarchate",
+        "note": "The Ottoman sultan established the Bulgarian Exarchate by decree in 1870; it was declared schismatic by the Constantinople Patriarchate in 1872. Church membership became bound up with schooling, language and competing national movements in Ottoman Macedonia.",
+        "source": "https://academic.oup.com/book/11837"
+      },
+      {
+        "term": "Patriarchates of Peć and Ohrid",
+        "note": "The autonomous jurisdiction at Peć was suppressed in 1766 and the Archbishopric of Ohrid in 1767; their dioceses passed under Constantinople. The article employs a contemporary Serbian political interpretation of these developments.",
+        "source": "https://publications.efrome.it/downloads/CEF_572_26_Resumes.pdf#page=9"
+      },
+      {
+        "term": "principle of nationality",
+        "note": "The nineteenth-century political principle that peoples identified as nations should form political communities or enjoy national self-determination. The specific territorial implications were contested in multilingual regions."
+      },
+      {
+        "term": "Treaty of Berlin",
+        "note": "The 1878 treaty authorised Austria-Hungary to occupy and administer Ottoman Bosnia and Herzegovina. The phrase “Serbian Bosnia and Serbian Herzegovina” expresses Novaković’s national-political position rather than a universally shared historical designation.",
+        "source": "https://www.cambridge.org/core/journals/austrian-history-yearbook/article/abs/habsburg-industrial-achievement-in-bosniahercegovina-18781914-an-economic-spurt-that-succeeded/839A6253254D27ED2408509B7B024469"
+      },
+      {
+        "term": "the Balkan Slavs are divided into Bulgarians and Serbs",
+        "note": "This is a nineteenth-century nationalist classification, not a modern account of South Slavic identities. The Macedonian standard language was officially recognised in 1944 and codified in 1945.",
+        "source": "https://home.uchicago.edu/vfriedm/Articles/142Friedman00.pdf#page=13"
+      },
+      {
+        "term": "Salonica and Monastir vilayets",
+        "note": "Salonica (today Thessaloniki) and Monastir (today Bitola) were administrative centres of Ottoman provinces (vilayets), themselves subdivided into sanjaks. The data cited here come from late Ottoman political and educational disputes, not a modern population census."
+      },
+      {
+        "term": "the Porte",
+        "note": "The Sublime Porte was the Ottoman central government at Constantinople; its decrees regulated the ecclesiastical and educational institutions discussed here."
+      },
+      {
+        "term": "Šar Mountains",
+        "note": "The mountainous region between present-day Kosovo and North Macedonia; in this text the range is invoked as a projected boundary of Serbian political and linguistic influence."
+      },
+      {
+        "term": "crafty neighbours",
+        "note": "This passage is Novaković’s own national-political polemic, a historical expression of stereotypes, not an ethnographic generalisation endorsed by the edition."
+      }
+    ],
+    "publication_id": "novakovic-balkanska-pitanja",
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay",
+    "chronology_year": 1899,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1899. · objava",
+    "chronology_label_en": "1899 · publication",
+    "chronology_source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=510",
+    "edition_reference_sr": "Стојан Новаковић, Балканска питања и мање историјско-политичке белешке о Балканском Полуострву 1886—1905, Београд: Државна штампарија Краљевине Србије, 1906, стр. 457–463. Први пут објављено у Новој искри, 1899, према ауторовом поднаслову.",
+    "edition_reference_en": "Stojan Novaković, Balkan Questions and Shorter Historical and Political Notes on the Balkan Peninsula, 1886–1905, Belgrade: State Printing House of the Kingdom of Serbia, 1906, pp. 457–463; originally Nova iskra, 1899.",
+    "raw_edition_reference_sr": "Стојан Новаковић, Балканска питања и мање историјско-политичке белешке о Балканском Полуострву 1886—1905, Београд: Државна штампарија Краљевине Србије, 1906, стр. 457–463. Први пут објављено у Новој искри, 1899, према ауторовом поднаслову.",
+    "raw_edition_reference_en": "Stojan Novaković, Balkan Questions and Shorter Historical and Political Notes on the Balkan Peninsula, 1886–1905, Belgrade: State Printing House of the Kingdom of Serbia, 1906, pp. 457–463; originally Nova iskra, 1899.",
+    "raw_source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=510",
+    "raw_source_kind": "scan",
+    "raw_source_revisions": [],
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "edition_reference_source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=510",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [],
+    "facsimile_urls": [
+      "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=510"
+    ],
+    "ocr_uncertain": false,
+    "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
+    "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
+    "editorial_note_sr": "Целовит текст издвојене расправе у ауторовом издању из 1906, стр. 457–463; наслов и свих пет страна текста проверени према факсимилу. Први пут објављено у Новој искри, 1899, према ауторовом поднаслову.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora."
+  },
+  {
+    "id": "T286",
+    "author_sr": "Стојан Новаковић",
+    "author_latn": "Stojan Novaković",
+    "death": 1915,
+    "title_sr": "Нов грчки спис о Македонији",
+    "title_latn": "Nov grčki spis o Makedoniji",
+    "title_en": "A New Greek Work on Macedonia",
+    "date_or_collection": "1899",
+    "tier": "Theoretical work",
+    "category": "Social and political theory",
+    "topic": "Nationality; ecclesiastical allegiance; historical criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete independently published article, manually collated to the 1906 author’s collection.",
+    "quality": "Checked every text-bearing page against historical print facsimile; headings, page digits and typesetter marks excluded; original notes and figures retained.",
+    "source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=518",
+    "source_edition": "Стојан Новаковић, Балканска питања и мање историјско-политичке белешке о Балканском Полуострву 1886—1905, Београд: Државна штампарија Краљевине Србије, 1906, стр. 465–471. Прво објављивање на немачком, Politische Correspondenz, 19. децембра 1899, бр. 7302; потом на француском, Echos d’Orient, 1900. Српска ауторска верзија у издању из 1906.",
+    "revision_urls": "",
+    "rights": "Author died 1915; 1906 original-era author edition is in the public domain in Serbia and the United States; reading transcribed from facsimile, not redistributed scan.",
+    "filename": "corpus/sr/T286.txt",
+    "words": 1468,
+    "chars": 9104,
+    "bytes": 16190,
+    "sha256": "95df507ce80967589232c0dc729fd398ad6c7706e91513a8cbbac41586fee892",
+    "sr_path": "corpus/sr/T286.txt",
+    "en_path": "corpus/en/T286.txt",
+    "translation_status": "complete",
+    "source_sha256": "95df507ce80967589232c0dc729fd398ad6c7706e91513a8cbbac41586fee892",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Collated against the title and all five content pages. Historical lexical and orthographic forms retained; quotations and author notes preserved. Line wrapping, repeated headers and page numbers removed; table ditto marks expanded; source’s paragraph divisions retained. The article’s source spells Васељенски Патријаршија; retained as printed rather than silently correcting agreement. Independent Serbian author edition 1906; not asserted to be original Serbian first printing.",
+    "reading_source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=518",
+    "reading_scope": "Complete independently published review/interview, author’s Serbian edition 1906, title p. 465 and body pp. 467–471 (physical PDF 518, 520–524), original publication in German 1899 and French 1900, author notes preserved.",
+    "reading_scope_sr": "Целовит текст издвојене расправе у ауторовом издању из 1906, стр. 465–471; наслов и свих пет страна текста проверени према факсимилу. Прво објављивање на немачком, Politische Correspondenz, 19. децембра 1899, бр. 7302; потом на француском, Echos d’Orient, 1900. Српска ауторска верзија у издању из 1906.",
+    "translation_source_sha256": "95df507ce80967589232c0dc729fd398ad6c7706e91513a8cbbac41586fee892",
+    "translation_sha256": "622e39a873d98786553db10452d08245d9a59b4c05a42c91dde2e9535fa94e63",
+    "translation_attribution": "Complete working English translation of the manually collated Serbian source; original source references and footnotes retained, contextual reader notes supplied.",
+    "notes_en": [
+      {
+        "term": "Exarchists and Patriarchists",
+        "note": "In Ottoman Macedonia the terms identified adherence to the Bulgarian Exarchate or the Ecumenical Patriarchate in Constantinople. These religious affiliations also became entangled in competing national claims; they did not map straightforwardly onto ethnic identities.",
+        "source": "https://d119vjm4apzmdm.cloudfront.net/open-access/pdfs/9780801469800.pdf#page=70"
+      },
+      {
+        "term": "Romanians (Aromanians)",
+        "note": "Novaković writes Rumuni (Cincari); Cincari is the South Slavic historical name for Aromanians, a Balkan Romance-speaking population. Language, ecclesiastical affiliation and national self-identification were distinct, sometimes conflicting, categories."
+      },
+      {
+        "term": "Diocese of Raška and Prizren",
+        "note": "One of the Orthodox dioceses historically associated with the Serbian ecclesiastical tradition, centred in the southern Serbian lands and Kosovo. Its jurisdiction changed through the Ottoman period."
+      },
+      {
+        "term": "Slavonic books",
+        "note": "Liturgical books in Church Slavonic, the traditional language of Slavic Orthodox worship. Their presence in a church does not by itself identify its worshippers with a modern nationality."
+      },
+      {
+        "term": "Mr Balkanski",
+        "note": "A pseudonym used in the Serbian periodical Delo. Novaković himself identifies the writer as Mih. R. Ristić in the original note [1], but his attribution is qualified rather than verified here."
+      },
+      {
+        "term": "Bulgarian Exarchate",
+        "note": "Created under an Ottoman decree in 1870 and declared schismatic by the Constantinople Patriarchate in 1872; adherence became a central element in competing church and school networks.",
+        "source": "https://academic.oup.com/book/11837"
+      },
+      {
+        "term": "Monastir Vilayet",
+        "note": "The Ottoman province centred on Monastir, now Bitola in North Macedonia. The counts quoted by Novaković differentiate ecclesiastical allegiance, not necessarily ethnic identity, and represent the historical statistics that he cites."
+      },
+      {
+        "term": "Macedonian Slavs",
+        "note": "The article reflects an 1899 Serbian account of disputed linguistic and national affiliations in Ottoman Macedonia. Macedonian was recognised as an official language in 1944 and codified in 1945; the historical assertion of only Serbian or Bulgarian literary options should not be read as a statement about modern identity or language.",
+        "source": "https://home.uchicago.edu/vfriedm/Articles/142Friedman00.pdf#page=13"
+      },
+      {
+        "term": "the Phanar",
+        "note": "The historic district of Constantinople (now Fener, Istanbul) where the Ecumenical Patriarchate is seated; here the name is used metonymically for that ecclesiastical leadership."
+      }
+    ],
+    "publication_id": "novakovic-balkanska-pitanja",
+    "type": "intervju",
+    "type_sr": "Intervju",
+    "type_en": "Interview",
+    "chronology_year": 1899,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1899. · objava",
+    "chronology_label_en": "1899 · publication",
+    "chronology_source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=518",
+    "edition_reference_sr": "Стојан Новаковић, Балканска питања и мање историјско-политичке белешке о Балканском Полуострву 1886—1905, Београд: Државна штампарија Краљевине Србије, 1906, стр. 465–471. Прво објављивање на немачком, Politische Correspondenz, 19. децембра 1899, бр. 7302; потом на француском, Echos d’Orient, 1900. Српска ауторска верзија у издању из 1906.",
+    "edition_reference_en": "Stojan Novaković, Balkan Questions and Shorter Historical and Political Notes on the Balkan Peninsula, 1886–1905, Belgrade: State Printing House of the Kingdom of Serbia, 1906, pp. 465–471; German original Politische Correspondenz, 19 December 1899, no. 7302; French version Echos d’Orient, 1900; author’s Serbian version, 1906.",
+    "raw_edition_reference_sr": "Стојан Новаковић, Балканска питања и мање историјско-политичке белешке о Балканском Полуострву 1886—1905, Београд: Државна штампарија Краљевине Србије, 1906, стр. 465–471. Прво објављивање на немачком, Politische Correspondenz, 19. децембра 1899, бр. 7302; потом на француском, Echos d’Orient, 1900. Српска ауторска верзија у издању из 1906.",
+    "raw_edition_reference_en": "Stojan Novaković, Balkan Questions and Shorter Historical and Political Notes on the Balkan Peninsula, 1886–1905, Belgrade: State Printing House of the Kingdom of Serbia, 1906, pp. 465–471; German original Politische Correspondenz, 19 December 1899, no. 7302; French version Echos d’Orient, 1900; author’s Serbian version, 1906.",
+    "raw_source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=518",
+    "raw_source_kind": "scan",
+    "raw_source_revisions": [],
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "edition_reference_source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=518",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [],
+    "facsimile_urls": [
+      "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf#page=518"
+    ],
+    "ocr_uncertain": false,
+    "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
+    "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
+    "editorial_note_sr": "Целовит текст издвојене расправе у ауторовом издању из 1906, стр. 465–471; наслов и свих пет страна текста проверени према факсимилу. Прво објављивање на немачком, Politische Correspondenz, 19. децембра 1899, бр. 7302; потом на француском, Echos d’Orient, 1900. Српска ауторска верзија у издању из 1906.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora."
+  },
+  {
+    "id": "T287",
+    "author_sr": "Милан Кујунџић Абердар",
+    "author_latn": "Milan Kujundžić Aberdar",
+    "death": 1893,
+    "title_sr": "Свет хармоније",
+    "title_latn": "Svet harmonije",
+    "title_en": "The World of Harmony",
+    "date_or_collection": "1866",
+    "tier": "Theoretical work",
+    "topic": "Philosophy; epistemology; mind and matter; harmony; aesthetics",
+    "acquisition_status": "full_text",
+    "status": "Complete inaugural philosophy lecture, separately published in 1866; all 29 numbered sections manually transcribed and compared to the original edition.",
+    "quality": "Manual transcription of all ten text-bearing pages; historical orthography preserved.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+    "source_edition": "Милан Кујунџић, Свет хармоније: читао као приступ к својим филозофијским предавањима у Великој школи, Београд: Државна штампарија, 1866, стр. 3–12.",
+    "revision_urls": "",
+    "rights": "Public domain: author died 1893; edition published in 1866; Digital Library of Matica Srpska scan.",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Complete 1866 first edition; checked title page and all ten body pages. All 29 numbered sections preserved. Running page numbers and printer ornaments omitted; historical language and orthography retained.",
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+    "reading_scope": "First edition, pp. 3–12, all 29 numbered sections.",
+    "reading_scope_sr": "Prvo izdanje, str. 3–12; svih 29 numerisanih odeljaka.",
+    "translation_attribution": "Complete AI-assisted English translation, proofread against the full manually transcribed historical Serbian source.",
+    "notes_en": [
+      {
+        "term": "The Respect We Owe to Learning",
+        "note": "Dositej Obradović delivered his inaugural address on the importance of learning at the opening of the Great School in Belgrade in 1808, during the First Serbian Uprising."
+      },
+      {
+        "term": "hajduks",
+        "note": "Hajduks were irregular armed bands in Ottoman-ruled Balkan lands; nineteenth-century Serbian literature often celebrated them as freedom fighters."
+      },
+      {
+        "term": "Slavonic-Serbian",
+        "note": "The mixed literary idiom based on Church Slavonic, Russian and vernacular Serbian, used among educated Serbs before the nineteenth-century language reform."
+      },
+      {
+        "term": "Great School",
+        "note": "The Velika škola established in Belgrade in 1863 was the successor to earlier Serbian higher schools and the institutional predecessor of the University of Belgrade. Kujundžić gave this inaugural philosophy lecture in 1866."
+      },
+      {
+        "term": "Shujing",
+        "note": "The Chinese Book of Documents, one of the Confucian classics, includes texts of different dates. Its alleged five-thousand-year antiquity reflects the author’s nineteenth-century chronology rather than modern scholarship."
+      },
+      {
+        "term": "household community",
+        "note": "The Serbian zadruga was a customary extended-family household with jointly held property, labour and authority."
+      },
+      {
+        "term": "Easterners",
+        "note": "Kujundžić uses an East–West distinction to situate Serbian philosophical culture in relation to Western Europe; the contrast in architectural and intellectual styles is his own metaphor."
+      }
+    ],
+    "category": "Philosophy of science and aesthetics",
+    "type": "predavanje",
+    "type_sr": "Predavanje",
+    "type_en": "Lecture",
+    "chronology_year": 1866,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1866. · objava",
+    "chronology_label_en": "1866 · publication",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+    "edition_reference_sr": "Милан Кујунџић, Свет хармоније: читао као приступ к својим филозофијским предавањима у Великој школи, Београд: Државна штампарија, 1866, стр. 3–12.",
+    "edition_reference_en": "Milan Kujundžić, The World of Harmony: Read as an Introduction to His Lectures on Philosophy at the Great School, Belgrade: State Printing House, 1866, pp. 3–12.",
+    "raw_edition_reference_sr": "Милан Кујунџић, Свет хармоније: читао као приступ к својим филозофијским предавањима у Великој школи, Београд: Државна штампарија, 1866, стр. 3–12.",
+    "raw_edition_reference_en": "Milan Kujundžić, The World of Harmony: Read as an Introduction to His Lectures on Philosophy at the Great School, Belgrade: State Printing House, 1866, pp. 3–12.",
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+    "raw_source_kind": "scan",
+    "raw_source_revisions": [],
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=3547&m=2#page/1/mode/2up"
+    ],
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=3547&m=2#page/1/mode/2up",
+      "https://digital.bms.rs/ebiblioteka/publications/view/3547"
+    ],
+    "ocr_uncertain": false,
+    "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
+    "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
+    "editorial_note_sr": "Prvo izdanje, str. 3–12; svih 29 numerisanih odeljaka.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora.",
+    "sr_path": "corpus/sr/T287.txt",
+    "filename": "corpus/sr/T287.txt",
+    "sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
+    "source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
+    "words": 3772,
+    "chars": 22066,
+    "bytes": 39769,
+    "en_path": "corpus/en/T287.txt",
+    "translation_status": "complete",
+    "translation_source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
+    "translation_sha256": "fe3edf5197796be07d693ff78db810525a4bbcf15fe6229e6f1d594c2ce2a645"
   }
 ]
