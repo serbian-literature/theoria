@@ -144,6 +144,24 @@
     "region": "World"
   },
   {
+    "year": 1829,
+    "scope": "sr",
+    "event_sr": "Jedrenskim mirom potvrđene obaveze Porte prema Srbiji",
+    "event_en": "Treaty of Adrianople reaffirms the Porte’s obligations to Serbia",
+    "source_url": "https://www.mfa.gov.rs/lat/ministarstvo/istorijat",
+    "source_label": "Ministarstvo spoljnih poslova Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1829,
+    "scope": "world",
+    "event_sr": "Katolička emancipacija u Ujedinjenom Kraljevstvu",
+    "event_en": "Catholic Emancipation in the United Kingdom",
+    "source_url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/overview/catholic-emancipation/",
+    "source_label": "UK Parliament",
+    "region": "World"
+  },
+  {
     "year": 1837,
     "event_sr": "Velika Britanija imenuje prvog konzula u Srbiji",
     "event_en": "Britain appoints its first consul to Serbia",

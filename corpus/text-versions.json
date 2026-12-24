@@ -3166,5 +3166,21 @@
     "commit": "8a254e283880889c319086c9660312e5f92b9f32",
     "sha256": "3ff8b18b0e11496c8ef816c69d054d8595f94b74f9fafd3a41612b2c03a6fd6c",
     "blob_sha": "6ab3a33b14302da60cc99684c8c66a8d58a2c98c"
+  },
+  {
+    "work_id": "T306",
+    "lang": "sr",
+    "path": "corpus/sr/T306.txt",
+    "commit": "ad08ffc63180a1fb44935b1ed1dd40ea51e604d0",
+    "sha256": "adae56ca4c691c4991d1a950993f0822a8b36bd0bdb6fb1f20c1dcd70cb2ed6e",
+    "blob_sha": "a9469e52d4281421ceb704e6133ade005617d84e"
+  },
+  {
+    "work_id": "T306",
+    "lang": "en",
+    "path": "corpus/en/T306.txt",
+    "commit": "ad08ffc63180a1fb44935b1ed1dd40ea51e604d0",
+    "sha256": "8539b54391bf598b93bfe42535d847cd2c5207794279e51dbd58cf5134eef487",
+    "blob_sha": "af1e9e9766c2a7177f8c79c0c1d283b28447f295"
   }
 ]

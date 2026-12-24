@@ -39010,5 +39010,158 @@
     "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
     "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 154–166. Глава 17.",
     "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 154–166; Chapter 17."
+  },
+  {
+    "id": "T306",
+    "author_sr": "Еустахија Арсић",
+    "author_latn": "Eustahija Arsić",
+    "death": 1843,
+    "title_sr": "Морална поученија",
+    "title_latn": "Moralna poučenija",
+    "title_en": "Moral Instructions",
+    "date_or_collection": "1829",
+    "chronology_year": 1829,
+    "chronology_label_sr": "1829",
+    "chronology_label_en": "1829",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://books.google.com/books?id=C8DFN0smKpwC&pg=PA106",
+    "tier": "Core theory",
+    "category": "Enlightenment, philosophy and aesthetics",
+    "topic": "Ethics; upbringing; civic duties",
+    "type": "poučna rasprava",
+    "type_sr": "Poučna rasprava",
+    "type_en": "Didactic treatise",
+    "acquisition_status": "full_text",
+    "status": "Complete article, manually transcribed from all 13 printed pages.",
+    "status_sr": "Цео чланак, ручно преписан са свих 13 штампаних страница.",
+    "quality": "Historical Cyrillic reading, including original orthography and signed ending; occasional historical letter-form uncertainties.",
+    "quality_sr": "Историјско писмо и правопис, са потписом ауторке.",
+    "source_url": "https://books.google.com/books?id=C8DFN0smKpwC&pg=PA106",
+    "source_edition": "Eustahija Arsić, Moralna pouchenija (Moral Instructions), Serbski lietopis, vol. 19, Buda, 1829, pp. 106–118.",
+    "edition_reference_sr": "Еустахија Арсић, Морална поученија, Сербски летопис, год. 5, књ. 19, Будим, 1829, стр. 106–118.",
+    "edition_reference_en": "Eustahija Arsić, Moralna pouchenija (Moral Instructions), Serbski lietopis, vol. 19, Buda, 1829, pp. 106–118.",
+    "edition_reference_source_url": "https://books.google.com/books?id=C8DFN0smKpwC&pg=PA106",
+    "edition_additional_urls": [
+      "https://books.google.com/books?id=C8DFN0smKpwC&pg=PA118",
+      "https://www.maticasrpska.org.rs/stariSajt/casopisi/Katalog%20mali.pdf#page=73"
+    ],
+    "facsimile_urls": [
+      "https://books.google.com/books?id=C8DFN0smKpwC&pg=PA106"
+    ],
+    "raw_source_url": "https://books.google.com/books?id=C8DFN0smKpwC&pg=PA106",
+    "raw_source_kind": "facsimile",
+    "raw_source_additional_urls": [
+      "https://books.google.com/books?id=C8DFN0smKpwC&pg=PA118"
+    ],
+    "raw_source_incomplete": false,
+    "reading_scope": "All printed pages 106–118, from opening heading through the author’s signature in Arad. Page numbers, catchwords and the next item’s heading omitted; genuine section headings and historical orthography retained.",
+    "reading_scope_sr": "Све штампане странице 106–118, од наслова до потписа ауторке у Араду. Уклоњени бројеви страница, кустоде и почетак следећег прилога; задржани поднаслови и историјски правопис.",
+    "editorial_status": "source_collated_historical_reading",
+    "editorial_note": "All 13 pages manually compared with the 1829 facsimile. Some historical glyphs and unusual word forms admit uncertainty; lexical context is noted in translator notes.",
+    "editorial_note_sr": "Текст упоређен са свих 13 страница издања из 1829. године; задржан историјски правопис.",
+    "rights": "Historical authorial text transcribed from the cited 1829 issue; no modern translation or editorial material used.",
+    "rights_sr": "Ауторски текст преписан из наведеног издања из 1829. године.",
+    "filename": "01 Full texts/Еустахија Арсић — Морална поученија.txt",
+    "sr_path": "corpus/sr/T306.txt",
+    "en_path": "corpus/en/T306.txt",
+    "words": 2501,
+    "chars": 15687,
+    "bytes": 28384,
+    "sha256": "adae56ca4c691c4991d1a950993f0822a8b36bd0bdb6fb1f20c1dcd70cb2ed6e",
+    "source_sha256": "adae56ca4c691c4991d1a950993f0822a8b36bd0bdb6fb1f20c1dcd70cb2ed6e",
+    "translation_sha256": "8539b54391bf598b93bfe42535d847cd2c5207794279e51dbd58cf5134eef487",
+    "translation_source_sha256": "adae56ca4c691c4991d1a950993f0822a8b36bd0bdb6fb1f20c1dcd70cb2ed6e",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation from the original historical Serbian text; contextual translator notes.",
+    "translation_attribution_sr": "Целовит машински превод са изворног историјског српског текста.",
+    "notes_en": [
+      {
+        "term": "Noah",
+        "note": "The biblical story in Genesis 6–9 tells how Noah built an ark before the Flood. The young man mocks the old man’s hope by comparing him with a figure preparing for a future calamity."
+      },
+      {
+        "term": "we must always be ready",
+        "note": "Compare Matthew 24:44 and Luke 12:40, warnings to remain ready because the hour of the Son of Man’s arrival is unknown. Arsić applies the admonition to the uncertainty of human mortality."
+      },
+      {
+        "term": "four springs",
+        "note": "Prudence, justice, courage (fortitude) and moderation (temperance) are the four cardinal virtues of classical ethics, transmitted through ancient and Christian moral philosophy. Arsić expands the treatment with decorum and honourable conduct."
+      },
+      {
+        "term": "a little image",
+        "note": "The original calls the infant a small idol (малый идолъ), meaning here a little figure or image made in God’s likeness, not an object of pagan worship. The metaphor introduces an argument about the formative power of upbringing."
+      },
+      {
+        "term": "Szeged, Pest",
+        "note": "Both cities were centres of higher education in the Kingdom of Hungary under Habsburg rule. Pest was united with Buda and Óbuda in 1873 to form Budapest. The passage criticises superficial schooling, not learning itself."
+      },
+      {
+        "term": "half-educated person",
+        "note": "The historical expression полушпанацъ is a disparaging term for a person with pretensions to learned or educated standing but without corresponding intellectual or moral formation."
+      },
+      {
+        "term": "an even mind",
+        "note": "The historical adjective равнодушанъ is interpreted here as impartial or equal-minded toward others. Modern Serbian normally uses ravnodušan to mean indifferent; that reading would conflict with the passage’s affirmation of a universal human bond."
+      },
+      {
+        "term": "momentary advantage",
+        "note": "The unusual historical form замаловременуе is retained in the Serbian transcription. The translation understands it in context as placing value on short-lived personal advantage."
+      },
+      {
+        "term": "the Psalmist",
+        "note": "Psalm 40:2 in the Septuagint/Church Slavonic numbering, or Psalm 41:1 in the Hebrew and most English numbering. The phrase about the poor and needy follows the Septuagint tradition."
+      },
+      {
+        "term": "Aristippus",
+        "note": "Arsić names Aristippus. In Diogenes Laertius, Lives of Eminent Philosophers 2.36 and 6.8, the familiar anecdote about Socrates seeing vanity through a torn cloak concerns Antisthenes. The name in the original is retained."
+      },
+      {
+        "term": "clothed in the purple of learning",
+        "note": "Purple was associated with eminence and high rank. The metaphor honours educated people as a distinguished social group, to whom those able to do so owe support and consideration."
+      },
+      {
+        "term": "skilled physicists",
+        "note": "The term фѵсіцы (historical spelling) denotes practitioners of natural philosophy or the physical sciences broadly, not only physicists in the modern specialised sense."
+      },
+      {
+        "term": "At Arad",
+        "note": "Arad, today in western Romania, belonged to the Kingdom of Hungary within the Habsburg monarchy in 1829. Arsić lived there and was active in the Serbian and Romanian cultural and educational life of the city."
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "полушпанацъ",
+        "note": "Погрдан историјски израз за полуобразованога човека који се представља као учен и захтева поштовање без одговарајућег знања и васпитања."
+      },
+      {
+        "term": "равнодушанъ",
+        "note": "Овде се реч може разумети у старијем смислу једнаког, непристрасног односа према другима, а не у данашњем смислу незаинтересованости."
+      },
+      {
+        "term": "замаловременуе",
+        "note": "Необичан историјски облик задржан у препису. У контексту, реч је о давању предности краткотрајној сопственој користи."
+      },
+      {
+        "term": "Псалмопѣвацъ",
+        "note": "Псалам 40, стих 2, по Септуагинти и црквенословенском богослужбеном бројању (Псалам 41, стих 1, у хебрејском и већини западних издања)."
+      },
+      {
+        "term": "Аристипу",
+        "note": "У изворном тексту стоји Аристип. Диоген Лаертије (II, 36; VI, 8) познату анегдоту о Сократу и поцепаном плашту везује за Антистена."
+      },
+      {
+        "term": "у порфиру наука",
+        "note": "Порфира је свечана пурпурна одећа, симбол високог достојанства. Овде метафорички означава углед који припада ученим људима."
+      },
+      {
+        "term": "У Араду",
+        "note": "Арад, данас у Румунији, 1829. налазио се у Краљевини Угарској у саставу Хабзбуршке монархије. Ту је Арсићева живела и учествовала у српском и румунском културном животу."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": true,
+    "edition_reference_reading_sha256": "adae56ca4c691c4991d1a950993f0822a8b36bd0bdb6fb1f20c1dcd70cb2ed6e",
+    "raw_edition_reference_sr": "Еустахија Арсић, Морална поученија, Сербски летопис, год. 5, књ. 19, Будим, 1829, стр. 106–118.",
+    "raw_edition_reference_en": "Eustahija Arsić, Moralna pouchenija (Moral Instructions), Serbski lietopis, vol. 19, Buda, 1829, pp. 106–118."
   }
 ]

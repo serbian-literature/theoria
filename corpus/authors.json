@@ -318,6 +318,58 @@
     }
   },
   {
+    "author": "Eustahija Arsić",
+    "birth": "1776",
+    "death": "1843",
+    "portrait_path": "art/authors/eustahija-arsic.png",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Eustahija_Arsic_(1776-1843).png",
+    "portrait_credit": "Portret sa porcelanske šoljice iz zaostavštine Tomislava Radovanovića; Wikimedia Commons.",
+    "portrait_credit_sr": "Portret sa porcelanske šoljice iz zaostavštine Tomislava Radovanovića; Wikimedia Commons.",
+    "portrait_credit_en": "Portrait from a porcelain cup in the estate of Tomislav Radovanović; Wikimedia Commons.",
+    "lifespan_source_url": "https://srpskaenciklopedija.rs/books/slovo-a/page/arsic-eustaxija-jevstaxija",
+    "biography_links": [
+      {
+        "url": "https://srpskaenciklopedija.rs/books/slovo-a/page/arsic-eustaxija-jevstaxija",
+        "label_sr": "Srpska enciklopedija",
+        "label_en": "Serbian Encyclopedia"
+      },
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/2204",
+        "label_sr": "Digitalna biblioteka Matice srpske — Совет матерњи (1814)",
+        "label_en": "Digital Library of Matica Srpska — A Mother’s Advice (1814)"
+      },
+      {
+        "url": "https://fakenews.rs/2024/01/12/lik-eustahije-arsic-pogresno-se-ilustruje-fotografijom-zorz-sand/",
+        "label_sr": "Poreklo istorijskog portreta",
+        "label_en": "Provenance of the historical portrait"
+      }
+    ],
+    "biography_sr": {
+      "text": "Евстахија (такође: Еустахија) Арсић (Ириг, 14. март 1776 — Арад, 17. фебруар 1843) била је српска  књижевница и велики добротвор.\n\nОна је прва српска књижевница која је штампала своје књиге. Била је и прва жена која је постала чланица Матице српске - 1838. године. За њу је уредник Летописа Матице српске (Будим, 1827, књ. 10 стр. 18) Георгије Магарашевић рекао, да је: »у српској литератури перва од свога нежнога пола изданијем различни по већој части поетически дјела вниманије и почитаније себи добила«.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31789292",
+      "source_label": "Vikipedija, „Евстахија Арсић“, saradnici članka (revizija 31789292)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%95%D0%B2%D1%81%D1%82%D0%B0%D1%85%D0%B8%D1%98%D0%B0_%D0%90%D1%80%D1%81%D0%B8%D1%9B&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i viki-formatiranja.",
+      "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
+    },
+    "biography_en": {
+      "text": "Eustahija Arsić (Serbian Cyrillic: Еустахија Арсић; 14 March 1776 – 17 February 1843) was a Serb writer, translator, and salonist in the Austrian Empire. She was the first female member of Matica srpska and contributor to its periodical Letopis. She also promoted the works of Serbian and Romanian writers, including Dositej Obradović, Joakim Vujić and Vuk Karadžić.\n\nHer works, published somewhat anachronistically, in 1814, 1816, and 1829, are entirely in keeping with the spirit of the Enlightenment. She refers frequently to the example of Dositej (Obradović), her model of a committed instructor of his people.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389147349",
+      "source_label": "Wikipedia, “Eustahija Arsić”, article contributors (revision 1389147349)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Eustahija_Arsi%C4%87&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i viki-formatiranja.",
+      "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
+    }
+  },
+  {
     "author": "Isidora Sekulić",
     "birth": "1877",
     "death": "1958",
