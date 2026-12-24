@@ -1385,6 +1385,47 @@
     }
   },
   {
+    "author": "Vladimir R. Đorđević",
+    "birth": "1869",
+    "death": "1938",
+    "lifespan_source_url": "https://srpskaenciklopedija.rs/books/slovo-dj/page/djordjevic-vladimir-r",
+    "biography_links": [
+      {
+        "url": "https://srpskaenciklopedija.rs/books/slovo-dj/page/djordjevic-vladimir-r",
+        "label_sr": "Srpska enciklopedija",
+        "label_en": "Serbian Encyclopedia"
+      }
+    ],
+    "biography_sr": {
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/28562559",
+      "source_label": "Википедија, „Владимир Ђорђевић (композитор)“, сарадници чланка (ревизија 28562559)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Владимир_Ђорђевић_(композитор)&action=history",
+      "excerpt": true,
+      "text": "Владимир Ђорђевић (Брестовац код Бора, 1. децембар 1869 — Београд, 22. јун 1938) био је фолклорист и композитор.\n\nПосле завршене учитељске школе, студирао музику на конзерваторијима у Бечу и Прагу. Био је наставник музике и хоровођа по унутрашњости Србије, за време Првог светског рата у Француској, а после рата у Музичкој школи „Станковић“ у Београду.",
+      "lang": "sr",
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez oznaka referenci.",
+      "extract_note_en": "Two selected source paragraphs, without reference markers."
+    },
+    "biography_en": {
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/28562559",
+      "source_label": "Wikipedia, “Vladimir Đorđević (composer)”, article contributors (revision 28562559)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Владимир_Ђорђевић_(композитор)&action=history",
+      "excerpt": true,
+      "text": "Vladimir Đorđević (Brestovac near Bor, 1 December 1869 – Belgrade, 22 June 1938) was a folklorist and composer.\n\nAfter completing teacher-training school, he studied music at conservatories in Vienna and Prague. He was a music teacher and choirmaster in the Serbian provinces, in France during the First World War, and after the war at the Stanković Music School in Belgrade.",
+      "lang": "en",
+      "extract_note_sr": "Mašinski prevod dva odabrana pasusa iz navedenog srpskog izvora.",
+      "extract_note_en": "Machine translation of two selected paragraphs from the cited Serbian source."
+    },
+    "portrait_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_72939FEA07BD98C301DE286C841FDAA1",
+    "portrait_credit": "M. Krčmarević, Jagodina, oko 1900–1909; Narodna biblioteka Srbije.",
+    "portrait_credit_sr": "M. Krčmarević, Jagodina, oko 1900–1909; Narodna biblioteka Srbije.",
+    "portrait_credit_en": "M. Krčmarević, Jagodina, c. 1900–1909; National Library of Serbia."
+  },
+  {
     "author": "Vuk Stefanović Karadžić",
     "birth": "1787",
     "death": "1864",

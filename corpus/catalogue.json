@@ -39163,5 +39163,114 @@
     "edition_reference_reading_sha256": "adae56ca4c691c4991d1a950993f0822a8b36bd0bdb6fb1f20c1dcd70cb2ed6e",
     "raw_edition_reference_sr": "Еустахија Арсић, Морална поученија, Сербски летопис, год. 5, књ. 19, Будим, 1829, стр. 106–118.",
     "raw_edition_reference_en": "Eustahija Arsić, Moralna pouchenija (Moral Instructions), Serbski lietopis, vol. 19, Buda, 1829, pp. 106–118."
+  },
+  {
+    "id": "T307",
+    "author_sr": "Владимир Р. Ђорђевић",
+    "author_latn": "Vladimir R. Đorđević",
+    "death": 1938,
+    "title_sr": "Старо бугарско црквено певање",
+    "title_latn": "Staro bugarsko crkveno pevanje",
+    "title_en": "Old Bulgarian Church Singing",
+    "date_or_collection": "1905",
+    "chronology_year": 1905,
+    "chronology_label_sr": "1905",
+    "chronology_label_en": "1905",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://archive.org/details/delolistzanaukuk36beoguoft/page/n268/mode/1up",
+    "tier": "Core theory",
+    "category": "Musicology",
+    "topic": "History of ecclesiastical singing; ethnomusicology",
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article",
+    "acquisition_status": "full_text",
+    "status": "Complete independent article, transcribed from both printed pages.",
+    "status_sr": "Цео самостални чланак, преписан са обе штампане странице.",
+    "source_url": "https://archive.org/details/delolistzanaukuk36beoguoft/page/n268/mode/1up",
+    "source_edition": "Vladimir R. Đorđević, Old Bulgarian Church Singing, Delo, vol. 36, 1905, pp. 265–266.",
+    "edition_reference_sr": "Владимир Р. Ђорђевић, Старо бугарско црквено певање, Дело, књ. 36, 1905, стр. 265–266.",
+    "edition_reference_en": "Vladimir R. Đorđević, Old Bulgarian Church Singing, Delo, vol. 36, 1905, pp. 265–266.",
+    "edition_reference_source_url": "https://archive.org/details/delolistzanaukuk36beoguoft/page/n268/mode/1up",
+    "edition_additional_urls": [
+      "https://archive.org/details/delolistzanaukuk36beoguoft/page/n269/mode/1up"
+    ],
+    "facsimile_urls": [
+      "https://archive.org/details/delolistzanaukuk36beoguoft/page/n268/mode/1up",
+      "https://archive.org/details/delolistzanaukuk36beoguoft/page/n269/mode/1up"
+    ],
+    "raw_source_url": "https://archive.org/details/delolistzanaukuk36beoguoft/page/n268/mode/1up",
+    "raw_source_kind": "facsimile",
+    "raw_source_additional_urls": [
+      "https://archive.org/details/delolistzanaukuk36beoguoft/page/n269/mode/1up"
+    ],
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete article, printed pp. 265–266, including author signature.",
+    "reading_scope_sr": "Цео чланак, стр. 265–266, са потписом аутора.",
+    "editorial_status": "source_collated_reading",
+    "rights": "Historical authorial prose from the 1905 issue of Delo.",
+    "rights_sr": "Ауторски текст из издања Дела из 1905. године.",
+    "filename": "01 Full texts/Владимир Р. Ђорђевић — Старо бугарско црквено певање.txt",
+    "sr_path": "corpus/sr/T307.txt",
+    "en_path": "corpus/en/T307.txt",
+    "words": 368,
+    "chars": 2305,
+    "bytes": 4173,
+    "sha256": "a68f66dc17e9a8d1567d3641e0c454121f56db227aceae9509198bc4ff1dad55",
+    "source_sha256": "a68f66dc17e9a8d1567d3641e0c454121f56db227aceae9509198bc4ff1dad55",
+    "translation_sha256": "e0e21d4cbe9e5e18bdd2ee639f0a360946b259fb57ebafc14111c0d6e8ccdf9c",
+    "translation_source_sha256": "a68f66dc17e9a8d1567d3641e0c454121f56db227aceae9509198bc4ff1dad55",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation of the original Serbian prose.",
+    "translation_attribution_sr": "Целовит машински превод изворног српског текста.",
+    "notes_en": [
+      {
+        "term": "Chepelare",
+        "note": "A town in the central Rhodope Mountains in southern Bulgaria, where traditional music of neighbouring communities was documented."
+      },
+      {
+        "term": "“Branko” choral society of Niš",
+        "note": "A Serbian choral society named for the Romantic poet Branko Radičević; such societies were central institutions of civic musical life in nineteenth-century Serbia."
+      },
+      {
+        "term": "Pomaks",
+        "note": "A term used for Slavic-speaking Muslim communities of the Rhodope Mountains and other Balkan regions. The ethnic identification in parentheses is Đorđević’s historical formulation; modern individual and community identities cannot be inferred from it."
+      },
+      {
+        "term": "Patriarch Nikon",
+        "note": "Patriarch of Moscow (1652–1666), associated with seventeenth-century reforms of Russian Orthodox liturgical texts and practices. The author distinguishes the spelling of earlier manuscripts from the later usage."
+      },
+      {
+        "term": "Yaroslav I",
+        "note": "Yaroslav the Wise ruled Kyiv in the eleventh century (d. 1054). His reign predates the fourteenth- and fifteenth-century origins suggested in the preceding sentence; this chronological discrepancy is in the 1905 text, not a translation error."
+      },
+      {
+        "term": "staffless system",
+        "note": "Earlier East Slavic chant manuscripts used neumatic signs without a five-line staff; later square notation used staff lines to indicate pitch more precisely."
+      },
+      {
+        "term": "Irmologion",
+        "note": "A liturgical chant book containing irmoi, the opening model stanzas of the odes of Orthodox canons. The 1652 date is the author’s report about Shulgovsky’s collection, not a claim about all surviving chant books."
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "Јарослава I",
+        "note": "Јарослав Мудри умро је 1054. године. Његова владавина претходи времену настанка певања које аутор наводи у претходној реченици; хронолошка недоследност задржана је из изворног текста."
+      },
+      {
+        "term": "Помаци",
+        "note": "Назив за словенскојезичне муслиманске заједнице Родопа и других балканских крајева. Етничко одређење у загради одражава ауторово историјско становиште."
+      },
+      {
+        "term": "Ирмологија",
+        "note": "Богослужбена музичка књига која садржи ирмосе, почетне образне строфе песама православних канона."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "edition_reference_reading_sha256": "a68f66dc17e9a8d1567d3641e0c454121f56db227aceae9509198bc4ff1dad55",
+    "raw_edition_reference_sr": "Владимир Р. Ђорђевић, Старо бугарско црквено певање, Дело, књ. 36, 1905, стр. 265–266.",
+    "raw_edition_reference_en": "Vladimir R. Đorđević, Old Bulgarian Church Singing, Delo, vol. 36, 1905, pp. 265–266."
   }
 ]
