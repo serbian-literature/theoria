@@ -19,7 +19,7 @@ for(const lang of ['sr','en']){
  if(rows.find(w=>w.id==='T104')?.sr_reading_path){
   vm.runInContext('reader(works.find(w=>w.id==="T104"),0)',context);
   const h=main.innerHTML,before=h.slice(0,h.indexOf('<div class="spread'));
-  assert.match(before,lang==='en'?/OCR · needs verification/:/OCR · potrebna provera/);
+  assert.match(before,lang==='en'?/OCR - possible errors/:/OCR - moguće greške/);
   assert(!before.includes('INCOMPLETE SOURCE'));assert.match(before,/source-note warn/);
   assert.match(h,/corpus\/sr_reading\/T104.txt/);
   assert(h.includes(lang==='en'?rows.find(w=>w.id==='T104').reading_scope:rows.find(w=>w.id==='T104').reading_scope_sr));
@@ -49,7 +49,7 @@ for(const lang of ['sr','en']){
   assert.equal((row.match(/class="badge ocr"/g)||[]).length,marked?1:0);
  }
  vm.runInContext('route="o";indexPage()',context);
- const n=rows.filter(w=>w.editorial_status==='incomplete_source').length;assert(main.innerHTML.includes(lang==='en'?n+' sources remain incomplete':n+' izvora i dalje su nepotpuna'));
+ const n=rows.filter(w=>w.editorial_status==='incomplete_source').length;assert(main.innerHTML.includes(lang==='en'?'Incomplete sources: '+n:'Nepotpuni izvori: '+n));
  assert(!main.innerHTML.includes('contains complete acquired texts'));
 }
 assert(!rows.some(w=>w.id==='T145'));assert(!fs.existsSync('corpus/sr/T145.txt'));
