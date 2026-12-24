@@ -38447,12 +38447,12 @@
     "translation_status": "abridged",
     "source_sha256": "1d08e97cf980a6b81f66df28b7bafed0f2480700c8c211fdbe280c900182a85b",
     "editorial_status": "localized_facsimile_collation_pending_full_review",
-    "editorial_note": "All twenty author footnote anchor locations and definitions checked visually against the source scans. OCR corrections only on visually reviewed note-bearing pages; the rest of the whole-book body remains the prior complete OCR draft and may contain errors. Historical spelling respected, source typography normalized as plain text. Modern editorial apparatus, including superscript numerical references to the later edition, excluded.",
-    "editorial_note_sr": "Celovit autorski tekst, svih 81 strana sa tekstom iz istorijskog izdanja, predgovor, uvod, 13 poglavlja i svih 20 autorskih fusnota, vezanih za tačna mesta na osnovu snimaka. Ručno proverene fusnote i 134 kontekstualne OCR ispravke; u ostalom tekstu moguće su greške.",
+    "editorial_note": "All twenty original author footnotes checked visually against the source scans. In addition to prior 134 OCR corrections, 90 further unambiguous OCR substitutions corrected, including nine mixed-script artifacts and nearby readings checked on the historical page images. All paragraph and footnote anchors preserved; corresponding English translation remains aligned. Other possible OCR errors remain. Modern editorial apparatus excluded.",
+    "editorial_note_sr": "Целовит ауторски текст, свих 81 страна са текстом, предговор, увод, 13 поглавља и 20 ауторских фуснота. Поред раније 134 исправке, отклоњено је још 90 недвосмислених OCR грешака; девет мешовитих знаковних грешака и суседни облици проверени су према снимцима. Остале могуће OCR грешке нису искључене.",
     "ocr_uncertain": true,
     "ocr_severity": "moderate",
-    "reading_scope": "All twenty author footnote anchor locations and definitions checked visually against the source scans. OCR corrections only on visually reviewed note-bearing pages; the rest of the whole-book body remains the prior complete OCR draft and may contain errors. Historical spelling respected, source typography normalized as plain text. Modern editorial apparatus, including superscript numerical references to the later edition, excluded.",
-    "reading_scope_sr": "Celovit autorski tekst, svih 81 strana sa tekstom iz istorijskog izdanja, predgovor, uvod, 13 poglavlja i svih 20 autorskih fusnota, vezanih za tačna mesta na osnovu snimaka. Ručno proverene fusnote i 134 kontekstualne OCR ispravke; u ostalom tekstu moguće su greške.",
+    "reading_scope": "All twenty original author footnotes checked visually against the source scans. In addition to prior 134 OCR corrections, 90 further unambiguous OCR substitutions corrected, including nine mixed-script artifacts and nearby readings checked on the historical page images. All paragraph and footnote anchors preserved; corresponding English translation remains aligned. Other possible OCR errors remain. Modern editorial apparatus excluded.",
+    "reading_scope_sr": "Целовит ауторски текст, свих 81 страна са текстом, предговор, увод, 13 поглавља и 20 ауторских фуснота. Поред раније 134 исправке, отклоњено је још 90 недвосмислених OCR грешака; девет мешовитих знаковних грешака и суседни облици проверени су према снимцима. Остале могуће OCR грешке нису искључене.",
     "raw_source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
     "raw_source_kind": "historical_print",
     "raw_edition_reference_sr": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
@@ -38460,12 +38460,13 @@
     "edition_reference_sr": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
     "edition_reference_en": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); collected works, vol. VIII (Belgrade: Narodna knjiga, 1987), pp. 3–97.",
     "edition_reference_source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
-    "edition_reference_reading_sha256": "9f5ab699a61dd726918ca8a420939262267a49186a16e86c95fdc444e3b27db4",
+    "edition_reference_reading_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
     "facsimile_urls": [
       "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf"
     ],
     "edition_additional_urls": [
-      "https://www.marxists.org/srpshrva/biblioteka/markovic/1872/srbija-na-istoku/1.htm"
+      "https://www.marxists.org/srpshrva/biblioteka/markovic/1872/srbija-na-istoku/1.htm",
+      "https://books.google.com/books/about/Srbija_na_istoku.html?id=2CHnYFNsjM8C"
     ],
     "chronology_year": 1872,
     "chronology_label_sr": "1872",
@@ -38477,7 +38478,7 @@
     "type_sr": "Rasprava",
     "type_en": "Treatise",
     "sr_reading_path": "corpus/sr_reading/T292.txt",
-    "reading_sha256": "9f5ab699a61dd726918ca8a420939262267a49186a16e86c95fdc444e3b27db4",
+    "reading_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
     "reading_words": 35517,
     "reading_chars": 211552,
     "reading_bytes": 382659,
@@ -38488,7 +38489,7 @@
     "translation_language": "en",
     "original_language": "sr",
     "translation_sha256": "654a5d1577ec624a5adc7bca270d3cfa15c908c8d5268c79e297e2fcd9fbae13",
-    "translation_source_sha256": "9f5ab699a61dd726918ca8a420939262267a49186a16e86c95fdc444e3b27db4",
+    "translation_source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
     "translation_credit_en": "English machine translation by ChatGPT (2026). All chapters and 20 author’s notes translated; two passages condensed and marked.",
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026). Преведена су сва поглавља и 20 ауторских напомена; два одломка пренета су сажето и обележена.",
     "translation_attribution": "English machine translation by ChatGPT (2026), covering the preface, introduction, 13 chapters and all 20 author’s notes. Two passages are condensed and marked in the translation.",
@@ -39161,7 +39162,8 @@
     ],
     "category_en": "Social and political theory",
     "category_latn": "Društvena i politička teorija",
-    "category_sr": "Друштвена и политичка теорија"
+    "category_sr": "Друштвена и политичка теорија",
+    "translation_source_previous_sha256": "9f5ab699a61dd726918ca8a420939262267a49186a16e86c95fdc444e3b27db4"
   },
   {
     "id": "T293",
