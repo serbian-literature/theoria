@@ -1,0 +1,442 @@
+[
+  {
+    "id": "skerlic-pisci-i-knjige",
+    "author": "Jovan Skerlić",
+    "title_sr": "Pisci i knjige",
+    "title_en": "Writers and Books",
+    "edition": "1907–1926",
+    "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "sections": [
+      {
+        "label_sr": "Knjiga I · 1907",
+        "label_en": "Volume I · 1907",
+        "work_ids": [
+          "T170",
+          "T069",
+          "T070",
+          "T171",
+          "T172",
+          "T173",
+          "T174",
+          "T073",
+          "T175"
+        ],
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf"
+      },
+      {
+        "label_sr": "Knjiga IV · 1909",
+        "label_en": "Volume IV · 1909",
+        "work_ids": [
+          "T034",
+          "T210",
+          "T059",
+          "T060",
+          "T211",
+          "T212",
+          "T114",
+          "T035"
+        ],
+        "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv"
+      },
+      {
+        "label_sr": "Knjiga V · 1911",
+        "label_en": "Volume V · 1911",
+        "work_ids": [
+          "T061",
+          "T062",
+          "T213",
+          "T214",
+          "T215",
+          "T216",
+          "T036",
+          "T063",
+          "T115",
+          "T037"
+        ],
+        "source_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/337"
+      },
+      {
+        "label_sr": "Knjiga VI · 1913",
+        "label_en": "Volume VI · 1913",
+        "work_ids": [
+          "T217",
+          "T218",
+          "T219",
+          "T220",
+          "T221"
+        ],
+        "source_url": "https://pretraziva.rs/prikaz/pisci-i-knjige-iv/503"
+      },
+      {
+        "label_sr": "Knjiga VII · 1922 · posthumno izdanje",
+        "label_en": "Volume VII · 1922 · posthumous edition",
+        "work_ids": [
+          "T038",
+          "T065",
+          "T176",
+          "T177",
+          "T178",
+          "T179",
+          "T039",
+          "T180",
+          "T181",
+          "T067"
+        ],
+        "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-vii"
+      },
+      {
+        "label_sr": "Knjiga VIII · 1926 · posthumno izdanje",
+        "label_en": "Volume VIII · 1926 · posthumous edition",
+        "work_ids": [
+          "T222",
+          "T223",
+          "T228",
+          "T224",
+          "T225",
+          "T226",
+          "T227"
+        ],
+        "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii"
+      }
+    ]
+  },
+  {
+    "id": "cajkanovic-studije-1924",
+    "author": "Veselin Čajkanović",
+    "title_sr": "Studije iz religije i folklora",
+    "title_en": "Studies in Religion and Folklore",
+    "edition": "1924",
+    "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "sections": [
+      {
+        "label_sr": "",
+        "label_en": "",
+        "work_ids": [
+          "T157",
+          "T158",
+          "T159",
+          "T160",
+          "T161",
+          "T162",
+          "T163",
+          "T164",
+          "T165",
+          "T166",
+          "T167",
+          "T168",
+          "T169",
+          "T279"
+        ],
+        "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      }
+    ]
+  },
+  {
+    "id": "cajkanovic-studije-1994",
+    "author": "Veselin Čajkanović",
+    "title_sr": "Studije iz srpske religije i folklora (1910–1924)",
+    "title_en": "Studies in Serbian Religion and Folklore (1910–1924)",
+    "edition": "1994",
+    "source_url": "https://kansalliskirjasto.finna.fi/Record/fikka.1140878",
+    "sections": [
+      {
+        "label_sr": "Sabrana dela iz srpske religije i mitologije · knjiga I",
+        "label_en": "Collected Works on Serbian Religion and Mythology · Volume I",
+        "work_ids": [
+          "T138",
+          "T139",
+          "T140",
+          "T141",
+          "T142",
+          "T143",
+          "T144",
+          "T146",
+          "T147",
+          "T148",
+          "T149",
+          "T150",
+          "T151",
+          "T152",
+          "T153",
+          "T154",
+          "T155",
+          "T156",
+          "T157",
+          "T158",
+          "T159",
+          "T160",
+          "T161",
+          "T162",
+          "T163",
+          "T164",
+          "T165",
+          "T166",
+          "T167",
+          "T168",
+          "T169"
+        ],
+        "source_url": "https://kansalliskirjasto.finna.fi/Record/fikka.1140878"
+      }
+    ],
+    "posthumous": true
+  },
+  {
+    "id": "cajkanovic-mit-religija",
+    "author": "Veselin Čajkanović",
+    "title_sr": "Mit i religija u Srba",
+    "title_en": "Myth and Religion among the Serbs",
+    "edition": "1973",
+    "source_url": "https://ci.nii.ac.jp/ncid/BD01653151",
+    "sections": [
+      {
+        "label_sr": "",
+        "label_en": "",
+        "work_ids": [
+          "T159",
+          "T167",
+          "T163",
+          "T162",
+          "T151",
+          "T231",
+          "T232",
+          "T165",
+          "T158",
+          "T157",
+          "T161",
+          "T156",
+          "T237",
+          "T238",
+          "T155"
+        ],
+        "source_url": "https://ci.nii.ac.jp/ncid/BD01653151"
+      }
+    ],
+    "posthumous": true
+  },
+  {
+    "id": "pavle-popovic-iz-knjizevnosti",
+    "author": "Pavle Popović",
+    "title_sr": "Iz književnosti",
+    "title_en": "From Literature",
+    "edition": "1906–1938",
+    "source_url": "https://archive.org/details/izknjievnosti00popogoog",
+    "sections": [
+      {
+        "label_sr": "Knjiga I · 1906",
+        "label_en": "Volume I · 1906",
+        "work_ids": [
+          "T130"
+        ],
+        "source_url": "https://archive.org/details/izknjievnosti00popogoog",
+        "whole_volume": true
+      },
+      {
+        "label_sr": "Knjiga II · 1919",
+        "label_en": "Volume II · 1919",
+        "work_ids": [
+          "T263",
+          "T264",
+          "T265",
+          "T272",
+          "T273",
+          "T274"
+        ],
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf"
+      },
+      {
+        "label_sr": "Knjiga III · 1926",
+        "label_en": "Volume III · 1926",
+        "work_ids": [
+          "T266",
+          "T267",
+          "T268",
+          "T275",
+          "T269"
+        ],
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2022/03/izknjizevnostisv3-s.pdf"
+      },
+      {
+        "label_sr": "Knjiga IV · 1938",
+        "label_en": "Volume IV · 1938",
+        "work_ids": [
+          "T270",
+          "T276",
+          "T271",
+          "T277",
+          "T278"
+        ],
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf"
+      }
+    ]
+  },
+  {
+    "id": "dositej-zivot-prikljucenija",
+    "author": "Dositej Obradović",
+    "title_sr": "Život i priključenija",
+    "title_en": "Life and Adventures",
+    "edition": "1783–1788",
+    "source_url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/bbkim/14546700",
+    "sections": [
+      {
+        "label_sr": "Prvi deo · 1783",
+        "label_en": "Part I · 1783",
+        "work_ids": [
+          "T026",
+          "T103"
+        ],
+        "source_url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/bbkim/14546700"
+      },
+      {
+        "label_sr": "Drugi deo · 1788",
+        "label_en": "Part II · 1788",
+        "work_ids": [
+          "T102"
+        ],
+        "source_url": "https://rastko.rs/rastko/delo/13603"
+      }
+    ]
+  },
+  {
+    "id": "dositej-basne",
+    "author": "Dositej Obradović",
+    "title_sr": "Basne",
+    "title_en": "Fables",
+    "edition": "1788",
+    "source_url": "https://pretraziva.rs/pregled/ezopove-i-procih-raznih-basnotvorcev-basne",
+    "sections": [
+      {
+        "label_sr": "",
+        "label_en": "",
+        "work_ids": [
+          "T101",
+          "T027",
+          "T102"
+        ],
+        "source_url": "https://pretraziva.rs/pregled/ezopove-i-procih-raznih-basnotvorcev-basne"
+      }
+    ]
+  },
+  {
+    "id": "dositej-sobranije",
+    "author": "Dositej Obradović",
+    "title_sr": "Sobranije raznih naravoučitelnih veščej",
+    "title_en": "Collection of Various Moral and Instructive Pieces",
+    "edition": "1793",
+    "source_url": "https://pretraziva.rs/pregled/sobran%D1%96e-raznih-nravoucitelnih-vescej-1793",
+    "sections": [
+      {
+        "label_sr": "",
+        "label_en": "",
+        "work_ids": [
+          "T243",
+          "T244",
+          "T245",
+          "T246",
+          "T247",
+          "T248",
+          "T249",
+          "T250",
+          "T251",
+          "T252",
+          "T253",
+          "T254",
+          "T255"
+        ],
+        "source_url": "https://pretraziva.rs/pregled/sobran%D1%96e-raznih-nravoucitelnih-vescej-1793"
+      }
+    ]
+  },
+  {
+    "id": "kocic-sabrana-djela",
+    "author": "Petar Kočić",
+    "title_sr": "Sabrana djela",
+    "title_en": "Collected Works",
+    "edition": "2002",
+    "source_url": "https://rastko.rs/rastko-bl/kocic/index.html",
+    "sections": [
+      {
+        "label_sr": "Govori i interpelacije u Saboru Bosne i Hercegovine",
+        "label_en": "Speeches and Interpellations in the Parliament of Bosnia and Herzegovina",
+        "work_ids": [
+          "T205",
+          "T119",
+          "T208",
+          "T206",
+          "T207"
+        ],
+        "source_url": "https://rastko.rs/rastko-bl/kocic/index.html"
+      }
+    ],
+    "posthumous": true
+  },
+  {
+    "id": "alas-metafore-i-alegorije",
+    "author": "Mihailo Petrović Alas",
+    "title_sr": "Metafore i alegorije",
+    "title_en": "Metaphors and Allegories",
+    "edition": "1997",
+    "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
+    "sections": [
+      {
+        "label_sr": "",
+        "label_en": "",
+        "work_ids": [
+          "T257",
+          "T258",
+          "T259",
+          "T260",
+          "T261",
+          "T262"
+        ],
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf"
+      }
+    ],
+    "posthumous": true
+  },
+  {
+    "id": "vuk-gramaticki-polemicki-spisi",
+    "author": "Vuk Stefanović Karadžić",
+    "title_sr": "Skupljeni gramatički i polemički spisi",
+    "title_en": "Collected Grammatical and Polemical Writings",
+    "edition": "1894–1896",
+    "source_url": "https://pretraziva.rs/pregled/skupljeni-gramaticki-i-polemicki-spisi-vuka-stef-karadzica-1-1",
+    "sections": [
+      {
+        "label_sr": "Knjiga I · 1894",
+        "label_en": "Volume I · 1894",
+        "work_ids": [
+          "T104"
+        ],
+        "source_url": "https://archive.org/details/skupljenigramati01karauoft"
+      },
+      {
+        "label_sr": "Knjiga II · 1894–1895",
+        "label_en": "Volume II · 1894–1895",
+        "work_ids": [
+          "T002"
+        ],
+        "source_url": "https://archive.org/details/skupljenigramati01karauoft"
+      }
+    ],
+    "posthumous": true
+  },
+  {
+    "id": "vuk-srpske-narodne-pripovijetke",
+    "author": "Vuk Stefanović Karadžić",
+    "title_sr": "Srpske narodne pripovijetke",
+    "title_en": "Serbian Folk Tales",
+    "edition": "1853",
+    "source_url": "https://www.rastko.rs/knjizevnost/vuk/vkaradzic-price_2.html",
+    "sections": [
+      {
+        "label_sr": "",
+        "label_en": "",
+        "work_ids": [
+          "T106",
+          "T023"
+        ],
+        "source_url": "https://www.rastko.rs/knjizevnost/vuk/vkaradzic-price_2.html"
+      }
+    ]
+  }
+]

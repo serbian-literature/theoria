@@ -6,7 +6,7 @@ const readStored = (k,fallback) => {try{return JSON.parse(localStorage.getItem(k
 const store = (k,v) => {try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let en = readStored('theoria-language','sr') === 'en';
 let marks = new Set(readStored('theoria-bookmarks',[]));
-let works=[], concepts=[], polemics=[], authorProfiles=[], historicalEvents=[], route='dela', key='', query='', category='', renderVersion=0, readerMode='sr';
+let works=[], concepts=[], polemics=[], authorProfiles=[], historicalEvents=[], publications=[], route='dela', key='', query='', category='', renderVersion=0, readerMode='sr';
 let workView=readStored('theoria-work-view','grid')==='timeline'?'timeline':'grid';
 const textCache=new Map();
 const t=(sr,english)=>en?english:sr;
@@ -54,6 +54,7 @@ const authorKey=w=>w.author_latn || w.author_sr;
 const title=w=>en&&w.title_en?w.title_en:(w.title_latn||w.title_sr);
 const href=w=>'#delo/'+encodeURIComponent(w.id);
 const writerHref=a=>'#pisac/'+encodeURIComponent(a);
+const publicationHref=p=>'#publikacija/'+encodeURIComponent(p.id);
 const conceptsHref=a=>'#pojam/'+encodeURIComponent(a);
 const categoryHref=a=>'#kategorija/'+encodeURIComponent(a);
 const polemicHref=a=>'#polemika/'+encodeURIComponent(a);
@@ -227,12 +228,35 @@ function link(url,label){url=safeUrl(url);return url?'<a href="'+url+'" target="
 function renderHeader(){
  document.documentElement.lang=en?'en':'sr-Latn';
  const nav=[['dela','Dela','Works'],['pisci','Pisci','Writers'],['kategorije','Kategorije','Categories'],['pojmovi','Pojmovi','Concepts'],['polemike','Polemike','Debates'],['o','O projektu','About']];
- let current=route==='delo'?'dela':route==='pisac'?'pisci':route==='pojam'?'pojmovi':route==='kategorija'?'kategorije':route==='polemika'?'polemike':route;
+ let current=route==='delo'?'dela':(route==='pisac'||route==='publikacija')?'pisci':route==='pojam'?'pojmovi':route==='kategorija'?'kategorije':route==='polemika'?'polemike':route;
  $('header').innerHTML='<div class="wrap row"><a class="brand" href="#dela">THEORIA</a><nav aria-label="'+t('Glavni meni','Main navigation')+'">'+nav.map(([r,s,e])=>'<a href="#'+r+'"'+(current===r?' class="current" aria-current="page"':'')+'>'+t(s,e)+'</a>').join('')+'</nav><div class="tools"><a class="'+(marks.size?'saved':'')+'" href="#sacuvano" aria-label="'+t('Sačuvana dela','Saved works')+'">'+icon('book')+'</a><div class="lang" aria-label="'+t('Jezik menija','Interface language')+'"><button data-lang="sr" class="'+(!en?'active':'')+'" aria-pressed="'+!en+'">SR</button><button data-lang="en" class="'+(en?'active':'')+'" aria-pressed="'+en+'">EN</button></div><button class="mobile" aria-label="'+t('Meni','Menu')+'" aria-expanded="false">'+icon('menu')+'</button></div></div>';
- $('footer').innerHTML='<div class="wrap line"><span>Theoria &nbsp; · &nbsp; '+t('Srpska književnost','Serbian literature')+'</span><a href="#o">'+t('Izvori i prevodi','Sources and translations')+'</a></div>';
+ $('footer').innerHTML='<div class="footer-art" aria-hidden="true"><span></span><span></span></div><div class="wrap footer-content"><div class="footer-main"><div><span class="footer-wordmark">THEORIA</span><p>'+t('Srpska književnost','Serbian literature')+'</p></div><a class="footer-about" href="#o">'+t('O projektu','About the project')+' <span aria-hidden="true">↗</span></a></div><div class="art-credits"><span>'+t('Slikarstvo u dizajnu','Art in the design')+'</span><div>'+link('https://commons.wikimedia.org/wiki/File:%C4%90or%C4%91e_Krsti%C4%87_-_Manastir_%C5%BDi%C4%8Da,_1881.jpg','Đorđe Krstić · '+t('Manastir Žiča','Žiča Monastery')+' (1881)')+link('https://commons.wikimedia.org/wiki/File:%C4%90.Krsti%C4%87_Babakaj_1892.jpg','Đorđe Krstić · Babakaj (1892)')+link('https://commons.wikimedia.org/wiki/File:Nade%C5%BEda_Petrovi%C4%87_-_%C5%A0ljivik_u_Resniku,_1905.jpg','Nadežda Petrović · '+t('Šljivik u Resniku','Plum Orchard in Resnik')+' (1905)')+'</div><small>'+t('Izvor: Wikimedia Commons • Javno vlasništvo • Originali i detalji','Source: Wikimedia Commons • Public domain • Originals and details')+'</small></div></div>';
 }
 function searchBox(placeholder){return '<label class="field">'+icon('search')+'<input type="search" id="q" placeholder="'+esc(placeholder)+'" aria-label="'+esc(placeholder)+'" value="'+esc(query)+'"></label>'}
 function bookmark(w,cls='mark'){let yes=marks.has(w.id);return '<button type="button" aria-pressed="'+yes+'" aria-label="'+esc(t(yes?'Ukloni iz sačuvanih':'Sačuvaj delo',yes?'Remove bookmark':'Save work')+' · '+title(w))+'" class="'+cls+' '+(yes?'saved':'')+'" data-save="'+esc(w.id)+'">'+icon('book')+'</button>'}
+
+const publicationName=p=>bilingual(p,'title');
+const publicationSectionWorks=(p,s)=>[...new Set(Array.isArray(s?.work_ids)?s.work_ids:[])].map(byId).filter(w=>w&&authorKey(w)===p.author);
+const publicationSections=p=>(Array.isArray(p?.sections)?p.sections:[]).map(s=>({...s,works:publicationSectionWorks(p,s)})).filter(s=>s.works.length);
+const publicationWorks=p=>[...new Map(publicationSections(p).flatMap(s=>s.works).map(w=>[w.id,w])).values()];
+const validPublication=p=>p&&typeof p.id==='string'&&/^[a-z0-9-]+$/.test(p.id)&&p.title_sr&&p.title_en&&authors().includes(p.author)&&safeUrl(p.source_url)&&publicationWorks(p).length>0;
+const authorPublications=name=>publications.filter(p=>p.author===name&&validPublication(p));
+const publicationMeta=p=>[p.edition,p.posthumous?t('Posthumno izdanje','Posthumous edition'):''].filter(Boolean).join(' · ');
+function authorPublicationGroups(name){
+ const groups=authorPublications(name);
+ if(!groups.length)return '';
+ return '<section class="writer-publications"><h2>'+t('Publikacije','Publications')+'</h2><div class="publication-grid">'+groups.map(p=>'<a class="publication-card" href="'+publicationHref(p)+'"><span class="publication-meta">'+esc(publicationMeta(p))+'</span><h3>'+esc(publicationName(p))+'</h3><span class="publication-count">'+esc(workCount(publicationWorks(p).length))+' '+t('u zbirci','in the collection')+'</span><span class="publication-arrow" aria-hidden="true">↗</span></a>').join('')+'</div></section>';
+}
+function publicationPage(p){
+ const arr=publicationWorks(p),sections=publicationSections(p),seen=new Set();
+ const blocks=sections.map(s=>{
+  const ws=s.works.filter(w=>!seen.has(w.id));ws.forEach(w=>seen.add(w.id));if(!ws.length)return '';
+  const caption=bilingual(s,'label'),source=link(s.source_url,t('Izvor publikacije','Publication source'));
+  return '<section class="publication-volume">'+(caption?'<div class="publication-volume-head"><h2>'+esc(caption)+'</h2>'+(source?'<span class="publication-source">'+source+'</span>':'')+'</div>':'')+ws.map(workRow).join('')+'</section>';
+ }).join('');
+ return '<a class="publication-back" href="'+writerHref(p.author)+'">'+esc(p.author)+'</a><h1>'+esc(publicationName(p))+'</h1><p class="publication-byline">'+esc(publicationMeta(p))+' · '+esc(workCount(arr.length))+' '+t('u Theoriji','in Theoria')+'</p><p class="publication-source">'+link(p.source_url,t('Podaci o izdanju','Edition record'))+'</p>'+blocks;
+}
+
 function workCard(w){return '<div class="card"><a href="'+href(w)+'"><div class="inner"><div class="meta">'+esc(cat(w.category))+(w.date_or_collection?'<i></i>'+esc(w.date_or_collection):'')+'</div><h3>'+esc(title(w))+'</h3><p>'+esc(authorKey(w))+'</p>'+(ocrUncertain(w)?'<div class="card-status">'+uncertaintyTag(w)+'</div>':'')+'</div></a>'+bookmark(w)+'</div>'}
 function workRow(w){return '<a class="item" href="'+href(w)+'"><span class="label">'+esc(cat(w.category))+(w.date_or_collection?' · '+esc(w.date_or_collection):'')+'</span><h3>'+esc(title(w))+'</h3><p>'+esc(authorKey(w))+'</p>'+(ocrUncertain(w)?uncertaintyTag(w):'')+'</a>'}
 const none=()=>'<p class="empty">'+t('Nema rezultata.','No results.')+'</p>';
@@ -275,12 +299,14 @@ function listing(){
  $('.count').textContent='('+groups.length+')';return;
  }
  if(route==='pojmovi'){
- const idx=sortIndex(concepts,conceptName).filter(c=>match([c.label_sr,c.label_en,...conceptEvidence(c).flatMap(e=>[e.quote_sr,e.quote_en])].join(' ')));
+ const ids=new Set(categoryWorks(category).map(w=>w.id));
+ const idx=sortIndex(concepts,conceptName).filter(c=>conceptEvidence(c).some(e=>ids.has(e.work_id))&&match([c.label_sr,c.label_en,...conceptEvidence(c).flatMap(e=>[e.quote_sr,e.quote_en])].join(' ')));
  $('.list').innerHTML=idx.map(c=>'<a class="item" href="'+conceptsHref(c.id)+'"><h3>'+esc(conceptName(c))+'</h3><span>'+attestationWorkCount(evidenceCount(c))+'</span></a>').join('')||none();
  $('.count').textContent='('+idx.length+')';return;
  }
  if(route==='polemike'){
- const idx=sortIndex(polemics.filter(validDebate),polemicName).filter(p=>match([p.title_sr,p.title_en,p.description_sr,p.description_en,...debateSides(p).flatMap(s=>[s.claim_sr,s.claim_en])].join(' ')));
+ const ids=new Set(categoryWorks(category).map(w=>w.id));
+ const idx=sortIndex(polemics.filter(validDebate),polemicName).filter(p=>debateSides(p).some(s=>s.evidence.some(e=>ids.has(e.work_id)))&&match([p.title_sr,p.title_en,p.description_sr,p.description_en,...debateSides(p).flatMap(s=>[s.claim_sr,s.claim_en])].join(' ')));
  $('.list').innerHTML=idx.map(p=>'<a class="item debate-item" href="'+polemicHref(p.id)+'"><h3>'+esc(polemicName(p))+'</h3><div class="claim-pair">'+debateSides(p).map(s=>'<p>'+esc(bilingual(s,'claim'))+'</p>').join('')+'</div><span>'+sourceWorkCount(debateEvidenceCount(p))+'</span></a>').join('')||none();
  $('.count').textContent='('+idx.length+')';return;
  }
@@ -292,7 +318,7 @@ function listing(){
 }
 function home(){
  let saved=route==='sacuvano';
- main.innerHTML=(saved?'':'<section class="hero"><h1>THEORIA</h1><p>'+t('Otkrijte teorijska dela srpskih pisaca...','Discover the theoretical works of Serbian writers...')+'</p><div class="hero-stat">'+workCount(works.length)+' &nbsp; · &nbsp; '+writerCount(authors().length)+'</div></section>')+'<section class="wrap section"><div class="line"><h2>'+(saved?t('Sačuvana dela','Saved works'):t('Zbirka dela','Collection'))+'<span class="count"></span></h2><div class="controls">'+searchBox(t('Pretraži dela i pisce...','Search works and writers...'))+'<label class="filter">'+icon('filter')+'<select id="category" aria-label="'+t('Oblast','Subject')+'"><option value="">'+t('Sve oblasti','All subjects')+'</option>'+categoryFilterOptions()+'</select></label></div></div>'+worksViewControls()+'<div class="grid"></div></section>';
+ main.innerHTML=(saved?'':'<section class="hero"><div class="hero-inner wrap"><div class="hero-text"><span class="hero-kicker">'+t('Digitalna čitaonica','Digital reading room')+'</span><h1>THEORIA</h1><p>'+t('Otkrijte teorijska dela srpskih pisaca...','Discover the theoretical works of Serbian writers...')+'</p><div class="hero-stat">'+workCount(works.length)+' <span aria-hidden="true">◆</span> '+writerCount(authors().length)+'</div></div><figure class="hero-painting"><img src="art/design/zica.jpg" alt="'+t('Manastir Žiča na slici Đorđa Krstića iz 1881. godine.','Đorđe Krstić’s 1881 painting of Žiča Monastery.')+'" width="1440" height="847" fetchpriority="high"><figcaption>'+link('https://commons.wikimedia.org/wiki/File:%C4%90or%C4%91e_Krsti%C4%87_-_Manastir_%C5%BDi%C4%8Da,_1881.jpg','Đorđe Krstić · '+t('Manastir Žiča','Žiča Monastery')+' (1881)')+'<span>'+t('Narodni muzej Srbije','National Museum of Serbia')+'</span></figcaption></figure></div></section>')+'<section class="wrap section"><div class="line"><h2>'+(saved?t('Sačuvana dela','Saved works'):t('Zbirka dela','Collection'))+'<span class="count"></span></h2><div class="controls">'+searchBox(t('Pretraži dela i pisce...','Search works and writers...'))+'<label class="filter">'+icon('filter')+'<select id="category" aria-label="'+t('Oblast','Subject')+'"><option value="">'+t('Sve oblasti','All subjects')+'</option>'+categoryFilterOptions()+'</select></label></div></div>'+worksViewControls()+'<div class="grid"></div></section>';
  $('#category').value=category;listing();
 }
 // Each excerpt has an explicit source-language marker and links to the complete work.
@@ -310,11 +336,14 @@ function indexPage(){
  if(['pisci','pojmovi','kategorije','polemike'].includes(route)){
  const pages={pisci:[t('Pisci','Writers'),''],kategorije:[t('Kategorije','Categories'),t('Potkategorija može pripadati većem broju oblasti.','Subcategories may belong to more than one subject family.')],pojmovi:[t('Pojmovi','Concepts'),''],polemike:[t('Polemike','Debates'),t('Suprotni stavovi različitih autora, uz citate iz njihovih dela.','Opposing views of different authors, quoted from their own works.')]};
  const [name,desc]=pages[route];
- content='<h1>'+name+'<span class="count"></span></h1>'+(desc?'<p class="desc">'+esc(desc)+'</p>':'')+searchBox(t('Pretraži...','Search...'))+'<div class="list"></div>';
+ content='<h1>'+name+'<span class="count"></span></h1>'+(desc?'<p class="desc">'+esc(desc)+'</p>':'')+(['pojmovi','polemike'].includes(route)?'<div class="controls index-controls">'+searchBox(t('Pretraži...','Search...'))+'<label class="filter">'+icon('filter')+'<select id="category" aria-label="'+t('Oblast','Subject')+'"><option value="">'+t('Sve oblasti','All subjects')+'</option>'+categoryFilterOptions()+'</select></label></div>':searchBox(t('Pretraži...','Search...')))+'<div class="list"></div>';
  } else if(route==='pisac'){
  const arr=works.filter(w=>authorKey(w)===key);
  if(!arr.length)content='<h1>'+t('Pisac nije pronađen','Writer not found')+'</h1><a href="#pisci">'+t('Svi pisci','All writers')+'</a>';
- else content='<a href="#pisci">'+t('Svi pisci','All writers')+'</a>'+authorProfileHeader(key,arr)+'<h2>'+t('Pojmovi','Concepts')+'</h2>'+shortIndexLinks(relatedConcepts(arr),conceptName,conceptsHref)+'<h2>'+t('Polemike','Debates')+'</h2>'+shortIndexLinks(relatedDebates(arr),polemicName,polemicHref)+'<h2>'+t('Kategorije','Categories')+'</h2><div class="category-tree writer-categories">'+categoryGroups(arr).map(g=>categoryGroupHTML(g,arr)).join('')+'</div><h2>'+t('Dela','Works')+' ('+arr.length+')</h2>'+arr.map(workRow).join('');
+ else content='<a href="#pisci">'+t('Svi pisci','All writers')+'</a>'+authorProfileHeader(key,arr)+'<h2>'+t('Pojmovi','Concepts')+'</h2>'+shortIndexLinks(relatedConcepts(arr),conceptName,conceptsHref)+'<h2>'+t('Polemike','Debates')+'</h2>'+shortIndexLinks(relatedDebates(arr),polemicName,polemicHref)+'<h2>'+t('Kategorije','Categories')+'</h2><div class="category-tree writer-categories">'+categoryGroups(arr).map(g=>categoryGroupHTML(g,arr)).join('')+'</div>'+authorPublicationGroups(key)+'<h2>'+t('Dela','Works')+' ('+arr.length+')</h2>'+arr.map(workRow).join('');
+ } else if(route==='publikacija'){
+ const p=publications.find(p=>p.id===key&&validPublication(p));
+ content=p?publicationPage(p):'<h1>'+t('Publikacija nije pronađena','Publication not found')+'</h1><a href="#pisci">'+t('Svi pisci','All writers')+'</a>';
  } else if(route==='kategorija'){
  const group=categoryGroupFor(key),arr=categoryWorks(key);
  const parentLinks=group?'':'<div class="subject-links">'+categoryParents(key).map(g=>'<a href="'+categoryHref(g.id)+'">'+esc(groupName(g))+'</a>').join('')+'</div>';
@@ -334,11 +363,12 @@ function indexPage(){
  if(!p)content='<h1>'+t('Polemika nije pronađena','Debate not found')+'</h1><a href="#polemike">'+t('Sve polemike','All debates')+'</a>';
  else content='<a href="#polemike">'+t('Sve polemike','All debates')+'</a><h1>'+esc(polemicName(p))+'</h1>'+(bilingual(p,'description')?'<p class="desc">'+esc(bilingual(p,'description'))+'</p>':'')+'<div class="debate-sides">'+debateSides(p).map((s,i)=>'<section class="debate-side"><span class="label">'+t('Stav','Position')+' '+(i+1)+'</span><h2>'+esc(bilingual(s,'claim'))+'</h2>'+s.evidence.filter(validEvidence).map(evidenceCard).join('')+'</section>').join('')+'</div>';
  } else {
- const sr=works.filter(w=>!isOCR(w)).length,ocr=works.length-sr;
- const translated=works.filter(hasTranslation).length, incomplete=works.filter(isIncomplete).length, reading=works.filter(hasReadingEdition).length;
- content='<h1>'+t('O projektu','About Theoria')+'</h1><p class="desc">'+t('Theoria je digitalna čitaonica teorijskih dela srpskih pisaca. Cilj je objavljivanje celovitih dela iz javnog domena; tekstovi sa nepotpunim izvorom ili nedovršenom redakturom jasno su označeni.','Theoria is a digital reading room for Serbian theoretical writing. Its goal is to publish complete works in the public domain; incomplete sources and texts still awaiting editing are explicitly marked.')+'</p><h2>'+t('Izvori i status tekstova','Sources and text status')+'</h2><p class="desc">'+t(('Katalog sadrži '+countLabel(works.length,['tekst','teksta','tekstova'],['text','texts'])+' ('+countLabel(sr,['prvobitna transkripcija izvora','prvobitne transkripcije izvora','prvobitnih transkripcija izvora'],['initial source transcription','initial source transcriptions'])+' i '+countLabel(ocr,['prvobitni OCR nacrt','prvobitna OCR nacrta','prvobitnih OCR nacrta'],['initial OCR draft','initial OCR drafts'])+'). Zasebna čitalačka izdanja: '+reading+'. Nepotpuni izvori: '+incomplete+'. Svako delo ima podatke o izvoru i statusu redakture.'),('The catalogue contains '+countLabel(works.length,['tekst','teksta','tekstova'],['text','texts'])+' ('+countLabel(sr,['prvobitna transkripcija izvora','prvobitne transkripcije izvora','prvobitnih transkripcija izvora'],['initial source transcription','initial source transcriptions'])+' and '+countLabel(ocr,['prvobitni OCR nacrt','prvobitna OCR nacrta','prvobitnih OCR nacrta'],['initial OCR draft','initial OCR drafts'])+'). Separate reading editions: '+reading+'. Incomplete sources: '+incomplete+'. Source information and editorial status accompany each work.'))+'</p><p class="desc">'+t('Engleski prevodi objavljuju se tek po završetku celog dela. Kada prevod postoji, čitalac može odabrati izvornik, prevod ili čitanje uporedo. Završeni prevodi: '+translated+'.','English translations appear only after a complete work is translated. Where an English translation is available, the reader can choose the original, translation or side-by-side reading. Completed translations: '+translated+'.')+'</p><p><a href="corpus/catalogue.json">'+t('Katalog (JSON)','Catalogue (JSON)')+'</a> · '+t('Sačuvana dela ostaju u ovom pregledaču.','Bookmarks are stored in this browser.')+'</p>';
+ const translated=works.filter(hasTranslation).length,incomplete=works.filter(isIncomplete).length,reading=works.filter(hasReadingEdition).length;
+ const projectCopy=t(["Theoria je jedan od tri dela projekta digitalizacije i predstavljanja srpske književnosti u svetu, započeta od strane tri studenta. Cilj platforme je da predstavi najvažnija javno dostupna teorijska dela srpskih pisaca, zajedno sa njihovim prevodima. Sajt omogućava uporedno čitanje i pruža fusnote stranom čitaocu, za kog se ne može podrazumevati kontekst srpske kulture i istorije.", "Pored toga, odeljak sajta POJMOVI služi za pregled termina koji autori koriste u svojim delima. Svaki termin prati direktan citat sa objašnjenjem, a u slučajevima gde više autora koristi isti termin, dat je odlomak svakog autora. Iz ovoga direktno proizilazi i stranica POLEMIKE, koja prikazuje razlike u mišljenju pronađene u tekstovima.", "Pojmovi, polemike i dela mogu se razvrstati po kategorijama. Takođe, radoznali čitalac može na početnoj stranici sajta videti i hronološki prikaz dela, praćen istorijskim kontekstom, kako srpskim tako i svetskim."],["Theoria is one of three parts of a project, initiated by three students, to digitize Serbian literature and present it to the world. The platform aims to present the most important publicly available theoretical works by Serbian writers, together with their translations. The website enables side-by-side reading and provides notes for foreign readers, who cannot be assumed to be familiar with the context of Serbian culture and history.", "The CONCEPTS section of the website also offers an overview of the terms authors use in their works. Each term is accompanied by a direct quotation with an explanation; where several authors use the same term, a passage from each author is given. This leads directly to the DEBATES page, which presents differences of opinion found in the texts.", "Concepts, debates and works can be sorted by category. Curious readers can also explore a chronological view of the works on the homepage, accompanied by historical context from Serbia and around the world."]);
+ content='<h1>'+t('O projektu','About Theoria')+'</h1><div class="project-description">'+projectCopy.map(p=>'<p>'+esc(p)+'</p>').join('')+'</div><div class="project-data"><h2>'+t('Katalog','Catalogue')+'</h2><p>'+esc(t('Dela: ','Works: ')+works.length+' · '+t('Završeni prevodi: ','Completed translations: ')+translated+' · '+t('Čitalačka izdanja: ','Reading editions: ')+reading+' · '+t('Nepotpuni izvori: ','Incomplete sources: ')+incomplete)+'</p><p><a href="corpus/catalogue.json">'+t('Katalog (JSON)','Catalogue (JSON)')+'</a></p></div>';
  }
  main.innerHTML='<section class="wrap sub">'+content+'</section>';
+ if(['pojmovi','polemike'].includes(route)&&$('#category'))$('#category').value=category;
  if($('#q'))listing();
 }
 function getText(w,lang){
@@ -481,7 +511,7 @@ function draw(){
   return;
  }
  document.title='Theoria — '+t('Srpska književnost','Serbian literature');
- if(['pisci','pisac','kategorije','kategorija','pojmovi','pojam','polemike','polemika','o'].includes(route))return indexPage();
+ if(['pisci','pisac','publikacija','kategorije','kategorija','pojmovi','pojam','polemike','polemika','o'].includes(route))return indexPage();
  home();
 }
 document.addEventListener('input',e=>{if(e.target.id==='q'){query=e.target.value;listing()}});
@@ -509,11 +539,12 @@ async function start(){
   const optional=async(path,validator)=>{
     try{const response=await fetch(path);if(!response.ok)return [];const d=await response.json();return Array.isArray(d)?d.filter(validator):[]}catch{return []}
   };
-  [concepts,polemics,authorProfiles,historicalEvents]=await Promise.all([
+  [concepts,polemics,authorProfiles,historicalEvents,publications]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
     optional('corpus/polemics.json',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
     optional('corpus/authors.json',p=>p&&typeof p.author==='string'&&authors().includes(p.author)),
-    optional('corpus/historical-events.json',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url))
+    optional('corpus/historical-events.json',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
+    optional('corpus/publications.json',validPublication)
   ]);
   draw();
  }catch(e){main.innerHTML='<section class="wrap sub"><h1>'+t('Katalog nije dostupan','Catalogue unavailable')+'</h1><p>'+t('Pokušajte da osvežite stranicu.','Try refreshing the page.')+'</p></section>';console.error(e)}

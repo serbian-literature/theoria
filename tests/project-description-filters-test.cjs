@@ -1,0 +1,33 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
+const app=fs.readFileSync('app.js','utf8').replace(/\nstart\(\);\s*$/,'\n');
+const rows=JSON.parse(fs.readFileSync('corpus/catalogue.json'));
+const conceptData=JSON.parse(fs.readFileSync('corpus/concepts.json'));
+const debateData=JSON.parse(fs.readFileSync('corpus/polemics.json'));
+const elements=new Map(),el=s=>{if(!elements.has(s))elements.set(s,{innerHTML:'',textContent:'',className:'',value:'',classList:{remove(){},toggle(){}}});return elements.get(s)};
+const context=vm.createContext({document:{querySelector:el,addEventListener(){},documentElement:{}},window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,console,rows,conceptData,debateData});
+vm.runInContext(app,context);const e=x=>vm.runInContext(x,context);
+e('works=rows;concepts=conceptData;polemics=debateData');
+for(const lang of ['sr','en']){
+ e('en='+(lang==='en')+';route="o";category="";query="";indexPage()');
+ const html=el('main').innerHTML;
+ assert(html.includes('class="project-description"'));
+ assert(html.includes(lang==='en'?'initiated by three students':'započeta od strane tri studenta'));
+ assert(html.includes(lang==='en'?'The CONCEPTS section':'odeljak sajta POJMOVI'));
+ assert(html.includes(lang==='en'?'chronological view':'hronološki prikaz dela'));
+ assert(!html.includes(lang==='en'?'Theoria is a digital reading room':'Theoria je digitalna čitaonica'));
+ for(const route of ['pojmovi','polemike']){
+  e('route='+JSON.stringify(route)+';category="";indexPage()');assert(el('main').innerHTML.includes('id="category"'));
+  const all=route==='pojmovi'?conceptData:debateData;
+  const prefix=route==='pojmovi'?'#pojam/':'#polemika/';
+  assert.equal((el('.list').innerHTML.match(new RegExp(prefix,'g'))||[]).length,all.length);
+  for(const category of ['@filologija','@folklor','@drustvo','Philology and folklore']){
+   e('category='+JSON.stringify(category)+';listing()');
+   const ids=new Set(JSON.parse(e('JSON.stringify(categoryWorks(category).map(w=>w.id))')));
+   const expected=all.filter(x=>(route==='pojmovi'?x.evidence:x.sides.flatMap(s=>s.evidence)).some(q=>ids.has(q.work_id)));
+   const list=el('.list').innerHTML;
+   assert.equal((list.match(new RegExp(prefix,'g'))||[]).length,expected.length,route+' '+category);
+   for(const item of expected)assert(list.includes(prefix+encodeURIComponent(item.id)));
+  }
+ }
+}
+console.log('Owner-supplied project description in both languages and evidence-based category filters for concepts and debates passed.');

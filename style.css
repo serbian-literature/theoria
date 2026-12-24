@@ -157,3 +157,210 @@ nav{gap:clamp(14px,2.4vw,30px)}
 .timeline-year::after{left:calc((100% - 29px)/4 + 10px)}
 @media(max-width:930px){.timeline-year{grid-template-columns:minmax(120px,1fr) minmax(0,3fr)}.timeline-year::before{left:calc((100% - 24px)/4 + 12px)}.timeline-year::after{left:calc((100% - 24px)/4 + 8px)}}
 @media(max-width:520px){.timeline-year{grid-template-columns:minmax(0,1fr)}.timeline-year::before{left:4px}.timeline-year::after{left:0}.timeline-history{display:inline;margin-left:4px}}
+/* THEORIA · editorial identity drawn from public-domain Serbian paintings.
+   Images: Đorđe Krstić, Manastir Žiča (1881), Babakaj (1892);
+   Nadežda Petrović, Šljivik u Resniku (1905). Source links in the footer.
+   All photography is of actual historical art. Never pattern the reading text. */
+body{
+  background:#f3efe5;color:#263f38;
+  --paper:#f3efe5;--sheet:#fffcf3;--ink:#263f38;--deep:#233e37;
+  --line:#d5c9b5;--muted:#53635a;--red:#8d3c27;--copper:#9a6748;
+  --serif:Georgia,'Times New Roman',serif;
+}
+body>header{position:relative;z-index:3;background:#fffcf3;border:0;box-shadow:0 2px 9px #37271912}
+body>header::before{content:"";display:block;height:10px;background:#394d46 url("art/design/babakaj-detail.jpg") center 57%/cover}
+header .row{height:76px;gap:22px}
+.brand{font:bold 1.36rem/1.05 var(--serif);letter-spacing:.14em;gap:10px;color:var(--deep);white-space:nowrap}
+.brand::before{content:"";border:1px solid #89755b;width:32px;height:32px;flex:none;background:#9b4c37 url("art/design/resnik-pigment.jpg") center/cover;box-shadow:inset 0 0 0 2px #f6e4c65c}
+.brand:hover{color:var(--red)}
+header nav{gap:clamp(3px,.62vw,10px);font-size:.94rem}
+header nav a{border:0;padding:9px clamp(8px,.9vw,14px);border-radius:3px;color:var(--ink);white-space:nowrap}
+header nav a:hover{background:#eadcc8;color:#742c1d}
+header nav a.current{color:#fffcf3;background:linear-gradient(0deg,#17352fd9,#17352fe8),url("art/design/babakaj-detail.jpg") center 62%/cover}
+header .tools{gap:13px}
+header .tools>a{padding:8px;border-radius:3px;color:var(--deep)}
+header .tools>a:hover{background:#eadcc8;color:var(--red)}
+.lang{background:#ede6d6;border-color:#c9bba2;border-radius:4px}
+.lang button{border-radius:3px}
+.active,.tabs .active{background:#294b41;color:#fffdf5}
+:focus-visible{outline:2px solid #a55a2c;outline-offset:3px}
+/* Ordinary links are indicated by contrast, hover fill or card behavior, not underlining. */
+a,a:hover,a:focus,.item a,.sub a:not(.card a),article a,.timeline-card .chronology-source a,
+.sub .writer-card>a.writer-card-link:hover h3,.writer-card .writer-card-link:hover h3,
+.timeline-history a,.timeline-history a:hover,.timeline-history a:focus{
+  text-decoration:none!important;text-underline-offset:initial
+}
+.timeline-history a{border-bottom:0}
+.sub a:not(.item):not(.writer-card-link):not(.card a),.chronology-source a,.biography-credit a,.biography-links a,.portrait-credit a{color:var(--red);font-weight:600}
+.sub a:not(.item):not(.writer-card-link):not(.card a):hover,.chronology-source a:hover,.biography-credit a:hover,.biography-links a:hover,.portrait-credit a:hover{color:#64291d;background:#e9dcc8}
+a:focus-visible{color:var(--red)}
+header nav .current:focus-visible,footer a:focus-visible{color:#fffdf5;outline-color:#f5c787}
+/* Main visual opening: typographic half-title and framed original painting. */
+main{position:relative;isolation:isolate;min-height:65vh}
+.hero{height:auto;min-height:0;padding:0;display:block;background:#e9dfcf;border:0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;bottom:0;left:0;right:0;height:8px;background:#846846 url("art/design/resnik-pigment.jpg") center 61%/cover;pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(24px,4.8vw,74px);align-items:center;padding:clamp(33px,4.2vw,64px) 0 calc(clamp(33px,4.2vw,64px) + 6px)}
+.hero-text{text-align:left;position:relative}
+.hero-kicker{font:bold .76rem/1.4 Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:#7e462e;display:block;margin-bottom:17px}
+.hero h1{font-size:clamp(3.15rem,5.85vw,6.45rem);line-height:1.03;letter-spacing:.095em;padding:0;margin:0;color:#253f37;text-shadow:none;font-weight:400;white-space:nowrap}
+.hero p{font:italic clamp(1.23rem,2.03vw,1.72rem)/1.34 var(--serif);max-width:24em;margin:18px 0 25px;color:#46584c}
+.hero-stat{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font:bold .8rem/1.4 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#485b50;padding-top:15px;margin:0;position:relative}
+.hero-stat::before{content:"";position:absolute;top:0;left:0;width:90px;height:5px;background:url("art/design/resnik-pigment.jpg") center 58%/cover}
+.hero-stat span{font-size:.55rem;color:#955338}
+.hero-painting{margin:0;text-align:left;min-width:0}
+.hero-painting img{width:100%;height:auto;aspect-ratio:1440/847;object-fit:contain;display:block;border:4px solid #f9f2e4;outline:1px solid #bda888;box-shadow:0 10px 23px #493f2e24;background:#b3a58b}
+.hero-painting figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;padding-top:11px;color:#5d6255;font:.73rem/1.4 Arial,sans-serif}
+.hero-painting figcaption a{color:#784128;font-weight:600}
+.hero-painting figcaption a:hover{color:#512618;background:#f4e8d5}
+/* Every content page has a discreet painterly margin; the sheet remains plain. */
+main::before,main::after{content:"";position:absolute;z-index:-1;top:clamp(20px,3vw,60px);width:clamp(18px,calc((100vw - 1250px) / 2),108px);height:min(880px,85vh);pointer-events:none;opacity:.83;background:#a7613b url("art/design/resnik-margin.jpg") center/cover;-webkit-mask-image:linear-gradient(#0000 0%,#000 16%,#000 72%,#0000 100%);mask-image:linear-gradient(#0000 0%,#000 16%,#000 72%,#0000 100%)}
+main::before{left:0;background-position:22% center}
+main::after{right:0;background-position:78% center}
+main:has(.hero)::before,main:has(.hero)::after{top:clamp(330px,40vw,580px)}
+main:has(.reader)::before,main:has(.reader)::after{opacity:.54;width:22px}
+main:has(.reader .parallel)::before,main:has(.reader .parallel)::after{display:none}
+.wrap.section,.sub{position:relative}
+.wrap.section{padding-top:48px}
+.sub{padding-top:34px}
+.sub>h1{font-size:clamp(2.45rem,4vw,4rem);margin-top:25px}
+.sub>h1::before,.section .line>h2::before{content:"";display:block;width:75px;height:6px;margin:0 0 13px;background:#975039 url("art/design/resnik-pigment.jpg") center/cover}
+h1,h2,h3{color:var(--ink)}
+.section h2{font-size:clamp(2rem,3vw,2.65rem)}
+.section .count,.sub .count{color:var(--muted);font:.9rem/1.4 Arial,sans-serif}
+.field,.filter,.tabs,.outline{background:#fffcf3;border-color:#c8baa2;border-radius:4px}
+.field svg,.filter svg{color:#7e5134}
+.work-view-toggle{border-color:#c8baa2;background:#e8dfcf;border-radius:4px}
+.work-view-toggle button{border-radius:3px}
+.grid{gap:21px;margin-top:23px}
+.card,.writer-card,.category-group{background:var(--sheet);border:1px solid #cfc1aa;border-radius:3px;box-shadow:0 2px 6px #3d30250a}
+.card{transition:background .16s,border-color .16s,transform .16s,box-shadow .16s}
+.card::before,.writer-card::before,.category-group::before{content:"";display:block;height:5px;background:#79523a url("art/design/resnik-pigment.jpg") center 56%/cover}
+.card:nth-child(3n+2)::before,.category-group:nth-child(3n+2)::before,.writer-card:nth-child(3n+2)::before{background-image:url("art/design/babakaj-detail.jpg");background-position:center 43%}
+.card:hover,.writer-card:hover,.category-group:hover{background:#fff8e8;border-color:#b5a284;box-shadow:0 6px 18px #3d302514}
+.card .inner{border-top:0;padding:19px 52px 23px 19px}
+.card h3{font-size:1.45rem;line-height:1.22;color:#243f35}
+.card:hover h3,.writer-card:hover h3,.item:hover h3{color:#8a3925}
+.meta,.label{color:#8a432b;letter-spacing:.055em}
+.card .meta{font:.72rem/1.45 Arial,sans-serif;font-weight:bold;text-transform:uppercase}
+.card .inner p{font-size:.95rem}
+.mark{background:var(--sheet);border:1px solid #d9ccb6;color:#386054;box-shadow:none;border-radius:3px;top:16px;right:10px}
+.mark:hover,.mark.saved{background:#e6dfcb;color:#793a25;border-color:#b5a284}
+.item{position:relative;padding:20px 30px 20px 16px;border-bottom:1px solid #d2c4ad;border-left:3px solid transparent;transition:border-color .15s,background .15s}
+a.item::after{content:"›";font:1.8rem/1 var(--serif);position:absolute;right:10px;top:25px;color:#a16c4f}
+.item:hover{border-left-color:#9c5e3e;background:#e9dfcd}
+.category-group{padding:0 20px 14px;border-top:none}
+.category-group::before{margin:0 -20px 16px}
+.category-group .category-children li{border-top-color:#dfd2bf}
+.author-portrait{background:#e6dfce;border-bottom-color:#cfc1aa}
+.author-portrait img{background:#e6dfce}
+.writer-card .portrait-credit{border-top-color:#dfd2bf}
+.writer-card-body h3{color:var(--ink)}
+.author-profile-photo .author-portrait{border-color:#b6a080;box-shadow:0 8px 16px #39292015}
+.author-biography,.project-description{max-width:820px;line-height:1.78}
+.author-biography .biography-text,.project-description{font:1.12rem/1.78 var(--serif);color:#37413a}
+.project-description p{margin:0 0 1.3em}
+.project-data{margin-top:30px;padding:24px 28px;background:var(--sheet);border:1px solid var(--line);border-left:5px solid #9a6748}
+.index-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.evidence{background:var(--sheet);border-color:#a4704f;box-shadow:0 2px 8px #3929200b}
+.evidence blockquote{color:#293e34}
+.claim-pair p{background:#e9dfcb;border-color:#b89b76}
+.debate-side{border-color:#a87753}
+.subject-links a{border:1px solid #cfbb9f;padding:7px 12px;border-radius:3px;background:var(--sheet)}
+.subject-links a:hover{background:#e9ddc7}
+.timeline-year::before{background:#baaa8f}
+.timeline-year::after{background:#985a37;border-color:var(--paper)}
+.timeline-marker h3{color:#28473a}
+.timeline-history a{display:inline;color:#795139;font-weight:600}
+.timeline-history a:hover{background:#e9dcc8;color:#64291d}
+.timeline-card .inner{padding:15px 49px 15px 16px}
+.timeline-card .meta{font-size:.71rem}
+.timeline-card h3{font-size:1.32rem}
+.timeline-card .mark{top:12px}
+.timeline-card .chronology-source{color:var(--muted)}
+/* Reader: unpatterned reading surface and intact dotted hover annotations. */
+.reader .spread{background:#fffcf3;border:1px solid #d7c8ad;box-shadow:0 5px 18px #453b2d0d}
+.reader .text-pane{background:transparent}
+.reader .text-pane h2{color:#3e594b}
+.reader .reading-text{color:#303832}
+.reader .source-note{background:#e9e9d8;border-color:#768575}
+.reader .source-note.warn{background:#fff0c3;border-color:#b58743;color:#654622}
+.reader .raw-input{background:#eee9db;border-color:#d5c9b5}
+.reader .provenance{color:var(--muted)}
+.word{
+  text-decoration:underline dotted #8f5634!important;text-underline-offset:5px!important;
+  color:#235247;background:transparent
+}
+.word:hover,.word:focus{background:#eaddbd;color:#163b30}
+#tip{background:#25463b;color:#fffcf3}
+#tip b{color:#f9d6a1}
+/* A final two-painting frieze is part of the footer, with sources apart from it. */
+footer{background:#263f38;color:#f4ead7;border:0;padding:0;position:relative}
+.footer-art{display:grid;grid-template-columns:2fr 1fr;height:clamp(68px,9vw,150px);border-top:5px solid #b08961;border-bottom:1px solid #786e53}
+.footer-art span:first-child{background:#394d43 url("art/design/babakaj.jpg") center 49%/cover}
+.footer-art span:last-child{background:#9b5e39 url("art/design/resnik.jpg") center 57%/cover;border-left:5px solid #cdb58d}
+.footer-content{padding:29px 0 32px}
+.footer-main{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-wordmark{font:1.6rem/1 var(--serif);letter-spacing:.14em;color:#fff4df}
+.footer-main p{margin-top:5px;color:#e1d3b8;font-size:.86rem}
+.footer-about{color:#fff3d9;border:1px solid #9a916e;padding:8px 12px;border-radius:3px}
+.footer-about:hover{background:#5b6950;color:#fff9e4}
+.footer-about span{font-size:.84rem;margin-left:3px}
+.art-credits{margin-top:22px;border-top:1px solid #617464;padding-top:17px;display:grid;gap:8px;font:.78rem/1.55 Arial,sans-serif}
+.art-credits>span{color:#e6cdae;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.art-credits>div{display:flex;flex-wrap:wrap;gap:5px 19px}
+.art-credits a{color:#f6e5c6}
+.art-credits a:hover{color:#fff7da;background:#5b6950}
+.art-credits small{color:#d6cbb7;font-size:.75rem}
+@media(min-width:1300px){.wrap{width:min(88%,1190px)}}
+@media(max-width:1270px){main::before,main::after{display:none}}
+@media(max-width:1050px){header .row{gap:12px}.brand{font-size:1.14rem}.brand::before{width:27px;height:27px}header nav a{padding:8px 9px}header nav{font-size:.89rem;gap:2px}.hero h1{font-size:5.65vw}.hero-inner{gap:30px}}
+@media(max-width:900px){header .row{height:68px}header nav a{padding:8px 6px;font-size:.85rem}.brand{font-size:1rem;gap:6px}.brand::before{width:23px;height:23px}header .tools{gap:6px;flex:none}.lang button{padding-inline:7px}}
+@media(max-width:800px){
+ body>header::before{height:8px}header .row{height:64px}
+ header nav{top:72px;background:var(--sheet);padding:10px 5% 14px;border-bottom:1px solid #d3c5ab;box-shadow:0 7px 13px #453b2d19}
+ header nav a{padding:10px 14px;margin:2px 0;font-size:.95rem}
+ .brand{font-size:1.1rem}.brand::before{width:28px;height:28px}
+ .hero-inner{gap:23px;padding:30px 0 36px}.hero h1{font-size:6.3vw}
+ .hero-kicker{font-size:.66rem;margin-bottom:10px}.hero p{font-size:1.2rem;margin:13px 0 18px}.hero-stat{font-size:.7rem}
+ .hero-painting figcaption{font-size:.65rem;padding-top:8px}.wrap.section{padding-top:29px}
+ .card .inner{padding:16px 49px 19px 16px}.grid{gap:16px}
+ .project-data{padding:18px 20px}.reader .spread{box-shadow:none}
+}
+@media(max-width:610px){
+ .hero-inner{grid-template-columns:minmax(0,1fr);padding:27px 0 28px;gap:22px}
+ .hero h1{font-size:clamp(2.8rem,10.6vw,4.3rem);letter-spacing:.115em}
+ .hero p{max-width:100%;font-size:1.23rem;margin:12px 0 17px}
+ .hero-kicker{font-size:.66rem}.hero-painting{max-width:100%;margin:auto}
+ .hero-painting img{border-width:3px}
+ .hero-painting figcaption{justify-content:space-between;gap:5px 9px}
+ .sub>h1::before,.section .line>h2::before{width:55px;height:5px}
+ .footer-content{padding:23px 0 27px}.footer-art{height:75px}
+ .footer-wordmark{font-size:1.35rem}.footer-main p{font-size:.78rem}
+ .art-credits>div{display:grid;gap:5px}
+ .timeline-card .inner{padding:12px 45px 12px 12px}
+ .author-biography .biography-text,.project-description{font-size:1.07rem;line-height:1.7}
+}
+@media(max-width:360px){.hero h1{font-size:2.55rem}.brand{font-size:.94rem}.brand::before{width:22px;height:22px}.footer-main{gap:10px}.footer-about{padding:6px 8px;font-size:.81rem}}
+
+/* Source-verified bibliographical groupings, separate from the complete works list. */
+.writer-publications{margin:1.8rem 0 2rem}
+.publication-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:14px}
+.sub a.publication-card{display:flex;flex-direction:column;gap:8px;position:relative;min-height:110px;padding:18px 36px 18px 18px;border:1px solid var(--line);border-left:3px solid var(--accent,#9c7140);background:var(--paper,#fffefa);text-decoration:none;transition:background-color .18s,color .18s,transform .18s}
+.sub a.publication-card:hover,.sub a.publication-card:focus-visible{background:var(--cream,#f4efe3);text-decoration:none;transform:translateY(-2px)}
+.publication-card h3{margin:0;font-size:1.33rem;line-height:1.3;color:inherit}
+.publication-meta,.publication-count,.publication-byline,.publication-source{font:.81rem/1.45 Arial,sans-serif;color:var(--muted)}
+.publication-arrow{position:absolute;top:18px;right:16px;font:1.1rem/1 Arial,sans-serif}
+.publication-byline{margin:0 0 .7rem}
+.publication-source{margin:.2rem 0 1rem}
+.publication-volume{margin-top:1.6rem}
+.publication-volume-head{display:flex;align-items:baseline;gap:8px 24px;flex-wrap:wrap;justify-content:space-between}
+.publication-volume-head h2{margin:0 .5rem 0 0}
+.publication-volume-head .publication-source{margin:0}
+.sub .publication-back,.sub .publication-source a{text-decoration:none}
+.sub .publication-back:hover,.sub .publication-source a:hover{color:var(--accent,#9c7140)}
+
+/* Bibliographic cards share the same warm paper and copper pigments. */
+.sub a.publication-card:not(.item):not(.writer-card-link){color:var(--ink);font-weight:normal;background:var(--sheet);border-color:#cfc1aa;border-left-color:var(--copper);border-radius:3px}
+.sub a.publication-card:not(.item):not(.writer-card-link):hover,.sub a.publication-card:not(.item):not(.writer-card-link):focus-visible{color:#742c1d;background:#fff8e8;border-left-color:var(--red)}
+.publication-arrow{color:var(--copper)}
+.publication-volume-head{border-bottom:1px solid var(--line);padding-bottom:7px}
