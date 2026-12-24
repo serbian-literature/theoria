@@ -11542,16 +11542,16 @@
     "death": 1914,
     "title_sr": "Три млада писца",
     "title_latn": "Tri mlada pisca",
-    "date_or_collection": "1922",
+    "date_or_collection": "1905–1913 reviews (1922 collected edition)",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete 1922 collected text manually transcribed; earlier 1913 Milićević and Vinaver reviews and 1911 note checked; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
     "source_edition": "Pisci i knjige 7 - Jovan Skerlic.pdf; source volume 1922, printed pages 137–149; page boundaries checked against table of contents/headings",
-    "revision_urls": "",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-01-01/92 | https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-01-01/97 | https://pretraziva.rs/show/srpski-knjizevni-glasnik/1911-07-01/575",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Три млада писца (OCR).txt",
     "words": 3123,
@@ -11559,11 +11559,214 @@
     "bytes": 32466,
     "sha256": "4764341630ea66fa95729ce8cbc5ed2d3bb1c2e0465450a756360b3e2544232a",
     "sr_path": "corpus/sr/T181.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T181.txt",
+    "translation_status": "complete",
     "source_sha256": "efac77814fcce8ac0befff42fe70fd0a5f41a229f62574d2e984090f6a827e86",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All 13 pages manually transcribed; substantive three bibliographic headings, paragraphs, quoted Ijekavian prose, original references and complete quotation of 1911 note retained. Earlier print of Milićević and Vinaver reviews checked; clear type errors restored; earlier Janković printing not located. Historical biases contextualized in English notes.",
+    "sr_reading_path": "corpus/sr_reading/T181.txt",
+    "reading_sha256": "e398a6ade774d96ebf0eca5e97b83cdf304827b13351fe2a422910f603207c34",
+    "reading_words": 2927,
+    "reading_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+    "reading_scope": "Entire Three Young Writers grouping in Pisci i knjige VII (1922), pp. 137–149 (physical 139–151), all 13 pages manually transcribed. Includes all three reviews, long quoted excerpts and page references. First signed Milićević and Vinaver reviews (Srpski književni glasnik 1913, pp.73–79) and quoted 1911 Vinaver note (p.554) visually consulted; earlier Janković printing not located. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит текст Три млада писца у Писци и књиге VII (1922), стр. 137–149 (снимци 139–151), ручно преписано свих 13 страна. Сачувана сва три приказа, дуги цитати и упутнице на странице. Прегледани првобитни потписани прикази Милићевића и Винавера (Српски књижевни гласник, 1913, стр. 73–79) и цитирана белешка о Винаверу из 1911. (стр. 554); раније издање приказа Јанковића није пронађено. Независна стручна редактура предстоји.",
+    "title_en": "Three Young Writers",
+    "translation_source_sha256": "e398a6ade774d96ebf0eca5e97b83cdf304827b13351fe2a422910f603207c34",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "VELJKO MILIĆEVIĆ",
+        "note": "Veljko Milićević (1886–1929), a Serbian writer and journalist associated with early twentieth-century modernist fiction. The three reviews gathered here are preserved in Skerlić's posthumous collected edition, Pisci i knjige VII (1922), pp. 137–149."
+      },
+      {
+        "term": "PATHLESSNESS",
+        "note": "Bespuće (literally terrain without paths, and figuratively a state of disorientation or the absence of a way forward) first appeared serially in 1906. The reviewed book appeared in Sarajevo in 1912 and added a sixth chapter."
+      },
+      {
+        "term": "Sarajevo",
+        "note": "Capital of Bosnia and Herzegovina, which in 1912 was under Austro-Hungarian rule."
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, a leading Belgrade literary journal, first published in 1901. Skerlić was one of its foremost editors and critics."
+      },
+      {
+        "term": "Mlada Hrvatska",
+        "note": "Literally ‘Young Croatia’, a Croatian publication associated with the turn-of-the-century young literary generation. Skerlić cites it as Milićević's first venue."
+      },
+      {
+        "term": "Dead Life",
+        "note": "Mrtvi život (Dead Life), one of Milićević's early stories. The Whirlwind is Vihor."
+      },
+      {
+        "term": "Black Rivers",
+        "note": "Crne rijeke, a later story. The titles and evaluations are those of Skerlić’s review."
+      },
+      {
+        "term": "Ivo Polić",
+        "note": "A character in Ivo Ćipiko's novel Za kruhom, translated here as In Quest of Bread."
+      },
+      {
+        "term": "Ćipiko",
+        "note": "Ivo Ćipiko (1869–1923), a Dalmatian Serbian writer whose fiction frequently examined rural poverty, the Adriatic landscape and tensions between civilisation and nature."
+      },
+      {
+        "term": "In Quest of Bread",
+        "note": "Za kruhom, literally ‘after bread’ or ‘in search of bread’, Ćipiko's novel of displacement and the struggle for livelihood."
+      },
+      {
+        "term": "Una",
+        "note": "The Una is a river flowing through northwestern Bosnia and Herzegovina and Croatia, a tributary of the Sava. Its landscape and rural economy are central to the setting of Bespuće."
+      },
+      {
+        "term": "Gavro Đaković",
+        "note": "The novel's protagonist. Extended quotations from his story retain the original source page references and are translated directly from Skerlić's quoted text."
+      },
+      {
+        "term": "taking root",
+        "note": "The quoted passage uses Ijekavian Serbian forms such as osjećao, smjelosti, spriječili, korijena and naprijed, in contrast to Skerlić’s usual Ekavian narration. The English conveys meaning but cannot reproduce this regional phonological contrast; the facing Serbian text preserves it."
+      },
+      {
+        "term": "socially displaced",
+        "note": "Deklasirani, literally ‘declassed’; persons who have left or been severed from their original social class and have not secured a stable position in another. The metaphor is related to the uprooting that follows."
+      },
+      {
+        "term": "Maurice Barrès",
+        "note": "Maurice Barrès (1862–1923), French novelist, essayist and nationalist. His account of uprooting young provincials through education was particularly influential in debates over modernisation."
+      },
+      {
+        "term": "Les Déracinés",
+        "note": "‘The Uprooted’ (1897), a novel by Barrès concerned with schooling, uprooting from provincial life, and the encounter with Paris."
+      },
+      {
+        "term": "Vjenceslav Novak",
+        "note": "Vjenceslav Novak (1859–1905), Croatian realist novelist concerned with social class, poverty and the effects of modernisation."
+      },
+      {
+        "term": "Tito Dorčić",
+        "note": "Novak's novel about an aspiring young man drawn away from his inherited milieu. The title is the protagonist's name."
+      },
+      {
+        "term": "Milutin Uskoković",
+        "note": "Milutin Uskoković (1884–1915), Serbian novelist and short-story writer, known for his depictions of social dislocation and urban life."
+      },
+      {
+        "term": "The Newcomers",
+        "note": "Došljaci, Uskoković's novel about people moving to Belgrade and the disorientation occasioned by urban modernity."
+      },
+      {
+        "term": "young neurasthenic",
+        "note": "Neurasthenia was an early twentieth-century medical label associated with nervous exhaustion; Skerlić employs it as a polemical literary judgement rather than as a clinically established diagnosis."
+      },
+      {
+        "term": "Oriental idler",
+        "note": "The Serbian expression orijentalni badavadžija uses a colloquial word of Ottoman origin for an idler. The attribution of alleged laziness to eastern or Slavic identity is a dated ethnic stereotype, not an established explanation of behaviour."
+      },
+      {
+        "term": "taken up only to be let go",
+        "note": "Ponesen pa upušten, a compact quoted phrase suggesting someone raised or encouraged only to be abandoned or left adrift. Its precise provenance is not established."
+      },
+      {
+        "term": "Indian fakirs",
+        "note": "A historically reductive European stereotype of South Asian ascetics, used by Skerlić to criticise the character's extreme self-absorption. It does not accurately characterise the varied practices and traditions described as fakirism."
+      },
+      {
+        "term": "a young race",
+        "note": "In Skerlić's period rasa could designate a nation or people conceived as a historical organism. Such racialised explanatory language is retained as evidence of the critic's historical outlook, not endorsed."
+      },
+      {
+        "term": "Ivan Meštrović",
+        "note": "Ivan Meštrović (1883–1962), sculptor closely associated with South Slav cultural revival. His work drew on the Kosovo epic tradition and heroic monumental forms."
+      },
+      {
+        "term": "In Defiance of an Unheroic Age",
+        "note": "Nejunačkome vremenu u prkos, an expression of Meštrović's heroic artistic programme, which Skerlić contrasts with the earlier period of literary despondency."
+      },
+      {
+        "term": "latest great events",
+        "note": "The reference belongs to the contemporary context of the Balkan Wars of 1912–13 and the surge of Serbian national optimism surrounding them. Skerlić’s declaration of vindication is his political and aesthetic judgment."
+      },
+      {
+        "term": "old poplar",
+        "note": "Jablan, generally the tall, narrow Lombardy or columnar poplar in the regional landscape. In this passage, the tree's decay mirrors the protagonist's condition."
+      },
+      {
+        "term": "mill-wheels",
+        "note": "Vitlovi, rotating mechanisms, here most naturally water-driven mill-wheels in the rural economic landscape. The exact type of mechanism is not specified in the quotation."
+      },
+      {
+        "term": "flintlock pistol",
+        "note": "Kubura kremenjača, a traditional flintlock handgun. The passage is an illustration of conflict over land in the novel."
+      },
+      {
+        "term": "NIKOLA T. JANKOVIĆ",
+        "note": "Skerlić is reviewing Nikola T. Janković’s collection Pripovetke, first volume (Mostar, 1905), as a separate work from the earlier Živi mrtvaci."
+      },
+      {
+        "term": "The Living Dead",
+        "note": "Živi mrtvaci, Janković's earlier collection, characterising the constrained lives of minor state employees."
+      },
+      {
+        "term": "frostbitten creatures",
+        "note": "Smrzotine, literally frostbite or frozen things, used contemptuously as a metaphor for people made powerless, cowed or spiritually paralysed."
+      },
+      {
+        "term": "decree of appointment",
+        "note": "Ukaz, an official decree in public administration, particularly a decree affecting appointment or advancement in state service."
+      },
+      {
+        "term": "allayed passions",
+        "note": "Stišane strasti, a political expression associated with demands to suppress or calm political agitation. Skerlić uses the phrase sarcastically."
+      },
+      {
+        "term": "the highest will",
+        "note": "Najviša volja, a formula for the personal will of the sovereign or the highest authority; Skerlić alludes ironically to a highly authoritarian political culture."
+      },
+      {
+        "term": "provincial office",
+        "note": "Palanka, a small provincial town; in Serbian critical writing it frequently carries connotations of provincial narrowness and petty status-consciousness."
+      },
+      {
+        "term": "Borisav Stanković",
+        "note": "Borisav ‘Bora’ Stanković (1876–1927), a major Serbian prose writer and dramatist whose lyrical, often regionally marked language evokes the intimate life of southern Serbia, particularly Vranje."
+      },
+      {
+        "term": "saving from her sewing",
+        "note": "The printed contracted word šv'a (шв’а) is unusual, probably referring to sewing or work done with the needle. The translation follows that likely reading; the exact expansion is uncertain. Other awkward syntax and repetition in the passage are deliberate features of the example Skerlić criticises."
+      },
+      {
+        "term": "STANISLAV VINAVER",
+        "note": "Stanislav Vinaver (1891–1955), Serbian modernist poet, essayist, translator and journalist. Later important to Serbian avant-garde literature, he is reviewed here while still very young."
+      },
+      {
+        "term": "STORIES THAT HAVE LOST THEIR BALANCE",
+        "note": "Priče koje su izgubile ravnotežu, Vinaver's 1913 book. Skerlić turns the title into a concluding appeal for the author to regain his intellectual equilibrium."
+      },
+      {
+        "term": "Mjeća",
+        "note": "The title is printed Mjeća in the collected source. It is retained rather than silently normalised to a hypothesised alternative form."
+      },
+      {
+        "term": "rhymes",
+        "note": "Serbian slikovi is an older literary-critical word here for rhymes, not visual images. The following discussion of metre and strained rhyming confirms the sense."
+      },
+      {
+        "term": "enfant précoce",
+        "note": "French: a precocious child, someone whose intellectual development is unusually early. Skerlić uses the phrase ironically."
+      },
+      {
+        "term": "petty tradesman",
+        "note": "Ćifta, a disparaging colloquial expression for a small trader or bourgeois philistine, evoking narrow conventional taste rather than simply a profession."
+      },
+      {
+        "term": "Sturm und Drang",
+        "note": "German: ‘Storm and Stress’, the late eighteenth-century movement associated with youthful rebellion, expressive intensity, and the early Goethe and Schiller. Skerlić sees a Romantic gesture behind the hypermodernist’s provocations."
+      },
+      {
+        "term": "Trajko Ćirić",
+        "note": "The pseudonym which Skerlić associates here with Vinaver's humorous contributions to the political press. The critic treats the comic alter ego as undermining Vinaver’s claim to literary seriousness."
+      }
+    ]
   },
   {
     "id": "T223",
