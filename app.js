@@ -416,7 +416,7 @@ function indexPage(){
 }
 function getText(w,lang){
  const path=workPath(w,lang);
- if(!textCache.has(path))textCache.set(path,fetch(path).then(r=>{if(!r.ok||r.headers.get('content-type')?.includes('text/html'))throw Error('HTTP '+r.status);return r.text()}).then(s=>{if(!s.trim())throw Error('empty text');return s}).catch(e=>{textCache.delete(path);throw e}));
+ if(!textCache.has(path))textCache.set(path,fetch(path,{cache:"no-cache"}).then(r=>{if(!r.ok||r.headers.get('content-type')?.includes('text/html'))throw Error('HTTP '+r.status);return r.text()}).then(s=>{if(!s.trim())throw Error('empty text');return s}).catch(e=>{textCache.delete(path);throw e}));
  return textCache.get(path);
 }
 // Script choices govern the presentation only. The raw source, exact excerpts and
@@ -606,12 +606,12 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json');if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
   const optional=async(path,validator)=>{
-    try{const response=await fetch(path);if(!response.ok)return [];const d=await response.json();return Array.isArray(d)?d.filter(validator):[]}catch{return []}
+    try{const response=await fetch(path,{cache:"no-cache"});if(!response.ok)return [];const d=await response.json();return Array.isArray(d)?d.filter(validator):[]}catch{return []}
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
