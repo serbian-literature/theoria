@@ -44621,7 +44621,9 @@
     "type_en": "Autobiography",
     "category_en": "History of science and technology",
     "category_latn": "Istorija nauke i tehnike",
-    "category_sr": "Историја науке и технике"
+    "category_sr": "Историја науке и технике",
+    "original_words": 24790,
+    "original_word_count_sha256": "dbae4482c5453424be697dee25adbf6f4d76ac1d8f56b5ce559839e5b292fffa"
   },
   {
     "id": "T296",
@@ -53604,7 +53606,9 @@
     "historical_script": false,
     "category_en": "Electrical engineering",
     "category_latn": "Elektrotehnika",
-    "category_sr": "Електротехника"
+    "category_sr": "Електротехника",
+    "original_words": 848,
+    "original_word_count_sha256": "1bebb903933bd63f7b5081f188e2c98ca5aa3df89473ae111c37770c6dd9a80f"
   },
   {
     "id": "T402",
@@ -53687,7 +53691,9 @@
     "historical_script": false,
     "category_en": "History of science and technology",
     "category_latn": "Istorija nauke i tehnike",
-    "category_sr": "Историја науке и технике"
+    "category_sr": "Историја науке и технике",
+    "original_words": 941,
+    "original_word_count_sha256": "886971aaa601f158ff08afd37f73635ee9a046c683a5a6bab52d989a2ec93728"
   },
   {
     "id": "T403",
@@ -53770,7 +53776,9 @@
     "historical_script": false,
     "category_en": "Electrical engineering",
     "category_latn": "Elektrotehnika",
-    "category_sr": "Електротехника"
+    "category_sr": "Електротехника",
+    "original_words": 1074,
+    "original_word_count_sha256": "73391a90e12e83b732a970bbbe7681be9b7a76cf4e510da45f0f9ef68b97fd1f"
   },
   {
     "author_sr": "Никодим Милаш",
@@ -55004,7 +55012,9 @@
     ],
     "category_en": "Literary criticism",
     "category_latn": "Književna kritika",
-    "category_sr": "Књижевна критика"
+    "category_sr": "Књижевна критика",
+    "original_words": 1267,
+    "original_word_count_sha256": "219bfc207fae97edfcb1f54fb1a1856e89b2dc99170300b80e381ec1fc9a0e6a"
   },
   {
     "id": "T417",
@@ -55099,7 +55109,9 @@
     "historical_script": false,
     "category_en": "History of science and technology",
     "category_latn": "Istorija nauke i tehnike",
-    "category_sr": "Историја науке и технике"
+    "category_sr": "Историја науке и технике",
+    "original_words": 2392,
+    "original_word_count_sha256": "57362d6e3c88a6e2ccbfde54d40b3e150a711d07d79246dbb2e31f88da0ba114"
   },
   {
     "id": "T418",
@@ -55182,7 +55194,9 @@
     "historical_script": false,
     "category_en": "Natural sciences",
     "category_latn": "Prirodne nauke",
-    "category_sr": "Природне науке"
+    "category_sr": "Природне науке",
+    "original_words": 1247,
+    "original_word_count_sha256": "786ab0426b9e84fc65bfbdae6a4cc0220a468034c3ce72f891ae4fc8b51f4e32"
   },
   {
     "id": "T419",
@@ -55273,7 +55287,9 @@
     "historical_script": false,
     "category_en": "Electrical engineering",
     "category_latn": "Elektrotehnika",
-    "category_sr": "Електротехника"
+    "category_sr": "Електротехника",
+    "original_words": 1413,
+    "original_word_count_sha256": "b87635d298d0bbc45f467e3a134dc6cea5b86db03959fd8cc8b45e7a128e20c0"
   },
   {
     "id": "T420",
@@ -55364,7 +55380,9 @@
     "historical_script": false,
     "category_en": "Electrical engineering",
     "category_latn": "Elektrotehnika",
-    "category_sr": "Електротехника"
+    "category_sr": "Електротехника",
+    "original_words": 2433,
+    "original_word_count_sha256": "35c27d04f9211016e280df536831de73d3724f24cc88d662d24adbf2a312aced"
   },
   {
     "id": "T421",
@@ -55459,7 +55477,9 @@
     "historical_script": false,
     "category_en": "Natural sciences",
     "category_latn": "Prirodne nauke",
-    "category_sr": "Природне науке"
+    "category_sr": "Природне науке",
+    "original_words": 2524,
+    "original_word_count_sha256": "2887c359eec102b5e44e0387aeeb1239c14fc7851d98682d890550b6fdb9cf28"
   },
   {
     "author_sr": "Светозар Милетић",
@@ -56030,7 +56050,9 @@
     "category_en": "Political theory",
     "category_latn": "Politička teorija",
     "category_sr": "Политичка теорија",
-    "facsimile_url": "https://archive.org/download/neareasternprobl00yovaiala/neareasternprobl00yovaiala.pdf"
+    "facsimile_url": "https://archive.org/download/neareasternprobl00yovaiala/neareasternprobl00yovaiala.pdf",
+    "original_words": 10117,
+    "original_word_count_sha256": "f1788ece8d2d0e631c9a1576928cb01494bdc0caec24a3465b5cc62b530726b8"
   },
   {
     "id": "T425",
@@ -56531,7 +56553,9 @@
         "width": 835,
         "height": 490
       }
-    ]
+    ],
+    "original_words": 9231,
+    "original_word_count_sha256": "30f125ff369386d66f61ab5885dea1e0a70983733930b81ad338371c8ccc43f9"
   },
   {
     "id": "T430",
@@ -57074,7 +57098,9 @@
     "historical_translation": true,
     "translation_language": "sr",
     "sr_sha256": "f01a6c47e13e03f542fbd6ed64f1b753f5bd7df85856824b27ffe15c7bd46d49",
-    "en_sha256": "610da279f2ecff4985f912e82fdad64373db9f938ce6c8d5c499cafc6d327007"
+    "en_sha256": "610da279f2ecff4985f912e82fdad64373db9f938ce6c8d5c499cafc6d327007",
+    "original_words": 319,
+    "original_word_count_sha256": "610da279f2ecff4985f912e82fdad64373db9f938ce6c8d5c499cafc6d327007"
   },
   {
     "id": "T437",
@@ -58530,7 +58556,9 @@
     "sr_sha256": "cf304c32b6ba8a8936dcb60d8fdfef7160102c8164291a4bb585a9399a5d5ba3",
     "en_sha256": "c28aec74687bef8ab339634f4e8fcfd86cfaea2754fe157a7e55069b69cc64a8",
     "translation_credit_en": "Serbian machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026).",
+    "original_words": 2320,
+    "original_word_count_sha256": "c28aec74687bef8ab339634f4e8fcfd86cfaea2754fe157a7e55069b69cc64a8"
   },
   {
     "id": "T454",
@@ -58647,7 +58675,9 @@
       "https://www.jstor.org/stable/207806",
       "https://velikirat.nb.rs/items/show/1179",
       "https://www.loc.gov/item/2007627466/"
-    ]
+    ],
+    "original_words": 5420,
+    "original_word_count_sha256": "a5b5d6480bdc65a16336e60e9d6487f3e0156a9996cb00a7de0e551a5e1bffdd"
   },
   {
     "id": "T455",
@@ -59674,7 +59704,9 @@
     "historical_script": false,
     "edition_additional_urls": [
       "https://archive.org/download/jstor-1623596/1623596.pdf"
-    ]
+    ],
+    "original_words": 2168,
+    "original_word_count_sha256": "d8a2e2c1c7f1e4b4a57e9184b74007cfbedd97dca43f9fda41fd1458a878927b"
   },
   {
     "id": "T467",

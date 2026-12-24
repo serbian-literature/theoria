@@ -13,7 +13,7 @@ const uiLang=()=>en?'en':'sr-'+srScript;
 const srLang=()=> 'sr-'+srScript;
 let marks = new Set(readStored('theoria-bookmarks',[]));
 let works=[], externalWorks=[], concepts=[], polemics=[], authorProfiles=[], historicalEvents=[], publications=[], route='dela', key='', query='', category='', renderVersion=0, readerMode='sr';
-let workView=['grid','timeline','other'].includes(readStored('theoria-work-view','grid'))?readStored('theoria-work-view','grid'):'grid';
+let workView='grid',workSort='importance';
 let lastDrawHash=null;
 let aboutSplit=false,corpusStatistics=[];
 const textCache=new Map();
@@ -415,7 +415,7 @@ function chapterParent(w,linked=false){
  return '<div class="work-parent">'+esc(parentRelationLabel(r,en))+' '+parent+'</div>';
  }).join('');
 }
-function workCard(w){return '<div class="card"><a href="'+href(w)+'"><div class="inner"><div class="meta">'+esc(cat(w.category))+(workMeta(w)?'<i></i>'+esc(workMeta(w)):'')+'</div><h3>'+esc(title(w))+'</h3><p>'+esc(authorLabel(w))+'</p>'+chapterParent(w)+(workStatusTags(w)?'<div class="card-status">'+workStatusTags(w)+'</div>':'')+'</div></a>'+bookmark(w)+'</div>'}
+function workCard(w){return '<div class="card"><a href="'+href(w)+'"><div class="inner"><div class="meta">'+esc(cat(w.category))+(workMeta(w)?'<i></i>'+esc(workMeta(w)):'') +lengthCardMeta(w)+'</div><h3>'+esc(title(w))+'</h3><p>'+esc(authorLabel(w))+'</p>'+chapterParent(w)+(workStatusTags(w)?'<div class="card-status">'+workStatusTags(w)+'</div>':'')+'</div></a>'+bookmark(w)+'</div>'}
 function workRow(w){return '<a class="item" href="'+href(w)+'"><span class="label">'+esc(cat(w.category))+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h3>'+esc(title(w))+'</h3><p>'+esc(authorLabel(w))+'</p>'+chapterParent(w)+(workStatusTags(w)?'<div class="card-status">'+workStatusTags(w)+'</div>':'')+'</a>'}
 const none=()=>'<p class="empty">'+t('Nema rezultata.','No results.')+'</p>';
 // The historical timeline is based on individually audited dates, not arbitrary
@@ -444,6 +444,45 @@ function historicalEventMarkup(year){
 function timelineMarkup(arr){
  const details=t('Dela su poređana prema najranijem utvrđenom datumu; podaci o datovanju i izdanju nalaze se uz svako delo.','Works are ordered by the earliest supported date; dating and edition details accompany each work.');
  return '<p class="timeline-description muted">'+esc(details)+'</p>'+chronologicalGroups(arr).map(g=>'<section class="timeline-year'+(g.year===null?' undated':'')+'"><div class="timeline-marker"><h3>'+(g.year===null?t('Godina nije utvrđena','Undated'):esc(yearPunctuation(g.year)))+'</h3>'+historicalEventMarkup(g.year)+'</div><div class="timeline-events">'+g.works.map(timelineCard).join('')+'</div></section>').join('');
+}
+// Editorial ordering highlights landmark works, followed by a second selection of
+// substantial studies. Unranked titles use a deterministic author/title order.
+const editorialWorkOrder=["T001","T002","T293","T292","T031","T466","T241","T370","T295","T089","T357","T371","T014","T088","T242","T454","T052","T033","T184","T229","T144","T472","T009","T008","T464","T465","T376","T045","T257","T150","T463","T469","T468","T036","T118","T383","T005","T006","T007","T345","T375","T470","T471","T256","T203","T103","T243","T026","T027","T358","T359","T362","T131","T129","T381","T382","T448","T429","T451","T452","T439","T440","T372","T373","T420","T421","T418","T417","T401","T403","T416","T467","T422","T424","T427","T366","T367","T337","T336","T330","T207","T119","T208","T206","T205","T232","T146","T157","T158","T159","T161","T162","T165","T139","T149","T187","T182","T183","T210","T061","T062","T037","T038","T034","T035","T130","T263","T264","T269","T266","T276","T271","T278","T046","T109","T107","T108","T121","T120","T127","T400","T374","T377","T380","T379","T387","T404","T405","T406","T408","T410","T411","T425","T428","T450","T456","T457","T455","T449"];
+const editorialRanks=new Map(editorialWorkOrder.map((id,i)=>[id,i]));
+const workSortOptions=()=>[['importance',t('Po važnosti','By importance')],['author',en?'By writer (A–Z)':displaySr(srScript==='Cyrl'?'Po piscu (azbučno)':'Po piscu (abecedno)')],['title',t('Po naslovu dela','By title')],['length',t('Po dužini (broj reči)','By length (word count)')]];
+const workSorterLocale=()=>en?'en':srLang();
+function workAuthorSortKey(w){
+ const name=authorKey(w)||'';
+ const common={'Mihailo Petrović Alas':'Petrović Alas, Mihailo','Anica Savić Rebac':'Savić Rebac, Anica','Vuk Stefanović Karadžić':'Karadžić, Vuk Stefanović','Petar II Petrović Njegoš':'Petrović Njegoš, Petar II','Sima Milutinović Sarajlija':'Milutinović Sarajlija, Sima','Milan Kujundžić Aberdar':'Kujundžić Aberdar, Milan','Jovan Grčić Milenko':'Grčić Milenko, Jovan','Dimitrije Gligorić Sokoljanin':'Gligorić Sokoljanin, Dimitrije','Draga Dimitrijević Dejanović':'Dimitrijević Dejanović, Draga'};
+ const parts=name.trim().split(/\s+/),key=common[name]||(parts.length>1?parts.at(-1)+', '+parts.slice(0,-1).join(' '):name);
+ return en?key:displaySr(key);
+}
+function workOriginalLength(w,statMap){
+ if(w.original_language&&w.original_language!=='sr'){
+  if(!Number.isSafeInteger(w.original_words)||w.original_words<0)return null;
+  if(w.original_language==='en'&&w.original_word_count_sha256&&w.original_word_count_sha256!==(w.en_sha256||w.translation_sha256))return null;
+  return w.original_words;
+ }
+ const s=statMap.get(w.id);return validCorpusStat(s)&&s.sha256===activeTextHash(w)?s.words:null;
+}
+function orderedWorks(arr,mode=workSort){
+ const stats=new Map(corpusStatistics.filter(validCorpusStat).map(x=>[x.id,x])),coll=new Intl.Collator(workSorterLocale(),{sensitivity:'base',numeric:true,ignorePunctuation:true});
+ const name=(x,y)=>coll.compare(workAuthorSortKey(x),workAuthorSortKey(y))||coll.compare(title(x),title(y))||x.id.localeCompare(y.id);
+ const tit=(x,y)=>coll.compare(title(x),title(y))||name(x,y);
+ const rank=(w)=>editorialRanks.has(w.id)?editorialRanks.get(w.id):Number.MAX_SAFE_INTEGER;
+ const length=(x,y)=>(workOriginalLength(y,stats)??-1)-(workOriginalLength(x,stats)??-1)||name(x,y);
+ return [...arr].sort(mode==='author'?name:mode==='title'?tit:mode==='length'?length:(x,y)=>rank(x)-rank(y)||name(x,y));
+}
+function workSortControls(){
+ const options=workSortOptions();
+ if(workView!=='grid')return '';
+ const cur=options.find(x=>x[0]===workSort)[1];
+ return '<details class="work-sort"><summary aria-label="'+esc(t('Sortiranje dela','Sort works')+': '+cur)+'" title="'+esc(t('Sortiranje dela','Sort works'))+'"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h15M3 10h12M3 15h8M3 20h5M20 11v8m-3-3 3 3 3-3"/></svg><span>'+esc(cur)+'</span></summary><div class="work-sort-menu" role="group" aria-label="'+t('Sortiranje dela','Sort works')+'">'+options.map(([id,label])=>'<button type="button" data-work-sort="'+id+'" aria-pressed="'+(workSort===id)+'" class="'+(workSort===id?'selected':'')+'">'+esc(label)+'</button>').join('')+'</div></details>';
+}
+function lengthCardMeta(w){
+ if(workSort!=='length'||workView!=='grid')return '';
+ const stats=new Map(corpusStatistics.filter(validCorpusStat).map(x=>[x.id,x])),n=workOriginalLength(w,stats),fmt=n==null?t('Dužina nije utvrđena','Length not established'):new Intl.NumberFormat(en?'en-US':srLang()).format(n)+' '+(en?(n===1?'word':'words'):displaySr(n%10===1&&n%100!==11?'reč':'reči'));
+ return '<span class="work-length" data-work-length="'+(n??'')+'">'+esc(fmt)+'</span>';
 }
 function worksViewControls(){
  return '<div class="work-view-toggle" role="group" aria-label="'+t('Prikaz dela','Works view')+'"><button type="button" data-work-view="grid" aria-pressed="'+(workView==='grid')+'" class="'+(workView==='grid'?'active':'')+'">'+t('Spisak dela','List of works')+'</button><button type="button" data-work-view="timeline" aria-pressed="'+(workView==='timeline')+'" class="'+(workView==='timeline'?'active':'')+'">'+t('Hronološka linija','Timeline')+'</button>'+(route!=='sacuvano'&&externalWorkCount()?'<button type="button" data-work-view="other" aria-pressed="'+(workView==='other')+'" class="'+(workView==='other'?'active':'')+'">'+t('Ostalo','Other')+'</button>':'')+'</div>';
@@ -478,7 +517,7 @@ function listing(){
   $('.count').textContent='('+ext.length+')';
   const g=$('.grid');g.className='grid other-view';g.innerHTML='<p class="other-catalogue-note">'+esc(otherCatalogueNote())+'</p>'+([...groups].sort(([a],[b])=>a.localeCompare(b,'sr-Latn')).map(([name,rows])=>'<section class="external-author-works"><h3><a href="'+writerHref(name)+'">'+esc(authorLabelByName(name))+'</a></h3>'+externalWorkCards(rows)+'</section>').join('')||none());return;
  }
- const arr=categoryWorks(category).filter(w=>(route!=='sacuvano'||marks.has(w.id))&&workMatch(w));
+ const arr=orderedWorks(categoryWorks(category).filter(w=>(route!=='sacuvano'||marks.has(w.id))&&workMatch(w)));
  $('.count').textContent='('+arr.length+')';
  const grid=$('.grid');grid.className='grid'+(workView==='timeline'?' timeline-view':'');
  grid.innerHTML=(arr.length?(workView==='timeline'?timelineMarkup(arr):arr.map(workCard).join('')):'')||(route==='sacuvano'&&!marks.size?'<p>'+t('Obeležite delo da biste ga ovde sačuvali.','Bookmark a work to save it here.')+'</p>':none());
@@ -500,7 +539,7 @@ function collectionSummary(){
 }
 function home(){
  let saved=route==='sacuvano';if(saved&&workView==='other')workView='grid';
- main.innerHTML=(saved?'':'<section class="hero"><div class="hero-inner wrap"><div class="hero-text"><span class="hero-kicker">'+t('Digitalna čitaonica','Digital reading room')+'</span><h1 class="theoria-wordmark">'+'Theoria'+'</h1><p class="hero-tagline">'+t('Otkrijte teorijsku prozu srpskih pisaca...','Discover theoretical prose by Serbian writers...')+'</p></div>'+homepageArtwork()+'</div></section>'+collectionSummary())+'<section class="wrap section"><div class="line"><h2>'+(saved?t('Sačuvana dela','Saved works'):t('Zbirka dela','Collection'))+'<span class="count"></span></h2><div class="controls">'+searchBox(t('Pretraži dela i pisce...','Search works and writers...'))+'<label class="filter">'+icon('filter')+'<select id="category"'+(workView==='other'?' disabled':'')+' aria-label="'+t('Oblast','Subject')+'"><option value="">'+t('Sve oblasti','All subjects')+'</option>'+categoryFilterOptions()+'</select></label></div></div>'+worksViewControls()+'<div class="grid"></div>'+'</section>';
+ main.innerHTML=(saved?'':'<section class="hero"><div class="hero-inner wrap"><div class="hero-text"><span class="hero-kicker">'+t('Digitalna čitaonica','Digital reading room')+'</span><h1 class="theoria-wordmark">'+'Theoria'+'</h1><p class="hero-tagline">'+t('Otkrijte teorijsku prozu srpskih pisaca...','Discover theoretical prose by Serbian writers...')+'</p></div>'+homepageArtwork()+'</div></section>'+collectionSummary())+'<section class="wrap section"><div class="line"><h2>'+(saved?t('Sačuvana dela','Saved works'):t('Zbirka dela','Collection'))+'<span class="count"></span></h2><div class="controls">'+searchBox(t('Pretraži dela i pisce...','Search works and writers...'))+'<label class="filter">'+icon('filter')+'<select id="category"'+(workView==='other'?' disabled':'')+' aria-label="'+t('Oblast','Subject')+'"><option value="">'+t('Sve oblasti','All subjects')+'</option>'+categoryFilterOptions()+'</select></label></div></div><div class="work-view-bar">'+worksViewControls()+workSortControls()+'</div><div class="grid"></div>'+'</section>';
  $('#category').value=category;listing();
 }
 // Each excerpt has an explicit source-language marker and links to the complete work.
@@ -1386,6 +1425,7 @@ function draw(){
   key=decodeURIComponent(raw[1]);
   if(hash!==lastDrawHash&&(raw[2]==='sr'||hasReaderLanguages(works.find(w=>w.id===key)||{})))readerMode=raw[2];
  }
+ if(route==='dela'&&!key&&hash!==lastDrawHash)workView='grid';
  if(route==='dela'&&key==='chronology'&&hash!==lastDrawHash)workView='timeline';
  if(route==='dela'&&key==='ostalo'&&hash!==lastDrawHash)workView='other';
  lastDrawHash=hash;
@@ -1418,7 +1458,9 @@ document.addEventListener('click',e=>{
  if(button?.dataset.cite){copyPassageCitation(button);return}
  if(button?.dataset.projectSplit){aboutSplit=button.dataset.projectSplit==='true';draw();$('.project-description')?.scrollIntoView?.({block:'start',behavior:'smooth'});return}
  if(['sr-Cyrl','sr-Latn','en','sr'].includes(button?.dataset.lang)){const next=button.dataset.lang;en=next==='en';if(!en)srScript=next==='sr-Latn'?'Latn':'Cyrl';readerScript='auto';store('theoria-language',uiLang());draw()}
- if(button?.dataset.workView&&['grid','timeline','other'].includes(button.dataset.workView)){workView=button.dataset.workView;store('theoria-work-view',workView);draw()}
+ if(button?.dataset.workView&&['grid','timeline','other'].includes(button.dataset.workView)){workView=button.dataset.workView;draw();return}
+ if(button?.dataset.workSort&&workSortOptions().some(x=>x[0]===button.dataset.workSort)){workSort=button.dataset.workSort;draw();document.querySelector('.work-sort summary')?.focus();return}
+ if(!e.target.closest('.work-sort'))document.querySelectorAll('.work-sort[open]').forEach(d=>d.open=false);
  if(button?.dataset.save){const id=button.dataset.save;marks.has(id)?marks.delete(id):marks.add(id);store('theoria-bookmarks',[...marks]);draw()}
  if(button?.dataset.mode&&!button.disabled){readerMode=button.dataset.mode;draw()}
  if(['original','Cyrl','Latn'].includes(button?.dataset.readingScript)&&!button.disabled){readerScript=button.dataset.readingScript;draw()}
@@ -1426,7 +1468,7 @@ document.addEventListener('click',e=>{
  if(e.target.closest('nav a,.brand'))$('nav').classList.remove('open');
  if(!e.target.closest('.word,#tip'))dismissReaderTip();
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('nav')?.classList.remove('open');$('.mobile')?.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const open=document.querySelector('.work-sort[open]');if(open){open.open=false;open.querySelector('summary')?.focus();return}}if(e.key==='Escape'){$('nav')?.classList.remove('open');$('.mobile')?.setAttribute('aria-expanded','false')}});
 window.addEventListener('hashchange',()=>{query=category='';readerMode='sr';readerScript='auto';aboutSplit=false;draw();scrollTo(0,0)});
 async function start(){
  renderHeader();
