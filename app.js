@@ -605,14 +605,15 @@ function indexPage(){
   const local=(sr,e)=>english?e:displaySr(sr);
   const features={works:['#dela',local('dela srpske teorijske proze','works of Serbian theoretical prose')],concepts:['#pojmovi',local('Pojmovi','Concepts')],debates:['#polemike',local('Polemike','Debates')],categories:['#kategorije',local('kategorijama','category')],timeline:['#dela/chronology',local('hronološki prikaz dela','chronological view of the works')]};
   const demo=local('Ovako izgleda fusnota u tekstu. Pomeranjem miša sa reči, ona nestaje. Vraćanjem, ona se opet pojavljuje.','This is what a footnote looks like in the text. Move the pointer away from the word and it disappears. Move back and it reappears.');
-  const explanation=local('U slučaju da je fusnota iz originalnog teksta, stajaće „Napomena iz teksta”. U slučaju da je dodata naknadno, stajaće „Napomena prevodioca”. Svi prevodi su mašinski, osim ako nije drugačije navedeno.','If a footnote comes from the original text, it will be labelled “Note from the text”. If it was added later, it will be labelled “Translator’s note”. All translations are machine translations unless otherwise stated.');
+  const explanation=local('U slučaju da je fusnota iz originalnog teksta, na vrhu će stajati „Napomena iz teksta”. U slučaju da je dodata naknadno, na vrhu će stajati „Napomena prevodioca”. Svi prevodi su mašinski, osim ako nije drugačije navedeno.','If a footnote comes from the original text, “Note from the text” will appear at the top. If it was added later, “Translator’s note” will appear at the top. All translations are machine translations unless otherwise stated.');
+  const explanationMarkup=[local('Napomena iz teksta','Note from the text'),local('Napomena prevodioca','Translator’s note')].reduce((html,term)=>html.replace(esc(term),'<b class="project-tip-label">'+esc(term)+'</b>'),esc(explanation));
   const label=local('fusnote','footnotes');
   return (english?projectCopyEn:projectCopySr).map(p=>'<p>'+p.split(/(\{[a-z]+\})/g).map(part=>{
    const k=part.match(/^\{([a-z]+)\}$/)?.[1],f=features[k];
    if(f)return '<a class="project-feature" href="'+f[0]+'">'+esc(f[1])+'</a>';
    if(k==='translations')return esc(local('prevodima','translations'));
    if(k==='parallel')return '<button type="button" class="project-feature project-split-trigger" data-project-split="true" aria-expanded="'+aboutSplit+'">'+esc(local('uporedno čitanje','side-by-side reading'))+'</button>';
-   if(k==='notes')return '<span class="word project-footnote" tabindex="0" aria-label="'+esc(label+': '+demo+' '+explanation)+'">'+esc(label)+'<span class="project-tip" role="tooltip">'+esc(demo)+'<span class="project-tip-paragraph">'+esc(explanation)+'</span></span></span>';
+   if(k==='notes')return '<span class="word project-footnote" tabindex="0" aria-label="'+esc(label+': '+demo+' '+explanation)+'">'+esc(label)+'<span class="project-tip" role="tooltip">'+esc(demo)+'<span class="project-tip-paragraph">'+explanationMarkup+'</span></span></span>';
    return esc(english?part:displaySr(part));
   }).join('')+'</p>').join('');
  };

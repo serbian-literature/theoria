@@ -292,7 +292,7 @@ a.item::after{content:"›";font:1.8rem/1 var(--serif);position:absolute;right:1
 }
 .word:hover,.word:focus{background:#eaddbd;color:#163b30}
 #tip{background:#25463b;color:#fffcf3}
-#tip b{color:#f9d6a1}
+#tip b,.project-tip .project-tip-label{color:#f9d6a1}
 /* A final two-painting frieze is part of the footer, with sources apart from it. */
 footer{background:#263f38;color:#f4ead7;border:0;padding:0;position:relative}
 .footer-art{display:grid;grid-template-columns:2fr 1fr;height:clamp(68px,9vw,150px);border-top:5px solid #b08961;border-bottom:1px solid #786e53}

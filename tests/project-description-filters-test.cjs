@@ -15,6 +15,11 @@ for(const lang of ['sr','en']){
  assert(html.includes(lang==='en'?'>Concepts</a>':'>Pojmovi</a>'));assert(html.includes(lang==='en'?'>Debates</a>':'>Polemike</a>'));
  assert(html.includes(lang==='en'?'chronological view':'hronološki prikaz dela'));assert(html.includes('data-project-split="true"'));assert(html.includes('class="word project-footnote"'));assert(!html.includes('href="#delo/T001/en"'));assert(!html.includes('href="#delo/T001/split"'));assert(html.indexOf('class="project-data"')<html.indexOf('class="project-design design-card"'));for(const target of ['#dela','#pojmovi','#polemike','#kategorije','#dela/chronology'])assert(html.includes('href="'+target+'"'));
  assert(!html.includes(lang==='en'?'Theoria is a digital reading room':'Theoria je digitalna čitaonica'));
+ const demoMarkup=html.split('class="project-tip-paragraph">')[1].split('</span>')[0];
+ assert.equal((demoMarkup.match(/class="project-tip-label"/g)||[]).length,2);
+ assert(demoMarkup.includes(lang==='en'?'will appear at the top':'na vrhu će stajati'));
+ assert(!demoMarkup.includes('stajaće'));
+
  for(const route of ['pojmovi','polemike']){
   e('route='+JSON.stringify(route)+';category="";indexPage()');assert(el('main').innerHTML.includes('id="category"'));
   const available=JSON.parse(e('JSON.stringify(categoryGroups(indexEvidenceWorks()).flatMap(g=>[g.id,...g.children]))'));
