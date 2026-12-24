@@ -1,0 +1,25 @@
+Radioactivity is the property of certain elementary substances to produce certain invisible radiations spontaneously and continuously. In radium, one of the most active and best-known radioactive elements, three kinds of these rays have been identified: α-rays, consisting of positively charged particles; β-rays, consisting of negatively charged particles; and γ-rays, which represent wave motions similar to ordinary light and Röntgen rays. Radioactivity depends only on the quantity of the radioactive element and is independent of physical and chemical influences, from which it is inferred that this property rests on the internal disintegration of the atoms of those elements themselves.
+
+This remarkable property of certain elements was first observed by the French physicist H. Becquerel in 1896 in certain compounds of uranium, the element that occupies the last place in the periodic system of elements because it has the highest atomic weight.[1] Madame Curie was the first to establish the same property, only to a much greater degree, in the newly discovered elements polonium and radium.
+
+Madame Curie made this discovery together with her husband. But the original idea of the existence of these new, hitherto unknown elementary substances belongs exclusively to Madame Curie. We find evidence of this in her first communication to the Paris Academy of Sciences (Comptes Rendus, 1898, vol. 126, pp. 1101–1103). In that communication Madame Curie states that, having examined the most varied chemical compounds with regard to radioactivity, she found that only compounds of uranium and thorium were radioactive, and that two compounds of uranium, pitchblende (uranium ore) and chalcolite (a phosphate of copper and uranium), exhibited greater radioactivity than uranium itself. From the latter fact she concluded that these two minerals must contain a new element that is more radioactive than uranium.
+
+To confirm her hypothesis, Madame Curie enlisted the aid of her husband, and the discovery of the first two new radioactive substances mentioned above[2] is due to their joint efforts. The first of these substances was polonium (a name recalling Madame Curie's homeland); it was detected in pitchblende and found to be similar to bismuth[3] (cf. Comptes Rendus, 1898, vol. 127, pp. 175–178).
+
+In the course of further investigation of pitchblende, Madame Curie and her husband detected a new substance, admittedly less radioactive than polonium, but present in relatively greater quantities in pitchblende, and whose salts could readily be isolated. The discoverers named this new substance, similar to barium[4], radium (see Comptes Rendus, 1898, vol. 127, pp. 1215–1217). Subsequent work on radium, whether by Madame Curie alone or jointly with her husband or another scientist, dealt with so-called induced radioactivity, the determination of the atomic weight of radium, and the isolation of radium itself as such (for the latter see Comptes Rendus, 1910, vol. 151, pp. 423–425).
+
+As this brief historical survey shows, Madame Curie must be regarded as the true discoverer of the new radioactive substances, polonium and radium.[5]
+
+Dr. Branislav Petronijević
+
+AUTHOR'S NOTES
+
+[1] The reader will find the table of the periodic system of chemical elements in my article 'The Discovery of Gallium' (Misao, issue for 1 Dec. 1923, pp. 1749–53).
+
+[2] Here is what Madame Curie herself says of this: The results of the study of radioactive minerals seemed very important and it appeared necessary to obtain certainty about them as soon as possible. Reflecting on this, P. Curie decided to leave aside the investigations on which he was then engaged, work on crystal growth, and we united our efforts to study the new substances that very probably exist in the radioactive bodies. (See Notice sur les Travaux scientifiques de Mme P. Curie, Paris, 1910, p. 18.)
+
+[3] In the periodic system of chemical elements, polonium is in the sixth group and the eleventh period. Its atomic weight is 210. The more precise nature of polonium has not yet been investigated.
+
+[4] In the periodic system of chemical elements, radium is in the second group and twelfth period. Its atomic weight is 226.
+
+[5] Apart from polonium and radium, the best-known radioactive elements are actinium (atomic weight = 227), ionium and niton (the so-called emanation of radium). Uranium and thorium have been mentioned earlier.
