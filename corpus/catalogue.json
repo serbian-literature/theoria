@@ -58218,23 +58218,108 @@
     "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/08.pdf",
     "filename": "corpus/sr/T449.txt",
     "sr_path": "corpus/sr/T449.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T449.txt",
     "words": 3638,
     "chars": 22956,
     "bytes": 40922,
     "sha256": "a475f9fc0733f7fe366a239f9b6cad6b71f8c5f609400917088e730fe1201fdd",
     "source_sha256": "a475f9fc0733f7fe366a239f9b6cad6b71f8c5f609400917088e730fe1201fdd",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [
       {
+        "term": "најзнатнијег Србина до данас",
+        "note": "Ово је Петронијевићево историјско тумачење националне припадности Бошковића. Научник је рођен у Дубровачкој републици и деловао у више европских средина; савремена историографија разматра сложеност његовог идентитета."
+      },
+      {
+        "term": "по новом",
+        "note": "Ознака се односи на грегоријански календар, за разлику од јулијанског који се у Краљевини Србији тада још службено користио."
+      },
+      {
+        "term": "Помбал",
+        "note": "Себастијан Жозе де Карваљо и Мело, маркиз од Помбала (1699–1782), португалски државник. Језуити су званично протерани из Португалије 1759. године; ауторов датум 1758. задржан је према извору."
+      },
+      {
+        "term": "миланску астрономску опсерваторију",
+        "note": "Опсерваторија Брера у Милану, основана у XVIII веку, у чијем је раном научном развоју Бошковић играо важну улогу."
+      },
+      {
         "term": "1847 г.",
-        "note": "Година 1847. тако је одштампана у извoрнику (стр. 228), али је очигледна штампарска грешка, будући да је Бошковић умро 1787."
+        "note": "Година 1847. тако је одштампана у изворнику (стр. 228), али је очигледна штампарска грешка, будући да је Бошковић умро 1787."
+      },
+      {
+        "term": "Philosophiae naturalis theoria",
+        "note": "Бошковићева Теорија природне филозофије излаже јединствен закон привлачних и одбојних сила између недељивих тачака материје. Овде је наведен историјски латински наслов."
+      },
+      {
+        "term": "Бенедикта Стаја",
+        "note": "Бенедикт Стај (Benedictus Stay, 1714–1801), дубровачки латински песник и научник. Његово дело посвећено је филозофији новог доба."
+      },
+      {
+        "term": "једноставном атомистиком",
+        "note": "Овде се атомистика употребљава у историјском филозофском смислу: материја се тумачи помоћу недељивих тачака, а не савремене структуре атома."
+      },
+      {
+        "term": "финитистичке доктрине",
+        "note": "Петронијевићев финитизам је метафизичко учење о коначности и дискретности, а не опште прихваћена поставка модерне физике."
+      },
+      {
+        "term": "Карлајл",
+        "note": "Томас Карлајл (1795–1881), шкотски историчар и есејиста; циклус предавања On Heroes, Hero-Worship, and the Heroic in History одржан је 1840. и објављен 1841."
       }
     ],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "the most distinguished Serb to date",
+        "note": "This is Petronijević's historical interpretation of Boscovich's national identity. The scientist was born in the Republic of Ragusa and worked in several European societies; modern historiography recognises the complexities of his identity."
+      },
+      {
+        "term": "New Style",
+        "note": "The reference is to the Gregorian calendar, in contrast to the Julian calendar still officially used in the Kingdom of Serbia at the time."
+      },
+      {
+        "term": "Pombal",
+        "note": "Sebastião José de Carvalho e Melo, Marquis of Pombal (1699–1782), Portuguese statesman. The Jesuits were formally expelled from Portugal in 1759; the author's date of 1758 is retained from the source."
+      },
+      {
+        "term": "Milan astronomical observatory",
+        "note": "The Brera Observatory in Milan, established in the eighteenth century, in whose early scientific development Boscovich played an important role."
+      },
+      {
+        "term": "1847 [sic]",
+        "note": "The year 1847 is printed in the original (p. 228) but is plainly a typographical error, since Boscovich died in 1787."
+      },
+      {
+        "term": "Philosophiae naturalis theoria",
+        "note": "Boscovich's Theory of Natural Philosophy expounds a single law of attractive and repulsive forces between indivisible material points. The historical Latin title is preserved."
+      },
+      {
+        "term": "Benedikt Stay",
+        "note": "Benedictus Stay (1714–1801), Ragusan Latin poet and scholar whose Philosophiae recentioris libri decem concerns modern philosophy."
+      },
+      {
+        "term": "simple atomism",
+        "note": "Atomism is used here in its historical philosophical sense: the interpretation of matter in terms of indivisible points, rather than the modern physical structure of atoms."
+      },
+      {
+        "term": "finitist doctrine",
+        "note": "Petronijević's finitism is a metaphysical doctrine of finitude and discreteness, not an accepted general premise of modern physics."
+      },
+      {
+        "term": "Carlyle",
+        "note": "Thomas Carlyle (1795–1881), Scottish historian and essayist. His lectures On Heroes, Hero-Worship, and the Heroic in History were delivered in 1840 and published in 1841."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
-    "original_language": "sr"
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "a475f9fc0733f7fe366a239f9b6cad6b71f8c5f609400917088e730fe1201fdd",
+    "translation_sha256": "77d1e8294291179701746c7ad3e8264125816676a3bed9bc13f95ade6babf6d1",
+    "en_sha256": "77d1e8294291179701746c7ad3e8264125816676a3bed9bc13f95ade6babf6d1",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "id": "T450",
@@ -60345,5 +60430,125 @@
     "chapter_manifest": "corpus/chapters/T472.json",
     "chapter_manifest_sha256": "a011415248c655892157a4b38d4e3b96c9b769daf68d28001e316b61009cb4be",
     "chapter_count": 18
+  },
+  {
+    "id": "T473",
+    "author_sr": "Божидар Кнежевић",
+    "author_latn": "Božidar Knežević",
+    "birth": 1862,
+    "death": 1905,
+    "title_sr": "Мисли (прво објављивање у Српском књижевном гласнику)",
+    "title_latn": "Misli (prvo objavljivanje u Srpskom književnom glasniku)",
+    "title_en": "Thoughts (First Serial Publication in the Serbian Literary Herald)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "First serial publication",
+    "chronology_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+    "tier": "Philosophy",
+    "category": "Philosophy",
+    "category_en": "Philosophy",
+    "category_latn": "Filozofija",
+    "category_sr": "Филозофија",
+    "type": "zbirka aforizama",
+    "type_sr": "Збирка афоризама",
+    "type_en": "Collection of aphorisms",
+    "topic": "Philosophy of history; ethics; society",
+    "acquisition_status": "full_text",
+    "status": "Complete first serial publication in three issues of Srpski književni glasnik (1902), not the subsequent standalone edition of 491 aphorisms issued later that year. Original dual numbering retained: the printed source skips number 89 and adds 108a. Only recurring running heads, pagination, signatures and notices of continuation have been removed.",
+    "status_sr": "Целовито прво објављивање у три наставка Српског књижевног гласника (1902); не и накнадно исте године објављено самостално издање са 491 афоризмом. Задржана је изворна двострука нумерација; у штампаном извору број 89 није одштампан, а после броја 108 следи 108 а. Изостављена су једино поновљена заглавља, пагинација, потписи и најаве наставка.",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+    "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+    "edition_reference_en": "Srpski književni glasnik [Serbian Literary Herald], vol. V, no. 2 (16 January 1902), pp. 108–113; no. 3 (1 February 1902), pp. 192–198; no. 4 (16 February 1902), pp. 272–281.",
+    "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+    "facsimile_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+    "raw_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+    "raw_source_kind": "Manual transcription from the three issues of the 1902 serial",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Author died 1905; 1902 published original text, public domain Serbia and US. New independent transcription from NBS primary scans; no scanned pages or contemporary editorial additions republished.",
+    "rights_sr": "Историјски текст из 1902. године; препис према наведеном извору Народне библиотеке Србије.",
+    "reading_scope": "Complete first serial publication in three issues of Srpski književni glasnik (1902), not the subsequent standalone edition of 491 aphorisms issued later that year. Original dual numbering retained: the printed source skips number 89 and adds 108a. Only recurring running heads, pagination, signatures and notices of continuation have been removed.",
+    "reading_scope_sr": "Целовито прво објављивање у три наставка Српског књижевног гласника (1902); не и накнадно исте године објављено самостално издање са 491 афоризмом. Задржана је изворна двострука нумерација; у штампаном извору број 89 није одштампан, а после броја 108 следи 108 а. Изостављена су једино поновљена заглавља, пагинација, потписи и најаве наставка.",
+    "filename": "corpus/sr/T473.txt",
+    "sr_path": "corpus/sr/T473.txt",
+    "en_path": "corpus/en/T473.txt",
+    "words": 5677,
+    "chars": 32682,
+    "bytes": 57669,
+    "sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+    "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+    "translation_source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+    "translation_sha256": "686379acb169c982df59a1b2192adec983ec4c9496ee0f4e2df619cd94bcc688",
+    "en_sha256": "686379acb169c982df59a1b2192adec983ec4c9496ee0f4e2df619cd94bcc688",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete English machine translation of the 1902 serial publication by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод првобитног часописног издања на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "човек масе",
+        "note": "Кнежевић овим појмом означава замишљени тип човека који остаје везан за чулно, конкретно и непосредно. Реч је о вредносној подели у његовој философској антропологији, не о установљеној биолошкој категоризацији."
+      },
+      {
+        "term": "Нити су Грци отровали Сократа",
+        "note": "Сократ је 399. године пре н. е. осуђен на смрт одлуком атинског суда; Кнежевић га и Христово распеће наводи као примере против приписивања кривице читавом народу."
+      },
+      {
+        "term": "„мора“ и „може“",
+        "note": "Кнежевић разграничава нужност, могућност и моралну обавезу. У наредним афоризмима моралност везује за оно што човек треба да учини независно од спољне принуде и непосредне користи."
+      },
+      {
+        "term": "фетишизма, политеизма и монотеизма",
+        "note": "Низ ступњева је историјска аналогија из епохе позитивистичких развојних схема религије; он се овде преноси на прелаз од појединачних чињеница ка све општијим научним законима."
+      },
+      {
+        "term": "принципи хелиоцентрике и еволуције",
+        "note": "Кнежевић мисли на научне преокрете повезане с Коперниковим хелиоцентричним системом и еволуционом теоријом, које паралелно с политичким и технолошким променама тумачи као предуслове правде."
+      },
+      {
+        "term": "процес света јесте писање времена на табли",
+        "note": "Овим се завршава првобитни низ афоризама из 1902. године у Гласнику. Упоредити с Кнежевићевим двотомним делом Принципи историје (1898, 1901), где је настојао да образложи општи развитак природе и историје."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "man of the masses",
+        "note": "Knežević uses this expression for an idealized type of person bound to the sensory, the concrete and the immediate. It is an evaluative distinction within his philosophical anthropology, not an established biological classification."
+      },
+      {
+        "term": "Neither did the Greeks poison Socrates",
+        "note": "Socrates was condemned to death by an Athenian court in 399 BCE. Knežević pairs this event with Christ's crucifixion to reject the attribution of collective guilt to an entire people."
+      },
+      {
+        "term": "'must' and 'can'",
+        "note": "Knežević distinguishes necessity, possibility and moral obligation. In the following aphorisms he associates morality with what a person ought to do independently of external coercion and immediate advantage."
+      },
+      {
+        "term": "fetishism, polytheism and monotheism",
+        "note": "This sequence reflects historical positivist schemes of religious development. Here Knežević transfers it to the movement from particular facts toward increasingly general scientific laws."
+      },
+      {
+        "term": "the principles of heliocentrism and evolution",
+        "note": "The reference is to the scientific transformations associated with Copernican heliocentrism and evolutionary theory, interpreted here alongside political and technological transformations as conditions for justice."
+      },
+      {
+        "term": "the process of the world is time's writing upon a slate",
+        "note": "This is the final aphorism of the original 1902 serial. Compare Knežević's two-volume Principles of History (1898, 1901), where he sought to account for the general development of nature and history."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://doi.fil.bg.ac.rs/pdf/journals/kis/2022-176/kis-2022-54-176-12.pdf",
+    "edition_additional_urls": [
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_E74E1D9A175FE5728805716D3DEA6D36/1902/k001?pageIndex=00120",
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_E74E1D9A175FE5728805716D3DEA6D36/1902/k001?pageIndex=00208",
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_E74E1D9A175FE5728805716D3DEA6D36/1902/k001?pageIndex=00292"
+    ]
   }
 ]
