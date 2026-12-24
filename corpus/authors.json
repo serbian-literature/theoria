@@ -4233,5 +4233,36 @@
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
     }
+  },
+  {
+    "author": "Pavle Solarić",
+    "author_sr": "Павле Соларић",
+    "birth": "1779",
+    "death": "1821",
+    "portrait_path": "art/authors/pavle-solaric-facsimile.jpg",
+    "portrait_blob_sha": "af18551d51402bb5dc26d2c69a5f34d3a0a3c8cc",
+    "portrait_source_url": "https://phaidrabg.bg.ac.rs/view/o:2177",
+    "portrait_credit_sr": "Насловна страна Новог гражданског землеописанија (1804); није портрет аутора. Универзитетска библиотека „Светозар Марковић“, Београд, Библиотека Јоце Вујића, Phaidra o:2177; CC BY 2.0 AT; умањена репродукција.",
+    "portrait_credit_en": "Title page of The New Political Geography (1804); not a portrait of the author. Svetozar Marković University Library, Belgrade, Joca Vujić Library, Phaidra o:2177; reduced reproduction.",
+    "portrait_kind": "document_facsimile",
+    "portrait_license": "CC BY 2.0 AT",
+    "portrait_license_url": "https://creativecommons.org/licenses/by/2.0/at/",
+    "lifespan_source_url": "https://serbian-literature.github.io/theoria/#delo/T031",
+    "biography_sr": {
+      "text": "Као и Орфелин, Соларић је радио на више поља. Он је просветитељ, и хоће да српска публика место псалтира и часловца добије световно и модерно образовање, нарочито корисна знања. И у том циљу издао је он у Млетцима 1804 велико дело Ново гражданско землеописаније, прву географију на српском језику. Дело је проширен превод немачког писца Адолфа Христијана Гаспарија. Уз књигу иде атлас са 37 карата и „Кључ у моје землеописаније“, где су изложене идеје о овој књизи и о српској књижевности.",
+      "source_url": "https://serbian-literature.github.io/theoria/#delo/T031",
+      "source_label": "Јован Скерлић, Историја нове српске књижевности, 1914, стр. 112.",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Like Orfelin, Solarić worked in several fields. He was an Enlightenment thinker and wished the Serbian public, instead of psalters and books of hours, to receive a secular and modern education, especially useful knowledge. To this end, in Venice in 1804, he published his large work The New Political Geography, the first geography in the Serbian language. It is an expanded translation of the work of the German author Adolf Christian Gaspari. The book is accompanied by an atlas with 37 maps and a Key to My Geography, setting forth his ideas about the book and Serbian literature.",
+      "source_url": "https://serbian-literature.github.io/theoria/#delo/T031",
+      "source_label": "Јован Скерлић, Историја нове српске књижевности, 1914, стр. 112.",
+      "lang": "en",
+      "excerpt": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   }
 ]

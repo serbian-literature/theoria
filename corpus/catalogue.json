@@ -21845,7 +21845,10 @@
     "type_en": "Monograph",
     "category_en": "Literary history",
     "category_latn": "Istorija književnosti",
-    "category_sr": "Историја књижевности"
+    "category_sr": "Историја књижевности",
+    "chapter_manifest": "corpus/chapters/T184.json",
+    "chapter_manifest_sha256": "41428652f409da7151ecb4bebc636489ad344e93967c945b122cf65bd25ca139",
+    "chapter_count": 27
   },
   {
     "id": "T199",
@@ -23628,7 +23631,10 @@
     "type_en": "Monograph",
     "category_en": "Literary history",
     "category_latn": "Istorija književnosti",
-    "category_sr": "Историја књижевности"
+    "category_sr": "Историја књижевности",
+    "chapter_manifest": "corpus/chapters/T033.json",
+    "chapter_manifest_sha256": "ab0f7088039ce375bf01a51660706c15f57ac305ced2258883a379ccdd6d1aba",
+    "chapter_count": 37
   },
   {
     "id": "T216",
@@ -49983,7 +49989,10 @@
     ],
     "category_en": "Literary history and methodology",
     "category_latn": "Istorija književnosti i metodologija",
-    "category_sr": "Историја књижевности и методологија"
+    "category_sr": "Историја књижевности и методологија",
+    "chapter_manifest": "corpus/chapters/T357.json",
+    "chapter_manifest_sha256": "d0c04267581db5e8c6f57cf14f14dc4c3971fe630ca80746475fb5fb2b4ef222",
+    "chapter_count": 31
   },
   {
     "id": "T358",
@@ -50952,7 +50961,10 @@
     "facsimile_url": "https://archive.org/details/srpskagramatika02novagoog",
     "category_en": "Philology",
     "category_latn": "Filologija",
-    "category_sr": "Филологија"
+    "category_sr": "Филологија",
+    "chapter_manifest": "corpus/chapters/T371.json",
+    "chapter_manifest_sha256": "695aa1dff790610cdd37ef15735ef0ecde4974176aac8f6b54f06ccbd0994517",
+    "chapter_count": 48
   },
   {
     "id": "T372",
