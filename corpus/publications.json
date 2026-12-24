@@ -634,5 +634,23 @@
         "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/19.pdf"
       }
     ]
+  },
+  {
+    "id": "petronijevic-clanci-1913",
+    "author": "Branislav Petronijević",
+    "title_sr": "Članci i studije I",
+    "title_en": "Articles and Studies I",
+    "edition": "1913",
+    "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=244",
+    "sections": [
+      {
+        "label_sr": "Samostalni članci",
+        "label_en": "Independent essays",
+        "work_ids": [
+          "T455"
+        ],
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=244"
+      }
+    ]
   }
 ]

@@ -2612,5 +2612,36 @@
       "lang": "en",
       "excerpt": true
     }
+  },
+  {
+    "author": "Čedomilj Mijatović",
+    "birth": "1842",
+    "death": "1932",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/mijatovic-cedomilj/",
+    "portrait_path": "art/authors/cedomilj-mijatovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Cedomilj_Mijatovic_cropped.jpg",
+    "portrait_credit_sr": "Чедомиљ Мијатовић, историјска фотографија објављена 1907. године, исечак.",
+    "portrait_credit_en": "Čedomilj Mijatović, historical photograph published in 1907, crop.",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/mijatovic-cedomilj/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Професор Велике школе (Београд; политичка економија и финансије); министар финансија и иностраних дела, посланик у Цариграду и Лондону и државни саветник.",
+      "source_url": "https://www.sanu.ac.rs/clan/mijatovic-cedomilj/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Professor at the Grande École (Belgrade; political economy and finance); minister of finance and foreign affairs, envoy in Constantinople and London, and state councillor.",
+      "source_url": "https://www.sanu.ac.rs/clan/mijatovic-cedomilj/",
+      "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
   }
 ]

@@ -53516,5 +53516,439 @@
       "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00008"
     ],
     "edition_additional_urls": []
+  },
+  {
+    "id": "T451",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О бескрајности света",
+    "title_latn": "O beskrajnosti sveta",
+    "title_en": "On the Infinity of the World",
+    "date_or_collection": "1904",
+    "chronology_year": 1904,
+    "chronology_label_sr": "1904",
+    "chronology_label_en": "1904",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+    "tier": "Theoretical prose",
+    "category": "Philosophy of science and aesthetics",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+    "source_edition": "Дело, књ. 30, стр. 96–110",
+    "edition_reference_sr": "Дело, књ. 30, стр. 96–110",
+    "edition_reference_en": "Дело, књ. 30, стр. 96–110",
+    "edition_reference_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+    "raw_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+    "raw_source_kind": "historical_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1904; author deceased 1954.",
+    "rights_sr": "Историјско издање из 1904. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Complete original historical scientific-philosophical treatise; all 15 pages and three original anchored notes.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене су задржане.",
+    "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+    "filename": "corpus/sr/T451.txt",
+    "sr_path": "corpus/sr/T451.txt",
+    "en_path": "",
+    "words": 5374,
+    "chars": 32558,
+    "bytes": 58757,
+    "sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+    "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+    "translation_status": "not_started",
+    "notes_sr": [],
+    "notes_en": [],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr"
+  },
+  {
+    "id": "T452",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Лобачевски и Бољај: прилог вишој психологији",
+    "title_latn": "Lobačevski i Boljaj: prilog višoj psihologiji",
+    "title_en": "Lobachevsky and Bolyai: A Contribution to Higher Psychology",
+    "date_or_collection": "1914",
+    "chronology_year": 1914,
+    "chronology_label_sr": "1914",
+    "chronology_label_en": "1914",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/11.pdf",
+    "tier": "Theoretical prose",
+    "category": "Mathematics",
+    "category_en": "Mathematics",
+    "category_latn": "Matematika",
+    "category_sr": "Математика",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/11.pdf",
+    "source_edition": "Рад Југославенске академије знаности и умјетности, књ. 203, стр. 135–149",
+    "edition_reference_sr": "Рад Југославенске академије знаности и умјетности, књ. 203, стр. 135–149",
+    "edition_reference_en": "Рад Југославенске академије знаности и умјетности, књ. 203, стр. 135–149",
+    "edition_reference_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/11.pdf",
+    "raw_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/11.pdf",
+    "raw_source_kind": "historical_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1914; author deceased 1954.",
+    "rights_sr": "Историјско издање из 1914. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Complete 15-page scientific paper, all six parts and nineteen original anchored notes; equations and historical spelling preserved, uncertain readings noted.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене су задржане.",
+    "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/11.pdf",
+    "filename": "corpus/sr/T452.txt",
+    "sr_path": "corpus/sr/T452.txt",
+    "en_path": "",
+    "words": 4962,
+    "chars": 31699,
+    "bytes": 52746,
+    "sha256": "281baaceecdada7a8c460cb012c70a40ae036f4a1112d954ae8c371276db2354",
+    "source_sha256": "281baaceecdada7a8c460cb012c70a40ae036f4a1112d954ae8c371276db2354",
+    "translation_status": "not_started",
+    "notes_sr": [],
+    "notes_en": [],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr"
+  },
+  {
+    "id": "T453",
+    "author_sr": "Чедомиљ Мијатовић",
+    "author_latn": "Čedomilj Mijatović",
+    "birth": 1842,
+    "death": 1932,
+    "title_sr": "Предговор књизи „Јуначке песме и легенде Срба“",
+    "title_latn": "Predgovor knjizi „Junačke pesme i legende Srba“",
+    "title_en": "Preface to Hero Tales and Legends of the Serbians",
+    "date_or_collection": "1914",
+    "chronology_year": 1914,
+    "chronology_label_sr": "1914",
+    "chronology_label_en": "1914",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.gutenberg.org/cache/epub/38571/pg38571-images.html",
+    "tier": "Theoretical prose",
+    "category": "Folklore and poetics",
+    "category_en": "Folklore and poetics",
+    "category_latn": "Folklor i poetika",
+    "category_sr": "Фолклор и поетика",
+    "type": "predgovor",
+    "type_sr": "Предговор",
+    "type_en": "Preface",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.gutenberg.org/cache/epub/38571/pg38571-images.html",
+    "source_edition": "Woislav M. Petrovitch, Hero Tales and Legends of the Serbians, London: George G. Harrap, 1914, pp. v–xii; 1921 reprint.",
+    "edition_reference_sr": "Woislav M. Petrovitch, Hero Tales and Legends of the Serbians, London: George G. Harrap, 1914, pp. v–xii; 1921 reprint.",
+    "edition_reference_en": "Woislav M. Petrovitch, Hero Tales and Legends of the Serbians, London: George G. Harrap, 1914, pp. v–xii; 1921 reprint.",
+    "edition_reference_source_url": "https://www.gutenberg.org/cache/epub/38571/pg38571-images.html",
+    "raw_source_url": "https://www.gutenberg.org/cache/epub/38571/pg38571-images.html",
+    "raw_source_kind": "historical_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1914; author deceased 1932.",
+    "rights_sr": "Историјско издање из 1914. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Independent signed preface by Čedomilj Mijatović, 28 June 1914; historical English text and complete fresh Serbian translation, both native author notes.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене су задржане.",
+    "facsimile_url": "https://www.gutenberg.org/cache/epub/38571/pg38571-images.html",
+    "filename": "corpus/sr/T453.txt",
+    "sr_path": "corpus/sr/T453.txt",
+    "en_path": "corpus/en/T453.txt",
+    "words": 1925,
+    "chars": 12138,
+    "bytes": 21946,
+    "sha256": "cf304c32b6ba8a8936dcb60d8fdfef7160102c8164291a4bb585a9399a5d5ba3",
+    "source_sha256": "c28aec74687bef8ab339634f4e8fcfd86cfaea2754fe157a7e55069b69cc64a8",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "татарске крви",
+        "note": "Овакво биолошко схватање народности представља историјски став аутора, а не савремени генетички налаз."
+      },
+      {
+        "term": "један исти народ",
+        "note": "Ауторов став припада времену расправа о јужнословенском јединству; српски и хрватски национални идентитети имају посебне историјске развоје."
+      },
+      {
+        "term": "првом краљу средњовековне Србије",
+        "note": "Стефан Немања био је велики жупан; његов син Стефан крунисан је за краља 1217. године."
+      },
+      {
+        "term": "Ровинама (1399)",
+        "note": "Битка на Ровинама обично се датира 1394. или 1395. године; задржана је година из изворника."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Tartar blood",
+        "note": "The author's biological conception of nationality is a historical assumption, not a conclusion of modern genetics."
+      },
+      {
+        "term": "one and the same people",
+        "note": "The author's interpretation reflects contemporary South Slav unity debates; Serbian and Croatian national identities have distinct historical developments."
+      },
+      {
+        "term": "first king of mediaeval Serbia",
+        "note": "Stefan Nemanja was Grand Župan; his son Stefan was crowned king in 1217."
+      },
+      {
+        "term": "Professor Morfill",
+        "note": "William Richard Morfill (1834–1909), Oxford Slavist."
+      },
+      {
+        "term": "Zadrooga",
+        "note": "Extended kin household associated with common property and labour."
+      },
+      {
+        "term": "gooslari",
+        "note": "Traditional singers of epic verse accompanied by the gusle."
+      },
+      {
+        "term": "Turkish Rayah",
+        "note": "The Ottoman reaya were tax-paying subjects; in Balkan usage the term commonly referred to Christian subjects."
+      },
+      {
+        "term": "Rovina began (1399)",
+        "note": "The Battle of Rovine is usually dated 1394 or 1395; the 1399 date is retained from this edition."
+      },
+      {
+        "term": "Hectorovich",
+        "note": "Petar Hektorović was a Renaissance poet from Hvar, rather than Ragusa."
+      },
+      {
+        "term": "ancient ancestors of the Slavs leaving India",
+        "note": "This is a speculative historical migration claim, not an accepted reconstruction of the Slavic peoples."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "en",
+    "translation_source_sha256": "c28aec74687bef8ab339634f4e8fcfd86cfaea2754fe157a7e55069b69cc64a8",
+    "translation_sha256": "cf304c32b6ba8a8936dcb60d8fdfef7160102c8164291a4bb585a9399a5d5ba3",
+    "translation_language": "sr",
+    "sr_sha256": "cf304c32b6ba8a8936dcb60d8fdfef7160102c8164291a4bb585a9399a5d5ba3",
+    "en_sha256": "c28aec74687bef8ab339634f4e8fcfd86cfaea2754fe157a7e55069b69cc64a8",
+    "translation_credit_en": "Serbian machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026)."
+  },
+  {
+    "id": "T454",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Цивилизацијске зоне Балканског полуострва",
+    "title_latn": "Civilizacijske zone Balkanskog poluostrva",
+    "title_en": "The Zones of Civilization of the Balkan Peninsula",
+    "date_or_collection": "1918",
+    "chronology_year": 1918,
+    "chronology_label_sr": "1918",
+    "chronology_label_en": "1918",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://archive.org/details/jstor-207806",
+    "tier": "Theoretical prose",
+    "category": "Human geography",
+    "category_en": "Human geography",
+    "category_latn": "Društvena geografija",
+    "category_sr": "Друштвена географија",
+    "type": "naučni rad",
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/jstor-207806",
+    "source_edition": "The Geographical Review, vol. 5, no. 6 (June 1918), pp. 470–482",
+    "edition_reference_sr": "The Geographical Review, vol. 5, no. 6 (June 1918), pp. 470–482",
+    "edition_reference_en": "The Geographical Review, vol. 5, no. 6 (June 1918), pp. 470–482",
+    "edition_reference_source_url": "https://velikirat.nb.rs/items/show/1179",
+    "raw_source_url": "https://archive.org/details/jstor-207806",
+    "raw_source_kind": "historical_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1918; author deceased 1927.",
+    "rights_sr": "Историјско издање из 1918. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Complete 1918 English-language contemporaneous printed article, byline Jovan Cvijić, no translator credited. Corrected OCR, body beginning at p470 and ending p482, no introductory JSTOR boilerplate nor garbage OCR of map. Independent NBS scan and Library of Congress original map (plate V, facing p480), all original 26 headings, 70 aligned blocks, two original notes. English original print reads piana (p478) and effected (p481), confirmed visually. OCR overall readable but no claim fully line-collated to facsimile.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене су задржане.",
+    "facsimile_url": "https://velikirat.nb.rs/items/show/1179",
+    "filename": "corpus/sr/T454.txt",
+    "sr_path": "corpus/sr/T454.txt",
+    "en_path": "corpus/en/T454.txt",
+    "words": 4274,
+    "chars": 29883,
+    "bytes": 54773,
+    "sha256": "67a5591c2e9155cc18b36e7a158afdfeeb313a2cafeb0fe0de84d3dc29972fc5",
+    "source_sha256": "a5b5d6480bdc65a16336e60e9d6487f3e0156a9996cb00a7de0e551a5e1bffdd",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Ниједна историјска појава",
+        "note": "Текст је објављен 1918. године. Ауторова тумачења етничких и цивилизацијских подела припадају историјским расправама о култури и границама крајем Првог светског рата."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "No historical phenomenon",
+        "note": "Written in 1918 towards the end of the First World War. Cvijić’s ethnographic and civilizational categories reflect contemporary debates about national identities and territorial claims; sweeping ethnic characterizations and historical claims in this study are the author’s period-specific interpretations, not contemporary anthropological consensus."
+      },
+      {
+        "term": "Arumani",
+        "note": "Aromanians, or Vlachs, a Balkan Romance-speaking population."
+      },
+      {
+        "term": "Stambul",
+        "note": "Historical name for Istanbul, also called Constantinople."
+      },
+      {
+        "term": "handji",
+        "note": "Hancı, keeper of an inn or caravanserai; bakal, grocer, both terms used in the Ottoman Balkans."
+      },
+      {
+        "term": "metanastasic",
+        "note": "Cvijić’s term for long-term population migrations and their geographical and social consequences."
+      },
+      {
+        "term": "raya",
+        "note": "Ottoman term reaya, literally subjects; often used in the Balkan context for Christian, tax-paying subjects. Cvijić’s linkage of it to ethnic nomenclature is a contested historical argument."
+      },
+      {
+        "term": "Civil Croatia",
+        "note": "Historical Croatian territory outside the Military Frontier; the phrase designates an administrative distinction rather than a separate ethnicity."
+      },
+      {
+        "term": "Ragusa",
+        "note": "Dubrovnik, historic Adriatic maritime republic."
+      },
+      {
+        "term": "piana",
+        "note": "This spelling is retained as printed in the 1918 English original, p.478; the intended Serbian lexical form is unclear."
+      },
+      {
+        "term": "effected",
+        "note": "The English print p.481 reads 'effected', although the argument may suggest 'effaced'; the Serbian rendering follows the printed text without silently replacing it."
+      },
+      {
+        "term": "zadruga",
+        "note": "Extended household community associated with common property and labour in South Slav ethnography; its forms varied historically."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "en",
+    "translation_source_sha256": "a5b5d6480bdc65a16336e60e9d6487f3e0156a9996cb00a7de0e551a5e1bffdd",
+    "translation_sha256": "67a5591c2e9155cc18b36e7a158afdfeeb313a2cafeb0fe0de84d3dc29972fc5",
+    "translation_language": "sr",
+    "sr_sha256": "67a5591c2e9155cc18b36e7a158afdfeeb313a2cafeb0fe0de84d3dc29972fc5",
+    "en_sha256": "a5b5d6480bdc65a16336e60e9d6487f3e0156a9996cb00a7de0e551a5e1bffdd",
+    "translation_credit_en": "Serbian machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026).",
+    "raw_source_additional_urls": [
+      "https://www.jstor.org/stable/207806",
+      "https://velikirat.nb.rs/items/show/1179",
+      "https://www.loc.gov/item/2007627466/"
+    ]
+  },
+  {
+    "id": "T455",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Фридрих Ниче и Лу-Саломе",
+    "title_latn": "Fridrih Niče i Lu-Salome",
+    "title_en": "Friedrich Nietzsche and Lou Salomé",
+    "date_or_collection": "1913",
+    "chronology_year": 1913,
+    "chronology_label_sr": "1913",
+    "chronology_label_en": "1913",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=244",
+    "tier": "Theoretical prose",
+    "category": "Literary criticism and theory",
+    "category_en": "Literary criticism and theory",
+    "category_latn": "Književna kritika i teorija",
+    "category_sr": "Књижевна критика и теорија",
+    "type": "esej",
+    "type_sr": "Есеј",
+    "type_en": "Essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=244",
+    "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 238–243; раније објављено у Новом Времену (према садржају збирке).",
+    "edition_reference_sr": "Чланци и студије I, Панчево, Напредак, 1913, стр. 238–243; раније објављено у Новом Времену (према садржају збирке).",
+    "edition_reference_en": "Чланци и студије I, Панчево, Напредак, 1913, стр. 238–243; раније објављено у Новом Времену (према садржају збирке).",
+    "edition_reference_source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=244",
+    "raw_source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=244",
+    "raw_source_kind": "historical_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1913; author deceased 1954.",
+    "rights_sr": "Историјско издање из 1913. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Народна библиотека Радоје Домановић, Лесковац; свих шест страница, нови OCR и ручна исправка према извору.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене су задржане.",
+    "facsimile_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=244",
+    "filename": "corpus/sr/T455.txt",
+    "sr_path": "corpus/sr/T455.txt",
+    "en_path": "corpus/en/T455.txt",
+    "words": 1060,
+    "chars": 6362,
+    "bytes": 11426,
+    "sha256": "b434268bf2f4bcaf67a066cf4b7ccfe8f0d8cf8b3fa7b87d76a20046342800db",
+    "source_sha256": "b434268bf2f4bcaf67a066cf4b7ccfe8f0d8cf8b3fa7b87d76a20046342800db",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "young Finnish woman",
+        "note": "Lou Andreas-Salomé (1861–1937) was born in St Petersburg to a family of Baltic German and related European ancestry; the author’s designation is historically imprecise. She became an independent writer, critic and psychoanalyst."
+      },
+      {
+        "term": "Professor Andreas",
+        "note": "Friedrich Carl Andreas (1846–1930), an Orientalist and scholar of Iranian languages, married Lou Salomé in 1887 and later taught at Göttingen."
+      },
+      {
+        "term": "Elisabeth Förster-Nietzsche",
+        "note": "Nietzsche’s sister controlled his archive and helped shape his posthumous public image. Her biographical account is a partisan witness and should be read alongside correspondence and other contemporary testimony."
+      },
+      {
+        "term": "An den Schmerz",
+        "note": "Andreas-Salomé’s poem inspired Nietzsche’s musical setting Hymnus an das Leben (published 1887), with orchestration by Heinrich Köselitz (Peter Gast)."
+      },
+      {
+        "term": "Mrs Lou Andreas herself in her book on Nietzsche",
+        "note": "Lou Andreas-Salomé’s Friedrich Nietzsche in seinen Werken (1894) was an early independent study of Nietzsche’s intellectual development."
+      },
+      {
+        "term": "the latter bears the greater share",
+        "note": "The closing moral judgment is Petronijević’s own interpretation. It reflects historical gender expectations, not a neutral conclusion established by the correspondence."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "translation_source_sha256": "b434268bf2f4bcaf67a066cf4b7ccfe8f0d8cf8b3fa7b87d76a20046342800db",
+    "translation_sha256": "ef1699521a6db8fd3e49b6235cb58316cd53419af3beeed9fda6bf865c367bd5",
+    "translation_language": "en",
+    "sr_sha256": "b434268bf2f4bcaf67a066cf4b7ccfe8f0d8cf8b3fa7b87d76a20046342800db",
+    "en_sha256": "ef1699521a6db8fd3e49b6235cb58316cd53419af3beeed9fda6bf865c367bd5",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   }
 ]
