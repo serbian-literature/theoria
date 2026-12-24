@@ -4132,5 +4132,145 @@
         "label_en": "Original edition (1786)"
       }
     ]
+  },
+  {
+    "id": "bms-3367",
+    "author_latn": "Dimitrije Davidović",
+    "author_sr": "Димитрије Давидовић",
+    "birth": 1789,
+    "death": 1838,
+    "title_sr": "Историја народа српског",
+    "title_en": "History of the Serbian People",
+    "year": 1821,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "History",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3367",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete historical digitised edition",
+    "edition": "Прво издање 1821; дигитално издање 1846, с додатком Јована Хаџића.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/3367",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
+  },
+  {
+    "id": "bms-306",
+    "author_latn": "Avram Mrazović",
+    "author_sr": "Аврам Мразовић",
+    "birth": 1756,
+    "death": 1826,
+    "title_sr": "Руководство к славенстјеј граматицје",
+    "title_en": "Guide to Slavonic Grammar",
+    "year": 1800,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philology",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/306",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete historical digitised edition",
+    "edition": "1800.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/306",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
+  },
+  {
+    "id": "bms-2134",
+    "author_latn": "Avram Mrazović",
+    "author_sr": "Аврам Мразовић",
+    "birth": 1756,
+    "death": 1826,
+    "title_sr": "Руководство к науцје числителној",
+    "title_en": "Guide to Arithmetic",
+    "year": 1806,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Natural sciences",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2134",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete historical digitised edition",
+    "edition": "1806.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/2134",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
+  },
+  {
+    "id": "bms-228",
+    "author_latn": "Stefan Vujanovski",
+    "author_sr": "Стефан Вујановски",
+    "birth": 1743,
+    "death": 1829,
+    "title_sr": "Руководство ко правоглаголанију и правописанију",
+    "title_en": "Guide to Correct Speech and Orthography",
+    "year": 1793,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philology",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/228",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete historical digitised edition",
+    "edition": "1793.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/228",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
+  },
+  {
+    "id": "bms-243",
+    "author_latn": "Stefan Vujanovski",
+    "author_sr": "Стефан Вујановски",
+    "birth": 1743,
+    "death": 1829,
+    "title_sr": "Немецкаја граматика",
+    "title_en": "German Grammar",
+    "year": 1772,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philology",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/243",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete historical digitised edition",
+    "edition": "1772.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/243",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
   }
 ]

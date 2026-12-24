@@ -234,6 +234,42 @@
     }
   },
   {
+    "author": "Avram Mrazović",
+    "author_sr": "Аврам Мразовић",
+    "birth": "1756",
+    "death": "1826",
+    "portrait_path": "art/authors/avram-mrazovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Avram_Mrazovi%C4%87_-_P%C3%A4dagoge.jpg",
+    "portrait_credit_sr": "Арсеније Теодоровић, портрет Аврама Мразовића (1820), Градски музеј Сомбор.",
+    "portrait_credit_en": "Arsenije Teodorović, portrait of Avram Mrazović (1820), Sombor City Museum.",
+    "portrait_kind": "portrait",
+    "lifespan_source_url": "https://pef.uns.ac.rs/istorija/avram-mrazovic/",
+    "biography_links": [
+      {
+        "url": "https://pef.uns.ac.rs/istorija/avram-mrazovic/",
+        "label_sr": "Педагошки факултет у Сомбору, Универзитет у Новом Саду",
+        "label_en": "Педагошки факултет у Сомбору, Универзитет у Новом Саду"
+      }
+    ],
+    "biography_sr": {
+      "text": "„Утемељивач образовања учитеља у Сомбору“\n\n„Аврам Мразовић, српски просветитељ, педагог, књижевник и преводилац“",
+      "source_url": "https://pef.uns.ac.rs/istorija/avram-mrazovic/",
+      "source_label": "Педагошки факултет у Сомбору, Универзитет у Новом Саду",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "“Founder of teacher education in Sombor”\n\n“Avram Mrazović, Serbian Enlightenment figure, educator, writer and translator”",
+      "source_url": "https://pef.uns.ac.rs/istorija/avram-mrazovic/",
+      "source_label": "Педагошки факултет у Сомбору, Универзитет у Новом Саду",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT"
+    }
+  },
+  {
     "author": "Bogdan Gavrilović",
     "birth": "1864",
     "death": "1947",
@@ -602,6 +638,42 @@
       "citation_only": true,
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Dimitrije Davidović",
+    "author_sr": "Димитрије Давидовић",
+    "birth": "1789",
+    "death": "1838",
+    "portrait_path": "art/authors/dimitrije-davidovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Dimitrije_Davidovi%C4%87.jpg",
+    "portrait_credit_sr": "Урош Кнежевић, портрет Димитрија Давидовића (1834), Народни музеј Србије.",
+    "portrait_credit_en": "Uroš Knežević, portrait of Dimitrije Davidović (1834), National Museum of Serbia.",
+    "portrait_kind": "portrait",
+    "lifespan_source_url": "https://srpskaenciklopedija.rs/books/slovo-d/page/davidovic-dimitrije",
+    "biography_links": [
+      {
+        "url": "https://srpskaenciklopedija.rs/books/slovo-d/page/davidovic-dimitrije",
+        "label_sr": "Српска енциклопедија — Василије Ђ. Крестић",
+        "label_en": "Српска енциклопедија — Василије Ђ. Крестић"
+      }
+    ],
+    "biography_sr": {
+      "text": "„новинар, дипломата, министар“\n\n„Устав је израдио по угледу на слободоумне уставе Швајцарске и Белгије, а по општим начелима био је прожет либерално-демократским духом.“",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-d/page/davidovic-dimitrije",
+      "source_label": "Српска енциклопедија — Василије Ђ. Крестић",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "“journalist, diplomat, minister”\n\n“He drafted the Constitution on the model of the liberal constitutions of Switzerland and Belgium; its general principles were imbued with a liberal democratic spirit.”",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-d/page/davidovic-dimitrije",
+      "source_label": "Српска енциклопедија — Василије Ђ. Крестић",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT"
     }
   },
   {
@@ -1004,8 +1076,7 @@
       "translation_type": "machine",
       "citation_only": true
     },
-    "author_sr": "Ђорђе Станојевић",
-    "person_only": true
+    "author_sr": "Ђорђе Станојевић"
   },
   {
     "author": "Đorđe Tasić",
@@ -1642,12 +1713,12 @@
         "label_en": "САНУ / Serbian Academy of Sciences and Arts"
       }
     ],
-    "portrait_source_url": "https://www.sanu.ac.rs/clan/erdeljanovic-jovan/",
-    "portrait_credit_sr": "САНУ, фотографија САНУ–Ф 213, 213/1–3г; извор је доступан путем везе.",
-    "portrait_credit_en": "SASA, photograph SASA–F 213, 213/1–3g; available via the source link.",
+    "portrait_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-16-godina-1953.pdf#page=263",
+    "portrait_credit_sr": "Непознати фотограф, Јован Ердељановић. Гласник Етнографског музеја у Београду, XVI (1953), стр. 262, у прилогу Петра Ш. Влаховића. Дигитални примерак Етнографског музеја.",
+    "portrait_credit_en": "Unknown photographer, Jovan Erdeljanović. Bulletin of the Ethnographic Museum in Belgrade, XVI (1953), p. 262, in the obituary by Petar Š. Vlahović. Digitized copy: Ethnographic Museum.",
     "portrait_credit": "САНУ, фотографија САНУ–Ф 213, 213/1–3г; извор је доступан путем везе.",
-    "portrait_path": null,
-    "portrait_license": null,
+    "portrait_path": "art/authors/jovan-erdeljanovic.png",
+    "portrait_license": "",
     "biography_sr": {
       "text": "Етнолог; др етнологије, професор универзитета (Београд). СКА: дописник Академије философских наука од 18. 2. 1922; прави члан Академије философских наука од 10. 2. 1933.",
       "source_url": "https://www.sanu.ac.rs/clan/erdeljanovic-jovan/",
@@ -1665,7 +1736,15 @@
       "excerpt": true,
       "extract_note_sr": "Енглески превод кратког одломка из наведеног извора.",
       "extract_note_en": "English translation of a short extract from the cited source."
-    }
+    },
+    "portrait_blob_sha": "893f04b984a13633ba816763e7ab309c5d791b95",
+    "portrait_sha256": "4218b191c46473a016abe11c5d0a3fa11605016b481dbaa1c46dd987508f0168",
+    "portrait_license_url": "",
+    "portrait_rights_basis": "Original portrait printed by 1953; old photographic rights expired by 1978 and were not restored. Image extracted from monochrome faithful historical scan, no modern artwork reproduced; no alteration beyond isolation of the source photograph.",
+    "portrait_rights_verified": true,
+    "portrait_kind": "portrait",
+    "portrait_is_facsimile": false,
+    "document_facsimile": false
   },
   {
     "author": "Jovan Grčić Milenko",
@@ -3052,12 +3131,12 @@
         "label_en": "Етнографски музеј у Београду / Ethnographic Museum in Belgrade"
       }
     ],
-    "portrait_source_url": "https://etnografskimuzej.rs/direktori/",
-    "portrait_credit_sr": "Етнографски музеј у Београду, „Директори“.",
-    "portrait_credit_en": "Ethnographic Museum in Belgrade, “Directors”.",
+    "portrait_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-15-godina-19401.pdf#page=190",
+    "portrait_credit_sr": "Непознати фотограф, потписани портрет Николе Зеге. Гласник Етнографског музеја у Београду, XV (1940), стр. 187, у некрологу Боривоја Дробњаковића. Дигитални примерак Етнографског музеја.",
+    "portrait_credit_en": "Unknown photographer, signed portrait of Nikola Zega. Bulletin of the Ethnographic Museum in Belgrade, XV (1940), p. 187, in the obituary by Borivoje Drobnjaković. Digitized copy: Ethnographic Museum.",
     "portrait_credit": "Етнографски музеј у Београду, „Директори“.",
-    "portrait_path": null,
-    "portrait_license": null,
+    "portrait_path": "art/authors/nikola-zega.png",
+    "portrait_license": "",
     "biography_sr": {
       "text": "Никола Зега је започео сарадњу са овом установом прво као илустратор, да би касније почео да се бави и етнолошким проучавањима.",
       "source_url": "https://etnografskimuzej.rs/direktori/",
@@ -3075,7 +3154,15 @@
       "excerpt": true,
       "extract_note_sr": "Енглески превод кратког одломка из наведеног извора.",
       "extract_note_en": "English translation of a short extract from the cited source."
-    }
+    },
+    "portrait_blob_sha": "8c098d62c52863508fab30202e8e728b72e83059",
+    "portrait_sha256": "e8f8d06c10c2c2e0fb984a003ffb8cd9eeb8afb316330eceecf98b9949a63451",
+    "portrait_license_url": "",
+    "portrait_rights_basis": "Original printed photo from 1940, photographic copyright expired decades before US restoration date; unmodified pixels isolated from faithful historical scan.",
+    "portrait_rights_verified": true,
+    "portrait_kind": "portrait",
+    "portrait_is_facsimile": false,
+    "document_facsimile": false
   },
   {
     "author": "Nikolaj Velimirović",
@@ -3794,6 +3881,47 @@
     }
   },
   {
+    "author": "Stefan Vujanovski",
+    "author_sr": "Стефан Вујановски",
+    "birth": "око 1743",
+    "death": "1829",
+    "portrait_path": "",
+    "portrait_source_url": "",
+    "portrait_credit_sr": "",
+    "portrait_credit_en": "",
+    "portrait_kind": "",
+    "lifespan_source_url": "https://srpskaenciklopedija.rs/books/slovo-v/page/vujanovski-stefan",
+    "biography_links": [
+      {
+        "url": "https://srpskaenciklopedija.rs/books/slovo-v/page/vujanovski-stefan",
+        "label_sr": "Српска енциклопедија",
+        "label_en": "Српска енциклопедија"
+      },
+      {
+        "url": "https://www.biographien.ac.at/oebl/oebl_V/Vujanovski_Stefan_1737_1829.xml",
+        "label_sr": "Аустријски биографски лексикон (другачији податак о години рођења)",
+        "label_en": "Austrian Biographical Lexicon (different reported birth year)"
+      }
+    ],
+    "biography_sr": {
+      "text": "„учитељ, педагошки писац“\n\n„Био је директор српских школа са седиштем у Осијеку. Написао је, односно приредио, књиге које су пресудно утицале на бројне генерације српских учитеља.“",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-v/page/vujanovski-stefan",
+      "source_label": "Српска енциклопедија",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "“teacher, writer on pedagogy”\n\n“He was director of Serbian schools with headquarters in Osijek. He authored or prepared books that decisively influenced many generations of Serbian teachers.”",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-v/page/vujanovski-stefan",
+      "source_label": "Српска енциклопедија",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT"
+    }
+  },
+  {
     "author": "Stojan Novaković",
     "birth": "1842",
     "death": "1915",
@@ -3885,8 +4013,7 @@
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
     },
-    "author_sr": "Стојан Протић",
-    "person_only": true
+    "author_sr": "Стојан Протић"
   },
   {
     "author": "Svetislav Vulović",
@@ -4385,10 +4512,20 @@
       "extract_note_sr": "Mašinski prevod dva odabrana pasusa iz navedenog srpskog izvora.",
       "extract_note_en": "Machine translation of two selected paragraphs from the cited Serbian source."
     },
-    "portrait_source_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_72939FEA07BD98C301DE286C841FDAA1",
+    "portrait_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-13-godina-19381.pdf#page=170",
     "portrait_credit": "M. Krčmarević, Jagodina, oko 1900–1909; Narodna biblioteka Srbije.",
-    "portrait_credit_sr": "M. Krčmarević, Jagodina, oko 1900–1909; Narodna biblioteka Srbije.",
-    "portrait_credit_en": "M. Krčmarević, Jagodina, c. 1900–1909; National Library of Serbia."
+    "portrait_credit_sr": "Непознати фотограф, Владимир Р. Ђорђевић. Гласник Етнографског музеја у Београду, XIII (1938), стр. 179, у некрологу Татомира Вукановића. Дигитални примерак Етнографског музеја.",
+    "portrait_credit_en": "Unknown photographer, Vladimir R. Đorđević. Bulletin of the Ethnographic Museum in Belgrade, XIII (1938), p. 179, in the obituary by Tatomir Vukanović. Digitized copy: Ethnographic Museum.",
+    "portrait_path": "art/authors/vladimir-r-djordjevic.png",
+    "portrait_blob_sha": "ccb9836704eacdf11b84071082b33ea9e265d194",
+    "portrait_sha256": "04a74aebd4137a7c581cd161fbb36e610a206dd2098267ab477b5b9b8766f860",
+    "portrait_license": "",
+    "portrait_license_url": "",
+    "portrait_rights_basis": "Photograph demonstrably published in 1938, photo copyright expired before restoration. Unaltered printed image isolated from faithful historical scan.",
+    "portrait_rights_verified": true,
+    "portrait_kind": "portrait",
+    "portrait_is_facsimile": false,
+    "document_facsimile": false
   },
   {
     "author": "Vladislav Milenković",
