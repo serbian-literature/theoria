@@ -54,3 +54,7 @@ assert(e("referencePage('Not an author','Veselin Čajkanović')").includes('Refe
 e("en=false;srScript='Cyrl';route='pisac';key='Vuk Stefanović Karadžić';indexPage()");assert(el('main').innerHTML.includes('writer-references'));
 e("route='pominjanja';key='Vuk Stefanović Karadžić/Veselin Čajkanović';indexPage()");assert(el('main').innerHTML.includes('author-reference'));
 console.log(JSON.stringify({references:refs.length,citations,mentions:refs.length-citations,english,pairs:pairs.size,works:workIds.size,uniqueExactPassages:true,ui:'Three modes, grouped author links, exact passage anchors, stale and self-reference rejection passed.'}));
+const card=e('referenceCard(refs[0])');
+assert(card.includes('data-passage-card'));
+assert(card.includes('class="reference-passage"'));
+assert(app.includes("passageCard.querySelector('.reference-passage,.passage-click-target')"));

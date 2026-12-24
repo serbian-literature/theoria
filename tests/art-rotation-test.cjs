@@ -31,3 +31,13 @@ for(const route of ['dela','pisci','kategorije','pojmovi','polemike','o','sacuva
  assert(html.includes('Теоријска дела српске књижевности'));
 }
 console.log('Landscape hero, source caption, one distinct artwork on each main page verified.');
+// Each artwork's title, artist and institution remain in one unbreakable entry.
+run("en=true");
+const credits=run('designArtworkCredits()');
+const entries=[...credits.matchAll(/<article class="art-credit-entry">([\s\S]*?)<\/article>/g)].map(m=>m[1]);
+assert.equal(entries.length,art.length);
+for(const a of art){
+ const result=entries.find(e=>e.includes(a.source_url.replace(/&/g,'&amp;')));
+ assert(result&&result.includes(a.artist)&&result.includes('art-credit-artist'),a.id);
+}
+assert(fs.readFileSync('style.css','utf8').includes('.design-art-grid .art-credit-entry{display:block;break-inside:avoid-column'));

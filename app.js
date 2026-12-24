@@ -70,7 +70,7 @@ function aboutArtwork(){
 function designArtworkCredits(){
  const items=designArt.length?designArt:[fallbackArt],grouped=new Map();
  for(const a of items){if(!grouped.has(a.artist))grouped.set(a.artist,[]);grouped.get(a.artist).push(a)}
- return '<div class="design-art-credit"><h3>'+t('Slikarstvo','Paintings')+'</h3><p>'+t('Vizuelni identitet sajta zasniva se na srpskom slikarstvu XIX i XX veka: pejzažima, portretima, istorijskim i žanr-scenama. Reprodukcije potiču sa Wikimedia Commons. Uz slike su navedene ustanove ili izvori reprodukcija.','The site’s visual identity draws on nineteenth- and twentieth-century Serbian painting: landscapes, portraits, historical scenes and genre scenes. Reproductions come from Wikimedia Commons. The holding institution or reproduction source is listed with each painting.')+'</p><p>'+link('https://creativecommons.org/publicdomain/mark/1.0/',t('Oznaka javnog vlasništva','Public Domain Mark'))+' · '+t('Za posebno licencirane reprodukcije navedena je odgovarajuća licenca.','Separately licensed reproductions carry their corresponding license.')+'</p><div class="design-art-grid">'+[...grouped].sort(([a],[b])=>a.split(' ').at(-1).localeCompare(b.split(' ').at(-1),'sr-Latn')).map(([artist,rows])=>'<section><h4>'+esc(t(artist,artist))+'</h4><ul>'+[...rows].sort((a,b)=>a.title_sr.localeCompare(b.title_sr,'sr-Latn')).map(a=>'<li>'+link(a.source_url,t(a.title_sr,a.title_en)+' ('+artYear(a)+')')+'<small>'+esc(t(a.credit_sr||a.credit||'Wikimedia Commons',a.credit_en||a.credit||'Wikimedia Commons'))+(a.license&&a.license!=='Public domain'?' · '+link(a.license_url,a.license):'')+'</small>'+(a.license!=='Public domain'&&a.rights_note_sr&&a.rights_note_en?'<small>'+esc(t(a.rights_note_sr,a.rights_note_en))+'</small>':'')+'</li>').join('')+'</ul></section>').join('')+'</div><p><a href="art/design/gallery.json">'+t('Podaci o reprodukcijama','Reproduction metadata')+'</a>'+'</p></div>';
+ return '<div class="design-art-credit"><h3>'+t('Slikarstvo','Paintings')+'</h3><p>'+t('Vizuelni identitet sajta zasniva se na srpskom slikarstvu XIX i XX veka: pejzažima, portretima, istorijskim i žanr-scenama. Reprodukcije potiču sa Wikimedia Commons. Uz slike su navedene ustanove ili izvori reprodukcija.','The site’s visual identity draws on nineteenth- and twentieth-century Serbian painting: landscapes, portraits, historical scenes and genre scenes. Reproductions come from Wikimedia Commons. The holding institution or reproduction source is listed with each painting.')+'</p><p>'+link('https://creativecommons.org/publicdomain/mark/1.0/',t('Oznaka javnog vlasništva','Public Domain Mark'))+' · '+t('Za posebno licencirane reprodukcije navedena je odgovarajuća licenca.','Separately licensed reproductions carry their corresponding license.')+'</p><div class="design-art-grid">'+[...grouped].sort(([a],[b])=>a.split(' ').at(-1).localeCompare(b.split(' ').at(-1),'sr-Latn')).flatMap(([artist,rows])=>[...rows].sort((a,b)=>a.title_sr.localeCompare(b.title_sr,'sr-Latn')).map(a=>'<article class="art-credit-entry"><h4 class="art-credit-artist">'+esc(t(artist,artist))+'</h4>'+link(a.source_url,t(a.title_sr,a.title_en)+' ('+artYear(a)+')')+'<small>'+esc(t(a.credit_sr||a.credit||'Wikimedia Commons',a.credit_en||a.credit||'Wikimedia Commons'))+(a.license&&a.license!=='Public domain'?' · '+link(a.license_url,a.license):'')+'</small>'+(a.license!=='Public domain'&&a.rights_note_sr&&a.rights_note_en?'<small>'+esc(t(a.rights_note_sr,a.rights_note_en))+'</small>':'')+'</article>')).join('')+'</div><p><a href="art/design/gallery.json">'+t('Podaci o reprodukcijama','Reproduction metadata')+'</a>'+'</p></div>';
 }
 // Serbian interface text is authored in Serbian Latin or Cyrillic. Convert the display
 // only at this boundary; never touch IDs, URL targets, corpus files or evidence quotations.
@@ -240,7 +240,11 @@ function biographyMarkup(p){
  const sourceLinks=links.map(l=>link(l.url,bilingual(l,'label'))).filter(Boolean);
  const attribution=bio?link(bio.source_url,!en&&bio===p.biography_sr?displaySr(bio.source_label):bio.source_label)+' · '+(link(bio.license_url,bio.license)||esc(bio.license))+(safeUrl(bio.contributors_url)?' · '+link(bio.contributors_url,t('Istorija i saradnici','History and contributors')):''):'';
  const extractNote=bio&&bilingual(bio,'extract_note')?' · '+esc(bilingual(bio,'extract_note')):'';
- const body=bio?'<p class="biography-credit">'+t('Izvor: ','Source: ')+attribution+extractNote+'</p><div class="biography-text" lang="'+esc(bio===p.biography_en?'en':(/[абвгдђежзијклљмнњопрстћуфхцчџш]/iu.test(bio.text.slice(0,500))?'sr-Cyrl':'sr-Latn'))+'">'+bio.text.trim().split(/\n\s*\n/).map(x=>'<p>'+esc(x.trim())+'</p>').join('')+'</div>':'';
+ const bioEnglish=bio===p?.biography_en;
+ const bioScript=bioEnglish?'en':srLang();
+ const bioText=bio?(bioEnglish?bio.text:displaySr(bio.text)):'';
+ const scriptNote=bio&&!bioEnglish&&bioText!==bio.text?' · '+t('Pismo prilagođeno prikazu','Script adapted for display'):'';
+ const body=bio?'<p class="biography-credit">'+t('Izvor: ','Source: ')+attribution+extractNote+scriptNote+'</p><div class="biography-text" lang="'+esc(bioScript)+'">'+bioText.trim().split(/\n\s*\n/).map(x=>'<p>'+esc(x.trim())+'</p>').join('')+'</div>':'';
  const evidence=sourceLinks.length?'<p class="biography-links">'+sourceLinks.join(' · ')+'</p>':'';
  const fallback=!bio&&!sourceLinks.length&&safeUrl(p?.lifespan_source_url)?'<p>'+link(p.lifespan_source_url,t('Biografski izvor','Biographical source'))+'</p>':'';
  return body||evidence||fallback?'<section class="author-biography"><h2>'+t('Biografija','Biography')+'</h2>'+body+evidence+fallback+'</section>':'';
@@ -434,11 +438,11 @@ function evidenceCard(e){
  const sourceQuote=translated?e.quote_en:e.quote_sr;
  // Omission markers are presentation metadata: the stored quote is an exact source substring.
  const quote=(e['omitted_before_'+language]?'... ':'')+sourceQuote+(e['omitted_after_'+language]?' ...':'');
- return '<article class="evidence"><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a> · <a href="'+esc(evidencePassageHref(w,language,sourceQuote))+'">'+esc(title(w))+' · '+t('citat','quotation')+'</a></cite></article>';
+ return '<article class="evidence passage-card" data-passage-card><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a> · <a class="passage-click-target" href="'+esc(evidencePassageHref(w,language,sourceQuote))+'">'+esc(title(w))+' · '+t('citat','quotation')+'</a></cite></article>';
 }
 function collectionSourcesMarkup(){
  const sourceRows=(collectionSources||[]).map(s=>'<li><div>'+link(s.url,bilingual(s,'name'))+'</div><p>'+esc(bilingual(s,'description'))+'</p></li>').join('');
- const rationale=t('Korpus je formiran tako da uključuje javno dostupna dela najznačajnijih srpskih autora i autorki. Cilj kome težimo je da korpus obuhvati 1000 najznačajnijih teorijskih dela srpske književnosti. Spisak izvora možete pronaći ispod:','The corpus has been assembled to include publicly available works by the most significant Serbian authors, both women and men. Our goal is for the corpus to encompass the 1,000 most significant theoretical works of Serbian literature. The list of sources can be found below:');
+ const rationale=t('Korpus je formiran tako da uključuje javno dostupna dela srpskih autora i autorki. Cilj kome težimo je da korpus obuhvati 1000 najznačajnijih teorijskih dela srpske književnosti. Spisak izvora možete pronaći ispod:','The corpus has been assembled to include publicly available works by Serbian authors, both women and men. Our goal is for the corpus to encompass the 1,000 most significant theoretical works of Serbian literature. The list of sources can be found below:');
  return '<section class="collection-sources design-card"><h2>'+t('Formiranje korpusa','Corpus selection')+'</h2><p>'+esc(rationale)+'</p><h3>'+t('Izvori i zbirke','Sources and collections')+'</h3><ul class="collection-source-list">'+sourceRows+'</ul></section>';
 }
 
@@ -475,7 +479,7 @@ function referenceCard(r){
  const quote=(r['omitted_before_'+language]?'... ':'')+sourceQuote+(r['omitted_after_'+language]?' ...':'');
  const kind=r.kind==='citation'?t('Citiranje / upućivanje','Citation / reference'):t('Pominjanje','Mention');
  const jump=()=>typeof evidencePassageHref==='function'?evidencePassageHref(w,language,sourceQuote):href(w);
- return '<article class="evidence author-reference"><p class="reference-kind">'+esc(kind)+'</p><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+
+ return '<article class="evidence author-reference passage-card" data-passage-card><p class="reference-kind">'+esc(kind)+'</p><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+
   (en&&!translated?'<p class="excerpt-label">'+t('','Serbian source; an aligned English excerpt has not yet been verified.')+'</p>':'')+
   '<cite><a href="'+esc(writerHref(authorKey(w)))+'">'+esc(authorLabel(w))+'</a> · <a href="'+esc(href(w))+'">'+esc(title(w))+'</a> · <a class="reference-passage" href="'+esc(jump())+'">'+t('Otvori odlomak','Open passage')+'</a></cite></article>';
 }
@@ -580,7 +584,7 @@ function convertNarrative(text,script){
   return script==='Latn'?cyrillicWordToLatin(word):latinWordToCyrillic(word)
  });
 }
-function pane(lang){const label=lang==='sr'?t('Srpski · tekst za čitanje','Serbian · reading text'):t('Engleski · prevod','English · translation');return '<article class="text-pane" lang="'+(lang==='sr'?'sr':'en')+'"><div class="label">'+label+'</div><div class="reading-text" data-pane="'+lang+'" role="region" aria-label="'+label+'" tabindex="0" aria-busy="true">'+t('Učitavanje teksta…','Loading text…')+'</div></article>'}
+function pane(lang,w={}){const original=w.original_language||'sr',translated=lang!==original;const label=lang==='sr'?(translated?t('Srpski · mašinski prevod','Serbian · machine translation'):t('Srpski · tekst za čitanje','Serbian · reading text')):(translated?t('Engleski · mašinski prevod','English · machine translation'):t('Engleski · izvornik','English · original'));return '<article class="text-pane" lang="'+(lang==='sr'?'sr':'en')+'"><div class="label">'+label+'</div><div class="reading-text" data-pane="'+lang+'" role="region" aria-label="'+label+'" tabindex="0" aria-busy="true">'+t('Učitavanje teksta…','Loading text…')+'</div></article>'}
 function renderAnnotatedText(target,txt,notes,prepared=null){
  target.replaceChildren();
  const {notesByTerm,pattern}=prepared||annotationPattern(notes);
@@ -591,7 +595,7 @@ function renderAnnotatedText(target,txt,notes,prepared=null){
   const n=notesByTerm.get(m[0]),span=document.createElement('span');
   span.className='word';span.tabIndex=0;span.textContent=m[0];span.title=n.note;
   span.setAttribute('aria-label',m[0]+': '+n.note);
-  const hide=()=>document.querySelector('#tip')?.remove();
+  const hide=()=>dismissReaderTip();
   const show=()=>{hide();const tip=document.createElement('div');tip.id='tip';tip.setAttribute('role','tooltip');
     const title=document.createElement('b');title.textContent=m[0];tip.append(title,document.createTextNode(n.note));document.body.append(tip);
     const r=span.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
@@ -670,7 +674,7 @@ function synchronizeReaderPanes(left,right){
    }
    if(from.getAttribute('aria-busy')!=='false'||to.getAttribute('aria-busy')!=='false'||
       from.classList.contains('load-error')||to.classList.contains('load-error')||!scrollRange(from))return;
-   document.querySelector('#tip')?.remove();
+   dismissReaderTip();
    const mapped=scrollFraction(from)*scrollRange(to);
    if(Math.abs(to.scrollTop-mapped)<=1)return;
    to.scrollTop=mapped;
@@ -828,12 +832,152 @@ async function copyPassageCitation(button){
  }catch{}
  showCitationStatus(t('Označite i kopirajte citat.','Select and copy the quotation.'),text);
 }
+// Source apparatus is rendered without changing the underlying text or the exact
+// digital passage IDs. Hidden markers/definitions retain their raw display text
+// in the DOM so selection and archival citation offsets remain meaningful.
+function sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts){
+ const api=globalThis.TheoriaFootnotes;
+ if(!api)return null;
+ const rawPlan=api.parse(raw,w.id,lang),plan=api.displayPlan(raw,display,rawPlan);
+ if(!plan)return null; // Never suppress a note if exact display mapping fails.
+ const context={w,lang,raw,rawPlan,plan,original,version,lineStarts,triggers:new Map(),notes:new Map(plan.notes.map(n=>[n.key,n]))};
+ return context;
+}
+function sourceNoteTitle(context){const english=context.lang==='en';return english?'Source note':displaySr('Napomena iz teksta');}
+function sourceNoteContextualEntries(text,prepared){
+ const result=new Map();
+ if(prepared?.pattern)for(const m of text.matchAll(prepared.pattern)){const n=prepared.notesByTerm.get(m[0]);if(n)result.set(n.term,n);}
+ return [...result.values()];
+}
+function dismissReaderTip(){
+ const tip=document.querySelector('#tip');if(tip?._sourceTrigger){tip._sourceTrigger.setAttribute('aria-expanded','false');tip._sourceTrigger.removeAttribute?.('aria-controls');}tip?.remove();
+}
+function closeSourceFootnote(trigger){
+ const tip=document.querySelector('#tip');
+ if(tip?.dataset.sourceFootnote&&tip._sourceTrigger===trigger)dismissReaderTip();
+}
+function focusAfterNoteClose(trigger){
+ if(document.activeElement===trigger)return;
+ trigger._sourceSuppressFocus=true;trigger.focus?.();
+ setTimeout(()=>{trigger._sourceSuppressFocus=false;},0);
+}
+function openSourceFootnote(trigger,context,key,extra=[],focus=false,selectedParagraph=null){
+ const note=context.notes.get(key);if(!note)return;
+ dismissReaderTip();
+ const tip=document.createElement('div');tip.id='tip';tip.className='source-footnote-tip';tip.dataset.sourceFootnote=key;tip._sourceTrigger=trigger;tip.setAttribute('role','dialog');tip.setAttribute('aria-label',sourceNoteTitle(context));tip.tabIndex=0;
+ trigger.setAttribute('aria-expanded','true');trigger.setAttribute('aria-controls','tip');
+ const title=document.createElement('b');title.textContent=sourceNoteTitle(context);tip.append(title);
+ const body=document.createElement('div');body.className='source-footnote-body';body.textContent=note.body;tip.append(body);
+ const noteByTerm=new Map();
+ const prepared=context.lang==='en'?annotationPattern(context.w.notes_en):null;
+ for(const n of [...extra,...sourceNoteContextualEntries(note.body,prepared)])noteByTerm.set(n.term,n);
+ if(noteByTerm.size){
+  const section=document.createElement('div');section.className='source-footnote-context';const label=document.createElement('b');label.textContent=t('Napomene za čitaoca','Contextual notes');section.append(label);
+  for(const n of noteByTerm.values()){const p=document.createElement('p');p.textContent=n.term+': '+n.note;section.append(p);}
+  tip.append(section);
+ }
+ const rawNote=context.rawPlan.notes.find(n=>n.key===key);
+ const para=selectedParagraph||context.original.find(p=>p.start<=rawNote.bodyStart&&p.end>rawNote.bodyStart);
+ if(para){
+  const controls=passageControls(context.w,context.lang,para,archivedPassage(context.version,para,context.raw,context.lineStarts));
+  controls.classList.add('source-footnote-citation');tip.append(controls);
+ }
+ const dismiss=document.createElement('button');dismiss.className='source-footnote-close';dismiss.type='button';dismiss.textContent='×';dismiss.setAttribute('aria-label',t('Zatvori napomenu','Close note'));dismiss.addEventListener('click',()=>{closeSourceFootnote(trigger);focusAfterNoteClose(trigger)});tip.append(dismiss);
+ const schedule=()=>setTimeout(()=>{if(document.querySelector('#tip')===tip&&!tip.matches?.(':hover')&&!trigger.matches?.(':hover')&&!tip.contains?.(document.activeElement)&&document.activeElement!==trigger)closeSourceFootnote(trigger);},180);
+ tip.addEventListener('mouseleave',schedule);tip.addEventListener('focusout',schedule);
+ tip.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeSourceFootnote(trigger);focusAfterNoteClose(trigger);}});
+ document.body.append(tip);
+ const rect=trigger.getBoundingClientRect(),width=tip.offsetWidth,height=tip.offsetHeight;
+ tip.style.left=Math.max(8,Math.min(rect.left,window.innerWidth-width-8))+'px';
+ tip.style.top=(rect.bottom+height+16<=window.innerHeight?rect.bottom+8:Math.max(8,rect.top-height-8))+'px';
+ if(focus)tip.focus?.();
+}
+function createSourceFootnoteTrigger(context,key,text,extra=[],title=false){
+ const span=document.createElement('span');span.className='word source-footnote'+(title?' title-footnote':'');span.tabIndex=0;span.textContent=text;
+ span.setAttribute('role','button');span.setAttribute('aria-haspopup','dialog');span.setAttribute('aria-expanded','false');span.setAttribute('aria-label',text+': '+sourceNoteTitle(context));
+ const show=focus=>openSourceFootnote(span,context,key,extra,focus);
+ const schedule=()=>setTimeout(()=>{const tip=document.querySelector('#tip');if(tip?._sourceTrigger===span&&!tip.matches?.(':hover')&&!span.matches?.(':hover')&&!tip.contains?.(document.activeElement)&&document.activeElement!==span)closeSourceFootnote(span);},160);
+ span.addEventListener('mouseenter',()=>show(false));span.addEventListener('mouseleave',schedule);
+ span.addEventListener('focus',()=>{if(span._sourceSuppressFocus){span._sourceSuppressFocus=false;return;}show(false);});span.addEventListener('blur',schedule);
+ // A touch click opens the note even when no hover event exists. A second click
+ // is not dependent on a previous synthetic mouseenter; × and Escape dismiss.
+ span.addEventListener('click',()=>show(false));
+ span.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeSourceFootnote(span);}else if(e.key==='Enter'||e.key===' '){e.preventDefault();show(true);}});
+ if(!context.triggers.has(key))context.triggers.set(key,[]);context.triggers.get(key).push(span);
+ return span;
+}
+function hiddenSourceSpan(text){const span=document.createElement('span');span.className='source-apparatus-hidden';span.hidden=true;span.setAttribute('aria-hidden','true');span.textContent=text;return span;}
+function appendSourceNoteText(target,txt,start,context,prepared=null){
+ if(!context){if(prepared)renderAnnotatedText(target,txt,[],prepared);else target.append(document.createTextNode(txt));return;}
+ const end=start+txt.length,hidden=context.plan.hidden.slice(),refs=context.plan.refs;
+ for(const r of refs){
+  if(r.end<=r.start)continue;
+  // Preserve the original whitespace in the DOM but suppress a space immediately
+  // before the reference itself, so prose punctuation remains correctly joined.
+  let a=r.start;
+  while(a>r.anchorEnd&&/[ \t]/.test(context.display[a-1]||''))a--;
+  hidden.push({start:a,end:r.end});
+ }
+ const clipped=hidden.filter(h=>h.start<end&&h.end>start).map(h=>({start:Math.max(h.start,start),end:Math.min(h.end,end),kind:'hide'}));
+ const sourceRefs=refs.filter(r=>!r.title&&r.anchorStart>=start&&r.anchorEnd<=end).map(r=>({...r,kind:'source',start:r.anchorStart,end:r.anchorEnd,extra:[]}));
+ const contextual=[];
+ if(prepared?.pattern)for(const m of txt.matchAll(prepared.pattern)){
+  const n=prepared.notesByTerm.get(m[0]);if(!n)continue;
+  const a=start+m.index,b=a+m[0].length;
+  const related=sourceRefs.find(r=>(a<r.end&&b>r.start)||(a<r.end+Math.max(0,context.plan.refs.find(x=>x.key===r.key&&x.anchorStart===r.anchorStart)?.end-r.end||0)&&b>r.end));
+  if(related){
+   related.extra.push(n);
+   // If a contextual phrase overlaps the preceding word, place the entire
+   // phrase under one source trigger rather than nesting two interactive spans.
+   const lo=Math.min(a,related.start),hi=Math.max(b,related.end);
+   if(!clipped.some(h=>h.start<hi&&h.end>lo)){related.start=lo;related.end=hi;}
+  }else if(!clipped.some(h=>h.start<b&&h.end>a))contextual.push({start:a,end:b,kind:'context',note:n});
+ }
+ const events=[...clipped,...sourceRefs,...contextual].sort((a,b)=>a.start-b.start||(a.kind==='hide'?-1:b.kind==='hide'?1:b.end-a.end));
+ let cursor=start;
+ for(const e of events){
+  if(e.end<=cursor)continue;
+  const a=Math.max(cursor,e.start);if(a>cursor)target.append(document.createTextNode(txt.slice(cursor-start,a-start)));
+  const value=txt.slice(a-start,e.end-start);
+  if(e.kind==='hide')target.append(hiddenSourceSpan(value));
+  else if(e.kind==='source')target.append(createSourceFootnoteTrigger(context,e.key,value,e.extra));
+  else{
+   const inline=document.createElement('span');renderAnnotatedText(inline,value,[e.note]);target.append(inline);
+  }
+  cursor=e.end;
+ }
+ if(cursor<end)target.append(document.createTextNode(txt.slice(cursor-start)));
+}
+function appendTitleSourceNotes(target,context){
+ if(!context)return;
+ const label=target.closest?.('.text-pane')?.querySelector?.('.label');
+ if(!label)return;
+ for(const r of context.plan.refs.filter(r=>r.title)){
+  label.append(document.createTextNode(' · '),createSourceFootnoteTrigger(context,r.key,t('Napomena uz naslov','Title note'),[],true));
+ }
+}
+function revealSourceNote(result,req,rawMatches,selected){
+ const context=result.sourceNotes;if(!context)return false;
+ let notes=context.rawPlan.notes.filter(n=>rawMatches.some(m=>m.start<n.definitionEnd&&m.end>n.definitionStart)||
+  (!rawMatches.length&&selected&&selected.p.start>=n.definitionStart&&selected.p.end<=n.definitionEnd));
+ // A raw paragraph containing only apparatus must remain addressable via its
+ // original ID. A search result inside an inline/hidden note opens its tooltip.
+ if(!notes.length&&selected?.span.hidden){const h=context.rawPlan.hidden.find(h=>h.start<selected.p.end&&h.end>selected.p.start);if(h)notes=context.rawPlan.notes.filter(n=>n.definitionStart>=h.start&&n.definitionEnd<=h.end);}
+ if(!notes.length)return false;
+ const note=notes[0],trigger=context.triggers.get(note.key)?.[0];if(!trigger)return false;
+ const para=selected?.p||context.original.find(p=>p.start<=note.bodyStart&&p.end>note.bodyStart);
+ trigger.classList.add('passage-target');scrollToPassage(result.target,trigger,null);
+ openSourceFootnote(trigger,context,note.key,[],false,para);return true;
+}
+
 // The original TXT determines IDs, while the independent display stream retains
 // historical typography, reflow, verse lineation and source-script conversion.
 function renderReaderPassages(target,w,lang,raw,version=null){
  const display=lang==='sr'?sourceDisplayText(w,raw):raw;
  const original=paragraphPassages(raw),blocks=paragraphPassages(display),lineStarts=version?sourceLineStarts(raw):[];
  const rendered=[];
+ const sourceNotes=original.length===blocks.length?sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts):null;
+ if(sourceNotes)sourceNotes.display=display;
  if(original.length!==blocks.length){
   // Never assign the wrong raw identity if a formatter changes the block
   // structure. In this uncommon case preserve the canonical raw block structure.
@@ -852,13 +996,19 @@ function renderReaderPassages(target,w,lang,raw,version=null){
  target.replaceChildren();let cursor=0;
  const prepared=lang==='en'?annotationPattern(w.notes_en):null;
  for(let i=0;i<blocks.length;i++){
-  const b=blocks[i],p=original[i];if(b.start>cursor)target.append(document.createTextNode(display.slice(cursor,b.start)));
+  const b=blocks[i],p=original[i];if(b.start>cursor){const gap=display.slice(cursor,b.start);if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
   const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
-  if(lang==='en')renderAnnotatedText(span,b.text,w.notes_en,prepared);else span.textContent=b.text;
+  const entirelyHidden=sourceNotes?.plan.hidden.some(h=>h.start<=b.start&&h.end>=b.end);
+  if(entirelyHidden){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=b.text;}
+  else if(sourceNotes)appendSourceNoteText(span,b.text,b.start,sourceNotes,prepared);
+  else if(lang==='en')renderAnnotatedText(span,b.text,w.notes_en,prepared);else span.textContent=b.text;
+  const markerOnly=sourceNotes?.plan.refs.some(r=>r.title&&r.marker&&r.start<=b.start&&r.end>=b.end);
+  if(markerOnly){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');}
   span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts)));target.append(span);rendered.push({p,displayText:b.text,span,start:b.start,end:b.end});cursor=b.end;
  }
- if(cursor<display.length)target.append(document.createTextNode(display.slice(cursor)));
- return {target,raw,display,rendered,offsetsComparable:true};
+ if(cursor<display.length){const gap=display.slice(cursor);if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
+ appendTitleSourceNotes(target,sourceNotes);
+ return {target,raw,display,rendered,offsetsComparable:true,sourceNotes};
 }
 function localTextRange(span,start,end){
  if(start<0||end<=start)return null;
@@ -896,6 +1046,7 @@ function revealReaderPassage(w,req,result){
   }
   targets=rendered.filter(x=>matches.some(m=>m.start<x.p.end&&m.end>x.p.start));
  }
+ if(revealSourceNote(result,req,matches,selected))return;
  if(!targets.length&&selected)targets=[selected];
  if(!targets.length){
   showCitationStatus(t('Ovaj pasus ili citat nije pronađen u sadašnjem izdanju. Pogledajte izvor i ranije izdanje ispod.','This paragraph or quotation was not found in the current edition. Consult the archived version or source below.'),'',req.archived);
@@ -948,7 +1099,7 @@ function reader(w,version){
  const warn=isCurrentDraft(w);
  const notice=isIncomplete(w)?t('Izvor nije potpun. Ne citirajte ovaj tekst kao celovito delo.','The source is incomplete. Do not cite this text as the complete work.'):w.ocr_review_priority==='severe'?t('Teško oštećen OCR. Za doslovno citiranje koristite digitalni snimak.','Severely corrupted OCR. Use the digitized scan for exact quotation.'):t('Moguće greške u prepisu; za doslovno citiranje pogledajte izvor.','Possible transcription errors; consult the source for exact quotation.');
  const readerNotice=esc(notice)+' '+link(sourceUrl(w),t('Izvor','Source'));
- main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela">'+t('Zbirka dela','Collection')+'</a>'+bookmark(w,'outline')+'</div><span class="label"><a href="'+categoryHref(w.category)+'">'+esc(cat(w.category))+'</a>'+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h1>'+esc(title(w))+'</h1>'+(en&&title(w)!==w.title_sr?'<p class="native-title" lang="sr-Cyrl">'+esc(w.title_sr)+'</p>':'')+'<p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p><div class="reader-metadata">'+(w.words?'<span class="muted word-count">'+wordCount(w.reading_words||w.words)+' '+t('(približno)','(approx.)')+'</span>':'')+workStatusTags(w)+'</div>'+facsimileToolbar(w)+'<div id="citation-status" class="citation-status" role="status" hidden></div>'+(warn?'<div class="source-note'+(ocrUncertain(w)?' warn':'')+'">'+readerNotice+'</div>':'')+'<div class="tabs" role="group" aria-label="'+t('Način čitanja','Reading mode')+'">'+modes.map(([m,label])=>'<button type="button" data-mode="'+m+'"'+(m!=='sr'&&!hasTranslation(w)?' disabled title="'+t('Nema engleskog prevoda','No English translation')+'"':'')+' aria-pressed="'+(m===readerMode)+'" class="'+(m===readerMode?'active':'')+'">'+label+'</button>').join('')+'</div>'+(readerMode==='split'?'<div class="normal-reader-view"><button type="button" class="normal-view" data-mode="sr">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button></div>':'')+(readerMode==='en'?'':readerScriptControls(w))+'<div class="spread '+(readerMode==='split'?'parallel':'single')+'">'+(readerMode!=='en'?pane('sr'):'')+(readerMode!=='sr'?pane('en'):'')+'</div>'+workProvenance(w)+'</section>';
+ main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela">'+t('Zbirka dela','Collection')+'</a>'+bookmark(w,'outline')+'</div><span class="label"><a href="'+categoryHref(w.category)+'">'+esc(cat(w.category))+'</a>'+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h1>'+esc(title(w))+'</h1>'+(en&&title(w)!==w.title_sr?'<p class="native-title" lang="sr-Cyrl">'+esc(w.title_sr)+'</p>':'')+'<p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p><div class="reader-metadata">'+(w.words?'<span class="muted word-count">'+wordCount(w.reading_words||w.words)+' '+t('(približno)','(approx.)')+'</span>':'')+workStatusTags(w)+'</div>'+facsimileToolbar(w)+'<div id="citation-status" class="citation-status" role="status" hidden></div>'+(warn?'<div class="source-note'+(ocrUncertain(w)?' warn':'')+'">'+readerNotice+'</div>':'')+'<div class="tabs" role="group" aria-label="'+t('Način čitanja','Reading mode')+'">'+modes.map(([m,label])=>'<button type="button" data-mode="'+m+'"'+(m!=='sr'&&!hasTranslation(w)?' disabled title="'+t('Nema engleskog prevoda','No English translation')+'"':'')+' aria-pressed="'+(m===readerMode)+'" class="'+(m===readerMode?'active':'')+'">'+label+'</button>').join('')+'</div>'+(readerMode==='split'?'<div class="normal-reader-view"><button type="button" class="normal-view" data-mode="sr">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button></div>':'')+(readerMode==='en'?'':readerScriptControls(w))+'<div class="spread '+(readerMode==='split'?'parallel':'single')+'">'+(readerMode!=='en'?pane('sr',w):'')+(readerMode!=='sr'?pane('en',w):'')+'</div>'+workProvenance(w)+'</section>';
  const langs=readerMode==='split'?['sr','en']:[readerMode];
  if(readerMode==='split')synchronizeReaderPanes($('[data-pane="sr"]'),$('[data-pane="en"]'));
  const request=parseReaderPassage(globalThis.location?.hash||''),loaded=new Map();
@@ -969,7 +1120,7 @@ function reader(w,version){
 }
 function searchOptions(){return {main,works,lang:uiLang(),t,title,author:authorLabel,href,workPath,workDate,workType,workStatusTags}}
 function draw(){
- document.querySelector('#tip')?.remove();
+ dismissReaderTip();
  globalThis.CSS?.highlights?.delete('theoria-quotation');
  const version=++renderVersion;
  const hash=location.hash;
@@ -999,6 +1150,14 @@ function draw(){
 document.addEventListener('input',e=>{if(e.target.id==='q'){query=e.target.value;listing()}});
 document.addEventListener('change',e=>{if(e.target.id==='category'){category=e.target.value;listing()}});
 document.addEventListener('click',e=>{
+ const passageCard=e.target.closest('[data-passage-card]');
+ if(passageCard&&!e.target.closest('a,button,input,select,textarea')&&!e.defaultPrevented){
+  const selection=window.getSelection?.();
+  if(!selection||selection.isCollapsed){
+   const target=passageCard.querySelector('.reference-passage,.passage-click-target');
+   if(target){if(e.ctrlKey||e.metaKey)window.open(target.href,'_blank','noopener');else target.click();return}
+  }
+ }
  const button=e.target.closest('button');
  if(button?.dataset.cite){copyPassageCitation(button);return}
  if(button?.dataset.projectSplit){aboutSplit=button.dataset.projectSplit==='true';draw();$('.project-description')?.scrollIntoView?.({block:'start',behavior:'smooth'});return}
@@ -1009,7 +1168,7 @@ document.addEventListener('click',e=>{
  if(['original','Cyrl','Latn'].includes(button?.dataset.readingScript)&&!button.disabled){readerScript=button.dataset.readingScript;draw()}
  if(button?.classList.contains('mobile')){const expanded=$('nav').classList.toggle('open');button.setAttribute('aria-expanded',expanded)}
  if(e.target.closest('nav a,.brand'))$('nav').classList.remove('open');
- if(!e.target.closest('.word,#tip'))document.querySelector('#tip')?.remove();
+ if(!e.target.closest('.word,#tip'))dismissReaderTip();
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('nav')?.classList.remove('open');$('.mobile')?.setAttribute('aria-expanded','false')}});
 window.addEventListener('hashchange',()=>{query=category='';readerMode='sr';readerScript='auto';aboutSplit=false;draw();scrollTo(0,0)});

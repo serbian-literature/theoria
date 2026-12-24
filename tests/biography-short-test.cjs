@@ -15,9 +15,10 @@ for(const p of registry){
   e('en='+(lang==='en')+';srScript='+JSON.stringify(script)+';route="pisac";key='+JSON.stringify(p.author)+';indexPage()');
   const h=el('main').innerHTML,part=h.split('class="biography-text"')[1].split('</div>')[0];
   assert.equal((part.match(/<p>/g)||[]).length,2,p.author+' '+lang+' rendered biography');
-  for(const q of paras)assert(part.includes(e('esc('+JSON.stringify(q)+')')),p.author+' '+lang+' source paragraph changed');
+  for(const q of paras){const expected=e('esc('+(lang==='en'?JSON.stringify(q):'displaySr('+JSON.stringify(q)+')')+')');assert(part.includes(expected),p.author+' '+lang+' source paragraph not displayed in selected script');}
+  assert(part.includes('lang="'+(lang==='en'?'en':'sr-'+script)+'"'));
   assert(h.includes(e('safeUrl('+JSON.stringify(b.source_url)+')')));
   total++;
  }
 }
-assert.equal(total,registry.length*3);console.log(registry.length+' profiles × 3 interface modes; exactly two source-exact biography paragraphs and provenance verified.');
+assert.equal(total,registry.length*3);console.log(registry.length+' profiles × 3 interface modes; exactly two source-attributed biography paragraphs in selected script and provenance verified.');
