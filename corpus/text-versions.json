@@ -3806,5 +3806,37 @@
     "commit": "4e8a6f09ca5917516d1db26e22955acd2cdb35dd",
     "sha256": "71b2da83aacf2dae2495cce1ca89c3fb2baafbdc55ed0d4a1e3a367a090fa472",
     "blob_sha": "4834fcf900178999c8684b492822525879a042ef"
+  },
+  {
+    "work_id": "T322",
+    "lang": "en",
+    "path": "corpus/en/T322.txt",
+    "commit": "fc2af905149331aecd89f1a00747d114167750f3",
+    "sha256": "3808f74f42b46252b0f089b0853348098a0716a3f808e8f7b257afab4dcf6af0",
+    "blob_sha": "1ef1b9d1ae0a8b32223aa6f3afa58e3a45a0f73e"
+  },
+  {
+    "work_id": "T352",
+    "lang": "en",
+    "path": "corpus/en/T352.txt",
+    "commit": "fc2af905149331aecd89f1a00747d114167750f3",
+    "sha256": "48c0601a2364a201d0744de5c235a7c3ee87891c9a645315572bc6a01d6d87eb",
+    "blob_sha": "ffad20502d8667ad67ff941ecf315c7e4adde724"
+  },
+  {
+    "work_id": "T353",
+    "lang": "en",
+    "path": "corpus/en/T353.txt",
+    "commit": "fc2af905149331aecd89f1a00747d114167750f3",
+    "sha256": "e033a1db1f78868417928f55bb949623d6bc30fd7daa7ad6e049084e56214a63",
+    "blob_sha": "526ab5b2b486ae74055102a2e0f9ef7d1d84c48f"
+  },
+  {
+    "work_id": "T355",
+    "lang": "en",
+    "path": "corpus/en/T355.txt",
+    "commit": "fc2af905149331aecd89f1a00747d114167750f3",
+    "sha256": "a116a57dfa59cd81de1ce64f73b219fb4037772f6ef3fc761f3d79547b900a7b",
+    "blob_sha": "b88c09c6a39189e46f7602f151b9116660d89f73"
   }
 ]

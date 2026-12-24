@@ -40324,17 +40324,38 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Вардар.txt",
     "sr_path": "corpus/sr/T322.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T322.txt",
     "words": 359,
     "chars": 2236,
     "bytes": 4062,
     "sha256": "da42d32746fec0e3c6b72e0affa663b40a9cb1b2e661d29d8d2f13e8a715c5f5",
     "source_sha256": "da42d32746fec0e3c6b72e0affa663b40a9cb1b2e661d29d8d2f13e8a715c5f5",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Circle of Serbian Sisters",
+        "note": "Kolo srpskih sestara, a women’s humanitarian and cultural association founded in Belgrade in 1903; it organised aid for communities and refugees in Ottoman territories."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "A historically contested geographical term used by Serbian national movements for Ottoman territories including Kosovo and parts of the surrounding region; it is not a modern administrative designation."
+      },
+      {
+        "term": "Ailing Dojčin",
+        "note": "The sick hero Dojčin from South Slavic oral epic tradition, traditionally associated with Salonica (present-day Thessaloniki)."
+      },
+      {
+        "term": "religious foundations",
+        "note": "Serbian zadužbine: ecclesiastical or charitable foundations endowed by patrons; in this context primarily medieval churches and monasteries."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "3808f74f42b46252b0f089b0853348098a0716a3f808e8f7b257afab4dcf6af0",
+    "translation_source_sha256": "da42d32746fec0e3c6b72e0affa663b40a9cb1b2e661d29d8d2f13e8a715c5f5",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T323",
@@ -42014,17 +42035,34 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Петар Кочић — О преносним таксама при откупу кметова.txt",
     "sr_path": "corpus/sr/T352.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T352.txt",
     "words": 368,
     "chars": 2172,
     "bytes": 3925,
     "sha256": "79c4d23880971ccff95d637b8d7a308ebb4ed6e1ccd26663be8776ce435e4159",
     "source_sha256": "79c4d23880971ccff95d637b8d7a308ebb4ed6e1ccd26663be8776ce435e4159",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Diet",
+        "note": "The Bosnian-Herzegovinian Diet (Sabor), the representative legislature established under the Austro-Hungarian provincial constitution of 1910."
+      },
+      {
+        "term": "tenant farmers",
+        "note": "Kmetovi, agricultural cultivators on hereditary estates in Bosnia and Herzegovina; their legal obligations to landowners persisted into Austro-Hungarian rule. The redemption issue concerned purchase of the land rights that bound them to their landlords."
+      },
+      {
+        "term": "Provincial Bank",
+        "note": "The Zemaljska banka za Bosnu i Hercegovinu, or Provincial Bank for Bosnia and Herzegovina, through which redemption loans were administered."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "48c0601a2364a201d0744de5c235a7c3ee87891c9a645315572bc6a01d6d87eb",
+    "translation_source_sha256": "79c4d23880971ccff95d637b8d7a308ebb4ed6e1ccd26663be8776ce435e4159",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T353",
@@ -42050,9 +42088,9 @@
     "status": "Complete authorial text in the cited digital edition.",
     "status_sr": "Целовит ауторски текст према наведеном дигиталном издању.",
     "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144438",
-    "source_edition": "Petar Kočić, Bosnian-Herzegovinian Diet, Session I, sitting LXX, 8 March 1911; Sabrana djela, Project Rastko, 2002.",
-    "edition_reference_sr": "Петар Кочић, Босанскохерцеговачки сабор, I заседање, LXX седница, 8. март 1911; Сабрана дјела, Пројекат Растко, 2002.",
-    "edition_reference_en": "Petar Kočić, Bosnian-Herzegovinian Diet, Session I, sitting LXX, 8 March 1911; Sabrana djela, Project Rastko, 2002.",
+    "source_edition": "Petar Kočić, Bosnian-Herzegovinian Diet, Session I, sitting LXX, 8 March 1911, and Session II, sitting XVI, 25 January 1912; Sabrana djela, Project Rastko, 2002.",
+    "edition_reference_sr": "Петар Кочић, Босанскохерцеговачки сабор, I заседање, LXX седница, 8. март 1911, и II заседање, XVI седница, 25. јануар 1912; Сабрана дјела, Пројекат Растко, 2002.",
+    "edition_reference_en": "Petar Kočić, Bosnian-Herzegovinian Diet, Session I, sitting LXX, 8 March 1911, and Session II, sitting XVI, 25 January 1912; Sabrana djela, Project Rastko, 2002.",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144438",
     "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144438",
     "raw_source_kind": "digital_transcription",
@@ -42064,17 +42102,38 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Петар Кочић — О таксама на молбе из народа упућене Сабору.txt",
     "sr_path": "corpus/sr/T353.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T353.txt",
     "words": 430,
     "chars": 2526,
     "bytes": 4541,
     "sha256": "5f163826de370a0f920e34794ca857c4d86f04a11ae99255ca9c840b92ec5ccf",
     "source_sha256": "5f163826de370a0f920e34794ca857c4d86f04a11ae99255ca9c840b92ec5ccf",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "stamp duty",
+        "note": "Administrative stamp duties, evidenced by official revenue stamps affixed to documents, could impose a meaningful financial barrier to petitions from poor constituents."
+      },
+      {
+        "term": "crown",
+        "note": "The krone (Serbian kruna), Austria-Hungary’s monetary unit after the currency reform of 1892."
+      },
+      {
+        "term": "Old Style",
+        "note": "The Julian calendar; 23 February 1911 corresponds to 8 March 1911 in the Gregorian calendar."
+      },
+      {
+        "term": "Viennese Reichsrat",
+        "note": "The Imperial Council, or parliament of the Austrian half of Austria-Hungary, in Vienna."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "e033a1db1f78868417928f55bb949623d6bc30fd7daa7ad6e049084e56214a63",
+    "translation_source_sha256": "5f163826de370a0f920e34794ca857c4d86f04a11ae99255ca9c840b92ec5ccf",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T354",
@@ -42164,17 +42223,34 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Петар Кочић — Поводом једног закона који не важи за муслимане.txt",
     "sr_path": "corpus/sr/T355.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T355.txt",
     "words": 138,
     "chars": 829,
     "bytes": 1500,
     "sha256": "ea995b6939bf49ed97e08a8bfb1d64005e3ed9b47c3392ccfe68b29a5ea07316",
     "source_sha256": "ea995b6939bf49ed97e08a8bfb1d64005e3ed9b47c3392ccfe68b29a5ea07316",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "denominations",
+        "note": "Under the 1910 Bosnian-Herzegovinian constitution, electoral and legislative arrangements were organised in part by religious affiliation, a system Kočić challenges in this speech."
+      },
+      {
+        "term": "sharia",
+        "note": "Under Austro-Hungarian administration, Islamic courts retained jurisdiction over certain Muslim personal-status and inheritance matters."
+      },
+      {
+        "term": "Diet",
+        "note": "The Bosnian-Herzegovinian Sabor established by the 1910 provincial constitution."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "a116a57dfa59cd81de1ce64f73b219fb4037772f6ef3fc761f3d79547b900a7b",
+    "translation_source_sha256": "ea995b6939bf49ed97e08a8bfb1d64005e3ed9b47c3392ccfe68b29a5ea07316",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T356",
