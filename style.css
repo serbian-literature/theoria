@@ -606,8 +606,7 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .reader .source-note.severe{background:#f9dedb;color:#7b281f;border-left-color:#a93228}
 /* Keep the corpus selection title clearly separate from the indented prose. */
 .collection-sources>h2{margin-bottom:clamp(15px,2vw,23px)}
-.collection-sources>p{margin:0 0 22px clamp(10px,2.2vw,30px);max-width:82ch}
-@media(max-width:600px){.collection-sources>p{margin-left:8px}}
+.collection-sources>p{margin:0 0 22px;max-width:82ch}
 
 .external-author-index{margin-top:36px}
 .external-author-index>p{color:var(--muted);margin:8px 0 15px}
@@ -622,3 +621,9 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 
 .pane-chapter-context{font:500 .92rem/1.45 var(--ui,system-ui,sans-serif);color:#625d51;margin:.25rem 0 1rem}.pane-chapter-context a{font-style:italic;color:inherit}
 .external-reads{padding:.8rem 0;margin:.5rem 0;border-top:1px solid #d9cbb4;display:flex;flex-wrap:wrap;gap:.4rem}.external-reads a{font-weight:600}
+
+/* Chapter labels use semantic visual weight without editing digital text. */
+.reading-text .passage.chapter-heading{font-weight:700;color:var(--ink,#243a33)}
+/* The corpus rationale is a right-hand text column, not an indented paragraph. */
+@media(min-width:800px){.collection-sources.design-card{display:grid;grid-template-columns:minmax(15rem,36%) minmax(0,1fr);gap:0 clamp(2rem,4vw,4rem);align-items:start}.collection-sources>h2{grid-column:1;margin:0}.collection-sources>p{grid-column:2;margin:0 0 1.5rem;text-indent:0;max-width:none}.collection-sources>h3,.collection-sources>.collection-source-list{grid-column:1/-1}}
+@media(max-width:799px){.collection-sources>p{margin-left:0;text-indent:0}}

@@ -1068,6 +1068,17 @@ function visibleCopyParagraph(text,start,context){
 }
 // The original TXT determines IDs, while the independent display stream retains
 // historical typography, reflow, verse lineation and source-script conversion.
+// Formatting only: source characters, passage identity and copy text are unchanged.
+function isChapterHeading(text,previous='',work={}){
+ const x=String(text||'').trim(),prev=String(previous||'').trim();
+ if(!x||x.length>155||x.split(/\s+/).length>20)return false;
+ const explicit=/^(?:глава|glava|поглавље|poglavlje|chapter|part|део|dio|deo)\s+(?:[\p{L}\p{N}]+)(?:[ .:—–-]+[\p{L}\p{N}][\s\S]{0,110})?\.?$/iu;
+ const shortHeading=explicit.test(x)&&x.split(/\s+/).length<=12&&!/[!?;]$/.test(x);
+ const numberHeading=/^(?:[IVXLCDM]{1,8}\.?|\d{1,2}\.)\s*(?:[\p{Lu}][\s\S]{0,100})?$/u.test(x)&&!/[!?;]$/.test(x);
+ const labelledTitle=/^(?:предговор|предисловије|predgovor|predislovije|увод|uvod|preface|introduction)\.?$/iu.test(x);
+ const chapterTitle=explicit.test(prev)&&prev.length<65&&x.length<100&&!/[.!?;]$/.test(x)&&!x.includes('\n');
+ return shortHeading||numberHeading||labelledTitle||chapterTitle;
+}
 function renderReaderPassages(target,w,lang,raw,version=null){
  const display=lang==='sr'?sourceDisplayText(w,raw):raw;
  const original=paragraphPassages(raw),blocks=paragraphPassages(display),lineStarts=version?sourceLineStarts(raw):[],frontmatterEnd=technicalFrontmatterEnd(w,lang,raw);
@@ -1083,6 +1094,7 @@ function renderReaderPassages(target,w,lang,raw,version=null){
    if(p.start>cursor){const gap=raw.slice(cursor,p.start);target.append(frontmatterEnd&&p.start<=frontmatterEnd?hiddenSourceSpan(gap):document.createTextNode(gap));}
    const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
    const text=lang==='sr'?sourceDisplayText(w,p.text):p.text;
+   if(isChapterHeading(text,original[original.indexOf(p)-1]?.text,w))span.classList.add('chapter-heading');
    if(isSourceApparatus(w,lang,p,frontmatterEnd)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(lang==='en')renderAnnotatedText(span,text,w.notes_en,prepared);else span.textContent=text;span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
   }
   if(cursor<raw.length)target.append(document.createTextNode(raw.slice(cursor)));
@@ -1093,6 +1105,7 @@ function renderReaderPassages(target,w,lang,raw,version=null){
  for(let i=0;i<blocks.length;i++){
   const b=blocks[i],p=original[i];if(b.start>cursor){const gap=display.slice(cursor,b.start);if(frontmatterEnd&&p.start<=frontmatterEnd)target.append(hiddenSourceSpan(gap));else if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
   const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
+  if(isChapterHeading(b.text,blocks[i-1]?.text,w))span.classList.add('chapter-heading');
   const entirelyHidden=isSourceApparatus(w,lang,p,frontmatterEnd)||sourceNotes?.plan.hidden.some(h=>h.start<=b.start&&h.end>=b.end);
   if(entirelyHidden){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=b.text;}
   else if(sourceNotes)appendSourceNoteText(span,b.text,b.start,sourceNotes,prepared);

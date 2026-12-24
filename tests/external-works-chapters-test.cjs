@@ -16,3 +16,7 @@ assert.equal(e('Object.keys(chapterNumbers).length'),12);console.log('External v
 e('en=false;srScript="Cyrl"');assert(e('pane("sr",byId("T250"))').includes('Собраније разних'));assert(e('pane("en",byId("T250"))').includes('Chapter 14 of'));
 assert(e('facsimileToolbar(byId("T244"))').includes('digital.bms.rs/ebiblioteka/publications/view/756'));assert(e('facsimileToolbar(byId("T244"))').includes('Дигитални извор (препис)'));assert(!e('facsimileToolbar({source_url:"https://example.org/text"})').includes('није повезан'));
 assert(e('externalWorkListing("Nikola Tesla")').includes('tesla-sr-abridged.txt'));assert(e('externalWorks.find(x=>x.id==="nikola-tesla-my-inventions").translation_status')==='abridged');
+for(const h of ['Глава четрнаеста','Chapter Fourteen','IV. РЕАЛИЗАМ','Предговор'])assert(e('isChapterHeading('+JSON.stringify(h)+')'),h);
+assert(e('isChapterHeading("On Illustrious Women","Chapter Fourteen")'));
+assert(!e('isChapterHeading("This is a sentence, not a heading.")'));
+assert(fs.readFileSync('style.css','utf8').includes('.passage.chapter-heading{font-weight:700'));
