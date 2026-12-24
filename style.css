@@ -569,10 +569,17 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .source-footnote-citation{display:flex;margin-top:12px;color:#f5e7c8}
 .source-footnote-close{position:absolute;inset:8px 8px auto auto;background:transparent;color:#fff;border:0;font:1.5rem/1 sans-serif;padding:4px;cursor:pointer}
 
-/* Keep each painting and its artist inseparable in the balanced columns. */
-.design-art-grid .art-credit-entry{display:block;break-inside:avoid-column;page-break-inside:avoid;padding:10px 0 12px;margin:0 0 4px;border:0;border-bottom:1px solid var(--line);font:.88rem/1.45 Arial,sans-serif}
-.design-art-grid .art-credit-entry h4{font:600 1rem/1.4 var(--serif);margin:0 0 3px;color:var(--ink);break-after:avoid}
-.design-art-grid .art-credit-entry small{display:block;font-size:.75rem;color:var(--muted);margin-top:3px}
+/* Three independent list columns: no row alignment or fragmented artist groups. */
+.design-art-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:start;columns:auto;column-rule:none}
+.design-art-column{min-width:0;padding:0 18px}
+.design-art-column:first-child{padding-left:0}
+.design-art-column:last-child{padding-right:0}
+.design-art-column+.design-art-column{border-left:1px solid var(--line)}
+.design-art-grid .art-artist-group{display:block;margin:0 0 20px;break-inside:avoid}
+.design-art-grid .art-artist-group:last-child{margin-bottom:0}
+.design-art-grid .art-artist-group h4{font:700 1.12rem/1.35 var(--serif);color:var(--ink);margin:0 0 7px}
+.design-art-grid .art-artist-group li{padding:5px 0 7px}
+@media(max-width:790px){.design-art-grid{grid-template-columns:1fr;gap:20px}.design-art-column,.design-art-column:first-child,.design-art-column:last-child{padding:0}.design-art-column+.design-art-column{border-left:0}}
 
 .passage-card{cursor:pointer;transition:background-color .15s,border-color .15s,box-shadow .15s}
 .passage-card:hover,.passage-card:focus-within{background:#fffdf7;border-color:#a4704f;box-shadow:0 4px 13px #39292013}

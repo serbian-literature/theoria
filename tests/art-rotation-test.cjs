@@ -28,16 +28,20 @@ for(const route of ['dela','pisci','kategorije','pojmovi','polemike','o','sacuva
  run('route='+JSON.stringify(route)+';key="";renderHeader()');
  const html=el('footer').innerHTML, matches=[...html.matchAll(/<img src="([^"]+)"/g)];
  assert.equal(matches.length,1);assert(!footers.has(matches[0][1]));footers.add(matches[0][1]);assert.notEqual(matches[0][1],run('chosenArt.path'));
- assert(html.includes('Теоријска дела српске књижевности'));
+ assert(html.includes('Нефикционална проза српске књижевности'));
 }
 console.log('Landscape hero, source caption, one distinct artwork on each main page verified.');
-// Each artwork's title, artist and institution remain in one unbreakable entry.
+// Three balanced independent columns; every artist heading appears only once.
 run("en=true");
 const credits=run('designArtworkCredits()');
-const entries=[...credits.matchAll(/<article class="art-credit-entry">([\s\S]*?)<\/article>/g)].map(m=>m[1]);
-assert.equal(entries.length,art.length);
+const groups=[...credits.matchAll(/<section class="art-artist-group">([\s\S]*?)<\/section>/g)].map(m=>m[1]);
+assert.equal(groups.length,new Set(art.map(a=>a.artist)).size);
+assert.equal((credits.match(/class="design-art-column"/g)||[]).length,3);
 for(const a of art){
- const result=entries.find(e=>e.includes(a.source_url.replace(/&/g,'&amp;')));
- assert(result&&result.includes(a.artist)&&result.includes('art-credit-artist'),a.id);
+ const result=groups.find(e=>e.includes(a.source_url.replace(/&/g,'&amp;')));
+ assert(result&&result.includes('<h4>'+a.artist+'</h4>'),a.id);
 }
-assert(fs.readFileSync('style.css','utf8').includes('.design-art-grid .art-credit-entry{display:block;break-inside:avoid-column'));
+assert(fs.readFileSync('style.css','utf8').includes('grid-template-columns:repeat(3,minmax(0,1fr))'));
+const sizes=run('balancedArtistColumns(new Map([...new Set(art.map(a=>a.artist))].map(name=>[name,art.filter(a=>a.artist===name)]))).map(c=>c.reduce((n,g)=>n+g[1].length,0))');
+assert(Math.max(...sizes)-Math.min(...sizes)<=8,sizes);
+console.log('Artwork list column sizes:',sizes);
