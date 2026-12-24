@@ -19463,16 +19463,16 @@
     "death": 1946,
     "title_sr": "О Даничићевом преводу Старога завета",
     "title_latn": "O Daničićevom prevodu Staroga zaveta",
-    "date_or_collection": "1910–1924",
+    "date_or_collection": "1922",
     "tier": "Core theory / philology",
     "category": "Folklore, myth, religious theory",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete authored text with conservative OCR correction and paragraph/verse formatting; independent facsimile collation pending.",
     "quality": "PDF conversion; transcription seems readable, not collated",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
-    "revision_urls": "",
+    "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf Original: Novi život, vol. 12, issue 1 (1922), pp.17–23; lecture 11 Nov 1922.",
+    "revision_urls": "https://knjizevnaistorija.rs/index.php/home/article/view/391 https://rastko.rs/rastko/delo/10458",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — О Даничићевом преводу Старога завета (OCR).txt",
     "words": 2360,
@@ -19480,11 +19480,153 @@
     "bytes": 25521,
     "sha256": "b683ec8160758d7af2fda44defce4cd7ae6d57b31e4de2669a687fc310b7e990",
     "sr_path": "corpus/sr/T149.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T149.txt",
+    "translation_status": "complete",
     "source_sha256": "1c601260d8c8f2ee7370ef6ffa923a82d49e9abb1720c30a6223f0a39c395b9a",
     "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_note": "Complete authored text reflowed; clear OCR errors corrected, 2 Samuel 1:22 bow reading verified against Daničić. First-print facsimile not located, no full source collation claimed.",
+    "sr_reading_path": "corpus/sr_reading/T149.txt",
+    "reading_sha256": "4bf1df320f3240e2ab8071ec3b0db872389ecd6844a6aef3c0547bf66ac1bffa",
+    "reading_words": 2359,
+    "reading_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+    "reading_scope": "Complete authored 1922 essay from the acquired transcription, with paragraph and verse layout restored, evident OCR errors corrected, original author note and publication reference retained. Biblical quotation 2 Samuel 1:22 checked against Daničić text. Original 1922 issue not located; full facsimile collation remains pending.",
+    "reading_scope_sr": "Целовит ауторски оглед из 1922. према прибављеном препису; уређени пасуси и стихови, исправљене очигледне OCR грешке, сачувани ауторска напомена и библиографски податак. Цитат 2. Сам. 1, 22 проверен према Даничићевом тексту. Првотисак није пронађен; потпуна редактура према факсимилу предстоји.",
+    "title_en": "On Daničić's Translation of the Old Testament",
+    "translation_source_sha256": "4bf1df320f3240e2ab8071ec3b0db872389ecd6844a6aef3c0547bf66ac1bffa",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the acquired Serbian authored text. Explanatory annotations supplied for English readers; independent source collation and human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "DANIČIĆ'S TRANSLATION OF THE OLD TESTAMENT",
+        "note": "Đura Daničić (1825–1882), Serbian philologist and lexicographer, translated the canonical Old Testament books into the reformed literary language; the combined Daničić–Karadžić Bible appeared in 1868. This essay is a paper delivered on 11 November 1922, published in Novi život, book 12, issue 1, pp. 17–23.",
+        "source": "https://knjizevnaistorija.rs/index.php/home/article/view/391"
+      },
+      {
+        "term": "British and Foreign Bible Society",
+        "note": "Founded in London in 1804 to make the Bible available widely through translation and distribution. The historical figures quoted here describe the period before Čajkanović's 1922 lecture, not present-day distribution."
+      },
+      {
+        "term": "colporteurs",
+        "note": "Itinerant distributors or sellers of books, particularly religious literature."
+      },
+      {
+        "term": "Tsar Alexander I",
+        "note": "Emperor of Russia from 1801 to 1825. Čajkanović describes the imperial-era Bible Society and its later revival; the founding dates given are those of his historical account."
+      },
+      {
+        "term": "St Petersburg Bible Society",
+        "note": "The Bible Society established in Saint Petersburg in the early nineteenth century. The Serbian calls it Petrograd (the city's name from 1914 to 1924), reflecting the time of the lecture."
+      },
+      {
+        "term": "Holy Synod",
+        "note": "The governing ecclesiastical body of the Russian Orthodox Church during the imperial period."
+      },
+      {
+        "term": "the Revolution",
+        "note": "The Russian revolutionary upheavals of 1917, which ended imperial government."
+      },
+      {
+        "term": "Wilhelm Lichtenberger",
+        "note": "A Bible Society missionary and distributor who worked in Belgrade from 1868 for more than five decades. His life is documented in the biographical title Der Bibelmann von Belgrad."
+      },
+      {
+        "term": "Vuk Karadžić",
+        "note": "Vuk Stefanović Karadžić (1787–1864), reformer of Serbian spelling and literary language, collector of oral literature, and translator of the New Testament, published in 1847."
+      },
+      {
+        "term": "Psalter",
+        "note": "The Book of Psalms, also used as a book of liturgical prayer."
+      },
+      {
+        "term": "National Bible Society of Scotland",
+        "note": "An organization formed in 1861 from earlier Scottish societies for the publication and distribution of Scripture."
+      },
+      {
+        "term": "Greek Septuagint",
+        "note": "Ancient Greek translation of Jewish Scriptures. Čajkanović explicitly presents the proposed source as a hypothesis; later scholarship has identified Daničić's use of a Latin translation from Hebrew associated with Immanuel Tremellius. The author's conjecture is retained, not silently treated as established fact. See Vladan Tatalović, “Orthodox Theology of Personhood,” p. 66, n. 34."
+      },
+      {
+        "term": "Church Slavonic",
+        "note": "The liturgical literary language of the Slavic Orthodox tradition. Vuk and Daničić sought to establish a literary language based on the vernacular."
+      },
+      {
+        "term": "kazna (punishment)",
+        "note": "Serbian kazna means punishment or penalty. Čajkanović's criticism concerns the translators' lexical avoidance of this word, not absence of the concept from Scripture. His dictionary reference s.v. means ‘under the word’."
+      },
+      {
+        "term": "kar (chastisement)",
+        "note": "Kar is an older Serbian expression for rebuke, chastisement or punishment. It is distinguished here from both kazna (punishment) and grijeh (sin)."
+      },
+      {
+        "term": "Feast of Tabernacles",
+        "note": "Sukkot, the Jewish festival of booths. The author contrasts the word for sin in Daničić's Zechariah 14:19 with the sense of penalty; quoted biblical text throughout is translated from the Serbian wording cited by Čajkanović, not replaced with an English Bible version."
+      },
+      {
+        "term": "James Wiles",
+        "note": "James William Wiles (1877–1950), British lecturer in English at the University of Belgrade, translator of Serbian literature, and head of the Bible Society's regional secretariat in Belgrade from 1920.",
+        "source": "https://doi.fil.bg.ac.rs/pdf/journals/rit/2022-38/rit-2022-20-38-8.pdf"
+      },
+      {
+        "term": "und ich werde bleiben im Hause des Herrn immerdar",
+        "note": "German rendering of the end of Psalm 23:6. The repetition of immerdar (‘for ever’) is part of the reported deathbed quotation."
+      },
+      {
+        "term": "le'orekh yamim",
+        "note": "Hebrew לְאֹרֶךְ יָמִים, literally ‘for length of days’. The author's stronger interpretation contrasts with Daničić's za dugo, ‘for a long time’; the Hebrew expression's nuance is not a settled proof of the author's theory of eternal blessedness."
+      },
+      {
+        "term": "Latin Vulgate",
+        "note": "The traditional Latin Bible, largely associated with Jerome's translations and revisions. The phrase in longitudinem dierum corresponds literally to length of days; Septuagint Psalm 22 corresponds to Psalm 23 in the Hebrew-based numbering."
+      },
+      {
+        "term": "Iranian religion",
+        "note": "A historical hypothesis of influence from ancient Iranian religion on Jewish eschatological ideas, particularly in scholarship of Čajkanović's period. The precise nature and direction of such influence remain matters of historical research."
+      },
+      {
+        "term": "Amos 5:21 ff.",
+        "note": "Amos 5:21–24 contrasts cultic observance with justice and righteousness. The abbreviation ff. means ‘and the following verses’. English labels in brackets retain the Serbian terms under discussion."
+      },
+      {
+        "term": "mishpat",
+        "note": "Hebrew מִשְׁפָּט (mishpat), with a semantic range including judgment, legal decision and justice. Čajkanović contrasts sud with pravda; pravica is an additional Serbian term for equity or right. The distinction is central to his interpretation."
+      },
+      {
+        "term": "Hosea",
+        "note": "An eighth-century BCE Israelite prophet. The passage in question, Hosea 6:6, employs Hebrew ḥesed, which may convey steadfast love, loyalty, covenant faithfulness or mercy. The author's preference for love is an interpretive and philological argument."
+      },
+      {
+        "term": "Gospel according to Matthew 9:13 and 12:7",
+        "note": "Both these passages cite Hosea 6:6. Vuk's Serbian milost and Daničić's Serbian milost are translated here as mercy to retain the contrast argued by Čajkanović."
+      },
+      {
+        "term": "present-day Old Testament scholarship",
+        "note": "‘Present-day’ means the state of scholarship in 1922; the essay is not a survey of contemporary biblical scholarship."
+      },
+      {
+        "term": "Cretan and Minoan culture",
+        "note": "Bronze Age Aegean civilization whose archaeological investigation expanded sharply around the beginning of the twentieth century."
+      },
+      {
+        "term": "epic dialect",
+        "note": "Čajkanović's term for the elevated oral-epic linguistic register, particularly associated with the South Slavic vernacular and the ijekavian forms used by Vuk and Daničić."
+      },
+      {
+        "term": "Stevan Sremac",
+        "note": "Serbian prose writer (1855–1906). The quoted phrase ‘from the books of old’ refers to the archaizing diction of narratives about Serbian history."
+      },
+      {
+        "term": "Song of the Bow",
+        "note": "David's lament recorded in 2 Samuel 1:19–27, following the reference to the bow in verse 18. The nine verses are rendered directly from Daničić as cited in the essay, with the evident OCR error lik (‘image’) corrected to luk (‘bow’) at verse 22; compare the Daničić text preserved by Project Rastko.",
+        "source": "https://rastko.rs/rastko/delo/10458"
+      },
+      {
+        "term": "sworn brother Jonathan",
+        "note": "The Serbian pobratim denotes a close bond of sworn or ritual brotherhood; Čajkanović applies it to David and Jonathan's relationship."
+      },
+      {
+        "term": "Gath",
+        "note": "One of the Philistine cities; Ashkelon is another. The mountains of Gilboa are the setting of Saul's defeat in the biblical narrative."
+      }
+    ]
   },
   {
     "id": "T145",
