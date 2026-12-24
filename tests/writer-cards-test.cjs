@@ -56,7 +56,7 @@ if(actual){
  for(const p of images){
   assert.equal(run('portraitPath('+JSON.stringify(p)+')'),p.portrait_path);
   assert(fs.existsSync(path.join(path.dirname(corpus),p.portrait_path)),p.portrait_path+' missing');
-  assert(p.portrait_credit&&p.portrait_license&&p.portrait_source_url);
+  assert(p.portrait_credit&&p.portrait_source_url);
  }
  console.log(`Writer cards: ${names.length} authors; ${images.length} credited local portraits; verified real registry, bilingual detail links, Cyrillic search and secure fallback.`);
 }else console.log(`Writer cards: ${names.length} authors, bilingual labels, Cyrillic search and secure fallback verified using fixture registry.`);

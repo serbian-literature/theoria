@@ -1,0 +1,117 @@
+Neka su funkcije φ(z) i ψ(z) jednograne u polju S ograničenom nekom konturom C. U tom polju S uzeću ma gdje jednu tačku a i pretpostaviću da je ta tačka a ili obična tačka, ili pol, ili izolovana esencijalna tačka funkcija φ(z) i ψ(z). Tačka a može n. pr. po tome biti obična tačka funkcije φ(z), a esencijalna tačka funkcije ψ(z), ili pol funkcije φ(z), a esencijalna tačka funkcije ψ(z), ili esencijalna tačka obiju funkcija i t. d.
+
+Red funkcije φ(z) ψ(z) biće u sva tri slučaja cio broj.[1] Taj broj određen je ovim integralom:
+
+J = 1/(2πi) ∫ₖ ([φ(z) ψ(z)]′)/(φ(z) ψ(z)) dz.
+
+Taj integral se proteže na periferiju nekog beskonačno malog kruga, čije je središte tačka a. Jasno je da se taj integral može rastvoriti u zbir ovih dvaju integrala:
+
+J = 1/(2πi) ∫ₖ φ′(z)/φ(z) dz + 1/(2πi) ∫ₖ ψ′(z)/ψ(z) dz.
+
+To znači da je red proizvoda ma kakvih dviju jednogranih funkcija predstavljen zbirom redova tih funkcija.[2] Po toj teoremi vidi se neposredno da funkcije φ(z) i φ(z) ψ(z) imaju isti red u tačci a, ako je u toj tačci red funkcije ψ(z) nula. Kad se dakle traži red neke funkcije u nekoj tačci, onda često nije potrebno tražiti ostatak logaritamskog izvoda te funkcije, već ostatke logaritamskih izvoda mnogo prostijih funkcija.
+
+Neka je na primjer
+
+f(z) = z e^(1/z)/(1 + z).
+
+Tačka z = 0 je esencijalna tačka te funkcije, a red njezin je predstavljen brojem 1 u tačci z = 0, jer je
+
+f′(z)/f(z) = −1 + z − z² + … + 1/z − 1/z².
+
+To se vrlo lako može potvrditi, kad se ima u vidu malo čas pomenuto pravilo. Funkciji
+
+1/(1 + z)
+
+očevidno tačka z = 0 niti je nula, niti kakav singularitet. Red te funkcije je dakle u toj tačci tačno = 0. O toj funkciji prema tome u ovaj mah ne ćemo voditi računa. To znači da će red funkcije f(z) biti isti onakav, kakav je i red funkcije z e^(1/z), a red te funkcije je predstavljen brojem 1, jer je u toj tačci red funkcije φ(z) = z očevidno = 1, a red funkcije ψ(z) = e^(1/z) je očevidno = 0, pošto je
+
+(e^(1/z))′/e^(1/z) = −1/z².
+
+Neka je sad
+
+f(z) = φ(z)/ψ(z).
+
+Tada je
+
+f′(z)/f(z) = φ′(z)/φ(z) − ψ′(z)/ψ(z),
+
+pa je s toga i
+
+1/(2πi) ∫ₖ f′(z)/f(z) dz = 1/(2πi) ∫ₖ φ′(z)/φ(z) dz − 1/(2πi) ∫ₖ ψ′(z)/ψ(z) dz,
+
+t. j. red količnika ma kakvih dviju jednogranih funkcija predstavljen je razlikom redova tih funkcija.
+
+Ta teorema može se primijeniti i na tačku u beskonačnosti. Kad bi na ime tačka z = ∞ bila ili obična tačka, ili pol, ili esencijalna tačka funkcija φ(z) i ψ(z), onda bismo njen red dobili ovako. Zamijenićemo z sa 1/ζ i uzećemo da je
+
+φ′(z)/φ(z) = F(z),        ψ′(z)/ψ(z) = Φ(z).
+
+Tada će red funkcije φ(z)/ψ(z) u tačci z = ∞ biti predstavljen ovom razlikom integrala:
+
+1/(2πi) ∫ −1/ζ² F(1/ζ) dζ − 1/(2πi) ∫ −1/ζ² Φ(1/ζ) dζ,
+
+a to će reći ovom razlikom integrala:
+
+1/(2πi) ∫ 1/ζ² Φ(1/ζ) dζ − 1/(2πi) ∫ 1/ζ² F(1/ζ) dζ,
+
+a to smo i tvrdili. Ako je dakle red funkcije φ(z) u tačci z = a predstavljen brojem m, a red funkcije ψ(z) brojem n, onda će red funkcije φ(z)/ψ(z) biti broj m − n, a red funkcije ψ(z)/φ(z) broj n − m.
+
+Redovi funkcija f(z) i 1/f(z) jesu dakle i u esencijalnim tačkama jednaki, ali suprotno označeni. Tako bi na primjer red funkcije
+
+f(z) = (1 + z)/(z e^(1/z))
+
+u esencijalnoj tačci z = 0 bio izražen brojem −1. Prema tome smijemo tvrditi ovo: ako je red neke funkcije f(z) u nekoj običnoj ili u nekoj esencijalnoj tačci njezinoj izražen nulom, onda je u toj tačci i red funkcije 1/f(z) također = 0.
+
+Uzmimo sad opet dvije jednograne funkcije φ(z) i ψ(z) i pretpostavimo da te funkcije u svima tačkama neke površine zatvorene konturom C imaju isti red. Tada će u svakoj tačci te površine biti
+
+1/(2πi) ∫ φ′(z)/φ(z) dz − 1/(2πi) ∫ ψ′(z)/ψ(z) dz = 0,
+
+t. j. biće
+
+∫ (φ′(z)/φ(z) − ψ′(z)/ψ(z)) dz = 0.
+
+Uzmimo sad da je funkcija
+
+f(z) = φ′(z)/φ(z) − ψ′(z)/ψ(z)
+
+holomorfna u polju, o kome je u ovaj mah riječ; tada će se ta funkcija u tom polju moći razviti u red po Taylor-ovu obrascu. Ako je dakle
+
+u = φ(z)/ψ(z),
+
+onda će biti
+
+d log u/dz = f(z)
+
+ili
+
+log u = ∫ f(z) dz.
+
+Pošto je funkcija f(z) holomorfna, to će i posljednji integral predstavljati jednu u polju, ograničenom konturom C, holomorfnu funkciju. Označivši tu funkciju sa g(z), moći ćemo prema tome reći, da će funkcija g(z) imati u pomenutom polju karakter jedne cijele funkcije. Dobili smo dakle ovu teoremu:
+
+Teorema. Ako funkcije φ(z) i ψ(z) imaju u svima tačkama nekog polja S isti red, ako je razlika logaritamskih izvoda tih funkcija holomorfna, onda će logaritam količnika tih funkcija biti holomorfna funkcija u svima tačkama polja S, ma te tačke bile i esencijalne tačke funkcijâ φ(z) i ψ(z).
+
+Vratimo se sad funkciji g(z). Kako je
+
+log u = g(z),
+
+biće
+
+u = e^(g(z)).
+
+S druge strane je opet
+
+u = φ(z)/ψ(z),
+
+a kad se ta dva obrasca uoče, onda se vidi da je
+
+φ(z) = ψ(z) e^(g(z)).    (1)
+
+Tim obrascem je potvrđena ova teorema:
+
+Teorema. Kad je u dvije jednograne funkcije φ(z) i ψ(z), ma one i ne bile meromorfne, u svima tačkama nekog polja S razlika logaritamskih izvoda tih funkcija holomorfna, onda se te dvije funkcije razlikuju samo jednim faktorom e^(g(z)), u kome je sa g(z) označena neka u polju S holomorfna funkcija.
+
+Tom teoremom obuhvaćene su dakle ne samo sve jednograne meromorfne funkcije, već u opće i sve ostale transcendentne funkcije i u tome nju treba smatrati kao generalizaciju jedne osnovne, u teoriji meromorfnih funkcija poznate teoreme.[3] Kako će sad obrazac (1) stajati prema teoriji Weierstrass-ovih „primarnih faktora“ i prema poznatoj Mittag-Lefflerovoj teoremi, to ćemo pokazati drugom jednom prilikom.
+
+[1] Weierstrass. Zur Theorie der eindeutigen analyt. Functionen, Werke t. II. p. 77 i moju raspravu štampanu u 139 knjizi Rada jugoslav. akademije pod natpisom „O ostacima jednogranih funkcija“, p. 29.
+
+[2] Kad bi funkcije φ(z) i ψ(z) bile meromorfne u polju S, onda je to pravilo samo sobom jasno. V. Hoüel. Calcul infinitésimal, t. III. p. 296.
+
+[3] Weierstrass: Zur Theorie etc. Werke II. p. 98. i Forsyth: Theory of functions of a complex variable, p. 80—81.

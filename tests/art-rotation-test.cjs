@@ -7,7 +7,7 @@ const context=vm.createContext({document:{querySelector:el,addEventListener(){},
 vm.runInContext(app,context); const run=x=>vm.runInContext(x,context);
 assert(art.length>=30,art.length);
 const ids=art.map(a=>a.id);assert.equal(new Set(ids).size,art.length);
-assert(art.every(a=>['Public domain','CC BY-SA 4.0','CC BY 4.0'].includes(a.license)&&a.source_url.startsWith('https://commons.wikimedia.org/wiki/File:')));
+assert(art.every(a=>(!a.license||['CC BY-SA 4.0','CC BY 4.0'].includes(a.license))&&a.source_url.startsWith('https://commons.wikimedia.org/wiki/File:')));
 assert(new Set(art.map(a=>a.artist)).size>=5);
 assert(run('art.every(validArt)'));
 run('designArt=art;chosenArt=selectArtwork(art)');

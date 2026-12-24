@@ -6,12 +6,9 @@
     "portrait_path": "art/authors/anica-savic-rebac.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Predi%C4%87_-_Anica_Savic_Rebac%2C_1919%2C_GMS.png",
     "portrait_credit": "Uroš Predić, portret iz 1919, Galerija Matice srpske",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://arsfid.edu.rs/baza-arsfid/savic-rebac-anica/",
     "portrait_credit_sr": "Uroš Predić, portret iz 1919, Galerija Matice srpske",
     "portrait_credit_en": "Uroš Predić, portrait from 1919, Gallery of Matica Srpska",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://arsfid.edu.rs/baza-arsfid/savic-rebac-anica/",
@@ -45,20 +42,77 @@
     }
   },
   {
+    "author": "Bogdan Gavrilović",
+    "birth": "1864",
+    "death": "1947",
+    "lifespan_source_url": "https://poincare.matf.bg.ac.rs/~ncd/Bogdan_Gavrilovic_VirtBibl/Biografija-duga.htm",
+    "portrait_path": "",
+    "portrait_source_url": "https://misanuarc.omeka.net/items/show/119",
+    "portrait_credit": "SANU Library, SANU-F 199, 199/1; link only, rights not established for republication.",
+    "portrait_license": "Not cleared for republication; external link only",
+    "portrait_credit_sr": "Biblioteka SANU, SANU-F 199, 199/1; samo veza ka izvoru.",
+    "portrait_credit_en": "SASA Library, SASA-F 199, 199/1; external source only.",
+    "portrait_license_sr": "Nije utvrđeno pravo ponovnog objavljivanja",
+    "portrait_license_en": "Reuse clearance not established",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/gavrilovic-bogdan/",
+        "label_sr": "SANU — biografski podaci",
+        "label_en": "SASA — biographical data"
+      },
+      {
+        "url": "https://www.sanu.ac.rs/en/member/gavrilovic-bogdan/",
+        "label_sr": "SANU — biografski podaci na engleskom",
+        "label_en": "SASA — English biography"
+      },
+      {
+        "url": "https://poincare.matf.bg.ac.rs/~ncd/Bogdan_Gavrilovic_VirtBibl/",
+        "label_sr": "Matematički fakultet — digitalni legat",
+        "label_en": "Faculty of Mathematics — Digital Legacy"
+      },
+      {
+        "url": "https://misanuarc.omeka.net/items/show/119",
+        "label_sr": "Biblioteka SANU — istorijski portret",
+        "label_en": "SASA Library — historical portrait"
+      }
+    ],
+    "biography_sr": {
+      "text": "Богдан Гавриловић (Нови Сад, 1. јануар 1864 — Београд, 5. август 1947) био је српски математичар, универзитетски професор и академик. Гавриловић је био председник Српске краљевске академије и сенатор.\n\nУ Новом Саду завршио је гимназију као ђак генерације. Након гимназије одлази да студира на Универзитету у Будимпешти као стипендиста српског добротвора Саве Текелије. Године 1887. добија титулу доктора наука из математике. Исте године почиње да ради као професор на Великој школи у Београду.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/30685293",
+      "source_label": "Vikipedija, „Богдан Гавриловић“, saradnici članka (rev. 30685293)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD_%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Dva odabrana odlomka iz navedenog izvora, bez viki-formatiranja.",
+      "extract_note_en": "Two selected excerpts from the cited source, without wiki markup."
+    },
+    "biography_en": {
+      "text": "Bogdan Gavrilović (Serbian Cyrillic: Богдан Гавриловић; 1864–1947) was a Serbian mathematician, physicist, university professor and academic.\n\nTowards the end of the nineteenth century, he published two voluminous university textbooks, which also have a monographic character: Analytical Geometry (1896) on 900 pages, and Theory of Determinants (1899) on linear algebra. Both books are considered capital mathematical works in Serbia of their time.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386973965",
+      "source_label": "Wikipedia, „Bogdan Gavrilović“, article contributors (rev. 1386973965)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Bogdan_Gavrilovi%C4%87&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Dva odabrana odlomka iz navedenog izvora, bez viki-formatiranja.",
+      "extract_note_en": "Two selected excerpts from the cited source, without wiki markup."
+    }
+  },
+  {
     "author": "Bogdan Popović",
     "birth": "1863/1864",
     "death": "1944",
     "portrait_path": "art/authors/bogdan-popovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Bogdan_Popovi%C4%87.jpg",
     "portrait_credit": "Rista Vukanović, portret Bogdana Popovića",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/popovic-bogdan/",
     "lifespan_note_sr": "20. decembar 1863. po julijanskom / 1. januar 1864. po gregorijanskom kalendaru.",
     "lifespan_note_en": "20 December 1863 Julian / 1 January 1864 Gregorian.",
     "portrait_credit_sr": "Rista Vukanović, portret Bogdana Popovića",
     "portrait_credit_en": "Rista Vukanović, portrait of Bogdan Popović",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/popovic-bogdan/",
@@ -98,12 +152,9 @@
     "portrait_path": "art/authors/dimitrije-tucovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Dimitrije_Tucovi%C4%87_%281910%29.jpg",
     "portrait_credit": "Nepoznati fotograf, fotografija iz 1910.",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.enciklopedija.hr/clanak/tucovic-dimitrije",
     "portrait_credit_sr": "Nepoznati fotograf, fotografija iz 1910.",
     "portrait_credit_en": "Unknown photographer, photograph from 1910",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.enciklopedija.hr/clanak/tucovic-dimitrije",
@@ -143,14 +194,11 @@
     "portrait_path": "art/authors/dositej-obradovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Dositej_Obradovic_%28cropped%29.jpg",
     "portrait_credit": "Anastas Jovanović, litografija iz 1852, Narodna biblioteka Srbije",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://artsandculture.google.com/story/museum-of-vuk-and-dositej-museums-of-serbia/ugVxD113HyH2Ig?hl=en",
     "lifespan_note_sr": "Godina rođenja nije pouzdano utvrđena; Narodni muzej Srbije navodi 1739/1742.",
     "lifespan_note_en": "The birth year is uncertain; the National Museum of Serbia gives 1739/1742.",
     "portrait_credit_sr": "Anastas Jovanović, litografija iz 1852, Narodna biblioteka Srbije",
     "portrait_credit_en": "Anastas Jovanović, lithograph from 1852, National Library of Serbia",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://artsandculture.google.com/story/museum-of-vuk-and-dositej-museums-of-serbia/ugVxD113HyH2Ig?hl=en",
@@ -190,12 +238,9 @@
     "portrait_path": "art/authors/draga-dimitrijevic-dejanovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Photo_of_Draga_Dimitrijevi%C4%87_Dejanovi%C4%87.jpg",
     "portrait_credit": "Nepoznati fotograf, istorijska fotografija iz XIX veka, RTS",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://srpskaenciklopedija.rs/books/slovo-d/page/dejanovic-draga",
     "portrait_credit_sr": "Nepoznati fotograf, istorijska fotografija iz XIX veka, RTS",
     "portrait_credit_en": "Unknown photographer, nineteenth-century photograph, RTS",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://srpskaenciklopedija.rs/books/slovo-d/page/dejanovic-draga",
@@ -235,12 +280,9 @@
     "portrait_path": "art/authors/dragisa-lapcevic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Dragi%C5%A1a_Lap%C4%8Devi%C4%87.jpg",
     "portrait_credit": "Nepoznati fotograf, 1905; Srpska socijaldemokratska partija, knj. I, Nolit 1966",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://pretraziva.rs/browse/o-kulturama-u-juznoj-srbiji",
     "portrait_credit_sr": "Nepoznati fotograf, 1905; Srpska socijaldemokratska partija, knj. I, Nolit 1966",
     "portrait_credit_en": "Unknown photographer, 1905; Srpska socijaldemokratska partija, vol. I, Nolit, 1966",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://pretraziva.rs/browse/o-kulturama-u-juznoj-srbiji",
@@ -280,14 +322,11 @@
     "portrait_path": "art/authors/jovan-boskovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Bo%C5%A1kovi%C4%87.jpg",
     "portrait_credit": "Unknown artist, Orao calendar for 1894, Karlovci Gymnasium",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/boskovic-jovan/",
     "lifespan_note_sr": "25. decembar 1892. po julijanskom / 6. januar 1893. po gregorijanskom kalendaru (SANU).",
     "lifespan_note_en": "25 December 1892 Julian / 6 January 1893 Gregorian (SASA).",
     "portrait_credit_sr": "Nepoznati autor, kalendar Orao za 1894. godinu, Karlovačka gimnazija",
     "portrait_credit_en": "Unknown artist, Orao calendar for 1894, Karlovci Gymnasium",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/boskovic-jovan/",
@@ -328,8 +367,7 @@
       "excerpt": true,
       "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez wiki-formatiranja.",
       "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
-    },
-    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
   },
   {
     "author": "Jovan Cvijić",
@@ -338,13 +376,9 @@
     "portrait_path": "art/authors/jovan-cvijic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Cviji%C4%87.jpg",
     "portrait_credit": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/en/member/cvijic-jovan/",
     "portrait_credit_sr": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
     "portrait_credit_en": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
-    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "biography_links": [
       {
         "url": "https://www.gi.sanu.ac.rs/jovan-cvijic/",
@@ -394,14 +428,11 @@
     "portrait_path": "art/authors/jovan-ducic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Bosanska_vila_-_Jovan_Ducic_%28cropped%29.jpg",
     "portrait_credit": "Nepoznati autor, Bosanska vila, br. 20, 31. oktobar 1900.",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/ducic-jovan/",
     "lifespan_note_sr": "SANU navodi 1871. kao najčešće pominjanu godinu rođenja; u literaturi se javljaju i 1869, 1872. i 1874.",
     "lifespan_note_en": "SANU gives 1871 as the most frequently cited birth year; 1869, 1872 and 1874 also appear in biographies.",
     "portrait_credit_sr": "Nepoznati autor, Bosanska vila, br. 20, 31. oktobar 1900.",
     "portrait_credit_en": "Unknown artist, Bosanska vila, no. 20, 31 October 1900",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/ducic-jovan/",
@@ -441,12 +472,9 @@
     "portrait_path": "art/authors/jovan-hadzic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Novak_Radoni%C4%87_-_Jovan_Had%C5%BEi%C4%87%2C_GMS.png",
     "portrait_credit": "Novak Radonić, Galerija Matice srpske",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/hadzic-jovan/",
     "portrait_credit_sr": "Novak Radonić, Galerija Matice srpske",
     "portrait_credit_en": "Novak Radonić, Gallery of Matica Srpska",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/hadzic-jovan/",
@@ -486,12 +514,9 @@
     "portrait_path": "art/authors/jovan-skerlic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Skerlic_%28cropped%29.jpg",
     "portrait_credit": "Nepoznati fotograf, istorijska fotografija iz zbirke COBISS",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/skerlic-jovan/",
     "portrait_credit_sr": "Nepoznati fotograf, istorijska fotografija iz zbirke COBISS",
     "portrait_credit_en": "Unknown photographer, historical photograph from the COBISS collection",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/skerlic-jovan/",
@@ -531,12 +556,9 @@
     "portrait_path": "art/authors/jovan-sterija-popovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Sterija.jpg",
     "portrait_credit": "Jovan Popović, portret Jovana Sterije Popovića",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/popovic-jovan-sterija/",
     "portrait_credit_sr": "Jovan Popović, portret Jovana Sterije Popovića",
     "portrait_credit_en": "Jovan Popović, portrait of Jovan Sterija Popović",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/popovic-jovan-sterija/",
@@ -576,13 +598,9 @@
     "portrait_path": "art/authors/kosta-ruvarac.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Kosta_Ruvarac.pdf",
     "portrait_credit": "Nepoznati autor, Znameniti Srbi 19. veka II (1903), Zavičajno odeljenje Biblioteke grada Beograda / Wikimedia Commons",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://snp.org.rs/enciklopedija/?p=15215",
     "portrait_credit_sr": "Nepoznati autor, Znameniti Srbi 19. veka II (1903), Zavičajno odeljenje Biblioteke grada Beograda / Wikimedia Commons",
     "portrait_credit_en": "Unknown artist, Znameniti Srbi 19. veka II (1903), Local History Department of Belgrade City Library / Wikimedia Commons",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
-    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "biography_links": [
       {
         "url": "https://snp.org.rs/enciklopedija/?p=15215",
@@ -627,12 +645,9 @@
     "portrait_path": "art/authors/laza-kostic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Predi%C4%87_-_Pesnik_Laza_Kosti%C4%87%2C_GMS.png",
     "portrait_credit": "Uroš Predić, portret Laze Kostića, Galerija Matice srpske",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/kostic-laza/",
     "portrait_credit_sr": "Uroš Predić, portret Laze Kostića, Galerija Matice srpske",
     "portrait_credit_en": "Uroš Predić, portrait of Laza Kostić, Gallery of Matica Srpska",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/kostic-laza/",
@@ -672,12 +687,9 @@
     "portrait_path": "art/authors/ljubomir-nedic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Ljubomir_Nedi%C4%87.jpg",
     "portrait_credit": "Nepoznati fotograf, oko 1880; iz knjige Srpski pisci (Beograd, 1953).",
-    "portrait_license": "Javno vlasništvo (PD-Serbia, prema Wikimedia Commons)",
     "lifespan_source_url": "https://www.enciklopedija.hr/clanak/nedic-ljubomir",
     "portrait_credit_sr": "Nepoznati fotograf, oko 1880; iz knjige Srpski pisci (Beograd, 1953).",
     "portrait_credit_en": "Unknown photographer, c. 1880; from Srpski pisci (Belgrade, 1953)",
-    "portrait_license_sr": "Javno vlasništvo (PD-Serbia, prema Wikimedia Commons)",
-    "portrait_license_en": "Public domain (PD-Serbia, according to Wikimedia Commons)",
     "biography_links": [
       {
         "url": "https://www.enciklopedija.hr/clanak/nedic-ljubomir",
@@ -717,12 +729,9 @@
     "portrait_path": "art/authors/mihailo-petrovic-alas.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Mihailo_Petrovic.jpg",
     "portrait_credit": "Istorijska fotografija iz 1905. godine; autor nije naveden.",
-    "portrait_license": "Public domain in the United States (Commons PD-US)",
     "lifespan_source_url": "https://www.sanu.ac.rs/izlozba-bsanu-mihailo-petrovic-alas/",
     "portrait_credit_sr": "Istorijska fotografija iz 1905. godine; autor nije naveden.",
     "portrait_credit_en": "Historical photograph from 1905; photographer not identified.",
-    "portrait_license_sr": "Javno vlasništvo u SAD (oznaka PD-US na Wikimedia Commons)",
-    "portrait_license_en": "Public domain in the United States (Wikimedia Commons PD-US mark)",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/izlozba-bsanu-mihailo-petrovic-alas/",
@@ -763,12 +772,12 @@
     "portrait_path": "art/authors/milan-kujundzic-aberdar.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Milan_Kujund%C5%BEic_Aberdar.pdf",
     "portrait_credit": "Unknown photographer, Znameniti Srbi 19. veka, vol. III (1904); Belgrade City Library, Local History Department. Rendered from historical portrait PDF without alteration.",
-    "portrait_license": "Public domain (PD-Serbia; published in 1904, also public domain in the United States); Commons structured data additionally lists CC BY-SA 4.0.",
+    "portrait_license": "CC BY-SA 4.0",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/kujundzic-milan/",
     "portrait_credit_sr": "Nepoznati fotograf, Znameniti Srbi 19. veka, III tom (1904); Biblioteka grada Beograda, Zavičajno odeljenje",
     "portrait_credit_en": "Unknown photographer, Distinguished Serbs of the 19th Century, vol. III (1904); Belgrade City Library, Local History Department",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
+    "portrait_license_sr": "CC BY-SA 4.0",
+    "portrait_license_en": "CC BY-SA 4.0",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/kujundzic-milan/",
@@ -810,7 +819,7 @@
       "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez viki-formatiranja.",
       "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
     },
-    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "author": "Pavle Popović",
@@ -819,12 +828,9 @@
     "portrait_path": "art/authors/pavle-popovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pavle_Popovi%C4%87_(cropped).png",
     "portrait_credit": "Nepoznati fotograf, 7. januar 1909; Arhiv Srbije, Kultura Srba u Dubrovniku 1790–2010 (Beograd, 2012); izrez sa Wikimedia Commons.",
-    "portrait_license": "Javno vlasništvo (Public Domain Mark 1.0; PD-old-70-expired)",
     "lifespan_source_url": "https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/",
     "portrait_credit_sr": "Nepoznati fotograf, 7. januar 1909; Arhiv Srbije, Kultura Srba u Dubrovniku 1790–2010 (Beograd, 2012); izrez sa Wikimedia Commons.",
     "portrait_credit_en": "Unknown photographer, 7 January 1909; Archives of Serbia, Kultura Srba u Dubrovniku 1790–2010 (Belgrade, 2012); crop by Wikimedia Commons",
-    "portrait_license_sr": "Javno vlasništvo (Public Domain Mark 1.0; PD-old-70-expired)",
-    "portrait_license_en": "Public domain (Public Domain Mark 1.0; PD-old-70-expired)",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/",
@@ -864,12 +870,9 @@
     "portrait_path": "art/authors/petar-kocic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Petar_Ko%C4%8Di%C4%87.jpg",
     "portrait_credit": "Nepoznati fotograf; kalendar Vardar (1911), Zavičajno odeljenje Biblioteke grada Beograda.",
-    "portrait_license": "Javno vlasništvo (PD-Serbia; fotografija objavljena 1911)",
     "lifespan_source_url": "https://arhivalije.nb.rs/index.php/kfcy-edac-3crf%3Bisaar?sf_culture=sr",
     "portrait_credit_sr": "Nepoznati fotograf; kalendar Vardar (1911), Zavičajno odeljenje Biblioteke grada Beograda.",
     "portrait_credit_en": "Unknown photographer; Vardar calendar (1911), Local History Department of Belgrade City Library",
-    "portrait_license_sr": "Javno vlasništvo (PD-Serbia; fotografija objavljena 1911)",
-    "portrait_license_en": "Public domain (PD-Serbia; photograph published 1911)",
     "biography_links": [
       {
         "url": "https://arhivalije.nb.rs/index.php/kfcy-edac-3crf%3Bisaar?sf_culture=sr",
@@ -909,12 +912,9 @@
     "portrait_path": "art/authors/stanislav-vinaver.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Stanislav_Vinaver_2016_stamp_of_Serbia.jpg",
     "portrait_credit": "Pošta Srbije, prigodna poštanska marka povodom 125 godina od rođenja Stanislava Vinavera (9. novembar 2016); M. Kalezić, dizajn. Prikaz cele marke, ne arhivska fotografija.",
-    "portrait_license": "Javno vlasništvo prema srpskom Zakonu o autorskom i srodnim pravima (PD-SerbiaGov, oznaka na Wikimedia Commons).",
     "lifespan_source_url": "https://pseudonimi.unilib.rs/pregled/auth-10672231",
     "portrait_credit_sr": "Pošta Srbije, prigodna poštanska marka povodom 125 godina od rođenja Stanislava Vinavera (9. novembar 2016); M. Kalezić, dizajn. Prikaz cele marke, ne arhivska fotografija.",
     "portrait_credit_en": "Pošta Srbije, commemorative stamp marking the 125th anniversary of Stanislav Vinaver’s birth (9 November 2016); designed by M. Kalezić. Full stamp, not an archival photograph.",
-    "portrait_license_sr": "Javno vlasništvo prema srpskom Zakonu o autorskom i srodnim pravima (PD-SerbiaGov, oznaka na Wikimedia Commons).",
-    "portrait_license_en": "Public domain under the Serbian Copyright and Related Rights Act (PD-SerbiaGov, as tagged on Wikimedia Commons).",
     "biography_links": [
       {
         "url": "https://pseudonimi.unilib.rs/pregled/auth-10672231",
@@ -954,12 +954,9 @@
     "portrait_path": "art/authors/stojan-novakovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Stojan_Novakovi%C4%87,_portrait_by_Uro%C5%A1_Predi%C4%87.jpg",
     "portrait_credit": "Uroš Predić (1857–1953), portrait of Stojan Novaković, source SANU; Commons marks publication before 1929.",
-    "portrait_license": "Public domain",
     "lifespan_source_url": "https://www.sanu.ac.rs/en/member/novakovic-stojan/",
     "portrait_credit_sr": "Урош Предић, портрет Стојана Новаковића; извор САНУ",
     "portrait_credit_en": "Uroš Predić, portrait of Stojan Novaković; source SASA",
-    "portrait_license_sr": "Јавно власништво",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/en/member/novakovic-stojan/",
@@ -1000,8 +997,7 @@
       "excerpt": true,
       "extract_note_sr": "Одабрана два пасуса из наведеног извора, без вики-форматирања.",
       "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
-    },
-    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
   },
   {
     "author": "Svetozar Marković",
@@ -1010,12 +1006,9 @@
     "portrait_path": "art/authors/svetozar-markovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Svetozar_Markovic.jpg",
     "portrait_credit": "Ferenc Haske (crtež) i Zsigmond Pollák (drvorez); Orao (1876), digitalizovala Narodna biblioteka Srbije.",
-    "portrait_license": "Javno vlasništvo (PD-Serbia; objavljeno 1876)",
     "lifespan_source_url": "https://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=1298",
     "portrait_credit_sr": "Ferenc Haske (crtež) i Zsigmond Pollák (drvorez); Orao (1876), digitalizovala Narodna biblioteka Srbije.",
     "portrait_credit_en": "Ferenc Haske (drawing), Zsigmond Pollák (wood engraving); Orao (1876), digitised by the National Library of Serbia",
-    "portrait_license_sr": "Javno vlasništvo (PD-Serbia; objavljeno 1876)",
-    "portrait_license_en": "Public domain (PD-Serbia; published 1876)",
     "biography_links": [
       {
         "url": "https://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=1298",
@@ -1055,12 +1048,9 @@
     "portrait_path": "art/authors/tihomir-djordjevic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Tihomir_%C4%90or%C4%91evi%C4%87_(LJDF_169).jpg",
     "portrait_credit": "Mileta Ž. Rajković, 1900; Narodna biblioteka Srbije, stara srpska fotografija, LJDF 169.",
-    "portrait_license": "CC0 1.0 Universal Public Domain Dedication",
     "lifespan_source_url": "https://www.sanu.ac.rs/izlozba-bsanu-tihomir-djordjevic/",
     "portrait_credit_sr": "Mileta Ž. Rajković, 1900; Narodna biblioteka Srbije, stara srpska fotografija, LJDF 169.",
     "portrait_credit_en": "Mileta Ž. Rajković, 1900; National Library of Serbia, historical Serbian photography, LJDF 169",
-    "portrait_license_sr": "CC0 1.0, ustupljeno javnom domenu",
-    "portrait_license_en": "CC0 1.0 Universal Public Domain Dedication",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/izlozba-bsanu-tihomir-djordjevic/",
@@ -1099,15 +1089,12 @@
     "death": "1899",
     "portrait_path": "art/authors/vasa-pelagic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vasa_Pelagic.jpg",
-    "portrait_credit": "Historical photograph, photographer unidentified, reproduced in Komunisti Jugoslavije 1919–1979 (Belgrade: Eksport pres, 1979); Commons marks original public domain including US publication before 1931. Unmodified original 2013 upload used.",
-    "portrait_license": "Public domain (Commons PD-old-70 / PD-US-expired)",
+    "portrait_credit": "Historical photograph, unknown photographer; reproduced in Komunisti Jugoslavije 1919–1979 (Belgrade, 1979), Wikimedia Commons",
     "lifespan_source_url": "https://www.enciklopedija.hr/Clanak/pelagic-vasa?handler=ButtonSnimi",
     "lifespan_note_sr": "Godina rođenja navodi se kao 1833. (Hrvatska enciklopedija) ili 1838. (Muzej Jugoslavije i COBISS); ovde su navedene obe.",
     "lifespan_note_en": "Birth year is given as 1833 by the Croatian Encyclopaedia, and 1838 by the Museum of Yugoslavia and COBISS; both are retained here.",
     "portrait_credit_sr": "Istorijska fotografija, nepoznati autor; reprodukovana u Komunisti Jugoslavije 1919–1979 (Beograd, 1979), Vikimedijina ostava",
     "portrait_credit_en": "Historical photograph, unknown photographer; reproduced in Komunisti Jugoslavije 1919–1979 (Belgrade, 1979), Wikimedia Commons",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "biography_links": [
       {
         "url": "https://muzej-jugoslavije.org/rs/art/pesma-vase-pelagica/",
@@ -1157,12 +1144,9 @@
     "portrait_path": "art/authors/veselin-cajkanovic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Veselin_Cajkanovic.jpg",
     "portrait_credit": "Nepoznati fotograf, 1930-e; fotografija iz knjige (naslov nije naveden na Wikimedia Commons).",
-    "portrait_license": "Javno vlasništvo (PD-Serbia, prema Wikimedia Commons)",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/cajkanovic-veselin/",
     "portrait_credit_sr": "Nepoznati fotograf, 1930-e; fotografija iz knjige (naslov nije naveden na Wikimedia Commons).",
     "portrait_credit_en": "Unknown photographer, 1930s; book photograph (title not specified by Wikimedia Commons)",
-    "portrait_license_sr": "Javno vlasništvo (PD-Serbia, prema Wikimedia Commons)",
-    "portrait_license_en": "Public domain (PD-Serbia, according to Wikimedia Commons)",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/clan/cajkanovic-veselin/",
@@ -1202,12 +1186,9 @@
     "portrait_path": "art/authors/vuk-stefanovic-karadzic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vuk_Karad%C5%BEi%C4%87,_Aksentije_Marodi%C4%87_(1863).jpg",
     "portrait_credit": "Aksentije Marodić, portret Vuka Karadžića (1863), ulje na platnu; Muzej Vuka i Dositeja, Beograd / Narodni muzej Srbije.",
-    "portrait_license": "Javno vlasništvo (Public Domain Mark 1.0; PD-old-100)",
     "lifespan_source_url": "https://enciklopedija.hr/clanak/karadzic-vuk-stefanovic",
     "portrait_credit_sr": "Aksentije Marodić, portret Vuka Karadžića (1863), ulje na platnu; Muzej Vuka i Dositeja, Beograd / Narodni muzej Srbije.",
     "portrait_credit_en": "Aksentije Marodić, portrait of Vuk Karadžić (1863), oil on canvas; Museum of Vuk and Dositej, Belgrade / National Museum of Serbia",
-    "portrait_license_sr": "Javno vlasništvo (Public Domain Mark 1.0; PD-old-100)",
-    "portrait_license_en": "Public domain (Public Domain Mark 1.0; PD-old-100)",
     "biography_links": [
       {
         "url": "https://enciklopedija.hr/clanak/karadzic-vuk-stefanovic",
@@ -1249,9 +1230,6 @@
     "portrait_credit": "Zaharije Orfelin, prikaz iz Kaligrafije (1778), na izvoru označen kao autoportret.",
     "portrait_credit_sr": "Zaharije Orfelin, prikaz iz Kaligrafije (1778), na izvoru označen kao autoportret.",
     "portrait_credit_en": "Zaharije Orfelin, figure from his Calligraphy (1778), described as a self-portrait by the source.",
-    "portrait_license": "Public domain",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
     "lifespan_source_url": "https://pseudonimi.unilib.rs/browse/auth-7285863",
     "biography_links": [
       {
@@ -1302,12 +1280,9 @@
     "portrait_path": "art/authors/djura-danicic.jpg",
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:%C4%90uro_Dani%C4%8Di%C4%87.jpg",
     "portrait_credit": "Nepoznati autor, portret Đure Daničića; Muzej Vojvodine (dozvola potvrđena VRT #2018092810003645).",
-    "portrait_license": "Javno vlasništvo (PD-Serbia, potvrđena VRT dozvola na Wikimedia Commons)",
     "lifespan_source_url": "https://www.sanu.ac.rs/izlozba-djuro-danicic-odanost-jeziku/",
     "portrait_credit_sr": "Nepoznati autor, portret Đure Daničića; Muzej Vojvodine (dozvola potvrđena VRT #2018092810003645).",
     "portrait_credit_en": "Unknown artist, portrait of Đura Daničić; Museum of Vojvodina (permission verified by VRT #2018092810003645)",
-    "portrait_license_sr": "Javno vlasništvo (PD-Serbia, potvrđena VRT dozvola na Wikimedia Commons)",
-    "portrait_license_en": "Public domain (PD-Serbia, VRT permission verified on Wikimedia Commons)",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/izlozba-djuro-danicic-odanost-jeziku/",

@@ -24,7 +24,7 @@ const pageArt=new Map();
 const fixedFooterArt={pojmovi:'predic-vesela-braca',polemike:'jovanovic-takovo'};
 const reservedArtworkIds=new Set(Object.values(fixedFooterArt));
 const landscapeArt=a=>Number(a.width)>Number(a.height)&&Number(a.height)>0;
-const validArt=a=>a&&typeof a.id==='string'&&/^[a-z0-9-]+$/.test(a.id)&&typeof a.path==='string'&&/^art\/(?:design\/(?:gallery\/)?|authors\/)[a-z0-9-]+\.jpg$/.test(a.path)&&a.artist&&a.title_sr&&a.title_en&&a.year&&a.source_url&&a.license_url;
+const validArt=a=>a&&typeof a.id==='string'&&/^[a-z0-9-]+$/.test(a.id)&&typeof a.path==='string'&&/^art\/(?:design\/(?:gallery\/)?|authors\/)[a-z0-9-]+\.jpg$/.test(a.path)&&a.artist&&a.title_sr&&a.title_en&&a.year&&a.source_url;
 const fallbackArt={id:'zica',path:'art/design/zica.jpg',artist:'Đorđe Krstić',title_sr:'Manastir Žiča',title_en:'Žiča Monastery',year:'1881',source_url:'https://commons.wikimedia.org/wiki/File:%C4%90or%C4%91e_Krsti%C4%87_-_Manastir_%C5%BDi%C4%8Da,_1881.jpg',license_url:'https://creativecommons.org/publicdomain/mark/1.0/',width:1440,height:847};
 function selectArtwork(list,random=Math.random){
  const ids=[...new Set(list.map(a=>a.id))],previous=readStored('theoria-art-last',null),saved=readStored('theoria-art-bag',[]);
@@ -37,7 +37,7 @@ function selectArtwork(list,random=Math.random){
  const id=bag.shift();store('theoria-art-bag',bag);store('theoria-art-last',id);
  return list.find(a=>a.id===id)||fallbackArt;
 }
-function artYear(a){if(a.year_sr)return t(a.year_sr,a.year_en);return en?String(a.year):yearPunctuation(String(a.year))}
+function artYear(a){if(a.year_sr)return t(a.year_sr,a.year_en);return en?String(a.year).replace(/^oko /i,'c. '):displaySr(yearPunctuation(String(a.year)))}
 function footerArtwork(){
  const special=designArt.find(a=>a.id===fixedFooterArt[route]);
  const eligible=(designArt.length?designArt:[fallbackArt]).filter(a=>a.id!==chosenArt?.id&&!reservedArtworkIds.has(a.id));
@@ -72,7 +72,7 @@ function balancedArtistColumns(groups,count=3){
  if(ordered.length<=count)return ordered.map(g=>[g]);
  // Each whole artist stays together; choose the best contiguous partition of
  // the alphabetically ordered groups, approximating the height of each list.
- const weight=g=>1.7+g[1].reduce((sum,a)=>sum+1.9+Math.max(0,(String(a.title_sr).length-35)/48)+Math.max(0,(String(a.credit_sr||a.credit||'').length-33)/40)+(a.license!=='Public domain'?1.3:0),0);
+ const weight=g=>1.7+g[1].reduce((sum,a)=>sum+1.9+Math.max(0,(String(a.title_sr).length-35)/48)+Math.max(0,(String(a.credit_sr||a.credit||'').length-33)/40)+(a.license?1.3:0),0);
  const prefix=[0];for(const g of ordered)prefix.push(prefix.at(-1)+weight(g));
  const target=prefix.at(-1)/count;let best=null;
  for(let i=1;i<ordered.length-1;i++)for(let j=i+1;j<ordered.length;j++){
@@ -84,9 +84,9 @@ function balancedArtistColumns(groups,count=3){
 function designArtworkCredits(){
  const items=designArt.length?designArt:[fallbackArt],grouped=new Map();
  for(const a of items){if(!grouped.has(a.artist))grouped.set(a.artist,[]);grouped.get(a.artist).push(a)}
- const artistSection=([artist,rows])=>'<section class="art-artist-group"><h4>'+esc(t(artist,artist))+'</h4><ul>'+[...rows].sort((a,b)=>a.title_sr.localeCompare(b.title_sr,'sr-Latn')).map(a=>'<li>'+link(a.source_url,t(a.title_sr,a.title_en)+' ('+artYear(a)+')')+'<small>'+esc(t(a.credit_sr||a.credit||'Wikimedia Commons',a.credit_en||a.credit||'Wikimedia Commons'))+(a.license&&a.license!=='Public domain'?' · '+link(a.license_url,a.license):'')+'</small>'+(a.license!=='Public domain'&&a.rights_note_sr&&a.rights_note_en?'<small>'+esc(t(a.rights_display_sr||a.rights_note_sr,a.rights_display_en||a.rights_note_en))+'</small>':'')+'</li>').join('')+'</ul></section>';
+ const artistSection=([artist,rows])=>'<section class="art-artist-group"><h4>'+esc(t(artist,artist))+'</h4><ul>'+[...rows].sort((a,b)=>a.title_sr.localeCompare(b.title_sr,'sr-Latn')).map(a=>'<li>'+link(a.source_url,t(a.title_sr,a.title_en)+' ('+artYear(a)+')')+'<small>'+esc(t(a.credit_sr||a.credit||'Wikimedia Commons',a.credit_en||a.credit||'Wikimedia Commons'))+(a.license&&a.license?' · '+link(a.license_url,a.license):'')+'</small>'+(a.license&&a.rights_note_sr&&a.rights_note_en?'<small>'+esc(t(a.rights_display_sr||a.rights_note_sr,a.rights_display_en||a.rights_note_en))+'</small>':'')+'</li>').join('')+'</ul></section>';
  const columns=balancedArtistColumns(grouped).map(groups=>'<div class="design-art-column">'+groups.map(artistSection).join('')+'</div>').join('');
- return '<div class="design-art-credit"><h3>'+t('Slikarstvo','Paintings')+'</h3><p>'+t('Vizuelni identitet sajta zasniva se na srpskom slikarstvu XIX i XX veka: pejzažima, portretima, istorijskim i žanr-scenama. Reprodukcije potiču sa Wikimedia Commons. Uz slike su navedene ustanove ili izvori reprodukcija.','The site’s visual identity draws on nineteenth- and twentieth-century Serbian painting: landscapes, portraits, historical scenes and genre scenes. Reproductions come from Wikimedia Commons. The holding institution or reproduction source is listed with each painting.')+'</p><p>'+link('https://creativecommons.org/publicdomain/mark/1.0/',t('Oznaka javnog vlasništva','Public Domain Mark'))+' · '+t('Za posebno licencirane reprodukcije navedena je odgovarajuća licenca.','Separately licensed reproductions carry their corresponding license.')+'</p><div class="design-art-grid">'+columns+'</div><p><a href="art/design/gallery.json">'+t('Podaci o reprodukcijama','Reproduction metadata')+'</a>'+'</p></div>';
+ return '<div class="design-art-credit"><h3>'+t('Slikarstvo','Paintings')+'</h3><p>'+t('Vizuelni identitet sajta zasniva se na srpskom slikarstvu XIX i XX veka: pejzažima, portretima, istorijskim i žanr-scenama. Reprodukcije potiču sa Wikimedia Commons. Uz slike su navedene ustanove ili izvori reprodukcija.','The site’s visual identity draws on nineteenth- and twentieth-century Serbian painting: landscapes, portraits, historical scenes and genre scenes. Reproductions come from Wikimedia Commons. The holding institution or reproduction source is listed with each painting.')+'</p><div class="design-art-grid">'+columns+'</div><p><a href="art/design/gallery.json">'+t('Podaci o reprodukcijama','Reproduction metadata')+'</a>'+'</p></div>';
 }
 // Serbian interface text is authored in Serbian Latin or Cyrillic. Convert the display
 // only at this boundary; never touch IDs, URL targets, corpus files or evidence quotations.
@@ -113,8 +113,8 @@ function translateScript(value,script){
  if(Array.isArray(value))return value.map(v=>translateScript(v,script));
  if(typeof value!=='string')return value;
  // URLs, source links, Latin alphanumerical abbreviations and formal font/brand names retain their spelling.
- return value.replace(/https?:\/\/[^\s<>"'„“”]+|(?:Wikimedia Commons|Vitae fragmenta|Oleum et opera|Public Domain Mark|PD-(?:Serbia|old(?:-70)?(?:-expired)?)|CC0(?: 1\.0)?)|(?:Knjiga|knjiga|str\.|vek|poglavlje|mitologije|književnosti|spisi|zbornik|Petar|Aleksandar|Milan|Mihailo|Nikola|Stefan|Uroš|Simeon|Pavle|Selim)\s+[IVXLCDM]+|\p{L}[\p{L}\p{M}]*/gu,word=>{
-  if(word.includes('://')||/^(?:Public Domain Mark|PD-|CC0)/.test(word)||word==='Wikimedia Commons'||word==='Vitae fragmenta'||word==='Oleum et opera')return word;
+ return value.replace(/https?:\/\/[^\s<>"'„“”]+|(?:Wikimedia Commons|Marxists Internet Archive|Internet Archive|Google Arts & Culture|World Radio History|The Electrical Experimenter|Vitae fragmenta|Oleum et opera|Public Domain Mark|PD-(?:Serbia|old(?:-70)?(?:-expired)?)|CC0(?: 1\.0)?)|(?:Knjiga|knjiga|str\.|vek|poglavlje|mitologije|književnosti|spisi|zbornik|Petar|Aleksandar|Milan|Mihailo|Nikola|Stefan|Uroš|Simeon|Pavle|Selim)\s+[IVXLCDM]+(?!\p{L})|\p{L}[\p{L}\p{M}]*/gu,word=>{
+  if(word.includes('://')||/^(?:Public Domain Mark|PD-|CC0)/.test(word)||['Wikimedia Commons','Marxists Internet Archive','Internet Archive','Google Arts & Culture','World Radio History','The Electrical Experimenter'].includes(word)||word==='Vitae fragmenta'||word==='Oleum et opera')return word;
   const numeral=word.match(/^(.+?)(\s+[IVXLCDM]+)$/);
   if(numeral)return translateScript(numeral[1],script)+numeral[2];
   return script==='Cyrl'?latinWordToCyrillic(word):cyrillicWordToLatin(word);
@@ -141,11 +141,16 @@ const categorySr={
  'Literary history and methodology':'Istorija književnosti i metodologija','Literary theory and history':'Teorija i istorija književnosti',
  'Folklore and poetics':'Folklor i poetika','Social thought and education':'Društvena misao i obrazovanje',
  'Intellectual history':'Intelektualna istorija','Dramaturgy':'Dramaturgija',
+ 'Mathematics':'Matematika','Complex analysis':'Kompleksna analiza','Geometry':'Geometrija','Number theory':'Teorija brojeva','Mathematical analysis':'Matematička analiza','Applied mathematics':'Primenjena matematika','Physics':'Fizika','Mechanics':'Mehanika','Astronomy':'Astronomija','Optics':'Optika','Natural sciences':'Prirodne nauke','Biology':'Biologija','Botany':'Botanika','Geology':'Geologija','Chemistry':'Hemija','Medicine':'Medicina','Music theory':'Teorija muzike','Music history':'Istorija muzike','Musicology':'Muzikologija',
 };
 const cat=c=>en?c:displaySr(categorySr[c]||c);
 // Broad subject families share the same original catalogue subcategory keys.
 // A cross-disciplinary subcategory belongs to every applicable family; it is never cloned.
 const categoryTaxonomy=[
+ {id:'@matematika',sr:'Matematika',en:'Mathematics',children:['Mathematics','Complex analysis','Geometry','Number theory','Mathematical analysis','Applied mathematics']},
+ {id:'@fizika',sr:'Fizika i astronomija',en:'Physics and astronomy',children:['Physics','Mechanics','Astronomy','Optics','Applied mathematics']},
+ {id:'@priroda',sr:'Prirodne nauke',en:'Natural sciences',children:['Natural sciences','Biology','Botany','Geology','Chemistry','Medicine','Astronomy']},
+ {id:'@muzika',sr:'Muzika',en:'Music',children:['Music theory','Music history','Musicology']},
  {id:'@filologija',sr:'Filologija',en:'Philology',children:['Philology','Philology and language politics','Philology and language reform','Philology and language polemics','Philology and folklore','Literary criticism and philology']},
  {id:'@folklor',sr:'Folklor',en:'Folklore',children:['Folklore and society','Folklore, myth, religious theory','Folklore and poetics','Philology and folklore']},
  {id:'@knjizevnost',sr:'Nauka o književnosti',en:'Literary studies',children:['Literary criticism','Applied literary criticism','Literary criticism and philology','Literary theory and criticism','Literary theory and aesthetics','Literary theory and history','Literary history','Literary history and methodology','Comparative literature','Dramaturgy','Avant-garde poetics','Enlightenment and poetics','Folklore and poetics','Social and literary theory']},
@@ -228,7 +233,7 @@ function authorMatch(name){
 }
 const portraitPath=p=>{
  const path=typeof p?.portrait_path==='string'?p.portrait_path:'';
- return /^art\/authors\/[a-zA-Z0-9_-]+\.(?:jpe?g|webp|png)$/i.test(path)&&p?.portrait_source_url&&safeUrl(p.portrait_source_url)&&p?.portrait_license?path:'';
+ return /^art\/authors\/[a-zA-Z0-9_-]+\.(?:jpe?g|webp|png)$/i.test(path)&&p?.portrait_source_url&&safeUrl(p.portrait_source_url)?path:'';
 };
 function portraitMarkup(name,p,cls=''){
  const src=portraitPath(p),label=authorLabelByName(name),letters=label.trim().split(/\s+/).filter(Boolean).slice(0,2).map(x=>Array.from(x)[0]).join('');
@@ -238,8 +243,8 @@ function portraitMarkup(name,p,cls=''){
    (src?'<img src="'+esc(src)+'" alt="'+esc(t('Portret: ','Portrait of ')+label)+'" loading="lazy" decoding="async">':'')+'</div>';
 }
 function authorImageCredit(p){
- if(!portraitPath(p))return '';
- const credit=esc(bilingual(p,'portrait_credit')||p.portrait_credit||t('Autor portreta nije naveden','Portrait creator not stated')),licenseLabel=bilingual(p,'portrait_license')||p.portrait_license,isPublic=/public domain|javno vlasništvo|јавнo власништво|јавнo добро|CC0|PDM/i.test(String(p.portrait_license||'')+' '+String(licenseLabel||'')),license=isPublic?(/CC BY-SA 4\.0/i.test(String(p.portrait_license||''))?link('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0'):''):link(p.portrait_license_url,licenseLabel)||esc(licenseLabel);
+ if(!portraitPath(p))return safeUrl(p?.portrait_source_url)?'<p class="portrait-credit">'+link(p.portrait_source_url,t('Izvor portreta','Portrait source'))+'</p>':'';
+ const credit=esc(bilingual(p,'portrait_credit')||p.portrait_credit||t('Autor portreta nije naveden','Portrait creator not stated')),licenseLabel=bilingual(p,'portrait_license')||p.portrait_license,isPublic=!p.portrait_license,license=isPublic?(/CC BY-SA 4\.0/i.test(String(p.portrait_license||''))?link('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0'):''):link(p.portrait_license_url,licenseLabel)||esc(licenseLabel);
  return '<p class="portrait-credit">'+credit+(license?' · '+license:'')+' · '+link(p.portrait_source_url,t('Izvor portreta','Portrait source'))+(safeUrl(p.portrait_identity_source_url)?' · '+link(p.portrait_identity_source_url,t('Datirani snimak','Dated photograph')):'')+'</p>';
 }
 function writerCard(name){
@@ -530,7 +535,7 @@ function externalPartialReadings(w){
 function externalWorkListing(name=''){
  const list=externalWorks.filter(validExternalWork).filter(w=>!name||w.author_latn===name);
  const groups=new Map();for(const w of list){if(!groups.has(w.author_latn))groups.set(w.author_latn,[]);groups.get(w.author_latn).push(w)}
- return '<a href="#pisci">'+t('Svi pisci','All writers')+'</a><h1>'+esc(name?en?name:displaySr(list[0]?.author_sr||name):t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries'))+'</h1><p class="desc">'+t('Celoviti izvori dostupni su na navedenim digitalnim stranicama.','Complete sources are available through the listed digital collections.')+'</p>'+[...groups].map(([author,rows])=>(name?'':'<h2>'+esc(en?author:displaySr(rows[0].author_sr))+'</h2>')+'<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights').replace(/^(?:Izvorni tekst je u javnom vlasništvu\.|Изворни текст је у јавном власништву\.|The original text is in the public domain\.)\s*/i,''))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+'<p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>').join('');
+ return '<a href="#pisci">'+t('Svi pisci','All writers')+'</a><h1>'+esc(name?en?name:displaySr(list[0]?.author_sr||name):t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries'))+'</h1><p class="desc">'+t('Celoviti izvori dostupni su na navedenim digitalnim stranicama.','Complete sources are available through the listed digital collections.')+'</p>'+[...groups].map(([author,rows])=>(name?'':'<h2>'+esc(en?author:displaySr(rows[0].author_sr))+'</h2>')+'<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+'<p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>').join('');
 }
 function indexPage(){
  let content;

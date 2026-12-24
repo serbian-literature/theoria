@@ -1,0 +1,117 @@
+Let φ(z) and ψ(z) be single-valued functions in a domain S bounded by a contour C. Let me take an arbitrary point a in this domain S and suppose that the point a is either an ordinary point, a pole, or an isolated essential point of the functions φ(z) and ψ(z). Thus, for instance, the point a may be an ordinary point of the function φ(z) and an essential point of the function ψ(z), or a pole of the function φ(z) and an essential point of the function ψ(z), or an essential point of both functions, and so forth.
+
+In all three cases the order of the function φ(z) ψ(z) will be an integer.[1] That number is determined by the integral:
+
+J = 1/(2πi) ∫ₖ ([φ(z) ψ(z)]′)/(φ(z) ψ(z)) dz.
+
+This integral is taken around the circumference of an infinitesimally small circle whose centre is the point a. Clearly, this integral may be resolved into the sum of the following two integrals:
+
+J = 1/(2πi) ∫ₖ φ′(z)/φ(z) dz + 1/(2πi) ∫ₖ ψ′(z)/ψ(z) dz.
+
+This means that the order of the product of any two single-valued functions is represented by the sum of the orders of those functions.[2] From this theorem it follows immediately that the functions φ(z) and φ(z) ψ(z) have the same order at the point a, if the order of the function ψ(z) at that point is zero. Thus, when the order of a function at a given point is sought, it is often unnecessary to find the residue of the logarithmic derivative of that function; instead one may find the residues of the logarithmic derivatives of much simpler functions.
+
+Let, for example,
+
+f(z) = z e^(1/z)/(1 + z).
+
+The point z = 0 is an essential point of this function, and its order at the point z = 0 is represented by the number 1, since
+
+f′(z)/f(z) = −1 + z − z² + … + 1/z − 1/z².
+
+This can be confirmed very easily by bearing in mind the rule just mentioned. For the function
+
+1/(1 + z)
+
+the point z = 0 is clearly neither a zero nor any kind of singularity. The order of this function at that point is therefore exactly = 0. We shall accordingly leave this function out of consideration for the moment. This means that the order of the function f(z) will be precisely the same as that of the function z e^(1/z), and the order of that function is represented by the number 1, since at that point the order of the function φ(z) = z is clearly = 1, whereas the order of the function ψ(z) = e^(1/z) is clearly = 0, because
+
+(e^(1/z))′/e^(1/z) = −1/z².
+
+Now let
+
+f(z) = φ(z)/ψ(z).
+
+Then
+
+f′(z)/f(z) = φ′(z)/φ(z) − ψ′(z)/ψ(z),
+
+and hence also
+
+1/(2πi) ∫ₖ f′(z)/f(z) dz = 1/(2πi) ∫ₖ φ′(z)/φ(z) dz − 1/(2πi) ∫ₖ ψ′(z)/ψ(z) dz,
+
+that is, the order of the quotient of any two single-valued functions is represented by the difference of the orders of those functions.
+
+This theorem can also be applied to the point at infinity. If, namely, the point z = ∞ were either an ordinary point, a pole, or an essential point of the functions φ(z) and ψ(z), then we would obtain its order as follows. We shall replace z by 1/ζ and take
+
+φ′(z)/φ(z) = F(z),        ψ′(z)/ψ(z) = Φ(z).
+
+The order of the function φ(z)/ψ(z) at the point z = ∞ will then be represented by the following difference of integrals:
+
+1/(2πi) ∫ −1/ζ² F(1/ζ) dζ − 1/(2πi) ∫ −1/ζ² Φ(1/ζ) dζ,
+
+that is to say, by this difference of integrals:
+
+1/(2πi) ∫ 1/ζ² Φ(1/ζ) dζ − 1/(2πi) ∫ 1/ζ² F(1/ζ) dζ,
+
+which is precisely what we asserted. Thus, if the order of the function φ(z) at the point z = a is represented by the number m, and the order of the function ψ(z) by the number n, then the order of the function φ(z)/ψ(z) will be the number m − n, and the order of the function ψ(z)/φ(z) will be the number n − m.
+
+The orders of the functions f(z) and 1/f(z) are therefore equal even at essential points, but opposite in sign. Thus, for instance, the order of the function
+
+f(z) = (1 + z)/(z e^(1/z))
+
+at the essential point z = 0 would be expressed by the number −1. Accordingly, we may assert the following: if the order of a function f(z) at one of its ordinary points or essential points is expressed by zero, then at that point the order of the function 1/f(z) is likewise = 0.
+
+Let us now take two single-valued functions φ(z) and ψ(z) again, and suppose that these functions have the same order at all points of a region enclosed by the contour C. Then at every point of that region we shall have
+
+1/(2πi) ∫ φ′(z)/φ(z) dz − 1/(2πi) ∫ ψ′(z)/ψ(z) dz = 0,
+
+that is,
+
+∫ (φ′(z)/φ(z) − ψ′(z)/ψ(z)) dz = 0.
+
+Let us now suppose that the function
+
+f(z) = φ′(z)/φ(z) − ψ′(z)/ψ(z)
+
+is holomorphic in the domain now under consideration; the function can then be expanded into a series in that domain by Taylor's formula. If, therefore,
+
+u = φ(z)/ψ(z),
+
+it follows that
+
+d log u/dz = f(z)
+
+or
+
+log u = ∫ f(z) dz.
+
+Since the function f(z) is holomorphic, the last integral will also represent a function holomorphic in the domain bounded by the contour C. Denoting this function by g(z), we may accordingly say that the function g(z) will have the character of an entire function in the stated domain. We have thus obtained the following theorem:
+
+Theorem. If the functions φ(z) and ψ(z) have the same order at all points of a domain S, and if the difference between their logarithmic derivatives is holomorphic, then the logarithm of the quotient of those functions will be a holomorphic function at all points of the domain S, even if those points are essential points of the functions φ(z) and ψ(z).
+
+Let us now return to the function g(z). Since
+
+log u = g(z),
+
+we shall have
+
+u = e^(g(z)).
+
+On the other hand,
+
+u = φ(z)/ψ(z),
+
+and when these two formulas are considered together, it is evident that
+
+φ(z) = ψ(z) e^(g(z)).    (1)
+
+This formula establishes the following theorem:
+
+Theorem. When, for two single-valued functions φ(z) and ψ(z), even if they are not meromorphic, the difference between the logarithmic derivatives of those functions is holomorphic at all points of a domain S, then the two functions differ only by a factor e^(g(z)), where g(z) denotes a function holomorphic in the domain S.
+
+This theorem thus embraces not only all single-valued meromorphic functions but also, in general, all other transcendental functions, and in this respect it should be regarded as a generalisation of a fundamental theorem familiar from the theory of meromorphic functions.[3] How formula (1) will relate to Weierstrass's theory of “primary factors” and to the well-known Mittag-Leffler theorem we shall demonstrate on another occasion.
+
+[1] Weierstrass. Zur Theorie der eindeutigen analyt. Functionen, Werke, vol. II, p. 77, and my paper published in volume 139 of the Rad of the Yugoslav Academy under the title “O ostacima jednogranih funkcija” [On the residues of single-valued functions], p. 29.
+
+[2] If the functions φ(z) and ψ(z) were meromorphic in the domain S, this rule would be self-evident. See Hoüel, Calcul infinitésimal, vol. III, p. 296.
+
+[3] Weierstrass: Zur Theorie etc., Werke II, p. 98; and Forsyth: Theory of functions of a complex variable, pp. 80–81.
