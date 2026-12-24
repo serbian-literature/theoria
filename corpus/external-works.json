@@ -4338,5 +4338,99 @@
         "label_en": "1880 edition (695 pp.)"
       }
     ]
+  },
+  {
+    "id": "ia-ruvarac-odlomci-1896",
+    "author_latn": "Ilarion Ruvarac",
+    "author_sr": "Иларион Руварац",
+    "birth": 1832,
+    "death": 1905,
+    "title_sr": "Одломци о грофу Ђорђу Бранковићу и Арсенију Црнојевићу патријарху: с три излета о такозваној великој сеоби српског народа",
+    "title_en": "Fragments on Count Đorđe Branković and Patriarch Arsenije Crnojević, with Three Excursions on the So-called Great Migration of the Serbian People",
+    "year": 1896,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "History",
+    "institution_sr": "Библиотека Универзитета у Торонту / Internet Archive",
+    "institution_en": "University of Toronto Library / Internet Archive",
+    "source_url": "https://archive.org/details/odlomciogrofuoru00ruvauoft",
+    "rights_sr": "Историјско издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The historical edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete institutional source edition verified",
+    "edition": "Београд: Државна штампарија Краљевине Србије, 1896.",
+    "links": [
+      {
+        "url": "https://archive.org/details/odlomciogrofuoru00ruvauoft",
+        "label_sr": "Цело изворно издање (1896)",
+        "label_en": "Complete original edition (1896)"
+      }
+    ]
+  },
+  {
+    "id": "ia-tomic-deset-godina-1902",
+    "author_latn": "Jovan Tomić",
+    "author_sr": "Јован Томић",
+    "birth": 1869,
+    "death": 1932,
+    "title_sr": "Десет година из историје српског народа и цркве под Турцима (1683–1693)",
+    "title_en": "Ten Years in the History of the Serbian People and Church under Ottoman Rule (1683–1693)",
+    "year": 1902,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "History",
+    "institution_sr": "Библиотека Универзитета у Торонту / Internet Archive",
+    "institution_en": "University of Toronto Library / Internet Archive",
+    "source_url": "https://archive.org/details/desetgodinaizist00tomiuoft",
+    "rights_sr": "Историјско издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The historical edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete institutional source edition verified",
+    "edition": "Београд: Државна штампарија Краљевине Србије, 1902. Прештампано из Гласника Православне цркве 1901–1902.",
+    "links": [
+      {
+        "url": "https://archive.org/details/desetgodinaizist00tomiuoft",
+        "label_sr": "Цело изворно издање (1902)",
+        "label_en": "Complete original edition (1902)"
+      }
+    ]
+  },
+  {
+    "id": "unilib-vulovic-njegus",
+    "author_latn": "Svetislav Vulović",
+    "author_sr": "Светислав Вуловић",
+    "birth": 1847,
+    "death": 1898,
+    "title_sr": "Петар Петровић Његуш, песник српски",
+    "title_en": "Petar Petrović Njeguš, Serbian Poet",
+    "year": 1877,
+    "type": "studija",
+    "type_sr": "Студија",
+    "type_en": "Study",
+    "category": "Literary criticism and theory",
+    "institution_sr": "Универзитетска библиотека „Светозар Марковић“ — Претражива дигитална библиотека",
+    "institution_en": "University Library Svetozar Marković — Searchable Digital Library",
+    "source_url": "https://pretraziva.rs/prikaz/godisnjica-nikole-cupica/1877-01-01/386",
+    "rights_sr": "Историјско издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The historical edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete institutional source edition verified",
+    "edition": "Годишњица Николе Чупића, I (1877); каснија расправа VII (1885), стр. 336–385.",
+    "links": [
+      {
+        "url": "https://pretraziva.rs/prikaz/godisnjica-nikole-cupica/1877-01-01/386",
+        "label_sr": "Прва објава (1877), почетак текста",
+        "label_en": "First publication (1877), beginning of text"
+      },
+      {
+        "url": "https://pretraziva.rs/pregled/godisnjica-nikole-cupica/1877-01-01",
+        "label_sr": "Цео том (1877)",
+        "label_en": "Complete volume (1877)"
+      },
+      {
+        "url": "https://pretraziva.rs/pregled/godisnjica-nikole-cupica/1885-01-01",
+        "label_sr": "Каснија расправа (1885), цео том",
+        "label_en": "Later study (1885), complete volume"
+      }
+    ]
   }
 ]

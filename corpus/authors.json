@@ -1294,8 +1294,7 @@
       "translation_type": "machine",
       "citation_only": true
     },
-    "author_sr": "Иларион Руварац",
-    "person_only": true
+    "author_sr": "Иларион Руварац"
   },
   {
     "author": "Isidora Sekulić",
@@ -2134,7 +2133,6 @@
     "author_sr": "Јован Томић",
     "birth": "1869",
     "death": "1932",
-    "person_only": true,
     "portrait_path": "art/authors/jovan-n-tomic-facsimile.jpg",
     "portrait_blob_sha": "d3d738799ffb41b2d389d59dc9a9a149188c2392",
     "portrait_source_url": "https://archive.org/details/desetgodinaizist00tomiuoft/page/n4/mode/1up",
@@ -4063,8 +4061,7 @@
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
     },
-    "author_sr": "Светислав Вуловић",
-    "person_only": true
+    "author_sr": "Светислав Вуловић"
   },
   {
     "author": "Svetozar Marković",

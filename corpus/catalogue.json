@@ -59852,7 +59852,10 @@
     "notes_en": [],
     "ocr_uncertain": true,
     "historical_script": false,
-    "original_language": "sr"
+    "original_language": "sr",
+    "chapter_manifest": "corpus/chapters/T468.json",
+    "chapter_manifest_sha256": "1704a7c8aaf75b17a1bd5b59220fe62f85166bea9dd442bc6f6229d455d3bfd3",
+    "chapter_count": 10
   },
   {
     "id": "T469",
@@ -59924,7 +59927,10 @@
     "notes_en": [],
     "ocr_uncertain": true,
     "historical_script": false,
-    "original_language": "sr"
+    "original_language": "sr",
+    "chapter_manifest": "corpus/chapters/T469.json",
+    "chapter_manifest_sha256": "d0b113989881b0534b9c2d0e974a192e575da54bf8051594f6d7bc15e5aca157",
+    "chapter_count": 11
   },
   {
     "id": "T470",
@@ -60335,6 +60341,9 @@
     "ocr_uncertain": true,
     "historical_script": true,
     "preserve_original_script": true,
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "chapter_manifest": "corpus/chapters/T472.json",
+    "chapter_manifest_sha256": "a011415248c655892157a4b38d4e3b96c9b769daf68d28001e316b61009cb4be",
+    "chapter_count": 18
   }
 ]
