@@ -631,3 +631,7 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 /* Abridged bilingual readings have a scope badge, not a complete-translation badge. */
 .badge.abridged-edition{background:#f3eadc;color:#76552c;border-color:#d2b48c}
 .reader-abridged-notice{text-align:center;color:var(--muted);font-size:.85rem;margin:10px 0}
+
+/* Full control focus, not an outline limited to the editable text. */
+.field{min-width:0}.field input{flex:1;min-width:0;width:100%;height:100%;outline:none}.field input:focus-visible{outline:none}.field:focus-within{outline:2px solid #a55a2c;outline-offset:2px}.field>svg{flex:none}
+.work-view-toggle .external-view-link{display:inline-flex;align-items:center;justify-content:center;padding:7px 14px;border-radius:3px;font-size:.9rem;text-decoration:none;color:var(--ink,#243a33);border-left:1px solid var(--line)}.work-view-toggle .external-view-link:hover{background:#fff8e8}.work-view-toggle{max-width:100%;flex-wrap:wrap}@media(max-width:650px){.work-view-toggle .external-view-link{border-left:0;border-top:1px solid var(--line);flex-basis:100%;justify-content:flex-start}.work-view-toggle{width:100%}}
