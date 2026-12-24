@@ -434,11 +434,11 @@
     "credit": "Museum of Rudnik and Takovo Region, Gornji Milanovac",
     "credit_sr": "Muzej rudničko-takovskog kraja, Gornji Milanovac",
     "credit_en": "Museum of Rudnik and Takovo Region, Gornji Milanovac",
-    "width": 1450,
-    "height": 966,
+    "width": 3200,
+    "height": 2133,
     "landscape": true,
-    "rights_note_sr": "Reprodukciju je ustupio Muzej rudničko-takovskog kraja u okviru programa stažiranja Vikimedije Srbije; dozvola je potvrđena u sistemu VRT. Digitalna reprodukcija je smanjena i kompresovana bez kadriranja; prikaz na sajtu može biti kadriran.",
-    "rights_note_en": "Reproduction donated by the Museum of Rudnik and Takovo Region as part of Wikimedia Serbia’s Wikipedian in Residence program, with VRT-confirmed permission. The digital copy was resized and compressed without cropping; the website display may be cropped."
+    "rights_note_sr": "Reprodukciju je ustupio Muzej rudničko-takovskog kraja u okviru programa stažiranja Vikimedije Srbije; dozvola je potvrđena u sistemu VRT. Digitalna reprodukcija je kompresovana bez kadriranja; prikaz na sajtu može biti kadriran.",
+    "rights_note_en": "Reproduction donated by the Museum of Rudnik and Takovo Region as part of Wikimedia Serbia’s Wikipedian in Residence programme, with VRT-confirmed permission. The digital copy was compressed without cropping; display on the site may be cropped."
   },
   {
     "id": "portrait-bogdan-popovic",
@@ -540,8 +540,8 @@
     "credit": "National Museum of Serbia",
     "credit_sr": "Narodni muzej Srbije",
     "credit_en": "National Museum of Serbia",
-    "width": 1450,
-    "height": 969,
+    "width": 3200,
+    "height": 2139,
     "landscape": true
   },
   {
@@ -855,5 +855,22 @@
     "credit": "National Museum of Serbia, Joca Vujić Collection",
     "rights_note_sr": "Verna digitalna reprodukcija dvodimenzionalnog dela u javnom domenu; izvor reprodukcije naveden na stranici Wikimedia Commons.",
     "rights_note_en": "Faithful reproduction of two-dimensional public-domain artwork; Public Domain Mark 1.0; Commons file attributes image to Snežana V. Mišić, Slikarstvo Đure Jakšića (University of Belgrade, 2017). No crop, retouch or AI generation."
+  },
+  {
+    "id": "predic-mali-filozof",
+    "path": "art/design/gallery/predic-mali-filozof.jpg",
+    "artist": "Uroš Predić",
+    "title_sr": "Mali filozof",
+    "title_en": "Little Philosopher",
+    "year": "1888",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Predi%C4%87_-_Mali_filozof%2C_1888.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "National Museum of Serbia",
+    "credit_sr": "Narodni muzej Srbije",
+    "credit_en": "National Museum of Serbia",
+    "width": 1284,
+    "height": 1755,
+    "landscape": false
   }
 ]

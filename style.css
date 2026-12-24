@@ -547,3 +547,10 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .design-art-grid h4{break-after:avoid-column;margin:0 0 6px}
 .design-art-grid li{break-inside:avoid-column}
 @media(max-width:620px){.design-art-grid{columns:1;column-rule:none}.design-art-grid>section{margin-bottom:17px}}
+
+.project-intro{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(220px,.75fr);gap:clamp(20px,4vw,48px);align-items:start}
+.project-intro .project-description{max-width:none}
+.about-art{margin:0;min-width:0;justify-self:end;max-width:330px}
+.about-art img{display:block;width:100%;height:auto;box-shadow:0 4px 15px #35291c30;border:1px solid var(--line)}
+.about-art figcaption,.search-art figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:9px;font-size:.84rem;line-height:1.4}
+@media(max-width:760px){.project-intro{grid-template-columns:1fr}.about-art{justify-self:center;max-width:min(300px,100%)}}

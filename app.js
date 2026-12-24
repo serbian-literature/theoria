@@ -21,6 +21,8 @@ const textCache=new Map();
 // gives a different painting on each fresh document load, without repeats until exhausted.
 let designArt=[],chosenArt=null;
 const pageArt=new Map();
+const fixedFooterArt={pojmovi:'predic-vesela-braca',polemike:'jovanovic-takovo'};
+const reservedArtworkIds=new Set(Object.values(fixedFooterArt));
 const landscapeArt=a=>Number(a.width)>Number(a.height)&&Number(a.height)>0;
 const validArt=a=>a&&typeof a.id==='string'&&/^[a-z0-9-]+$/.test(a.id)&&typeof a.path==='string'&&/^art\/(?:design\/(?:gallery\/)?|authors\/)[a-z0-9-]+\.jpg$/.test(a.path)&&a.artist&&a.title_sr&&a.title_en&&a.year&&a.source_url&&a.license_url;
 const fallbackArt={id:'zica',path:'art/design/zica.jpg',artist:'Đorđe Krstić',title_sr:'Manastir Žiča',title_en:'Žiča Monastery',year:'1881',source_url:'https://commons.wikimedia.org/wiki/File:%C4%90or%C4%91e_Krsti%C4%87_-_Manastir_%C5%BDi%C4%8Da,_1881.jpg',license_url:'https://creativecommons.org/publicdomain/mark/1.0/',width:1440,height:847};
@@ -37,10 +39,11 @@ function selectArtwork(list,random=Math.random){
 }
 function artYear(a){if(a.year_sr)return t(a.year_sr,a.year_en);return en?String(a.year):yearPunctuation(String(a.year))}
 function footerArtwork(){
- const eligible=(designArt.length?designArt:[fallbackArt]).filter(a=>a.id!==chosenArt?.id);
+ const special=designArt.find(a=>a.id===fixedFooterArt[route]);
+ const eligible=(designArt.length?designArt:[fallbackArt]).filter(a=>a.id!==chosenArt?.id&&!reservedArtworkIds.has(a.id));
  const sharp=eligible.filter(a=>landscapeArt(a)&&Number(a.width)>=1200&&Number(a.height)>=550);
  const pool=sharp.length>=8?sharp:eligible;
- const primary=['dela','pisci','kategorije','pojmovi','polemike','pretraga','o','sacuvano'];
+ const primary=['dela','pisci','kategorije','pretraga','o','sacuvano'];
  const top=primary.includes(route), page=top?route:route+'/'+key;
  const reserved=pool.slice(0,primary.length);
  if(top&&reserved[primary.indexOf(route)])pageArt.set(page,reserved[primary.indexOf(route)].id);
@@ -52,12 +55,17 @@ function footerArtwork(){
   const chosen=choices[Math.floor(Math.random()*choices.length)]||pool[0]||fallbackArt;
   pageArt.set(page,chosen.id);
  }
- const a=pool.find(a=>a.id===pageArt.get(page))||fallbackArt;
+ const a=(special&&special.id!==chosenArt?.id?special:null)||pool.find(a=>a.id===pageArt.get(page))||fallbackArt;
  return '<div class="footer-art" aria-hidden="true" style="--art-native-width:'+(Number(a.width)||1440)+'px"><img src="'+esc(a.path)+'" alt="" loading="lazy" width="'+(Number(a.width)||1440)+'" height="'+(Number(a.height)||847)+'"></div>';
 }
 function homepageArtwork(){
  const a=chosenArt||fallbackArt;
  return '<figure class="hero-painting"><img src="'+esc(a.path)+'" alt="'+esc(t(a.artist,a.artist)+' — '+t(a.title_sr,a.title_en)+' ('+artYear(a)+')')+'" width="'+(Number(a.width)||1440)+'" height="'+(Number(a.height)||847)+'" fetchpriority="high"><figcaption><span class="painting-name">'+esc(t(a.title_sr,a.title_en))+'</span><span class="painting-byline">'+esc(t(a.artist,a.artist)+' · '+artYear(a))+'</span>'+'<a href="#o/design">'+t('Saznajte više','Learn more')+'</a>'+'</figcaption></figure>';
+}
+function aboutArtwork(){
+ const a=designArt.find(a=>a.id==='predic-mali-filozof');
+ if(!a)return '';
+ return '<figure class="about-art"><img src="'+esc(a.path)+'" alt="'+esc(t(a.artist,a.artist)+' — '+t(a.title_sr,a.title_en))+'" width="'+a.width+'" height="'+a.height+'" decoding="async"><figcaption><span class="painting-name">'+esc(t(a.title_sr,a.title_en))+'</span><span class="painting-byline">'+esc(t(a.artist,a.artist)+' · '+artYear(a))+'</span><a href="#o/design">'+t('Saznajte više','Learn more')+'</a></figcaption></figure>';
 }
 function designArtworkCredits(){
  const items=designArt.length?designArt:[fallbackArt],grouped=new Map();
@@ -530,7 +538,7 @@ function indexPage(){
   }).join('')+'</p>').join('');
  };
  const normalButton='<button type="button" class="normal-view" data-project-split="false">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button>';
- const projectDescription=aboutSplit?'<div class="about-split-toolbar">'+normalButton+'</div><div class="project-description project-parallel"><section lang="'+srLang()+'"><h2>'+displaySr('Srpski')+'</h2>'+renderProjectCopy(false)+'</section><section lang="en"><h2>English</h2>'+renderProjectCopy(true)+'</section></div>':'<div class="project-description">'+renderProjectCopy(en)+'</div>';
+ const projectDescription=aboutSplit?'<div class="about-split-toolbar">'+normalButton+'</div><div class="project-description project-parallel"><section lang="'+srLang()+'"><h2>'+displaySr('Srpski')+'</h2>'+renderProjectCopy(false)+'</section><section lang="en"><h2>English</h2>'+renderProjectCopy(true)+'</section></div>':'<div class="project-intro"><div class="project-description">'+renderProjectCopy(en)+'</div>'+aboutArtwork()+'</div>';
  content='<h1>'+t('O projektu','About Theoria')+'</h1>'+projectDescription+'<div class="project-data"><h2>'+t('Katalog','Catalogue')+'</h2><p>'+esc(t('Dela: ','Works: ')+works.length+' · '+t('Prevodi: ','Translations: ')+translated+' · '+t('Nepotpuni izvori: ','Incomplete sources: ')+incomplete)+'</p><p><a href="corpus/catalogue.json">'+t('Katalog (JSON)','Catalogue (JSON)')+'</a> · '+link('https://github.com/serbian-literature/theoria',t('Izvorni kod projekta','Project source code'))+' · <a href="#pretraga">'+t('Pretraživanje tekstova i bibliografski izvoz','Full-text search and bibliographic export')+'</a></p></div>'+collectionSourcesMarkup()+'<section class="project-design design-card" id="design"><h2>'+t('Dizajn','Design')+'</h2>'+designArtworkCredits()+'<div class="design-typography"><h3>'+t('Tipografija','Typography')+'</h3><p>'+link("https://github.com/google/fonts/tree/main/ofl/lobster","Lobster")+' (Impallari Type / Cyreal) '+t("je kaligrafski font za naslov i vizuelne akcente.","is a calligraphic display face used for the title and visual accents.")+'</p><p>'+link("https://github.com/google/fonts/tree/main/ofl/lora","Lora")+' (Cyreal) '+t("je serifni font namenjen čitanju dužih tekstova. Oba fonta podržavaju srpsku ćirilicu i latinicu i dostupna su pod otvorenom licencom","is a serif typeface suited to extended reading. Both fonts support Serbian Cyrillic and Latin and are available under the open license")+' '+link("https://openfontlicense.org/","SIL Open Font License 1.1")+'.</p><div class="type-sample"><span class="type-display">'+'Theoria'+'</span><p>'+t('Teorijska dela srpskih pisaca','The theoretical works of Serbian writers')+'</p></div></div></section>';
  }
  main.innerHTML='<section class="wrap sub'+(['pojmovi','pojam','polemike','polemika'].includes(route)?' intellectual-index '+(route==='pojam'||route==='pojmovi'?'concept-index':'debate-index'):'')+'">'+content+'</section>';
@@ -1027,7 +1035,7 @@ async function start(){
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
     optional('corpus/references.json',validReference)
   ]);
-  chosenArt=selectArtwork(designArt.filter(landscapeArt).length?designArt.filter(landscapeArt):[fallbackArt]);pageArt.clear();
+  const homeArt=designArt.filter(a=>landscapeArt(a)&&!reservedArtworkIds.has(a.id)); chosenArt=selectArtwork(homeArt.length?homeArt:[fallbackArt]);pageArt.clear();
   draw();
  }catch(e){main.innerHTML='<section class="wrap sub"><h1>'+t('Katalog nije dostupan','Catalogue unavailable')+'</h1><p>'+t('Pokušajte da osvežite stranicu.','Try refreshing the page.')+'</p></section>';console.error(e)}
 }
