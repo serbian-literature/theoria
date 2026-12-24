@@ -1357,7 +1357,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261224-1925',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261224-1945',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1366,14 +1366,14 @@ async function start(){
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261224-1925',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json?v=20261224-1925',p=>p&&typeof p.author==='string'),
-    optional('corpus/historical-events.json?v=20261224-1925',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
+    optional('corpus/polemics.json?v=20261224-1945',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/authors.json?v=20261224-1945',p=>p&&typeof p.author==='string'),
+    optional('corpus/historical-events.json?v=20261224-1945',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261224-1925',validTextVersion),
+    optional('corpus/text-versions.json?v=20261224-1945',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
-    optional('corpus/references.json?v=20261224-1925',validReference),
+    optional('corpus/references.json?v=20261224-1945',validReference),
     optional('corpus/external-works.json',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat)
   ]);

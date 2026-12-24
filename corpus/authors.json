@@ -1602,5 +1602,131 @@
       "extract_note_sr": "Odabrani odlomci iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
       "extract_note_en": "Selected passages from the cited source, without reference markers or wiki markup."
     }
+  },
+  {
+    "author": "Stanoje Stanojević",
+    "birth": "1874",
+    "death": "1937",
+    "portrait_path": "art/authors/stanoje-stanojevic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Станоје_Станојевић.jpg",
+    "portrait_credit": "Dezider Vajda, 1902; Wikimedia Commons.",
+    "portrait_credit_sr": "Dezider Vajda, 1902; Wikimedia Commons.",
+    "portrait_credit_en": "Dezider Vajda, 1902; Wikimedia Commons.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/stanojevic-stanoje/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/stanojevic-stanoje/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Станоје Станојевић (Нови Сад, 12/24. август 1874 — Беч, 30. јул 1937) био је српски историчар, универзитетски професор, енциклопедиста и академик.",
+      "source_url": "https://sr.wikipedia.org/wiki/Станоје_Станојевић",
+      "source_label": "Vikipedija, „Станоје Станојевић“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Станоје_Станојевић&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    },
+    "biography_en": {
+      "text": "Stanoje Stanojević was a Serbian historian, university professor, academic and a leader of many scientific and publishing enterprises.",
+      "source_url": "https://en.wikipedia.org/wiki/Stanoje_Stanojević",
+      "source_label": "Wikipedia, „Stanoje Stanojević“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Stanoje_Stanojević&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    }
+  },
+  {
+    "author": "Milutin Milanković",
+    "birth": "1879",
+    "death": "1958",
+    "portrait_path": "art/authors/milutin-milankovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Milutin_Milanković_2.jpg",
+    "portrait_credit": "Nepoznati fotograf, 1920-e; Matematički institut SANU, Wikimedia Commons.",
+    "portrait_credit_sr": "Nepoznati fotograf, 1920-e; Matematički institut SANU, Wikimedia Commons.",
+    "portrait_credit_en": "Unknown photographer, 1920s; Mathematical Institute SASA, Wikimedia Commons.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/milankovic-milutin/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/milankovic-milutin/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Милутин Миланковић био је српски математичар, астроном, климатолог, геофизичар, грађевински инжењер, физичар, популаризатор науке, универзитетски професор и академик.",
+      "source_url": "https://sr.wikipedia.org/wiki/Милутин_Миланковић",
+      "source_label": "Vikipedija, „Милутин Миланковић“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Милутин_Миланковић&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    },
+    "biography_en": {
+      "text": "Milutin Milanković was a Serbian mathematician, astronomer, climatologist, geophysicist, civil engineer, university professor, popularizer of science and academic.",
+      "source_url": "https://en.wikipedia.org/wiki/Milutin_Milanković",
+      "source_label": "Wikipedia, „Milutin Milanković“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Milutin_Milanković&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    }
+  },
+  {
+    "author": "Nikolaj Velimirović",
+    "birth": "1881",
+    "death": "1956",
+    "portrait_path": "art/authors/nikolaj-velimirovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jeromonah-Nikolaj-Velimirovic-1915.jpg",
+    "portrait_credit": "Nepoznati fotograf, 1915; Novosti, Wikimedia Commons.",
+    "portrait_credit_sr": "Nepoznati fotograf, 1915; Novosti, Wikimedia Commons.",
+    "portrait_credit_en": "Unknown photographer, 1915; Novosti, Wikimedia Commons.",
+    "lifespan_source_url": "https://srpskaenciklopedija.org/doku.php?id=николај_велимировић",
+    "biography_links": [
+      {
+        "url": "https://srpskaenciklopedija.org/doku.php?id=николај_велимировић",
+        "label_sr": "Srpska enciklopedija",
+        "label_en": "Serbian Encyclopedia"
+      }
+    ],
+    "biography_sr": {
+      "text": "Свети Николај Охридски и Жички или владика Николај (световно Никола Велимировић) био је епископ охридски и жички, истакнути теолог и беседник.",
+      "source_url": "https://sr.wikipedia.org/wiki/Николај_Велимировић",
+      "source_label": "Vikipedija, „Nikolaj Velimirović“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Николај_Велимировић&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    },
+    "biography_en": {
+      "text": "On 24 May 2003, he was glorified as a saint by the Holy Synod of the Serbian Orthodox Church as Saint Nikolaj of Ohrid and Žiča.",
+      "source_url": "https://en.wikipedia.org/wiki/Nikolaj_Velimirović",
+      "source_label": "Wikipedia, „Nikolaj Velimirović“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Nikolaj_Velimirović&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    }
   }
 ]

@@ -371,5 +371,51 @@
         "label_en": "Digitized edition, 1937"
       }
     ]
+  },
+  {
+    "id": "mm-kanon",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "Kanon osunčavanja Zemlje i njegova primena na problem ledenih doba",
+    "title_en": "Canon of Insolation and the Ice-Age Problem",
+    "year": 1941,
+    "institution_sr": "Virtuelna biblioteka Matematičkog fakulteta Univerziteta u Beogradu",
+    "institution_en": "Virtual Library of the Faculty of Mathematics, University of Belgrade",
+    "source_url": "https://elibrary.matf.bg.ac.rs/handle/123456789/702",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Autorska prava traju; dozvola za ponovno objavljivanje i prevod nije potvrđena.",
+    "rights_en": "Copyright remains in force; republication and translation permission has not been established.",
+    "links": [
+      {
+        "url": "https://elibrary.matf.bg.ac.rs/handle/123456789/702",
+        "label_sr": "Digitalizovano izdanje, 1941.",
+        "label_en": "Digitized edition, 1941"
+      }
+    ]
+  },
+  {
+    "id": "nv-religija-njegoseva",
+    "author_sr": "Николај Велимировић",
+    "author_latn": "Nikolaj Velimirović",
+    "birth": 1881,
+    "death": 1956,
+    "title_sr": "Religija Njegoševa",
+    "title_en": "The Religion of Njegoš",
+    "year": 1921,
+    "institution_sr": "Uprava za zajedničke poslove republičkih organa",
+    "institution_en": "Administration for Joint Services of Republic Authorities",
+    "source_url": "https://www.uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Autorska prava traju; dozvola za ponovno objavljivanje i prevod nije potvrđena.",
+    "rights_en": "Copyright remains in force; republication and translation permission has not been established.",
+    "links": [
+      {
+        "url": "https://www.uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/04.06.2025/Religija%20NJegoseva%201921.pdf",
+        "label_sr": "Digitalizovano izdanje, 1921.",
+        "label_en": "Digitized edition, 1921"
+      }
+    ]
   }
 ]
