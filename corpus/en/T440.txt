@@ -1,0 +1,86 @@
+In his recent article describing the Einstein discussion at the Collège de France, Mr. Ch. Nordmann concludes by saying[1]:
+
+“But in any event there remains something infinitely troubling in the Einsteinian system. This system is admirably coherent, but it rests on a particular conception of the propagation of light. How is it conceivable that the propagation of the same ray of light should be identical for an observer fleeing before it and for another speeding toward it? If this is possible, it is in any event absolutely inconceivable to our ancestral mentality, and, whatever effort we make, we cannot represent to ourselves the mechanism or nature of this propagation.
+
+“Certainly there must be, in the role played by the number expressing the ever-invariable speed of light, some profound, hidden and subtle substantial reality which still eludes us. It must be so, judging by the astonishing, verified consequences that Einstein has been able to derive from this mysterious foundation.”
+
+In writing the following lines, the author hopes to throw some light upon so great a mystery.
+
+* * *
+
+There is only one rational explanation for the fact of the limiting speed of light: the one given by the finitist doctrine of space and time.
+
+* * *
+
+The finitist doctrine of space and time has been formulated in two clearly distinct forms: uniform finitism and biform finitism.
+
+Uniform finitism asserts that space is composed of a single kind of juxtaposed points, and time of a single kind of instants (instants of change).
+
+Biform finitism (first elaborated by the author of this article in 1904[2]), on the other hand, asserts that space and time are composed of two kinds of elements: space of points and minimal distances, and time of instants of change and intervals of non-change.[3]
+
+To explain the difference in the speeds of motion, uniform finitism is compelled to suppose that time is interrupted by non-temporal intervals of rest, whereas according to biform finitism such intervals are integral parts of time.
+
+According to uniform finitism, when a moving material point occupies each point of space for a single instant of time, the speed of the moving body represents the greatest possible speed. For if the body stops at certain points of space for more than one instant (it can hardly do so for less), the time of motion is no longer uniform but interrupted by intervals of rest, and the speed of motion is consequently smaller than the maximum speed.
+
+According to biform finitism, when a moving material point occupies each point of space during a minimal interval of rest, the speed of motion will be the greatest possible. For if the interval of rest during which the body stops at the points of space is greater than the minimal interval, the length traversed by the moving body during the same time will be shorter, and its speed consequently smaller!
+
+* * *
+
+As we see, according to the finitist doctrine of space and time, motion must possess a maximum speed.
+
+But on the other hand, according to this same doctrine, space and time must be conceived as absolute, and indeed in an even stricter sense than they are — when they are — according to the infinitist doctrine.
+
+For if space and time are continuous, the unit of measurement of lengths and times is merely relative, whereas in the finitist (biform) doctrine the minimal distance of space and the minimal interval of time represent absolute units of measurement (the magnitude of the points in space and that of the instants in time being zero[4]).
+
+Thus, a discrete length and a discrete temporal interval (a portion of discrete time) can never become smaller or greater than they are in themselves, whereas this remains possible, at least formally, for a continuous length and interval.
+
+* * *
+
+Space and time being absolute, it is necessary to distinguish, alongside the absolute speed of a moving body (that is to say, its speed in relation to immobile space), the relative speed of the same moving body in relation to other moving bodies. And it is quite evident that a moving body possesses only one absolute speed, whereas it can have several relative speeds at the same time.
+
+Now, just as absolute speed possesses, in the finitist hypothesis, a numerical value which it cannot exceed, the same is true of relative speed.
+
+Suppose, indeed, two bodies moving at maximum absolute speeds: if their directions of motion are parallel, their relative speed will be zero.
+
+But if their directions are opposite in sense (converging or diverging), the relative speed of each of these moving bodies with respect to the other will obviously be double their absolute speed. Double the maximum absolute speed therefore represents, in the finitist hypothesis, the maximum relative speed.
+
+Suppose now that, alongside these two bodies moving at maximum relative speeds with respect to each other, there is a third body moving at an absolute speed smaller than the maximum absolute speed.
+
+What then will happen? The relative speed of each of the two bodies will obviously be smaller with respect to this third body than their maximum relative speed. Consequently, the absolute speed of this third body will be able neither to increase nor to diminish the maximum relative speed which the two bodies already possess.
+
+* * *
+
+Let us now apply the principles set forth above to the question of the limiting speed of light.
+
+If it is definitively confirmed that this speed truly represents the maximum speed realised in nature, and that it cannot be increased or diminished by the speed of any moving body which flees or approaches a ray of light[5], we must conclude that it really is the maximum speed of the finitists.[6]
+
+But the question then remains open whether it is the absolute or relative maximum speed that is realised in it.
+
+For if it is the relative speed, one would have to admit that every light ray propagates in the opposite direction relative to another ray, and that, in measuring the speed of light, we are always measuring the relative speed of a light ray.
+
+Conversely, if it is the absolute maximum speed that manifests itself in the limiting speed of light, one would then have to suppose — space and time being absolute in the finitist hypothesis — that it is our physical instruments which are not, and never will be, capable of revealing to us the increase or diminution which this limiting speed objectively undergoes in relation to a moving body (in relation to the Earth in Michelson's experiment, for example).
+
+This second alternative, however paradoxical, might nevertheless be true. But I can adduce in its favour only a simple analogy (perhaps a deceptive analogy).
+
+When we find ourselves in a moving train approaching another moving train, it is known that in our sensory perception the speed of this second train is added to the speed of our own train, the latter being at rest for our perception. Suppose now that the train passing our moving train does so at the finitists' maximum speed. Then, in the finitist hypothesis, the speed of our train will no longer be added, for our sensory perception, to the maximum absolute speed of the passing train, subjective space and time being themselves discrete according to this hypothesis and therefore not allowing our perception to perceive a speed greater than the maximum absolute speed.
+
+Do our physical instruments play the same role with respect to the limiting speed of light that our senses would certainly play with respect to the absolute maximum speed of the train in our example?
+
+I ask the question without being able to give an answer. I leave it to physicists to answer; I have wished, as I said at the outset, only to throw a glimmer of light upon a mystery.
+
+Branislav Petronievics,
+Doctor of Philosophy.
+
+AUTHOR'S NOTES
+
+[1] Charles Nordmann: 'Einstein expose et discute sa théorie,' Revue des Deux Mondes, 1 May 1922, pp. 165–66.
+
+[2] Compare B. Petronievics, Principien der Metaphysik, vol. 1, part 1: Allgemeine Ontologie und die formalen Kategorien. Mit einem Anhang: Elemente der neuen Geometrie. Carl Winter’s University Bookshop, Heidelberg, 1904. (See L. Couturat's review in the Bulletin des Sciences mathématiques, 1905.)
+
+[3] A short exposition of my finitist doctrine, in comparison with uniform finitism, may be found in my article 'Le Finitisme, comme doctrine philosophique française du XIXe siècle,' Le Monde nouveau, April 1920, pp. 1402–1405.
+
+[4] For a rigorous demonstration of the truth of the assertion that discrete geometry is possible only on the assumption that the magnitude of the minimal distance in space is equal to unity and that of the point to zero, see my article 'Ueber die Grösse der unmittelbaren Berührung zweier Punkte. Beitrag zur Begründung der discreten Geometrie,' Annalen der Naturphilosophie, 1905.
+
+[5] In the generalised theory of relativity, the speed of light may be diminished, it is true, by the deflection of a light ray in a sufficiently strong gravitational field, but this diminution affects, in the finitist hypothesis, the absolute and not the relative speed of light (that is, its speed in relation to a moving body).
+
+[6] Quantum theory is another physical theory which speaks, at least indirectly, in favour of the finitist hypothesis of space and time.

@@ -1,0 +1,98 @@
+As is well known, mathematical induction is understood as a procedure of inference composed of the following three parts:
+
+1. The proof that if a proposition holds for n terms (of the endless series of finite numbers), it also holds for n+1 terms;
+2. The establishment that the proposition in question is valid for a particular number of terms (for n=1 or n=2, etc.); and
+3. The conclusion that the proposition holds generally.
+
+What these three components consist of individually will become clear from the following example. The proposition that the sum of the first n odd numbers = n² is proved by mathematical induction as follows.
+
+Suppose the proposition is valid for n terms, i.e. that 1+3+5+…+(2n−1)=n². It is then valid for n+1 terms as well. For if 1+3+5+…+(2n−1)=n², then indeed 1+3+5+…+(2n−1)+(2n+1)=(n+1)², since n²+(2n+1)=n²+2n+1=(n+1)².
+
+Now 1+3=4=2², so the proposition is valid for n=2.
+
+But if it is valid for n=2, then according to what has just been proved it must also be valid for n=3; if it is valid for n=3, however, then it is also valid for n=4 and so forth in infinitum. The proposition is therefore generally valid.
+
+Now what is the essence of this logical procedure of inference? Essentially three answers to this question are possible.
+
+According to the first of these three answers, mathematical induction can be reduced to one single hypothetical syllogism.
+
+According to the second, it consists of an infinite series of individual hypothetical syllogisms in which one and the same general premise is repeated as the major premise.
+
+According to the third, it consists of an infinite series of individual hypothetical syllogisms made up of particular premises.
+
+In order to understand the difference between these three interpretations better, let us explain it more closely using the example of the commutative law a+b=b+a, which is proved by mathematical induction as follows.
+
+First the proposition a+1=1+a is presupposed as proved, and the propositions a+b=b+a and a+(b+1)=(a+b)+1 are assumed to be valid for b=n. It is then proved in the following way that a+(n+1)=(n+1)+a.
+
+It follows directly from a+n=n+a that (a+n)+1=(n+a)+1.
+
+Now since on the one hand (a+n)+1=a+(n+1), and on the other hand (n+a)+1=n+(a+1)=n+(1+a)=(n+1)+a, it follows that a+(n+1)=(n+1)+a.
+
+Since, further, in accordance with the assumption, a+1=1+a, we therefore also have a+2=2+a, a+3=3+a, etc., and thus in general a+b=b+a.
+
+According to the first interpretation, the entire procedure of inference of mathematical induction in this particular case can be reduced to the following simple hypothetical syllogism:
+
+If a+n=n+a, then a+(n+1)=(n+1)+a
+a+1=1+a
+————————
+a+b=b+a
+
+According to the second interpretation, the procedure of inference of mathematical induction in our example consists of the following infinite series of individual hypothetical syllogisms:
+
+1.
+If a+n=n+a, then a+(n+1)=(n+1)+a
+a+1=1+a
+————————
+a+2=2+a
+
+2.
+If a+n=n+a, then a+(n+1)=(n+1)+a
+a+2=2+a
+————————
+a+3=3+a
+
+3.
+If a+n=n+a, then a+(n+1)=(n+1)+a
+a+3=3+a
+————————
+a+4=4+a
+
+etc. etc.
+
+Thus a+b=b+a.
+
+According to the third interpretation, on the other hand, the infinite series of individual hypothetical syllogisms occurring in mathematical induction is here constituted as follows:
+
+1.
+If a+1=1+a, then a+2=2+a
+a+1=1+a
+————————
+a+2=2+a
+
+2.
+If a+2=2+a, then a+3=3+a
+a+2=2+a
+————————
+a+3=3+a
+
+3.
+If a+3=3+a, then a+4=4+a
+a+3=3+a
+————————
+a+4=4+a
+
+etc. etc.
+
+Thus a+b=b+a.
+
+As we see, the general premise appearing as the major premise in the second interpretation is replaced in the third by the infinite series of particular premises, each of which must be proved separately and can be proved separately.[1]
+
+The first interpretation is essentially shared by the overwhelming majority of logicians (cf. G. Milhaud, Le Rationnel, 1898, ch. IV, for example).
+
+The second was given by H. Poincaré in his well-known essay “Sur la nature du raisonnement mathématique” (this essay first appeared in the Revue de Métaphysique et de Morale, 1894, and was then reprinted in an abridged form in Poincaré's book La Science et l’Hypothèse).
+
+The third interpretation was recently formulated by the author of the present contribution in his essay “Les lois fondamentales de l’addition arithmétique et le principe de l’induction mathématique,” published in the Revue générale des sciences pures et appliquées in 1924. The reader with a closer interest in the question of mathematical induction is referred to this essay.
+
+AUTHOR'S NOTES
+
+[1] That a+2=2+a is proved as follows. If a+1=1+a, then a+2=a+(1+1)=(a+1)+1=(1+a)+1=1+(a+1)=1+(1+a)=(1+1)+a=2+a. Analogously, a+3=3+a is proved from a+2=2+a, and so on. The infinite sequence of individual propositions a+1=1+a; a+2=2+a; a+3=3+a; …; a+n=n+a; … thus represents a series in which the validity of every following proposition depends on the validity of the preceding one.

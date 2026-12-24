@@ -1,0 +1,98 @@
+Bekanntlich versteht man unter der mathematischen Induktion ein Schlußverfahren, welches aus folgenden drei Bestandteilen gebildet wird:
+
+1. Aus dem Beweise, daß, wenn ein Satz für n Glieder (der endlosen Reihe endlicher Zahlen) gilt, derselbe auch für n+1 Glieder gilt;
+2. Aus der Feststellung, daß der betreffende Satz für eine bestimmte Anzahl von Gliedern (für n=1, oder n=2 etc.) gültig ist; und
+3. Aus der Schlußfolgerung, daß der Satz allgemein gilt.
+
+Worin die drei Bestandteile im einzelnen bestehen, soll an folgendem Beispiele erhellen. Der Satz, daß die Anzahl der n ersten ungeraden Zahlen = n² ist, wird durch mathematische Induktion folgendermaßen bewiesen.
+
+Setzen wir voraus, der Satz sei gültig für n Glieder, d. h. es sei 1+3+5+…+(2n−1)=n². Dann ist er auch für n+1 Glieder gültig. Denn ist 1+3+5+…+(2n−1)=n², dann ist auch 1+3+5+…+(2n−1)+(2n+1)=(n+1)², da n²+(2n+1)=n²+2n+1=(n+1)².
+
+Nun ist 1+3=4=2², der Satz ist also für n=2 gültig.
+
+Ist er aber für n=2 gültig, dann muß er, nach dem soeben Bewiesenen, auch für n=3 gültig sein; wenn er aber für n=3 gültig ist, dann ist er auch für n=4 gültig u. s. f. in infinitum. Der Satz ist also allgemein gültig.
+
+Worin besteht nun das Wesen dieses logischen Schlußverfahrens? Auf diese Frage sind im wesentlichen drei Antworten möglich.
+
+Nach der ersten dieser drei Antworten läßt sich die mathematische Induktion auf einen einzigen hypothetischen Syllogismus zurückführen.
+
+Nach der zweiten besteht sie aus einer unendlichen Reihe von hypothetischen Einzelsyllogismen, in denen eine und dieselbe allgemeine Praemisse als Obersatz wiederholt wird.
+
+Nach der dritten aus einer unendlichen Reihe von aus partikulären Praemissen bestehenden hypothetischen Einzelsyllogismen.
+
+Um den Unterschied zwischen diesen drei Interpretationen besser einsehen zu können, wollen wir denselben an dem Beispiel des Kommutationsgesetzes a+b=b+a näher erläutern, welches durch mathematische Induktion folgendermaßen bewiesen wird.
+
+Es wird zunächst der Satz a+1=1+a als bewiesen und es werden die Sätze a+b=b+a und a+(b+1)=(a+b)+1 für b=n als gültig vorausgesetzt. Und es wird dann in folgender Weise bewiesen, daß a+(n+1)=(n+1)+a ist.
+
+Aus a+n=n+a folgt unmittelbar, daß (a+n)+1=(n+a)+1 ist.
+
+Da nun einerseits (a+n)+1=a+(n+1), und anderseits (n+a)+1=n+(a+1)=n+(1+a)=(n+1)+a ist, so ist a+(n+1)=(n+1)+a.
+
+Da nun weiter, der Voraussetzung gemäß, a+1=1+a, so ist demnach auch a+2=2+a, a+3=3+a etc., und somit allgemein a+b=b+a.
+
+Nach der ersten Interpretation läßt sich das ganze Schlußverfahren der mathematischen Induktion in diesem besonderen Falle auf folgenden einfachen hypothetischen Syllogismus zurückführen:
+
+Wenn a+n=n+a ist, dann ist a+(n+1)=(n+1)+a
+a+1=1+a
+————————
+a+b=b+a
+
+Nach der zweiten Interpretation besteht das Schlußverfahren der mathematischen Induktion in unserem Beispiel in der folgenden unendlichen Reihe von hypothetischen Einzelsyllogismen:
+
+1.
+Wenn a+n=n+a, dann ist a+(n+1)=(n+1)+a
+a+1=1+a
+————————
+a+2=2+a
+
+2.
+Wenn a+n=n+a, dann ist a+(n+1)=(n+1)+a
+a+2=2+a
+————————
+a+3=3+a
+
+3.
+Wenn a+n=n+a, dann ist a+(n+1)=(n+1)+a
+a+3=3+a
+————————
+a+4=4+a
+
+etc. etc.
+
+Es ist somit a+b=b+a.
+
+Nach der dritten Interpretation dagegen ist die unendliche Reihe der in der mathematischen Induktion vorkommenden hypothetischen Einzelsyllogismen hier folgendermaßen gestaltet:
+
+1.
+Wenn a+1=1+a, dann ist a+2=2+a
+a+1=1+a
+————————
+a+2=2+a
+
+2.
+Wenn a+2=2+a, dann ist a+3=3+a
+a+2=2+a
+————————
+a+3=3+a
+
+3.
+Wenn a+3=3+a, dann ist a+4=4+a
+a+3=3+a
+————————
+a+4=4+a
+
+etc. etc.
+
+Es ist somit a+b=b+a.
+
+Wie man sieht, die als Obersatz auftretende allgemeine Praemisse der zweiten Interpretation ist in der dritten durch die unendliche Reihe von partikulären Praemissen ersetzt, deren jede besonders bewiesen werden muß und besonders bewiesen werden kann.[1]
+
+Die erste Interpretation wird im wesentlichen von der überwiegenden Mehrzahl der Logiker geteilt (vgl. z. B. G. Milhaud, Le Rationnel, 1898, ch. IV).
+
+Die zweite wurde von H. Poincaré in seinem bekannten Aufsatze „Sur la nature du raisonnement mathématique“ gegeben (dieser Aufsatz erschien zuerst in „Revue de Métaphysique et de Morale“, 1894, und wurde dann, in gekürzter Gestalt, in Poincarés Werke „La Science et l’Hypothèse“ wiederabgedruckt).
+
+Die dritte Interpretation wurde unlängst von dem Verfasser dieses Beitrags formuliert in seinem Aufsatze „Les lois fondamentales de l’addition arithmétique et le principe de l’induction mathématique“, der in „Revue générale des sciences pures et appliquées“, 1924, veröffentlicht wurde. Und der Leser, der sich für die Frage der mathematischen Induktion näher interessiert, sei auf diesen Aufsatz verwiesen.
+
+Anmerkungen des Autors
+
+[1] Daß a+2=2+a, wird folgendermaßen bewiesen. Ist a+1=1+a, dann ist a+2=a+(1+1)=(a+1)+1=(1+a)+1=1+(a+1)=1+(1+a)=(1+1)+a=2+a. Analog wird a+3=3+a aus a+2=2+a bewiesen, usw. Die unendliche Reihe von Einzelsätzen a+1=1+a; a+2=2+a; a+3=3+a; …; a+n=n+a; … stellt somit eine Reihe dar, in der die Geltung jedes nachfolgenden Satzes von der Geltung des vorhergehenden abhängt.
