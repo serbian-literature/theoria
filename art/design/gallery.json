@@ -832,5 +832,28 @@
     "width": 1263,
     "height": 960,
     "landscape": true
+  },
+  {
+    "id": "jaksic-devojka-u-plavom",
+    "path": "art/design/jaksic-devojka-u-plavom.jpg",
+    "artist": "Đura Jakšić",
+    "title_sr": "Devojka u plavom",
+    "title_en": "Girl in Blue",
+    "year": "1856",
+    "width": 2685,
+    "height": 3281,
+    "source_url": "https://commons.wikimedia.org/wiki/File:%C4%90ura_Jak%C5%A1i%C4%87_-_Devojka_u_plavom,_1856,_Narodni_muzej_u_Beogradu,_Zbirka_Joce_Vuji%C4%87a.jpg",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "collection_sr": "Narodni muzej Srbije, Zbirka Joce Vujića",
+    "collection_en": "National Museum of Serbia, Joca Vujić Collection",
+    "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%C4%90ura_Jak%C5%A1i%C4%87_-_Devojka_u_plavom,_1856,_Narodni_muzej_u_Beogradu,_Zbirka_Joce_Vuji%C4%87a.jpg",
+    "sha256": "297e0d1abfee1486100828fb2527df8e697aa3f6ea87fce7708bca9b5c7fb503",
+    "rights": "Faithful reproduction of two-dimensional public-domain artwork; Public Domain Mark 1.0; Commons file attributes image to Snežana V. Mišić, Slikarstvo Đure Jakšića (University of Belgrade, 2017). No crop, retouch or AI generation.",
+    "license": "Public domain",
+    "credit_sr": "Narodni muzej Srbije, Zbirka Joce Vujića",
+    "credit_en": "National Museum of Serbia, Joca Vujić Collection",
+    "credit": "National Museum of Serbia, Joca Vujić Collection",
+    "rights_note_sr": "Verna digitalna reprodukcija dvodimenzionalnog dela u javnom domenu; izvor reprodukcije naveden na stranici Wikimedia Commons.",
+    "rights_note_en": "Faithful reproduction of two-dimensional public-domain artwork; Public Domain Mark 1.0; Commons file attributes image to Snežana V. Mišić, Slikarstvo Đure Jakšića (University of Belgrade, 2017). No crop, retouch or AI generation."
   }
 ]

@@ -1,0 +1,107 @@
+[
+  {
+    "name_sr": "Institut za književnost i umetnost – Srpska književna kritika",
+    "name_en": "Institute for Literature and Art – Serbian Literary Criticism",
+    "url": "https://www.teorija.ikum.org.rs/lat/editions.php?id=15",
+    "description_sr": "Istorijski i bibliografski okvir za izbor kritičkih i teorijskih rasprava.",
+    "description_en": "Historical and bibliographical framework for the selection of critical and theoretical studies."
+  },
+  {
+    "name_sr": "Univerzitetska biblioteka „Svetozar Marković“ – Srpska književna kritika",
+    "name_en": "University Library Svetozar Marković – Serbian Literary Criticism",
+    "url": "https://kritika.unilib.rs/en",
+    "description_sr": "Bibliografski i biografski izvori za srpsku književnu kritiku.",
+    "description_en": "Bibliographical and biographical sources on Serbian literary criticism."
+  },
+  {
+    "name_sr": "Jovan Deretić – Istorija srpske književnosti",
+    "name_en": "Jovan Deretić – History of Serbian Literature",
+    "url": "https://www.rastko.rs/knjizevnost/jderetic_knjiz/jderetic-knjiz_08.html",
+    "description_sr": "Književnoistorijski okvir za izbor autora i pravaca.",
+    "description_en": "Literary-historical context for selecting authors and intellectual movements."
+  },
+  {
+    "name_sr": "Digitalna Narodna biblioteka Srbije",
+    "name_en": "National Library of Serbia digital collections",
+    "url": "https://digitalna.nb.rs/",
+    "description_sr": "Stara i retka knjiga, digitalizovana izdanja.",
+    "description_en": "Rare books and digitized editions."
+  },
+  {
+    "name_sr": "Digitalna biblioteka Matice srpske",
+    "name_en": "Matica Srpska Digital Library",
+    "url": "https://digital.bms.rs/",
+    "description_sr": "Istorijska štampana izdanja, uključujući prva izdanja Dositeja, Vuka i Hadžića.",
+    "description_en": "Historical printed editions, among them early editions of Dositej, Vuk and Hadžić."
+  },
+  {
+    "name_sr": "Univerzitetska biblioteka „Svetozar Marković“ – Pretraživa",
+    "name_en": "University Library Svetozar Marković – Pretraživa",
+    "url": "https://pretraziva.rs/",
+    "description_sr": "Digitalizovana periodika i knjige; naročito Srpski književni glasnik.",
+    "description_en": "Digitized periodicals and books, especially Srpski književni glasnik."
+  },
+  {
+    "name_sr": "Digitalna zbirka dela Dositeja Obradovića",
+    "name_en": "Digital collection of Dositej Obradović’s writings",
+    "url": "https://dositej.unilib.rs/",
+    "description_sr": "Izdanja i elektronski prepisi Dositejevih dela.",
+    "description_en": "Editions and digital transcriptions of Dositej’s works."
+  },
+  {
+    "name_sr": "Vikizvornik na srpskom jeziku",
+    "name_en": "Serbian Wikisource",
+    "url": "https://sr.wikisource.org/",
+    "description_sr": "Javno dostupni prepisi; pojedinačne stranice navedene uz dela.",
+    "description_en": "Publicly available transcriptions; individual pages are cited with the works."
+  },
+  {
+    "name_sr": "Wikimedia Commons",
+    "name_en": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/",
+    "description_sr": "Skenirana izdanja, uključujući Skerlićeve Pisce i knjige.",
+    "description_en": "Scanned editions, including Skerlić’s Writers and Books."
+  },
+  {
+    "name_sr": "Internet Archive",
+    "name_en": "Internet Archive",
+    "url": "https://archive.org/",
+    "description_sr": "Digitalni snimci periodike i knjiga.",
+    "description_en": "Digital facsimiles of periodicals and books."
+  },
+  {
+    "name_sr": "Institutsko izdanje Čajkanovićevih Studija",
+    "name_en": "Institute edition of Čajkanović’s Studies",
+    "url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "description_sr": "Digitalizovan svezak Studije iz religije i folklora (1924).",
+    "description_en": "Digitized volume Studies in Religion and Folklore (1924)."
+  },
+  {
+    "name_sr": "Svetlost istine",
+    "name_en": "Svetlost istine",
+    "url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+    "description_sr": "Digitalni prepisi Čajkanovićevih sabranih radova.",
+    "description_en": "Digital transcriptions of Čajkanović’s collected writings."
+  },
+  {
+    "name_sr": "Sofiografska škola",
+    "name_en": "Sofiografska škola",
+    "url": "https://sofiografskaskola.com/",
+    "description_sr": "Digitalno izdanje Alasa, Metafore i alegorije.",
+    "description_en": "Digital edition of Alas’s Metaphors and Allegories."
+  },
+  {
+    "name_sr": "Marxists Internet Archive",
+    "name_en": "Marxists Internet Archive",
+    "url": "https://www.marxists.org/srpshrva/biblioteka/markovic/index2.htm",
+    "description_sr": "Digitalni prepis Srpskih obmana Svetozara Markovića.",
+    "description_en": "Digital transcription of Svetozar Marković’s Serbian Delusions."
+  },
+  {
+    "name_sr": "Antikvarne knjige – elektronska izdanja",
+    "name_en": "Antikvarne knjige – electronic editions",
+    "url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+    "description_sr": "Digitalno izdanje Skerlićeve Istorije nove srpske književnosti.",
+    "description_en": "Digital edition of Skerlić’s History of Modern Serbian Literature."
+  }
+]

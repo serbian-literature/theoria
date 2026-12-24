@@ -479,3 +479,62 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .history-icon{flex:none;font-size:1rem;line-height:1.3}
 .claim-card .claim-label{text-transform:none;letter-spacing:.02em;font-size:.83rem}
 @media(max-width:520px){.timeline-history{display:flex;margin-left:0}}
+
+/* Content-addressed citations and facsimile links: minimal, non-underlined controls. */
+.reader-facsimile{display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem .6rem;margin:.5rem auto 1rem;font-size:.88rem;color:var(--muted)}
+.reader-facsimile>a{border:1px solid var(--line);border-radius:4px;padding:.35rem .65rem;text-decoration:none!important;color:var(--green,#304d40)}
+.reader-facsimile>span{align-self:center}.reader-facsimile>a:hover,.reader-facsimile>a:focus-visible{background:#f3e8cc}
+.passage{scroll-margin-top:110px}.passage-target{background:#eadcb760;border-radius:.18rem;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+::highlight(theoria-quotation){background:#f1c76a;color:#26392b}
+.passage-tools{display:inline-flex;align-items:center;gap:.15rem;white-space:nowrap;margin-inline-start:.38rem;vertical-align:baseline;font:normal .73rem/1.3 Arial,sans-serif;color:#79674d}
+.passage-tools>a,.passage-tools>button{display:inline-grid;place-items:center;width:1.55rem;height:1.55rem;padding:0;border:1px solid transparent;border-radius:3px;text-decoration:none!important;background:transparent;color:inherit;font:inherit;cursor:pointer;vertical-align:middle}
+.passage-tools>a::before{content:"¶";font-size:1rem}.passage-tools>button::before{content:"❞";font-size:1.05rem}
+.passage-tools>a:hover,.passage-tools>button:hover,.passage-tools>a:focus-visible,.passage-tools>button:focus-visible{border-color:#bca57d;background:#f6eacf;outline-offset:2px;color:#214a3c}
+.citation-status{max-width:760px;margin:12px auto;padding:.65rem .9rem;background:#f6ecd4;border:1px solid #d7c49c;border-radius:5px;text-align:left;font-size:.92rem}.citation-status[hidden]{display:none}.citation-status textarea{display:block;width:100%;min-height:7em;margin-top:.5rem;font:inherit}
+
+.passage-tools>button.copied::before{content:"✓";color:#245e40;font-weight:bold}.citation-status>a{display:inline-block;margin-inline-start:.3rem;font-weight:600}
+
+/* Scholarly collection rationale, separate from the design card. */
+.collection-sources.design-card{max-width:100%;border:1px solid var(--line);border-top:5px solid var(--copper);background:var(--sheet);padding:clamp(20px,3vw,34px);margin-top:28px}
+.collection-sources h2{margin-top:0}.collection-sources>p{line-height:1.7;max-width:90ch}
+.collection-source-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.collection-source-list li{border-top:1px solid var(--line);padding:12px 0;min-width:0}
+.collection-source-list a{font-weight:600;color:var(--red);overflow-wrap:anywhere}
+.collection-source-list li p{margin:4px 0 0;color:var(--muted);font-size:.9rem;line-height:1.4}
+@media(max-width:650px){.collection-source-list{grid-template-columns:1fr}}
+
+/* Curated inter-author references. */
+.writer-references{margin:1.8rem 0 2rem}
+.reference-author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(218px,100%),1fr));gap:10px}
+.sub a.reference-author{display:flex;align-items:flex-start;flex-direction:column;gap:5px;padding:12px 14px;border:1px solid var(--line);border-left:3px solid var(--copper);background:var(--sheet);border-radius:3px;text-decoration:none;color:var(--ink);font-weight:500}
+.sub a.reference-author:hover,.sub a.reference-author:focus-visible{background:#fff8e8;color:var(--red)}
+.reference-author .muted,.reference-index-note{font-size:.8rem;line-height:1.5;color:var(--muted)}.reference-index-note{margin:.7rem 0}
+.reference-direction{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem;margin:.5rem 0 1rem;font-size:1.02rem}
+.evidence .reference-kind{font:600 .78rem/1.4 Arial,sans-serif;color:var(--red);margin:0 0 .7rem}
+
+/* Keep the expanded seven-item navigation usable at tablet widths. */
+@media(min-width:801px) and (max-width:970px){
+ header .row{height:68px}
+ header .mobile{display:block}
+ header nav{display:none;position:absolute;top:76px;left:0;right:0;gap:0;padding:12px 5%;background:var(--sheet);border-bottom:1px solid var(--line);box-shadow:0 7px 13px #453b2d19;z-index:3}
+ header nav.open{display:grid}
+ header nav a{padding:10px 14px;font-size:.95rem}
+}
+
+/* Translation absence has its own cool neutral badge; yellow is reserved for OCR. */
+.badge.translation-pending{background:#e7edf1;color:#3e5666;border-color:#b4c4cd}
+.history-flag{display:inline-block;vertical-align:middle;width:1.4em;height:auto;border:1px solid #baa994;border-radius:1px}
+.timeline-history .history-icon{min-width:1.4em;text-align:center}
+.search-result-heading .badge{margin-top:6px;margin-inline-end:5px}
+
+#design{scroll-margin-top:90px}
+
+/* Matching archival cards with a real painted trim; never enlarge footer art. */
+.project-data,.project-design.design-card,.collection-sources.design-card{position:relative;border:1px solid var(--line);padding:clamp(20px,3vw,34px);margin-top:28px;background:var(--sheet);overflow:hidden}
+.project-data::before,.project-design.design-card::before,.collection-sources.design-card::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:url("art/design/resnik-pigment.jpg") center 49%/cover}
+.project-design.design-card::before{background-image:url("art/design/babakaj-detail.jpg")}
+.project-data>h2,.collection-sources>h2,.project-design.design-card>h2{margin-top:0}
+.footer-art img{width:100%;max-width:var(--art-native-width,1440px);margin-inline:auto;height:100%;object-fit:cover}
+.dating-basis{font-size:.88rem;color:var(--muted)}
+
+.painting-byline{font-size:.86rem;color:var(--muted);font-family:var(--serif)}

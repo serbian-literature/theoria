@@ -216,6 +216,24 @@
     "region": "World"
   },
   {
+    "year": 1857,
+    "scope": "sr",
+    "event_sr": "Otkrivena Tenkina zavera protiv kneza Aleksandra Karađorđevića",
+    "event_en": "Tenka’s conspiracy against Prince Aleksandar Karađorđević is uncovered",
+    "source_url": "https://www.iib.ac.rs/istorijskicasopis/assets/files/IC1968195T.pdf#page=7",
+    "source_label": "Istorijski časopis (Istorijski institut)",
+    "region": "Serbia"
+  },
+  {
+    "year": 1857,
+    "scope": "world",
+    "event_sr": "Izbija ustanak u Indiji protiv vlasti Britanske istočnoindijske kompanije",
+    "event_en": "The Indian Rebellion breaks out against British East India Company rule",
+    "source_url": "https://nationalarchives.nic.in/sites/default/files/2026-01/28.Indian%20Historical%20Records%20Commission%2Csources%20on%20Indian%20history.pdf#page=2",
+    "source_label": "National Archives of India",
+    "region": "World"
+  },
+  {
     "year": 1868,
     "event_sr": "Kovanje prvog modernog srpskog novca",
     "event_en": "Minting of modern Serbian coinage begins",
@@ -303,6 +321,24 @@
     "event_en": "The first Impressionist exhibition is held in Paris",
     "source_url": "https://www.nga.gov/stories/articles/1874-birth-impressionism",
     "source_label": "National Gallery of Art",
+    "region": "World"
+  },
+  {
+    "year": 1885,
+    "scope": "sr",
+    "event_sr": "Izbija Srpsko-bugarski rat",
+    "event_en": "The Serbo-Bulgarian War breaks out",
+    "source_url": "https://arhivpirot.rs/wp-content/uploads/2020/03/Arhivsko-ogledalo-proslosti.pdf#page=27",
+    "source_label": "Istorijski arhiv Pirot",
+    "region": "Serbia"
+  },
+  {
+    "year": 1885,
+    "scope": "world",
+    "event_sr": "Potpisan završni akt Berlinske konferencije o kolonizaciji Afrike",
+    "event_en": "The General Act of the Berlin Conference on the colonisation of Africa is signed",
+    "source_url": "https://sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885-0",
+    "source_label": "South African History Online (General Act of the Berlin Conference)",
     "region": "World"
   },
   {

@@ -16,11 +16,11 @@ for(let i=1;i<art.length;i++){let id=run('selectArtwork(art).id');assert(!seen.h
 const prev=JSON.parse(storage.get('theoria-art-last'));assert.notEqual(run('selectArtwork(art).id'),prev);
 const stable=run('chosenArt.id');const image=run('homepageArtwork()');run("en=true;srScript='Latn';");
 assert.equal(run('chosenArt.id'),stable);assert(run('homepageArtwork()').includes(art.find(x=>x.id===stable).path));
-assert(image.includes('class="hero-painting"')&&image.includes(art.find(x=>x.id===stable).source_url));
+assert(image.includes('class="hero-painting"')&&image.includes('href="#o/design"'));
 run('renderHeader()');assert(!el('footer').innerHTML.includes('commons.wikimedia.org/wiki/File:'));
 const about=run('designArtworkCredits()');for(const a of art)assert(about.includes(a.source_url.replace(/&/g,'&amp;')),a.id);
 assert(about.includes('Paintings'));run("en=false;srScript='Cyrl'");assert(run('designArtworkCredits()').includes('Сликарство'));
-console.log(art.length+' source-linked historical paintings, '+new Set(art.map(a=>a.artist)).size+' artists, full-cycle nonrepeating rotation, language stability and source-linked caption, About credits verified.');
+console.log(art.length+' source-linked historical paintings, '+new Set(art.map(a=>a.artist)).size+' artists, full-cycle nonrepeating rotation, language stability and Design-section caption, About credits verified.');
 run('chosenArt=selectArtwork(art.filter(landscapeArt));pageArt.clear()');
 assert(run('landscapeArt(chosenArt)'));
 const footers=new Set();

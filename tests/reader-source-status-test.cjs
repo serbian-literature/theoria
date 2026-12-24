@@ -40,4 +40,4 @@ for(const [lang,script] of [['sr','Latn'],['sr','Cyrl'],['en','Latn']]){
  assert.match(main.innerHTML,/1894/);assert(main.innerHTML.includes('archive-scope'));
 }
 assert(!rows.some(w=>w.id==='T145'));
-console.log('200 edition citations, source links, archival witness separation and OCR/incompleteness safeguards verified in Serbian Cyrillic, Latin and English.');
+console.log('All edition citations, source links, archival witness separation and OCR/incompleteness safeguards verified in Serbian Cyrillic, Latin and English.');

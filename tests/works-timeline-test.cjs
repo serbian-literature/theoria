@@ -43,4 +43,4 @@ assert(el('.grid').innerHTML.includes('publication'));
 handlers.click({target:{closest:s=>s==='button'?{dataset:{workView:'grid'},classList:{contains:()=>false}}:null}});
 assert.equal(e('workView'),'grid');assert.equal(saved['theoria-work-view'],'"grid"');
 assert.equal(el('.grid').className,'grid');
-console.log('Timeline bilingual toggle, chronological sorting, undated fallback, all 200 work IDs, provenance labels, filters, bookmarks, persisted view passed.');
+console.log('Timeline bilingual toggle, chronological sorting, undated fallback, all work IDs, provenance labels, filters, bookmarks, persisted view passed.');

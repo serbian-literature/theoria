@@ -20,4 +20,4 @@ for(const p of registry){
   total++;
  }
 }
-assert.equal(total,63);console.log('21 profiles × 3 interface modes; exactly two source-exact biography paragraphs and provenance verified.');
+assert.equal(total,registry.length*3);console.log(registry.length+' profiles × 3 interface modes; exactly two source-exact biography paragraphs and provenance verified.');

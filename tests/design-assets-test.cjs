@@ -13,7 +13,7 @@ for(const lang of ['sr','en']){
  assert(h.includes('width="1440" height="847"'));assert(h.includes(lang==='sr'?'Saznajte više':'Learn more'));
  assert.equal((foot.match(/https:\/\/commons.wikimedia.org\/wiki\/File:/g)||[]).length,0);
  assert(e('designArtworkCredits()').includes('https://commons.wikimedia.org/wiki/File:'));
- assert.equal((el('.grid').innerHTML.match(/href="#delo\//g)||[]).length,200);
+ assert.equal((el('.grid').innerHTML.match(/href="#delo\//g)||[]).length,rows.length);
 }
 const paths=[...new Set(Array.from(css.matchAll(/url\("?(art\/design\/[^")]+)"?\)/g),m=>m[1]).concat('art/design/zica.jpg'))];
 for(const path of paths) assert(fs.statSync(path).size>1000,path);
@@ -21,4 +21,4 @@ assert.equal(paths.length,6);
 assert(css.includes('text-decoration:underline dotted')&&css.includes('text-decoration:none!important'));
 assert(css.includes('main:has(.reader .parallel)::before'));
 assert(css.includes('@media(max-width:610px)'));
-console.log('All '+paths.length+' historical design assets exist; bilingual primary artwork and About-only credits, preserved 200 works, link styling, annotation rule, clear parallel-reading rule, mobile CSS present.');
+console.log('All '+paths.length+' historical design assets exist; bilingual primary artwork and About-only credits, preserved catalogue works, link styling, annotation rule, clear parallel-reading rule, mobile CSS present.');

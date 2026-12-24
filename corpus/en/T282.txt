@@ -1,0 +1,51 @@
+On the Adverb ne (“Not”)
+
+In our literature, Serbian and Croatian, writers disagree about the spelling of the particle не (ne). Some join it to both nominals and verbs; others separate it from verbs and join it to nouns and adjectives, but hesitate over what to do with it in the case of verbal adjectives.
+
+Although adverbs in general are attached in sentences to other words, chiefly verbs (just as adjectives are applied chiefly to nouns), they need not thereby constitute a single word with them. Being a distinct class of words, they can stand separately on their own and can also, by joining other words, form a single compound.
+
+There is consequently no doubt that the adverb не, too, can stand on its own. Let us recall only these expressions: “нека буде што јест да, и што није не” (let that which is be yes, and that which is not be no); не на дете (not at the child); не од лане (not from last year); не би ли га нашао код куће (might he not find him at home).
+
+The question, then, is when the adverb не is a separate word, when it joins other words to form a compound, and with which words it combines.
+
+In our language, as in others, a distinction must be made between two kinds of не: the independent and the bound form. The former stands with verbs in all their inflections, while the latter forms a compound with nouns and adjectives.[1]
+
+I.
+
+That independent не exists in connection with verbs may be demonstrated both from foreign languages and from our own speech.
+
+1. Our independent не corresponds to separate negative adverbs in foreign languages, such as Greek οὐ or οὐχ and μή, Latin and Italian non, French ne.... pas, German nicht, English not, Russian не, Polish nie, and Hungarian nem. Such a negative particle stands before the verb in some of these languages and after it in others; in French, one stands before the verb and the other after it. For example: οὐ δύναμαι μὴ γελᾶν (I cannot help laughing); non possum, non est; tu non eri, ella non aveva; il ne faut pas; ich mag nicht; I will not; не будетъ; nie będzie; nem lehet írnom (I cannot write).
+
+2. We can demonstrate it from our own language as well. For if the particle не and the verb formed a single compound word, there would also have to be forms and phrases such as невидети, невидим, невидех, невиђах, невидео, невидео бејах, невидећу, невидео бих, and so forth. These are manifestly wrong, because what people say is не видим (I do not see), не бих видео (I would not see), не ћу видети (I shall not see), and so forth.
+
+Therefore не with verbs should be written separately, even with the verbal adjectives themselves (participles), when these are more properly verbs of adjectival form than genuine adjectives that have merely arisen from verbs (deverbative adjectives). For example, хтео не хтео (whether he wished to or not); то је обичајно право, а не писано (that is customary and not written law).
+
+The exceptions to this rule are:
+
+(a) These present-tense forms: не̑сам (instead of не јесам, нејсам, нѣсмь); немам (instead of нејмам, не имам); and the imperative немој (instead of не мо’и = не мози, compare помози). Here the truncated words seem to have needed to unite with another word, however small.
+
+(b) These compound verbs in all their inflections: немоћи and занемоћи (when the meaning is to be ill or to fall ill); and нестати, понестати, нестајати (when the meaning is to disappear or vanish). The compound words have an entirely different meaning when written separately, for example немо̀гу (I am ill) and не мо̀гу (I cannot); нестаје (it disappears) and не стаје (it does not ensue).
+
+II.
+
+That bound не exists, combining with adjectives and nouns, can likewise be demonstrated not only from foreign languages, but from our own.
+
+1. Our bound не corresponds to these foreign particles of the same meaning: Greek ἀ or ἀν (alpha privativum), Latin in, German un or on (present-day one=ohne), Slavic не, nie, and Hungarian (agglutinative) -len. For example: ἀνάξιος (unworthy), ἀτυχία (misfortune); ingratus, impossibilis; unmöglich, ohnmacht; недругъ, niepoprawny; lehetlen (impossible).
+
+2. In our language this не combines:
+
+(a) With adjectives, such as нехатан, невесео, невешт, недо̀ход (пути недоходи), неук, нејак, незнан, and so forth.
+
+In such cases the passive participle also combines with the adverb не into a single word. Here it is more properly an ordinary adjective which has merely arisen from a verb (adjectivum deverbativum), as in небројено благо (countless treasure); то је јед неописани (that is an indescribable bitterness); невиђен човек (an unseen or unparalleled man); неначета вода (untouched water), and so forth.
+
+(b) With nouns, for example: небојша, небрига, невид, невиделица, невера, невоља, неврат, невреме, неглед, недаћа, недаша, недеља, недостиж, недрага, незгода, незет, незнајша, неималица, не̏кр̑ст, нелагод, немар, нѐмати, немир, немоћ, необика, неопера, непело, неповрат, неподоба, непоменица, неправда, непријатељ, неприлика, нерадња, нерадост, нераст, неродица, нероткиња, нерука, несан, несвест, ненасит, неслога, неснага, несрећа, нефаљ, не̏чи̑ст, нечовек, невеста, together with words derived from them.
+
+This не is combined in just the same way with nouns formed from verbs, for instance нечување (failure to keep or guard), неспавање (sleeplessness), and so forth.
+
+The preposition без (without) sometimes takes the place of bound не, for example: безазлен, безакоње, безбожан, безверник, безгрешност, безимени, безмитни, безобразан, безродан, безуман, бесмртан, беспутан, бесребрни, бѐстужан (careless), бесцен, бесцење, бешчаст.
+
+We too shall be able to arrive at uniformity in spelling, to the extent that it is necessary, if, little by little, we discuss and settle the matters that are genuinely in question.
+
+Vila, 1868.
+
+[1] The languages of the Indo-European family appear originally to have had three negative particles: na and mā before verbs, and an compounded with nominals. The particle mā, which expresses prohibition, is now found only in the Indian languages (among which Romani is counted) and Greek: μή. The particle na takes the forms (Greek has none from this root) Latin ne, n’-on, German nein, nicht, Slavic нє; and the particle an takes the forms Greek ἀν, Latin in, German un, on. The Slavs, having lost the companion particle, express its function as well with the first particle нє, used for negation of verbs, but in that case combine it with nominals in the manner of the privative particle an. For the rest, see now Miklošič’s Die negation in den slavischen sprachen.

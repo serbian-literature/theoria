@@ -83,7 +83,10 @@
     "edition_reference_en": "Време, 26. април 1924. Стр. 24.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T014",
@@ -426,7 +429,10 @@
     "edition_reference_en": "Antologija novije srpske lirike, 2nd ed., Belgrade, S. B. Cvijanović, 1912, pp. III–XXIX.",
     "edition_reference_reading_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
     "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface"
   },
   {
     "id": "T195",
@@ -515,7 +521,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%90%D0%BB%D0%B1%D0%B0%D0%BD%D1%81%D0%BA%D0%BE_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T188",
@@ -591,7 +600,10 @@
     "edition_reference_en": "Радничке новине, бр. 118, 30. септембар 1908.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%90%D0%BD%D0%B5%D0%BA%D1%81%D0%B8%D1%98%D0%B0_%D0%91%D0%BE%D1%81%D0%BD%D0%B5_%D0%B8_%D0%A5%D0%B5%D1%80%D1%86%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D0%BD%D0%B5_%D0%B8_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%B0_%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D1%98%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T187",
@@ -680,7 +692,10 @@
     "edition_reference_en": "Радничке новине, бр. 22, 19. фебруар 1908.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%81%D1%82%D1%80%D0%BE-%D0%A3%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D1%83",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T193",
@@ -752,7 +767,10 @@
     "edition_reference_en": "Радничке новине, бр. 151, 23. децембар 1909.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%98%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T186",
@@ -922,7 +940,10 @@
     "edition_reference_en": "Друга интернационала, Београд, 1951.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%BE%D1%80%D0%B1%D0%B0_%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3_%D0%B8_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D0%BE%D0%B3_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC%D0%B0_%D1%83_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%BE%D1%98",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T189",
@@ -994,7 +1015,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE_%D1%83_%D0%90%D1%83%D1%81%D1%82%D1%80%D0%BE-%D0%A3%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D1%98",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T194",
@@ -1071,7 +1095,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%98%D0%B0_%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D1%85_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%98%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T192",
@@ -1143,7 +1170,10 @@
     "edition_reference_en": "Слобода, Народни социјалдемократски календар за 1910, Београд, 1909, стр. 17-24.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%88_%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%BE%D1%82%D0%B8%D0%B7%D0%B0%D0%BC",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T196",
@@ -1224,7 +1254,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B5%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T197",
@@ -1297,7 +1330,10 @@
     "edition_reference_en": "Радничке новине, бр. 109, 11. септембар 1910.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9E%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D1%92%D0%B5%D1%9A%D0%B5_%D0%B6%D0%B5%D0%BD%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T190",
@@ -1383,7 +1419,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T191",
@@ -1528,7 +1567,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T089",
@@ -2362,7 +2404,10 @@
     "edition_reference_en": "Sabrana dela Dositeja Obradovića, 2007, TEI, digital pp. 87–163; Etika, 1803, pp. 75–76, 118, 158–160.",
     "edition_reference_reading_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
     "edition_reference_source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T253",
@@ -2439,7 +2484,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 111–114.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=111",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T101",
@@ -2508,7 +2556,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%89%D1%83%D0%B1%D0%B5%D0%B7%D0%BD%D0%B0_%D1%81%D0%B5%D1%80%D0%B1%D1%81%D0%BA%D0%B0_%D1%98%D1%83%D0%BD%D0%BE%D1%81%D1%82%D0%B5%21",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "posveta",
+    "type_sr": "Posveta",
+    "type_en": "Dedication"
   },
   {
     "id": "T001",
@@ -2606,7 +2657,10 @@
     "edition_reference_en": "Antologija srpske književnosti; Serbian Wikisource transcription.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%89%D1%83%D0%B1%D0%B5%D0%B7%D0%BD%D0%B8_%D0%A5%D0%B0%D1%80%D0%B0%D0%BB%D0%B0%D0%BC%D0%BF%D0%B8%D1%98%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "pismo",
+    "type_sr": "Pismo",
+    "type_en": "Letter"
   },
   {
     "id": "T242",
@@ -3698,7 +3752,10 @@
     "edition_reference_en": "Sabrana dela Dositeja Obradovića, 2007, TEI, digital pp. 179–268; Mezimac, 1818, pp. 37–230.",
     "edition_reference_reading_sha256": "2a0a40ffd4bc0d77d2665434ec5445f7e2d60db984756a90ebf477932ee77bf2",
     "edition_reference_source_url": "https://pretraziva.rs/browse/mezimac-dos%D1%96tea-obradovica",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "zbirka-eseja",
+    "type_sr": "Zbirka eseja",
+    "type_en": "Collection of essays"
   },
   {
     "id": "T247",
@@ -3859,7 +3916,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 29–36.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=29",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T255",
@@ -3919,7 +3979,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 124–124.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=124",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T251",
@@ -4020,7 +4083,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 82–87.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=82",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T254",
@@ -4161,7 +4227,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 115–123.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=115",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T252",
@@ -4266,7 +4335,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 95–100.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=95",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T245",
@@ -4351,7 +4423,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 21–25.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=21",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T249",
@@ -4436,7 +4511,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 55–59.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=55",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T250",
@@ -4605,7 +4683,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 69–75.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=69",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T248",
@@ -4682,7 +4763,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 50–54.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=50",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T246",
@@ -4754,7 +4838,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 26–28.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=26",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T103",
@@ -4963,7 +5050,10 @@
     "edition_reference_en": "Život i priključenija, Leipzig, 1783; Antologija srpske književnosti, Serbian Wikisource transcription.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9E%D0%B1%D0%B7%D0%BD%D0%B0%D1%9A%D0%B5%D0%BD%D0%B8%D1%98%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "oglas",
+    "type_sr": "Oglas",
+    "type_en": "Announcement"
   },
   {
     "id": "T244",
@@ -5039,7 +5129,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 17–20.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=17",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T027",
@@ -5123,7 +5216,10 @@
     "edition_reference_en": "Antologija srpske književnosti; Serbian Wikisource transcription.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%98%D0%B5_%D0%BE_%D0%B1%D0%B0%D1%81%D0%BD%D0%B0%D1%85",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface"
   },
   {
     "id": "T102",
@@ -5192,7 +5288,10 @@
     "edition_reference_en": "Antologija srpske književnosti; Serbian Wikisource transcription.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%98%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface"
   },
   {
     "id": "T243",
@@ -5265,7 +5364,10 @@
     "edition_reference_en": "Dositej Obradović Endowment / University Library; Sabrana dela, 2007, TEI, digital pp. 7–9.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=7",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface"
   },
   {
     "id": "T241",
@@ -5520,7 +5622,10 @@
     "edition_reference_en": "Sabrana dela Dositeja Obradovića, 2007, TEI, digital pp. 5–66; Sovjeti zdravago razuma, Leipzig, 1784.",
     "edition_reference_reading_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
     "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/928",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "zbirka-eseja",
+    "type_sr": "Zbirka eseja",
+    "type_en": "Collection of essays"
   },
   {
     "id": "T026",
@@ -5645,7 +5750,10 @@
     "edition_reference_en": "Antologija srpske književnosti; Serbian Wikisource transcription.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%98%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface"
   },
   {
     "id": "T185",
@@ -5818,7 +5926,10 @@
     "edition_reference_en": "1871. Млада Србадија, 31. март, 10. април. Бр. 6. и 7. Година II, стр. 85-89; 100-105.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8%D0%BC_%D0%BC%D0%B0%D1%98%D0%BA%D0%B0%D0%BC%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T209",
@@ -5890,7 +6001,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%93%D0%BE%D0%B2%D0%BE%D1%80_%D0%BE_%D0%B0%D0%BB%D0%B1%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D1%83",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "govor",
+    "type_sr": "Govor",
+    "type_en": "Speech"
   },
   {
     "id": "T124",
@@ -6154,7 +6268,10 @@
     "edition_reference_en": "Politika, no. 5222, 6. November 1922, pp. 3–5.",
     "edition_reference_reading_sha256": "9c3b870d56ebbd9535fcf4287821a82a4ff0a31fa86e7bf8667d83f9923c0da8",
     "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1922-11-06",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "govor",
+    "type_sr": "Govor",
+    "type_en": "Speech"
   },
   {
     "id": "T204",
@@ -6205,7 +6322,10 @@
     "edition_reference_en": "Американски Србобран, 31. март 1942. Стр. 1.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%98%D1%81%D1%82%D0%B8%D0%BD%D0%B0_%D0%BE_%D1%80%D0%B5%D1%87%D0%B8_%E2%80%9E%D0%92%D0%BB%D0%B0%D1%85%E2%80%9D",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T123",
@@ -6273,7 +6393,10 @@
     "edition_reference_en": "Политика, 14. маја 1908. Бр. 1553. Стр. 3.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T203",
@@ -6324,7 +6447,10 @@
     "edition_reference_en": "Американски Србобран, 9. март 1942. Стр. 1-2. | Американски Србобран, 9. март 1942. Стр. 2. | Американски Србобран, 9. март 1942. Стр. 2. Американски Србобран, 10. март 1942. Стр. 1-2. | Американски Србобран, 11. март 1942. Стр. 1-2. | Американски Србобран, 11. март 1942. Стр. 2. Американски Србобран, 12. март 1942. Стр. 1. | Американски Србобран, 12. март 1942. Стр. 1-2. | Американски Србобран, 13. март 1942. Стр. 1. Американски Србобран, 16. март 1942. Стр. 1. | Американски Србобран, 16. март 1942. Стр. 1. | Американски Србобран, 16. март 1942. Стр. 1-2. | Американски Србобран, 16. март 1942. Стр. 2. Американски Србобран, 17. март 1942. Стр. 1. | Американски Србобран, 17. март 1942. Стр. 1-2. | Американски Србобран, 17, 18, 19. и 20. март 1942. Стр. 2; стр. 1; стр. 1; стр. 1-2.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%B8%D0%B4%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%98%D0%B0%3A_%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0_%D0%BE_%E2%80%9E%D1%98%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%B8%D0%B7%D0%BC%D1%83%E2%80%9D",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T125",
@@ -6396,7 +6522,10 @@
     "edition_reference_en": "Политика, 30. новембар 1928. Бр. 3795. Стр. 8.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9A%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%B7%D0%B0%D0%BC",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T121",
@@ -6529,7 +6658,10 @@
     "edition_reference_en": "Српски књижевни гласник, 1. јануар 1924. Књига XI, бр. 1. Стр. 19—25.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D1%81%D0%BB%D0%B8_%D0%BE_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D1%83",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T126",
@@ -6682,7 +6814,10 @@
     "edition_reference_en": "Politika, no. 7746, 26. November 1929, pp. 9.",
     "edition_reference_reading_sha256": "416cfd0cb5ea1b08fdf9b642b7bbf59d9c1f818874e0b3e211839dfe4cb66320",
     "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1929-11-26",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T122",
@@ -6793,7 +6928,10 @@
     "edition_reference_en": "Politika, no. 1535, 26. April 1908, pp. 3.",
     "edition_reference_reading_sha256": "62bb3c107c06bc9a140dcfee1344db601f22489c65113a98a02ddccb522bdbb5",
     "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1908-04-26",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T120",
@@ -6869,7 +7007,10 @@
     "edition_reference_en": "Зора, 1. март 1899. Год. IV, Бр. III, Стр. 81-82. | Зора, 1. март 1899. Год. IV, Бр. III, Стр. 82-84. | Зора, 1. март 1899. Год. IV, Бр. III, Стр. 84-85.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D0%BE%D1%82%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D0%9A%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T202",
@@ -6962,7 +7103,10 @@
     "edition_reference_en": "Дело, јула 1902. Књига 24. Свеска 2. Стр. 246-252.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D1%83",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T005",
@@ -7200,7 +7344,10 @@
     "edition_reference_en": "Sitnice jezikoslovne I, 1837, pp. 3–15 and motto; Matica Srpska Library.",
     "edition_reference_reading_sha256": "400fc151f1d2418d7ce682b2464472c6152ba09a540ce0da46af836df98f9e6d",
     "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1142",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T007",
@@ -7490,7 +7637,10 @@
     "edition_reference_en": "Utuk, 1839, pp. 3–29 and motto; Matica Srpska Library.",
     "edition_reference_reading_sha256": "319ae351a42d80795ff074aa7bec54c779f23b99922bf6b956ec036247d2f91f",
     "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2618",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T218",
@@ -7541,7 +7691,10 @@
     "edition_reference_en": "Pisci i knjige VI (1913), printed pp. 48–83; aggregate Pretraživa scan physical pp. 392–427.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T222",
@@ -7592,7 +7745,10 @@
     "edition_reference_en": "Pisci i knjige VIII, 1926, PDF pp. 9–75.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T171",
@@ -7851,7 +8007,10 @@
     "edition_reference_en": "Pisci i knjige I, 1907, pp. 75–92; Srpski književni glasnik VI, no. 4/34, 16. June 1902, pp. 1016–1027 (parallel witness).",
     "edition_reference_reading_sha256": "9e04f7494e16b32ee4c472988d89cee38cf3e2a52d2b91e64b4f01cc3db4772f",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T172",
@@ -7960,7 +8119,10 @@
     "edition_reference_en": "Pisci i knjige I, 1907, pp. 115–122.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T073",
@@ -8124,7 +8286,10 @@
     "edition_reference_en": "Pisci i knjige I, 2nd ed., 1912, pp. 140–145 (PDF pp. 145–150).",
     "edition_reference_reading_sha256": "698870bd708766d84291e5151585dd85dbf341ca46c425353f7a51f592d8ecaf",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T034",
@@ -8275,7 +8440,10 @@
     "edition_reference_en": "Srpski književni glasnik V, no. 3 i 4, 1. i 16. February 1902, pp. 208–213, 290–298.",
     "edition_reference_reading_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
     "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T039",
@@ -8611,7 +8779,10 @@
     "edition_reference_en": "Srpski književni glasnik XXXI, no. 5, 1. September 1913, pp. 379–391; Pisci i knjige VII, 1922, pp. 94–113 (parallel witness).",
     "edition_reference_reading_sha256": "6f32c9b3b4de67b509a461c0d18d72a2943428fa87d5128212f708f42ef67f8a",
     "edition_reference_source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-07-01/402",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T182",
@@ -8662,7 +8833,10 @@
     "edition_reference_en": "Digitized historical printed edition (PDF, 84 page images).",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Francuski_romanticari.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T063",
@@ -8840,7 +9014,10 @@
     "edition_reference_en": "Pisci i knjige V, 1911, pp. 123–133 (digital images 295–305).",
     "edition_reference_reading_sha256": "3e3b1b3e6ee2666d4499e0957ad44ea72ec53f41eb26c7b32e857873959643e1",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T177",
@@ -8941,7 +9118,10 @@
     "edition_reference_en": "Pisci i knjige VII, 1922, pp. 66–70.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "nekrolog",
+    "type_sr": "Nekrolog",
+    "type_en": "Obituary"
   },
   {
     "id": "T031",
@@ -8998,7 +9178,10 @@
     "edition_reference_en": "Istorija nove srpske književnosti, 1914; Antologija srpske književnosti, digital edition, PDF pp. 8–404 (preface and main text, excluding bibliography, index and errata).",
     "edition_reference_reading_sha256": "d4914798b7bd11c9b3340f7bb5692dad66ef8b1fd6a11ee98e448a65444a0cd8",
     "edition_reference_source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T229",
@@ -9049,7 +9232,10 @@
     "edition_reference_en": "Historical edition of 1911, PDF pp. 5–109.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://pretraziva.rs/browse/istorijski-pregled-srpske-stampe-1791-1911",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T038",
@@ -10008,7 +10194,10 @@
     "edition_reference_en": "Pisci i knjige VII, 1922, pp. 7–46; Srpski književni glasnik XXXI, 1. i 16. December 1913, pp. 756–770, 862–873 (parallel witness).",
     "edition_reference_reading_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predavanje",
+    "type_sr": "Predavanje",
+    "type_en": "Lecture"
   },
   {
     "id": "T175",
@@ -10162,7 +10351,10 @@
     "edition_reference_en": "Pisci i knjige I, 2nd ed., 1912, pp. 146–154 (PDF pp. 151–159).",
     "edition_reference_reading_sha256": "9c89aa8f746782c3ce3a95d07184c43446fd82d881b3eb4c9f4e272947f8a041",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T183",
@@ -10213,7 +10405,10 @@
     "edition_reference_en": "Digitized historical printed edition (PDF, 230 page images).",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Jakov_Ignjatovic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T178",
@@ -10433,7 +10628,10 @@
     "edition_reference_en": "Pisci i knjige VII, 1922, pp. 71–80.",
     "edition_reference_reading_sha256": "ede051bc94bd9688a1f9cdb9aa9910c14ada06460767ea01bceb75c3d98df438",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T212",
@@ -10580,7 +10778,10 @@
     "edition_reference_en": "Pisci i knjige IV, 1909, pp. 140–146 (digital images 144–150).",
     "edition_reference_reading_sha256": "160e727b756686e696a5f9222786dba7de51af251888e2c6863583ef19363fb9",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T117",
@@ -10653,7 +10854,10 @@
     "edition_reference_en": "Српски књижевни гласник, 16. мај 1912. Књига XXVIII, Број 10. стр. 771-772.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%88%D0%B5%D0%B4%D0%B0%D0%BD_%E2%80%9E%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%E2%80%9D_%D1%81%D0%B0_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D0%B3%D0%B0_%D0%BD%D0%B0_%E2%80%9E%D0%B8%D0%BB%D0%B8%D1%80%D1%81%D0%BA%D0%B8%E2%80%9D",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T059",
@@ -10932,7 +11136,10 @@
     "edition_reference_en": "Pisci i knjige IV, 1909, pp. 97–112; Srpski književni glasnik XXII, no. 8, 1909, pp. 589–598 (parallel witness).",
     "edition_reference_reading_sha256": "fd54f3581cacb8746b938ddfeb77538c3e797ca36fa178d6491334411fcfae18",
     "edition_reference_source_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/101",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T201",
@@ -11132,7 +11339,10 @@
     "edition_reference_en": "Srpski književni glasnik XXIV, no. 8, 16. April 1910, pp. 631–636.",
     "edition_reference_reading_sha256": "23c22e75137264ef4ca996da053177c29b13d247cbb9f2c033951087305fe804",
     "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig24beoguoft",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T036",
@@ -11341,7 +11551,10 @@
     "edition_reference_en": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T180",
@@ -11832,7 +12045,10 @@
     "edition_reference_en": "Pisci i knjige VII, 1922, pp. 114–136; Srpski književni glasnik XXXII, no. 8, 16. April 1914, pp. 596–611 (parallel witness).",
     "edition_reference_reading_sha256": "97eb2b05d11a2746f9fd75656e9d51a694d0e11a00049ae5eef49529c801fa0f",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T211",
@@ -12068,7 +12284,10 @@
     "edition_reference_en": "Pisci i knjige IV, 1909, pp. 132–139; Srpski književni glasnik XV, no. 2, 1905, pp. 149–152 (parallel witness for the first review).",
     "edition_reference_reading_sha256": "45e694271788ce752660954f1538b5c86e84c71ccffd8c295ce7ff7b6bbea195",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T224",
@@ -12431,7 +12650,10 @@
     "edition_reference_en": "Pisci i knjige VIII, Belgrade, 1926, pp. 124–143.",
     "edition_reference_reading_sha256": "cb1bf6467b59e9f3a248666be15ea102878cf5ad8d56a5afe238de20dac2aa40",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T173",
@@ -12482,7 +12704,10 @@
     "edition_reference_en": "Pisci i knjige I, 1907, pp. 123–131.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T174",
@@ -12665,7 +12890,10 @@
     "edition_reference_en": "Pisci i knjige I, 2nd ed., 1912, pp. 132–139 (PDF pp. 137–144).",
     "edition_reference_reading_sha256": "6ee11c57bc9d66f37c472bde0042006dab560e9dcc2ac6a441e87d7e7ee559b3",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T226",
@@ -13010,7 +13238,10 @@
     "edition_reference_en": "Delo XXII, 1899, pp. 481–487; Pisci i knjige VIII, 1926, pp. 152–163 (parallel witness).",
     "edition_reference_reading_sha256": "c4f6da59b198cc317510b981fe8bd1578ded057313513807baeddfbe3e17514b",
     "edition_reference_source_url": "https://pretraziva.rs/show/delo/1899-04-01/488",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T227",
@@ -13333,7 +13564,10 @@
     "edition_reference_en": "Pisci i knjige VIII, 1926, pp. 164–177.",
     "edition_reference_reading_sha256": "3245b6d59547391777b2e410b2dd25b02ff27405a4606b401d2d2ef4b185595c",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T225",
@@ -13535,7 +13769,10 @@
     "edition_reference_en": "Pisci i knjige VIII, 1926, pp. 144–151; first publication in Zvezda, 1898.",
     "edition_reference_reading_sha256": "6c24ae50ad2c5e9af9dd50fc7f709c52cd1c7dd0082b7264834d5eb4dac07925",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T069",
@@ -13818,7 +14055,10 @@
     "edition_reference_en": "Pisci i knjige I, 1907, pp. 39–66.",
     "edition_reference_reading_sha256": "6d10a91295cb1074397962b45ef7d4c13d27a25fe201cb035ba30ec57728c997",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T217",
@@ -13869,7 +14109,10 @@
     "edition_reference_en": "Pisci i knjige VI (1913), printed pp. 1–47; aggregate Pretraživa scan physical pp. 345–391.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T176",
@@ -13982,7 +14225,10 @@
     "edition_reference_en": "Pisci i knjige VII, 1922, pp. 60–65.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T200",
@@ -14203,7 +14449,10 @@
     "edition_reference_en": "Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 592—595. | Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 595—602. | Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 602—607.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%87%D0%B5%D0%BB%D0%BE_%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay"
   },
   {
     "id": "T115",
@@ -14304,7 +14553,10 @@
     "edition_reference_en": "Српски књижевни гласник, 16. април 1910. Књига XXIV, Број 8. Стр. 629-631.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B5%D1%87%D0%B8%D1%81%D1%82%D0%B0_%D0%BA%D1%80%D0%B2%2C_%D0%BE%D0%B4_%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%B0%D0%B2%D0%B0_%D0%A1%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_%28%D0%88._%D0%A1%D0%BA%D0%B5%D1%80%D0%BB%D0%B8%D1%9B%29",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T214",
@@ -14566,7 +14818,10 @@
     "edition_reference_en": "Pisci i knjige V, Belgrade, 1911, pp. 49–60.",
     "edition_reference_reading_sha256": "28c58138cba74f7537d157c5785cc00114c85cd4185957a044096cf80a3b9e98",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T220",
@@ -14835,7 +15090,10 @@
     "edition_reference_en": "Pisci i knjige VI, Belgrade, 1913, pp. 129–141.",
     "edition_reference_reading_sha256": "86c632d188cfdd411a397785f6be66c312d01345ee9dfb4db0fdea023c506a2e",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T219",
@@ -15350,7 +15608,10 @@
     "edition_reference_en": "Pisci i knjige VI, 1913, pp. 105–128; Srpski književni glasnik XXX, 1913, pp. 212–224 (parallel witness).",
     "edition_reference_reading_sha256": "43d6eaa37526554c0d00206a55c23f13b3de6ef804edaac20a1aefac88f40d9f",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T221",
@@ -15664,7 +15925,10 @@
     "edition_reference_en": "Pisci i knjige VI, Belgrade, 1913, pp. 142–157 (four reviews).",
     "edition_reference_reading_sha256": "57c380b22bb1ff2fe47c9cd1a1daecc4b2b14f574d4449418dd6b5cfc98423f7",
     "edition_reference_source_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/486",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T111",
@@ -15852,7 +16116,10 @@
     "edition_reference_en": "Nova iskra, year III, no. 11, November 1901, pp. 347–348.",
     "edition_reference_reading_sha256": "361c52f0463bc47f215d74595864d9dc10a09731487386c040eae62e012e9fc5",
     "edition_reference_source_url": "https://pretraziva.rs/pregled/nova-iskra/1901-11-01",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T037",
@@ -16013,7 +16280,10 @@
     "edition_reference_en": "Pisci i knjige V (1911), printed pp. 156–164; aggregate Pretraživa scan physical pp. 328–336.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T060",
@@ -16364,7 +16634,10 @@
     "edition_reference_en": "Pisci i knjige IV, 1909, pp. 113–131; Srpski književni glasnik XXI, 1908, pp. 826–838 (parallel witness).",
     "edition_reference_reading_sha256": "4f975eb4d0adeec83e2ea715f9ab36481b90740cc33148835c9019788185ff7b",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T184",
@@ -16415,7 +16688,10 @@
     "edition_reference_en": "Digitized historical printed edition (PDF, 580 page images).",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Omladina_i_njena_knjizevnost_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T199",
@@ -16491,7 +16767,10 @@
     "edition_reference_en": "Српски књижевни гласник, 16. септембар 1904. Књига тринаеста, број други, стр. 123-128.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9E%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%BA%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D0%B8",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T215",
@@ -16874,7 +17153,10 @@
     "edition_reference_en": "Pisci i knjige V, 1911, pp. 61–82; Srpski književni glasnik VI, 1902, pp. 765–779 (parallel witness).",
     "edition_reference_reading_sha256": "9e91355c246264e0df05f9d2c7852049460aa7a1e5b0ecfef380d4237f5ca1ee",
     "edition_reference_source_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/233",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T067",
@@ -16942,7 +17224,10 @@
     "edition_reference_en": "Српски књижевни гласник, 1. мај 1914. Књига XXXII, Број 9. Стр. 714-716.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%B0_%D0%91%D0%BE%D1%98%D0%B8%D1%9B%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T114",
@@ -17014,7 +17299,10 @@
     "edition_reference_en": "Српски књижевни гласник, 16. март 1909. Књига XXII, Број 6. Стр. 474-477.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%BE%D0%B4_%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D0%B0_%D0%88._%D0%98%D0%BB%D0%B8%D1%9B%D0%B0%2C_%D0%BC%D0%BB%D0%B0%D1%92%D0%B5%D0%B3_%28%D0%88._%D0%A1%D0%BA%D0%B5%D1%80%D0%BB%D0%B8%D1%9B%29",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T116",
@@ -17090,7 +17378,10 @@
     "edition_reference_en": "Српски књижевни гласник, 16. новембар 1911. Књига XXVII, Број 10. Стр. 784-785.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T110",
@@ -17255,7 +17546,10 @@
     "edition_reference_en": "Зорa, 1. децембар 1901. Година шеста. Стр. 398-402.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%BA%D1%83_%D0%B8_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D1%83_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B8%D1%98%D1%83_%D0%BE%D0%B4_1830._%D0%B4%D0%BE_1848.",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T062",
@@ -17490,7 +17784,10 @@
     "edition_reference_en": "Pisci i knjige V, Belgrade, 1911, pp. 19–34.",
     "edition_reference_reading_sha256": "b5ac7c37cbdab1eaa452ba3618c4b6a1de1266c069843bb103d255d5f87bd14a",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predavanje",
+    "type_sr": "Predavanje",
+    "type_en": "Lecture"
   },
   {
     "id": "T070",
@@ -17603,7 +17900,10 @@
     "edition_reference_en": "Pisci i knjige I, 1907, pp. 67–74.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T061",
@@ -18085,7 +18385,10 @@
     "edition_reference_en": "Pisci i knjige V, Belgrade, 1911, pp. 1–18; first publication in Bosanska vila, 1910.",
     "edition_reference_reading_sha256": "c7e49817c4e1d57938f301578d7fe5c40932785135f4adedc3f37f145492c034",
     "edition_reference_source_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/173",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T033",
@@ -18138,7 +18441,10 @@
     "edition_reference_en": "Internet Archive; digitized historical printed edition.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://archive.org/details/srpskaknjievnost0000sker",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T216",
@@ -18345,7 +18651,10 @@
     "edition_reference_en": "Pisci i knjige V, Belgrade, 1911, pp. 83–97.",
     "edition_reference_reading_sha256": "228abee89dedc45b66ada0afb962f5d13cd344656634b63cc66875633243e9a2",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "nekrolog",
+    "type_sr": "Nekrolog",
+    "type_en": "Obituary"
   },
   {
     "id": "T210",
@@ -18396,7 +18705,10 @@
     "edition_reference_en": "Pisci i knjige, aggregate digitized scan, PDF pp. 27–100.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T129",
@@ -18447,7 +18759,10 @@
     "edition_reference_en": "Internet Archive; digitized historical printed edition.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://archive.org/details/SvetozarMarkovic",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T181",
@@ -18699,7 +19014,10 @@
     "edition_reference_en": "Pisci i knjige VII, 1922, pp. 137–149; Srpski književni glasnik, 1913, pp. 73–79 (parallel witness).",
     "edition_reference_reading_sha256": "e398a6ade774d96ebf0eca5e97b83cdf304827b13351fe2a422910f603207c34",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T223",
@@ -19007,7 +19325,10 @@
     "edition_reference_en": "Predgovor u knjizi Vasa Rešpekt, Belgrade, Srpska književna zadruga, 1913, pp. III–XIV; Pisci i knjige VIII, 1926, pp. 74–85 (parallel witness).",
     "edition_reference_reading_sha256": "9cba7d27b9ea28aa547f584e5053dfdab721f53a4ff0fef3189daec9c00ddaeb",
     "edition_reference_source_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/JakobI_VasaResxpekt.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T213",
@@ -19248,7 +19569,10 @@
     "edition_reference_en": "Pisci i knjige V, Belgrade, 1911, pp. 35–48.",
     "edition_reference_reading_sha256": "af5be16efa3fbe6798098400b5c40362f8f6f66a646ab24759d4eea057128346",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T179",
@@ -19548,7 +19872,10 @@
     "edition_reference_en": "Srpski književni glasnik XXXII, 1914, pp. 447–455; Pisci i knjige VII, 1922, pp. 81–93 (parallel witness).",
     "edition_reference_reading_sha256": "f94553b8243db1a0a001f9234c182c001ff0e6d1bf1c70a9f9a10f9768520183",
     "edition_reference_source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1914-01-01/474",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T065",
@@ -19940,7 +20267,10 @@
     "edition_reference_en": "Srpski književni glasnik XXX, 1913, pp. 777–784; Pisci i knjige VII, 1922, pp. 47–59 (parallel witness).",
     "edition_reference_reading_sha256": "f729eaf090a9e97054f5e444e004cf161ba7e6d1845e62c56ce57fdd70dfc55d",
     "edition_reference_source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-01-01/796",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T170",
@@ -19991,7 +20321,10 @@
     "edition_reference_en": "Pisci i knjige I, 1907, pp. 1–38.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T113",
@@ -20163,7 +20496,10 @@
     "edition_reference_en": "Srpski književni glasnik XI, no. 5, 1. March 1904, pp. 346–354.",
     "edition_reference_reading_sha256": "6c1615c8964ae205d5f609e2ea1594c51e0bc2d37da30d14c9d751a85c776219",
     "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig11beoguoft",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T112",
@@ -20332,7 +20668,10 @@
     "edition_reference_en": "Летопис Матице српске, књига 210. Свеска VI. за годину 1901. У Новом Саду, у издању Матице српске, стр. 77—86.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5%E2%80%9D_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%94%D1%83%D1%87%D0%B8%D1%9B%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T035",
@@ -20454,7 +20793,10 @@
     "edition_reference_en": "Pisci i knjige, aggregate digitized scan, PDF pp. 158–166.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T228",
@@ -21001,7 +21343,10 @@
     "edition_reference_en": "Uništenje estetike i demokratizacija umetnosti, Belgrade, Štamparija Svetozara Nikolića, 1903, pp. 5–38.",
     "edition_reference_reading_sha256": "5194fe534a5c103ab936077845b76fad62341fd8f077cdcb49c153ed3b5b1f21",
     "edition_reference_source_url": "https://pretraziva.rs/show/unistenje-estetike-i-demokratizacija-umetnosti.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predavanje",
+    "type_sr": "Predavanje",
+    "type_en": "Lecture"
   },
   {
     "id": "T040",
@@ -21068,7 +21413,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%BE%D0%B4%D0%BE%D1%99%D1%83%D0%BF%D1%86%D0%B8/%D0%BF%D1%80%D0%B5%D0%B4%D0%B3%D0%BE%D0%B2%D0%BE%D1%80",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface"
   },
   {
     "id": "T118",
@@ -21197,7 +21545,10 @@
     "edition_reference_en": "Летопис Матице српске 1874. II. Књига 117. У Новом Саду: Српска народна задружна штампарија. Стр. 66-71. Летопис Матице српске 1875. Књига 118. У Новом Саду 1875: Српска народна задружна штампарија. Стр. 200-201.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D0%B4%D0%B1%D0%B5_%D0%BD%D0%B0_%E2%80%9E%D0%95%D1%81%D1%82%D0%B5%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D0%BE%D0%B4%D0%BD%D0%BE%D1%88%D0%B0%D1%98%D0%B5_%D0%B2%D0%B5%D1%88%D1%82%D0%B8%D0%BD%D0%B5_%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B8%E2%80%9D",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T109",
@@ -21281,7 +21632,10 @@
     "edition_reference_en": "Зора, 1. 9. 1900. Година пета. стр. 267-270.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A5%D1%80%D0%B2%D0%B0%D1%88%D1%82%D0%B8%D0%BD%D0%B0_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D0%BC%D0%B5_%D1%98%D0%B5%D0%B7%D0%B8%D0%BA%D1%83",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T128",
@@ -21441,7 +21795,10 @@
     "edition_reference_en": "Srpski književni glasnik XIII, no. 1, 1. September 1904, pp. 36–44.",
     "edition_reference_reading_sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
     "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig13beoguoft",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T107",
@@ -21618,7 +21975,10 @@
     "edition_reference_en": "Зора, 1. 6. 1900. Година V, Број VI, стр. 207-215.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B5_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T108",
@@ -21698,7 +22058,10 @@
     "edition_reference_en": "Зора, 1. 7. 1900. Година V, Број VII, стр. 233-236.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D1%83_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D0%BC_%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D0%B8%D0%BC%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T261",
@@ -21750,7 +22113,10 @@
     "edition_reference_en": "Метафоре и алегорије, 1997, PDF pp. 183–196.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T262",
@@ -21892,7 +22258,10 @@
     "edition_reference_en": "Метафоре и алегорије, 1997, PDF pp. 213–216.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T260",
@@ -22071,7 +22440,10 @@
     "edition_reference_en": "Srpski književni glasnik, new series XVI, no. 7, 1. December 1925, pp. 482, 484–488.",
     "edition_reference_reading_sha256": "a4a346ca21daa37e6c693b22195e3fb997ea9a2e00c290eddebee1263d4df091",
     "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1925-K003",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay"
   },
   {
     "id": "T257",
@@ -22123,7 +22495,10 @@
     "edition_reference_en": "Метафоре и алегорије, 1997, PDF pp. 9–121.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T258",
@@ -22175,7 +22550,10 @@
     "edition_reference_en": "Метафоре и алегорије, 1997, PDF pp. 127–139.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay"
   },
   {
     "id": "T259",
@@ -22410,7 +22788,10 @@
     "edition_reference_en": "Letopis Matice srpske CI, vol. 313, nos. 1–3, July–September 1927, pp. 185–192.",
     "edition_reference_reading_sha256": "7aabad7d6358029f7502ceb7860954a033449277bdd54233c4b42da3f54107a5",
     "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/31/numid:10354",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T274",
@@ -22461,7 +22842,10 @@
     "edition_reference_en": "Iz književnosti II, 1919, PDF pp. 202–234.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T265",
@@ -22756,7 +23140,10 @@
     "edition_reference_en": "Iz književnosti II, Belgrade, 1919, pp. 83–102; first publication in Hrvatsko-srpskom almanahu, 1911.",
     "edition_reference_reading_sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T276",
@@ -22807,7 +23194,10 @@
     "edition_reference_en": "Iz književnosti IV, 1938, PDF pp. 31–64.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T130",
@@ -22868,7 +23258,10 @@
     "edition_reference_source_url": "https://archive.org/details/izknjievnosti00popogoog",
     "edition_additional_urls": [
       "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1906-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-1.pdf."
-    ]
+    ],
+    "type": "zbirka-studija",
+    "type_sr": "Zbirka studija",
+    "type_en": "Collection of studies"
   },
   {
     "id": "T277",
@@ -22965,7 +23358,10 @@
     "edition_reference_en": "Iz književnosti IV, 1938, PDF pp. 109–115.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T263",
@@ -23017,7 +23413,10 @@
     "edition_reference_en": "Iz književnosti II, 1919, PDF pp. 4–75.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T269",
@@ -23068,7 +23467,10 @@
     "edition_reference_en": "Iz književnosti III, 1926, PDF pp. 207–229.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T278",
@@ -23119,7 +23521,10 @@
     "edition_reference_en": "Iz književnosti IV, 1938, PDF pp. 116–165.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T045",
@@ -23170,7 +23575,10 @@
     "edition_reference_en": "Internet Archive; digitized historical printed edition.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://archive.org/details/jugoslovenskakn00unkngoog",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T266",
@@ -23221,7 +23629,10 @@
     "edition_reference_en": "Iz književnosti III, 1926, PDF pp. 11–65.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T268",
@@ -23272,7 +23683,10 @@
     "edition_reference_en": "Iz književnosti III, 1926, PDF pp. 109–157.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T272",
@@ -23747,7 +24161,10 @@
     "edition_reference_en": "Iz književnosti II, Belgrade, 1919, pp. 117–135; Srpski književni glasnik VIII, 1903 (first edition).",
     "edition_reference_reading_sha256": "d84594794e950f8badecd9fee98fc752547f592af30ea1e336b8a00e433aaded",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T273",
@@ -24150,7 +24567,10 @@
     "edition_reference_en": "Iz književnosti II, Belgrade, 1919, pp. 182–198; Srpski književni glasnik XVIII, 1907, pp. 386–391 (earlier edition).",
     "edition_reference_reading_sha256": "e6a58e39e318f78bc9654d44a457a3b69b0b41a6d3d74ee90d34fa3249ba2503",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T270",
@@ -24201,7 +24621,10 @@
     "edition_reference_en": "Iz književnosti IV, 1938, PDF pp. 11–30.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "kritički-prikaz",
+    "type_sr": "Kritički prikaz",
+    "type_en": "Critical review"
   },
   {
     "id": "T046",
@@ -24259,7 +24682,10 @@
     "edition_reference_en": "Pripovetka o devojci bez ruku, printed pp. 1–123 (pp. 112 blank); Internet Archive digitized scan.",
     "edition_reference_reading_sha256": "3a4bf8c4d5e1a3b85248ef4fc7d89f736ce57ab41444a0487672f31aafdcd784",
     "edition_reference_source_url": "https://archive.org/details/pripovetkaodevo00popogoog",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
   },
   {
     "id": "T264",
@@ -24404,7 +24830,10 @@
     "edition_reference_en": "Iz književnosti II, 1919, PDF pp. 76–85.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T275",
@@ -24455,7 +24884,10 @@
     "edition_reference_en": "Iz književnosti III, 1926, PDF pp. 158–206.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T271",
@@ -24506,7 +24938,10 @@
     "edition_reference_en": "Iz književnosti IV, 1938, PDF pp. 83–108.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T267",
@@ -24557,7 +24992,10 @@
     "edition_reference_en": "Iz književnosti III, 1926, PDF pp. 66–90.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T207",
@@ -24746,7 +25184,10 @@
     "edition_reference_en": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%90%D0%B3%D1%80%D0%B0%D1%80%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%B1%D0%BE%D1%81%D0%B0%D0%BD%D1%81%D0%BA%D0%B5_%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "govor",
+    "type_sr": "Govor",
+    "type_en": "Speech"
   },
   {
     "id": "T119",
@@ -24830,7 +25271,10 @@
     "edition_reference_en": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%88%D0%B5%D0%B7%D0%B8%D0%BA_%D1%83_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%BC_%D1%82%D0%B5%D0%BA%D1%81%D1%82%D0%BE%D0%B2%D0%B8%D0%BC%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "govor",
+    "type_sr": "Govor",
+    "type_en": "Speech"
   },
   {
     "id": "T208",
@@ -24903,7 +25347,10 @@
     "edition_reference_en": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9E%D0%B1%D0%B0%D0%B2%D0%B5%D0%B7%D0%BD%D0%B0_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0_%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B0",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "govor",
+    "type_sr": "Govor",
+    "type_en": "Speech"
   },
   {
     "id": "T206",
@@ -25064,7 +25511,10 @@
     "edition_reference_en": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%BE_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "govor",
+    "type_sr": "Govor",
+    "type_en": "Speech"
   },
   {
     "id": "T205",
@@ -25145,7 +25595,10 @@
     "edition_reference_en": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A8%D1%83%D0%BC%D1%81%D0%BA%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%82%D1%83%D1%82%D0%BD%D0%BE_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "govor",
+    "type_sr": "Govor",
+    "type_en": "Speech"
   },
   {
     "id": "T052",
@@ -25378,7 +25831,10 @@
     "edition_reference_en": "Прогрес: независан политички дневник, 22. септембар 1920. стр. 3-4. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3. | Прогрес: независан политички дневник, 17. октобар 1920. стр. 2-4. | Прогрес: независан политички дневник, 20. октобар 1920. стр. 2-3. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%B5%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D1%88%D0%BA%D0%BE%D0%BB%D0%B5",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "manifest",
+    "type_sr": "Manifest",
+    "type_en": "Manifesto"
   },
   {
     "id": "T008",
@@ -25573,7 +26029,10 @@
     "edition_reference_en": "Matica III, no. 32–34, 20. i 30. November i 10. December 1868, pp. 745–749, 769–772, 793–795.",
     "edition_reference_reading_sha256": "c04181db95d7ffdd84e55986a5f34b3962a6502de576496a56733d4629e6d62a",
     "edition_reference_source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Matica-_list_za_knji%C5%BEevnost_i_zabavu_%28IA_maticalistzaknj02serbgoog%29.pdf",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay"
   },
   {
     "id": "T009",
@@ -25675,7 +26134,10 @@
     "edition_reference_en": "Матица, 31. мај 1870. Број 15. Година пета, стр. 344-348.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B5%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82_%D1%83_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B8%D1%98%D0%B8",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay"
   },
   {
     "id": "T256",
@@ -25941,7 +26403,10 @@
     "edition_reference_en": "Srpske obmane, 1869; Serbian Latin-script digital transcription (Marxists Internet Archive); Celokupna dela II, 1987, pp. 29 (authorial note).",
     "edition_reference_reading_sha256": "d650bd41d56142afb6fc328fe82a616127b30cf4ff59e872d99fd29ebdcef281",
     "edition_reference_source_url": "https://www.marxists.org/srpshrva/biblioteka/markovic/index2.htm",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T198",
@@ -26178,7 +26643,10 @@
     "edition_reference_en": "Srpski književni glasnik XXVIII, no. 3 i 4, 16. February i 1. March 1912, pp. 188–196, 285–294.",
     "edition_reference_reading_sha256": "c36378714d6a812871da2ed99021711986168e903fd1266d30312716d0d3dec4",
     "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig28beoguoft",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T156",
@@ -26233,7 +26701,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T152",
@@ -26288,7 +26759,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T162",
@@ -26702,7 +27176,10 @@
     "edition_reference_en": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Belgrade, 1924, pp. 99–108, 176.",
     "edition_reference_reading_sha256": "c3c996ea03b514f402e6daefaf11ec3c0ea8465508756778334961c60fb5017a",
     "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T232",
@@ -26753,7 +27230,10 @@
     "edition_reference_en": "Mit i religija u Srba, 1973.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/MitIReligijaUSrbaCajkanovic/Sadrzaj.htm",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T166",
@@ -26871,7 +27351,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T231",
@@ -26988,7 +27471,10 @@
     "edition_reference_en": "Mit i religija u Srba, 1973.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/MitIReligijaUSrbaCajkanovic/Sadrzaj.htm",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T138",
@@ -27077,7 +27563,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T157",
@@ -27133,7 +27622,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T151",
@@ -27188,7 +27680,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T146",
@@ -27243,7 +27738,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T144",
@@ -27298,7 +27796,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T153",
@@ -27353,7 +27854,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T238",
@@ -27462,7 +27966,10 @@
     "edition_reference_en": "Mit i religija u Srba, 1973.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/MitIReligijaUSrbaCajkanovic/Sadrzaj.htm",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T161",
@@ -27919,7 +28426,10 @@
     "edition_reference_en": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Belgrade, 1924, pp. 85–98, 175–176.",
     "edition_reference_reading_sha256": "cc0da19695a9ff31d47ba031541b2e9b67635cfd4b065d55fbf9fd0eb8f2dfa4",
     "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T279",
@@ -28328,7 +28838,10 @@
     "edition_reference_en": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Belgrade, 1924, pp. 150–156, 178.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T158",
@@ -28640,7 +29153,10 @@
     "edition_reference_en": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Belgrade, 1924, pp. 25–42, 172–173, 180 (erratum).",
     "edition_reference_reading_sha256": "9cc9470230b613e7df96ffa884737498e7c098db253f014cb22e9a5abee40738",
     "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T142",
@@ -28733,7 +29249,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T154",
@@ -28788,7 +29307,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T164",
@@ -29189,7 +29711,10 @@
     "edition_reference_en": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Belgrade, 1924, pp. 119–126, 176.",
     "edition_reference_reading_sha256": "35073fab89f837fd20ed4313fe927b0805a07073bb9773791ceb2946e9261c2b",
     "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T147",
@@ -29244,7 +29769,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T149",
@@ -29442,7 +29970,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T237",
@@ -29493,7 +30024,10 @@
     "edition_reference_en": "Mit i religija u Srba, 1973.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/MitIReligijaUSrbaCajkanovic/Sadrzaj.htm",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T139",
@@ -29548,7 +30082,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "predavanje",
+    "type_sr": "Predavanje",
+    "type_en": "Lecture"
   },
   {
     "id": "T169",
@@ -29670,7 +30207,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T150",
@@ -29767,7 +30307,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T143",
@@ -30065,7 +30608,10 @@
     "edition_reference_en": "Zabavnik, year II, no. 16, Corfu, 15. August 1918, pp. 19–20.",
     "edition_reference_reading_sha256": "baa2f5fee49c53b4a22f73c598daf46f75582110786c432e0826960324597902",
     "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/30/numid:16427",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T140",
@@ -30137,7 +30683,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T160",
@@ -30193,7 +30742,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T165",
@@ -30506,7 +31058,10 @@
     "edition_reference_en": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Belgrade, 1924, pp. 127–134, 177.",
     "edition_reference_reading_sha256": "c3cfd65cd94270368ff39a146df2d4335a4351e50d5a6ee4e80b5e57f6dd5576",
     "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T163",
@@ -30979,7 +31534,10 @@
     "edition_reference_en": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Belgrade, 1924, pp. 109–118, 176.",
     "edition_reference_reading_sha256": "94ba7935924bce29d717307e74f20e5a2a8967a391ea5dcac1ef0e8097a27de2",
     "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T148",
@@ -31068,7 +31626,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "članak",
+    "type_sr": "Članak",
+    "type_en": "Article"
   },
   {
     "id": "T159",
@@ -31525,7 +32086,10 @@
     "edition_reference_en": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Belgrade, 1924, pp. 43–55, 173.",
     "edition_reference_reading_sha256": "500d8d46694d398ad0380a0900a730c694947b5d39c098fe1d10279078039c3d",
     "edition_reference_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T168",
@@ -31631,7 +32195,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T141",
@@ -31784,7 +32351,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T155",
@@ -31839,7 +32409,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T167",
@@ -31945,7 +32518,10 @@
     "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ]
+    ],
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study"
   },
   {
     "id": "T006",
@@ -32197,7 +32773,10 @@
     "edition_reference_en": "Odgovor na Sitnice jezikoslovne, 1839, pp. 2–19; Matica Srpska Library.",
     "edition_reference_reading_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
     "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1092",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T106",
@@ -32267,7 +32846,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B8%D1%81%D0%BC%D0%BE_%D0%88%D0%B0%D0%BA%D0%BE%D0%B2%D1%83_%D0%93%D1%80%D0%B8%D0%BC%D1%83",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "pismo",
+    "type_sr": "Pismo",
+    "type_en": "Letter"
   },
   {
     "id": "T023",
@@ -32388,7 +32970,10 @@
     "edition_reference_en": "Srpske narodne pripovijetke, 1st ed., 1853, pp. III–XII (preface).",
     "edition_reference_reading_sha256": "a638e8f452e8b5132e822edab6be4804a317b365ef3f34471dd728258c33b82d",
     "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1256",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface"
   },
   {
     "id": "T088",
@@ -32811,7 +33396,10 @@
     "edition_reference_en": "Kovčežić, Vienna, 1849, pp. 1–27 (chapter I).",
     "edition_reference_reading_sha256": "bf9bf7e6a8810e0c5d4e90375bf4c519e36a82d9e5a335b16b21a059e2f3f9dc",
     "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/645",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay"
   },
   {
     "id": "T002",
@@ -33379,7 +33967,10 @@
     "edition_reference_en": "Skupljeni gramatički i polemički spisi II, 1894–1895, pp. 3–26; Srpski rječnik, 1818 (parallel witness).",
     "edition_reference_reading_sha256": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
     "edition_reference_source_url": "https://archive.org/details/skupljenigramati01karauoft",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "predgovor",
+    "type_sr": "Predgovor",
+    "type_en": "Preface"
   },
   {
     "id": "T105",
@@ -33451,7 +34042,10 @@
     "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%92%D1%83%D0%BA%D0%BE%D0%B2_%D0%BE%D0%B3%D0%BB%D0%B0%D1%81_%D0%B7%D0%B0_%E2%80%9E%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B5_%D0%BF%D1%80%D0%B8%D0%BF%D0%BE%D0%B2%D0%B5%D1%82%D0%BA%D0%B5%E2%80%9C_%2C_1853",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "oglas",
+    "type_sr": "Oglas",
+    "type_en": "Announcement"
   },
   {
     "id": "T104",
@@ -34414,7 +35008,10 @@
     "edition_reference_en": "Skupljeni gramatički i polemički spisi I, Belgrade, 1894, pp. 116–166.",
     "edition_reference_reading_sha256": "2983768fbb5dbd5b5b4b5eaf7a19f022790029167146ff6a8c7eeace00358270",
     "edition_reference_source_url": "https://archive.org/details/skupljenigramati01karauoft",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "polemička-rasprava",
+    "type_sr": "Polemička rasprava",
+    "type_en": "Polemical essay"
   },
   {
     "id": "T131",
@@ -34466,6 +35063,288 @@
     "edition_reference_en": "Internet Archive; digitized historical printed edition.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://archive.org/details/akcentiuglagola00danigoog",
-    "edition_additional_urls": []
+    "edition_additional_urls": [],
+    "type": "monografija",
+    "type_sr": "Monografija",
+    "type_en": "Monograph"
+  },
+  {
+    "id": "T280",
+    "author_sr": "Јован Бошковић",
+    "author_latn": "Jovan Bošković",
+    "death": 1893,
+    "title_sr": "Обличја имена Србин",
+    "title_latn": "Obličja imena Srbin",
+    "title_en": "Forms of the Name Srbin (Serb)",
+    "date_or_collection": "1857",
+    "tier": "Theoretical work",
+    "category": "Philology",
+    "topic": "Morphology; ethnonyms; historical phonology",
+    "acquisition_status": "full_text",
+    "status": "Complete separately published essay; manually transcribed and fully collated against the author’s 1888 collected edition.",
+    "quality": "Manually corrected transcription, all printed pages visually verified.",
+    "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/260/mode/2up",
+    "source_edition": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 260–262; originally Седмица, 1857.",
+    "revision_urls": "https://sr.wikisource.org/wiki/Special:PermanentLink/49519",
+    "rights": "Public domain: author died 25 December 1892 Julian / 6 January 1893 Gregorian; 1888 author’s collected edition in public domain in Serbia and United States. Wikisource reading consulted (CC BY-SA 4.0; contributors acknowledged); this reading was manually collated to the historical scan.",
+    "filename": "corpus/sr/T280.txt",
+    "words": 337,
+    "chars": 1961,
+    "bytes": 3421,
+    "sha256": "c5e423c374089cda2f094766f7b4fe76fbd0cd23aae31f5fb19278a146a3285a",
+    "sr_path": "corpus/sr/T280.txt",
+    "en_path": "corpus/en/T280.txt",
+    "translation_status": "complete",
+    "source_sha256": "c5e423c374089cda2f094766f7b4fe76fbd0cd23aae31f5fb19278a146a3285a",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Complete author-reprinted independent essay; all 3 printed pages (260–262) compared visually with the scan. Historical morphology and orthography retained, including Old Slavonic signs; page numerals omitted.",
+    "reading_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/260/mode/2up",
+    "reading_scope": "Full essay as reprinted in O srpskom jeziku, 1888, pp. 260–262; PDF physical pages 270–272; author’s original publication attribution Седмица, 1857, retained.",
+    "reading_scope_sr": "Целовит текст засебно објављене расправе; О српском језику, 1888, стр. 260–262; стр. ПДФ-а 270–272; наведен извор првог објављивања (Седмица, 1857).",
+    "translation_source_sha256": "c5e423c374089cda2f094766f7b4fe76fbd0cd23aae31f5fb19278a146a3285a",
+    "translation_sha256": "e6ab7ff7ec94d15aa5263f60c9d4351bf8bbc49ab8baafdbf03ac53973c0e5da",
+    "translation_attribution": "Complete AI-assisted English translation, proofread against the full manually collated historical Serbian text; linguistic examples and original notes retained; contextual notes for foreign readers.",
+    "notes_en": [
+      {
+        "term": "Old Slavonic suffix",
+        "note": "The historical Cyrillic signs ъ and ь (the yers) in Bošković’s examples represent historical reduced vowels and later orthographic uses; they are retained here as printed, rather than converted to the modern Serbian alphabet."
+      },
+      {
+        "term": "Where the hero administers Communion to the Serbs",
+        "note": "Line from the epic song Boj na Čokešini (The Battle of Čokešina), in which the abbot Konstantin administers communion to the Serbian fighters before battle. Србиње is the archaic plural here.",
+        "source": "https://sr.wikisource.org/wiki/Бој_на_Чокешини"
+      },
+      {
+        "term": "Филибе",
+        "note": "Ottoman Turkish Filibe, the historic name of modern Plovdiv in Bulgaria. Филибљанин denotes an inhabitant of that city."
+      },
+      {
+        "term": "Movement",
+        "note": "The Serbian national movement in the Habsburg lands during the revolutionary years 1848–49; Bačka and Banat, in today’s northern Serbia and adjoining areas, were major centres of that movement."
+      },
+      {
+        "term": "Sedmica",
+        "note": "A Serbian literary and cultural periodical published in Novi Sad in the 1850s; the 1888 collected edition identifies it as the original venue for this essay."
+      }
+    ],
+    "publication_id": "boskovic-o-srpskom-jeziku",
+    "chronology_year": 1857,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1857. · objava",
+    "chronology_label_en": "1857 · publication",
+    "chronology_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/260/mode/2up",
+    "edition_reference_sr": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 260–262; originally Седмица, 1857.",
+    "edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 260–262; originally Sedmica, 1857.",
+    "edition_reference_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/260/mode/2up",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/49519"
+    ],
+    "raw_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/260/mode/2up",
+    "raw_source_revisions": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/49519"
+    ],
+    "raw_source_kind": "scan",
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "raw_edition_reference_sr": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 260–262; originally Седмица, 1857.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom istorijskom srpskom tekstu; sačuvani jezički primeri i izvorne napomene; kontekstualne napomene za strane čitaoce.",
+    "ocr_uncertain": false,
+    "editorial_note_sr": "Целовит текст засебно објављене расправе; О српском језику, 1888, стр. 260–262; стр. ПДФ-а 270–272; наведен извор првог објављивања (Седмица, 1857).",
+    "status_sr": "Celovita samostalno objavljena rasprava; prepis proveren prema istorijskom izdanju.",
+    "facsimile_urls": [
+      "https://archive.org/details/osrpskomjeziku00boskuoft/page/260/mode/2up"
+    ],
+    "raw_edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 260–262; originally Sedmica, 1857.",
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay"
+  },
+  {
+    "id": "T281",
+    "author_sr": "Јован Бошковић",
+    "author_latn": "Jovan Bošković",
+    "death": 1893,
+    "title_sr": "О царинику, царини и царинарници",
+    "title_latn": "O cariniku, carini i carinarnici",
+    "title_en": "On the Customs Officer, Customs Duty, and the Customs House",
+    "date_or_collection": "1885",
+    "tier": "Theoretical work",
+    "category": "Philology",
+    "topic": "Lexicology; official terminology; language reform",
+    "acquisition_status": "full_text",
+    "status": "Complete separately published essay; manually transcribed and fully collated against the author’s 1888 collected edition.",
+    "quality": "Manually corrected transcription, all printed pages visually verified.",
+    "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/280/mode/2up",
+    "source_edition": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 280–282; originally Цариник, 1885.",
+    "revision_urls": "https://sr.wikisource.org/wiki/Special:PermanentLink/49514",
+    "rights": "Public domain: author died 25 December 1892 Julian / 6 January 1893 Gregorian; 1888 author’s collected edition in public domain in Serbia and United States. Wikisource reading consulted (CC BY-SA 4.0; contributors acknowledged); this reading was manually collated to the historical scan.",
+    "filename": "corpus/sr/T281.txt",
+    "words": 406,
+    "chars": 2373,
+    "bytes": 4157,
+    "sha256": "8ce8e6c48cdabe34e74d2992dc9dc9d5c320258542817c62a53bb5bb57f2ab5b",
+    "sr_path": "corpus/sr/T281.txt",
+    "en_path": "corpus/en/T281.txt",
+    "translation_status": "complete",
+    "source_sha256": "8ce8e6c48cdabe34e74d2992dc9dc9d5c320258542817c62a53bb5bb57f2ab5b",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Complete author-reprinted independent essay; all 3 printed pages (280–282) compared visually with the scan. Historical morphology and orthography retained, including Old Slavonic signs; page numerals omitted.",
+    "reading_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/280/mode/2up",
+    "reading_scope": "Full essay as reprinted in O srpskom jeziku, 1888, pp. 280–282; PDF physical pages 290–292; author’s original publication attribution Цариник, 1885, retained.",
+    "reading_scope_sr": "Целовит текст засебно објављене расправе; О српском језику, 1888, стр. 280–282; стр. ПДФ-а 290–292; наведен извор првог објављивања (Цариник, 1885).",
+    "translation_source_sha256": "8ce8e6c48cdabe34e74d2992dc9dc9d5c320258542817c62a53bb5bb57f2ab5b",
+    "translation_sha256": "3bafb213b5c65e35a5589b37e6f3348212887803015e3459269232da0e95efd8",
+    "translation_attribution": "Complete AI-assisted English translation, proofread against the full manually collated historical Serbian text; linguistic examples and original notes retained; contextual notes for foreign readers.",
+    "notes_en": [
+      {
+        "term": "ђумрук",
+        "note": "Ottoman Turkish gümrük, “customs, customs duty”, survived in Serbian administrative vocabulary inherited from Ottoman rule. Bošković is arguing for its replacement in the official terminology of nineteenth-century Serbia."
+      },
+      {
+        "term": "Daničić, Dictionary of Literary Antiquities",
+        "note": "Đura Daničić’s Рјечник из књижевних старина српских (Dictionary of Serbian Literary Antiquities), published in Belgrade in 1863–64 in three volumes, records vocabulary from medieval sources."
+      },
+      {
+        "term": "Vuk, Dictionary of the Present-Day Vernacular",
+        "note": "Vuk Stefanović Karadžić’s Српски рјечник (Serbian Dictionary), first published in 1818 and substantially expanded in 1852. The author contrasts the historical dictionary with Vuk’s dictionary of the spoken vernacular."
+      },
+      {
+        "term": "Holy Scripture",
+        "note": "Bošković refers to Vuk Karadžić’s Serbian translation of the New Testament, first published in Vienna in 1847. The biblical tax collectors are called цариници."
+      },
+      {
+        "term": "Carinik",
+        "note": "The nineteenth-century publication to which Bošković addressed this reply; the author’s collected edition records the original venue and year as Цариник, 1885."
+      }
+    ],
+    "publication_id": "boskovic-o-srpskom-jeziku",
+    "chronology_year": 1885,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1885. · objava",
+    "chronology_label_en": "1885 · publication",
+    "chronology_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/280/mode/2up",
+    "edition_reference_sr": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 280–282; originally Цариник, 1885.",
+    "edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 280–282; originally Carinik, 1885.",
+    "edition_reference_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/280/mode/2up",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/49514"
+    ],
+    "raw_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/280/mode/2up",
+    "raw_source_revisions": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/49514"
+    ],
+    "raw_source_kind": "scan",
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "raw_edition_reference_sr": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 280–282; originally Цариник, 1885.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom istorijskom srpskom tekstu; sačuvani jezički primeri i izvorne napomene; kontekstualne napomene za strane čitaoce.",
+    "ocr_uncertain": false,
+    "editorial_note_sr": "Целовит текст засебно објављене расправе; О српском језику, 1888, стр. 280–282; стр. ПДФ-а 290–292; наведен извор првог објављивања (Цариник, 1885).",
+    "status_sr": "Celovita samostalno objavljena rasprava; prepis proveren prema istorijskom izdanju.",
+    "facsimile_urls": [
+      "https://archive.org/details/osrpskomjeziku00boskuoft/page/280/mode/2up"
+    ],
+    "raw_edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 280–282; originally Carinik, 1885.",
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay"
+  },
+  {
+    "id": "T282",
+    "author_sr": "Јован Бошковић",
+    "author_latn": "Jovan Bošković",
+    "death": 1893,
+    "title_sr": "О прилогу „не“",
+    "title_latn": "O prilogu „ne“",
+    "title_en": "On the Adverb ne (“Not”)",
+    "date_or_collection": "1868",
+    "tier": "Theoretical work",
+    "category": "Philology",
+    "topic": "Comparative grammar; negation; orthography",
+    "acquisition_status": "full_text",
+    "status": "Complete separately published essay; manually transcribed and fully collated against the author’s 1888 collected edition.",
+    "quality": "Manually corrected transcription, all printed pages visually verified.",
+    "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/274/mode/2up",
+    "source_edition": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 274–279; originally Вила, 1868.",
+    "revision_urls": "https://sr.wikisource.org/wiki/Special:PermanentLink/49515",
+    "rights": "Public domain: author died 25 December 1892 Julian / 6 January 1893 Gregorian; 1888 author’s collected edition in public domain in Serbia and United States. Wikisource reading consulted (CC BY-SA 4.0; contributors acknowledged); this reading was manually collated to the historical scan.",
+    "filename": "corpus/sr/T282.txt",
+    "words": 951,
+    "chars": 5591,
+    "bytes": 9633,
+    "sha256": "540b553320a4171b477dbc6ea6c2d6b117da104c8b4524dcd5f4570cf06ce1c3",
+    "sr_path": "corpus/sr/T282.txt",
+    "en_path": "corpus/en/T282.txt",
+    "translation_status": "complete",
+    "source_sha256": "540b553320a4171b477dbc6ea6c2d6b117da104c8b4524dcd5f4570cf06ce1c3",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Complete independently published essay; all six printed pages and the original footnote manually checked. Orthography, comparative examples, historical Greek and Cyrillic preserved. Corrected corrupted Wikisource readings “нема буде” to “нека буде”, “сви облици” to “ови облици”, “свако” to “овако”, and Polish będzie. Historical author reference retained.",
+    "reading_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/274/mode/2up",
+    "reading_scope": "Full essay as reprinted in O srpskom jeziku, 1888, pp. 274–279; PDF physical pages 284–289; original publication attribution Vila, 1868 retained.",
+    "reading_scope_sr": "Целовит текст засебно објављене расправе; О српском језику, 1888, стр. 274–279; стр. ПДФ-а 284–289; наведен извор првог објављивања (Вила, 1868).",
+    "translation_source_sha256": "540b553320a4171b477dbc6ea6c2d6b117da104c8b4524dcd5f4570cf06ce1c3",
+    "translation_sha256": "628bfde4f89763641bf84160e49fdd66c51716846fe19a983d7186b9a15a4b24",
+    "translation_attribution": "Complete AI-assisted English translation, proofread against the full manually collated historical Serbian text; linguistic examples and original notes retained; contextual annotations for foreign readers.",
+    "notes_en": [
+      {
+        "term": "independent and the bound form",
+        "note": "This essay belongs to the period of consolidating the Vukovian spelling system (officially adopted in Serbia in 1868). Bošković’s “adverb” terminology and examples describe that historical debate, not necessarily the exact terminology or prescriptions of contemporary Serbian grammars."
+      },
+      {
+        "term": "не ћу видети",
+        "note": "A historical orthographic form. Today the Serbian future negation of hteti is written together: нећу видети. The author’s differing historical prescription and examples are retained."
+      },
+      {
+        "term": "не̑сам",
+        "note": "The historical form cited by the author, corresponding to modern нисам (I am not). The earlier Slavonic spelling нѣсмь is preserved rather than normalized."
+      },
+      {
+        "term": "Romani",
+        "note": "Bošković uses the historical Serbian term цигански. Romani belongs to the Indo-Aryan branch of Indo-European; the English translation uses the contemporary name for the language."
+      },
+      {
+        "term": "Die negation in den slavischen sprachen",
+        "note": "Franz Miklošič’s Die Negation in den slavischen Sprachen (Negation in the Slavic Languages), published in Vienna in 1869. The reference was present in the author’s 1888 reprint of this 1868 essay.",
+        "source": "https://katalog.slub-dresden.de/en/id/0-1166463621"
+      },
+      {
+        "term": "Vila",
+        "note": "A Belgrade periodical for literature, instruction and scholarship, edited by Stojan Novaković from 1865 to 1868. The author’s collected edition identifies it as the original venue of this essay."
+      }
+    ],
+    "publication_id": "boskovic-o-srpskom-jeziku",
+    "chronology_year": 1868,
+    "chronology_basis": "publication",
+    "chronology_label_sr": "1868. · objava",
+    "chronology_label_en": "1868 · publication",
+    "chronology_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/274/mode/2up",
+    "edition_reference_sr": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 274–279; originally Вила, 1868.",
+    "edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 274–279; originally Vila, 1868.",
+    "edition_reference_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/274/mode/2up",
+    "edition_reference_reading_sha256": "",
+    "edition_additional_urls": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/49515"
+    ],
+    "raw_source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/274/mode/2up",
+    "raw_source_revisions": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/49515"
+    ],
+    "raw_source_kind": "scan",
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "raw_edition_reference_sr": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 274–279; originally Вила, 1868.",
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom istorijskom srpskom tekstu; sačuvani jezički primeri i izvorne napomene; kontekstualne napomene za strane čitaoce.",
+    "ocr_uncertain": false,
+    "editorial_note_sr": "Целовит текст засебно објављене расправе; О српском језику, 1888, стр. 274–279; стр. ПДФ-а 284–289; наведен извор првог објављивања (Вила, 1868).",
+    "status_sr": "Celovita samostalno objavljena rasprava; prepis proveren prema istorijskom izdanju.",
+    "facsimile_urls": [
+      "https://archive.org/details/osrpskomjeziku00boskuoft/page/274/mode/2up"
+    ],
+    "raw_edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 274–279; originally Vila, 1868.",
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Scholarly essay"
   }
 ]

@@ -1,0 +1,55 @@
+/* Full-text search: the original public-domain portrait is presented uncropped. */
+.theoria-search .search-intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(13rem,0.7fr);gap:clamp(1.5rem,4vw,4rem);align-items:start;padding-bottom:2rem;border-bottom:1px solid var(--rule,#d8d1bf)}
+.theoria-search .search-intro h1{margin-top:.4em}
+.search-eyebrow{font-size:.8rem;letter-spacing:.1em;color:var(--muted,#756448);font-weight:600}
+.search-description{max-width:40rem}
+.search-art{margin:0;max-width:22rem;justify-self:center;width:100%}
+.search-art img{width:100%;height:auto;display:block;object-fit:contain;box-shadow:0 .6rem 1.5rem #31261834;border-radius:2px}
+.search-art figcaption{font-size:.82rem;line-height:1.4;margin-top:.7rem;color:var(--muted,#695e52)}
+.full-search-form{margin-top:1.5rem}
+.full-search-form>label,.search-filters label,.search-export-controls label{font-weight:600;font-size:.9rem;display:block}
+.full-search-input{display:flex;gap:.4rem;margin:.4rem 0 .8rem}
+.full-search-input input,.search-filters select,.search-export-controls select{font:inherit;min-width:0;padding:.7rem .8rem;border:1px solid var(--rule,#b3a38d);background:#fffdf8;color:#2d2820;border-radius:3px}
+.full-search-input input{flex:1;width:100%}
+.search-filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.8rem}
+.search-filters select,.search-export-controls select{display:block;width:100%;margin-top:.3rem}
+.search-primary,.search-secondary{font:inherit;white-space:nowrap;border:1px solid #71512e;border-radius:3px;padding:.63rem .88rem;cursor:pointer}
+.search-primary{background:#6f4c2b;color:#fffdf7}
+.search-secondary{background:#f9f4e9;color:#47321d}
+.search-secondary:hover,.search-primary:hover{filter:brightness(.95)}
+.search-secondary:disabled{opacity:.45;cursor:not-allowed}
+.search-hint,.search-export-help,#theoria-export-count{font-size:.85rem;color:var(--muted,#695e52);line-height:1.4}
+.search-progress-line{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.search-progress-line p{margin:0}
+#theoria-search-progress{display:block;max-width:100%;width:100%;height:.5rem;accent-color:#8e6840}
+#theoria-search-progress[hidden],.theoria-search [hidden]{display:none!important}
+.search-export-panel{background:#f4eddf9e;border:1px solid var(--rule,#dbd0bc);border-radius:4px;padding:1rem 1.2rem;margin:.5rem 0 1.5rem}
+.search-export-panel h2{font-size:1.25rem;margin:.1rem 0 .8rem}
+.search-export-controls{display:flex;gap:1rem;align-items:end;flex-wrap:wrap}
+.search-export-controls>label{flex:1 1 13rem;max-width:19rem}
+.search-export-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}
+.search-selectbar{padding:.65rem 0;border-bottom:1px solid var(--rule,#ddd3c4)}
+.search-selectbar input,.search-check input{accent-color:#795332;width:1rem;height:1rem;cursor:pointer}
+.search-result{padding:1rem 0;border-bottom:1px solid var(--rule,#ddd3c4)}
+.search-result-heading{display:flex;align-items:flex-start;gap:.7rem}
+.search-result-heading h3{font-size:1.2rem;margin:0}
+.search-result-heading p{font-size:.85rem;color:var(--muted,#695e52);margin:.2rem 0 .4rem}
+.search-match-type{font-size:.8rem;color:var(--muted,#695e52);margin:.3rem 0}
+.search-hit-language h4{font-size:.8rem;margin:.55rem 0 .2rem;text-transform:none;color:var(--muted,#695e52)}
+.search-hit{display:block;margin:.3rem 0 .55rem;padding:.6rem .9rem;background:#fdfbf4;border-left:2px solid #a17b4a;line-height:1.52;text-decoration:none;overflow-wrap:anywhere;color:inherit}
+.search-hit:hover{background:#f7eddc}
+.search-hit mark{background:#efcd84;color:#2c2619;font-weight:600;border-radius:2px;padding:.05em 0}
+.search-hit-arrow{font-size:.8em;color:var(--muted,#695e52)}
+.search-empty{padding:1.4rem 0;color:var(--muted,#695e52)}
+#theoria-search-more{margin:1rem auto;display:block}
+.work-citation{padding:.8rem 0}
+.work-citation h3{font-size:1.05rem}
+.citation-message{margin:.4rem 0;font-size:.85rem;color:var(--muted,#695e52)}
+@media(max-width:720px){
+ .theoria-search .search-intro{grid-template-columns:1fr;gap:1rem}
+ .search-art{max-width:13rem;justify-self:start;display:grid;grid-template-columns:1fr;gap:.3rem}
+ .full-search-input{flex-wrap:wrap}
+ .full-search-input input{flex:1 1 11rem}
+ .search-filters{grid-template-columns:1fr}
+ .search-export-panel{padding:.9rem}
+}

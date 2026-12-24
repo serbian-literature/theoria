@@ -9,7 +9,7 @@ const c=vm.createContext({document,window:{addEventListener(){}},location:{hash:
 vm.runInContext(app,c);
 const e=x=>vm.runInContext(x,c);
 e('works=rows;authorProfiles=registry;publications=pubData');
-assert.equal(new Set(rows.map(w=>w.id)).size,200);
+assert.equal(new Set(rows.map(w=>w.id)).size,rows.length);
 assert.equal(new Set(pubData.map(p=>p.id)).size,pubData.length);
 const allAuthors=new Set(rows.map(w=>w.author_latn||w.author_sr));
 const distinct=new Set();

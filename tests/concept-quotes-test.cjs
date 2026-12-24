@@ -48,7 +48,8 @@ for(const lang of ['sr','en']){
  }
  for(const id of ['realizam-stvaralastvo','nauka-i-poezija']){
   evalUI('route="polemika";key='+JSON.stringify(id)+';indexPage()');
-  assert(main.innerHTML.includes(lang==='sr'?'Uporedno sučeljavanje':'Comparative contrast'));
+  assert(!main.innerHTML.includes(lang==='sr'?'Uporedno sučeljavanje':'Comparative contrast'));
+  assert(debateData.find(p=>p.id===id).description_sr);
  }
 }
 console.log(n+' source-exact Serbian/English excerpts; '+beforeCount+' leading and '+afterCount+' trailing omission flags; quotes-only concepts and debate distinctions passed.');

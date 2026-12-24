@@ -30,7 +30,7 @@ assert.equal(e("translateScript('Љубомир, Његош, Џон, ЉИЉАН�
 assert.equal(e("displaySr('Wikimedia Commons, Lobster, Lora, Public Domain Mark, PD-old-70-expired (1924), Knjiga IV, POJMOVI i knjige')"),'Wikimedia Commons, Lobster, Lora, Public Domain Mark, PD-old-70-expired (1924), Књига IV, ПОЈМОВИ и књиге');
 assert.equal(e("translateScript('Petar I Karađorđević; mitologije I, 1994.', 'Cyrl')"),'Петар I Карађорђевић; митологије I, 1994.');
 assert.equal(e("yearPunctuation('1909')"),'1909.');assert.equal(e("yearPunctuation('1905–1909 · raspon objava')"),'1905–1909. · raspon objava');
-assert(e("timelineMarkup([byId('T158')])").includes('<h3>1924.</h3>'));assert(e("timelineMarkup([byId('T158')])").includes('1924. · година издања'));
+assert(e("timelineMarkup([byId('T158')])").includes('<h3>1924.</h3>'));assert(e("timelineMarkup([byId('T158')])").includes(e("workType(byId('T158'))")+' · 1924.'));assert(e("workProvenance(byId('T158'))").includes('1924. · година издања'));
 assert(e("query='Чајкановић';workMatch(byId('T158'))"));assert(e("query='Cajkanovic';workMatch(byId('T158'))"));
 assert(e("authorPublicationGroups('Jovan Skerlić')").includes('Писци и књиге'));
 assert(e("authorPublicationGroups('Jovan Skerlić')").includes('#publikacija/skerlic-pisci-i-knjige'));

@@ -438,5 +438,25 @@
         "source_url": "https://www.rastko.rs/knjizevnost/vuk/vkaradzic-price_2.html"
       }
     ]
+  },
+  {
+    "id": "boskovic-o-srpskom-jeziku",
+    "author": "Jovan Bošković",
+    "title_sr": "O srpskom jeziku",
+    "title_en": "On the Serbian Language",
+    "edition": "1888",
+    "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "sections": [
+      {
+        "label_sr": "Sveska II · 1888",
+        "label_en": "Volume II · 1888",
+        "work_ids": [
+          "T280",
+          "T281",
+          "T282"
+        ],
+        "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+      }
+    ]
   }
 ]

@@ -274,6 +274,64 @@
     }
   },
   {
+    "author": "Jovan Bošković",
+    "birth": "1834",
+    "death": "1892/1893",
+    "portrait_path": "art/authors/jovan-boskovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Bo%C5%A1kovi%C4%87.jpg",
+    "portrait_credit": "Unknown artist, Orao calendar for 1894, Karlovci Gymnasium",
+    "portrait_license": "Public domain",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/boskovic-jovan/",
+    "lifespan_note_sr": "25. decembar 1892. po julijanskom / 6. januar 1893. po gregorijanskom kalendaru (SANU).",
+    "lifespan_note_en": "25 December 1892 Julian / 6 January 1893 Gregorian (SASA).",
+    "portrait_credit_sr": "Nepoznati autor, kalendar Orao za 1894. godinu, Karlovačka gimnazija",
+    "portrait_credit_en": "Unknown artist, Orao calendar for 1894, Karlovci Gymnasium",
+    "portrait_license_sr": "Javno vlasništvo",
+    "portrait_license_en": "Public domain",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/boskovic-jovan/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://www.sanu.ac.rs/en/member/boskovic-jovan/",
+        "label_sr": "SANU — biografija na engleskom",
+        "label_en": "SASA — English biography"
+      },
+      {
+        "url": "https://maticasrpska.org.rs/letopis/LMS/en/editors/jovan-boskovic/index.html",
+        "label_sr": "Matica srpska — Letopis",
+        "label_en": "Matica Srpska — Letopis"
+      }
+    ],
+    "biography_sr": {
+      "text": "Пошто се вратио у Нови Сад неко време је радио као писар у адвокатској канцеларији Јована Суботића, а 1859. године прелази у Србију. У Београду је прво радио као приватни учитељ деце из угледних кућа, да би 1861. године био постављен за професора савамалске ниже гимназије. Следеће године радио је као професор гимназије у Крагујевцу и Велике гимназије у Београду. Његов Извод из српске граматике (1863), доживео је више издања и коришћен је као уџбеник у средњим школама све до граматике Стојана Новаковића.\n\nКада је 1865. године Даничић напустио Велику школу Бошковић је дошао на његово место, где је предавао предмете из словенске филологије. На овом месту остао је до 1871, када је отпуштен пошто је бранио аутономију Велике школе. Потом се враћа у Нови Сад, где је био главни школски надзорник новосадских српских школа, библиотекар и помоћник секретара Матице српске. Неко време уређивао је Заставу и Летопис Матице српске.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/29906620",
+      "source_label": "Vikipedija, „Jovan Bošković“, saradnici članka (revizija 29906620)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%91%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez wiki-formatiranja.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    },
+    "biography_en": {
+      "text": "After returning to Novi Sad, he worked for a while as a clerk in the law office of Jovan Subotić, and in 1859 he moved to Serbia. In Belgrade, he first worked as a private teacher for children from respectable homes, and in 1861 he was appointed professor of the Savamal lower grammar school. The following year, he worked as a professor at the high school in Kragujevac and the high school in Belgrade. His Excerpt from Serbian Grammar (1863) was published several times and was a textbook in high schools until the grammar of Stojan Novaković.\n\nWhen Đura Daničić left the Velika škola in 1865, Bošković came to his place, where he taught subjects in Slavic philology. He remained in this position until 1871, when he was fired after defending the autonomy of the Velika škola. He then returned to Novi Sad, where he was the chief school supervisor of Novi Sad's Serbian school board, a librarian and the assistant secretary of Matica Srpska. For some time he edited the Zastava and the organ Letopis (Chronicle) of the Matica Srpska.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1363860492",
+      "source_label": "Wikipedia, “Jovan Bošković”, article contributors (revision 1363860492)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Jovan_Bo%C5%A1kovi%C4%87&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez wiki-formatiranja.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    },
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
     "author": "Jovan Dučić",
     "birth": "1871?",
     "death": "1943",
