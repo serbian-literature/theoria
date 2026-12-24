@@ -575,13 +575,23 @@
     ]
   },
   {
-    "id": "cvijic-glasnik-1914",
+    "id": "cvijic-glasnik",
     "author": "Jovan Cvijić",
     "title_sr": "Glasnik Srpskog geografskog društva",
     "title_en": "Bulletin of the Serbian Geographical Society",
-    "edition": "1914",
+    "edition": "1912–1914",
     "source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1914-B003-04",
     "sections": [
+      {
+        "label_sr": "Sv. 1 (1912)",
+        "label_en": "No. 1 (1912)",
+        "work_ids": [
+          "T441",
+          "T443",
+          "T442"
+        ],
+        "source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001"
+      },
       {
         "label_sr": "God. III, sv. 3–4 (1914)",
         "label_en": "Vol. III, nos. 3–4 (1914)",

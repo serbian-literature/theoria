@@ -2462,5 +2462,40 @@
     "words": 605,
     "paragraphs": 13,
     "sentences": 31
+  },
+  {
+    "id": "T439",
+    "sha256": "d30290341de918fd754f54b72fa5440c22cd6c3c05242d14cebfe8ce12498437",
+    "words": 739,
+    "paragraphs": 35,
+    "sentences": 36
+  },
+  {
+    "id": "T440",
+    "sha256": "5ae3890b770b1554f997b9fab104e9090977a6c76fd2cdc9c4bb2c8a06a578f6",
+    "words": 1279,
+    "paragraphs": 43,
+    "sentences": 56
+  },
+  {
+    "id": "T441",
+    "sha256": "72458b5ceb44fc70f4ea1e04785f91354a2d5adaf2567521c621af0d1110dc71",
+    "words": 1133,
+    "paragraphs": 12,
+    "sentences": 63
+  },
+  {
+    "id": "T442",
+    "sha256": "b9329d03344f93bc676e84bfd1f8b4e2940175a5f66e3f254c960e066c44405f",
+    "words": 393,
+    "paragraphs": 4,
+    "sentences": 23
+  },
+  {
+    "id": "T443",
+    "sha256": "d20eb27f48fc90560a425b7eed4f1110e674dd1fb0105503d576ba500cd976d3",
+    "words": 1624,
+    "paragraphs": 21,
+    "sentences": 109
   }
 ]
