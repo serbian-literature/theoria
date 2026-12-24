@@ -19260,15 +19260,15 @@
     "death": 1943,
     "title_sr": "Време у алегоријама, метафорама и афоризмима",
     "title_latn": "Vreme u alegorijama, metaforama i aforizmima",
-    "date_or_collection": "Collected edition, 1997",
+    "date_or_collection": "1927",
     "tier": "Core theory / philology",
     "category": "Philosophy of science and aesthetics",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
-    "source_edition": "Метафоре и алегорије, 1997; complete author text, PDF pages 140–145; edition editorial materials excluded",
+    "source_edition": "Letopis Matice srpske CI, vol.313, nos.1–3, July–September 1927, pp.185–192.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Михаило Петровић Алас — Време у алегоријама, метафорама и афоризмима (OCR).txt",
@@ -19277,11 +19277,222 @@
     "bytes": 26702,
     "sha256": "cb5c78ff1aac1cae36dfaee98c14ac900b4070e093a96f062bfc1ad2af04595a",
     "sr_path": "corpus/sr/T259.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T259.txt",
+    "translation_status": "complete",
     "source_sha256": "8ab9ec32c19d0697d0b753682ce62ab11a40225c8017f30da0e6c0e361b93bae",
-    "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "1927 first-print source replaces later-edition OCR; historical physics claims are attributed and annotated.",
+    "sr_reading_path": "corpus/sr_reading/T259.txt",
+    "reading_sha256": "7aabad7d6358029f7502ceb7860954a033449277bdd54233c4b42da3f54107a5",
+    "reading_words": 2494,
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/31/numid:10354",
+    "reading_scope": "Complete first-print article on pp.185–192, manually collated against all eight pages of the original journal, including signature. Historical scientific claims and references contextualized. Independent scholarly review pending.",
+    "reading_scope_sr": "Цео чланак из Летописа Матице српске, 1927, књ.313, св.1–3, стр.185–192; текст упоређен са свих осам страна првотиска. Сачуван потпис.",
+    "title_en": "Time in Allegories, Metaphors and Aphorisms",
+    "translation_source_sha256": "7aabad7d6358029f7502ceb7860954a033449277bdd54233c4b42da3f54107a5",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Mihailo Petrović",
+        "note": "Mihailo Petrović Alas (1868–1943), Serbian mathematician at the University of Belgrade, explored mathematical analogies across apparently unrelated phenomena. This essay appeared in the centenary volume of Letopis Matice srpske in 1927."
+      },
+      {
+        "term": "St Augustine",
+        "note": "Confessions XI.14.17, where Augustine of Hippo (354–430) famously recognises the difficulty of defining time despite familiar experience of it. The wording here is translated from Petrović's Serbian rendering."
+      },
+      {
+        "term": "positive science",
+        "note": "Empirically grounded science concerned with observable facts and their relations. The author starts with the conventional classical account and later considers relativity."
+      },
+      {
+        "term": "fourth dimension",
+        "note": "Time as a further coordinate alongside the three spatial coordinates. The initial description assumes the classical conception of independent universal time, not the relativistic spacetime subsequently discussed."
+      },
+      {
+        "term": "natural philosophy",
+        "note": "A historical name for the systematic study of nature, including fields later distinguished as physics and other natural sciences."
+      },
+      {
+        "term": "trace it is figuratively said to leave",
+        "note": "Measurement of time requires physical changes that can serve as a clock; the author emphasises their analogy to human subjective experience."
+      },
+      {
+        "term": "Alexandre Verne",
+        "note": "The first printing gives only ‘Александар Верне’. The Latin-script form is provisional; the precise identity and quotation source are not established."
+      },
+      {
+        "term": "J. Dučić",
+        "note": "Jovan Dučić (1871–1943), Serbian poet, essayist and diplomat. Petrović gives no title or page for this quotation."
+      },
+      {
+        "term": "Lucretius",
+        "note": "Titus Lucretius Carus, Roman Epicurean poet of the first century BCE. The thought is found in De rerum natura (On the Nature of Things), Book I, on time as apprehended through things and events."
+      },
+      {
+        "term": "Bergson",
+        "note": "Henri Bergson (1859–1941), French philosopher whose distinction between lived duration (durée) and spatialised or measurable time was central to his philosophy."
+      },
+      {
+        "term": "a familiar definition",
+        "note": "Prominently unattributed in the original; the individual aphorisms in the essay are translated from the 1927 Serbian publication, not silently replaced with other editions."
+      },
+      {
+        "term": "endless river",
+        "note": "The river metaphor in this passage portrays a classical model of time as a flow independent of events and space. The closing pages explicitly reconsider it."
+      },
+      {
+        "term": "time is money",
+        "note": "A familiar maxim illustrating the metaphorical attribution of value and agency to time; the saying is often associated with Benjamin Franklin."
+      },
+      {
+        "term": "the district",
+        "note": "Kotar, an administrative district or region; the first saying evokes towers built and unbuilt in a locality."
+      },
+      {
+        "term": "the Eskimos",
+        "note": "The original uses ‘Ескима’, the broad historical ethnonym Eskimos. It does not name a specific community or source; the attribution is not independently established and has not been narrowed to a particular Indigenous people."
+      },
+      {
+        "term": "Shakespeare's Richard III",
+        "note": "The 1927 printing gives ‘Рачард III’. The apparent source is instead Richard II, V.5, in which Richard speaks of having wasted time and then being wasted by it. Petrović's attribution and figurative wording are retained rather than silently replaced."
+      },
+      {
+        "term": "Painlevé",
+        "note": "Paul Painlevé (1863–1933), French mathematician and statesman; the article supplies no precise source for the quotation."
+      },
+      {
+        "term": "Racine",
+        "note": "Jean Racine (1639–1699), French classical dramatist; source of the aphorism not specified in Petrović's text."
+      },
+      {
+        "term": "Maupassant",
+        "note": "Guy de Maupassant (1850–1893), French short-story writer and novelist."
+      },
+      {
+        "term": "Jelenko",
+        "note": "The source gives the name Јеленко without further identification. No authorship is conjectured."
+      },
+      {
+        "term": "St. Sremac",
+        "note": "Stevan Sremac (1855–1906), Serbian realist writer whose prose often uses vivid colloquial and proverbial imagery."
+      },
+      {
+        "term": "Rivarol",
+        "note": "Antoine de Rivarol (1753–1801), French writer and aphorist."
+      },
+      {
+        "term": "Lord Palmerston",
+        "note": "Henry John Temple, third Viscount Palmerston (1784–1865), British statesman; Petrović supplies no source for the attributed saying."
+      },
+      {
+        "term": "Langwies railway station",
+        "note": "Langwies, a locality in the Swiss canton of Graubünden, on the railway toward Arosa. Petrović attributes the inscription to its station."
+      },
+      {
+        "term": "mulberry leaf",
+        "note": "Silkworm larvae feed on mulberry leaves; the saying transforms the biological process into a metaphor about patient change."
+      },
+      {
+        "term": "Commerson",
+        "note": "Probably Jean-Louis-Auguste Commerson (1802–1879), French writer and humorist. The source gives only the surname."
+      },
+      {
+        "term": "Proteus",
+        "note": "In Greek myth, a prophetic sea god able to transform his shape."
+      },
+      {
+        "term": "the Oriental",
+        "note": "A historically situated generalisation in Petrović's discussion of fatalism, not a reliable description of cultures or individuals."
+      },
+      {
+        "term": "principle of least effort",
+        "note": "A general psychological analogy for minimising exertion in explanation. It is distinct from the technical physical principle of least action."
+      },
+      {
+        "term": "Chronos",
+        "note": "The personification of time, conventionally pictured with a scythe through later conflation with Cronus (Saturn)."
+      },
+      {
+        "term": "De-Nižan",
+        "note": "The Serbian print reads ‘Де — Нижан’. The name is transliterated rather than assigned an unverified Latin spelling or identity."
+      },
+      {
+        "term": "Omnes vulnerant, ultima necat",
+        "note": "Latin sundial or clock motto: all the hours wound, the last kills. The attribution to a local clock is the author's."
+      },
+      {
+        "term": "Irigny",
+        "note": "A commune in the vicinity of Lyon, France, plausibly the place rendered ‘Ирињ’ by Petrović; the particular church clock has not been independently verified."
+      },
+      {
+        "term": "the Parthian shot",
+        "note": "A traditional metaphor for turning to fire an arrow while retreating, associated with mounted archers of ancient Parthia. The point here is a parting injury."
+      },
+      {
+        "term": "Ninon de Lenclos",
+        "note": "Anne de l'Enclos (1620–1705), known as Ninon, French salon figure and celebrated wit. The attribution is as printed."
+      },
+      {
+        "term": "Leconte de Lisle",
+        "note": "Charles Marie René Leconte de Lisle (1818–1894), French Parnassian poet."
+      },
+      {
+        "term": "creative entity",
+        "note": "The print reads ‘антитету’, apparently a typographical slip for ‘ентитету’ (entity). The historical form remains in the Serbian transcription; the English renders the likely intended meaning."
+      },
+      {
+        "term": "poetry of time",
+        "note": "The author introduces an aesthetic account of memory's selective filtering, rather than a scientific demonstration that memories always improve."
+      },
+      {
+        "term": "sieve of time",
+        "note": "The analogy concerns loss of weaker impressions in memory; the optical and mechanical comparisons are illustrative."
+      },
+      {
+        "term": "Guyau",
+        "note": "Jean-Marie Guyau (1854–1888), French philosopher and writer on aesthetics and ethics."
+      },
+      {
+        "term": "theory of relativity",
+        "note": "Einstein's special relativity (1905) and general relativity (1915) were comparatively new in 1927. The account and criticisms that follow must be read in their historical setting."
+      },
+      {
+        "term": "local, relative time",
+        "note": "In modern relativity, measured proper time depends on the worldline of a clock. Differences between clocks in motion or at different gravitational potentials are experimentally observed. See NIST, ‘Putting Einstein to the Test’: https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+      },
+      {
+        "term": "even arrest it",
+        "note": "A poetic extrapolation from relativistic time dilation. A physical clock's own proper time does not stop in its own rest frame; time dilation is a comparison of elapsed times, not a literal cessation of local experience."
+      },
+      {
+        "term": "wheel of time that has fallen out of its bearings",
+        "note": "Probably a free rendering of Hamlet I.5 and its image of time out of joint. The author interprets the expression physically; Shakespeare's dramatic meaning is not a theory of time."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet. The invocation is from Le Lac, a plea for time to suspend its flight."
+      },
+      {
+        "term": "Poincaré",
+        "note": "Henri Poincaré (1854–1912), French mathematician and physicist; his philosophical discussions include the conventional elements involved in measuring time and simultaneity. The author gives no exact citation for the claim attributed to him."
+      },
+      {
+        "term": "That impossibility, however, has not yet been demonstrated",
+        "note": "The author's 1927 criticism is retained as a historical argument. Later experimental evidence supports relativistic time dilation, including direct atomic-clock comparisons with differing velocities and gravitational potentials; see NIST: https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+      },
+      {
+        "term": "time dilation",
+        "note": "An experimentally verified difference in elapsed time for clocks following different paths or in different gravitational potentials. It is not merely an artefact of choosing a particular optical measurement procedure. NIST's 2022 millimetre-scale atomic-clock result: https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale"
+      },
+      {
+        "term": "Eddington",
+        "note": "Arthur Stanley Eddington (1882–1944), British astronomer and early expositor of relativity. The closing passage is a freely rendered quotation from Space, Time and Gravitation (1920), p. 200. It is translated from Petrović's Serbian rather than substituted with Eddington's original wording."
+      },
+      {
+        "term": "footprints on the shore of the unknown",
+        "note": "Eddington's metaphor concerns the contribution of the mind and its methods to scientific knowledge, not an experimental refutation of relativity. Original 1920 witness: https://en.wikisource.org/wiki/Page:Eddington_A._Space_Time_and_Gravitation._1920.djvu/217"
+      }
+    ]
   },
   {
     "id": "T274",
@@ -22221,15 +22432,15 @@
     "death": 1946,
     "title_sr": "Не бојим се никога до Бога",
     "title_latn": "Ne bojim se nikoga do Boga",
-    "date_or_collection": "1910–1924",
+    "date_or_collection": "1924",
     "tier": "Core theory / philology",
     "category": "Folklore, myth, religious theory",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "PDF conversion; transcription seems readable, not collated",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
+    "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, pp.119–126; original note p.176.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Не бојим се никога до Бога (OCR).txt",
@@ -22238,11 +22449,366 @@
     "bytes": 26936,
     "sha256": "56f20f7dbd08a5a9c12f8eec1b243c4cf53baf7a6ae6c7b4d2543ad51353a6d0",
     "sr_path": "corpus/sr/T164.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T164.txt",
+    "translation_status": "complete",
     "source_sha256": "bae1bb2944b9f4d83ae5b66a9d0d05f0ca9c2eb621a1dd3903f74977ffc83974",
-    "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "First-edition images checked; original author note and historical philological argument preserved.",
+    "sr_reading_path": "corpus/sr_reading/T164.txt",
+    "reading_sha256": "35073fab89f837fd20ed4313fe927b0805a07073bb9773791ceb2946e9261c2b",
+    "reading_words": 2876,
+    "reading_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "reading_scope": "Complete article compared with 1924 source pp.119–126 and original note on p.176, including all epic verse examples and citations. Original Serbian phrase do Boga retained where necessary to make the author’s linguistic interpretation clear. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит чланак из Студија из религије и фолклора (1924), стр.119–126, са ауторском напоменом стр.176; сачувани стихови, примери, цитати.",
+    "title_en": "“I Fear No One Except God”",
+    "translation_source_sha256": "35073fab89f837fd20ed4313fe927b0805a07073bb9773791ceb2946e9261c2b",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Old Novak",
+        "note": "Starina Novak, a celebrated hajduk and hero of South Slavic oral epic song. The name Starina means “old man” or venerable elder; his opening boasts describe the ideal epic warrior."
+      },
+      {
+        "term": "Knez Bogosav",
+        "note": "Knez is a title of local leadership, sometimes “prince,” sometimes a community headman. Bogosav is Novak’s interlocutor in the epic song."
+      },
+      {
+        "term": "hajduk",
+        "note": "A South Slavic term for an outlaw or irregular fighter, particularly in the Ottoman period. Oral epic commonly presents hajduks as heroic opponents of Ottoman authority."
+      },
+      {
+        "term": "do Boga",
+        "note": "The Serbian phrase literally permits “as far as God,” but conventionally means “except God.” Čajkanović’s essay proposes the first as the original epic sense. It is left untranslated in the relevant examples so English readers can see the ambiguity."
+      },
+      {
+        "term": "Vuk, Poems",
+        "note": "Vuk Stefanović Karadžić (1787–1864), collector and editor of Serbian oral poetry. The numbers designate volume, song and verse in his collection; f. means the following verse, ff. following verses. The 1924 source uses Pesme, not the later digital transcription’s Pjesme."
+      },
+      {
+        "term": "ne bojim se nikoga do Boga",
+        "note": "“I fear no one except God” in the ordinary interpretation. The competing historical reading proposed in this essay is “I fear no one as far as God/heaven,” i.e., absolutely no one. This etymological hypothesis is not presented as universally accepted."
+      },
+      {
+        "term": "Dictionary, s.v. do",
+        "note": "Vuk’s Serbian Dictionary, first published in 1818 and substantially enlarged in 1852. S.v. means sub voce, “under the entry.” The cited Serbian preposition do can express extent or exception."
+      },
+      {
+        "term": "ausser, praeter",
+        "note": "German außer and Latin praeter both here mean “except” or “besides.”"
+      },
+      {
+        "term": "Budmani",
+        "note": "Pero (Petar) Budmani (1835–1914), philologist and lexicographer, associated with the Academy's historical dictionary of Croatian or Serbian."
+      },
+      {
+        "term": "Dictionary of the Yugoslav Academy",
+        "note": "Rječnik hrvatskoga ili srpskoga jezika, the multi-volume historical dictionary issued by the Yugoslav Academy of Sciences and Arts in Zagreb; the cited entries concern do and Bog."
+      },
+      {
+        "term": "our ancestors’ epic poetry",
+        "note": "The author writes as a Serbian scholar in 1924, seeking to reconstruct an earlier religious and poetic worldview. His broad comparative reconstruction is a historical scholarly argument, not a claim that all traditions shared one uniform belief."
+      },
+      {
+        "term": "Westermarck",
+        "note": "Edvard Westermarck (1862–1939), Finnish philosopher, sociologist and anthropologist. The cited comparative study of morality and religion was published in two volumes."
+      },
+      {
+        "term": "Gustav Neckel",
+        "note": "German philologist and scholar of Norse mythology; the book concerns the traditions about the god Balder."
+      },
+      {
+        "term": "O. Gruppe",
+        "note": "Otto Gruppe (1851–1921), German classical scholar; his cited work studies Greek mythology and religious history."
+      },
+      {
+        "term": "E. Williger",
+        "note": "Ernst Williger, author of Hagios (1922), a historical study of Greek religious vocabulary and conceptions of sacredness."
+      },
+      {
+        "term": "primitive and civilized man",
+        "note": "The wording reflects early twentieth-century evolutionary anthropology and its hierarchical terminology. This is preserved as the author’s historical language; contemporary anthropology does not rank cultures by such an evolutionary scale."
+      },
+      {
+        "term": "Die Geisselung des Hellespontos",
+        "note": "“The Scourging of the Hellespont,” an article in Archiv für Religionswissenschaft (AR). Its title recalls the story of Xerxes ordering the waters of the strait to be whipped after the destruction of his bridge."
+      },
+      {
+        "term": "Frazer, G. B.³",
+        "note": "James George Frazer’s The Golden Bough, third edition, the extensive comparative study of ritual and myth. Its theories were influential in Čajkanović’s period, many now contested."
+      },
+      {
+        "term": "Otto Berthold",
+        "note": "Author of Die Unverwundbarkeit in Sage und Aberglauben der Griechen (“Invulnerability in Greek Legend and Superstition”). The superscript ¹ in citations 60¹ and 22¹ belongs to page references in the cited work, not to the essay’s sole author note."
+      },
+      {
+        "term": "Cycnus",
+        "note": "The name of several heroes in Greek mythology, one of whom is associated with invulnerability in the Trojan cycle."
+      },
+      {
+        "term": "Siegfried",
+        "note": "A hero of Germanic heroic legend, known as Sigurd in the Norse tradition; accounts of his invulnerability differ."
+      },
+      {
+        "term": "Prince Marko",
+        "note": "Marko Kraljević, historical prince Marko Mrnjavčević (d. 1395), became an immensely popular figure in South Slavic heroic song. The epic figure is not equivalent to the historical ruler."
+      },
+      {
+        "term": "Višnjić",
+        "note": "Filip Višnjić (1767–1834), blind Serbian epic singer and poet whose songs Vuk Karadžić collected."
+      },
+      {
+        "term": "Sworn brother",
+        "note": "Pobratim, a ritually or solemnly adopted brother, a relationship of loyalty frequent in South Slavic epic. Its corresponding female relationship is posestrimstvo."
+      },
+      {
+        "term": "Šarac",
+        "note": "Marko’s celebrated horse; the name means “the dappled one.”"
+      },
+      {
+        "term": "ancient slayer",
+        "note": "Literally “old blood-enemy” (stari krvnik), referring in this verse to God as the one power that can end the hero’s life. The disjunctive Ja means “or.”"
+      },
+      {
+        "term": "Miloš Obilić",
+        "note": "A legendary hero of the Battle of Kosovo (1389), central to later South Slavic oral tradition. The author's comparison concerns his epic character, not the secure historical details of his life."
+      },
+      {
+        "term": "Arhiv za arban. star.",
+        "note": "Arhiv za arbanasku starinu, jezik i etnologiju, the periodical devoted to Albanian studies in which Čajkanović’s 1923 comparative article appeared."
+      },
+      {
+        "term": "Friedrich Panzer",
+        "note": "Germanist and folklorist whose Beowulf examines the epic and international folktale parallels."
+      },
+      {
+        "term": "Strahinić Ban",
+        "note": "The protagonist of the epic song Banović Strahinja; ban was a South Slavic title of high rank. The author cites a moment of fear to distinguish dramatic construction from the singer's ideal of the hero."
+      },
+      {
+        "term": "Gilgamesh",
+        "note": "Hero of the Mesopotamian epic known from Akkadian and Sumerian traditions. Čajkanović follows a 1911 German edition, in which Enkidu’s name is transcribed Engidu."
+      },
+      {
+        "term": "Ishtar",
+        "note": "Mesopotamian deity associated with love and warfare. In tablet VI of the Epic of Gilgamesh, the hero rejects her marriage proposal and the Bull of Heaven episode follows."
+      },
+      {
+        "term": "A. Ungnad",
+        "note": "Arthur Ungnad (1879–1945), German Assyriologist; he and Hugo Gressmann (1877–1927) issued the 1911 German publication of the Gilgamesh epic cited here."
+      },
+      {
+        "term": "Pallas Athena",
+        "note": "Greek goddess of wisdom and warfare, wounded by Diomedes with divine assistance in Iliad 5; the events are mythic narrative, not historical accounts."
+      },
+      {
+        "term": "Scamander",
+        "note": "River near Troy and its personified god, who fights Achilles in Iliad 21."
+      },
+      {
+        "term": "Lycurgus",
+        "note": "The mythical Thracian king who opposes Dionysus, not the Spartan lawgiver of the same name."
+      },
+      {
+        "term": "Idas",
+        "note": "A Greek mythological hero said to have challenged Apollo in the story of Marpessa."
+      },
+      {
+        "term": "Ajax the Lesser",
+        "note": "Ajax son of Oïleus, distinct from Ajax son of Telamon (the Greater); the episode of his defiance and shipwreck is in Odyssey 4."
+      },
+      {
+        "term": "Jabbok",
+        "note": "A tributary of the Jordan, associated with Jacob’s night-time struggle in Genesis 32. The identification and theological significance of his opponent have received various interpretations; “stronger than God” is the author's reading."
+      },
+      {
+        "term": "1 Mos. 32",
+        "note": "German biblical abbreviation for the first book of Moses, Genesis. Verse numbering can vary slightly by edition."
+      },
+      {
+        "term": "Gunkel",
+        "note": "Hermann Gunkel (1862–1932), German biblical scholar noted for studying literary forms and folkloric elements of biblical narratives."
+      },
+      {
+        "term": "Miloš Vojinović",
+        "note": "Hero of the epic “The Wedding of Dušan,” in which he overcomes numerous trials and fights the three-headed Balačko. Vuk’s volume 2, song 28 is the source cited."
+      },
+      {
+        "term": "Petranović",
+        "note": "Bogoljub Petranović (1830–1887), collector of Serbian folk poetry, particularly in Bosnia. The abbreviated collection cited is Srpske narodne pjesme iz Bosne i Hercegovine, Epic Songs of Olden Times."
+      },
+      {
+        "term": "zmajevi, aždaje",
+        "note": "Two Serbian terms for supernatural serpentine or draconic beings. Zmaj (plural zmajevi) is often an anthropomorphic dragon or hero; aždaja (plural aždaje) commonly denotes a monstrous dragon or serpent."
+      },
+      {
+        "term": "vila",
+        "note": "A female supernatural being of South Slavic folk traditions, sometimes translated “fairy,” but endowed in songs and beliefs with formidable, often dangerous powers. Plural vile. Čajkanović interprets her as a divinity."
+      },
+      {
+        "term": "Vila of the Ford",
+        "note": "Vila brodarica, a supernatural woman associated with a river crossing; a brod in epic Serbian may mean a ford rather than a ship."
+      },
+      {
+        "term": "Vuk Vrčević",
+        "note": "Collector of South Slavic folklore (1811–1882). Pomanje srpske narodne svečanosti concerns smaller Serbian traditional observances and festivities."
+      },
+      {
+        "term": "Zabavnik",
+        "note": "A cultural and literary supplement to Srpske Novine, the Serbian newspaper published on Corfu during the First World War exile of the Serbian government."
+      },
+      {
+        "term": "vile’s dance-circle",
+        "note": "Traditions associate the vila with circular dancing and particular locations; entering such a circle may be thought dangerous."
+      },
+      {
+        "term": "threshing-floor",
+        "note": "Vilino gumno, literally “vila’s threshing-floor,” a traditional name for an area associated with the vila, not necessarily an actual threshing site."
+      },
+      {
+        "term": "old dervish",
+        "note": "A dervish is a member of a Sufi religious tradition. In the epic of Banović Strahinja, the old dervish is the hero’s interlocutor."
+      },
+      {
+        "term": "θεῖον φθονερόν",
+        "note": "Greek “the divine is envious” or “divine jealousy.” The Greek term expresses the fear that excessive human success may provoke divine reversal; compare Herodotus 1.32 and 3.40."
+      },
+      {
+        "term": "Croesus",
+        "note": "King of Lydia, whose wealth and later reversal of fortune are recounted by Herodotus; his encounter with Solon concerns what constitutes true happiness."
+      },
+      {
+        "term": "Polycrates, tyrant of Samos",
+        "note": "Herodotus 3.40–43 describes the ruler of Samos and the unsuccessful attempt to avert envy of his astonishing fortune by discarding a treasured ring."
+      },
+      {
+        "term": "Ako Bog da",
+        "note": "Serbian formula “God willing,” commonly attached to intentions about the future. Čajkanović considers whether such protective formulas could explain the epic phrase."
+      },
+      {
+        "term": "Maretić",
+        "note": "Tomo Maretić (1854–1938), Croatian linguist and lexicographer. Rad is the Academy’s scholarly proceedings."
+      },
+      {
+        "term": "Đerzelez Alija",
+        "note": "A South Slavic Muslim epic hero whose name appears in variant forms, including Gerzelez; Porča is another epic figure associated with Avala near Belgrade."
+      },
+      {
+        "term": "Jakšić brothers",
+        "note": "Members of the Serbian Jakšić noble family, prominent figures in South Slavic epic poetry."
+      },
+      {
+        "term": "Momčilo",
+        "note": "A legendary epic warrior; his winged horse Jabučilo and magical sabre are prominent in “The Wedding of King Vukašin.”"
+      },
+      {
+        "term": "sabre with eyes",
+        "note": "A marvellous weapon of oral epic, literally a sabre possessing eyes; the magical details reinforce Momčilo's extraordinary power."
+      },
+      {
+        "term": "Tsar Lazar",
+        "note": "Prince Lazar Hrebeljanović (d. 1389), called tsar in epic tradition; the historical ruler bore the title knez."
+      },
+      {
+        "term": "Tsarina Milica",
+        "note": "The historical wife of Prince Lazar, herself a ruler and later a nun; the song about the dragon of Jastrebac is a folkloric narrative."
+      },
+      {
+        "term": "dragon of Jastrebac",
+        "note": "A dragon (zmaj) associated with Mount Jastrebac in Serbia; the poem imagines his visits to Milica."
+      },
+      {
+        "term": "wild Jovan",
+        "note": "Ludi Jovan, literally “mad Jovan,” a hero in a fantastic epic narrative involving giants; “wild” conveys the traditional epithet without a clinical implication."
+      },
+      {
+        "term": "Captain Leka",
+        "note": "Leka kapetan, an epic figure whose beautiful and defiant sister appears in the song “Prince Marko and Leka Captain.” The text uses her as an example of fearlessness."
+      },
+      {
+        "term": "bis zu, usque ad",
+        "note": "German and Latin respectively: “up to,” “as far as.” These are the spatial senses Čajkanović contrasts with the exceptive reading."
+      },
+      {
+        "term": "Bog (“God”)",
+        "note": "The author argues that Bog in some folk expressions can denote sky/heaven by metonymy and ultimately an ancient weather-divinity. This is his historical linguistic hypothesis, not a universal meaning of Bog."
+      },
+      {
+        "term": "Karadžić, 1, 1899",
+        "note": "Here Karadžić is the name of a folklore periodical, rather than simply Vuk’s surname; the date and commentary indicate its journal context."
+      },
+      {
+        "term": "white God",
+        "note": "Beloga Boga, literally “white God.” In the cited idiomatic negative expression this may evoke the visible sky/light rather than a personal deity."
+      },
+      {
+        "term": "beneath my bed",
+        "note": "The archaic expression pod mojim bi podlogom is retained in the Serbian text as printed. The English rendering is approximate; podlog can suggest what lies beneath or bedding."
+      },
+      {
+        "term": "metonymy",
+        "note": "A figure of speech in which one thing is named by a closely associated thing, as when a deity’s name denotes the sky or weather."
+      },
+      {
+        "term": "Theocr. 4, 43",
+        "note": "Theocritus, Idyll 4, line 43, in Doric Greek. The weather changes are described through Zeus himself."
+      },
+      {
+        "term": "sub divo, sub Jove frigido",
+        "note": "Latin “under the open sky” and “under cold Jove,” the latter using Jupiter’s name metonymically for the sky."
+      },
+      {
+        "term": "in nemore atque antris, non sub Jove",
+        "note": "Latin “in groves and caves, not under Jove [the open sky].” Ovid, Ars amatoria 2.623, as quoted by Čajkanović."
+      },
+      {
+        "term": "Enn. Epich. 507",
+        "note": "Ennius, Epicharmus fragment 507 in the edition used by the cited author; fragment numbering varies by edition."
+      },
+      {
+        "term": "M. P. Nilsson",
+        "note": "Martin Persson Nilsson (1874–1967), Swedish historian of ancient Greek religion. Primitive Religion appeared in 1911."
+      },
+      {
+        "term": "Nodilo",
+        "note": "Natko Nodilo (1834–1912), historian and author of comparative studies of South Slavic mythology, here criticized for his explanation of the idiom."
+      },
+      {
+        "term": "sve mi je ravno do Kosova",
+        "note": "The literal statement “it is all level to me as far as Kosovo” functions idiomatically as an expression of indifference or unconcern. The author draws attention to the spatial do."
+      },
+      {
+        "term": "Azak",
+        "note": "Azak (Azov) is a place-name appearing in South Slavic epic. The source reads the adjectival azаčkoj čaršiji, “in the marketplace of Azak.”"
+      },
+      {
+        "term": "do Boga jedinoga",
+        "note": "Literally “as far as God alone” or conventionally “except the one God.” The author uses the line to argue for the former, extensive sense."
+      },
+      {
+        "term": "God’s council",
+        "note": "Božji divan, literally God’s council or assembly. “May your face be black” is a traditional expression of dishonour or shame, here associated with divine judgment."
+      },
+      {
+        "term": "The Wedding of Maksim Crnojević",
+        "note": "A major Serbian oral epic, on which Čajkanović published a separate annotated work in Bizerte in 1917, during the First World War."
+      },
+      {
+        "term": "Pjev. crn. 13",
+        "note": "An abbreviated source title retained as printed, referring to a Montenegrin song collection; Čajkanović supplies the dictionary entry as a secondary citation."
+      },
+      {
+        "term": "bogme",
+        "note": "Serbian emphatic particle derived from an invocation of God; used idiomatically as “indeed,” “really,” or “by God.”"
+      },
+      {
+        "term": "[1]",
+        "note": "The sole numbered author note in the essay is printed separately among the 1924 volume’s endnotes on p.176. The examples from oral epic and formulas of invocation are all retained here."
+      },
+      {
+        "term": "Janko",
+        "note": "The epic hero Janko, often identified with John Hunyadi, appears in Vuk’s song collection. The quoted extract illustrates calling upon God in danger."
+      }
+    ]
   },
   {
     "id": "T147",
@@ -22709,15 +23275,15 @@
     "death": 1946,
     "title_sr": "Примедбе уз неколике пословице",
     "title_latn": "Primedbe uz nekolike poslovice",
-    "date_or_collection": "1910–1924",
+    "date_or_collection": "1918",
     "tier": "Core theory / philology",
     "category": "Folklore, myth, religious theory",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "INCOMPLETE SOURCE: the available transcription explicitly omits material or contains only part of the original. Do not cite as the complete work; restoration from the original edition is pending. PDF conversion; transcription seems readable, not collated",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
+    "source_edition": "Zabavnik, year 2, no.16, Corfu, 15 August 1918, pp.19–20.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Примедбе уз неколике пословице (OCR).txt",
@@ -22726,11 +23292,259 @@
     "bytes": 15574,
     "sha256": "d9e64ea80430fd07359834dbd674bc95610d4ea8044c666cc9d79f8556f9da1d",
     "sr_path": "corpus/sr/T143.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T143.txt",
+    "translation_status": "complete",
     "source_sha256": "a9f7f8c0481ae524bce061e018c754b6ab020f136acab3edea606aeaff7b069c",
-    "editorial_status": "incomplete_source",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations. Anthology transcription omits proverb sections explicitly; locate full original before translation."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "1918 original replaces truncated modern anthology selection; all three proverb sections manually transcribed.",
+    "sr_reading_path": "corpus/sr_reading/T143.txt",
+    "reading_sha256": "baa2f5fee49c53b4a22f73c598daf46f75582110786c432e0826960324597902",
+    "reading_words": 3106,
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/30/numid:16427",
+    "reading_scope": "Complete first-print article of three numbered proverbs; all text, Greek, Latin and multilingual quotations, and signature included. Two sections absent from the anthology extract restored from the original scan. Independent scholarly review pending.",
+    "reading_scope_sr": "Цео чланак из Забавника, 15. август 1918, стр. 19–20; враћена два изостављена одељка, сачувани цитати и потпис.",
+    "title_en": "From Serbian Folklore: Remarks on Several Proverbs",
+    "translation_source_sha256": "baa2f5fee49c53b4a22f73c598daf46f75582110786c432e0826960324597902",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "St Peter's omelette",
+        "note": "Košta (ga) kao Svetog Petra kajgana, an idiom for an unexpectedly heavy cost. The essay argues that the grammatical ambiguity conceals a borrowing of a Byzantine Greek legend. This complete reading follows Zabavnik, no. 16, 15 August 1918, pp. 19–20, including both later sections absent from some anthology transcriptions.",
+        "source": "https://digital.bms.rs/ebiblioteka/publications/view/30/numid:16427"
+      },
+      {
+        "term": "Vuk's collection",
+        "note": "Vuk Stefanović Karadžić (1787–1864), Serbian language reformer and collector of oral literature. References in this essay are to his numbered Serbian proverbs in the 1900 edition."
+      },
+      {
+        "term": "second or the fourth grammatical case",
+        "note": "Serbian traditionally numbers the genitive second and accusative fourth. The masculine animate name Svetog Petra has the same surface form in both; this is the starting point of Čajkanović's analysis."
+      },
+      {
+        "term": "Jupiter and Mercury",
+        "note": "In Ovid's Metamorphoses 8.616 ff., Jupiter and Mercury travel in human guise and receive hospitality from Baucis and Philemon. Acts 14.12 mentions the analogous identification of Barnabas and Paul with Zeus and Hermes."
+      },
+      {
+        "term": "Chronicle of Matica Srpska",
+        "note": "Letopis Matice srpske, the long-running Serbian literary and scholarly journal."
+      },
+      {
+        "term": "V. Krasić",
+        "note": "Vladimir Krasić, collector and publisher of Serbian folk narratives; Čajkanović cites his recollection rather than a precise publication number here."
+      },
+      {
+        "term": "Πολίτης, Παροιμίαι",
+        "note": "Nikolaos G. Politis (1852–1921), Greek folklorist; Παροιμίαι (Paroimiai) means Proverbs."
+      },
+      {
+        "term": "John Damascene",
+        "note": "John of Damascus, eighth-century Christian theologian and hymnographer; Čajkanović attributes the legend to a homily numbered 14, as cited via Politis."
+      },
+      {
+        "term": "Menaion",
+        "note": "A liturgical book of the Orthodox and Byzantine Christian traditions organised by fixed calendar dates; St George is commemorated on 23 April."
+      },
+      {
+        "term": "Paphlagonia",
+        "note": "Historical region in northern Anatolia, along the Black Sea."
+      },
+      {
+        "term": "σφουγγάτον",
+        "note": "Byzantine Greek term for a sponge-like egg preparation, glossed by Politis as an omelette."
+      },
+      {
+        "term": "μιλιαρήσιον",
+        "note": "Miliaresion, a Byzantine coin name. The text calls the payment a large gold coin and notes that its value is unspecified; historical miliarēsia were commonly silver, so the legend's terminology should not be treated as precise numismatic information."
+      },
+      {
+        "term": "Sophocles's dictionary",
+        "note": "E. A. Sophocles, the lexicographer of Roman and Byzantine Greek, rather than the classical tragedian of the same name."
+      },
+      {
+        "term": "Mother of God",
+        "note": "The Theotokos or Virgin Mary in Eastern Christian terminology."
+      },
+      {
+        "term": "I. Kasumović",
+        "note": "Ivan Kasumović, scholar of classical and South Slavic proverbial traditions, cited here for his studies in the Yugoslav Academy's Rad."
+      },
+      {
+        "term": "Speransky and Jagić",
+        "note": "Mikhail Speransky and Vatroslav Jagić, Slavic philologists and historians of early Slavic literary texts."
+      },
+      {
+        "term": "C. Jireček",
+        "note": "Konstantin Jireček (1854–1918), historian of the medieval Balkans, whose German-language study of Serbian society is cited."
+      },
+      {
+        "term": "Pavle Popović",
+        "note": "Serbian literary historian and critic (1868–1939), author of the Survey of Serbian Literature."
+      },
+      {
+        "term": "Zenob. P.",
+        "note": "Zenobius, ancient Greek paroemiographer; Čajkanović cites his collection of proverbs, book 5, no. 93."
+      },
+      {
+        "term": "St Phanourios",
+        "note": "A Greek Orthodox saint whose name is commonly associated with the revealing or finding of lost things."
+      },
+      {
+        "term": "They bid each other go ahead like Greeks to jail",
+        "note": "Nude se kao Grci u aps, a Serbian proverb describing reciprocal, evasive politeness. Čajkanović's proposal that it developed through a Greek–Serbian verbal misunderstanding is etymological reasoning, not independently established here."
+      },
+      {
+        "term": "cunning Greeks",
+        "note": "The description presents the stereotyped explanation which the author rejects. It should not be read as a generalisation about Greek people."
+      },
+      {
+        "term": "Voivodeship",
+        "note": "The source uses Vojvodstvo in Vuk's quotation. The term refers to the historical region of Serbian settlement in the Habsburg realm, not necessarily present administrative boundaries."
+      },
+      {
+        "term": "Bačka",
+        "note": "A historical region between the Danube and Tisza, now mainly in northern Serbia and southern Hungary."
+      },
+      {
+        "term": "a Jew is a Greek",
+        "note": "Vuk's quoted example uses the historical ethnonym Čivutin, now often derogatory; the apparent paradox illustrates the regional lexical sense of Grk as ‘shopkeeper’, not a modern assertion of ethnicity."
+      },
+      {
+        "term": "Dositej Obradović",
+        "note": "Serbian Enlightenment writer (c. 1739–1811), educated in Greek and widely travelled."
+      },
+      {
+        "term": "Jovan Sterija Popović",
+        "note": "Serbian playwright, poet and educator (1806–1856), born in Vršac, with family and cultural connections to Greek-speaking communities."
+      },
+      {
+        "term": "ὁρίστε",
+        "note": "Modern Greek oríste, a conventional polite formula meaning ‘here you are’, ‘please’ or ‘after you’. The proposed confusion with Serbian arište is central to the author's hypothesis."
+      },
+      {
+        "term": "since 1912",
+        "note": "The remark comes from 1918 and refers to the recent Balkan Wars and wartime contacts with Greeks, including Serbian soldiers and refugees in Greece and on Corfu."
+      },
+      {
+        "term": "bizouterie",
+        "note": "French bijouterie (“jeweller's shop”) with z replacing j/ž. The misspelling is cited as a phonetic illustration."
+      },
+      {
+        "term": "Vive Zoffre!",
+        "note": "French Vive Joffre! (‘Long live Joffre!’), referring to French General Joseph Joffre; the altered spelling is the author's observed example of a Greek pronunciation."
+      },
+      {
+        "term": "arište",
+        "note": "Regional Serbian ариште (arište) means prison or jail; compare aps, also meaning jail. Greek oriste and arište supply the proposed homophonic misinterpretation."
+      },
+      {
+        "term": "ἐξηπλωμένη παροιμία",
+        "note": "Greek, literally an expanded or unfolded proverb. Čajkanović uses this ancient technical designation for narratives extrapolated from existing proverbs."
+      },
+      {
+        "term": "Aesopian",
+        "note": "Attributed to Aesop or belonging to the fable tradition associated with him; the argument here concerns literary development of fables from gnomic sayings."
+      },
+      {
+        "term": "Pauly-Wissowa",
+        "note": "The encyclopaedic reference work commonly known as the Realencyclopädie der classischen Altertumswissenschaft, cited by entry rather than page."
+      },
+      {
+        "term": "Vuk Dojčević",
+        "note": "Narrative persona and hero of Stjepan Mitrov Ljubiša's collection of tales; distinct from Vuk Karadžić, collector of proverbs."
+      },
+      {
+        "term": "If you have no enemy, your mother has borne you one",
+        "note": "Ako zlotvora nemaš, majka ti ga je rodila. The essay contrasts the conventional meaning, one's brother is one's enemy, with the author's proposed earlier meaning, one may be one's own enemy."
+      },
+      {
+        "term": "Stjepan Mitrov Ljubiša",
+        "note": "Montenegrin and Dalmatian Serbian-language writer (1824–1878), known for stories based on vernacular narrative and proverbial traditions."
+      },
+      {
+        "term": "Tuđemili",
+        "note": "A local place or community in the Montenegrin tale; the form is retained as printed."
+      },
+      {
+        "term": "headman",
+        "note": "Knez, in this village context a local chief or headman rather than a sovereign prince."
+      },
+      {
+        "term": "The word brother fills the mouth",
+        "note": "Brat, puna su usta, a proverbial commendation of the very word ‘brother’; literally, ‘Brother — the mouth is full’."
+      },
+      {
+        "term": "Jugović brothers",
+        "note": "The nine Jugović brothers of the Serbian Kosovo epic cycle, represented as dying together at the Battle of Kosovo. The quoted lines are retained in translation as Čajkanović cites them; the author treats this as mythic exemplification."
+      },
+      {
+        "term": "this war",
+        "note": "In the original 1918 article, this refers to the ongoing First World War."
+      },
+      {
+        "term": "Atreus and Thyestes",
+        "note": "Brothers of Greek mythology, whose mutual hostility became a canonical tragic subject."
+      },
+      {
+        "term": "Franz and Karl Moor",
+        "note": "The opposing brothers in Friedrich Schiller's play Die Räuber (The Robbers, 1781)."
+      },
+      {
+        "term": "Saint-Marc Girardin",
+        "note": "French literary critic and teacher (1801–1873); the essay cites his study of passions in dramatic literature."
+      },
+      {
+        "term": "Summus est inimicus qui latet sub pectore",
+        "note": "Latin, ‘The greatest enemy is the one hidden beneath the breast’. The text associates the maxim with Publilius Syrus and explains the ancient association of the heart with thought."
+      },
+      {
+        "term": "Publilius of Syria",
+        "note": "Publilius Syrus, Roman writer of mimes and moral maxims in the first century BCE."
+      },
+      {
+        "term": "Every goat hangs by its own ankle",
+        "note": "Svaka koza za svoj pikalj visi; pikalj is a regional term for a part of the leg or ankle. The sense is personal responsibility."
+      },
+      {
+        "term": "Gospel according to Mark 1.3",
+        "note": "The phrase ‘voice of one crying in the wilderness’ occurs in Mark 1:3, citing Isaiah. Čajkanović argues against its conventional metaphorical reinterpretation."
+      },
+      {
+        "term": "Jova's maslo",
+        "note": "Maslo is polyvalent historically in the Slavic languages. The author contrasts the court interpreter's literal ‘butter’ with his proposed original olive-oil sense and connects the idiom with ritual practices."
+      },
+      {
+        "term": "alles das was Jowa's Butter",
+        "note": "The German in the original is syntactically defective and is reproduced as printed. Its intended literal meaning is ‘all that was Jova's butter’; the incorrect rendering is part of the anecdote."
+      },
+      {
+        "term": "vigil lamp",
+        "note": "Kandilo, an oil-burning lamp before a religious image, employed in Orthodox devotional practice."
+      },
+      {
+        "term": "sveštati masla",
+        "note": "To bless or consecrate oils; in this context the author adduces the older meaning of maslo as oil, especially olive oil."
+      },
+      {
+        "term": "Zona Zamfirova",
+        "note": "Stevan Sremac's novel (1906), depicting life and speech in Niš."
+      },
+      {
+        "term": "mens sana in corpore sano",
+        "note": "Latin, ‘a sound mind in a sound body’, from Juvenal, Satire 10; its familiar abbreviated form is often reinterpreted outside the original context."
+      },
+      {
+        "term": "suum cuique",
+        "note": "Latin, ‘to each his own’, a classical formula of justice."
+      },
+      {
+        "term": "homo sum, humani nil a me alienum puto",
+        "note": "Latin from Terence's Heauton Timorumenos (The Self-Tormentor), ‘I am human; I consider nothing human alien to me’."
+      },
+      {
+        "term": "Dr V. Čajkanović",
+        "note": "Veselin Čajkanović (1881–1946), Serbian classical philologist, historian of religion and folklorist. His authorial signature closes the original Zabavnik text."
+      }
+    ]
   },
   {
     "id": "T140",
@@ -22815,15 +23629,15 @@
     "death": 1946,
     "title_sr": "Сахрањивање под прагом",
     "title_latn": "Sahranjivanje pod pragom",
-    "date_or_collection": "1910–1924",
+    "date_or_collection": "1924",
     "tier": "Core theory / philology",
     "category": "Folklore, myth, religious theory",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "PDF conversion; transcription seems readable, not collated",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
+    "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, pp.127–134; original note p.177.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Сахрањивање под прагом (OCR).txt",
@@ -22832,11 +23646,278 @@
     "bytes": 27881,
     "sha256": "6e8096fd2965661e3a9c63bcac58b3d427b1225a649457b7ca61b0c961a22e3b",
     "sr_path": "corpus/sr/T165.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T165.txt",
+    "translation_status": "complete",
     "source_sha256": "9b3921cd608bb8c1c14436cd9d5954841efb03d572690ff6f9e93aaf69d1f213",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "First-edition images and author notes checked; original historical claims preserved and contextualized.",
+    "sr_reading_path": "corpus/sr_reading/T165.txt",
+    "reading_sha256": "c3cfd65cd94270368ff39a146df2d4335a4351e50d5a6ee4e80b5e57f6dd5576",
+    "reading_words": 2862,
+    "reading_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "reading_scope": "Complete article compared with 1924 first edition pp.127–134 and its sole original note p.177; quotations and citations preserved. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит чланак из Студија из религије и фолклора (1924), стр.127–134, са ауторском напоменом стр.177; сачувани цитати.",
+    "title_en": "Burial beneath the Threshold",
+    "translation_source_sha256": "c3cfd65cd94270368ff39a146df2d4335a4351e50d5a6ee4e80b5e57f6dd5576",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "pseudo-Platonic Minos",
+        "note": "A short dialogue on the nature of law transmitted under Plato's name but generally regarded as spurious. Čajkanović cites the Stephanus pagination, 315 D."
+      },
+      {
+        "term": "Servius",
+        "note": "Late-antique Roman commentator on Virgil, whose notes on the Aeneid preserve antiquarian information."
+      },
+      {
+        "term": "Aen. 5, 64; 6, 152",
+        "note": "Virgil's Aeneid, book 5 line 64 and book 6 line 152, as annotated by Servius."
+      },
+      {
+        "term": "household Lares",
+        "note": "Roman protective domestic deities; their relationship to the dead was a subject of scholarly debate."
+      },
+      {
+        "term": "E. Rohde",
+        "note": "Erwin Rohde, author of Psyche, a major nineteenth-century study of Greek beliefs about the soul and immortality. Superscripts in the references often indicate edition numbers or footnotes."
+      },
+      {
+        "term": "Pauly-Wissowa",
+        "note": "The large German encyclopaedia of classical antiquity, Realencyclopädie der classischen Altertumswissenschaft."
+      },
+      {
+        "term": "Hugo Blümner",
+        "note": "Classical scholar whose work on Roman private life is cited here."
+      },
+      {
+        "term": "primitive peoples",
+        "note": "The author's period ethnological category. Such hierarchical classifications of cultures are not accepted modern anthropological terminology; his parallels are historical interpretations."
+      },
+      {
+        "term": "Thorikos and Orchomenos",
+        "note": "Ancient Greek archaeological sites in Attica and Boeotia, respectively."
+      },
+      {
+        "term": "Eskimos",
+        "note": "Historical collective exonym used in the print text; Inuit, Yupik and related peoples should be identified more precisely in modern usage."
+      },
+      {
+        "term": "M. P. Nilsson",
+        "note": "Martin P. Nilsson, historian of Greek religion and religion more generally."
+      },
+      {
+        "term": "Phocion",
+        "note": "Athenian statesman and general executed in 318 BC. The cited passage is from Plutarch's Life of Phocion."
+      },
+      {
+        "term": "Fulgentius",
+        "note": "Late-antique writer whose antiquarian glossary De prisco sermone (On Ancient Speech) supplies this Latin definition."
+      },
+      {
+        "term": "subgrundarium",
+        "note": "The Latin antiquarian term quoted by Fulgentius. The inference that the burial was beneath a house floor is Čajkanović's interpretation."
+      },
+      {
+        "term": "animistic conceptions",
+        "note": "A historical anthropological model explaining religion through beliefs about souls or spirits; comparison does not independently establish historical continuity."
+      },
+      {
+        "term": "barbarous",
+        "note": "The author's early twentieth-century evaluative vocabulary, retained for historical fidelity, not a judgment endorsed by the edition."
+      },
+      {
+        "term": "Kotlyarevsky",
+        "note": "Aleksandr Kotlyarevsky, nineteenth-century scholar of Slavic antiquities. The report is mediated through Schrader's historical lexicon."
+      },
+      {
+        "term": "Little Russians",
+        "note": "An imperial-era ethnonym for Ukrainians, preserved here in translating the historical text; it is not preferred contemporary terminology."
+      },
+      {
+        "term": "παρὰ τὴν ἑστίαν",
+        "note": "Greek: beside the hearth. The hearth has ritual as well as domestic associations."
+      },
+      {
+        "term": "Frazer",
+        "note": "James George Frazer, author of The Golden Bough, whose comparative studies of religion and magic were influential in Čajkanović's period."
+      },
+      {
+        "term": "Eitrem",
+        "note": "Samson Eitrem, classical scholar associated with research on Greek religion and ritual."
+      },
+      {
+        "term": "Indo-European peoples",
+        "note": "A linguistic-family category employed here for a proposed religious-cultural comparison. Shared language ancestry does not by itself establish common ritual descent."
+      },
+      {
+        "term": "E. Samter",
+        "note": "Ernst Samter, whose book Geburt, Hochzeit und Tod addresses customs of birth, marriage and death."
+      },
+      {
+        "term": "Arch. f. Religionswiss.",
+        "note": "Archiv für Religionswissenschaft, a German journal of religious studies."
+      },
+      {
+        "term": "S. Milosavljević",
+        "note": "Sava Milosavljević, collector of folklore and customs in Homolje. E. Zbornik and related abbreviations denote Srpski etnografski zbornik, the Serbian Ethnographic Collection."
+      },
+      {
+        "term": "Glasnik Zemaljskog Muzeja",
+        "note": "Journal of the National Museum in Bosnia and Herzegovina, an important historical record of ethnographic material."
+      },
+      {
+        "term": "Godišnjica Nikole Čupića",
+        "note": "Serbian learned annual named for Nikola Čupić; Čajkanović refers back to his own earlier publication."
+      },
+      {
+        "term": "opening of the sick person",
+        "note": "Serbian otvaranje bolesnika, a reported ritual interpreted by the author as forming and then breaking a symbolic association with the dead. It is not medical advice."
+      },
+      {
+        "term": "Fustel de Coulanges",
+        "note": "French historian, author of La cité antique (The Ancient City), which links ancient household and civic institutions to religion."
+      },
+      {
+        "term": "Murko",
+        "note": "Matija Murko, Slavic scholar; his study Das Grab als Tisch means The Grave as Table."
+      },
+      {
+        "term": "Homolje district",
+        "note": "Region of eastern Serbia; the ritual examples here largely derive from historical ethnographic reports from that area."
+      },
+      {
+        "term": "The Release of Water",
+        "note": "Čajkanović's separate article in the same 1924 collection, Puštanje vode o Velikom Četvrtku. The references to pages above retain the original collection's pagination."
+      },
+      {
+        "term": "Levač",
+        "note": "Historical region of central Serbia."
+      },
+      {
+        "term": "Holy Saturday",
+        "note": "The Saturday before Easter; the association with commemoration of the dead is the author's interpretation of the recorded ritual."
+      },
+      {
+        "term": "Karadžić 1, 1899",
+        "note": "Karadžić, a periodical devoted to Serbian folklore, language and traditions, not Vuk Karadžić's own 1899 work."
+      },
+      {
+        "term": "low table",
+        "note": "Serbian sofra, a low dining table; the original phrase is za sofrom."
+      },
+      {
+        "term": "saint's day",
+        "note": "A day associated with the commemoration of a saint in the ecclesiastical calendar."
+      },
+      {
+        "term": "human sacrifice",
+        "note": "The author's speculative comparative interpretation of historical customs; it is neither evidence that the described community practised human sacrifice nor a prescription for any such act."
+      },
+      {
+        "term": "E. Lilek",
+        "note": "Ethnographic author cited for Vjerske starine iz Bosne i Hercegovine (Religious Antiquities of Bosnia and Herzegovina)."
+      },
+      {
+        "term": "kurban",
+        "note": "A loanword from Ottoman Turkish kurban, from Arabic qurbān, denoting an offering or sacrificial animal."
+      },
+      {
+        "term": "I. Scheftelowitz",
+        "note": "Isidor Scheftelowitz, scholar of comparative religion. Das stellvertretende Huhnopfer means The Substitutionary Fowl Sacrifice."
+      },
+      {
+        "term": "house snake",
+        "note": "The protective domestic serpent of folklore. Its reported supernatural properties and identity with an ancestor are historical beliefs or hypotheses, not statements about actual snakes."
+      },
+      {
+        "term": "Erich Küster",
+        "note": "Author of Die Schlange in der griechischen Kunst und Religion (The Snake in Greek Art and Religion)."
+      },
+      {
+        "term": "guardian hero",
+        "note": "A heroic figure associated with the protection of a locality or household, in the author's reading of comparative religious material."
+      },
+      {
+        "term": "Roscher, Lex.",
+        "note": "Wilhelm Heinrich Roscher's extensive lexicon of Greek and Roman mythology."
+      },
+      {
+        "term": "Lj. M. Davidović",
+        "note": "Folklore contributor cited from the magazine Karadžić (1900)."
+      },
+      {
+        "term": "čuvarkuća",
+        "note": "Literally 'guardian of the house,' the Serbian name of the protective domestic snake in the source passage."
+      },
+      {
+        "term": "King Erechtheus",
+        "note": "Mythical Athenian king associated with the Acropolis; the identification of the snake with a ruler's soul is presented in the author's comparative framework."
+      },
+      {
+        "term": "Paus. 1, 18, 2",
+        "note": "Pausanias, Description of Greece, book I, chapter 18, section 2; the author cites Frazer's commentary."
+      },
+      {
+        "term": "Vlasenica",
+        "note": "Town and district in eastern Bosnia."
+      },
+      {
+        "term": "Kruševac district",
+        "note": "District in central Serbia around Kruševac."
+      },
+      {
+        "term": "Sima Trojanović",
+        "note": "Serbian ethnographer, author of the study Stari slovenski pogreb (The Old Slavic Funeral), cited from Srpski književni glasnik."
+      },
+      {
+        "term": "Names against the Evil Eye",
+        "note": "Čajkanović's article Imena od uroka, on names and protective beliefs."
+      },
+      {
+        "term": "the building of Skadar on the Bojana",
+        "note": "The foundation-sacrifice motif of the well-known South Slavic ballad Zidanje Skadra, in which a woman is immured within the fortress. Skadar is present-day Shkodër in Albania and Bojana is the river also called Buna."
+      },
+      {
+        "term": "M. Arnaudov",
+        "note": "Mikhail Arnaudov, Bulgarian folklorist; Vgradena nevěsta means The Immured Bride."
+      },
+      {
+        "term": "Christmas Eve customs",
+        "note": "Serbian badnjidanski customs; see the author's cross-reference to the earlier chapter on ritual release of water."
+      },
+      {
+        "term": "before our arrival",
+        "note": "Čajkanović's reference to the historical settlement of South Slavic populations in the Balkans; proposed connections to earlier cultures are hypotheses."
+      },
+      {
+        "term": "presently under way",
+        "note": "The author writes in the context of archaeological research ongoing in 1924, not the present day."
+      },
+      {
+        "term": "Milićević",
+        "note": "Milan Đ. Milićević, Serbian writer and ethnographer; ŽSS is Život Srba seljaka (Life of Serbian Peasants)."
+      },
+      {
+        "term": "Šabac district",
+        "note": "Region of western Serbia near the Sava."
+      },
+      {
+        "term": "Old Prussians",
+        "note": "Historical Baltic-speaking people, distinct from later German-speaking inhabitants of Prussia."
+      },
+      {
+        "term": "W. Caland",
+        "note": "Willem Caland, Dutch scholar of comparative religion and Indology."
+      },
+      {
+        "term": "J. Basanavičius",
+        "note": "Jonas Basanavičius, Lithuanian physician, collector of folklore and cultural figure. His work's title is retained in its historical Lithuanian spelling."
+      },
+      {
+        "term": "bodily resurrection",
+        "note": "The author's explanation follows Frazer's comparative material; the source gives alternative motives for preserving nail clippings and treats the local parallel as conjecture."
+      }
+    ]
   },
   {
     "id": "T163",
