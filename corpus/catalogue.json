@@ -45816,28 +45816,89 @@
     "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49521",
     "raw_source_kind": "digital_transcription",
     "raw_source_incomplete": false,
-    "reading_scope": "Complete text, original notes retained; source navigation and modern editorial material excluded.",
-    "reading_scope_sr": "Целовит текст, са изворним напоменама; без навигације и савремених редакторских уметака.",
-    "editorial_status": "digital_transcription_light_cleanup",
+    "reading_scope": "Complete philological essay including all four source notes; five page-break artifacts joined. Historical examples and uncertain source readings preserved.",
+    "reading_scope_sr": "Целокупна расправа са четири изворне напомене; спојено пет прелома страница, сачувани историјски језички примери и несигурна читања.",
+    "editorial_status": "digital_transcription_pagebreak_cleanup",
     "rights": "Historical authorial text; modern editorial contributions excluded. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Јован Бошковић — О другом падежу множине.txt",
     "sr_path": "corpus/sr/T368.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T368.txt",
     "words": 1640,
     "chars": 9836,
     "bytes": 17262,
     "sha256": "a25533401044186dc66b75daf9fd50017c7f5954c7ef9eab6a64233a2dd75ac0",
     "source_sha256": "a25533401044186dc66b75daf9fd50017c7f5954c7ef9eab6a64233a2dd75ac0",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Danica",
+        "note": "A Serbian literary periodical published in Novi Sad from 1860 to 1872, edited by Đorđe Popović Daničar."
+      },
+      {
+        "term": "second case of the plural",
+        "note": "In nineteenth-century Serbian grammatical terminology, the second case is the genitive. The disputed forms primedaba and primetaba are genitive plurals of primedba (‘remark’ or ‘objection’)."
+      },
+      {
+        "term": "Higher School",
+        "note": "The Velika škola in Belgrade, a predecessor of the University of Belgrade, founded in 1863."
+      },
+      {
+        "term": "Stojan Novaković",
+        "note": "Stojan Novaković (1842–1915), historian, philologist and politician, important in the development of modern Serbian education and scholarship."
+      },
+      {
+        "term": "Milan Kujundžić",
+        "note": "Milan Kujundžić Aberdar (1842–1893), philosopher, writer and politician, professor of philosophy at the Higher School."
+      },
+      {
+        "term": "first and fourth cases",
+        "note": "The nominative and accusative, respectively, in the Serbian grammatical tradition in use here."
+      },
+      {
+        "term": "ending (ъ)",
+        "note": "The old Cyrillic letter hard yer, representing a reduced vowel that was lost in many South Slavic positions; the author invokes this loss to explain the so-called mobile a."
+      },
+      {
+        "term": "the true plural only begins with the number five",
+        "note": "Serbian uses a distinct construction with the numbers two, three and four (historically connected with dual morphology), in contrast to the genitive plural after five and higher numerals."
+      },
+      {
+        "term": "faithfulness to the root",
+        "note": "The principle of preserving a word's historical or morphological root rather than writing exclusively according to its current phonetic form, a central issue in nineteenth-century Serbian spelling debates."
+      },
+      {
+        "term": "Russian примѣчаніе",
+        "note": "The pre-1918 Russian spelling of primechanie, meaning a note or remark. Bošković argues that the Serbian word primedba was introduced as an alternative."
+      },
+      {
+        "term": "dental т with the guttural к",
+        "note": "The author reports the terminology and phonological explanation of his period; some archaic and foreign-language forms in the transcription need specialist collation."
+      },
+      {
+        "term": "горњих војинстав",
+        "note": "A Church Slavonic liturgical expression (‘of the heavenly hosts’); Bošković cites its Serbian pronunciation in his original note."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
     "category_en": "Philology",
     "category_latn": "Filologija",
-    "category_sr": "Филологија"
+    "category_sr": "Филологија",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "sr_reading_path": "corpus/sr_reading/T368.txt",
+    "reading_sha256": "2043bf34dd5a7cbb7f2a919f069ed555d81be6e957667a819c36ab8b90ea1592",
+    "reading_words": 1640,
+    "reading_chars": 9831,
+    "reading_bytes": 17257,
+    "reading_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49521",
+    "translation_source_sha256": "2043bf34dd5a7cbb7f2a919f069ed555d81be6e957667a819c36ab8b90ea1592",
+    "translation_sha256": "82f320e8bbad24dc7a262e40d2b43a82d9a951666bf279b7e2e862ad8766ba1d"
   },
   {
     "id": "T369",
@@ -50644,7 +50705,7 @@
     "raw_source_kind": "digital_transcription",
     "rights": "Original pre-1931 first publication; author dead more than 70 years. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
     "reading_scope": "Complete independent published text, includes both instalments where applicable; source navigation stripped; original historical orthography retained.",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "id": "T422",
     "birth": 1826,
     "tier": "Core theory",
@@ -50661,15 +50722,114 @@
     "status": "Complete authorial text from the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
     "sr_path": "corpus/sr/T422.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T422.txt",
     "filename": "corpus/sr/T422.txt",
     "bytes": 38024,
     "type_sr": "Чланак",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Hungarian Diet",
+        "note": "The legislature of the Kingdom of Hungary. Following the Austro-Hungarian Compromise in 1867, Hungary had its own parliamentary government within the dual monarchy."
+      },
+      {
+        "term": "other side of the Danube",
+        "note": "Miletić contrasts the lands of the Kingdom of Croatia-Slavonia with Hungary proper. The territorial framework is that of the Habsburg monarchy in 1869, not the present borders."
+      },
+      {
+        "term": "Leitha",
+        "note": "A river whose name conventionally distinguished Cisleithania, the Austrian half of Austria-Hungary, from Transleithania, the lands of the Hungarian Crown."
+      },
+      {
+        "term": "liberty and nationality",
+        "note": "In this nineteenth-century political vocabulary, nationality denotes collective national identity and its political and cultural rights, not merely legal citizenship."
+      },
+      {
+        "term": "Deák party",
+        "note": "Ferenc Deák (1803–1876) was the principal Hungarian architect of the 1867 Compromise; his party supported it and the government."
+      },
+      {
+        "term": "constitutional Compromise",
+        "note": "The Austro-Hungarian Compromise of 1867 reorganised the Habsburg monarchy into Austria and Hungary with separate governments and a common monarch, foreign policy, military affairs and some common finances."
+      },
+      {
+        "term": "delegations and the common ministry",
+        "note": "The two parliaments each selected delegations to deliberate on common affairs and their financing. Miletić opposes these institutions in favour of a personal dynastic union."
+      },
+      {
+        "term": "various German [the source reading is uncertain]",
+        "note": "The digital witness has немачки rather than the expected ненемачки. The distinction would materially alter the argument; the printed source has not yet been collated."
+      },
+      {
+        "term": "first Hungarian king",
+        "note": "Saint Stephen I of Hungary (c. 975–1038). His attributed Admonitions to his son commend the presence of different languages and customs in the kingdom."
+      },
+      {
+        "term": "personal union",
+        "note": "A constitutional relationship in which otherwise separate states share the same monarch. Miletić contrasts this with the common institutions created in 1867."
+      },
+      {
+        "term": "“Hon” and “Hazánk” parties",
+        "note": "The names transcribed imperfectly in the Serbian digital witness refer to Hungarian opposition newspapers A Hon and Hazánk, which were associated with opposition political currents. See Fülöp Géza, Olvasók, könyvek, könyvtárak, and the journal Aetas 2023/3 on the 1868–69 party press."
+      },
+      {
+        "term": "Tisza party",
+        "note": "Kálmán Tisza (1830–1902), leader of the Hungarian centre-left opposition, later prime minister from 1875 to 1890."
+      },
+      {
+        "term": "Ruthenians",
+        "note": "The term Руси in the Hungarian context generally refers to Ruthenian (Rusyn) communities in the north-eastern districts of the kingdom, not to inhabitants of the Russian Empire."
+      },
+      {
+        "term": "resolutions of 1861",
+        "note": "The Annunciation Assembly (Blagoveštenski sabor), held at Sremski Karlovci in 1861, advanced Serbian demands for territorial autonomy and political rights in the Habsburg monarchy."
+      },
+      {
+        "term": "Triune Kingdom",
+        "note": "The historic constitutional designation for Croatia, Slavonia and Dalmatia. During this period Dalmatia was administered separately in the Austrian half of the monarchy, while Croatia-Slavonia had an agreement with Hungary in 1868."
+      },
+      {
+        "term": "Transylvania",
+        "note": "Historically an autonomous principality and later Habsburg crown land. Its union with Hungary was a contentious constitutional issue for Romanian political leaders."
+      },
+      {
+        "term": "Cretans",
+        "note": "The Cretan revolt of 1866–69 against Ottoman rule drew support from Greece. Miletić invokes the contemporary debate on intervention and solidarity with Ottoman Christians."
+      },
+      {
+        "term": "Military Frontier",
+        "note": "The Militärgrenze, Habsburg frontier districts governed through military administration. Its demilitarisation and incorporation into civil jurisdictions were under discussion at the time."
+      },
+      {
+        "term": "Royal Table",
+        "note": "The Hungarian Királyi Tábla, part of the kingdom's higher judiciary. Miletić proposes reorganising appellate administration with regard to linguistic and national distribution."
+      },
+      {
+        "term": "stamp duty",
+        "note": "A tax imposed on newspapers or documents through fiscal stamps; press sureties were financial guarantees that could impose substantial burdens on publications."
+      },
+      {
+        "term": "tobacco prohibition [uncertain source reading]",
+        "note": "The reading пропола is unclear in the transcript. The Habsburg system historically regulated the tobacco trade through a state monopoly; the passage demands its abolition."
+      },
+      {
+        "term": "Main and the southern states",
+        "note": "The Main River was conventionally used in mid-nineteenth-century German politics to distinguish northern Germany from the southern German states. After Prussia defeated Austria in 1866, Austria was excluded from the North German Confederation."
+      },
+      {
+        "term": "unlawfully implemented Compromise",
+        "note": "In this section Miletić refers to the Hungarian-Croatian Settlement (Nagodba) of 1868, not simply to the Austro-Hungarian Compromise of 1867."
+      }
+    ],
     "category_en": "Social and political theory",
     "category_latn": "Društvena i politička teorija",
-    "category_sr": "Друштвена и политичка теорија"
+    "category_sr": "Друштвена и политичка теорија",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "translation_sha256": "dfc02a709e7a705490dfd08a3fb631ec25bef7615d8866c181925d0ab7323df0",
+    "translation_source_sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382"
   },
   {
     "author_sr": "Јован Грчић Миленко",
@@ -50747,5 +50907,576 @@
     "category_en": "Literary criticism",
     "category_latn": "Književna kritika",
     "category_sr": "Књижевна критика"
+  },
+  {
+    "id": "T424",
+    "author_sr": "Владимир Јовановић",
+    "author_latn": "Vladimir Jovanović",
+    "birth": 1833,
+    "death": 1922,
+    "title_sr": "Источно питање и пангерманска опасност",
+    "title_latn": "Istočno pitanje i pangermanska opasnost",
+    "title_en": "The Near-Eastern Problem and the Pan-German Peril",
+    "date_or_collection": "1909",
+    "chronology_year": 1909,
+    "chronology_label_sr": "1909",
+    "chronology_label_en": "1909",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://archive.org/details/neareasternprobl00yovaiala",
+    "tier": "Core theory",
+    "category": "Political theory",
+    "topic": "Eastern Question and European politics",
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "acquisition_status": "full_text",
+    "status": "Complete original authorial text and Serbian translation.",
+    "status_sr": "Целовит изворни ауторски текст и српски превод.",
+    "source_url": "https://archive.org/details/neareasternprobl00yovaiala",
+    "source_edition": "Vladimir Yovanovitch, The Near-Eastern Problem and the Pan-German Peril, Watts & Co., London, 1909, pp. 7–47.",
+    "edition_reference_sr": "Vladimir Yovanovitch, The Near-Eastern Problem and the Pan-German Peril, Watts & Co., London, 1909, pp. 7–47.",
+    "edition_reference_en": "Vladimir Yovanovitch, The Near-Eastern Problem and the Pan-German Peril, Watts & Co., London, 1909, pp. 7–47.",
+    "edition_reference_source_url": "https://archive.org/download/neareasternprobl00yovaiala/neareasternprobl00yovaiala.pdf",
+    "raw_source_url": "https://archive.org/download/neareasternprobl00yovaiala/neareasternprobl00yovaiala_djvu.txt",
+    "raw_source_kind": "historical_scan_OCR",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_ocr_light_cleanup",
+    "rights": "Original 1909 UK edition and author deceased 1922; historical authorial text public domain in Serbia and US. Cite Internet Archive and printed edition.",
+    "rights_sr": "Историјско издање из 1909. године; дигитализација Internet Archive.",
+    "reading_scope": "Complete original 1909 English book, including preface, all seven chapters and both source footnotes, with complete Serbian machine translation.",
+    "reading_scope_sr": "Целовит енглески изворник из 1909, са предговором, свих седам поглавља и обе изворне напомене, и целовит српски машински превод.",
+    "filename": "corpus/sr/T424.txt",
+    "sr_path": "corpus/sr/T424.txt",
+    "en_path": "corpus/en/T424.txt",
+    "words": 8143,
+    "chars": 53837,
+    "bytes": 98302,
+    "sha256": "0c8e428a06f5d04b3bfcec9cf130b742d14acf6799329a0c5703cfec5b4ca07e",
+    "sr_sha256": "0c8e428a06f5d04b3bfcec9cf130b742d14acf6799329a0c5703cfec5b4ca07e",
+    "en_sha256": "f1788ece8d2d0e631c9a1576928cb01494bdc0caec24a3465b5cc62b530726b8",
+    "source_sha256": "f1788ece8d2d0e631c9a1576928cb01494bdc0caec24a3465b5cc62b530726b8",
+    "translation_source_sha256": "f1788ece8d2d0e631c9a1576928cb01494bdc0caec24a3465b5cc62b530726b8",
+    "translation_sha256": "0c8e428a06f5d04b3bfcec9cf130b742d14acf6799329a0c5703cfec5b4ca07e",
+    "original_language": "en",
+    "translation_language": "sr",
+    "translation_status": "complete",
+    "translation_attribution": "Complete Serbian machine translation from the original English (ChatGPT, 2026).",
+    "translation_attribution_sr": "Целовит машински превод са изворног енглеског на српски (ChatGPT, 2026).",
+    "translation_credit_en": "Serbian machine translation by ChatGPT (2026); English is the original.",
+    "translation_credit_sr": "Машински превод на српски: ChatGPT (2026); енглески је изворник.",
+    "notes_sr": [
+      {
+        "term": "Источног питања",
+        "note": "Источно питање је у европској дипломатији XIX и почетка XX века означавало питања опстанка Османског царства и судбине његових територија, нарочито на Балкану. Није истоветно са данашњим географским појмом Блиског истока."
+      },
+      {
+        "term": "Лондонском уговору из 1871.",
+        "note": "Лондонски уговор из 1871. који је изменио одредбе Париског мира о Црном мору праћен је потврдом начела да уговорне силе не могу саме да се ослободе међународних обавеза."
+      },
+      {
+        "term": "Берлинском конгресу 1878.",
+        "note": "Конгрес је ревидирао Санстефански мир и дао Аустроугарској право да окупира Босну и Херцеговину и управља њима, док је формални суверенитет остао османски."
+      },
+      {
+        "term": "13. јула 1878.",
+        "note": "Јовановић се позива на аустро-османски споразум о привременој природи окупације, што је битна правна поставка његове аргументације."
+      },
+      {
+        "term": "Словенима, Италијанима",
+        "note": "У енглеском изворнику реч Slovenian систематски се употребљава за Словене уопште, укључујући Русе и балканске Словене, а не само за данашње Словенце. Превод прати ауторово значење."
+      },
+      {
+        "term": "авет панславизма",
+        "note": "Панславизам је означавао различите покрете за словенску сарадњу и солидарност. У тадашњој политици њиме је често означавана и бојазан од руског утицаја."
+      },
+      {
+        "term": "српско-бугарски спор 1885.",
+        "note": "Рат између Србије и Бугарске избио је после уједињења Бугарске и Источне Румелије. Аутор његове узроке тумачи кроз аустроугарску политику."
+      },
+      {
+        "term": "тајне конвенције коју је он са њом закључио 1881.",
+        "note": "Тајна конвенција Србије и Аустроугарске из 1881. ограничава српску самосталну спољну политику и повезује две монархије, уз одредбе о подршци српским интересима на југу."
+      },
+      {
+        "term": "царинској унији Србије и Бугарске",
+        "note": "Пројекат српско-бугарског економског споразума из 1905. био је део ширег покушаја привредног осамостаљивања Србије од Аустроугарске, који је пратио царински рат."
+      },
+      {
+        "term": "нови реформски покрет",
+        "note": "Младотурска револуција 1908. довела је до обнове османског устава из 1876. Аутор пише након револуције, али пре окончања балканских ратова."
+      },
+      {
+        "term": "католици и Јевреји",
+        "note": "Ауторова подела привредних интересената по верској припадности део је његове полемичке аргументације; не треба је узимати као доказ о привредном понашању читавих верских заједница."
+      },
+      {
+        "term": "уговорима из 1690, 1691. и 1695.",
+        "note": "Реч је о привилегијама које је цар Леополд I дао Србима у Хабзбуршкој монархији поводом Велике сеобе и у годинама после ње."
+      },
+      {
+        "term": "Суђење педесет тројици Срба у Загребу",
+        "note": "Загребачки велеиздајнички процес 1909. вођен је против 53 оптужена Србина у време анексионе кризе; обележиле су га оптужбе о великосрпској завери и спорна сведочења."
+      },
+      {
+        "term": "Настића",
+        "note": "Ђорђе Настић, агент и сведок у загребачком велеиздајничком процесу; енглески OCR даје „Naslich”."
+      },
+      {
+        "term": "слома код Садове",
+        "note": "Битка код Садове, која се назива и битком код Кенигреца, 1866. године била је одлучујући пруски успех у аустро-пруском рату."
+      },
+      {
+        "term": "„крунска добра”",
+        "note": "После анексије је Османском царству аустроугарским споразумом из фебруара 1909. призната новчана накнада од 2,5 милиона фунти за царска добра. Аутор оспорава њено политичко значење, а не само њен износ."
+      },
+      {
+        "term": "„црвенокожог Индијанца”",
+        "note": "Аутор овде прибегава увредљивом расном стереотипу о домородачким народима Америке, карактеристичном за колонијалну реторику тог доба. Он је задржан као део историјског текста, а не као чињенична тврдња."
+      },
+      {
+        "term": "левантске трговине",
+        "note": "Левант је тадашњи европски назив за источномедитеранске области и трговачке путеве ка османским и азијским тржиштима."
+      },
+      {
+        "term": "Drang nach Osten",
+        "note": "Немачки израз „продор на исток”; Јовановић га користи за замишљену везу немачке привредне и политичке експанзије са аустроугарским положајем на Балкану."
+      },
+      {
+        "term": "Тројном савезу",
+        "note": "Тројни савез Немачке, Аустроугарске и Италије успостављен је 1882. као формално одбрамбени савез."
+      },
+      {
+        "term": "Балканске царинске уније (Zollverein)",
+        "note": "Zollverein је првобитно назив Немачког царинског савеза, успостављеног 1834. Јовановић овде разматра могућу балканску царинску унију под аустријском хегемонијом."
+      },
+      {
+        "term": "поморски буџет",
+        "note": "Ова расправа припада добу британско-немачког поморског надметања после немачких закона о флоти с краја XIX века и пре Првог светског рата."
+      },
+      {
+        "term": "европски ареопаг",
+        "note": "Аутор метафорично именује скуп великих европских сила као највиши суд међународне политике, по античком атинском ареопагу."
+      },
+      {
+        "term": "шеријатског права или куранског режима",
+        "note": "Односи се на реакционарну побуну у Цариграду из априла 1909. против младотурског режима, током које су истицани захтеви за примену шеријата."
+      },
+      {
+        "term": "најчистији представници српског народа",
+        "note": "Јовановићеви искази о народном и етничком идентитету Босне и Херцеговине припадају српском националном дискурсу његовог доба. Они нису неутралан опис сложених историјских и савремених идентитета становништва."
+      },
+      {
+        "term": "плебисцита",
+        "note": "Начело изјашњавања становништва о државној припадности. Аутор га супротставља једностраном територијалном присвајању."
+      },
+      {
+        "term": "покрет који је довео до рата 1876.",
+        "note": "Херцеговачки устанак 1875. био је један од покретача велике источне кризе која је довела до српских и црногорских ратова против Османског царства 1876."
+      },
+      {
+        "term": "чуда црногорског јунаштва",
+        "note": "Наведени бројеви војски су ауторове тврдње из 1909. о историјским ратним сукобима и нису независно проверени као поуздане бројке."
+      },
+      {
+        "term": "области Боке Которске",
+        "note": "Кривошијски устанак 1869. био је усмерен против увођења обавезне војне службе у области Боке Которске."
+      },
+      {
+        "term": "железничку пругу од Дунава до Јадрана",
+        "note": "План трансбалканске железничке везе с Јадраном био је у средишту српског економског и спољнополитичког програма током анексионе кризе."
+      },
+      {
+        "term": "Књажевини Спича",
+        "note": "Спич, данашња приобална област око Сутомора, налазио се под аустроугарском управом после Берлинског конгреса; аутор предлаже његово уступање Црној Гори."
+      },
+      {
+        "term": "српске републике Дубровника",
+        "note": "Дубровачка република била је посебна историјска градска држава. Означавање као „српске” одражава становиште аутора у тадашњим националним расправама."
+      },
+      {
+        "term": "Балканска конфедерација",
+        "note": "Идеја федерације или конфедерације балканских народа била је присутна међу српским либералима и социјалистима XIX и почетка XX века; Јовановић је повезује са неутралношћу, слободном трговином и државним суверенитетом."
+      },
+      {
+        "term": "попут Швајцарске (1815) и Белгије (1839)",
+        "note": "Међународно призната трајна неутралност Швајцарске и Белгије служи аутору као модел за колективно јемство независности балканских држава."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Near-Eastern Problem",
+        "note": "In diplomacy of the nineteenth and early twentieth centuries, the Eastern Question concerned the survival of the Ottoman Empire and the fate of its territories, especially those in the Balkans. It is not identical to the present geographic concept of the Middle East."
+      },
+      {
+        "term": "London Treaty of 1871",
+        "note": "The London settlement of 1871 revised the Black Sea provisions of the Treaty of Paris and affirmed the principle that no contracting power could unilaterally release itself from treaty obligations."
+      },
+      {
+        "term": "Berlin Congress of 1878",
+        "note": "The Congress revised the Treaty of San Stefano and authorised Austro-Hungarian occupation and administration of Bosnia and Herzegovina, while formal Ottoman sovereignty remained."
+      },
+      {
+        "term": "July 13th, 1878",
+        "note": "Jovanović refers to the Austro-Ottoman understanding concerning the temporary nature of the occupation, a key legal premise of his argument."
+      },
+      {
+        "term": "Slovenians, the Italians",
+        "note": "The English original consistently uses “Slovenians” in the wider sense of Slavs, including Russians and Balkan Slavs, not just the Slovenes."
+      },
+      {
+        "term": "spectre of Panslavism",
+        "note": "Pan-Slavism comprised different movements for Slavic cooperation and solidarity. Contemporary opponents also used the term to convey fear of Russian influence."
+      },
+      {
+        "term": "Serbo-Bulgarian dispute of 1885",
+        "note": "The war between Serbia and Bulgaria followed the unification of Bulgaria and Eastern Rumelia. The author interprets its origins through Austro-Hungarian policy."
+      },
+      {
+        "term": "secret Convention to which he had agreed with her in 1881",
+        "note": "The secret convention of 1881 constrained Serbia’s independent foreign policy and linked the two monarchies, with provisions concerning support for Serbian interests to the south."
+      },
+      {
+        "term": "projected Customs Union between Serbia and Bulgaria",
+        "note": "The projected 1905 Serbian-Bulgarian economic agreement formed part of a wider Serbian attempt to free itself from Austro-Hungarian economic dependency, followed by the customs war."
+      },
+      {
+        "term": "new reform movement",
+        "note": "The Young Turk Revolution of 1908 restored the Ottoman constitution of 1876. Jovanović wrote after the revolution but before the Balkan Wars."
+      },
+      {
+        "term": "Catholic and Jewish parts",
+        "note": "The author’s categorisation of economic beneficiaries by religion is part of his polemical argument, not proof about the economic conduct of entire religious communities."
+      },
+      {
+        "term": "treaties of 1690, 1691, and 1695",
+        "note": "These are the Serbian privileges granted by Emperor Leopold I in connection with the Great Migration into the Habsburg Monarchy and in subsequent years."
+      },
+      {
+        "term": "trial of fifty-three Serbs in Agram",
+        "note": "The Zagreb High Treason Trial of 1909 involved 53 Serbian defendants during the annexation crisis; allegations of Pan-Serbian conspiracy and disputed testimony were central to the case. Agram is the German name of Zagreb."
+      },
+      {
+        "term": "Naslich",
+        "note": "The reading refers to Đorđe Nastić, an agent and witness in the Zagreb High Treason Trial; the OCR witness reads “Naslich”."
+      },
+      {
+        "term": "catastrophe of Sadowa",
+        "note": "The Battle of Sadowa, also known as Königgrätz, in 1866 was the decisive Prussian victory in the Austro-Prussian War."
+      },
+      {
+        "term": "Crown properties",
+        "note": "The Austro-Ottoman settlement in February 1909 provided compensation of £2.5 million for crown properties. The author challenges the political meaning of the settlement, not merely its amount."
+      },
+      {
+        "term": "Ked Indian",
+        "note": "An offensive racial stereotype about Indigenous peoples of the Americas, characteristic of contemporary colonial rhetoric. It is retained as part of the historical text, not as a statement of fact. The OCR reads “Ked” for “Red”."
+      },
+      {
+        "term": "Levant trade",
+        "note": "The Levant was a contemporary European designation for the eastern Mediterranean and commercial routes to Ottoman and Asian markets."
+      },
+      {
+        "term": "Drang nach Osten",
+        "note": "Literally “drive towards the East”; Jovanović uses it to connect German economic and political expansion with the Austro-Hungarian position in the Balkans."
+      },
+      {
+        "term": "Triple Alliance",
+        "note": "The Triple Alliance between Germany, Austria-Hungary and Italy was established in 1882 as a formally defensive alliance."
+      },
+      {
+        "term": "Balkan Customs Union (Zollverein)",
+        "note": "The Zollverein was originally the German customs union established in 1834. Jovanović uses it as an analogy for a possible Austrian-led Balkan customs union."
+      },
+      {
+        "term": "Naval Estimates",
+        "note": "This discussion belongs to the era of Anglo-German naval rivalry following the German naval laws at the end of the nineteenth century and preceding the First World War."
+      },
+      {
+        "term": "European Areopagus",
+        "note": "A metaphor comparing the great European powers to the Areopagus of ancient Athens, evoking an authoritative tribunal of international politics."
+      },
+      {
+        "term": "Scheriat law or the Koran regime",
+        "note": "A reference to the April 1909 reactionary revolt in Constantinople against the Young Turk regime, in which demands for application of Islamic law were voiced."
+      },
+      {
+        "term": "purest representatives of the Serbian nation",
+        "note": "Jovanović’s assertions about the national and ethnic identities of Bosnia and Herzegovina belong to Serbian nationalist discourse of his era. They are not a neutral account of the diverse historical and contemporary identities of its population."
+      },
+      {
+        "term": "plebiscite",
+        "note": "The principle of consulting inhabitants by vote on their political affiliation. The author contrasts it with unilateral territorial appropriation."
+      },
+      {
+        "term": "movement that led to the war of 1876",
+        "note": "The Herzegovinian uprising of 1875 was a principal trigger of the Eastern Crisis, which led to the Serbian and Montenegrin wars against the Ottoman Empire in 1876."
+      },
+      {
+        "term": "prodigies of Montenegrin valour",
+        "note": "The quoted force strengths are the author’s 1909 assertions concerning historical engagements between military forces, not independently verified numbers."
+      },
+      {
+        "term": "district of Bocca di Cattaro",
+        "note": "The Krivošije uprising of 1869 was directed against the introduction of compulsory military service in the Bay of Kotor region."
+      },
+      {
+        "term": "projected railway from the Danube to the Adriatic",
+        "note": "The planned trans-Balkan railway to the Adriatic was central to Serbia’s economic and foreign-policy programme during the annexation crisis."
+      },
+      {
+        "term": "Spizza (in Dalmatia)",
+        "note": "Spizza, now the coastal area around Sutomore, was administered by Austria-Hungary after the Berlin Congress; Jovanović advocates its cession to Montenegro."
+      },
+      {
+        "term": "Serbian republic Dubrovnic",
+        "note": "The Republic of Ragusa was a distinct historical city-state. The author’s description of it as “Serbian” reflects his position in contemporary national debates."
+      },
+      {
+        "term": "Balkan Confederacy",
+        "note": "The idea of a Balkan federation or confederation was advanced by Serbian liberals and socialists in the nineteenth and early twentieth centuries. Jovanović connects it with neutrality, free trade and state sovereignty."
+      },
+      {
+        "term": "like Switzerland (in 1815) and Belgium (in 1839)",
+        "note": "The internationally recognised perpetual neutrality of Switzerland and Belgium serves as the author’s model for a collective guarantee of the independence of the Balkan states."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "category_en": "Political theory",
+    "category_latn": "Politička teorija",
+    "category_sr": "Политичка теорија",
+    "facsimile_url": "https://archive.org/download/neareasternprobl00yovaiala/neareasternprobl00yovaiala.pdf"
+  },
+  {
+    "id": "T425",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Утицаји и личности",
+    "title_latn": "Uticaji i ličnosti",
+    "title_en": "Influences and Personalities",
+    "date_or_collection": "1922",
+    "chronology_year": 1922,
+    "chronology_label_sr": "1922",
+    "chronology_label_en": "1922",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://archive.org/details/govoriilanci0000cvij/page/n8/mode/2up",
+    "tier": "Core theory",
+    "category": "Social and philosophical thought",
+    "type": "esej",
+    "type_sr": "Есеј",
+    "type_en": "Essay",
+    "acquisition_status": "full_text",
+    "source_url": "https://archive.org/details/govoriilanci0000cvij/page/n8/mode/2up",
+    "source_edition": "Jovan Cvijić, “Uticaji i ličnosti.” Prosveta, calendar for 1922, Sarajevo and Novi Sad. Reprinted in Govori i članci, IV (1923), pp. 5–11.",
+    "edition_reference_sr": "Јован Цвијић, „Утицаји и личности“. Просвета, календар за 1922, Сарајево и Нови Сад. Прештампано у Говорима и чланцима, IV (1923), стр. 5–11.",
+    "edition_reference_en": "Jovan Cvijić, “Uticaji i ličnosti.” Prosveta, calendar for 1922, Sarajevo and Novi Sad. Reprinted in Govori i članci, IV (1923), pp. 5–11.",
+    "edition_reference_source_url": "https://archive.org/details/govoriilanci0000cvij/page/n8/mode/2up",
+    "raw_source_url": "https://archive.org/download/govoriilanci0000cvij/govoriilanci0000cvij.pdf",
+    "raw_source_kind": "historical_scan_OCR",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_ocr_light_cleanup",
+    "rights": "Original 1922 essay, author deceased 1927, historic edition 1923; author's text only.",
+    "rights_sr": "Изворно издање из 1922; прештампано 1923. године.",
+    "reading_scope": "Complete historical essay, 7 printed text pages; two original notes visually checked; source title page and first publication verified; light OCR corrections.",
+    "reading_scope_sr": "Целовит есеј, свих седам страница и две изворне напомене, проверене у факсимилу.",
+    "status": "Complete authorial text in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст према наведеном издању.",
+    "page_range": "5–11",
+    "pdf_physical_pages": [
+      11,
+      17
+    ],
+    "filename": "corpus/sr/T425.txt",
+    "sr_path": "corpus/sr/T425.txt",
+    "en_path": "corpus/en/T425.txt",
+    "words": 2213,
+    "chars": 13393,
+    "bytes": 24246,
+    "sha256": "a5948a46e7e0dfc58b303dcb12f3c71108255f773ce45c00c9d7693bb6faf645",
+    "source_sha256": "a5948a46e7e0dfc58b303dcb12f3c71108255f773ce45c00c9d7693bb6faf645",
+    "translation_source_sha256": "a5948a46e7e0dfc58b303dcb12f3c71108255f773ce45c00c9d7693bb6faf645",
+    "translation_sha256": "031697661cdd107ba5ea3a96c8ff37e781f78f96fd3e679d62d6577c34f23c50",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "during our exile",
+        "note": "Cvijić refers to the wartime displacement of Serbia's government, army and civilians during the First World War. After the occupation of Serbia in 1915, the government and army reassembled on Corfu and in other Allied-held areas."
+      },
+      {
+        "term": "bankocrats",
+        "note": "The author's polemical term bankokrate denotes those whose financial power he regarded as conferring political and economic dominance."
+      },
+      {
+        "term": "Great War",
+        "note": "The First World War (1914–1918). The essay appeared in a calendar for 1922, during reconstruction and social upheaval in the newly formed Kingdom of Serbs, Croats and Slovenes."
+      },
+      {
+        "term": "Serbian-Croatian intelligentsia",
+        "note": "The author writes during the first years of the new South Slav state, whose intellectual and political institutions were being reorganised."
+      },
+      {
+        "term": "Our State",
+        "note": "The author's essay “Naša država,” in the second volume of Govori i članci, cited in the original footnote."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "translation_status": "complete",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Social and philosophical thought",
+    "category_latn": "Društvena i filozofska misao",
+    "category_sr": "Друштвена и филозофска мисао"
+  },
+  {
+    "id": "T426",
+    "author_sr": "Коста Стојановић",
+    "author_latn": "Kosta Stojanović",
+    "birth": 1867,
+    "death": 1921,
+    "title_sr": "Предговор (Расправе и чланци из науке и филозофије)",
+    "title_latn": "Predgovor (Rasprave i članci iz nauke i filozofije)",
+    "title_en": "Preface to Studies and Essays in Science and Philosophy",
+    "date_or_collection": "1922",
+    "chronology_year": 1922,
+    "chronology_label_sr": "1922",
+    "chronology_label_en": "1922",
+    "chronology_basis": "collected edition",
+    "chronology_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "tier": "Scientific theory",
+    "category": "Philosophy of science and aesthetics",
+    "topic": "Philosophy of science",
+    "type": "predgovor",
+    "type_sr": "Предговор",
+    "type_en": "Preface",
+    "acquisition_status": "full_text",
+    "status": "Complete independently titled authorial contribution from the historical collection.",
+    "status_sr": "Целовит самостални ауторски прилог у наведеном зборнику.",
+    "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, pp. 7–11",
+    "edition_reference_sr": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 7–11",
+    "edition_reference_en": "Kosta Stojanović, Rasprave i članci iz nauke i filozofije. Belgrade: Napredak, 1922, pp. 7–11",
+    "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "raw_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "raw_source_kind": "historical_scan_OCR",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_ocr_light_cleanup",
+    "rights": "Original 1922 historical collection; author deceased 1921.",
+    "rights_sr": "Историјско издање из 1922. године.",
+    "reading_scope": "Complete independent contribution; original publication boundaries checked.",
+    "reading_scope_sr": "Целовит самостални прилог, према границама текста у издању.",
+    "page_range": "7–11",
+    "pdf_physical_pages": "6–10",
+    "filename": "corpus/sr/T426.txt",
+    "sr_path": "corpus/sr/T426.txt",
+    "en_path": "corpus/en/T426.txt",
+    "words": 1400,
+    "chars": 9293,
+    "bytes": 16875,
+    "sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
+    "source_sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "Lagrange's and Hamilton's equations",
+        "note": "Joseph-Louis Lagrange and William Rowan Hamilton established formulations of analytical mechanics that express motion using functions of generalized coordinates and momenta. Around 1900 their methods became a standard language for extending mechanics to other areas of physics."
+      },
+      {
+        "term": "the transmutation of the elements",
+        "note": "The discovery of radioactivity and the experiments of Ernest Rutherford and Frederick Soddy in the early twentieth century established that chemical elements could transform spontaneously into other elements."
+      },
+      {
+        "term": "the sea of ether",
+        "note": "The luminiferous ether was a nineteenth-century hypothesis of a medium pervading space. Stojanović retained it in his historical mechanical theory; it is not part of present-day relativistic physics."
+      },
+      {
+        "term": "the peace of Nirvana",
+        "note": "Stojanović uses the Buddhist term metaphorically for a state of complete thermodynamic equilibrium, often called the heat death of an isolated system, rather than for its technical religious meaning."
+      },
+      {
+        "term": "3.35 years",
+        "note": "The historical value is retained from the 1922 printing. The modern value of one parsec is approximately 3.26 light-years."
+      },
+      {
+        "term": "General relativity, as a postulate",
+        "note": "Written in January 1921, the preface reflects the intense contemporary debate following Einstein's 1915 general theory of relativity and the 1919 eclipse observations. Stojanović also uses 'relativity' in a broader philosophical sense."
+      },
+      {
+        "term": "Maxwell, Thomson (Lord Kelvin), Carnot, Gibbs, Poincaré",
+        "note": "These figures represent the nineteenth-century mathematical foundations of electromagnetism, thermodynamics, statistical mechanics and dynamical systems: James Clerk Maxwell, William Thomson, Sadi Carnot, Josiah Willard Gibbs and Henri Poincaré."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "translation_status": "complete",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "translation_source_sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
+    "translation_sha256": "d57e780271da0810940e5fe3d55ea346542573971f7b48edf4e708e8d2f82ae6",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика"
+  },
+  {
+    "id": "T427",
+    "author_sr": "Коста Стојановић",
+    "author_latn": "Kosta Stojanović",
+    "birth": 1867,
+    "death": 1921,
+    "title_sr": "Тумачење појава",
+    "title_latn": "Tumačenje pojava",
+    "title_en": "Interpretation of Phenomena",
+    "date_or_collection": "1922",
+    "chronology_year": 1922,
+    "chronology_label_sr": "1922",
+    "chronology_label_en": "1922",
+    "chronology_basis": "collected edition",
+    "chronology_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "tier": "Scientific theory",
+    "category": "Philosophy of science and aesthetics",
+    "topic": "Philosophy of science",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "acquisition_status": "full_text",
+    "status": "Complete independently titled authorial contribution from the historical collection.",
+    "status_sr": "Целовит самостални ауторски прилог у наведеном зборнику.",
+    "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, pp. 15–25 (title page 13)",
+    "edition_reference_sr": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+    "edition_reference_en": "Kosta Stojanović, Rasprave i članci iz nauke i filozofije. Belgrade: Napredak, 1922, pp. 15–25 (title page 13)",
+    "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "raw_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "raw_source_kind": "historical_scan_OCR",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_ocr_light_cleanup",
+    "rights": "Original 1922 historical collection; author deceased 1921.",
+    "rights_sr": "Историјско издање из 1922. године.",
+    "reading_scope": "Complete independent contribution; original publication boundaries checked.",
+    "reading_scope_sr": "Целовит самостални прилог, према границама текста у издању.",
+    "page_range": "15–25 (title page 13)",
+    "pdf_physical_pages": "12,14–24",
+    "filename": "corpus/sr/T427.txt",
+    "sr_path": "corpus/sr/T427.txt",
+    "en_path": "",
+    "words": 3684,
+    "chars": 23336,
+    "bytes": 42293,
+    "sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+    "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+    "notes_sr": [],
+    "notes_en": [],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "translation_status": "not_started",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика"
   }
 ]

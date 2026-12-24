@@ -417,5 +417,50 @@
         "label_en": "Digitized edition, 1921"
       }
     ]
+  },
+  {
+    "id": "vj-srbski-narod-1863",
+    "author_sr": "Владимир Јовановић",
+    "author_latn": "Vladimir Jovanović",
+    "birth": 1833,
+    "death": 1922,
+    "title_sr": "Србски народ и источно питање",
+    "title_en": "The Serbian Nation and the Eastern Question",
+    "year": 1863,
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Library of Matica Srpska",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4197",
+    "rights_sr": "Дигитализовано историјско издање из 1863. године; читање могуће у дигиталној библиотеци. Поуздан препис још није доступан.",
+    "rights_en": "Digitised historical edition of 1863, available in the digital library. A reliable transcription is not yet available.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/4197",
+        "label_sr": "Библиотека Матице српске, издање 1863.",
+        "label_en": "Library of Matica Srpska, 1863 edition"
+      }
+    ]
+  },
+  {
+    "id": "jc-forel-limnologie",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Форелова општа лимнологија",
+    "title_en": "Forel’s General Limnology",
+    "year": 1901,
+    "institution_sr": "Persée, Annales de Géographie",
+    "institution_en": "Persée, Annales de Géographie",
+    "source_url": "https://www.persee.fr/doc/geo_0003-4010_1901_num_10_49_4823",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Француски превод Пола Леона (1874–1962), Annales de Géographie, 10/49 (1901), стр. 70–72. Поновно објављивање превода није утврђено.",
+    "rights_en": "French translation by Paul Léon (1874–1962), Annales de Géographie, 10/49 (1901), pp. 70–72. Permission to republish this translation has not been established.",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/geo_0003-4010_1901_num_10_49_4823",
+        "label_sr": "Француски превод, издање 1901.",
+        "label_en": "French translation, 1901 edition"
+      }
+    ]
   }
 ]

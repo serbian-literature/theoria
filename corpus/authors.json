@@ -2469,5 +2469,74 @@
       "extract_note_sr": "Превод кратких одломака из наведених извора.",
       "extract_note_en": "English translation of short extracts from the cited sources."
     }
+  },
+  {
+    "author": "Vladimir Jovanović",
+    "birth": "1833",
+    "death": "1922",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/jovanovic-vladimir/",
+    "portrait_path": "art/authors/vladimir-jovanovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Jovanovi%C4%87.pdf",
+    "portrait_credit": "Знаменити Срби 19. века, III (1904), Библиотека града Београда.",
+    "portrait_credit_sr": "Знаменити Срби 19. века, III (1904), Библиотека града Београда.",
+    "portrait_credit_en": "Znameniti Srbi 19. veka, III (1904), Belgrade City Library.",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/jovanovic-vladimir/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Економиста, политичар и писац; професор Велике школе у Београду, политичка економија; министар финансија и државни саветник.",
+      "source_url": "https://www.sanu.ac.rs/clan/jovanovic-vladimir/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Economist, politician and writer; professor of political economy at the Higher School in Belgrade; minister of finance and state councillor.",
+      "source_url": "https://www.sanu.ac.rs/en/member/jovanovic-vladimir/",
+      "source_label": "Serbian Academy of Sciences and Arts",
+      "lang": "en",
+      "excerpt": true
+    }
+  },
+  {
+    "author": "Kosta Stojanović",
+    "birth": "1867",
+    "death": "1921",
+    "lifespan_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/aboutus/history/distiguished_mathematicians/stojanovic.php",
+    "portrait_path": "art/authors/kosta-stojanovic.png",
+    "portrait_source_url": "https://commons.wikimedia.org/w/index.php?title=File:Costa_Stoyanovitch_(W_Le_Queux).jpg&oldid=1152367438",
+    "portrait_credit": "Милан Јовановић, 1901; William Le Queux, An Observer in the Near East, стр. 137.",
+    "portrait_credit_sr": "Милан Јовановић, 1901; William Le Queux, An Observer in the Near East, стр. 137.",
+    "portrait_credit_en": "Milan Jovanović, 1901; reproduced in William Le Queux, An Observer in the Near East, p. 137.",
+    "biography_links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/aboutus/history/distiguished_mathematicians/stojanovic.php",
+        "label_sr": "Математички институт САНУ",
+        "label_en": "Mathematical Institute of the Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/publications/data/ViseAutoraPrisutnaProslost.pdf#page=168",
+        "label_sr": "Радмило Пешић, Економски списи Косте Стојановића",
+        "label_en": "Radmilo Pešić, The Economic Writings of Kosta Stojanović"
+      }
+    ],
+    "biography_sr": {
+      "text": "Студирао је математику на Филозофском факултету Велике школе у Београду и дипломирао јуна 1889. као најбољи студент своје генерације.\n\nБио је „успешан министар народне привреде и финансија Краљевине Србије за време и после царинског рата“.",
+      "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/aboutus/history/distiguished_mathematicians/stojanovic.php",
+      "source_label": "Математички институт САНУ; Радмило Пешић",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "He studied mathematics at the Faculty of Philosophy of the High School of Belgrade and graduated in June 1889 as the best student in his class.\n\nA successful minister of the national economy and finance of the Kingdom of Serbia during and after the Customs War.",
+      "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/aboutus/history/distiguished_mathematicians/stojanovic.php",
+      "source_label": "Mathematical Institute of SASA; Radmilo Pešić",
+      "lang": "en",
+      "excerpt": true
+    }
   }
 ]

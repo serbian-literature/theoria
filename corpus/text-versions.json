@@ -3792,14 +3792,6 @@
     "blob_sha": "b603f7801e3e0940b5e70004173854bd82db4034"
   },
   {
-    "work_id": "T368",
-    "lang": "sr",
-    "path": "corpus/sr/T368.txt",
-    "commit": "4e8a6f09ca5917516d1db26e22955acd2cdb35dd",
-    "sha256": "a25533401044186dc66b75daf9fd50017c7f5954c7ef9eab6a64233a2dd75ac0",
-    "blob_sha": "fd47afc8000f857eeb466750ad03c9cc2a0514a6"
-  },
-  {
     "work_id": "T322",
     "lang": "en",
     "path": "corpus/en/T322.txt",
@@ -4846,5 +4838,85 @@
     "commit": "20600a284c73ee963a7967ac675112ef88c97f81",
     "sha256": "5ccc411fa534e131316a089e4ed6cbff196989a4506d19bc7f6ca89ddd2ab64b",
     "blob_sha": "4417f84c24bb93782ffcc3dbc7568006b9ef7742"
+  },
+  {
+    "work_id": "T422",
+    "lang": "en",
+    "path": "corpus/en/T422.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "dfc02a709e7a705490dfd08a3fb631ec25bef7615d8866c181925d0ab7323df0",
+    "blob_sha": "9fc1aeef73b7c0997d77a2235e98f78d862668f7"
+  },
+  {
+    "work_id": "T368",
+    "lang": "sr",
+    "path": "corpus/sr_reading/T368.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "2043bf34dd5a7cbb7f2a919f069ed555d81be6e957667a819c36ab8b90ea1592",
+    "blob_sha": "622926e4570913bb8c8f68357214844b04e5da91"
+  },
+  {
+    "work_id": "T368",
+    "lang": "en",
+    "path": "corpus/en/T368.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "82f320e8bbad24dc7a262e40d2b43a82d9a951666bf279b7e2e862ad8766ba1d",
+    "blob_sha": "392d6339c4b8bb9dd754f42d535fe4ba2415cb2f"
+  },
+  {
+    "work_id": "T424",
+    "lang": "sr",
+    "path": "corpus/sr/T424.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "0c8e428a06f5d04b3bfcec9cf130b742d14acf6799329a0c5703cfec5b4ca07e",
+    "blob_sha": "3acd418cc1dd827deb002165d9027023a386fef8"
+  },
+  {
+    "work_id": "T424",
+    "lang": "en",
+    "path": "corpus/en/T424.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "f1788ece8d2d0e631c9a1576928cb01494bdc0caec24a3465b5cc62b530726b8",
+    "blob_sha": "c009b7784169f538b6c73ac01b17bb62488bd6a0"
+  },
+  {
+    "work_id": "T425",
+    "lang": "sr",
+    "path": "corpus/sr/T425.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "a5948a46e7e0dfc58b303dcb12f3c71108255f773ce45c00c9d7693bb6faf645",
+    "blob_sha": "fd47cb3c5b63f6ec65c2874b05589608288cb85c"
+  },
+  {
+    "work_id": "T425",
+    "lang": "en",
+    "path": "corpus/en/T425.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "031697661cdd107ba5ea3a96c8ff37e781f78f96fd3e679d62d6577c34f23c50",
+    "blob_sha": "64ea3b18716e0cf928100a1053e8edbf5779352a"
+  },
+  {
+    "work_id": "T426",
+    "lang": "sr",
+    "path": "corpus/sr/T426.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
+    "blob_sha": "80f0155bfb41217ef3957d41b635692fdc22480a"
+  },
+  {
+    "work_id": "T426",
+    "lang": "en",
+    "path": "corpus/en/T426.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "d57e780271da0810940e5fe3d55ea346542573971f7b48edf4e708e8d2f82ae6",
+    "blob_sha": "1075f76dd2fd165053b62cbf8acdf2b6efb13e93"
+  },
+  {
+    "work_id": "T427",
+    "lang": "sr",
+    "path": "corpus/sr/T427.txt",
+    "commit": "2602d129309a67f11ed1b8b96d362f3fb71191c9",
+    "sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+    "blob_sha": "c411e8b0a7ce603f88118d097ac2adb208a46b83"
   }
 ]

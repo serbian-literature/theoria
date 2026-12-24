@@ -462,6 +462,7 @@
         "label_sr": "Knjiga IV · 1923",
         "label_en": "Volume IV · 1923",
         "work_ids": [
+          "T425",
           "T283",
           "T284"
         ],
@@ -551,6 +552,25 @@
           "T387"
         ],
         "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1"
+      }
+    ]
+  },
+  {
+    "id": "stojanovic-rasprave-1922",
+    "author": "Kosta Stojanović",
+    "title_sr": "Rasprave i članci iz nauke i filozofije",
+    "title_en": "Studies and Essays in Science and Philosophy",
+    "edition": "1922",
+    "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+    "sections": [
+      {
+        "label_sr": "Izdanje iz 1922. godine",
+        "label_en": "1922 edition",
+        "work_ids": [
+          "T426",
+          "T427"
+        ],
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf"
       }
     ]
   }

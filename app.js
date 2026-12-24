@@ -564,8 +564,8 @@ function referencePage(target,source){
 
 function validExternalWork(w){return w&&typeof w.id==='string'&&/^[a-z0-9-]+$/.test(w.id)&&w.author_sr&&w.author_latn&&w.title_sr&&w.title_en&&Number.isInteger(w.year)&&safeUrl(w.source_url)&&Array.isArray(w.links)&&w.links.length>0&&w.links.every(l=>safeUrl(l.url)&&l.label_sr&&l.label_en);}
 const externalWorkCount=()=>externalWorks.filter(validExternalWork).length;
-function catalogueLinkedNote(){return t('Za pojedina dela nije utvrđeno pravo ponovnog objavljivanja. Zbog toga u katalogu navodimo podatke o tim delima i veze do celovitih tekstova u digitalnim bibliotekama. U broj dela ulaze i tako povezana dela, a u broj prevoda samo celoviti prevodi.','Republication permission has not been established for some works. The catalogue therefore includes their bibliographic details and links to the complete texts in digital libraries. Linked works are included in the work count; only complete translations are included in the translation count.');}
-function otherCatalogueNote(){return t('Za pojedina dela nije utvrđeno pravo ponovnog objavljivanja na ovom sajtu. Iako su dostupna za čitanje u drugim digitalnim bibliotekama, to ne podrazumeva i dozvolu za njihovo objavljivanje na drugim platformama. Stoga ovde navodimo bibliografske podatke o tim delima i veze do njihovih celovitih tekstova. Klikom na vezu možete ih čitati neposredno u digitalnoj biblioteci u kojoj su dostupna.','Permission to republish certain works on this site has not been established. Although they are available to read in other digital libraries, this does not necessarily grant permission to republish them on other platforms. We therefore provide bibliographic details and links to the complete texts. Follow a link to read the work directly in the digital library that hosts it.');}
+function catalogueLinkedNote(){return t('Za pojedina dela nije utvrđeno pravo ponovnog objavljivanja ili nije dostupan dovoljno pouzdan prepis. Zbog toga u katalogu navodimo podatke o tim delima i veze do celovitih tekstova u digitalnim bibliotekama. U broj dela ulaze i tako povezana dela, a u broj prevoda samo celoviti prevodi.','For some works, permission to republish has not been established or a sufficiently reliable transcription is not available. The catalogue therefore includes their bibliographic details and links to the complete texts in digital libraries. Linked works are included in the work count; only complete translations are included in the translation count.');}
+function otherCatalogueNote(){return t('Za pojedina dela nije utvrđeno pravo ponovnog objavljivanja na ovom sajtu ili nije dostupan dovoljno pouzdan prepis. Iako su dostupna za čitanje u drugim digitalnim bibliotekama, to ne podrazumeva i dozvolu za njihovo objavljivanje na drugim platformama. Stoga ovde navodimo bibliografske podatke o tim delima i veze do njihovih celovitih tekstova. Klikom na vezu možete ih čitati neposredno u digitalnoj biblioteci u kojoj su dostupna.','For certain works, permission to republish on this site has not been established or a sufficiently reliable transcription is not available. Although they are available to read in other digital libraries, this does not necessarily grant permission to republish them on other platforms. We therefore provide bibliographic details and links to the complete texts. Follow a link to read the work directly in the digital library that hosts it.');}
 function externalAuthorIndex(){
  if(!externalWorkCount())return '';
  return '<section class="external-author-index"><h2>'+t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries')+'</h2><p><a href="#spoljna-dela">'+t('Prikaži dela','View works')+'</a> · <a href="#o/katalog">'+t('Saznajte više','Learn more')+'</a></p></section>';
@@ -575,7 +575,7 @@ function externalPartialReadings(w){
  return items.length?'<div class="external-reads">'+items.map(x=>'<a href="'+esc(x.path)+'" download>'+esc(bilingual(x,'label'))+'</a>').join(' · ')+'</div>':'';
 }
 function externalWorkCards(rows){
- return '<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+'<p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>';
+ return '<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+(w.rights_url||w.terms_url?'<p class="external-license">'+(w.rights_url?link(w.rights_url,t('Autorska prava','Copyright')):'')+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p>':'')+'</article>').join('')+'</div>';
 }
 function externalWorkListing(name=''){
  const list=externalWorks.filter(validExternalWork).filter(w=>!name||w.author_latn===name);
@@ -1366,7 +1366,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261225-0210',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261225-0240',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1375,14 +1375,14 @@ async function start(){
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261225-0210',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json?v=20261225-0210',p=>p&&typeof p.author==='string'),
-    optional('corpus/historical-events.json?v=20261225-0210',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
+    optional('corpus/polemics.json?v=20261225-0240',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/authors.json?v=20261225-0240',p=>p&&typeof p.author==='string'),
+    optional('corpus/historical-events.json?v=20261225-0240',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261225-0210',validTextVersion),
+    optional('corpus/text-versions.json?v=20261225-0240',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
-    optional('corpus/references.json?v=20261225-0210',validReference),
+    optional('corpus/references.json?v=20261225-0240',validReference),
     optional('corpus/external-works.json',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat)
   ]);
