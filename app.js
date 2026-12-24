@@ -13,6 +13,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=url=>{try {const u=new URL(url);return /^https?:$/.test(u.protocol)?esc(u.href):''} catch{return ''}};
 const categorySr={
  'Applied literary criticism':'Primenjena književna kritika',
+ 'Avant-garde poetics':'Avangardna poetika','Comparative literature':'Uporedna književnost','Folklore and society':'Folklor i društvo',
+ 'Philology':'Filologija','Philology and language politics':'Filologija i jezička politika','Philology and language reform':'Filologija i reforma jezika',
  'Folklore, myth, religious theory':'Folklor, mit i teorija religije',
  'Enlightenment, philosophy and aesthetics':'Prosvetiteljstvo, filozofija i estetika',
  'Literary criticism':'Književna kritika','Social and political theory':'Društvena i politička teorija',
@@ -119,12 +121,12 @@ function listing(){
  }
  if(route==='pojmovi'){
  const idx=sortIndex(concepts,conceptName).filter(c=>match([c.label_sr,c.label_en,c.description_sr,c.description_en].join(' ')));
- $('.list').innerHTML=idx.map(c=>'<a class="item" href="'+conceptsHref(c.id)+'"><h3>'+esc(conceptName(c))+'</h3><span>'+evidenceCount(c)+' '+t('dela sa potvrdama','works with evidence')+'</span><p>'+esc(bilingual(c,'description'))+'</p></a>').join('')||none();
+ $('.list').innerHTML=idx.map(c=>'<a class="item" href="'+conceptsHref(c.id)+'"><h3>'+esc(conceptName(c))+'</h3><span>'+evidenceCount(c)+' '+t(evidenceCount(c)===1?'delo sa potvrdom':'dela sa potvrdama',evidenceCount(c)===1?'work with evidence':'works with evidence')+'</span><p>'+esc(bilingual(c,'description'))+'</p></a>').join('')||none();
  $('.count').textContent='('+idx.length+')';return;
  }
  if(route==='polemike'){
  const idx=sortIndex(polemics,polemicName).filter(p=>match([p.title_sr,p.title_en,p.description_sr,p.description_en,...debateSides(p).flatMap(s=>[s.claim_sr,s.claim_en])].join(' ')));
- $('.list').innerHTML=idx.map(p=>'<a class="item debate-item" href="'+polemicHref(p.id)+'"><h3>'+esc(polemicName(p))+'</h3><div class="claim-pair">'+debateSides(p).map(s=>'<p>'+esc(bilingual(s,'claim'))+'</p>').join('')+'</div><span>'+debateEvidenceCount(p)+' '+t('izvorna dela','source works')+'</span></a>').join('')||none();
+ $('.list').innerHTML=idx.map(p=>'<a class="item debate-item" href="'+polemicHref(p.id)+'"><h3>'+esc(polemicName(p))+'</h3><div class="claim-pair">'+debateSides(p).map(s=>'<p>'+esc(bilingual(s,'claim'))+'</p>').join('')+'</div><span>'+debateEvidenceCount(p)+' '+t(debateEvidenceCount(p)===1?'izvorno delo':'izvorna dela',debateEvidenceCount(p)===1?'source work':'source works')+'</span></a>').join('')||none();
  $('.count').textContent='('+idx.length+')';return;
  }
  if(!$('.grid'))return;
