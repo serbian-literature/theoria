@@ -2428,5 +2428,46 @@
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short source extract; English translation where applicable."
     }
+  },
+  {
+    "author": "Jovan Grčić Milenko",
+    "birth": "1846",
+    "death": "1875",
+    "lifespan_source_url": "https://srpskaenciklopedija.rs/books/slovo-g/page/grcic-milenko-jovan",
+    "portrait_path": "art/authors/jovan-grcic-milenko.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Gr%C4%8Di%C4%87_Milenko_Photo.jpg",
+    "portrait_credit": "Музеј Војводине, фотографија из Берлина, 1871.",
+    "portrait_credit_sr": "Музеј Војводине, фотографија из Берлина, 1871.",
+    "portrait_credit_en": "Museum of Vojvodina, photograph taken in Berlin, 1871.",
+    "biography_links": [
+      {
+        "url": "https://srpskaenciklopedija.rs/books/slovo-g/page/grcic-milenko-jovan",
+        "label_sr": "Српска енциклопедија",
+        "label_en": "Serbian Encyclopedia"
+      },
+      {
+        "url": "https://www.digitalizacija.ns.rs/lat/jovan-grcic-milenko/tab-os-biografija",
+        "label_sr": "Дигитализација Новог Сада",
+        "label_en": "Novi Sad digitisation portal"
+      }
+    ],
+    "biography_sr": {
+      "text": "ГРЧИЋ МИЛЕНКО, Јован, песник, приповедач.\n\nУ Бечу је студирао медицину као стипендиста Матице српске (1867–74).",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-g/page/grcic-milenko-jovan",
+      "source_label": "Српска енциклопедија; Дигитализација Новог Сада",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратки одломци из наведених извора.",
+      "extract_note_en": "Short extracts from the cited sources."
+    },
+    "biography_en": {
+      "text": "GRČIĆ MILENKO, Jovan, poet and short-story writer.\n\nHe studied medicine in Vienna as a scholarship holder of Matica Srpska (1867–74).",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-g/page/grcic-milenko-jovan",
+      "source_label": "Serbian Encyclopedia; Novi Sad digitisation portal",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Превод кратких одломака из наведених извора.",
+      "extract_note_en": "English translation of short extracts from the cited sources."
+    }
   }
 ]

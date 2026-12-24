@@ -126,6 +126,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=url=>{try {const u=new URL(url);return /^https?:$/.test(u.protocol)?esc(u.href):''} catch{return ''}};
 const categorySr={
  'Applied literary criticism':'Primenjena književna kritika',
+ 'Literary criticism and theory':'Književna kritika i teorija','Education':'Obrazovanje','History':'Istorija','Aesthetics':'Estetika',
  'Avant-garde poetics':'Avangardna poetika','Comparative literature':'Uporedna književnost','Folklore and society':'Folklor i društvo',
  'Philology':'Filologija','Philology and language politics':'Filologija i jezička politika','Philology and language reform':'Filologija i reforma jezika',
  'Folklore, myth, religious theory':'Folklor, mit i teorija religije',
@@ -144,7 +145,7 @@ const categorySr={
  'Theology and law':'Teologija i pravo','Geography':'Geografija','Art and aesthetics':'Umetnost i estetika','Economics':'Ekonomija','Electrical engineering':'Elektrotehnika','Ethnology and folklore':'Etnologija i folklor','Human geography':'Društvena geografija','Physical geography':'Fizička geografija','Political theory':'Politička teorija',
  'Mathematics':'Matematika','Complex analysis':'Kompleksna analiza','Geometry':'Geometrija','Number theory':'Teorija brojeva','Mathematical analysis':'Matematička analiza','Applied mathematics':'Primenjena matematika','Physics':'Fizika','Mechanics':'Mehanika','Astronomy':'Astronomija','Optics':'Optika','Natural sciences':'Prirodne nauke','Biology':'Biologija','Botany':'Botanika','Geology':'Geologija','Chemistry':'Hemija','Medicine':'Medicina','Music theory':'Teorija muzike','Music history':'Istorija muzike','Musicology':'Muzikologija','History of science and technology':'Istorija nauke i tehnike',
 };
-const cat=c=>en?c:displaySr(categorySr[c]||c);
+const cat=c=>en?c:(categorySr[c]?displaySr(categorySr[c]):c);
 // Broad subject families share the same original catalogue subcategory keys.
 // A cross-disciplinary subcategory belongs to every applicable family; it is never cloned.
 const categoryTaxonomy=[
@@ -155,13 +156,14 @@ const categoryTaxonomy=[
  {id:'@muzika',sr:'Muzika',en:'Music',children:['Music theory','Music history','Musicology']},
  {id:'@filologija',sr:'Filologija',en:'Philology',children:['Philology','Philology and language politics','Philology and language reform','Philology and language polemics','Philology and folklore','Literary criticism and philology']},
  {id:'@folklor',sr:'Folklor',en:'Folklore',children:['Folklore and society','Folklore, myth, religious theory','Folklore and poetics','Philology and folklore','Ethnology and folklore']},
- {id:'@knjizevnost',sr:'Nauka o književnosti',en:'Literary studies',children:['Literary criticism','Applied literary criticism','Literary criticism and philology','Literary theory and criticism','Literary theory and aesthetics','Literary theory and history','Literary history','Literary history and methodology','Comparative literature','Dramaturgy','Avant-garde poetics','Enlightenment and poetics','Folklore and poetics','Social and literary theory']},
+ {id:'@knjizevnost',sr:'Nauka o književnosti',en:'Literary studies',children:['Literary criticism','Literary criticism and theory','Applied literary criticism','Literary criticism and philology','Literary theory and criticism','Literary theory and aesthetics','Literary theory and history','Literary history','Literary history and methodology','Comparative literature','Dramaturgy','Avant-garde poetics','Enlightenment and poetics','Folklore and poetics','Social and literary theory']},
  {id:'@pravo',sr:'Pravo i teologija',en:'Law and theology',children:['Theology and law','Folklore, myth, religious theory']},
- {id:'@umetnost',sr:'Umetnost i estetika',en:'Art and aesthetics',children:['Art and aesthetics','Dramaturgy','Literary theory and aesthetics','Music theory','Music history','Musicology']},
+ {id:'@umetnost',sr:'Umetnost i estetika',en:'Art and aesthetics',children:['Art and aesthetics','Aesthetics','Dramaturgy','Literary theory and aesthetics','Music theory','Music history','Musicology']},
  {id:'@ekonomija',sr:'Ekonomija',en:'Economics',children:['Economics','Social and political theory']},
- {id:'@filozofija',sr:'Filozofija i estetika',en:'Philosophy and aesthetics',children:['Enlightenment, philosophy and aesthetics','Literary theory and aesthetics','Philosophy of science and aesthetics','Social and philosophical thought','Art and aesthetics']},
+ {id:'@filozofija',sr:'Filozofija i estetika',en:'Philosophy and aesthetics',children:['Aesthetics','Enlightenment, philosophy and aesthetics','Literary theory and aesthetics','Philosophy of science and aesthetics','Social and philosophical thought','Art and aesthetics']},
  {id:'@drustvo',sr:'Društvena i politička misao',en:'Social and political thought',children:['Social and political theory','Social and philosophical thought','Social and literary theory','Social and educational thought','Social thought and education','Philology and language politics','Folklore and society','Political theory','Human geography','Ethnology and folklore','Economics','Theology and law']},
- {id:'@prosveta',sr:'Prosvetiteljstvo, obrazovanje i istorija ideja',en:'Enlightenment, education and intellectual history',children:['Enlightenment, philosophy and aesthetics','Enlightenment and poetics','Social and educational thought','Social thought and education','Intellectual history']},
+ {id:'@istorija',sr:'Istorija',en:'History',children:['History','Intellectual history','Literary history','Literary history and methodology','History of science and technology']},
+ {id:'@prosveta',sr:'Prosvetiteljstvo, obrazovanje i istorija ideja',en:'Enlightenment, education and intellectual history',children:['Education','Enlightenment, philosophy and aesthetics','Enlightenment and poetics','Social and educational thought','Social thought and education','Intellectual history']},
 ];
 const groupName=g=>t(g.sr,g.en);
 
@@ -1364,7 +1366,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261225-0140',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261225-0210',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1373,14 +1375,14 @@ async function start(){
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261225-0140',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json?v=20261225-0140',p=>p&&typeof p.author==='string'),
-    optional('corpus/historical-events.json?v=20261225-0140',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
+    optional('corpus/polemics.json?v=20261225-0210',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/authors.json?v=20261225-0210',p=>p&&typeof p.author==='string'),
+    optional('corpus/historical-events.json?v=20261225-0210',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261225-0140',validTextVersion),
+    optional('corpus/text-versions.json?v=20261225-0210',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
-    optional('corpus/references.json?v=20261225-0140',validReference),
+    optional('corpus/references.json?v=20261225-0210',validReference),
     optional('corpus/external-works.json',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat)
   ]);

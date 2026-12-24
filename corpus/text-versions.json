@@ -3800,14 +3800,6 @@
     "blob_sha": "fd47afc8000f857eeb466750ad03c9cc2a0514a6"
   },
   {
-    "work_id": "T369",
-    "lang": "sr",
-    "path": "corpus/sr/T369.txt",
-    "commit": "4e8a6f09ca5917516d1db26e22955acd2cdb35dd",
-    "sha256": "71b2da83aacf2dae2495cce1ca89c3fb2baafbdc55ed0d4a1e3a367a090fa472",
-    "blob_sha": "4834fcf900178999c8684b492822525879a042ef"
-  },
-  {
     "work_id": "T322",
     "lang": "en",
     "path": "corpus/en/T322.txt",
@@ -4814,5 +4806,45 @@
     "commit": "ef8b430a778058c1fd9ba8cc500319603c0a3d7c",
     "sha256": "2887c359eec102b5e44e0387aeeb1239c14fc7851d98682d890550b6fdb9cf28",
     "blob_sha": "a5efd56459cdc111d60923d6b97ae3c36030790f"
+  },
+  {
+    "work_id": "T422",
+    "lang": "sr",
+    "path": "corpus/sr/T422.txt",
+    "commit": "20600a284c73ee963a7967ac675112ef88c97f81",
+    "sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+    "blob_sha": "3e7c923447619c6c443ca559c80ddc472429ff71"
+  },
+  {
+    "work_id": "T423",
+    "lang": "en",
+    "path": "corpus/en/T423.txt",
+    "commit": "20600a284c73ee963a7967ac675112ef88c97f81",
+    "sha256": "bd4c2db6d6e63a940c3589e9df02228f9f5b0bcc0f819f29e4a91565dd187e3a",
+    "blob_sha": "b04d13f1c37cf532106c11cecdbda7c3b771dd12"
+  },
+  {
+    "work_id": "T423",
+    "lang": "sr",
+    "path": "corpus/sr/T423.txt",
+    "commit": "20600a284c73ee963a7967ac675112ef88c97f81",
+    "sha256": "995db1848a84285f26ce76c7f5461c6002c8bdcb5d58a529fcbea5e7b7dec841",
+    "blob_sha": "ba82ac5ab2499a1a34f1da785aa77b7f762039e7"
+  },
+  {
+    "work_id": "T369",
+    "lang": "sr",
+    "path": "corpus/sr_reading/T369.txt",
+    "commit": "20600a284c73ee963a7967ac675112ef88c97f81",
+    "sha256": "6d807f9a7d1dd81ef6d5df4fb6cbeeb33fd6468012f508a7c718686b48d3c18c",
+    "blob_sha": "3c957e3c13663ae793968128a91aeff7f5166e4d"
+  },
+  {
+    "work_id": "T369",
+    "lang": "en",
+    "path": "corpus/en/T369.txt",
+    "commit": "20600a284c73ee963a7967ac675112ef88c97f81",
+    "sha256": "5ccc411fa534e131316a089e4ed6cbff196989a4506d19bc7f6ca89ddd2ab64b",
+    "blob_sha": "4417f84c24bb93782ffcc3dbc7568006b9ef7742"
   }
 ]

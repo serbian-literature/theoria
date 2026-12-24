@@ -86,7 +86,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T014",
@@ -432,7 +435,10 @@
     "edition_additional_urls": [],
     "type": "predgovor",
     "type_sr": "Predgovor",
-    "type_en": "Preface"
+    "type_en": "Preface",
+    "category_en": "Literary theory and aesthetics",
+    "category_latn": "Teorija književnosti i estetika",
+    "category_sr": "Теорија књижевности и естетика"
   },
   {
     "id": "T195",
@@ -527,7 +533,10 @@
     "type_en": "Article",
     "source_colophon_sr": "Извор: \"Борба\", књ. I, бр. 9, 1. мај 1910, стр. 321—326.",
     "source_colophon_in_edition": true,
-    "source_colophon_en": "Source: Borba, vol. I, no. 9, 1 May 1910, pp. 321–326."
+    "source_colophon_en": "Source: Borba, vol. I, no. 9, 1 May 1910, pp. 321–326.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T188",
@@ -606,7 +615,10 @@
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T187",
@@ -698,7 +710,10 @@
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T193",
@@ -773,7 +788,10 @@
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T186",
@@ -946,7 +964,10 @@
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T189",
@@ -1024,7 +1045,10 @@
     "type_en": "Article",
     "source_colophon_sr": "Извор: „Радничке новине\", бр. 137, 19. новембар 1909.",
     "source_colophon_in_edition": true,
-    "source_colophon_en": "Source: Workers' News, no. 137, 19 November 1909."
+    "source_colophon_en": "Source: Workers' News, no. 137, 19 November 1909.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T194",
@@ -1107,7 +1131,10 @@
     "type_en": "Article",
     "source_colophon_sr": "Извор: „Борба\", књ. И, бр. 1, 1. јануар 1910, стр. 2—4.",
     "source_colophon_in_edition": true,
-    "source_colophon_en": "Source: Borba, vol. I, no. 1, 1 January 1910, pp. 2–4."
+    "source_colophon_en": "Source: Borba, vol. I, no. 1, 1 January 1910, pp. 2–4.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T192",
@@ -1182,7 +1209,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T196",
@@ -1269,7 +1299,10 @@
     "type_en": "Article",
     "source_colophon_sr": "Извор: \"Борба\", књига II, бр. 13, 1. јул 1910, стр. 481—485.",
     "source_colophon_in_edition": true,
-    "source_colophon_en": "Source: Borba, vol. II, no. 13, 1 July 1910, pp. 481–485."
+    "source_colophon_en": "Source: Borba, vol. II, no. 13, 1 July 1910, pp. 481–485.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T197",
@@ -1345,7 +1378,10 @@
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T190",
@@ -1437,7 +1473,10 @@
     "type_en": "Study",
     "source_colophon_sr": "Извор: Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
     "source_colophon_in_edition": true,
-    "source_colophon_en": "Source: Dimitrije Tucović, Collected Works, Book Two, Belgrade, 1975."
+    "source_colophon_en": "Source: Dimitrije Tucović, Collected Works, Book Two, Belgrade, 1975.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T191",
@@ -1588,7 +1627,10 @@
     "type_en": "Article",
     "source_colophon_sr": "Извор: Димитрије Туцовић, За социјалну политику, Београд, 1909.",
     "source_colophon_in_edition": true,
-    "source_colophon_en": "Source: Dimitrije Tucović, For Social Policy, Belgrade, 1909."
+    "source_colophon_en": "Source: Dimitrije Tucović, For Social Policy, Belgrade, 1909.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T089",
@@ -2425,7 +2467,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T253",
@@ -2510,7 +2555,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 20
+    "chapter_number": 20,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T101",
@@ -2582,7 +2630,10 @@
     "edition_additional_urls": [],
     "type": "posveta",
     "type_sr": "Posveta",
-    "type_en": "Dedication"
+    "type_en": "Dedication",
+    "category_en": "Enlightenment and poetics",
+    "category_latn": "Prosvetiteljstvo i poetika",
+    "category_sr": "Просветитељство и поетика"
   },
   {
     "id": "T001",
@@ -2683,7 +2734,10 @@
     "edition_additional_urls": [],
     "type": "pismo",
     "type_sr": "Pismo",
-    "type_en": "Letter"
+    "type_en": "Letter",
+    "category_en": "Enlightenment and poetics",
+    "category_latn": "Prosvetiteljstvo i poetika",
+    "category_sr": "Просветитељство и поетика"
   },
   {
     "id": "T242",
@@ -3779,7 +3833,10 @@
     "type": "zbirka-eseja",
     "type_sr": "Zbirka eseja",
     "type_en": "Collection of essays",
-    "parent_publication_id": "dositej-sobranije"
+    "parent_publication_id": "dositej-sobranije",
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T247",
@@ -3948,7 +4005,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 6
+    "chapter_number": 6,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T255",
@@ -4017,7 +4077,10 @@
     ],
     "parent_publication_id": "dositej-sobranije",
     "chapter_number": 22,
-    "chapter_partial": true
+    "chapter_partial": true,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T251",
@@ -4126,7 +4189,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 16
+    "chapter_number": 16,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T254",
@@ -4275,7 +4341,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 21
+    "chapter_number": 21,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T252",
@@ -4388,7 +4457,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 18
+    "chapter_number": 18,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T245",
@@ -4481,7 +4553,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 4
+    "chapter_number": 4,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T249",
@@ -4574,7 +4649,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 11
+    "chapter_number": 11,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T250",
@@ -4781,7 +4859,10 @@
         "term": "Сикста",
         "note": "Сикст V, папа од 1585. до 1590. године. Овај дијалог има карактер традиционалне анегдоте."
       }
-    ]
+    ],
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T248",
@@ -4866,7 +4947,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 10
+    "chapter_number": 10,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T246",
@@ -4946,7 +5030,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 5
+    "chapter_number": 5,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T103",
@@ -5158,7 +5245,10 @@
     "edition_additional_urls": [],
     "type": "oglas",
     "type_sr": "Oglas",
-    "type_en": "Announcement"
+    "type_en": "Announcement",
+    "category_en": "Enlightenment and poetics",
+    "category_latn": "Prosvetiteljstvo i poetika",
+    "category_sr": "Просветитељство и поетика"
   },
   {
     "id": "T244",
@@ -5242,7 +5332,10 @@
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
     "parent_publication_id": "dositej-sobranije",
-    "chapter_number": 3
+    "chapter_number": 3,
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T027",
@@ -5329,7 +5422,10 @@
     "edition_additional_urls": [],
     "type": "predgovor",
     "type_sr": "Predgovor",
-    "type_en": "Preface"
+    "type_en": "Preface",
+    "category_en": "Enlightenment and poetics",
+    "category_latn": "Prosvetiteljstvo i poetika",
+    "category_sr": "Просветитељство и поетика"
   },
   {
     "id": "T102",
@@ -5401,7 +5497,10 @@
     "edition_additional_urls": [],
     "type": "predgovor",
     "type_sr": "Predgovor",
-    "type_en": "Preface"
+    "type_en": "Preface",
+    "category_en": "Enlightenment and poetics",
+    "category_latn": "Prosvetiteljstvo i poetika",
+    "category_sr": "Просветитељство и поетика"
   },
   {
     "id": "T243",
@@ -5481,7 +5580,10 @@
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
     ],
-    "parent_publication_id": "dositej-sobranije"
+    "parent_publication_id": "dositej-sobranije",
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T241",
@@ -5739,7 +5841,10 @@
     "edition_additional_urls": [],
     "type": "zbirka-eseja",
     "type_sr": "Zbirka eseja",
-    "type_en": "Collection of essays"
+    "type_en": "Collection of essays",
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T026",
@@ -5867,7 +5972,10 @@
     "edition_additional_urls": [],
     "type": "predgovor",
     "type_sr": "Predgovor",
-    "type_en": "Preface"
+    "type_en": "Preface",
+    "category_en": "Enlightenment and poetics",
+    "category_latn": "Prosvetiteljstvo i poetika",
+    "category_sr": "Просветитељство и поетика"
   },
   {
     "id": "T185",
@@ -6043,7 +6151,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Social thought and education",
+    "category_latn": "Društvena misao i obrazovanje",
+    "category_sr": "Друштвена мисао и образовање"
   },
   {
     "id": "T209",
@@ -6121,7 +6232,10 @@
     "type_en": "Speech",
     "source_colophon_sr": "Извор: Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine",
     "source_colophon_in_edition": true,
-    "source_colophon_en": "Source: Serbia and the Albanians: A Survey of Serbia's Policy towards the Albanians from 1878 to 1914 (Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine)."
+    "source_colophon_en": "Source: Serbia and the Albanians: A Survey of Serbia's Policy towards the Albanians from 1878 to 1914 (Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T124",
@@ -6388,7 +6502,10 @@
     "edition_additional_urls": [],
     "type": "govor",
     "type_sr": "Govor",
-    "type_en": "Speech"
+    "type_en": "Speech",
+    "category_en": "Literary theory and criticism",
+    "category_latn": "Teorija književnosti i kritika",
+    "category_sr": "Теорија књижевности и критика"
   },
   {
     "id": "T204",
@@ -6442,7 +6559,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Social and philosophical thought",
+    "category_latn": "Društvena i filozofska misao",
+    "category_sr": "Друштвена и филозофска мисао"
   },
   {
     "id": "T123",
@@ -6513,7 +6633,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary theory and criticism",
+    "category_latn": "Teorija književnosti i kritika",
+    "category_sr": "Теорија књижевности и критика"
   },
   {
     "id": "T203",
@@ -6567,7 +6690,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Social and philosophical thought",
+    "category_latn": "Društvena i filozofska misao",
+    "category_sr": "Друштвена и филозофска мисао"
   },
   {
     "id": "T125",
@@ -6642,7 +6768,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Literary theory and criticism",
+    "category_latn": "Teorija književnosti i kritika",
+    "category_sr": "Теорија књижевности и критика"
   },
   {
     "id": "T121",
@@ -6778,7 +6907,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Literary theory and criticism",
+    "category_latn": "Teorija književnosti i kritika",
+    "category_sr": "Теорија књижевности и критика"
   },
   {
     "id": "T126",
@@ -6934,7 +7066,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Literary theory and criticism",
+    "category_latn": "Teorija književnosti i kritika",
+    "category_sr": "Теорија књижевности и критика"
   },
   {
     "id": "T122",
@@ -7048,7 +7183,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Literary theory and criticism",
+    "category_latn": "Teorija književnosti i kritika",
+    "category_sr": "Теорија књижевности и критика"
   },
   {
     "id": "T120",
@@ -7127,7 +7265,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Literary theory and criticism",
+    "category_latn": "Teorija književnosti i kritika",
+    "category_sr": "Теорија књижевности и критика"
   },
   {
     "id": "T202",
@@ -7223,7 +7364,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Social and philosophical thought",
+    "category_latn": "Društvena i filozofska misao",
+    "category_sr": "Друштвена и филозофска мисао"
   },
   {
     "id": "T005",
@@ -7464,7 +7608,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Philology and language polemics",
+    "category_latn": "Filologija i jezičke polemike",
+    "category_sr": "Филологија и језичке полемике"
   },
   {
     "id": "T007",
@@ -7757,7 +7904,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Philology and language polemics",
+    "category_latn": "Filologija i jezičke polemike",
+    "category_sr": "Филологија и језичке полемике"
   },
   {
     "id": "T218",
@@ -7811,7 +7961,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T222",
@@ -7865,7 +8018,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T171",
@@ -8127,7 +8283,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T172",
@@ -8239,7 +8398,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T073",
@@ -8406,7 +8568,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T034",
@@ -8560,7 +8725,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T039",
@@ -8899,7 +9067,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T182",
@@ -8953,7 +9124,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Literary history",
+    "category_latn": "Istorija književnosti",
+    "category_sr": "Историја књижевности"
   },
   {
     "id": "T063",
@@ -9134,7 +9308,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T177",
@@ -9238,7 +9415,10 @@
     "edition_additional_urls": [],
     "type": "nekrolog",
     "type_sr": "Nekrolog",
-    "type_en": "Obituary"
+    "type_en": "Obituary",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T031",
@@ -9298,7 +9478,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Literary history",
+    "category_latn": "Istorija književnosti",
+    "category_sr": "Историја књижевности"
   },
   {
     "id": "T229",
@@ -9352,7 +9535,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Literary theory and history",
+    "category_latn": "Teorija i istorija književnosti",
+    "category_sr": "Теорија и историја књижевности"
   },
   {
     "id": "T038",
@@ -10314,7 +10500,10 @@
     "edition_additional_urls": [],
     "type": "predavanje",
     "type_sr": "Predavanje",
-    "type_en": "Lecture"
+    "type_en": "Lecture",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T175",
@@ -10471,7 +10660,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T183",
@@ -10525,7 +10717,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Literary history",
+    "category_latn": "Istorija književnosti",
+    "category_sr": "Историја књижевности"
   },
   {
     "id": "T178",
@@ -10748,7 +10943,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T212",
@@ -10898,7 +11096,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T117",
@@ -10974,7 +11175,10 @@
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T059",
@@ -11256,7 +11460,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T201",
@@ -11459,7 +11666,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Social and literary theory",
+    "category_latn": "Društvena i književna teorija",
+    "category_sr": "Друштвена и књижевна теорија"
   },
   {
     "id": "T036",
@@ -11672,7 +11882,10 @@
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
     "type_en": "Polemical essay",
-    "source_colophon_en": "Serbian Literary Herald, 1 September 1911. Vol. XXVII, No. 5, pp. 348–363."
+    "source_colophon_en": "Serbian Literary Herald, 1 September 1911. Vol. XXVII, No. 5, pp. 348–363.",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T180",
@@ -12166,7 +12379,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T211",
@@ -12405,7 +12621,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T224",
@@ -12771,7 +12990,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T173",
@@ -12825,7 +13047,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T174",
@@ -13011,7 +13236,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T226",
@@ -13359,7 +13587,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T227",
@@ -13685,7 +13916,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T225",
@@ -13890,7 +14124,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T069",
@@ -14176,7 +14413,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T217",
@@ -14230,7 +14470,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T176",
@@ -14346,7 +14589,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T200",
@@ -14570,7 +14816,10 @@
     "edition_additional_urls": [],
     "type": "rasprava",
     "type_sr": "Rasprava",
-    "type_en": "Scholarly essay"
+    "type_en": "Scholarly essay",
+    "category_en": "Social and literary theory",
+    "category_latn": "Društvena i književna teorija",
+    "category_sr": "Друштвена и књижевна теорија"
   },
   {
     "id": "T115",
@@ -14674,7 +14923,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T214",
@@ -14939,7 +15191,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T220",
@@ -15211,7 +15466,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T219",
@@ -15729,7 +15987,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T221",
@@ -16046,7 +16307,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T111",
@@ -16237,7 +16501,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T037",
@@ -16401,7 +16668,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T060",
@@ -16755,7 +17025,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T184",
@@ -16809,7 +17082,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Literary history",
+    "category_latn": "Istorija književnosti",
+    "category_sr": "Историја књижевности"
   },
   {
     "id": "T199",
@@ -16888,7 +17164,10 @@
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "category_en": "Social and literary theory",
+    "category_latn": "Društvena i književna teorija",
+    "category_sr": "Друштвена и књижевна теорија"
   },
   {
     "id": "T215",
@@ -17274,7 +17553,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T067",
@@ -17345,7 +17627,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T114",
@@ -17420,7 +17705,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T116",
@@ -17499,7 +17787,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T110",
@@ -17667,7 +17958,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T062",
@@ -17905,7 +18199,10 @@
     "edition_additional_urls": [],
     "type": "predavanje",
     "type_sr": "Predavanje",
-    "type_en": "Lecture"
+    "type_en": "Lecture",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T070",
@@ -18021,7 +18318,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T061",
@@ -18506,7 +18806,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T033",
@@ -18562,7 +18865,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Literary history",
+    "category_latn": "Istorija književnosti",
+    "category_sr": "Историја књижевности"
   },
   {
     "id": "T216",
@@ -18772,7 +19078,10 @@
     "edition_additional_urls": [],
     "type": "nekrolog",
     "type_sr": "Nekrolog",
-    "type_en": "Obituary"
+    "type_en": "Obituary",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T210",
@@ -18826,7 +19135,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T129",
@@ -18880,7 +19192,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Intellectual history",
+    "category_latn": "Intelektualna istorija",
+    "category_sr": "Интелектуална историја"
   },
   {
     "id": "T181",
@@ -19135,7 +19450,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T223",
@@ -19446,7 +19764,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T213",
@@ -19690,7 +20011,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T179",
@@ -19993,7 +20317,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T065",
@@ -20388,7 +20715,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T170",
@@ -20442,7 +20772,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T113",
@@ -20617,7 +20950,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T112",
@@ -20789,7 +21125,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T035",
@@ -20914,7 +21253,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T228",
@@ -21464,7 +21806,10 @@
     "edition_additional_urls": [],
     "type": "predavanje",
     "type_sr": "Predavanje",
-    "type_en": "Lecture"
+    "type_en": "Lecture",
+    "category_en": "Literary theory and history",
+    "category_latn": "Teorija i istorija književnosti",
+    "category_sr": "Теорија и историја књижевности"
   },
   {
     "id": "T040",
@@ -21534,7 +21879,10 @@
     "edition_additional_urls": [],
     "type": "predgovor",
     "type_sr": "Predgovor",
-    "type_en": "Preface"
+    "type_en": "Preface",
+    "category_en": "Dramaturgy",
+    "category_latn": "Dramaturgija",
+    "category_sr": "Драматургија"
   },
   {
     "id": "T118",
@@ -21666,7 +22014,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Literary theory and aesthetics",
+    "category_latn": "Teorija književnosti i estetika",
+    "category_sr": "Теорија књижевности и естетика"
   },
   {
     "id": "T109",
@@ -21753,7 +22104,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Literary criticism and philology",
+    "category_latn": "Književna kritika i filologija",
+    "category_sr": "Књижевна критика и филологија"
   },
   {
     "id": "T128",
@@ -21916,7 +22270,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T107",
@@ -22096,7 +22453,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Literary criticism and philology",
+    "category_latn": "Književna kritika i filologija",
+    "category_sr": "Књижевна критика и филологија"
   },
   {
     "id": "T108",
@@ -22179,7 +22539,10 @@
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "category_en": "Literary criticism and philology",
+    "category_latn": "Književna kritika i filologija",
+    "category_sr": "Књижевна критика и филологија"
   },
   {
     "id": "T261",
@@ -22234,7 +22597,10 @@
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T262",
@@ -22379,7 +22745,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T260",
@@ -22561,7 +22930,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика"
   },
   {
     "id": "T257",
@@ -22616,7 +22988,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика"
   },
   {
     "id": "T258",
@@ -22671,7 +23046,10 @@
     "edition_additional_urls": [],
     "type": "rasprava",
     "type_sr": "Rasprava",
-    "type_en": "Scholarly essay"
+    "type_en": "Scholarly essay",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика"
   },
   {
     "id": "T259",
@@ -22909,7 +23287,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика"
   },
   {
     "id": "T274",
@@ -22963,7 +23344,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T265",
@@ -23261,7 +23645,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T276",
@@ -23315,7 +23702,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T130",
@@ -23379,7 +23769,10 @@
     ],
     "type": "zbirka-studija",
     "type_sr": "Zbirka studija",
-    "type_en": "Collection of studies"
+    "type_en": "Collection of studies",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T277",
@@ -23480,7 +23873,10 @@
     "type": "studija",
     "type_sr": "Studija",
     "type_en": "Study",
-    "source_colophon_en": "Srpski književni glasnik, new series, XVI (1925)."
+    "source_colophon_en": "Srpski književni glasnik, new series, XVI (1925).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T263",
@@ -23535,7 +23931,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore and poetics",
+    "category_latn": "Folklor i poetika",
+    "category_sr": "Фолклор и поетика"
   },
   {
     "id": "T269",
@@ -23759,7 +24158,10 @@
     "translation_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b",
     "source_colophon_sr": "(Српски Књижевни Гласник, Н. С. IV 1921, 16. септ. и 1 октобар).",
     "source_colophon_en": "(Srpski književni glasnik, new series IV, 1921, 16 September and 1 October).",
-    "source_colophon_in_edition": true
+    "source_colophon_in_edition": true,
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T278",
@@ -23813,7 +24215,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T045",
@@ -23883,7 +24288,10 @@
       "https://archive.org/details/jugoslovenskakn00unkngoog"
     ],
     "ocr_uncertain": true,
-    "ocr_severity": "moderate"
+    "ocr_severity": "moderate",
+    "category_en": "Literary history",
+    "category_latn": "Istorija književnosti",
+    "category_sr": "Историја књижевности"
   },
   {
     "id": "T266",
@@ -23937,7 +24345,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T268",
@@ -23991,7 +24402,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T272",
@@ -24471,7 +24885,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "Српски Књижевни Гласник, VIII, 1903.",
-    "source_colophon_en": "Serbian Literary Herald, VIII, 1903."
+    "source_colophon_en": "Serbian Literary Herald, VIII, 1903.",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T273",
@@ -24879,7 +25296,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "Српски Књижевни Гласник, XVIII, 1907.",
-    "source_colophon_en": "Srpski književni glasnik, XVIII, 1907."
+    "source_colophon_en": "Srpski književni glasnik, XVIII, 1907.",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T270",
@@ -25179,7 +25599,10 @@
     "ocr_uncertain": false,
     "source_colophon_sr": "(Мисао XL, 1932, 1 децембар).",
     "source_colophon_en": "(Misao XL, 1 December 1932).",
-    "source_colophon_in_edition": true
+    "source_colophon_in_edition": true,
+    "category_en": "Folklore and poetics",
+    "category_latn": "Folklor i poetika",
+    "category_sr": "Фолклор и поетика"
   },
   {
     "id": "T046",
@@ -25240,7 +25663,10 @@
     "edition_additional_urls": [],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "category_en": "Comparative literature",
+    "category_latn": "Uporedna književnost",
+    "category_sr": "Упоредна књижевност"
   },
   {
     "id": "T264",
@@ -25388,7 +25814,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T275",
@@ -25442,7 +25871,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T271",
@@ -25714,7 +26146,10 @@
         "term": "фордиту",
         "note": "Стар обућарски израз, чије су тачно значење и порекло и даље несигурни, према истраживању Надежде Д. Јовић (2022, doi:10.46630/ish.8.2022.6)."
       }
-    ]
+    ],
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T267",
@@ -25768,7 +26203,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T207",
@@ -25960,7 +26398,10 @@
     "edition_additional_urls": [],
     "type": "govor",
     "type_sr": "Govor",
-    "type_en": "Speech"
+    "type_en": "Speech",
+    "category_en": "Social and educational thought",
+    "category_latn": "Društvena i prosvetna misao",
+    "category_sr": "Друштвена и просветна мисао"
   },
   {
     "id": "T119",
@@ -26047,7 +26488,10 @@
     "edition_additional_urls": [],
     "type": "govor",
     "type_sr": "Govor",
-    "type_en": "Speech"
+    "type_en": "Speech",
+    "category_en": "Philology and language politics",
+    "category_latn": "Filologija i jezička politika",
+    "category_sr": "Филологија и језичка политика"
   },
   {
     "id": "T208",
@@ -26123,7 +26567,10 @@
     "edition_additional_urls": [],
     "type": "govor",
     "type_sr": "Govor",
-    "type_en": "Speech"
+    "type_en": "Speech",
+    "category_en": "Social and educational thought",
+    "category_latn": "Društvena i prosvetna misao",
+    "category_sr": "Друштвена и просветна мисао"
   },
   {
     "id": "T206",
@@ -26287,7 +26734,10 @@
     "edition_additional_urls": [],
     "type": "govor",
     "type_sr": "Govor",
-    "type_en": "Speech"
+    "type_en": "Speech",
+    "category_en": "Social and educational thought",
+    "category_latn": "Društvena i prosvetna misao",
+    "category_sr": "Друштвена и просветна мисао"
   },
   {
     "id": "T205",
@@ -26371,7 +26821,10 @@
     "edition_additional_urls": [],
     "type": "govor",
     "type_sr": "Govor",
-    "type_en": "Speech"
+    "type_en": "Speech",
+    "category_en": "Social and educational thought",
+    "category_latn": "Društvena i prosvetna misao",
+    "category_sr": "Друштвена и просветна мисао"
   },
   {
     "id": "T052",
@@ -26607,7 +27060,10 @@
     "edition_additional_urls": [],
     "type": "manifest",
     "type_sr": "Manifest",
-    "type_en": "Manifesto"
+    "type_en": "Manifesto",
+    "category_en": "Avant-garde poetics",
+    "category_latn": "Avangardna poetika",
+    "category_sr": "Авангардна поетика"
   },
   {
     "id": "T008",
@@ -26805,7 +27261,10 @@
     "edition_additional_urls": [],
     "type": "rasprava",
     "type_sr": "Rasprava",
-    "type_en": "Scholarly essay"
+    "type_en": "Scholarly essay",
+    "category_en": "Literary theory and aesthetics",
+    "category_latn": "Teorija književnosti i estetika",
+    "category_sr": "Теорија књижевности и естетика"
   },
   {
     "id": "T009",
@@ -26910,7 +27369,10 @@
     "edition_additional_urls": [],
     "type": "rasprava",
     "type_sr": "Rasprava",
-    "type_en": "Scholarly essay"
+    "type_en": "Scholarly essay",
+    "category_en": "Literary theory and aesthetics",
+    "category_latn": "Teorija književnosti i estetika",
+    "category_sr": "Теорија књижевности и естетика"
   },
   {
     "id": "T256",
@@ -27179,7 +27641,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T198",
@@ -27419,7 +27884,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "id": "T156",
@@ -27479,7 +27947,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Српски књижевни гласник, XI. НС, 1924, стр. 40-49, 124-132)",
-    "source_colophon_display_en": "Srpski književni glasnik, new series XI, 1924, pp. 40–49, 124–132."
+    "source_colophon_display_en": "Srpski književni glasnik, new series XI, 1924, pp. 40–49, 124–132.",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T152",
@@ -27539,7 +28010,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Прилози за књижевност, језик, историју и фолклор, III, 1923, стр. 123-132)",
-    "source_colophon_display_en": "Prilozi za književnost, jezik, istoriju i folklor, III, 1923, pp. 123–132."
+    "source_colophon_display_en": "Prilozi za književnost, jezik, istoriju i folklor, III, 1923, pp. 123–132.",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T162",
@@ -27956,7 +28430,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T232",
@@ -28010,7 +28487,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T166",
@@ -28131,7 +28611,10 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T231",
@@ -28251,7 +28734,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T138",
@@ -28345,7 +28831,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Српски књижевни гласник, XXIV, 1910, стр. 779-780)",
-    "source_colophon_en": "(Srpski književni glasnik, XXIV, 1910, pp. 779–780)"
+    "source_colophon_en": "(Srpski književni glasnik, XXIV, 1910, pp. 779–780)",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T157",
@@ -28716,7 +29205,10 @@
     "reading_chars": 61543,
     "reading_bytes": 103272,
     "translation_source_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
-    "translation_sha256": "55f4ed639a3e665dc52280bab1480018725fac38e2585718e48a528da82f0131"
+    "translation_sha256": "55f4ed639a3e665dc52280bab1480018725fac38e2585718e48a528da82f0131",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T151",
@@ -28776,7 +29268,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Годишњица Николе Чупића, XXXV, 1923, стр. 152-163)",
-    "source_colophon_display_en": "Godišnjica Nikole Čupića, XXXV, 1923, pp. 152–163."
+    "source_colophon_display_en": "Godišnjica Nikole Čupića, XXXV, 1923, pp. 152–163.",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T146",
@@ -28834,7 +29329,10 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T144",
@@ -28894,7 +29392,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Крфски »Забавник«, 15.септ. 1918, стр. 19-22)",
-    "source_colophon_display_en": "The Corfu Zabavnik, 15 September 1918, pp. 19–22."
+    "source_colophon_display_en": "The Corfu Zabavnik, 15 September 1918, pp. 19–22.",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T238",
@@ -29006,7 +29507,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T161",
@@ -29466,7 +29970,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T279",
@@ -29878,7 +30385,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T158",
@@ -30193,7 +30703,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T142",
@@ -30289,7 +30802,10 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T154",
@@ -30558,7 +31074,10 @@
     "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema čitalačkom tekstu; sačuvane originalne napomene i citati.",
     "title_en": "Motifs of the First Albanian Song about the Battle of Kosovo",
     "ocr_uncertain": true,
-    "chronology_source_url": "https://olympias.lib.uoi.gr/jspui/handle/123456789/25737"
+    "chronology_source_url": "https://olympias.lib.uoi.gr/jspui/handle/123456789/25737",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T164",
@@ -30962,7 +31481,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T147",
@@ -31022,7 +31544,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Годишњица Николе Чупића, XXXIV, 1921, стр. 258-288)",
-    "source_colophon_display_en": "Godišnjica Nikole Čupića, XXXIV, 1921, pp. 258–288."
+    "source_colophon_display_en": "Godišnjica Nikole Čupića, XXXIV, 1921, pp. 258–288.",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T149",
@@ -31225,7 +31750,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Нови живот, 12, 1922, 17-23)",
-    "source_colophon_en": "(Novi život, vol. 12, 1922, pp. 17–23)"
+    "source_colophon_en": "(Novi život, vol. 12, 1922, pp. 17–23)",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T237",
@@ -31279,7 +31807,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T139",
@@ -31339,7 +31870,10 @@
     "type_sr": "Predavanje",
     "type_en": "Lecture",
     "source_colophon_sr": "(Београд, 1912, издање Хришћанске заједнице студената Беогр. универзитета)",
-    "source_colophon_display_en": "Belgrade, 1912, published by the Christian Fellowship of University of Belgrade students."
+    "source_colophon_display_en": "Belgrade, 1912, published by the Christian Fellowship of University of Belgrade students.",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T169",
@@ -31464,7 +31998,10 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T150",
@@ -31566,7 +32103,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Гласник Географског друштва, 7-8,1922, 336-338)",
-    "source_colophon_en": "(Glasnik Geografskog društva, 7–8, 1922, pp. 336–338)"
+    "source_colophon_en": "(Glasnik Geografskog društva, 7–8, 1922, pp. 336–338)",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T143",
@@ -31867,7 +32407,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T140",
@@ -31944,7 +32487,10 @@
     "type_sr": "Članak",
     "type_en": "Article",
     "source_colophon_sr": "(Српски књижевни гласник, XXXII, 1914, 79–80)",
-    "source_colophon_en": "(Srpski književni glasnik [Serbian Literary Herald], XXXII, 1914, pp. 79–80)"
+    "source_colophon_en": "(Srpski književni glasnik [Serbian Literary Herald], XXXII, 1914, pp. 79–80)",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T160",
@@ -32003,7 +32549,10 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T165",
@@ -32319,7 +32868,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T163",
@@ -32795,7 +33347,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T148",
@@ -32889,7 +33444,10 @@
     "type_sr": "Članak",
     "type_en": "Article",
     "source_colophon_sr": "(Нови живот, 2, 1921, 196-199)",
-    "source_colophon_en": "(Novi život, 2, 1921, pp. 196–199)"
+    "source_colophon_en": "(Novi život, 2, 1921, pp. 196–199)",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T159",
@@ -33349,7 +33907,10 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T168",
@@ -33458,7 +34019,10 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T141",
@@ -33616,7 +34180,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Старинар, VI, 1914, стр. 153-157)",
-    "source_colophon_en": "(Starinar, VI, 1914, pp. 153–157)"
+    "source_colophon_en": "(Starinar, VI, 1914, pp. 153–157)",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T155",
@@ -33676,7 +34243,10 @@
     "type_sr": "Studija",
     "type_en": "Study",
     "source_colophon_sr": "(Српски књижевни гласник, IX, НС, 1923, стр. 268-284)",
-    "source_colophon_display_en": "Srpski književni glasnik, new series IX, 1923, pp. 268–284."
+    "source_colophon_display_en": "Srpski književni glasnik, new series IX, 1923, pp. 268–284.",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T167",
@@ -33785,7 +34355,10 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "category_en": "Folklore, myth, religious theory",
+    "category_latn": "Folklor, mit i teorija religije",
+    "category_sr": "Фолклор, мит и теорија религије"
   },
   {
     "id": "T006",
@@ -34040,7 +34613,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Philology and language polemics",
+    "category_latn": "Filologija i jezičke polemike",
+    "category_sr": "Филологија и језичке полемике"
   },
   {
     "id": "T106",
@@ -34113,7 +34689,10 @@
     "edition_additional_urls": [],
     "type": "pismo",
     "type_sr": "Pismo",
-    "type_en": "Letter"
+    "type_en": "Letter",
+    "category_en": "Philology and folklore",
+    "category_latn": "Filologija i folklor",
+    "category_sr": "Филологија и фолклор"
   },
   {
     "id": "T023",
@@ -34237,7 +34816,10 @@
     "edition_additional_urls": [],
     "type": "predgovor",
     "type_sr": "Predgovor",
-    "type_en": "Preface"
+    "type_en": "Preface",
+    "category_en": "Philology and folklore",
+    "category_latn": "Filologija i folklor",
+    "category_sr": "Филологија и фолклор"
   },
   {
     "id": "T088",
@@ -34663,7 +35245,10 @@
     "edition_additional_urls": [],
     "type": "rasprava",
     "type_sr": "Rasprava",
-    "type_en": "Scholarly essay"
+    "type_en": "Scholarly essay",
+    "category_en": "Philology and folklore",
+    "category_latn": "Filologija i folklor",
+    "category_sr": "Филологија и фолклор"
   },
   {
     "id": "T002",
@@ -35236,7 +35821,10 @@
     "type_sr": "Predgovor",
     "type_en": "Preface",
     "source_colophon_sr": "[Издавачки податак: Вук Стефановић, Српски Рјечник, истолкован њемачким и латинским ријечма. Беч, 1818, стр. III–XX (предговор). Препис према Скупљеним граматичким и полемичким списима, II, 1894–1895, стр. 3–26, уз поређење одабраних мјеста с првим издањем. Списак пренумераната који слиједи у првом издању није дио овог предговора.]",
-    "source_colophon_en": "[Editorial source information: Vuk Stefanović, Serbian Dictionary, Interpreted in German and Latin Words. Vienna, 1818, pp. III–XX (preface). Transcription based on Collected Grammatical and Polemical Writings, II, 1894–1895, pp. 3–26, compared at selected passages with the first edition. The subscriber list that follows in the first edition is outside the scope of this preface.]"
+    "source_colophon_en": "[Editorial source information: Vuk Stefanović, Serbian Dictionary, Interpreted in German and Latin Words. Vienna, 1818, pp. III–XX (preface). Transcription based on Collected Grammatical and Polemical Writings, II, 1894–1895, pp. 3–26, compared at selected passages with the first edition. The subscriber list that follows in the first edition is outside the scope of this preface.]",
+    "category_en": "Philology and language reform",
+    "category_latn": "Filologija i reforma jezika",
+    "category_sr": "Филологија и реформа језика"
   },
   {
     "id": "T105",
@@ -35311,7 +35899,10 @@
     "edition_additional_urls": [],
     "type": "oglas",
     "type_sr": "Oglas",
-    "type_en": "Announcement"
+    "type_en": "Announcement",
+    "category_en": "Philology and folklore",
+    "category_latn": "Filologija i folklor",
+    "category_sr": "Филологија и фолклор"
   },
   {
     "id": "T104",
@@ -36277,7 +36868,10 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "category_en": "Philology and folklore",
+    "category_latn": "Filologija i folklor",
+    "category_sr": "Филологија и фолклор"
   },
   {
     "id": "T131",
@@ -36348,7 +36942,10 @@
     ],
     "ocr_uncertain": true,
     "ocr_severity": "severe",
-    "ocr_review_priority": "severe"
+    "ocr_review_priority": "severe",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T280",
@@ -36440,7 +37037,10 @@
     "raw_edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 260–262; originally Sedmica, 1857.",
     "type": "rasprava",
     "type_sr": "Rasprava",
-    "type_en": "Scholarly essay"
+    "type_en": "Scholarly essay",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T281",
@@ -36531,7 +37131,10 @@
     "raw_edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 280–282; originally Carinik, 1885.",
     "type": "rasprava",
     "type_sr": "Rasprava",
-    "type_en": "Scholarly essay"
+    "type_en": "Scholarly essay",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T282",
@@ -36627,7 +37230,10 @@
     "raw_edition_reference_en": "Jovan Bošković, On the Serbian Language, vol. II, Belgrade: Printing House of the Kingdom of Serbia, 1888, pp. 274–279; originally Vila, 1868.",
     "type": "rasprava",
     "type_sr": "Rasprava",
-    "type_en": "Scholarly essay"
+    "type_en": "Scholarly essay",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T283",
@@ -36741,7 +37347,10 @@
     "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
     "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
     "editorial_note_sr": "Целовит приказ из ауторових Говора и чланака IV, 1923, стр. 97–100 (стр. ПДФ-а 103–106); сачувана ауторова одредница Прегледа географске литературе за 1894.",
-    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora."
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora.",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T284",
@@ -36847,7 +37456,10 @@
     "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
     "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
     "editorial_note_sr": "Целовит приказ из Говора и чланака IV, 1923, стр. 91–96 (стр. ПДФ-а 97–102); сачувана ауторова одредница Прегледа географске литературе о Балканском полуострву, 1895–1897, стр. 34–36.",
-    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora."
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora.",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T285",
@@ -36959,7 +37571,10 @@
     "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
     "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
     "editorial_note_sr": "Целовит текст издвојене расправе у ауторовом издању из 1906, стр. 457–463; наслов и свих пет страна текста проверени према факсимилу. Први пут објављено у Новој искри, 1899, према ауторовом поднаслову.",
-    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora."
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T286",
@@ -37066,7 +37681,10 @@
     "status_sr": "Celovito delo; prepis proveren prema istorijskom izdanju.",
     "quality_sr": "Ručni prepis proveren prema svim stranicama istorijskog izdanja.",
     "editorial_note_sr": "Целовит текст издвојене расправе у ауторовом издању из 1906, стр. 465–471; наслов и свих пет страна текста проверени према факсимилу. Прво објављивање на немачком, Politische Correspondenz, 19. децембра 1899, бр. 7302; потом на француском, Echos d’Orient, 1900. Српска ауторска верзија у издању из 1906.",
-    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora."
+    "translation_attribution_sr": "Celovit prevod na engleski uz pomoć veštačke inteligencije, pregledan prema celovitom srpskom tekstu; sačuvane napomene autora.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T287",
@@ -37164,7 +37782,10 @@
     "en_path": "corpus/en/T287.txt",
     "translation_status": "complete",
     "translation_source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
-    "translation_sha256": "fe3edf5197796be07d693ff78db810525a4bbcf15fe6229e6f1d594c2ce2a645"
+    "translation_sha256": "fe3edf5197796be07d693ff78db810525a4bbcf15fe6229e6f1d594c2ce2a645",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика"
   },
   {
     "id": "T288",
@@ -37328,7 +37949,10 @@
         "term": "Ветранићев, Држићев, Луцићев",
         "note": "Мавро Ветрановић, дубровачки песник и драмски писац; породица Држић дала је песника Џора и драмског писца Марина; Ханибал Луцић био је песник и драмски писац са Хвара."
       }
-    ]
+    ],
+    "category_en": "Literary theory and history",
+    "category_latn": "Teorija i istorija književnosti",
+    "category_sr": "Теорија и историја књижевности"
   },
   {
     "id": "T289",
@@ -37516,7 +38140,10 @@
         "term": "Мушицкога",
         "note": "Лукијан Мушицки (1777–1837), песник и православни владика, неговао је класичне метре и преводио старогрчку и латинску поезију."
       }
-    ]
+    ],
+    "category_en": "Philology and folklore",
+    "category_latn": "Filologija i folklor",
+    "category_sr": "Филологија и фолклор"
   },
   {
     "id": "T290",
@@ -37620,7 +38247,10 @@
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/2142"
     ],
-    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu."
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu.",
+    "category_en": "Social and educational thought",
+    "category_latn": "Društvena i prosvetna misao",
+    "category_sr": "Друштвена и просветна мисао"
   },
   {
     "id": "T291",
@@ -37772,7 +38402,10 @@
     "facsimile_urls": [
       "https://digitalna.nb.rs/view/URN:NB:RS:ND_38B71A17B3AC197B705FAB46A7E98629"
     ],
-    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu."
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T292",
@@ -38517,7 +39150,10 @@
         "term": "rudimentary organ",
         "note": "Marković uses this contemporary anatomical analogy to illustrate an institution that no longer performs a function. Modern biology recognises functional lungs in lungfish and other air-breathing fishes."
       }
-    ]
+    ],
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T293",
@@ -38736,7 +39372,10 @@
         "term": "unus nullus",
         "note": "Латинска пословица: дословно „један је ниједан”. Орфелин истиче да покретање културног часописа захтева сарадњу више људи."
       }
-    ]
+    ],
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T294",
@@ -38851,7 +39490,10 @@
         "term": "cijele funkcije",
         "note": "Гавриловић овде означава холоморфну функцију у посматраној ограниченој области; савремени термин „цела функција” односи се на холоморфну функцију на читавој комплексној равни."
       }
-    ]
+    ],
+    "category_en": "Complex analysis",
+    "category_latn": "Kompleksna analiza",
+    "category_sr": "Комплексна анализа"
   },
   {
     "id": "T295",
@@ -39198,7 +39840,10 @@
     ],
     "type": "autobiografija",
     "type_sr": "Autobiografija",
-    "type_en": "Autobiography"
+    "type_en": "Autobiography",
+    "category_en": "History of science and technology",
+    "category_latn": "Istorija nauke i tehnike",
+    "category_sr": "Историја науке и технике"
   },
   {
     "id": "T296",
@@ -39283,7 +39928,10 @@
     "edition_reference_reading_sha256": "71f726e74f1f5ae71750b778e0a5e1f81f4bb768dad54421134bf9a2073e3359",
     "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
     "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 7–12. Глава 1.",
-    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 7–12; Chapter 1."
+    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 7–12; Chapter 1.",
+    "category_en": "Enlightenment and poetics",
+    "category_latn": "Prosvetiteljstvo i poetika",
+    "category_sr": "Просветитељство и поетика"
   },
   {
     "id": "T297",
@@ -39416,7 +40064,10 @@
     "edition_reference_reading_sha256": "da703bd9d51be53e73f547541c9b1b8de8c0d3e67cc13054d7a8ea0c641b7592",
     "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
     "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 98–108. Глава 12.",
-    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 98–108; Chapter 12."
+    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 98–108; Chapter 12.",
+    "category_en": "Social and philosophical thought",
+    "category_latn": "Društvena i filozofska misao",
+    "category_sr": "Друштвена и филозофска мисао"
   },
   {
     "id": "T298",
@@ -39533,7 +40184,10 @@
     "edition_reference_reading_sha256": "b87f94e0c695738d25ac24162c8aa703ab755b5864d015c8be513ad8586c1479",
     "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
     "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 109–115. Глава 13.",
-    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 109–115; Chapter 13."
+    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 109–115; Chapter 13.",
+    "category_en": "Social and educational thought",
+    "category_latn": "Društvena i prosvetna misao",
+    "category_sr": "Друштвена и просветна мисао"
   },
   {
     "id": "T299",
@@ -39686,7 +40340,10 @@
     "edition_reference_reading_sha256": "84e1dcf734a7303c833eec8d80888d7d6de7097f3d595ce984e054d48da4c759",
     "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
     "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 154–166. Глава 17.",
-    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 154–166; Chapter 17."
+    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 154–166; Chapter 17.",
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T306",
@@ -39839,7 +40496,10 @@
     "historical_script": true,
     "edition_reference_reading_sha256": "adae56ca4c691c4991d1a950993f0822a8b36bd0bdb6fb1f20c1dcd70cb2ed6e",
     "raw_edition_reference_sr": "Еустахија Арсић, Морална поученија, Сербски летопис, год. 5, књ. 19, Будим, 1829, стр. 106–118.",
-    "raw_edition_reference_en": "Eustahija Arsić, Moralna pouchenija (Moral Instructions), Serbski lietopis, vol. 19, Buda, 1829, pp. 106–118."
+    "raw_edition_reference_en": "Eustahija Arsić, Moralna pouchenija (Moral Instructions), Serbski lietopis, vol. 19, Buda, 1829, pp. 106–118.",
+    "category_en": "Enlightenment, philosophy and aesthetics",
+    "category_latn": "Prosvetiteljstvo, filozofija i estetika",
+    "category_sr": "Просветитељство, филозофија и естетика"
   },
   {
     "id": "T307",
@@ -39948,7 +40608,10 @@
     "historical_script": false,
     "edition_reference_reading_sha256": "a68f66dc17e9a8d1567d3641e0c454121f56db227aceae9509198bc4ff1dad55",
     "raw_edition_reference_sr": "Владимир Р. Ђорђевић, Старо бугарско црквено певање, Дело, књ. 36, 1905, стр. 265–266.",
-    "raw_edition_reference_en": "Vladimir R. Đorđević, Old Bulgarian Church Singing, Delo, vol. 36, 1905, pp. 265–266."
+    "raw_edition_reference_en": "Vladimir R. Đorđević, Old Bulgarian Church Singing, Delo, vol. 36, 1905, pp. 265–266.",
+    "category_en": "Musicology",
+    "category_latn": "Muzikologija",
+    "category_sr": "Музикологија"
   },
   {
     "id": "T308",
@@ -40051,7 +40714,10 @@
     "edition_reference_reading_sha256": "5e6e13755f277bc82ef506de6d9c1ffd09f26a90fbe026f2f1b504b458372c42",
     "raw_edition_reference_sr": "Јован Дучић, „Словени и Босна“, Политика, бр. 1693, 3. октобар 1908., стр. 1.",
     "raw_edition_reference_en": "Jovan Dučić, “Slavs and Bosnia”, Politika, no. 1693, 3 October 1908, p. 1.",
-    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145865"
+    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145865",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T309",
@@ -40166,7 +40832,10 @@
     "edition_reference_reading_sha256": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
     "raw_edition_reference_sr": "Јован Дучић, „Реч Југославија“, Политика, бр. 7719, 30. октобар 1929., стр. 1.",
     "raw_edition_reference_en": "Jovan Dučić, “The Word Yugoslavia”, Politika, no. 7719, 30 October 1929, p. 1.",
-    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145831"
+    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145831",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T310",
@@ -40305,7 +40974,10 @@
     "edition_reference_reading_sha256": "ebef94e0cc4acb0c1bfed30499b9a93940f4fec8ad0b46e19b01d85c727d3625",
     "raw_edition_reference_sr": "Јован Дучић, „Два Рибникара“, Политика, бр. 5898, 6–8. јануар 1924., стр. 1–2.",
     "raw_edition_reference_en": "Jovan Dučić, “The Two Ribnikars”, Politika, no. 5898, 6–8 January 1924, p. 1–2.",
-    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145866"
+    "raw_source_revisions": "https://sr.wikisource.org/wiki/Special:PermanentLink/145866",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T311",
@@ -40391,7 +41063,10 @@
     "historical_script": false,
     "edition_reference_reading_sha256": "1b9d32d612831856afa162b52232cc4a2938bfa9f2b24117e7c970d792c5513e",
     "raw_edition_reference_sr": "Љубомир Стојановић, „Југославија (Поводом чланка г. Дучића у Политици од 30. октобра)“, Политика, бр. 7725, 5. новембар 1929., стр. 4.",
-    "raw_edition_reference_en": "Ljubomir Stojanović, “Yugoslavia (On Mr Dučić’s Article in Politika of 30 October)”, Politika, no. 7725, 5 November 1929, p. 4."
+    "raw_edition_reference_en": "Ljubomir Stojanović, “Yugoslavia (On Mr Dučić’s Article in Politika of 30 October)”, Politika, no. 7725, 5 November 1929, p. 4.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T312",
@@ -40485,7 +41160,10 @@
     "historical_script": false,
     "edition_reference_reading_sha256": "2b0b54e16fc4b6da70bdfae99c75f4a5c5de3f9aa7bdaf7839b3765b63efe0a2",
     "raw_edition_reference_sr": "Јован Дучић, „Реч Југославија (Одговор г. Љуби Стојановићу)“, Политика, бр. 7726, 6. новембар 1929., стр. 4.",
-    "raw_edition_reference_en": "Jovan Dučić, “The Word Yugoslavia (Reply to Mr Ljuba Stojanović)”, Politika, no. 7726, 6 November 1929, p. 4."
+    "raw_edition_reference_en": "Jovan Dučić, “The Word Yugoslavia (Reply to Mr Ljuba Stojanović)”, Politika, no. 7726, 6 November 1929, p. 4.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T313",
@@ -40551,7 +41229,10 @@
     "ocr_uncertain": false,
     "historical_script": false,
     "editorial_note": "Lightly cleaned digital transcription; historical spelling preserved.",
-    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван."
+    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T314",
@@ -40638,7 +41319,10 @@
     "ocr_uncertain": false,
     "historical_script": false,
     "editorial_note": "Lightly cleaned digital transcription; historical spelling preserved.",
-    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван."
+    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван.",
+    "category_en": "Literary criticism and theory",
+    "category_latn": "Književna kritika i teorija",
+    "category_sr": "Књижевна критика и теорија"
   },
   {
     "id": "T315",
@@ -40712,7 +41396,10 @@
     "ocr_uncertain": false,
     "historical_script": false,
     "editorial_note": "Lightly cleaned digital transcription; historical spelling preserved.",
-    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван."
+    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T316",
@@ -40791,7 +41478,10 @@
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_note": "Lightly cleaned digital transcription; historical spelling preserved.",
-    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван."
+    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T317",
@@ -40861,7 +41551,10 @@
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_note": "Lightly cleaned digital transcription; historical spelling preserved.",
-    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван."
+    "editorial_note_sr": "Дигитални препис са основном редакцијом; историјски правопис је сачуван.",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T320",
@@ -40976,7 +41669,10 @@
     "translation_sha256": "94b02c3c9adfd0414ea7a6ba92f043d81d80f709dccaea84aa1624fad41a964c",
     "translation_source_sha256": "506b8199b120242f3e3b4c8901f016843bf7d3030bd61d0ccee5d6724b8ad38d",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T321",
@@ -41091,7 +41787,10 @@
     "translation_sha256": "b9784cdec5547d80fdefd6c66e6180c1867047af1be79642dc478a0a93522539",
     "translation_source_sha256": "83045a137e7f13ca740346ffd44cf7d74cdc518e66f910462af9a898ff6b8fe1",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T322",
@@ -41162,7 +41861,10 @@
     "translation_sha256": "3808f74f42b46252b0f089b0853348098a0716a3f808e8f7b257afab4dcf6af0",
     "translation_source_sha256": "da42d32746fec0e3c6b72e0affa663b40a9cb1b2e661d29d8d2f13e8a715c5f5",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T323",
@@ -41241,7 +41943,10 @@
     "translation_sha256": "363351c15e080fe6c03bd52add18b9ff5ca3b6d2928abf339cade9b7a26cce86",
     "translation_source_sha256": "d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T324",
@@ -41322,7 +42027,10 @@
     "translation_sha256": "09131a933fbbb5752f471136e90a8ef741393c4ccc2490bc22b85897d289a1f8",
     "translation_source_sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T325",
@@ -41409,7 +42117,10 @@
     "translation_sha256": "306e77915d0bb7624abf3f370e37518e2b0bbefc35d10bdf856fcb092c6734d5",
     "translation_source_sha256": "39f7a33a16340dfc0dfd3eb0c9446ca64b45b2b016d0c36b582ece5cac36cc4d",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and educational thought",
+    "category_latn": "Društvena i prosvetna misao",
+    "category_sr": "Друштвена и просветна мисао"
   },
   {
     "id": "T326",
@@ -41480,7 +42191,10 @@
     "translation_sha256": "d9f7b0841f381581f8984337af9fcb9fc9e01f05632e3a9d9f769fb58c9eca42",
     "translation_source_sha256": "fd00acd94fa0990048d365ba2b67ec1b277f07013990f0261f1bd0a384d48c49",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T327",
@@ -41545,7 +42259,10 @@
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
     "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
     "editorial_note": "Unsigned article attributed to Kočić in the cited collected edition.",
-    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу."
+    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу.",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T328",
@@ -41620,7 +42337,10 @@
     "translation_sha256": "59be74b203ca0956f3a73b5a2ca96e46c2e9a7e225136df398280a1da3db95b1",
     "translation_source_sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T329",
@@ -41685,7 +42405,10 @@
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
     "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
     "editorial_note": "Unsigned article attributed to Kočić in the cited collected edition.",
-    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу."
+    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу.",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T330",
@@ -41772,7 +42495,10 @@
     "translation_sha256": "710e3f941e55486842c051cda2363f75de9583e8fad70ace03383e60c3d3b26a",
     "translation_source_sha256": "6ae7720622d115f53a5e8f16360cd2b89e2c183f8b5e71dc4ebe8570d8879a84",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Philology and language politics",
+    "category_latn": "Filologija i jezička politika",
+    "category_sr": "Филологија и језичка политика"
   },
   {
     "id": "T331",
@@ -41849,7 +42575,10 @@
     "translation_sha256": "4201417cb9e00cca20e0d3910310426ca8ddccc78fe70d13e8cc568b0e79fd40",
     "translation_source_sha256": "260017b84b1adf457fa69955e071653a763d63212e66c06730375fc0c38e3179",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T332",
@@ -41924,7 +42653,10 @@
     "translation_sha256": "3d4fd41faf3d63fa799b558425301975e3942cc5eb67bca0d934d848bde906a0",
     "translation_source_sha256": "269fcb8dfeddf85c744aebc0331c89a86955d4f15d4068af2f21bbf6beac9db0",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T333",
@@ -42000,7 +42732,10 @@
     "translation_sha256": "7f468d86ea979d0d476b44ad47f404f65e486a2f9f6788b747870f0dbeaa825d",
     "translation_source_sha256": "0cadbf9e856fbfc400aa14977552146289015e00e2487ed17759b2c621370886",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T334",
@@ -42079,7 +42814,10 @@
     "translation_sha256": "d9cf88998c8cce0e78e7f97de9a535a829e86270a1c82e5687fa2c7b4bf0c650",
     "translation_source_sha256": "4d99bf9b30af84ba481df808eb79b476e9c38e0dcef5ed43700924d8de2b17da",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T335",
@@ -42166,7 +42904,10 @@
     "translation_sha256": "f61b4898f04a21c28e18eded71f26cc0111e03175f2f11b9408702416a68fef6",
     "translation_source_sha256": "25be7ad33a5dce5d5f68c2c0a566cd3e400923f89d9e51ad2e3a0067944ebf12",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "id": "T336",
@@ -42261,7 +43002,10 @@
     "translation_sha256": "a5f276f35dc3c9f2922e71a58b122d3fefe4bc5186ed86c98d914d6a85cfb4d4",
     "translation_source_sha256": "9311871d0df1bff53079d75ea41d57bb79f073b497cffd314d7540a4d8542df6",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T337",
@@ -42352,7 +43096,10 @@
     "translation_sha256": "66033a289077eef2333a9ecaf2b61b750258639445e61218df077deba7c0fe71",
     "translation_source_sha256": "c5b1ca99c733089c4357f7fe0df686525854616d538ccd43bbcc142b2ffbc24c",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T338",
@@ -42415,7 +43162,10 @@
     "translation_sha256": "6190f9442f80ef8752ac804accc2f581b4350155baa849ed8ad290ae03c14206",
     "translation_source_sha256": "0d0cac6ec4197df55d0101414b72408099380ed4e09518a270cb9385d9215c46",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T339",
@@ -42495,7 +43245,10 @@
     "translation_sha256": "2e2012425943f9f43677834991b326c56e44744a6b9f9febf6447ca03d91ff67",
     "translation_source_sha256": "27dec8429e767ed467700895f437b223bd2f0dbf083eff27e4705be0ec979f56",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T340",
@@ -42586,7 +43339,10 @@
     "translation_sha256": "aafcde138810af317f23c97aa379c09b8fc7fd6e17dae51264b8c147752d3f63",
     "translation_source_sha256": "0a6c24c87000db17419c892304e5481c6112cffccb90cae4d307b1e43ce83edb",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T341",
@@ -42709,7 +43465,10 @@
     "translation_sha256": "46f43a269b12a83a3ada1191c4fc0a4f6382a9f0159b5b4345db7dd2eea3bfac",
     "translation_source_sha256": "a358e4af939b7682c6e4c5aac55bb75299bfa01135ab005c5b803b63ad32865a",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T342",
@@ -42778,7 +43537,10 @@
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
     "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
     "editorial_note": "Unsigned article attributed to Kočić in the cited collected edition.",
-    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу."
+    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу.",
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T343",
@@ -42937,7 +43699,10 @@
     "translation_sha256": "3b42dd12b3dac2bd630774e6504afe0671988125255fd5cea55851fef163f486",
     "translation_source_sha256": "2a29a8dd364f225fcfe48c456577899da119c2a1261a300e7d6825e3357ede78",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "id": "T344",
@@ -43038,7 +43803,10 @@
     "translation_sha256": "75c8e7aca0f222d96bd5e1ca04cf20989b2fb03be6e88171e2fb715a34f7258e",
     "translation_source_sha256": "f56942e57f5246bccfa78e456c938a974cefc81a407d4f5e11ef857539527ab8",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T318",
@@ -43117,7 +43885,10 @@
     "translation_sha256": "159123ae99a16f0093e7446311beb00faf9f2cc70151053e2a8bcc6f20326b0d",
     "translation_source_sha256": "a67d7c3ab546412d7a1541d17bacd242cd269248dfb2cd1a2881872fa7e8c68c",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T319",
@@ -43216,7 +43987,10 @@
     "translation_sha256": "a2afaf4f47c4c12ce69df96ebb8bb916dd050c0092f238c7ec8db61270acb44e",
     "translation_source_sha256": "1004c2bf4f8ef546fc72508b9f34f7f2f6af6a7b08fee6ae7f5c480d342c5faf",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T345",
@@ -43271,7 +44045,10 @@
     ],
     "notes_en": [],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T346",
@@ -43431,7 +44208,10 @@
     "translation_sha256": "fccd2df03c522fe16ef27923de3d6ebfb016aca09d58ebfb65203fbf2dffac1c",
     "translation_source_sha256": "861a01b98b64e7bf4d33edca3ce59c49443689b6ef694261fe717d03393325b2",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "id": "T347",
@@ -43622,7 +44402,10 @@
     "translation_sha256": "7b4b22ec630c1c5141df06272805cd1f29d6e84994c6dd5bd8e96ae6dd92245d",
     "translation_source_sha256": "8cff27e71991c04319e44ce1a5f78b942e7e2bdcb40323e7af42cd86a5b4801b",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "id": "T348",
@@ -43677,7 +44460,10 @@
     "translation_language": "sr",
     "original_language_sr": "немачки",
     "translation_attribution": "Serbian translation by Ljubomir Stojanović, 1922.",
-    "translation_attribution_sr": "Превод са немачког: Љубомир Стојановић (1922)."
+    "translation_attribution_sr": "Превод са немачког: Љубомир Стојановић (1922).",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "id": "T349",
@@ -43760,7 +44546,10 @@
     "translation_sha256": "d106fd92a3da4187caf36923ef3272bfd6fd3191aceef12ff71ab11a56b68f9c",
     "translation_source_sha256": "0d51176754961205b8b06ad14c92079fbce8d4d6de7a3d071811ac6f3ff399d5",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "id": "T350",
@@ -43837,7 +44626,10 @@
     "translation_sha256": "72b5b25d6617a9faa323bbd56d3d8614046f5657b353b0c9e578f60accb59ee1",
     "translation_source_sha256": "d02457039f62e021934a7f664ee993712a48443fe8d90295d84da3577af54989",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T351",
@@ -43913,7 +44705,10 @@
     "translation_sha256": "390ce4f30db884c2db0e44bb0c6fb2de7d4ac5f83200ee4c7a6e002977f5902b",
     "translation_source_sha256": "a729501d7df8beb2a22cf5f15789e86257101c0d703c7646c1e9a425a78b9892",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T352",
@@ -43980,7 +44775,10 @@
     "translation_sha256": "48c0601a2364a201d0744de5c235a7c3ee87891c9a645315572bc6a01d6d87eb",
     "translation_source_sha256": "79c4d23880971ccff95d637b8d7a308ebb4ed6e1ccd26663be8776ce435e4159",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T353",
@@ -44051,7 +44849,10 @@
     "translation_sha256": "e033a1db1f78868417928f55bb949623d6bc30fd7daa7ad6e049084e56214a63",
     "translation_source_sha256": "5f163826de370a0f920e34794ca857c4d86f04a11ae99255ca9c840b92ec5ccf",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T354",
@@ -44124,7 +44925,10 @@
     "translation_sha256": "7b99426935f26046b2bcf8e6a9e029bf3e3f8a0a4d114f27e4654a47c4f5f675",
     "translation_source_sha256": "bb682be8070589ff1bfcfc643d5f68021616bb68ec0baa7d661e71b259e9bb10",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T355",
@@ -44191,7 +44995,10 @@
     "translation_sha256": "a116a57dfa59cd81de1ce64f73b219fb4037772f6ef3fc761f3d79547b900a7b",
     "translation_source_sha256": "ea995b6939bf49ed97e08a8bfb1d64005e3ed9b47c3392ccfe68b29a5ea07316",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T356",
@@ -44314,7 +45121,10 @@
     "translation_sha256": "7f9d98e397b7a1b72f92f2d848a7fae542c2a0ab16af7adf768a59afac4679c3",
     "translation_source_sha256": "52a432ffe3b1a82a1d3e412dbd17b3ecf03c59ddf4cda5d7c901ac640d384448",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T357",
@@ -44398,7 +45208,10 @@
       "https://sr.wikisource.org/wiki/Special:PermanentLink/48901",
       "https://sr.wikisource.org/wiki/Special:PermanentLink/48902",
       "https://sr.wikisource.org/wiki/Special:PermanentLink/66060"
-    ]
+    ],
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T358",
@@ -44478,7 +45291,10 @@
       "https://sr.wikisource.org/wiki/Special:PermanentLink/49249",
       "https://sr.wikisource.org/wiki/Special:PermanentLink/49250",
       "https://sr.wikisource.org/wiki/Special:PermanentLink/49251"
-    ]
+    ],
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T359",
@@ -44528,7 +45344,10 @@
     "notes_sr": [],
     "notes_en": [],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T360",
@@ -44578,7 +45397,10 @@
     "notes_sr": [],
     "notes_en": [],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "id": "T361",
@@ -44628,7 +45450,10 @@
     "notes_sr": [],
     "notes_en": [],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика"
   },
   {
     "id": "T362",
@@ -44685,7 +45510,10 @@
       "https://rastko.rs/rastko-bl/istorija/corovic/bih/vcorovic-bih-kultura.html",
       "https://rastko.rs/rastko-bl/istorija/corovic/bih/vcorovic-bih-drustvo.html",
       "https://rastko.rs/rastko-bl/istorija/corovic/bih/vcorovic-bih-literatura.html"
-    ]
+    ],
+    "category_en": "Literary history and methodology",
+    "category_latn": "Istorija književnosti i metodologija",
+    "category_sr": "Историја књижевности и методологија"
   },
   {
     "id": "T363",
@@ -44736,7 +45564,10 @@
     "notes_en": [],
     "ocr_uncertain": true,
     "historical_script": false,
-    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T364",
@@ -44787,7 +45618,10 @@
     "notes_en": [],
     "ocr_uncertain": true,
     "historical_script": false,
-    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T365",
@@ -44838,7 +45672,10 @@
     "notes_en": [],
     "ocr_uncertain": true,
     "historical_script": false,
-    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T366",
@@ -44889,7 +45726,10 @@
     "notes_en": [],
     "ocr_uncertain": true,
     "historical_script": false,
-    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T367",
@@ -44940,7 +45780,10 @@
     "notes_en": [],
     "ocr_uncertain": true,
     "historical_script": false,
-    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T368",
@@ -44991,7 +45834,10 @@
     "notes_en": [],
     "ocr_uncertain": true,
     "historical_script": false,
-    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T369",
@@ -45000,7 +45846,7 @@
     "death": 1893,
     "title_sr": "Миклошићева предавања",
     "title_latn": "Miklošičeva predavanja",
-    "title_en": "Miklošič’s Lectures",
+    "title_en": "Miklosich’s Lectures",
     "date_or_collection": "1856",
     "chronology_year": 1856,
     "chronology_label_sr": "1856",
@@ -45024,25 +45870,105 @@
     "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49513",
     "raw_source_kind": "digital_transcription",
     "raw_source_incomplete": false,
-    "reading_scope": "Complete text, original notes retained; source navigation and modern editorial material excluded.",
-    "reading_scope_sr": "Целовит текст, са изворним напоменама; без навигације и савремених редакторских уметака.",
-    "editorial_status": "digital_transcription_light_cleanup",
+    "reading_scope": "Complete source text, preserving archaic linguistic examples and Czech quote. Five page-break artifacts joined; yellow OCR remains for historical characters.",
+    "reading_scope_sr": "Целокупан текст према наведеном препису, са сачуваним старословенским примерима и чешким наводом; спојени су преломи страница. Могућа несигурна читања старих слова.",
+    "editorial_status": "digital_transcription_pagebreak_cleanup",
     "rights": "Historical authorial text; modern editorial contributions excluded. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Јован Бошковић — Миклошићева предавања.txt",
     "sr_path": "corpus/sr/T369.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T369.txt",
     "words": 1207,
     "chars": 7224,
     "bytes": 12496,
     "sha256": "71b2da83aacf2dae2495cce1ca89c3fb2baafbdc55ed0d4a1e3a367a090fa472",
     "source_sha256": "71b2da83aacf2dae2495cce1ca89c3fb2baafbdc55ed0d4a1e3a367a090fa472",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Dr Miklosich",
+        "note": "Franz Miklosich (1813–1891), Slovenian philologist and professor at Vienna, established comparative Slavonic linguistics as an academic discipline."
+      },
+      {
+        "term": "Dušan’s laws",
+        "note": "Dušan's Code, enacted in 1349 and supplemented in 1354, is a major source for medieval Serbian law and language."
+      },
+      {
+        "term": "Voivodeship",
+        "note": "The Habsburg crown land of the Voivodeship of Serbia and Banat of Temesvár (1849–1860); Bošković is describing contemporary education in this region."
+      },
+      {
+        "term": "Karlovci and Temesvár",
+        "note": "Sremski Karlovci in present-day Serbia and Timișoara in present-day Romania were important cultural and educational centres of Habsburg Serbs."
+      },
+      {
+        "term": "Pannonian Slavonic",
+        "note": "Miklosich supported an origin of Old Church Slavonic in Pannonia. Modern scholarship generally associates its earliest written form with the South Slavic dialect of the region of Thessaloniki; the author reports a historical linguistic theory."
+      },
+      {
+        "term": "Serbian Slavonic",
+        "note": "The Serbian recension of Church Slavonic, a medieval literary and liturgical language distinct from modern vernacular Serbian."
+      },
+      {
+        "term": "The nasal vowels",
+        "note": "The letters ѧ and ѫ (little and great yus) represented nasal vowels in Old Church Slavonic; the different later recensions developed them differently."
+      },
+      {
+        "term": "Srbulje",
+        "note": "Serbian-recension Church Slavonic manuscript and early printed liturgical books, especially historical editions dating from before the adoption of Russian-recension books."
+      },
+      {
+        "term": "D. Avramović",
+        "note": "Dimitrije Avramović (1815–1855), Serbian painter and researcher of medieval cultural monuments, travelled to Mount Athos and recorded Serbian antiquities."
+      },
+      {
+        "term": "P. J. Šafárik",
+        "note": "Pavel Jozef Šafárik (1795–1861), Slovak scholar of Slavic languages and history, whose works profoundly influenced early Serbian medieval studies."
+      },
+      {
+        "term": "Apostolus e codice mon. Šišatovac",
+        "note": "Miklosich's 1853 edition of the Serbian Slavonic Šišatovac Apostle, an important medieval manuscript of the Acts and Epistles."
+      },
+      {
+        "term": "Archbishop Danilo II",
+        "note": "Danilo II, Serbian archbishop from 1324 until his death in 1337, compiled biographies of medieval Serbian rulers and ecclesiastics."
+      },
+      {
+        "term": "The Chronicle of Despot Đurađ III Branković",
+        "note": "Đorđe Branković (1645–1711), self-proclaimed despot and chronicler, wrote a lengthy historical chronicle while detained under the Habsburg authorities. The author uses the historical designation Đurađ III."
+      },
+      {
+        "term": "Slovanske starožitnosti",
+        "note": "Šafárik's influential historical work Slovanské starožitnosti (Slavic Antiquities), 1837. The imperfect Czech transcription is retained from the source."
+      },
+      {
+        "term": "voice въпиѭштааго въ поустꙑн̑и",
+        "note": "Allusion to Isaiah 40:3 and the New Testament account of John the Baptist; the quoted passage is in Church Slavonic."
+      },
+      {
+        "term": "seeds that fell on good ground",
+        "note": "The parable of the sower (Matthew 13:8), followed by a quotation from the house built upon rock (Matthew 7:24–25)."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
-    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
+    "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "sr_reading_path": "corpus/sr_reading/T369.txt",
+    "reading_sha256": "6d807f9a7d1dd81ef6d5df4fb6cbeeb33fd6468012f508a7c718686b48d3c18c",
+    "reading_words": 1207,
+    "reading_chars": 7219,
+    "reading_bytes": 12491,
+    "reading_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49513",
+    "translation_source_sha256": "6d807f9a7d1dd81ef6d5df4fb6cbeeb33fd6468012f508a7c718686b48d3c18c",
+    "translation_sha256": "5ccc411fa534e131316a089e4ed6cbff196989a4506d19bc7f6ca89ddd2ab64b",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T370",
@@ -45113,7 +46039,10 @@
       "https://sr.wikisource.org/wiki/Special:PermanentLink/146271",
       "https://sr.wikisource.org/wiki/Special:PermanentLink/146272"
     ],
-    "facsimile_url": "https://digital.bms.rs/ebiblioteka/webroot/index.php?url=publications/view/5638"
+    "facsimile_url": "https://digital.bms.rs/ebiblioteka/webroot/index.php?url=publications/view/5638",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T371",
@@ -45187,7 +46116,10 @@
       "https://sr.wikisource.org/wiki/Special:PermanentLink/48926",
       "https://sr.wikisource.org/wiki/Special:PermanentLink/48927"
     ],
-    "facsimile_url": "https://archive.org/details/srpskagramatika02novagoog"
+    "facsimile_url": "https://archive.org/details/srpskagramatika02novagoog",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "id": "T372",
@@ -45252,7 +46184,10 @@
       "https://www.numdam.org/article/BSMF_1904__32__65_0.pdf",
       "https://www.numdam.org/reuse/"
     ],
-    "facsimile_url": "https://www.numdam.org/article/BSMF_1904__32__65_0.pdf"
+    "facsimile_url": "https://www.numdam.org/article/BSMF_1904__32__65_0.pdf",
+    "category_en": "Complex analysis",
+    "category_latn": "Kompleksna analiza",
+    "category_sr": "Комплексна анализа"
   },
   {
     "id": "T373",
@@ -45327,7 +46262,10 @@
       "https://www.numdam.org/article/NAM_1919_4_19__281_0.pdf",
       "https://www.numdam.org/reuse/"
     ],
-    "facsimile_url": "https://www.numdam.org/article/NAM_1919_4_19__281_0.pdf"
+    "facsimile_url": "https://www.numdam.org/article/NAM_1919_4_19__281_0.pdf",
+    "category_en": "Mathematics",
+    "category_latn": "Matematika",
+    "category_sr": "Математика"
   },
   {
     "author_sr": "Јелица Беловић Бернаджиковска",
@@ -45418,7 +46356,10 @@
     "translation_sha256": "14e61b13661556aa6588ab7166d7e98650e0e9aa7c9ad624b3a26e4188273d28",
     "translation_source_sha256": "6620c619153dabecd73a14788d8a4008fb31c3750434bfcd016663e65c0337e4",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "author_sr": "Војислав Бакић",
@@ -45501,7 +46442,10 @@
     "translation_sha256": "893d83734351e4bd8f4416ab787378837813bc429fe074d0faf5580104b93274",
     "translation_source_sha256": "11a2bf20f85f208beec6ac7a03d1dd2ec96ffe3cb896472580d144ffdb30d23f",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Education",
+    "category_latn": "Obrazovanje",
+    "category_sr": "Образовање"
   },
   {
     "author_sr": "Светозар Милетић",
@@ -45600,7 +46544,10 @@
     "translation_sha256": "251a3a4c641d6d458daf9fc62ea56283ffbc7d502e3f340795309b0f7e3f381e",
     "translation_source_sha256": "8e4e4b3fb4ccf25f174bd0042f28ed5feff09e73f518041c1387df73535d6b77",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "author_sr": "Светозар Милетић",
@@ -45691,7 +46638,10 @@
     "translation_sha256": "eb03c7f05988b2898bdbf7bfff9e2bacea1c7446d04777ba69011aeea543f4b5",
     "translation_source_sha256": "0d77215e88322dbf71f9b7a102119f39d4b368432d34d02d89ccb792c5ab5bd6",
     "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
-    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "author_sr": "Алексеј Јелачић",
@@ -45788,7 +46738,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "History",
+    "category_latn": "Istorija",
+    "category_sr": "Историја"
   },
   {
     "author_sr": "Симо Матавуљ",
@@ -45839,7 +46792,10 @@
     "filename": "01 Full texts/Симо Матавуљ — Бока и Бокељи.txt",
     "status": "Complete authorial text in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
-    "type_sr": "Monografija"
+    "type_sr": "Monografija",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "author_sr": "Алекса Ивић",
@@ -45941,7 +46897,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија"
   },
   {
     "author_sr": "Јован Цвијић",
@@ -46084,7 +47043,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Human geography",
+    "category_latn": "Društvena geografija",
+    "category_sr": "Друштвена географија"
   },
   {
     "author_sr": "Јован Цвијић",
@@ -46138,7 +47100,10 @@
     "chronology_label_en": "1887",
     "chronology_basis": "first edition",
     "chronology_source_url": "https://archive.org/details/govoriilanci0000cvij",
-    "raw_source_incomplete": false
+    "raw_source_incomplete": false,
+    "category_en": "Physical geography",
+    "category_latn": "Fizička geografija",
+    "category_sr": "Физичка географија"
   },
   {
     "author_sr": "Јован Цвијић",
@@ -46192,7 +47157,10 @@
     "chronology_label_en": "1922",
     "chronology_basis": "first edition",
     "chronology_source_url": "https://archive.org/details/govoriilanci0000cvij",
-    "raw_source_incomplete": false
+    "raw_source_incomplete": false,
+    "category_en": "Human geography",
+    "category_latn": "Društvena geografija",
+    "category_sr": "Друштвена географија"
   },
   {
     "author_sr": "Јован Цвијић",
@@ -46295,7 +47263,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Political theory",
+    "category_latn": "Politička teorija",
+    "category_sr": "Политичка теорија"
   },
   {
     "author_sr": "Марко Цар",
@@ -46384,7 +47355,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "author_sr": "Марко Цар",
@@ -46477,7 +47451,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "author_sr": "Марко Цар",
@@ -46566,7 +47543,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Aesthetics",
+    "category_latn": "Estetika",
+    "category_sr": "Естетика"
   },
   {
     "slug": "djordjevic-pregled",
@@ -46624,7 +47604,10 @@
     "chronology_label_sr": "1926",
     "chronology_label_en": "1926",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=48"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=48",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "erdeljanovic-muzej",
@@ -46709,7 +47692,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "trojanovic-obelezja",
@@ -46767,7 +47753,10 @@
     "chronology_label_sr": "1926",
     "chronology_label_en": "1926",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=60"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=60",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "zega-kape",
@@ -46825,7 +47814,10 @@
     "chronology_label_sr": "1926",
     "chronology_label_en": "1926",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=72"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=72",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "trojanovic-mijacko",
@@ -46968,7 +47960,10 @@
     "reading_bytes": 22360,
     "reading_source_url": "https://www.etno-muzej.si/files/etnolog/pdf/Etnolog_1_1926_1927_trojanovic_mijacko.pdf#page=1",
     "translation_source_sha256": "d058078923caeb2527c5f3a95613fa59de2142fdecd8ba54ad99bdd7bd61d380",
-    "translation_sha256": "44e63362adcbb714dbf4b85c937b869684ba4e01357275c1e8b928eab8c12a92"
+    "translation_sha256": "44e63362adcbb714dbf4b85c937b869684ba4e01357275c1e8b928eab8c12a92",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "zega-volovska",
@@ -47057,7 +48052,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "trojanovic-problemi",
@@ -47115,7 +48113,10 @@
     "chronology_label_sr": "1927",
     "chronology_label_en": "1927",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=45"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=45",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "djordjevic-getingen",
@@ -47208,7 +48209,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "mijatovic-resava-obicaji",
@@ -47266,7 +48270,10 @@
     "chronology_label_sr": "1928",
     "chronology_label_en": "1928",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-3-godina-19281.pdf#page=39"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-3-godina-19281.pdf#page=39",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "mijatovic-posudje",
@@ -47361,7 +48368,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "mijatovic-nosnja",
@@ -47492,7 +48502,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "slug": "erdeljanovic-etnologija",
@@ -47603,7 +48616,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "id": "T400",
@@ -47661,7 +48677,10 @@
     "chars": 29127,
     "bytes": 30350,
     "notes_sr": [],
-    "notes_en": []
+    "notes_en": [],
+    "category_en": "Ethnology and folklore",
+    "category_latn": "Etnologija i folklor",
+    "category_sr": "Етнологија и фолклор"
   },
   {
     "id": "T401",
@@ -47737,7 +48756,10 @@
       }
     ],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Electrical engineering",
+    "category_latn": "Elektrotehnika",
+    "category_sr": "Електротехника"
   },
   {
     "id": "T402",
@@ -47817,7 +48839,10 @@
       }
     ],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "History of science and technology",
+    "category_latn": "Istorija nauke i tehnike",
+    "category_sr": "Историја науке и технике"
   },
   {
     "id": "T403",
@@ -47897,7 +48922,10 @@
       }
     ],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Electrical engineering",
+    "category_latn": "Elektrotehnika",
+    "category_sr": "Електротехника"
   },
   {
     "author_sr": "Никодим Милаш",
@@ -48030,7 +49058,10 @@
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
     "translation_sha256": "17d8d4deb72ff3c53ed3cfe1fb3de21f61c7ac23f8525b861291ef2104312444",
-    "translation_source_sha256": "717f602039e0cde5461261004e25f73cd29895bcbb96dc056beb5e3869103ea6"
+    "translation_source_sha256": "717f602039e0cde5461261004e25f73cd29895bcbb96dc056beb5e3869103ea6",
+    "category_en": "Theology and law",
+    "category_latn": "Teologija i pravo",
+    "category_sr": "Теологија и право"
   },
   {
     "author_sr": "Никодим Милаш",
@@ -48127,7 +49158,10 @@
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
     "translation_sha256": "decf92bd94c050688eacb49b7c1bb7218cda625d81ad92a8f284ce011aaf528e",
-    "translation_source_sha256": "f13cd367b3f7bcd4c534d70df2293eb49490d395ff95d3cce8e7a9fc3cf77da9"
+    "translation_source_sha256": "f13cd367b3f7bcd4c534d70df2293eb49490d395ff95d3cce8e7a9fc3cf77da9",
+    "category_en": "Theology and law",
+    "category_latn": "Teologija i pravo",
+    "category_sr": "Теологија и право"
   },
   {
     "author_sr": "Никодим Милаш",
@@ -48224,7 +49258,10 @@
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
     "translation_sha256": "61886b5e0a5bda6f6b7a7d3525593f3d143d7d64d1c076cdd82ab0508655e3fc",
-    "translation_source_sha256": "f12394e28bbefa282a19f1b382e4e09bf83a6f16177151e8d8945680f2f6327c"
+    "translation_source_sha256": "f12394e28bbefa282a19f1b382e4e09bf83a6f16177151e8d8945680f2f6327c",
+    "category_en": "Theology and law",
+    "category_latn": "Teologija i pravo",
+    "category_sr": "Теологија и право"
   },
   {
     "author_sr": "Јевто Дедијер",
@@ -48275,7 +49312,10 @@
     "type_sr": "Monografija",
     "notes_en": [],
     "notes_sr": [],
-    "facsimile_url": "https://hdl.handle.net/2027/miun.baw7683.0001.001"
+    "facsimile_url": "https://hdl.handle.net/2027/miun.baw7683.0001.001",
+    "category_en": "Geography",
+    "category_latn": "Geografija",
+    "category_sr": "Географија"
   },
   {
     "author_sr": "Димитрије Глигорић Сокољанин",
@@ -48360,7 +49400,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Folklore and society",
+    "category_latn": "Folklor i društvo",
+    "category_sr": "Фолклор и друштво"
   },
   {
     "author_sr": "Бошко Ст. Петровић",
@@ -48477,7 +49520,10 @@
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
     "translation_sha256": "da95cf4ae1eb3bb5976eabcf9c0388f2412f50fa404c7923f9236c2dd86631b6",
-    "translation_source_sha256": "f7193a75f093d2796686f64ae4a329103a43538dd8f78618c1a72029d47bb4ba"
+    "translation_source_sha256": "f7193a75f093d2796686f64ae4a329103a43538dd8f78618c1a72029d47bb4ba",
+    "category_en": "Art and aesthetics",
+    "category_latn": "Umetnost i estetika",
+    "category_sr": "Уметност и естетика"
   },
   {
     "author_sr": "Павле Лагарић",
@@ -48562,7 +49608,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Art and aesthetics",
+    "category_latn": "Umetnost i estetika",
+    "category_sr": "Уметност и естетика"
   },
   {
     "author_sr": "Павле Чубровић",
@@ -48643,7 +49692,10 @@
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
     "translation_sha256": "d373ef40e03cda78220c34bedf228daf93f6306d0c4d83023f4c4eaa9044891f",
-    "translation_source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22"
+    "translation_source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22",
+    "category_en": "Economics",
+    "category_latn": "Ekonomija",
+    "category_sr": "Економија"
   },
   {
     "author_sr": "Милан Грол",
@@ -48728,7 +49780,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "author_sr": "Милан Грол",
@@ -48813,7 +49868,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "author_sr": "Недељко Кошанин",
@@ -48898,7 +49956,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Natural sciences",
+    "category_latn": "Prirodne nauke",
+    "category_sr": "Природне науке"
   },
   {
     "author_sr": "Милан Грол",
@@ -48987,7 +50048,10 @@
     "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
-    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
   },
   {
     "id": "T416",
@@ -49091,7 +50155,10 @@
     "edition_additional_urls": [
       "https://en.wikisource.org/wiki/Index:Poems_Robert_Underwood_Johnson.djvu",
       "https://en.wikisource.org/wiki/Century_Magazine/Volume_48/Issue_1"
-    ]
+    ],
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   },
   {
     "id": "T417",
@@ -49183,7 +50250,10 @@
       }
     ],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "History of science and technology",
+    "category_latn": "Istorija nauke i tehnike",
+    "category_sr": "Историја науке и технике"
   },
   {
     "id": "T418",
@@ -49263,7 +50333,10 @@
       }
     ],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Natural sciences",
+    "category_latn": "Prirodne nauke",
+    "category_sr": "Природне науке"
   },
   {
     "id": "T419",
@@ -49351,7 +50424,10 @@
       }
     ],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Electrical engineering",
+    "category_latn": "Elektrotehnika",
+    "category_sr": "Електротехника"
   },
   {
     "id": "T420",
@@ -49439,7 +50515,10 @@
       }
     ],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Electrical engineering",
+    "category_latn": "Elektrotehnika",
+    "category_sr": "Електротехника"
   },
   {
     "id": "T421",
@@ -49531,6 +50610,142 @@
       }
     ],
     "ocr_uncertain": false,
-    "historical_script": false
+    "historical_script": false,
+    "category_en": "Natural sciences",
+    "category_latn": "Prirodne nauke",
+    "category_sr": "Природне науке"
+  },
+  {
+    "author_sr": "Светозар Милетић",
+    "author_latn": "Svetozar Miletić",
+    "death": 1901,
+    "title_sr": "Основа програма за србску либерално-опозиционо странку",
+    "title_latn": "Osnova programa za srpsku liberalno-opozicionu stranku",
+    "title_en": "Basis of the Programme for the Serbian Liberal Opposition Party",
+    "chronology_year": 1869,
+    "date_or_collection": "1869",
+    "edition_reference_sr": "Светозар Милетић, „Основа програма за србску либерално-опозиционо странку“, Застава, год. IV, бр. 3 (5. јануар 1869) и бр. 4 (8. јануар 1869).",
+    "edition_reference_en": "Svetozar Miletić, “Osnova programa za srpsku liberalno-opozicionu stranku”, Zastava IV, no. 3 (5 January 1869) and no. 4 (8 January 1869).",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+    "additional_source_urls": [
+      "https://sr.wikisource.org/wiki/Special:PermanentLink/147865"
+    ],
+    "category": "Social and political theory",
+    "type": "članak",
+    "type_en": "Article",
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "source_sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+    "sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+    "words": 3386,
+    "chars": 21087,
+    "acquisition_status": "full_text",
+    "raw_source_incomplete": false,
+    "raw_source_kind": "digital_transcription",
+    "rights": "Original pre-1931 first publication; author dead more than 70 years. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+    "reading_scope": "Complete independent published text, includes both instalments where applicable; source navigation stripped; original historical orthography retained.",
+    "translation_status": "not_started",
+    "id": "T422",
+    "birth": 1826,
+    "tier": "Core theory",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+    "chronology_label_sr": "1869",
+    "chronology_label_en": "1869",
+    "source_edition": "Svetozar Miletić, “Osnova programa za srpsku liberalno-opozicionu stranku”, Zastava IV, no. 3 (5 January 1869) and no. 4 (8 January 1869).",
+    "edition_reference_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+    "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+    "rights_sr": "Историјски ауторски текст; препис: сарадници Викизворника, CC BY-SA 4.0.",
+    "reading_scope_sr": "Цео самостални објављени текст према наведеном извору; историјски правопис задржан.",
+    "editorial_status": "digital_transcription_light_cleanup",
+    "status": "Complete authorial text from the cited historical edition.",
+    "status_sr": "Целовит ауторски текст према наведеном издању.",
+    "sr_path": "corpus/sr/T422.txt",
+    "en_path": "",
+    "filename": "corpus/sr/T422.txt",
+    "bytes": 38024,
+    "type_sr": "Чланак",
+    "notes_sr": [],
+    "notes_en": [],
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија"
+  },
+  {
+    "author_sr": "Јован Грчић Миленко",
+    "author_latn": "Jovan Grčić Milenko",
+    "birth": 1846,
+    "death": 1875,
+    "title_sr": "Предговор збирци „Песме“",
+    "title_latn": "Predgovor zbirci „Pesme“",
+    "title_en": "Preface to Poems",
+    "chronology_year": 1869,
+    "date_or_collection": "1869",
+    "edition_reference_sr": "Јован Грчић Миленко, Песме, Беч, 1869, предговор. Препис према Целокупним делима, Београд: Народна просвета, б. г., стр. 59–60.",
+    "edition_reference_en": "Jovan Grčić Milenko, Pesme, Vienna, 1869, preface. Transcription from Celokupna dela, Belgrade: Narodna prosveta, undated, pp. 59–60.",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/115235",
+    "facsimile_url": "https://books.google.com/books/about/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5.html?id=mhJDxE7mNJUC",
+    "category": "Literary criticism",
+    "type": "predgovor",
+    "type_en": "Preface",
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "source_sha256": "995db1848a84285f26ce76c7f5461c6002c8bdcb5d58a529fcbea5e7b7dec841",
+    "sha256": "995db1848a84285f26ce76c7f5461c6002c8bdcb5d58a529fcbea5e7b7dec841",
+    "words": 356,
+    "chars": 2093,
+    "acquisition_status": "full_text",
+    "raw_source_incomplete": false,
+    "raw_source_kind": "digital_transcription",
+    "rights": "Original pre-1931 first publication; author dead more than 70 years. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+    "reading_scope": "Complete independent published text, includes both instalments where applicable; source navigation stripped; original historical orthography retained.",
+    "translation_status": "complete",
+    "id": "T423",
+    "tier": "Core theory",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/115235",
+    "chronology_label_sr": "1869",
+    "chronology_label_en": "1869",
+    "source_edition": "Jovan Grčić Milenko, Pesme, Vienna, 1869, preface. Transcription from Celokupna dela, Belgrade: Narodna prosveta, undated, pp. 59–60.",
+    "edition_reference_source_url": "https://books.google.com/books/about/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5.html?id=mhJDxE7mNJUC",
+    "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/115235",
+    "rights_sr": "Историјски ауторски текст; препис: сарадници Викизворника, CC BY-SA 4.0.",
+    "reading_scope_sr": "Цео самостални објављени текст према наведеном извору; историјски правопис задржан.",
+    "editorial_status": "digital_transcription_light_cleanup",
+    "status": "Complete authorial text from the cited historical edition.",
+    "status_sr": "Целовит ауторски текст према наведеном издању.",
+    "sr_path": "corpus/sr/T423.txt",
+    "en_path": "corpus/en/T423.txt",
+    "filename": "corpus/sr/T423.txt",
+    "bytes": 3732,
+    "type_sr": "Предговор",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "carmina non prius audita",
+        "note": "A phrase from Horace, Odes III.1, “songs not heard before”; the author uses it ironically against contemporary poets’ contrived novelty."
+      },
+      {
+        "term": "Frithiof's Saga",
+        "note": "Frithiofs saga, a poetic cycle by Swedish writer Esaias Tegnér (completed 1825) based on Old Norse legend; nineteenth-century European Romantic translations made it widely known."
+      },
+      {
+        "term": "Dr Sv. Miletić",
+        "note": "Svetozar Miletić (1826–1901), a leader in the Serbian liberal and national movement in the Habsburg monarchy."
+      },
+      {
+        "term": "Feast of the Transfiguration",
+        "note": "An Orthodox church feast observed on 6 August in the Julian calendar, corresponding to 18 August in the nineteenth-century Gregorian calendar. The author dates the preface by the feast."
+      }
+    ],
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "translation_sha256": "bd4c2db6d6e63a940c3589e9df02228f9f5b0bcc0f819f29e4a91565dd187e3a",
+    "translation_source_sha256": "995db1848a84285f26ce76c7f5461c6002c8bdcb5d58a529fcbea5e7b7dec841",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика"
   }
 ]

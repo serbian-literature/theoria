@@ -1975,9 +1975,9 @@
   },
   {
     "id": "T369",
-    "sha256": "71b2da83aacf2dae2495cce1ca89c3fb2baafbdc55ed0d4a1e3a367a090fa472",
+    "sha256": "6d807f9a7d1dd81ef6d5df4fb6cbeeb33fd6468012f508a7c718686b48d3c18c",
     "words": 1197,
-    "paragraphs": 27,
+    "paragraphs": 22,
     "sentences": 51
   },
   {
@@ -2343,5 +2343,19 @@
     "words": 2024,
     "paragraphs": 22,
     "sentences": 89
+  },
+  {
+    "id": "T422",
+    "sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+    "words": 3353,
+    "paragraphs": 96,
+    "sentences": 109
+  },
+  {
+    "id": "T423",
+    "sha256": "995db1848a84285f26ce76c7f5461c6002c8bdcb5d58a529fcbea5e7b7dec841",
+    "words": 347,
+    "paragraphs": 7,
+    "sentences": 19
   }
 ]
