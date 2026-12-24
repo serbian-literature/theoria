@@ -2643,5 +2643,39 @@
       "lang": "en",
       "excerpt": true
     }
+  },
+  {
+    "author": "Rista T. Nikolić",
+    "birth": "1877",
+    "death": "1917",
+    "lifespan_source_url": "https://etnografskimuzej.rs/antropogeografski-rad-i-naucna-istrazivanja-riste-t-nikolica/",
+    "portrait_path": "art/authors/rista-t-nikolic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Rista_T._Nikoli%C4%87.jpg",
+    "portrait_credit": "Dejan Dimić, Public Library Bora Stanković, 2024; resized historical portrait.",
+    "portrait_credit_sr": "Дејан Димић, Јавна библиотека „Бора Станковић“, 2024; дигитална репродукција историјског портрета, умањена.",
+    "portrait_credit_en": "Dejan Dimić, Public Library Bora Stanković, 2024; resized digital reproduction of historical portrait.",
+    "portrait_license": "CC BY-SA 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "biography_links": [
+      {
+        "url": "https://etnografskimuzej.rs/antropogeografski-rad-i-naucna-istrazivanja-riste-t-nikolica/",
+        "label_sr": "Етнографски музеј у Београду",
+        "label_en": "Ethnographic Museum in Belgrade"
+      }
+    ],
+    "biography_sr": {
+      "text": "Риста Т. Николић је рођен 5. априла 1877. године у Врању. Године 1914. постао је први управник Народног музеја у Скопљу.",
+      "source_url": "https://etnografskimuzej.rs/antropogeografski-rad-i-naucna-istrazivanja-riste-t-nikolica/",
+      "source_label": "Етнографски музеј у Београду",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Rista T. Nikolić was born on 5 April 1877 in Vranje. In 1914 he became the first director of the National Museum in Skopje.",
+      "source_url": "https://etnografskimuzej.rs/antropogeografski-rad-i-naucna-istrazivanja-riste-t-nikolica/",
+      "source_label": "Ethnographic Museum in Belgrade (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
   }
 ]
