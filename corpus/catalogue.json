@@ -40395,17 +40395,46 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Стеван Сремац.txt",
     "sr_path": "corpus/sr/T323.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T323.txt",
     "words": 692,
     "chars": 4326,
     "bytes": 7747,
     "sha256": "d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da",
     "source_sha256": "d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Janko Veselinović",
+        "note": "The Serbian realist writer (1862–1905), known for portraying rural life, died the year before Sremac."
+      },
+      {
+        "term": "Serbia of 1903",
+        "note": "The change of dynasty in the May Coup of 1903 brought Peter I Karađorđević to the Serbian throne and ended Obrenović rule."
+      },
+      {
+        "term": "Ivko's Feast Day",
+        "note": "Ivkova slava is named for the Serbian household patron-saint celebration (slava), not an ordinary secular feast."
+      },
+      {
+        "term": "Great School",
+        "note": "Velika škola, Belgrade’s higher-education institution founded in 1863 and predecessor of the University of Belgrade."
+      },
+      {
+        "term": "war for liberation and unification",
+        "note": "The Serbian–Ottoman wars of 1876–1878, in the course of which Serbia gained internationally recognised independence."
+      },
+      {
+        "term": "Bosanska vila",
+        "note": "A Serbian literary and cultural journal published in Sarajevo from 1885 to 1914; it printed important writings of authors from Bosnia and Herzegovina and other South Slavic regions."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "363351c15e080fe6c03bd52add18b9ff5ca3b6d2928abf339cade9b7a26cce86",
+    "translation_source_sha256": "d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T324",
@@ -40445,19 +40474,48 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Милован Ђ. Глишић.txt",
     "sr_path": "corpus/sr/T324.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T324.txt",
     "words": 973,
     "chars": 6163,
     "bytes": 11130,
     "sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
     "source_sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Great School",
+        "note": "Velika škola, predecessor of the University of Belgrade."
+      },
+      {
+        "term": "Serbian Gazette",
+        "note": "Srpske novine, the official gazette of Serbia."
+      },
+      {
+        "term": "Milovan B. Glišić",
+        "note": "The quoted passage actually reads the middle initial B. in the cited transcription, although the person throughout the article is Milovan Đ. Glišić. This is preserved rather than silently emended."
+      },
+      {
+        "term": "district chief in our country",
+        "note": "Kočić glosses the Serbian kapetan, an administrative official, through the administrative office kotarski predstojnik familiar to readers in Austro-Hungarian Bosnia and Herzegovina."
+      },
+      {
+        "term": "Two Twenty-Kreuzer Coins",
+        "note": "The Serbian title Dva cvancika refers to the historical monetary denomination known as a cvancik."
+      },
+      {
+        "term": "Šumadija",
+        "note": "The central Serbian region associated with Glišić’s rural subject matter and national movement."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_note": "Unsigned article attributed to Kočić in the cited collected edition.",
-    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу."
+    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу.",
+    "translation_sha256": "09131a933fbbb5752f471136e90a8ef741393c4ccc2490bc22b85897d289a1f8",
+    "translation_source_sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T325",
@@ -40497,17 +40555,54 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Једна корисна установа.txt",
     "sr_path": "corpus/sr/T325.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T325.txt",
     "words": 1196,
     "chars": 7410,
     "bytes": 13420,
     "sha256": "39f7a33a16340dfc0dfd3eb0c9446ca64b45b2b016d0c36b582ece5cac36cc4d",
     "source_sha256": "39f7a33a16340dfc0dfd3eb0c9446ca64b45b2b016d0c36b582ece5cac36cc4d",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "First Belgrade Gymnasium",
+        "note": "A historically prominent Belgrade secondary school. School gymnasia here are academically oriented secondary institutions rather than places for physical exercise."
+      },
+      {
+        "term": "Realschulen",
+        "note": "Secondary schools with a stronger practical and scientific curriculum than the classical gymnasium, modeled on Central European educational forms."
+      },
+      {
+        "term": "Western and Eastern faiths",
+        "note": "Vuk Karadžić’s terminology distinguishes Roman Catholic and Eastern Orthodox Christians. Kočić is invoking this nineteenth-century terminology in a polemic about national language."
+      },
+      {
+        "term": "seventh case instead of the fourth",
+        "note": "The Serbian locative and accusative cases, respectively, particularly their use after prepositions denoting place or direction."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "A historically contested geographical designation used by Serbian national movements for Ottoman territories including Kosovo and surrounding regions; not a modern administrative term."
+      },
+      {
+        "term": "Kajkavian and Chakavian dialects",
+        "note": "Three traditional South Slavic dialect classifications are named for their interrogative pronouns: kaj, ča and što/šta. Kočić’s characterisation of their relationship is polemical and not a neutral account of language history."
+      },
+      {
+        "term": "sposoban or podoban, dvari or dveri",
+        "note": "Examples of disputed Serbian vocabulary and forms; the first pair expresses suitability or capability, and the latter concerns the word for doors. Kočić distinguishes such lexical choices from what he sees as the deeper problem of foreign syntax."
+      },
+      {
+        "term": "emperor of Vienna",
+        "note": "The Habsburg emperor; Bosnia and Herzegovina was under Austro-Hungarian administration from 1878 and annexed in 1908."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "306e77915d0bb7624abf3f370e37518e2b0bbefc35d10bdf856fcb092c6734d5",
+    "translation_source_sha256": "39f7a33a16340dfc0dfd3eb0c9446ca64b45b2b016d0c36b582ece5cac36cc4d",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T326",
@@ -40547,17 +40642,38 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Васо Кондић.txt",
     "sr_path": "corpus/sr/T326.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T326.txt",
     "words": 1357,
     "chars": 8015,
     "bytes": 14394,
     "sha256": "fd00acd94fa0990048d365ba2b67ec1b277f07013990f0261f1bd0a384d48c49",
     "source_sha256": "fd00acd94fa0990048d365ba2b67ec1b277f07013990f0261f1bd0a384d48c49",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Black House",
+        "note": "Crna kuća, the prison in Banja Luka in which Kočić himself was imprisoned under the Austro-Hungarian administration. This passage reproduces his firsthand prison notes."
+      },
+      {
+        "term": "anthropogeographical studies",
+        "note": "Kondić’s studies followed the anthropogeographical programme of Jovan Cvijić (1865–1927), a Serbian geographer and ethnographer."
+      },
+      {
+        "term": "responsible editor",
+        "note": "The legally responsible editor of a newspaper or journal, a role involving liability under contemporary press laws."
+      },
+      {
+        "term": "old calendar",
+        "note": "The Julian calendar. 20 July 1909 corresponds to 2 August 1909 in the Gregorian calendar."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "d9f7b0841f381581f8984337af9fcb9fc9e01f05632e3a9d9f769fb58c9eca42",
+    "translation_source_sha256": "fd00acd94fa0990048d365ba2b67ec1b277f07013990f0261f1bd0a384d48c49",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T327",
@@ -40662,17 +40778,42 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Пјесме Алексе Шантића.txt",
     "sr_path": "corpus/sr/T328.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T328.txt",
     "words": 813,
     "chars": 4932,
     "bytes": 8880,
     "sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5",
     "source_sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga, founded in Belgrade in 1892, published books in numbered annual series (kola)."
+      },
+      {
+        "term": "occupation of our country",
+        "note": "Austro-Hungary occupied Bosnia and Herzegovina in 1878 and formally annexed it in 1908. Kočić writes from Bosnia under that rule."
+      },
+      {
+        "term": "Iscariot",
+        "note": "Judas Iscariot is invoked as a biblical image of betrayal and dispossession."
+      },
+      {
+        "term": "tenant bondage",
+        "note": "The original word ukmećenost evokes kmetovi, agricultural tenants whose obligations to landowners persisted under Austro-Hungarian rule."
+      },
+      {
+        "term": "Razvitak",
+        "note": "A periodical of literary and cultural life published in Banja Luka in 1910; Kočić was associated with its founding."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "59be74b203ca0956f3a73b5a2ca96e46c2e9a7e225136df398280a1da3db95b1",
+    "translation_source_sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T329",
@@ -40777,17 +40918,54 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — За српски језик.txt",
     "sr_path": "corpus/sr/T330.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T330.txt",
     "words": 1718,
     "chars": 10365,
     "bytes": 18737,
     "sha256": "6ae7720622d115f53a5e8f16360cd2b89e2c183f8b5e71dc4ebe8570d8879a84",
     "source_sha256": "6ae7720622d115f53a5e8f16360cd2b89e2c183f8b5e71dc4ebe8570d8879a84",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Ivan Turgenev",
+        "note": "The epigraph is from the Serbian rendering of Turgenev’s prose poem “The Russian Language” (1882); Kočić echoes its final praise of language in his own article."
+      },
+      {
+        "term": "thirty-three years of Austrian rule",
+        "note": "Austro-Hungary occupied Bosnia and Herzegovina in 1878 and formally annexed it in 1908; Kočić wrote this article in 1911."
+      },
+      {
+        "term": "Military Frontier",
+        "note": "The Habsburg border zone administered through military institutions, where German was important in official commands."
+      },
+      {
+        "term": "tečevina and pošljedak",
+        "note": "The first term is discussed as an administrative term for acquisition; pošljedak is here criticised as a substitute for “result”. Kočić’s subsequent remark about midwives alludes to its vernacular association with the afterbirth."
+      },
+      {
+        "term": "Diet",
+        "note": "The Bosnian-Herzegovinian Diet (Sabor), established under the provincial constitution of 1910."
+      },
+      {
+        "term": "porezovnik",
+        "note": "A noun for a taxpayer, which Kočić contrasts with porezanik to demonstrate his objection to particular foreign-influenced administrative coinages."
+      },
+      {
+        "term": "Kajkavian and Chakavian speakers",
+        "note": "Kajkavian, Chakavian and Shtokavian are traditional dialect classifications. Kočić’s derogatory treatment is a historical political polemic, not a modern linguistic judgement."
+      },
+      {
+        "term": "Yugoslav Academy",
+        "note": "The Yugoslav Academy of Sciences and Arts (JAZU), founded in Zagreb in the nineteenth century and now known as the Croatian Academy of Sciences and Arts."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "710e3f941e55486842c051cda2363f75de9583e8fad70ace03383e60c3d3b26a",
+    "translation_source_sha256": "6ae7720622d115f53a5e8f16360cd2b89e2c183f8b5e71dc4ebe8570d8879a84",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T331",
@@ -40827,19 +41005,44 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Осман Ђикић.txt",
     "sr_path": "corpus/sr/T331.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T331.txt",
     "words": 514,
     "chars": 3236,
     "bytes": 5872,
     "sha256": "260017b84b1adf457fa69955e071653a763d63212e66c06730375fc0c38e3179",
     "source_sha256": "260017b84b1adf457fa69955e071653a763d63212e66c06730375fc0c38e3179",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Gajret society",
+        "note": "Gajret was an educational and cultural association established in Sarajevo in 1903, particularly concerned with education and support for young Muslims."
+      },
+      {
+        "term": "Serb of Muslim faith",
+        "note": "Kočić presents Đikić’s own Serbian national identification within the era’s competing national movements. This description refers to Đikić and is not a general classification of Bosnian Muslims."
+      },
+      {
+        "term": "colonial position",
+        "note": "Kočić uses this characterization of Bosnia and Herzegovina under Austro-Hungarian rule, following occupation in 1878 and annexation in 1908."
+      },
+      {
+        "term": "tenant farmer",
+        "note": "Kmetovi cultivated estates under obligations to landowners. Disputes over redemption of their land obligations were central to Bosnian politics under Austro-Hungary."
+      },
+      {
+        "term": "Ašiklije",
+        "note": "The title refers in the Bosnian and Serbian vernacular to lovers or those engaged in courtship."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_note": "Unsigned article attributed to Kočić in the cited collected edition.",
-    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу."
+    "editorial_note_sr": "Непотписан текст који је у наведеним Сабраним дјелима приписан Кочићу.",
+    "translation_sha256": "4201417cb9e00cca20e0d3910310426ca8ddccc78fe70d13e8cc568b0e79fd40",
+    "translation_source_sha256": "260017b84b1adf457fa69955e071653a763d63212e66c06730375fc0c38e3179",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T332",
@@ -40879,17 +41082,42 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Беледије.txt",
     "sr_path": "corpus/sr/T332.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T332.txt",
     "words": 778,
     "chars": 4850,
     "bytes": 8803,
     "sha256": "269fcb8dfeddf85c744aebc0331c89a86955d4f15d4068af2f21bbf6beac9db0",
     "source_sha256": "269fcb8dfeddf85c744aebc0331c89a86955d4f15d4068af2f21bbf6beac9db0",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "beledije",
+        "note": "Historical term for municipal authorities, inherited from Ottoman municipal administration and still used under Austro-Hungarian rule in Bosnia and Herzegovina."
+      },
+      {
+        "term": "Courrières mines",
+        "note": "The Courrières mining disaster occurred in northern France in March 1906. Kočić contrasts the Sarajevo council’s relief proposal with its response to a flood at home."
+      },
+      {
+        "term": "crowns",
+        "note": "The Austro-Hungarian krone (Serbian kruna), established by the monetary reform of 1892."
+      },
+      {
+        "term": "district governor",
+        "note": "Kajmakam: an Ottoman district governor; Kočić uses the comparison satirically."
+      },
+      {
+        "term": "craven servility",
+        "note": "The original calls the councillors “Mamluks”, a metaphor for servile political obedience drawing on a historical term for a military slave."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "3d4fd41faf3d63fa799b558425301975e3942cc5eb67bca0d934d848bde906a0",
+    "translation_source_sha256": "269fcb8dfeddf85c744aebc0331c89a86955d4f15d4068af2f21bbf6beac9db0",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T333",
@@ -40929,17 +41157,43 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Наша ријеч.txt",
     "sr_path": "corpus/sr/T333.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T333.txt",
     "words": 857,
     "chars": 5303,
     "bytes": 9629,
     "sha256": "0cadbf9e856fbfc400aa14977552146289015e00e2487ed17759b2c621370886",
     "source_sha256": "0cadbf9e856fbfc400aa14977552146289015e00e2487ed17759b2c621370886",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Bosnian Krajina",
+        "note": "The northwestern region of Bosnia and Herzegovina, centred around Banja Luka; a major area of Kočić’s political and literary activity."
+      },
+      {
+        "term": "Sarajevo Resolution",
+        "note": "A political programme adopted by Serbian representatives in Sarajevo in 1906, calling for organised political action and greater autonomy."
+      },
+      {
+        "term": "Orthodox ecclesiastical and educational Regulation",
+        "note": "The 1905 statute governing the Serbian Orthodox communal administration of church and school affairs in Bosnia and Herzegovina, after a prolonged struggle for religious and educational autonomy.",
+        "source_url": "https://journals.univie.ac.at/index.php/oezg/article/download/9827/9906/31584"
+      },
+      {
+        "term": "Yugoslav community",
+        "note": "The idea of South Slavic solidarity: the text was published before the creation in 1918 of the Kingdom of Serbs, Croats and Slovenes."
+      },
+      {
+        "term": "Serbian lands",
+        "note": "This formulation expresses the historical political position of the newspaper and its authors; it is not a modern territorial, ethnic or demographic classification."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "7f468d86ea979d0d476b44ad47f404f65e486a2f9f6788b747870f0dbeaa825d",
+    "translation_source_sha256": "0cadbf9e856fbfc400aa14977552146289015e00e2487ed17759b2c621370886",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T334",
@@ -40979,17 +41233,46 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Срби у Хрватској и велеиздајничка парница 1909..txt",
     "sr_path": "corpus/sr/T334.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T334.txt",
     "words": 521,
     "chars": 3258,
     "bytes": 5862,
     "sha256": "4d99bf9b30af84ba481df808eb79b476e9c38e0dcef5ed43700924d8de2b17da",
     "source_sha256": "4d99bf9b30af84ba481df808eb79b476e9c38e0dcef5ed43700924d8de2b17da",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "high treason",
+        "note": "The Zagreb High Treason Trial of 1909 prosecuted members of the Serbian political community in the Kingdom of Croatia-Slavonia, within Austria-Hungary. The prosecution and the reliability of its evidence became the subject of considerable international controversy."
+      },
+      {
+        "term": "Kovačević",
+        "note": "Ljubomir Kovačević (1848–1918), Serbian historian and academician. His lecture challenged historical assertions advanced by the prosecution."
+      },
+      {
+        "term": "Radoslav Grujić",
+        "note": "Radoslav Grujić (1878–1955), Serbian historian and theologian, whose Apology was a scholarly intervention against the prosecution's account of the historical presence of Serbs in Croatia-Slavonia."
+      },
+      {
+        "term": "Hajji Khalifa",
+        "note": "Also known as Kâtib Çelebi (1609–1657), Ottoman polymath and author of the geographical compendium Cihannüma. Kočić is disputing the identification of a place-name in Stojan Novaković's Serbian translation."
+      },
+      {
+        "term": "Spomenik XVIII",
+        "note": "An issue of Spomenik, a scholarly publication of the Serbian Royal Academy, containing Stojan Novaković's translation of Ottoman geographical materials."
+      },
+      {
+        "term": "Mount Crna Gora",
+        "note": "The geographical feature in this passage is a mountain in western Bosnia, not the state of Montenegro."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "d9cf88998c8cce0e78e7f97de9a535a829e86270a1c82e5687fa2c7b4bf0c650",
+    "translation_source_sha256": "4d99bf9b30af84ba481df808eb79b476e9c38e0dcef5ed43700924d8de2b17da",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T335",
@@ -41029,17 +41312,54 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Насеља српских земаља.txt",
     "sr_path": "corpus/sr/T335.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T335.txt",
     "words": 994,
     "chars": 6449,
     "bytes": 11682,
     "sha256": "25be7ad33a5dce5d5f68c2c0a566cd3e400923f89d9e51ad2e3a0067944ebf12",
     "source_sha256": "25be7ad33a5dce5d5f68c2c0a566cd3e400923f89d9e51ad2e3a0067944ebf12",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Jovan Cvijić",
+        "note": "Jovan Cvijić (1865–1927), Serbian geographer and founder of a major school of Balkan human geography. Field questionnaires and village-level investigation were central to his research programme."
+      },
+      {
+        "term": "Serbian Royal Academy",
+        "note": "The predecessor of today's Serbian Academy of Sciences and Arts (SANU), founded as the Royal Serbian Academy in 1886."
+      },
+      {
+        "term": "martolosi",
+        "note": "Martoloses were members of an armed auxiliary service under Ottoman rule, often recruited from Christian populations. Kočić applies the term to a regional historical tradition of Zmijanje."
+      },
+      {
+        "term": "good Bosnians of old",
+        "note": "Dobri Bošnjani (‘good Bosnians’) is a designation encountered in medieval Bosnian documentary tradition; here Kočić evokes it rhetorically to connect regional inhabitants with the medieval past."
+      },
+      {
+        "term": "Metropolitan Kosanović",
+        "note": "Sava Kosanović (1839–1903), Orthodox metropolitan of Dabar-Bosnia from 1881 to 1885; his tenure coincided with the emergence of church and cultural publications under Austro-Hungarian administration."
+      },
+      {
+        "term": "Đorđe Nikolajević",
+        "note": "Đorđe Nikolajević (1807–1896), Serbian Orthodox clergyman and cultural worker, metropolitan of Dabar-Bosnia from 1885 to 1896."
+      },
+      {
+        "term": "Bogomil question",
+        "note": "A major historiographical debate concerning the doctrine of the medieval Bosnian Church and its relationship, if any, to Bogomilism. The identification was influential in older scholarship but remains disputed."
+      },
+      {
+        "term": "Bosnia-Herzegovina stock",
+        "note": "Kočić's terminology is characteristic of the contemporary national ethnographic discourse and should not be read as a modern scientific classification of human populations."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "f61b4898f04a21c28e18eded71f26cc0111e03175f2f11b9408702416a68fef6",
+    "translation_source_sha256": "25be7ad33a5dce5d5f68c2c0a566cd3e400923f89d9e51ad2e3a0067944ebf12",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T336",
@@ -41129,17 +41449,58 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Кметовско питање у Босни и Херцеговини.txt",
     "sr_path": "corpus/sr/T337.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T337.txt",
     "words": 1032,
     "chars": 6532,
     "bytes": 11822,
     "sha256": "c5b1ca99c733089c4357f7fe0df686525854616d538ccd43bbcc142b2ffbc24c",
     "source_sha256": "c5b1ca99c733089c4357f7fe0df686525854616d538ccd43bbcc142b2ffbc24c",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Diet",
+        "note": "The Bosnian-Herzegovinian Diet (Sabor), established by the Austro-Hungarian provincial constitution of 1910."
+      },
+      {
+        "term": "miri property rights",
+        "note": "Under Ottoman land law, miri land was formally state-owned, while recognised holders enjoyed transferable or inheritable rights of possession and use. The agrarian redemption legislation had to account for those rights and the cultivators' obligations."
+      },
+      {
+        "term": "Hrvatska zajednica",
+        "note": "A Croatian political newspaper and movement in Bosnia and Herzegovina during the constitutional era; Kočić here criticises the conduct of Catholic parliamentary representatives."
+      },
+      {
+        "term": "Bašagić",
+        "note": "Safvet-beg Bašagić (1870–1934), Bosnian scholar, poet and politician. His Kratka uputa u prošlost Bosne i Hercegovine (‘Brief Introduction to the Past of Bosnia and Herzegovina’, 1900) was an influential historical work."
+      },
+      {
+        "term": "Lower Regions",
+        "note": "Donji krajevi, a historical region of medieval Bosnia associated especially with the Vrbas basin and the area around Jajce."
+      },
+      {
+        "term": "Hatt-i Şerif of Gülhane",
+        "note": "The 1839 imperial edict associated with the beginning of the Ottoman Tanzimat reform era, promising security and legal reorganisation for imperial subjects."
+      },
+      {
+        "term": "one-third share",
+        "note": "The disputed share of agricultural produce owed by tenant farmers to landlords, commonly termed the trećina in Bosnian sources."
+      },
+      {
+        "term": "Safer Ordinance",
+        "note": "The Ottoman regulation of 1859 establishing the legal framework of agrarian relations in Bosnia and Herzegovina. Austro-Hungarian administration continued to recognise it after 1878."
+      },
+      {
+        "term": "Bishop Ignjatije",
+        "note": "Kočić attributes the bishop's position to his Greek background, reflecting a contemporary nationalist polemic; his ethnic origin does not establish the motivation for his position."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "66033a289077eef2333a9ecaf2b61b750258639445e61218df077deba7c0fe71",
+    "translation_source_sha256": "c5b1ca99c733089c4357f7fe0df686525854616d538ccd43bbcc142b2ffbc24c",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T338",
@@ -41242,17 +41603,47 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — О програму обновљене „Отаџбине“.txt",
     "sr_path": "corpus/sr/T339.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T339.txt",
     "words": 883,
     "chars": 5907,
     "bytes": 10720,
     "sha256": "27dec8429e767ed467700895f437b223bd2f0dbf083eff27e4705be0ec979f56",
     "source_sha256": "27dec8429e767ed467700895f437b223bd2f0dbf083eff27e4705be0ec979f56",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Committee of Thirty-Nine",
+        "note": "A committee of Serbian political representatives which drafted the programme cited here before the first elections to the Diet of Bosnia and Herzegovina in 1910."
+      },
+      {
+        "term": "pragmatically common affairs",
+        "note": "The common affairs of the two halves of the Dual Monarchy under the pragmatically binding constitutional arrangements, distinguished from separately negotiated common arrangements."
+      },
+      {
+        "term": "Serbian Club",
+        "note": "The Serbian parliamentary group in the newly established Diet of Bosnia and Herzegovina.",
+        "source_url": "https://parlament.ba/Content/Read/179?lang=en"
+      },
+      {
+        "term": "Dualism",
+        "note": "The constitutional arrangement established by the Austro-Hungarian Compromise of 1867, creating separate Austrian and Hungarian governments with certain joint ministries."
+      },
+      {
+        "term": "Mamluks",
+        "note": "In this polemical context a figurative accusation that deputies act as obedient dependants of the government; the historical Mamluks were military slaves and subsequently ruling elites in Islamic states."
+      },
+      {
+        "term": "optional redemption",
+        "note": "Under the optional redemption scheme, purchase of the land rights binding tenants to landlords depended on agreement, rather than being compelled through state action."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "2e2012425943f9f43677834991b326c56e44744a6b9f9febf6447ca03d91ff67",
+    "translation_source_sha256": "27dec8429e767ed467700895f437b223bd2f0dbf083eff27e4705be0ec979f56",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T340",
@@ -41292,17 +41683,58 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Бошњаклук.txt",
     "sr_path": "corpus/sr/T340.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T340.txt",
     "words": 1333,
     "chars": 8332,
     "bytes": 15121,
     "sha256": "0a6c24c87000db17419c892304e5481c6112cffccb90cae4d307b1e43ce83edb",
     "source_sha256": "0a6c24c87000db17419c892304e5481c6112cffccb90cae4d307b1e43ce83edb",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Bosnian feudal particularism (bošnjakluk)",
+        "note": "Kočić deploys bošnjakluk as a polemical name for an alleged mentality of the Bosnian landed elite. This is his historically situated and hostile characterization, not a neutral definition of Bosnian or Bosniak identity."
+      },
+      {
+        "term": "Mehmed-beg Kapetanović",
+        "note": "Mehmed-beg Kapetanović Ljubušak (1839–1902), Bosnian politician, collector of folk literature and mayor of Sarajevo; his Narodno blago (1887) includes numerous proverbs, sayings and oral materials."
+      },
+      {
+        "term": "Bosnian (!) Cyrillic",
+        "note": "A reference to the South Slavic Cyrillic manuscript tradition popularly called bosančica or Bosnian Cyrillic. Kočić's exclamation mark signals his polemical objection to that appellation."
+      },
+      {
+        "term": "An entire upper class changed its faith",
+        "note": "The author's sweeping claim reflects an older nationalist interpretation of the Islamisation of Bosnia. Conversion during Ottoman rule was a complex, uneven process over generations, and a direct Bogomil-to-Muslim conversion of an entire aristocracy is not established historical consensus."
+      },
+      {
+        "term": "berats",
+        "note": "Ottoman imperial diplomas or patents confirming appointments, rights and privileges, here contrasted with the charters issued under the medieval Bosnian state."
+      },
+      {
+        "term": "murtat",
+        "note": "From Ottoman Turkish mürted, an apostate. In this context the author employs the word polemically for a Muslim accused of disloyalty to the Ottoman state; Kapetanović had not in fact abandoned Islam."
+      },
+      {
+        "term": "Father Grga Martić",
+        "note": "Grgo Martić (1822–1905), Bosnian Franciscan friar and writer, involved in the political and cultural affairs of Bosnia and Herzegovina."
+      },
+      {
+        "term": "Hadži Loja uprising",
+        "note": "The resistance associated with the Sarajevo religious figure Hadži Loja against the Austro-Hungarian occupation of Bosnia and Herzegovina in 1878."
+      },
+      {
+        "term": "Szapáry",
+        "note": "Count László Szapáry, an Austro-Hungarian general involved in military operations around Tuzla during the occupation of 1878."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "aafcde138810af317f23c97aa379c09b8fc7fd6e17dae51264b8c147752d3f63",
+    "translation_source_sha256": "0a6c24c87000db17419c892304e5481c6112cffccb90cae4d307b1e43ce83edb",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T341",
@@ -41511,13 +41943,13 @@
     "rights_sr": "Само историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Петар Кочић — Балкански рат и аустријска интервенција.txt",
     "sr_path": "corpus/sr/T344.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T344.txt",
     "words": 650,
     "chars": 4353,
     "bytes": 7734,
     "sha256": "f56942e57f5246bccfa78e456c938a974cefc81a407d4f5e11ef857539527ab8",
     "source_sha256": "f56942e57f5246bccfa78e456c938a974cefc81a407d4f5e11ef857539527ab8",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [
       {
         "term": "пет раса",
@@ -41528,9 +41960,51 @@
         "note": "Ова генерализација припада тадашњем политичком дискурсу и представља антисемитски стереотип, а не чињеничну оцену."
       }
     ],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "André Chéradame",
+        "note": "French political writer and commentator (1871–1948), known for works on the nationalities and foreign policy of Central and southeastern Europe. This article is Kočić’s discussion of his views, not a translation of the complete French article.",
+        "source_url": "https://catalogue.bnf.fr/ark:/12148/cb31938349s"
+      },
+      {
+        "term": "Eastern Question",
+        "note": "The diplomatic and political problems arising from the weakening of the Ottoman Empire and competition among European powers for influence over its territories."
+      },
+      {
+        "term": "National Defence",
+        "note": "Narodna odbrana, Serbian patriotic organisation established in 1908 during the annexation crisis."
+      },
+      {
+        "term": "language of everyday communication",
+        "note": "The Austrian census category Umgangssprache referred to a respondent’s customary language of communication, not necessarily their ethnic or national identity."
+      },
+      {
+        "term": "five races",
+        "note": "The racial and ethnographic categories and the population figures in this historical discussion reflect early twentieth-century political and intellectual frameworks, not modern scientific or demographic classifications."
+      },
+      {
+        "term": "descend from the Huns",
+        "note": "This historical conjecture should not be taken as established: modern linguistic scholarship identifies Hungarian as a Uralic language and does not classify the Magyars as descendants of the Huns."
+      },
+      {
+        "term": "Ruthenians",
+        "note": "A historical name used for East Slavic populations in Austria-Hungary, particularly those now identified as Ukrainians and Rusyns."
+      },
+      {
+        "term": "As regards the Jews",
+        "note": "The following sweeping claim reproduces an antisemitic stereotype, not a factual account of Jewish political commitments or the diverse Jewish communities of Austria-Hungary."
+      },
+      {
+        "term": "Balkan War",
+        "note": "Here the First Balkan War of 1912–1913, fought by the Balkan League against the Ottoman Empire."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "75c8e7aca0f222d96bd5e1ca04cf20989b2fb03be6e88171e2fb715a34f7258e",
+    "translation_source_sha256": "f56942e57f5246bccfa78e456c938a974cefc81a407d4f5e11ef857539527ab8",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T318",
@@ -41570,17 +42044,46 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Димитрије Туцовић — Народни домови.txt",
     "sr_path": "corpus/sr/T318.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T318.txt",
     "words": 1347,
     "chars": 8696,
     "bytes": 15864,
     "sha256": "a67d7c3ab546412d7a1541d17bacd242cd269248dfb2cd1a2881872fa7e8c68c",
     "source_sha256": "a67d7c3ab546412d7a1541d17bacd242cd269248dfb2cd1a2881872fa7e8c68c",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "People's Houses",
+        "note": "The socialist and labour movement’s Volkshäuser (people’s houses) were shared institutional buildings housing political parties, unions, workers’ education, presses and public assembly rooms."
+      },
+      {
+        "term": "City air makes free!",
+        "note": "A medieval German legal maxim, Stadtluft macht frei: in some medieval towns a serf could gain freedom by residing there for a specified period, conventionally a year and a day."
+      },
+      {
+        "term": "Pest",
+        "note": "Pest, on the eastern bank of the Danube, was united with Buda and Óbuda in 1873 to form Budapest; the older name remained common in Serbian usage."
+      },
+      {
+        "term": "tenth district",
+        "note": "Favoriten, Vienna’s industrial tenth district, developed a strong labour movement."
+      },
+      {
+        "term": "Count Kinsky",
+        "note": "The Prague party building mentioned here is associated with the Czech Social Democratic movement and its Lidový dům (People’s House); Tucović uses its changing occupancy as an illustration of social transition."
+      },
+      {
+        "term": "congress",
+        "note": "Tucović was travelling to the International Socialist Congress in Copenhagen in 1910, with other delegates of the Serbian Social Democratic Party."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "159123ae99a16f0093e7446311beb00faf9f2cc70151053e2a8bcc6f20326b0d",
+    "translation_source_sha256": "a67d7c3ab546412d7a1541d17bacd242cd269248dfb2cd1a2881872fa7e8c68c",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T319",
@@ -41620,17 +42123,66 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Васа Пелагић — Неколико рјечи на Велики петак браћи и милом народу српском.txt",
     "sr_path": "corpus/sr/T319.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T319.txt",
     "words": 2185,
     "chars": 12907,
     "bytes": 23329,
     "sha256": "1004c2bf4f8ef546fc72508b9f34f7f2f6af6a7b08fee6ae7f5c480d342c5faf",
     "source_sha256": "1004c2bf4f8ef546fc72508b9f34f7f2f6af6a7b08fee6ae7f5c480d342c5faf",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Good Friday",
+        "note": "In the Orthodox Christian liturgical calendar, Good Friday commemorates Christ’s Passion and crucifixion. Pelagić transfers this religious imagery to the nineteenth-century Serbian nationalist struggle."
+      },
+      {
+        "term": "Illyrian, Wend, Rascian, Rác, Greek Non-Uniate, Oriental, Bunjevac, Bosniak, schismatic, Vlach",
+        "note": "These historical terms have differing linguistic, regional, confessional and ethnic histories. Pelagić’s assertion that they were merely imposed substitutes for “Serb” expresses his polemical nationalist viewpoint; it should not be treated as a neutral statement about the identities of their bearers."
+      },
+      {
+        "term": "Greek Non-Uniate",
+        "note": "A confessional designation in Habsburg usage for Eastern Orthodox Christians as distinct from Eastern-rite Catholics in communion with Rome."
+      },
+      {
+        "term": "two Serbian principalities",
+        "note": "Serbia and Montenegro; in 1871 both were principalities, and their international recognition as independent states came in 1878."
+      },
+      {
+        "term": "compulsory labour",
+        "note": "Serbian kuluk: obligatory unpaid labour exacted by state or feudal authorities."
+      },
+      {
+        "term": "padishah",
+        "note": "Persian-derived sovereign title used for the Ottoman sultan."
+      },
+      {
+        "term": "medjlises",
+        "note": "Ottoman administrative councils, including provincial and district councils that were restructured under the nineteenth-century Tanzimat reforms."
+      },
+      {
+        "term": "temenna",
+        "note": "A deferential Ottoman gesture or salutation, often made by touching the breast and forehead."
+      },
+      {
+        "term": "Evet effendim",
+        "note": "Turkish: “Yes, sir.” Pelagić uses the phrase satirically to characterise compliant officials."
+      },
+      {
+        "term": "baptised and unbaptised Turks",
+        "note": "A polemical expression used by Pelagić, with “baptised Turks” referring not literally to Ottoman Muslims but to Christian officials or supporters whom he portrays as serving oppression."
+      },
+      {
+        "term": "dismembered into four parts",
+        "note": "The author views Serbs as divided among the principalities of Serbia and Montenegro and territories under the Ottoman and Habsburg empires; this is the author’s political framework, not a modern territorial claim."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "a2afaf4f47c4c12ce69df96ebb8bb916dd050c0092f238c7ec8db61270acb44e",
+    "translation_source_sha256": "1004c2bf4f8ef546fc72508b9f34f7f2f6af6a7b08fee6ae7f5c480d342c5faf",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T345",
@@ -41725,22 +42277,127 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Јован Цвијић — О исељавању босанских мухамеданаца.txt",
     "sr_path": "corpus/sr/T346.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T346.txt",
     "words": 3375,
     "chars": 20368,
     "bytes": 36845,
     "sha256": "861a01b98b64e7bf4d33edca3ce59c49443689b6ef694261fe717d03393325b2",
     "source_sha256": "861a01b98b64e7bf4d33edca3ce59c49443689b6ef694261fe717d03393325b2",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [
       {
         "term": "мухамеданци",
         "note": "Историјска терминологија и национално-политички ставови аутора из времена анексионе кризе; не представљају савремене етничке или демографске класификације."
       }
     ],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Occupation",
+        "note": "The Austro-Hungarian occupation of Bosnia and Herzegovina began in 1878 after the Congress of Berlin; formal annexation followed in October 1908."
+      },
+      {
+        "term": "muhajirs",
+        "note": "Muhadžiri: a term of Arabic origin for Muslim migrants, used especially for refugees and emigrants from former Ottoman territories."
+      },
+      {
+        "term": "Salonica",
+        "note": "Ottoman Selanik, now Thessaloniki, Greece."
+      },
+      {
+        "term": "Brusa",
+        "note": "Historical name for Bursa, a major city in northwestern Anatolia."
+      },
+      {
+        "term": "Schwabo",
+        "note": "Švabo, the colloquial South Slavic designation for a German or Austrian, here for the Habsburg authorities."
+      },
+      {
+        "term": "beys",
+        "note": "Begs, members of a landholding and socially prominent stratum in Ottoman Bosnia."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "Historical Serbian nationalist geographical term with variable limits, generally denoting territories in Kosovo and parts of neighbouring Ottoman regions; not a modern administrative designation."
+      },
+      {
+        "term": "ard",
+        "note": "Ralica, a traditional light scratch plough."
+      },
+      {
+        "term": "suvaris and zaptiehs",
+        "note": "Suvâri: mounted troops or policemen; zaptiye: Ottoman police or gendarmerie."
+      },
+      {
+        "term": "Sanjak of Novi Pazar",
+        "note": "A historically Ottoman administrative district between Serbia and Montenegro, whose boundaries and political status changed in the late nineteenth and early twentieth centuries."
+      },
+      {
+        "term": "Yenidje-Vardar",
+        "note": "Yenice-i Vardar, today Giannitsa in northern Greece."
+      },
+      {
+        "term": "Aromanians",
+        "note": "Cincari in Serbian: a Balkan Romance-speaking population historically associated with trade, pastoralism and migration."
+      },
+      {
+        "term": "Adrianople vilayet",
+        "note": "The Ottoman province centred on Edirne (historically Adrianople)."
+      },
+      {
+        "term": "Eastern Rumelia",
+        "note": "An autonomous province of the Ottoman Empire established in 1878 and united de facto with Bulgaria in 1885."
+      },
+      {
+        "term": "psychological causes",
+        "note": "Cvijić’s explanation belongs to the historical political geography and ethnopsychological discourse of the early twentieth century, not modern social science."
+      },
+      {
+        "term": "adapted by heredity",
+        "note": "The author attributes mortality to inherited climatic adaptation. This is a period-specific claim, not a medically established explanation for mortality among migrants."
+      },
+      {
+        "term": "Slavic renegades",
+        "note": "Polemical historical language reflecting the author’s nationalist perspective; religious conversion does not determine ethnicity or national identification."
+      },
+      {
+        "term": "are Serbs",
+        "note": "This is Cvijić’s historical-nationalist interpretation of Bosnian Muslim origins, not a modern classification of Bosniaks or an established account of their historical identities."
+      },
+      {
+        "term": "Bogomil",
+        "note": "The retrospective association of the medieval Bosnian Church with Bogomilism, and the claim of collective conversion to Islam, are contested in historical scholarship."
+      },
+      {
+        "term": "Vlachs",
+        "note": "In this context a historically pejorative label for Orthodox Christians, rather than a neutral designation of a specific linguistic or ethnic group."
+      },
+      {
+        "term": "ak-Turks",
+        "note": "Ak-Turci, literally “white” or “pure” Turks: here an ironic historical claim of greater religious or Turkish authenticity."
+      },
+      {
+        "term": "rahatluk",
+        "note": "A local Ottoman-derived term for ease, domestic comfort, or a settled and unhurried way of life."
+      },
+      {
+        "term": "Young Turks",
+        "note": "The Ottoman reformist political movement associated with the Committee of Union and Progress and the constitutional revolution of 1908."
+      },
+      {
+        "term": "physician Nazım",
+        "note": "Dr Nazım (1870–1926), a prominent member of the Committee of Union and Progress."
+      },
+      {
+        "term": "Serbian physical constitution",
+        "note": "A period-specific ethnological claim that conflates physical ancestry and national identity; it should not be understood as a modern biological classification."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "fccd2df03c522fe16ef27923de3d6ebfb016aca09d58ebfb65203fbf2dffac1c",
+    "translation_source_sha256": "861a01b98b64e7bf4d33edca3ce59c49443689b6ef694261fe717d03393325b2",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T347",
@@ -41885,17 +42542,50 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Драгиша Лапчевић — Једна стара мотика.txt",
     "sr_path": "corpus/sr/T349.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T349.txt",
     "words": 706,
     "chars": 4385,
     "bytes": 7866,
     "sha256": "0d51176754961205b8b06ad14c92079fbce8d4d6de7a3d071811ac6f3ff399d5",
     "source_sha256": "0d51176754961205b8b06ad14c92079fbce8d4d6de7a3d071811ac6f3ff399d5",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Težak",
+        "note": "The Serbian Agricultural Society’s periodical, which disseminated practical agricultural education."
+      },
+      {
+        "term": "araba",
+        "note": "A historical term for a wagon; here an early ox-drawn vehicle."
+      },
+      {
+        "term": "vradelj",
+        "note": "A traditional agricultural implement named in the original text; the exact local form is not established in this source."
+      },
+      {
+        "term": "ard",
+        "note": "The ralica, a light scratch plough distinct from the mouldboard plough (plug), the distinction on which the author’s argument depends."
+      },
+      {
+        "term": "anti-high-treason campaign",
+        "note": "Lapčević is referring to his political persecution in the Kingdom of Serbia in 1899."
+      },
+      {
+        "term": "5/2 cm long",
+        "note": "The source prints the dimension as 5/2 cm; the notation may be corrupt, and is retained rather than conjecturally corrected."
+      },
+      {
+        "term": "Ljub. Stojanović",
+        "note": "Ljubomir Stojanović (1860–1930), Serbian philologist and historian whose multi-volume Stari srpski zapisi i natpisi collected historical inscriptions and manuscript records."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "d106fd92a3da4187caf36923ef3272bfd6fd3191aceef12ff71ab11a56b68f9c",
+    "translation_source_sha256": "0d51176754961205b8b06ad14c92079fbce8d4d6de7a3d071811ac6f3ff399d5",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T350",
@@ -41935,17 +42625,44 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Драгиша Лапчевић — Наше окупационо поробљавање.txt",
     "sr_path": "corpus/sr/T350.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T350.txt",
     "words": 561,
     "chars": 3334,
     "bytes": 5865,
     "sha256": "d02457039f62e021934a7f664ee993712a48443fe8d90295d84da3577af54989",
     "source_sha256": "d02457039f62e021934a7f664ee993712a48443fe8d90295d84da3577af54989",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "occupation",
+        "note": "Serbia was occupied by the Central Powers from late 1915 until liberation in 1918 during the First World War."
+      },
+      {
+        "term": "regions across the former border",
+        "note": "Prečanski krajevi: South Slavic territories formerly under Austria-Hungary, across the Sava and Danube from the prewar Kingdom of Serbia."
+      },
+      {
+        "term": "Milić Radovanović",
+        "note": "Serbian economist (1860–1936), professor of political economy at the University of Belgrade and twice minister of finance; his study La Serbie économique (1914–1918) assessed Serbia’s wartime material losses.",
+        "source_url": "https://8neimara.unilib.rs/милић-ј-радовановић/"
+      },
+      {
+        "term": "Miloš Savčić",
+        "note": "Serbian engineer and industrialist (1865–1941), active in postwar economic reconstruction.",
+        "source_url": "https://www.rts.rs/lat/vesti/srbija-danas/6100944/-milos-savcic-jedan-od-najistaknutijih-i-najpoznatijih-svilajncanina-u-istoriji.html"
+      },
+      {
+        "term": "piece of paper bearing interest",
+        "note": "Lapčević is referring to the war-damage compensation securities issued by the state and their low resale value, rather than cash reimbursement for wartime destruction."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "72b5b25d6617a9faa323bbd56d3d8614046f5657b353b0c9e578f60accb59ee1",
+    "translation_source_sha256": "d02457039f62e021934a7f664ee993712a48443fe8d90295d84da3577af54989",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T351",
@@ -41985,17 +42702,43 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Петар Кочић — Чиновничко питање.txt",
     "sr_path": "corpus/sr/T351.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T351.txt",
     "words": 505,
     "chars": 3164,
     "bytes": 5688,
     "sha256": "a729501d7df8beb2a22cf5f15789e86257101c0d703c7646c1e9a425a78b9892",
     "source_sha256": "a729501d7df8beb2a22cf5f15789e86257101c0d703c7646c1e9a425a78b9892",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "imperial gendarmes",
+        "note": "The Austro-Hungarian gendarmerie was the uniformed police force in occupied and later annexed Bosnia and Herzegovina."
+      },
+      {
+        "term": "colonial officialdom",
+        "note": "Austro-Hungarian occupation began in 1878; the speech dates from 1910, shortly after the Bosnia-Herzegovina Diet was established. Kočić uses “colonial” as a political criticism of administration by outside officials."
+      },
+      {
+        "term": "Assicurazioni Generali",
+        "note": "Insurance company established in Trieste in 1831; Trieste was then part of the Habsburg monarchy."
+      },
+      {
+        "term": "Burián",
+        "note": "István Burián (1851–1922), Austro-Hungarian politician and joint minister of finance between 1903 and 1912, responsible for the administration of Bosnia and Herzegovina.",
+        "source_url": "https://parlament.ba/Content/Read/179?lang=en"
+      },
+      {
+        "term": "delegations",
+        "note": "The parliamentary delegations of the Austrian and Hungarian halves of Austria-Hungary dealt with common imperial affairs and budgets."
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "390ce4f30db884c2db0e44bb0c6fb2de7d4ac5f83200ee4c7a6e002977f5902b",
+    "translation_source_sha256": "a729501d7df8beb2a22cf5f15789e86257101c0d703c7646c1e9a425a78b9892",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T352",
@@ -42173,17 +42916,40 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Петар Кочић — Изјава о раду Сабора.txt",
     "sr_path": "corpus/sr/T354.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T354.txt",
     "words": 566,
     "chars": 3216,
     "bytes": 5801,
     "sha256": "bb682be8070589ff1bfcfc643d5f68021616bb68ec0baa7d661e71b259e9bb10",
     "source_sha256": "bb682be8070589ff1bfcfc643d5f68021616bb68ec0baa7d661e71b259e9bb10",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Burián",
+        "note": "István Burián (1851–1922), joint minister of finance of Austria-Hungary (1903–1912), with responsibility for administering Bosnia and Herzegovina.",
+        "source_url": "https://parlament.ba/Content/Read/179?lang=en"
+      },
+      {
+        "term": "mejlis",
+        "note": "Here the Ottoman-derived word for a council is used polemically to suggest a consultative assembly subordinated to the executive."
+      },
+      {
+        "term": "Landtag",
+        "note": "German term for a territorial or provincial diet, used here to distinguish the Bosnian-Herzegovinian assembly from a sovereign national parliament."
+      },
+      {
+        "term": "confessional electoral system",
+        "note": "The 1910 constitutional arrangements for Bosnia and Herzegovina allocated seats in the Diet in part by religious affiliation and through electoral curiae.",
+        "source_url": "https://parlament.ba/Content/Read/179?lang=en"
+      }
+    ],
     "ocr_uncertain": true,
-    "historical_script": false
+    "historical_script": false,
+    "translation_sha256": "7b99426935f26046b2bcf8e6a9e029bf3e3f8a0a4d114f27e4654a47c4f5f675",
+    "translation_source_sha256": "bb682be8070589ff1bfcfc643d5f68021616bb68ec0baa7d661e71b259e9bb10",
+    "translation_attribution": "Complete machine translation of the Serbian text (ChatGPT).",
+    "translation_attribution_sr": "Целовит машински превод српског текста (ChatGPT)."
   },
   {
     "id": "T355",
