@@ -45731,17 +45731,64 @@
     "bytes": 29133,
     "sha256": "a35fd019f6a9c7254fa7d160f9573bf48ef221194a53b262d65e2f168833b343",
     "source_sha256": "a35fd019f6a9c7254fa7d160f9573bf48ef221194a53b262d65e2f168833b343",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Tsarevich Constantine",
+        "note": "Constantine Pavlovich had privately renounced succession; uncertainty over the succession on Alexander I's death led to the succession crisis of 1825."
+      },
+      {
+        "term": "14/26 December 1825",
+        "note": "The dual date reflects the Julian calendar used in imperial Russia and the Gregorian calendar used in much of Europe."
+      },
+      {
+        "term": "Great Assembly",
+        "note": "The Decembrist constitutional plans used this expression for a national constituent body empowered to establish a new political order."
+      },
+      {
+        "term": "M. N. Pokrovsky",
+        "note": "Mikhail Pokrovsky (1868–1932), Soviet Marxist historian, helped direct early Soviet archival and historical institutions."
+      },
+      {
+        "term": "Northern Secret Society",
+        "note": "One of the principal clandestine Decembrist organisations, based in St Petersburg; a distinct Southern Society operated in the empire's south."
+      },
+      {
+        "term": "Nikita Muravyov",
+        "note": "Decembrist constitutional theorist whose projects proposed representative institutions and limitations on monarchical power, rather than Pestel's republican programme."
+      },
+      {
+        "term": "Ryleyev",
+        "note": "Kondraty Ryleyev (1795–1826), poet associated with Russian Romanticism and the Northern Society."
+      },
+      {
+        "term": "A. Pokrovsky",
+        "note": "The review elsewhere calls the editor M. N. Pokrovsky; the initial here appears inconsistent in the source and is retained rather than silently corrected."
+      },
+      {
+        "term": "Marxist Russian History",
+        "note": "A reference to Pokrovsky's influential interpretation of Russia's past through social and economic relations, much debated in Soviet historiography."
+      },
+      {
+        "term": "jubilee postage stamps",
+        "note": "The Soviet centenary commemorations of 1925 also appropriated the Decembrists as precursors in an official history of revolution."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "id": "T378",
-    "en_path": null,
+    "en_path": "corpus/en/T378.txt",
     "filename": "01 Full texts/Алексеј Јелачић — Истрага противу Декембриста.txt",
     "status": "Complete authorial text in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
-    "type_sr": "Kritički-prikaz"
+    "type_sr": "Kritički-prikaz",
+    "translation_sha256": "7b4abed0057a2fa3491918933fcf98b57005f077074c2e2c879a1faeb1dc5271",
+    "translation_source_sha256": "a35fd019f6a9c7254fa7d160f9573bf48ef221194a53b262d65e2f168833b343",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "author_sr": "Симо Матавуљ",
@@ -45832,20 +45879,69 @@
     "bytes": 47120,
     "sha256": "9de8891fcee01d09d5db48beb8dc98f3d9c42fc917b103e03694a959fd7a53ec",
     "source_sha256": "9de8891fcee01d09d5db48beb8dc98f3d9c42fc917b103e03694a959fd7a53ec",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "ancestral northern homeland",
+        "note": "Early twentieth-century accounts of Slavic migrations relied heavily on linguistic and medieval textual evidence; geographical and tribal reconstructions are historical hypotheses, not established modern ethnic boundaries."
+      },
+      {
+        "term": "Antes, Dulebes, Buzhans, Smolyans and Polans",
+        "note": "Names of early medieval groups recorded in chronicles, whose relationships to later national communities should not be treated as continuous or straightforward."
+      },
+      {
+        "term": "Draguvites, Sagudates, Belegezites, Baiunites, Berzites",
+        "note": "Early medieval Slavic groups attested primarily in Byzantine accounts of settlement in the Balkans."
+      },
+      {
+        "term": "župas",
+        "note": "Territorial districts centred on a local administrative community, a historical unit in medieval South Slavic polities."
+      },
+      {
+        "term": "Pontic Huns or Bulgars",
+        "note": "The author uses older ethnographic terminology for the Bulgar groups that established a polity in the eastern Balkans; modern scholarship does not treat Huns and Bulgars as interchangeable."
+      },
+      {
+        "term": "raya",
+        "note": "Ottoman reaya, a category of tax-paying subjects, often used locally to mean Christian subjects; not an ethnic designation."
+      },
+      {
+        "term": "krsno ime",
+        "note": "The celebration of a family's patron saint, commonly known today as slava; historically transmitted through households and lineages."
+      },
+      {
+        "term": "Rascians (Rasciani, Ratzen, ráczok",
+        "note": "Medieval and early modern names for Serbs in Latin, German and Hungarian records, derived from Raška/Ras rather than modern territorial borders."
+      },
+      {
+        "term": "French Revolution",
+        "note": "Ivić uses 1789 as a watershed in political nationality, contrasting modern national identities with earlier confessional and estate-based labels; this is his historical interpretation."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/osrpskomihrvatsk00iviauoft",
     "facsimile_local_path": "theoria_work/source-leads/criticism-next/ivic-1922.pdf",
     "scan_verification": "University of Toronto original scan obtained; first and final text paragraphs agree with digital transcription. Uncollated spelling and historical OCR caveat retained.",
     "id": "T380",
-    "en_path": null,
+    "en_path": "corpus/en/T380.txt",
     "filename": "01 Full texts/Алекса Ивић — О српском и хрватском имену.txt",
     "status": "Complete authorial text in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
-    "type_sr": "Monografija"
+    "type_sr": "Monografija",
+    "sr_reading_path": "corpus/sr_reading/T380.txt",
+    "reading_sha256": "e6a6173bd2074b7c3078a04a2d328403b4a56f2aa26495f64a351ad9cd49caf3",
+    "reading_words": 4251,
+    "reading_chars": 26785,
+    "reading_bytes": 47136,
+    "reading_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/74908",
+    "translation_sha256": "7b1e3a95bed2060204d9bc35d2a6742aecb1ba2a741b41f7a2a8ad8337e899c6",
+    "translation_source_sha256": "e6a6173bd2074b7c3078a04a2d328403b4a56f2aa26495f64a351ad9cd49caf3",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "author_sr": "Јован Цвијић",
@@ -45853,7 +45949,7 @@
     "death": 1927,
     "title_sr": "Принципи и методе за израду етнографске карте Балканског полуострва",
     "title_latn": "Principi i metode za izradu etnografske karte Balkanskog poluostrva",
-    "title_en": "Principles and Methods for Drawing Up an Ethnographic Map of the Balkan Peninsula",
+    "title_en": "Principles and Methods for Making an Ethnographic Map of the Balkan Peninsula",
     "date_or_collection": "1907",
     "chronology_year": 1907,
     "category": "Human geography",
@@ -45871,12 +45967,89 @@
     "raw_source_kind": "historical_scan_OCR",
     "reading_scope": "Complete independent authorial article in cited digital source; original illustrations available in scan.",
     "reading_scope_sr": "Целовит самостални ауторски рад према наведеном извору; илустрације у скенираном издању.",
-    "editorial_status": "digital_transcription_light_cleanup",
+    "editorial_status": "localized_facsimile_collation_pending_full_review",
     "rights": "Historical authorial text of 1923 or earlier; subsequent editorial material excluded.",
     "rights_sr": "Историјски ауторски текст до 1923. године; без савремених редакторских додатака.",
     "sha256": "6ba7c2e75166c9a2fb53f8c4512dbade3ba4496f3952d1377dadea59d2e41a86",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Ami Boué",
+        "note": "Austrian-born geologist and traveller (1794–1881), author of La Turquie d’Europe (1840) and an influential early ethnographic map of the Ottoman Balkans."
+      },
+      {
+        "term": "Kiepert",
+        "note": "Heinrich Kiepert (1818–1899), German geographer and cartographer, author of widely used nineteenth-century maps of the Balkans."
+      },
+      {
+        "term": "Weigand",
+        "note": "Gustav Weigand (1860–1930), German linguist and Balkan ethnographer, noted particularly for studies of Aromanians and Balkan languages."
+      },
+      {
+        "term": "Monastir vilayet",
+        "note": "An Ottoman province named after Monastir, now Bitola in North Macedonia; its territory included areas in present-day Albania, Greece and North Macedonia."
+      },
+      {
+        "term": "Hahn",
+        "note": "Johann Georg von Hahn (1811–1869), Austrian diplomat and early scholar of Albanian language and culture."
+      },
+      {
+        "term": "Italian Geographical Congress",
+        "note": "Published in 1907 in the Dubrovnik periodical Srđ and also in Italian in the proceedings of the congress."
+      },
+      {
+        "term": "Macedonian Slavs",
+        "note": "The classification reflects Cvijić's 1907 ethnographic and political framework. Macedonians are recognised today as a distinct national group and Macedonian is a standard South Slavic language."
+      },
+      {
+        "term": "rightless rayah",
+        "note": "Ottoman reaya was the tax-paying subject population, historically including Muslims and non-Muslims. The author uses the polemical Balkan term chiefly for subjugated Christians."
+      },
+      {
+        "term": "Patriarchate",
+        "note": "The Ecumenical Patriarchate of Constantinople administered Orthodox churches and schools in many disputed Ottoman Balkan regions. Church affiliation was often tied to competing national movements."
+      },
+      {
+        "term": "Exarchate",
+        "note": "The Bulgarian Exarchate, established in 1870, organised Bulgarian-language churches and schools; its rivalry with the Patriarchate was central to the Macedonian question."
+      },
+      {
+        "term": "family patron saint's feast",
+        "note": "Slava, the annual celebration of a household’s patron saint, is a significant Serbian Orthodox familial custom, also present in neighbouring communities."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "Historical Serbian political-geographical term for Ottoman lands linked to medieval Serbian statehood, particularly Kosovo and adjacent territories. It is not a modern administrative designation."
+      },
+      {
+        "term": "Arnautaši",
+        "note": "Historical term used by some Serbian ethnographers for people they considered Albanianised Serbs. These claims reflect the disputes of the author's time, not present-day identity assignments."
+      },
+      {
+        "term": "Yastrebov",
+        "note": "Ivan Stepanovich Yastrebov (1839–1894), Russian diplomat and ethnographer, served as consul in Prizren and collected South Slavic folk traditions."
+      },
+      {
+        "term": "Islamised Serbs of Bosnia and Herzegovina",
+        "note": "Cvijić’s terminology reflects contested period accounts of national affiliation. Contemporary Bosniaks are a distinct recognised national community."
+      },
+      {
+        "term": "Pomaks, Torbeši and Čitaci",
+        "note": "Historical regional terms for diverse Muslim communities in the Balkans, with varying languages and self-identifications, not a single modern national group."
+      },
+      {
+        "term": "Tosks",
+        "note": "The southern Albanian ethnolinguistic group, associated with the Tosk dialect of Albanian."
+      },
+      {
+        "term": "Serbs and Croats",
+        "note": "The author's one-people thesis belongs to the history of South Slav intellectual and political unification. Serbs and Croats today are distinct recognised peoples; contemporary standard languages are closely related."
+      },
+      {
+        "term": "southern Hungary",
+        "note": "In 1907 the Banat and neighbouring regions were part of the Kingdom of Hungary within Austria-Hungary. Their populations and boundaries changed during the twentieth century."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "edition_additional_urls": [
@@ -45885,8 +46058,8 @@
     "facsimile_url": "https://archive.org/download/govoriilanci0000cvij/govoriilanci0000cvij.pdf#page=63",
     "id": "T381",
     "sr_path": "corpus/sr/T381.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T381.txt",
+    "translation_status": "complete",
     "words": 2109,
     "chars": 13637,
     "bytes": 24796,
@@ -45899,7 +46072,19 @@
     "chronology_label_en": "1907",
     "chronology_basis": "first edition",
     "chronology_source_url": "https://archive.org/details/govoriilanci0000cvij",
-    "raw_source_incomplete": false
+    "raw_source_incomplete": false,
+    "sr_reading_path": "corpus/sr_reading/T381.txt",
+    "reading_sha256": "0db0f1f6f7be2494765cb7fab5fd8205dd57831eb90e3e0485b21a93d5543be3",
+    "reading_words": 2091,
+    "reading_chars": 13539,
+    "reading_bytes": 24588,
+    "reading_source_url": "https://archive.org/details/govoriilanci0000cvij",
+    "translation_sha256": "18b299628c24c244cf03119cdaca1c150b2f70ef6bbe3c8cb7cee573ee02e89b",
+    "translation_source_sha256": "0db0f1f6f7be2494765cb7fab5fd8205dd57831eb90e3e0485b21a93d5543be3",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "author_sr": "Јован Цвијић",
@@ -46026,8 +46211,8 @@
     "acquisition_status": "full_text",
     "source_url": "https://archive.org/details/govoriilanci0000cvij",
     "source_edition": "Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174",
-    "edition_reference_sr": "Јован Цвијић, Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174.",
-    "edition_reference_en": "Jovan Cvijić, Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174.",
+    "edition_reference_sr": "Јован Цвијић, Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174. Из списа: Југословенска Демократска Лига. Женева, јануар 1919.",
+    "edition_reference_en": "Jovan Cvijić, Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174. From the pamphlet The Yugoslav Democratic League, Geneva, January 1919.",
     "edition_reference_source_url": "https://archive.org/details/govoriilanci0000cvij",
     "raw_source_url": "https://archive.org/details/govoriilanci0000cvij",
     "raw_source_kind": "historical_scan_OCR",
@@ -46038,7 +46223,44 @@
     "rights_sr": "Историјски ауторски текст до 1923. године; без савремених редакторских додатака.",
     "sha256": "a30bd9387cd2ee4e584303fb0e9240a4d02d9131066de5d79446becb5edfd971",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "peace congress",
+        "note": "The Paris Peace Conference opened in January 1919. The Kingdom of Serbs, Croats and Slovenes had been proclaimed on 1 December 1918, although frontiers were still under negotiation."
+      },
+      {
+        "term": "Moravian Serbia",
+        "note": "Cvijić uses this for the pre-Balkan-Wars core of Serbia, centred on the Morava valleys. His demographic figures reflect contemporary estimates, not a modern demographic reconstruction."
+      },
+      {
+        "term": "cultural and national whole",
+        "note": "The author advances the contemporary idea of Yugoslav cultural and national unity, a 1919 political conception rather than a description of present national identities."
+      },
+      {
+        "term": "Gorizia and Istria",
+        "note": "Former Habsburg regions claimed by Italy and the new South Slav state. The Treaty of Rapallo in 1920 settled much of their disputed frontier in Italy’s favour."
+      },
+      {
+        "term": "Vardar Serbia",
+        "note": "Contemporary Serbian term for former Ottoman lands acquired in the Balkan Wars, including much of present-day North Macedonia."
+      },
+      {
+        "term": "Constituent Assembly",
+        "note": "Elected in November 1920, the Assembly adopted the Vidovdan Constitution on 28 June 1921 after disputes over centralism and federalism."
+      },
+      {
+        "term": "agrarian question",
+        "note": "The kingdom inherited diverse land-tenure systems, including feudal remnants in Bosnia and Herzegovina and former Ottoman territories; agrarian reform began in 1919."
+      },
+      {
+        "term": "French expression illegible in the digital transcription",
+        "note": "The OCR is corrupt at this phrase; the printed original must be checked before restoration."
+      },
+      {
+        "term": "League of Nations",
+        "note": "The projected international organisation formally established in 1920 under the Covenant of the Treaty of Versailles."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "edition_additional_urls": [
@@ -46047,8 +46269,8 @@
     "facsimile_url": "https://archive.org/download/govoriilanci0000cvij/govoriilanci0000cvij.pdf#page=174",
     "id": "T384",
     "sr_path": "corpus/sr/T384.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T384.txt",
+    "translation_status": "complete",
     "words": 2031,
     "chars": 12831,
     "bytes": 23338,
@@ -46061,7 +46283,19 @@
     "chronology_label_en": "1919",
     "chronology_basis": "first edition",
     "chronology_source_url": "https://archive.org/details/govoriilanci0000cvij",
-    "raw_source_incomplete": false
+    "raw_source_incomplete": false,
+    "sr_reading_path": "corpus/sr_reading/T384.txt",
+    "reading_sha256": "482b2568c59fcc0e31c569f9462daf8de63f553552237c418cd02533a3f98f74",
+    "reading_words": 2022,
+    "reading_chars": 12764,
+    "reading_bytes": 23224,
+    "reading_source_url": "https://archive.org/details/govoriilanci0000cvij",
+    "translation_sha256": "d3dc8cca52d11a30318fdb4ba0606e00a42faa44185ce531cd2f1a37a2caa44a",
+    "translation_source_sha256": "482b2568c59fcc0e31c569f9462daf8de63f553552237c418cd02533a3f98f74",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "author_sr": "Марко Цар",
@@ -46099,19 +46333,58 @@
     "bytes": 20563,
     "sha256": "3f41acebfe812a6a7a077aed7b069ebefb67f183cd3773eb972b07cc74c4f797",
     "source_sha256": "3f41acebfe812a6a7a077aed7b069ebefb67f183cd3773eb972b07cc74c4f797",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Magna Graecia",
+        "note": "Ancient Greek settlements in southern Italy and Sicily, whose cultural influence preceded Roman conquest."
+      },
+      {
+        "term": "Graecia capta ferum victorem cepit et artes",
+        "note": "Horace, Epistles II.1.156–157; the Latin passage illustrates the Roman reception of Greek culture after conquest."
+      },
+      {
+        "term": "Civis romanus sum",
+        "note": "A declaration of Roman citizenship, associated with the legal privileges and protection afforded citizens; Car contrasts political status with cultural prestige."
+      },
+      {
+        "term": "Normans conquered present-day England",
+        "note": "The Norman Conquest of 1066 introduced a French-speaking high aristocracy; later linguistic assimilation produced a substantial French lexical contribution to English."
+      },
+      {
+        "term": "the very state in which we live",
+        "note": "Car was writing in the Habsburg monarchy before the First World War; the reference is to Austria-Hungary rather than the later Yugoslav state."
+      },
+      {
+        "term": "Hungary and Bohemia",
+        "note": "Distinct historic lands of the Habsburg monarchy, invoked here as societies whose developed national cultures resisted German cultural and political dominance."
+      },
+      {
+        "term": "Russified",
+        "note": "The author refers to the spread of Russian language and institutions within the multiethnic Russian Empire; the surrounding account reflects his era's assumptions about cultural hierarchy."
+      },
+      {
+        "term": "national unification",
+        "note": "The nineteenth-century political unifications of Italy and Germany (completed principally in 1870–1871), invoked as models of the political role of literature."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
     "parent_publication": "Nacionalni duh u literaturi i umjetnosti (1914)",
     "id": "T385",
-    "en_path": null,
+    "en_path": "corpus/en/T385.txt",
     "filename": "01 Full texts/Марко Цар — Литература и народност.txt",
     "status": "Complete authorial text in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
-    "type_sr": "Esej"
+    "type_sr": "Esej",
+    "translation_sha256": "2757b252d8f97a07a8d28e1d858e7f65f23b3e97b75cb575b6824beb98a8bf10",
+    "translation_source_sha256": "3f41acebfe812a6a7a077aed7b069ebefb67f183cd3773eb972b07cc74c4f797",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "author_sr": "Марко Цар",
@@ -46149,19 +46422,62 @@
     "bytes": 14153,
     "sha256": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
     "source_sha256": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Branimir Livadić",
+        "note": "Croatian writer and literary critic (1871–1949), editor of Savremenik, whose article prompted Car's defence of national literary identity."
+      },
+      {
+        "term": "Savremenik",
+        "note": "Zagreb literary periodical launched in 1906 by the Society of Croatian Writers."
+      },
+      {
+        "term": "Sarajevo Narod",
+        "note": "Serbian-language political and cultural newspaper in Sarajevo, cited within the Habsburg Bosnian public sphere before 1914."
+      },
+      {
+        "term": "Letopis Matice srpske",
+        "note": "The literary and scholarly periodical founded in 1824, closely associated with Matica srpska; Car refers readers to his own 1911 article."
+      },
+      {
+        "term": "Parnassus and the Capitoline Hill",
+        "note": "Classical symbolic locations: the mountain linked with the Muses and poetry, and a central sacred and political site of Rome; Car criticises superficial literary classicism."
+      },
+      {
+        "term": "S. Sighele",
+        "note": "Scipio Sighele (1868–1913), Italian criminologist and social theorist, whose critique of cultural homogenisation Car adopts."
+      },
+      {
+        "term": "reaction against international socialism",
+        "note": "Refers to the Italian nationalist milieu before the First World War, especially the movement crystallising in the Italian Nationalist Association in 1910."
+      },
+      {
+        "term": "Sainte-Beuve",
+        "note": "French critic Charles-Augustin Sainte-Beuve (1804–1869), known for interpreting literary works in their historical and biographical contexts."
+      },
+      {
+        "term": "first books of the Aeneid",
+        "note": "Virgil's epic consciously reworked Homeric models in a Roman account of origins and destiny; Car makes it an example of adaptation rather than mere imitation."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
     "parent_publication": "Nacionalni duh u literaturi i umjetnosti (1914)",
     "id": "T386",
-    "en_path": null,
+    "en_path": "corpus/en/T386.txt",
     "filename": "01 Full texts/Марко Цар — Народна књижевност и „национализам“.txt",
     "status": "Complete authorial text in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
-    "type_sr": "Esej"
+    "type_sr": "Esej",
+    "translation_sha256": "b52614fed0e80ddb3470b5ac6d1f981ad9aec901c6fcc551fe94bcb98c53c2dc",
+    "translation_source_sha256": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "author_sr": "Марко Цар",
@@ -46199,19 +46515,58 @@
     "bytes": 22693,
     "sha256": "7fdec223f39b50cc23c1ff7f46ca3ee0a6e8850a940bfb11f7dcd93a3140d977",
     "source_sha256": "7fdec223f39b50cc23c1ff7f46ca3ee0a6e8850a940bfb11f7dcd93a3140d977",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "recent upsurge of our people",
+        "note": "Writing before the First World War and after the Balkan Wars of 1912–13, Car speaks of renewed Serbian and South Slav national consciousness in that geopolitical setting."
+      },
+      {
+        "term": "Slav identity",
+        "note": "Yugoslav artistic solidarity was actively promoted in exhibitions and associations before the creation of the Kingdom of Serbs, Croats and Slovenes in 1918."
+      },
+      {
+        "term": "spiritual solidarity",
+        "note": "Car distinguishes shared historical culture, traditions and collective outlook from biological descent; this is his conception of nationality, not a neutral sociological definition."
+      },
+      {
+        "term": "age of Pericles",
+        "note": "Fifth-century BCE Athens, conventionally associated with a flowering of civic monumental architecture and sculpture; Car treats the period as emblematic of national artistic expression."
+      },
+      {
+        "term": "Greek and the Egyptian",
+        "note": "Comparison of artistic cultures is a characteristic method of nineteenth-century national aesthetics; Car's emphasis on national psychology reflects the intellectual assumptions of his era."
+      },
+      {
+        "term": "Egyptian column",
+        "note": "Ancient Egyptian architecture often adapted vegetal forms, including lotus and papyrus motifs, to capitals and columns; Car contrasts such conventions with Greek architecture."
+      },
+      {
+        "term": "Serbo-Croatian, Slovene, Bulgarian",
+        "note": "Car uses contemporary territorial and linguistic categories for South Slavic artistic activity. The placement of Bulgarian art shows that his wider Slav community is not identical to the post-1918 Yugoslav state's borders."
+      },
+      {
+        "term": "folk poetry",
+        "note": "The nineteenth-century literary canon treated orally transmitted Serbian epic and lyric poetry as foundational evidence for national literary and artistic capacities, particularly through Vuk Karadžić's collections."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
     "parent_publication": "Nacionalni duh u literaturi i umjetnosti (1914)",
     "id": "T387",
-    "en_path": null,
+    "en_path": "corpus/en/T387.txt",
     "filename": "01 Full texts/Марко Цар — Национална умјетност.txt",
     "status": "Complete authorial text in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
-    "type_sr": "Esej"
+    "type_sr": "Esej",
+    "translation_sha256": "ee1fc85f11e0151144f5b011cdac040bbde04179d0eda60dc1940135b6051a68",
+    "translation_source_sha256": "7fdec223f39b50cc23c1ff7f46ca3ee0a6e8850a940bfb11f7dcd93a3140d977",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "slug": "djordjevic-pregled",
@@ -46312,14 +46667,35 @@
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1944. Original publication only; no contemporary editorial material.",
     "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
     "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Seminar of Ethnology",
+        "note": "Here ‘seminar’ denotes the university’s academic teaching and research unit, rather than an individual class."
+      },
+      {
+        "term": "anthropogeographical",
+        "note": "Anthropogeography, influential in the Serbian geographical school associated with Jovan Cvijić, studied relations between human communities and their physical environment."
+      },
+      {
+        "term": "Nikola Zega",
+        "note": "Nikola Zega (1863–1940), ethnographer and director of the Ethnographic Museum in Belgrade, was a contributor to the study of traditional material culture."
+      },
+      {
+        "term": "Academy of Sciences",
+        "note": "The Serbian Royal Academy, predecessor of the Serbian Academy of Sciences and Arts (SANU)."
+      },
+      {
+        "term": "our state",
+        "note": "The Kingdom of Serbs, Croats and Slovenes, established in 1918 and renamed the Kingdom of Yugoslavia in 1929."
+      }
+    ],
     "id": "T389",
-    "en_path": null,
+    "en_path": "corpus/en/T389.txt",
     "filename": "01 Full texts/Јован Ердељановић — Музеј и Университет.txt",
     "tier": "Core theory",
     "status": "Complete authorial text in the cited historical edition.",
@@ -46327,7 +46703,13 @@
     "chronology_label_sr": "1926",
     "chronology_label_en": "1926",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=57"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=57",
+    "translation_sha256": "4d4a07a66073541253d05dedd45c652c06921e64c8c22766e1efdf2972664bfa",
+    "translation_source_sha256": "e191327d830b66e774f52ff4649fb54ca67b58e9b66b6787d9de71fed654afa6",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "slug": "trojanovic-obelezja",
@@ -46544,14 +46926,39 @@
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1940. Original publication only; no contemporary editorial material.",
     "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
     "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Christmas Eve log",
+        "note": "The badnjak is the oak branch or log brought into Serbian households on Christmas Eve; the ritual fire is central to traditional observance."
+      },
+      {
+        "term": "Temnić",
+        "note": "A historical district of central Serbia in the Morava river region."
+      },
+      {
+        "term": "Annunciation",
+        "note": "The feast of the Annunciation (Blagovesti), observed on 7 April in the Serbian Orthodox Church under the civil calendar."
+      },
+      {
+        "term": "living fire",
+        "note": "Živa vatra, also called new fire or need-fire in comparative European folklore, is ritually kindled anew by friction rather than taken from an existing hearth."
+      },
+      {
+        "term": "sacred tree",
+        "note": "A zapis is a consecrated tree associated with communal outdoor worship and village observances, often marked with a cross."
+      },
+      {
+        "term": "Dragačevo",
+        "note": "A district in western Serbia centred on Guča."
+      }
+    ],
     "id": "T393",
-    "en_path": null,
+    "en_path": "corpus/en/T393.txt",
     "filename": "01 Full texts/Никола Зега — Воловска богомоља.txt",
     "tier": "Core theory",
     "status": "Complete authorial text in the cited historical edition.",
@@ -46559,7 +46966,13 @@
     "chronology_label_sr": "1927",
     "chronology_label_en": "1927",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=20"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=20",
+    "translation_sha256": "5d3527f87cc454c1d87ab1ab8a12ccf35abc262f46a215c21560ce0f850a2740",
+    "translation_source_sha256": "a8c7f2c5db48e5998eb26290f9cfb1412940460fef9849a5e55c5207bba3508a",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "slug": "trojanovic-problemi",
@@ -46660,14 +47073,43 @@
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1944. Original publication only; no contemporary editorial material.",
     "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
     "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Cook's first voyage",
+        "note": "James Cook’s 1768–1771 Pacific expedition aboard the Endeavour generated major European collections of Pacific objects."
+      },
+      {
+        "term": "elder Forster",
+        "note": "Johann Reinhold Forster (1729–1798), naturalist on Cook’s second Pacific voyage, accompanied by his son Georg Forster."
+      },
+      {
+        "term": "Baron Asch",
+        "note": "Georg Thomas von Asch (1729–1807), physician in Russian imperial service and major donor to the University of Göttingen."
+      },
+      {
+        "term": "Great Ocean",
+        "note": "The historical geographical designation here means the Pacific Ocean."
+      },
+      {
+        "term": "Sandwich, Society, Friendly and Marquesas Islands",
+        "note": "The Sandwich Islands are Hawaiʻi and the Friendly Islands are Tonga; the Society and Marquesas Islands are in present-day French Polynesia."
+      },
+      {
+        "term": "Samoyeds",
+        "note": "Historical collective name for Samoyedic-speaking Indigenous peoples of northern Eurasia; modern usage favours specific peoples’ names, such as Nenets."
+      },
+      {
+        "term": "Blumenbach's collection",
+        "note": "Johann Friedrich Blumenbach (1752–1840), anatomist and natural historian at Göttingen. His human remains collection belongs to the history of racial anthropology; such classifications are not accepted as biological racial categories today."
+      }
+    ],
     "id": "T395",
-    "en_path": null,
+    "en_path": "corpus/en/T395.txt",
     "filename": "01 Full texts/Тихомир Ђорђевић — Етнографски музеј у Гетингену 1819. године.txt",
     "tier": "Core theory",
     "status": "Complete authorial text in the cited historical edition.",
@@ -46675,7 +47117,13 @@
     "chronology_label_sr": "1927",
     "chronology_label_en": "1927",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=83"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=83",
+    "translation_sha256": "f6c19085920026ed8bebda0336e17ace6ff06328b52f333aadd1fe85fc1318e3",
+    "translation_source_sha256": "bb75b3407acf4aea0a962c1cebb1adc76e37e51c6b41cdda6718fdbedc899128",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "slug": "mijatovic-resava-obicaji",
@@ -46775,15 +47223,40 @@
     "raw_source_incomplete": false,
     "ocr_uncertain": true,
     "historical_script": false,
-    "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "editorial_status": "localized_facsimile_collation_pending_full_review",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1946. Original publication only; no contemporary editorial material.",
     "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
     "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "bast",
+        "note": "Fibrous material from the inner bark of trees, especially lime trees, used to make cord and straps."
+      },
+      {
+        "term": "mountain dairy stations",
+        "note": "Seasonal mountain dwellings and dairy-production sites associated with pastoral transhumance, known in Serbian as stanovi."
+      },
+      {
+        "term": "Karađorđe",
+        "note": "Đorđe Petrović (1762–1817), leader of the First Serbian Uprising, begun in 1804."
+      },
+      {
+        "term": "1877",
+        "note": "The year Serbia entered its second war against the Ottoman Empire in the context of the Russo-Turkish War of 1877–1878."
+      },
+      {
+        "term": "rakija",
+        "note": "A distilled fruit spirit, particularly plum brandy, widely produced in Serbia and other Balkan regions."
+      },
+      {
+        "term": "Levač",
+        "note": "Historical district in central Serbia between the Great Morava and Gledić Mountains."
+      }
+    ],
     "id": "T397",
-    "en_path": null,
+    "en_path": "corpus/en/T397.txt",
     "filename": "01 Full texts/Станоје Мијатовић — Нешто о домаћем посуђу.txt",
     "tier": "Core theory",
     "status": "Complete authorial text in the cited historical edition.",
@@ -46791,7 +47264,19 @@
     "chronology_label_sr": "1928",
     "chronology_label_en": "1928",
     "chronology_basis": "first edition",
-    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-3-godina-19281.pdf#page=75"
+    "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-3-godina-19281.pdf#page=75",
+    "sr_reading_path": "corpus/sr_reading/T397.txt",
+    "reading_sha256": "0afd36630a091094af31e89349257f55c30f261b9d255b6d980695784cfb5a36",
+    "reading_words": 1503,
+    "reading_chars": 8406,
+    "reading_bytes": 14418,
+    "reading_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-3-godina-19281.pdf#page=75",
+    "translation_sha256": "f9fad21a3e0a56a257a27a8a2749ef8ee434884245237593efb48410779feef0",
+    "translation_source_sha256": "0afd36630a091094af31e89349257f55c30f261b9d255b6d980695784cfb5a36",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
   },
   {
     "slug": "mijatovic-nosnja",
@@ -46908,5 +47393,63 @@
     "chronology_label_en": "1930",
     "chronology_basis": "first edition",
     "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-5-godina-19303.pdf#page=19"
+  },
+  {
+    "id": "T400",
+    "author_sr": "Тихомир Ђорђевић",
+    "author_latn": "Tihomir Đorđević",
+    "birth": 1868,
+    "death": 1944,
+    "author_source_url": "https://www.sanu.ac.rs/izlozba-bsanu-tihomir-djordjevic/",
+    "title_sr": "Коса у Јужних Словена",
+    "title_latn": "Kosa u Južnih Slovena",
+    "title_en": "Hair among the South Slavs",
+    "date_or_collection": "1926",
+    "chronology_year": 1926,
+    "chronology_label_sr": "1926",
+    "chronology_label_en": "1926",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_503213A8C15CEEB4F53E0175589EF06C",
+    "tier": "Core theory",
+    "category": "Ethnology and folklore",
+    "type": "studija",
+    "type_sr": "Studija",
+    "type_en": "Study",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial text in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст према наведеном издању.",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_503213A8C15CEEB4F53E0175589EF06C",
+    "raw_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_503213A8C15CEEB4F53E0175589EF06C",
+    "source_edition": "Tihomir R. Gjorgjević, Kosa u Južnih Slovena. Zagreb: Tipografija D. D., 1926, 26 str. Poseban otisak iz Narodne Starine.",
+    "edition_reference_sr": "Тихомир Р. Ђорђевић, Коса у Јужних Словена. Загреб: Типографија Д. Д., 1926, 26 стр. Посебан отисак из „Народне старине“.",
+    "edition_reference_en": "Tihomir R. Đorđević, Hair among the South Slavs. Zagreb: Tipografija D. D., 1926, 26 pp. Offprint from Narodna starina.",
+    "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_503213A8C15CEEB4F53E0175589EF06C",
+    "raw_source_kind": "historical_scan_OCR",
+    "page_range": "3–26",
+    "pdf_physical_pages": [
+      5,
+      28
+    ],
+    "source_sha256": "c7fdf2f4d70bbaea6416c1941d06a1a08c8bb8895f908cc459f655baa1a8e0be",
+    "sha256": "c7fdf2f4d70bbaea6416c1941d06a1a08c8bb8895f908cc459f655baa1a8e0be",
+    "sr_path": "corpus/sr/T400.txt",
+    "en_path": "",
+    "source_language": "sr",
+    "original_script": "Latn",
+    "historical_script": false,
+    "translation_status": "not_started",
+    "raw_source_incomplete": false,
+    "ocr_uncertain": true,
+    "editorial_status": "fresh_ocr_light_cleanup",
+    "rights": "Historical 1926 original offprint, author died 1944; National Library of Serbia source.",
+    "rights_sr": "Историјски ауторски текст према наведеном извору Народне библиотеке Србије.",
+    "reading_scope": "Complete authorial text, all 24 numbered text pages, 22 illustration captions, all 65 original author notes retained and linked; facsimile supplies illustrations. Original Latin script.",
+    "reading_scope_sr": "Целокупан ауторски текст, све 24 стране, 22 натписа уз илустрације и свих 65 изворних напомена, са повезаним ознакама; илустрације су у факсимилу. Изворна латиница.",
+    "filename": "01 Full texts/Тихомир Ђорђевић — Коса у Јужних Словена.txt",
+    "words": 4923,
+    "chars": 29127,
+    "bytes": 30350,
+    "notes_sr": [],
+    "notes_en": []
   }
 ]
