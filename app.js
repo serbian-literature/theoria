@@ -557,15 +557,27 @@ function getText(w,lang){
 // Script choices govern the presentation only. The raw source, exact excerpts and
 // original-script reading choice always survive, including in parallel mode.
 const exactScriptWork=w=>/philology|language reform|language polemics/i.test(w.category||'')||w.ocr_review_priority==='severe'||['T045','T131'].includes(w.id);
-const effectiveReaderScript=w=>readerScript!=='auto'?readerScript:(en||exactScriptWork(w)?'original':srScript);
+ // These three witnessed texts are written throughout in the older Slaveno-Serbian
+ // or pre-reform alphabet, rather than merely quoting a few archaic examples.
+const historicalScriptWork=w=>w.historical_script===true||['T005','T007','T104'].includes(w.id);
+const effectiveReaderScript=w=>historicalScriptWork(w)?(readerScript==='Cyrl'?'Cyrl':'original'):(readerScript!=='auto'?readerScript:(en||exactScriptWork(w)?'original':srScript));
 function readerScriptControls(w){
+ if(!historicalScriptWork(w))return '';
  const current=effectiveReaderScript(w);
- const latinOcr=['T045','T131'].includes(w.id);
- return '<div class="reader-script"><div class="script-options" role="group" aria-label="'+t('Pismo izvornika','Source script')+'">'+[['original',t('Izvorno pismo','Original script')],['Cyrl',t('Ćirilica','Cyrillic')],['Latn',t('Latinica','Latin')]].map(([v,label])=>'<button type="button" data-reading-script="'+v+'"'+(latinOcr&&v==='Cyrl'?' disabled':'')+' aria-pressed="'+(current===v)+'" class="'+(current===v?'active':'')+'">'+label+'</button>').join('')+'</div><p class="muted">'+(latinOcr?t('Zbog nepouzdano prepoznatog latiničnog teksta zadržano je izvorno pismo.','The unverified Latin-script OCR is retained in its original script.'):t('Preslovljavanje menja samo prikaz; strani navodi i istorijski znaci čuvaju se kada ih je moguće prepoznati. Za tačan citat izaberite izvorno pismo ili preuzmite tekst.','Transliteration changes only the display; foreign quotations and historic characters are retained where identifiable. For exact quotation, choose the original script or download the text.'))+'</p></div>';
+ return '<div class="reader-script"><div class="script-options" role="group" aria-label="'+t('Pismo izvornika','Source script')+'">'+[['original',t('Izvorno pismo','Original script')],['Cyrl',t('Ćirilica (preslovljeno)','Cyrillic (transliterated)')]].map(([v,label])=>'<button type="button" data-reading-script="'+v+'" aria-pressed="'+(current===v)+'" class="'+(current===v?'active':'')+'">'+label+'</button>').join('')+'</div><p class="muted">'+t('Preslovljavanje je ograničeno na jednoznačne zamene slova; istorijski oblici, nejasni znaci i navodi ostaju sačuvani.','Transliteration is limited to unambiguous letter substitutions; historical forms, ambiguous characters and quotations are preserved.')+'</p></div>';
+}
+function historicalCyrillic(text){
+ const letters={'і':'и','І':'И','ї':'и','Ї':'И','ы':'и','Ы':'И','ѳ':'т','Ѳ':'Т','ѡ':'о','Ѡ':'О','є':'е','Є':'Е','ѥ':'је','Ѥ':'Је','ѵ':'и','Ѵ':'И'};
+ // Keep ambiguous yat (ѣ), old i/j before vowels, yers within words, and foreign examples.
+ // This is a display transliteration, never a corrected or modernized source.
+ const convert=segment=>segment.replace(/[лЛ][ьЬ](?=\p{L})/gu,m=>m[0]==='Л'?'Љ':'љ').replace(/[нН][ьЬ](?=\p{L})/gu,m=>m[0]==='Н'?'Њ':'њ').replace(/(?<=[абвгджзклмнпрстфхцчш])ъ(?![\p{L}\p{M}])/giu,'').replace(/[іІїЇыЫѳѲѡѠєЄѥѤѵѴ]/gu,(ch,i,str)=>/[іІїЇ]/u.test(ch)&&/[аеёиоуъыьэюяѣє]/iu.test(str[i+1]||'')?ch:letters[ch]||ch);
+ const quoted=/„[^“”]*[“”]|“[^”]*”|«[^»]*»|»[^«]*«|"[^"\n]*"/gu;
+ let out='',i=0;for(const q of text.matchAll(quoted)){out+=convert(text.slice(i,q.index))+q[0];i=q.index+q[0].length}return out+convert(text.slice(i));
 }
 function sourceDisplayText(w,txt){
  const script=effectiveReaderScript(w),text=formatSerbianReading(txt);
  if(script==='original')return text;
+ if(historicalScriptWork(w))return historicalCyrillic(text);
  const cy=(text.match(/[абвгдђежзијклљмнњопрстћуфхцчџш]/giu)||[]).length;
  const la=(text.match(/[a-zčćđžš]/giu)||[]).length;
  // Only the Serbian narrative script is converted. In predominantly Cyrillic
@@ -740,8 +752,9 @@ function workProvenance(w){
  const archiveKind={wikisource:t('Digitalni prepis sa Vikizvornika','Wikisource digital transcription'),archive:t('Digitalizovano izdanje iz Internet Archive-a','Internet Archive digitized edition'),dositej:t('Digitalna TEI transkripcija','TEI digital transcription'),svetlostistine:t('Prepis digitalnog izdanja','Transcription of digital edition'),marxists:t('Digitalni prepis','Digital transcription'),scan:t('Prepis digitalnog snimka','Transcription of digitized edition')}[w.raw_source_kind]||t('Digitalni prepis','Digital transcription');
  const rawArchive=hasReading?'<details class="raw-input"><summary>'+t('Ranija tekstualna verzija (TXT)','Earlier text version (TXT)')+'</summary><p>'+esc(archiveKind)+'</p><p>'+esc(rawCitation)+'</p>'+((w.raw_source_incomplete||String(w.quality||'').includes('INCOMPLETE SOURCE'))?'<p class="archive-scope">'+t('Raniji prepis sadrži samo deo dela.','The earlier transcription contains only part of the work.')+'</p>':'')+'<p class="source-links">'+provenanceLinks(rawLinks)+'</p><p><a href="'+rawPath(w)+'" download>'+t('Preuzmi raniju tekstualnu verziju (TXT)','Download earlier text version (TXT)')+'</a></p></details>':'';
  const textType=hasReading?t('Čitalačko izdanje','Reading edition'):t('Digitalni prepis','Digital transcription');
+ const colophon=en?(w.source_colophon_en||w.source_colophon_display_en||w.source_colophon_sr||''):displaySr(w.source_colophon_sr||w.source_colophon_en||'');const originalPublication=colophon&&!w.source_colophon_in_edition?'<p class="source-colophon">'+esc(colophon)+'</p>':'';
  const tx=hasTranslation(w)?'<h3>'+t('Engleski prevod','English translation')+'</h3><p>'+esc(/AI-assisted/i.test(w.translation_attribution||'')?t('Theoria; digitalni prevod uz pomoć veštačke inteligencije.','Theoria; AI-assisted digital translation.'):t('Theoria; engleski prevod.','Theoria; English translation.'))+' '+link('https://github.com/serbian-literature/theoria/blob/main/corpus/editorial-methodology.md',t('Urednička metodologija','Editorial methodology'))+'</p><p><a href="'+workPath(w,'en')+'" download>'+t('Preuzmi prevod (TXT)','Download translation (TXT)')+'</a></p>':'';
- return '<section class="provenance"><h2>'+t('Izvor i izdanje','Source and edition')+'</h2><h3>'+textType+'</h3><p class="edition-reference">'+esc(editionReference(w))+'</p>'+(workDate(w)?'<p class="dating-basis">'+t('Datovanje: ','Dating: ')+esc(chronologyLabel(w))+'</p>':'')+'<p class="source-links">'+sourceLinks+'</p><p><a href="'+workPath(w,'sr')+'" download>'+t('Preuzmi srpski tekst (TXT)','Download Serbian text (TXT)')+'</a></p>'+rawArchive+tx+'<h3>'+t('Uslovi korišćenja','Terms of use')+'</h3>'+conditionsOfUse(w)+(globalThis.TheoriaSearch?globalThis.TheoriaSearch.citationButtons(w,searchOptions()):'')+'</section>';
+ return '<section class="provenance"><h2>'+t('Izvor i izdanje','Source and edition')+'</h2><h3>'+textType+'</h3><p class="edition-reference">'+esc(editionReference(w))+'</p>'+originalPublication+(workDate(w)?'<p class="dating-basis">'+t('Datovanje: ','Dating: ')+esc(chronologyLabel(w))+'</p>':'')+'<p class="source-links">'+sourceLinks+'</p><p><a href="'+workPath(w,'sr')+'" download>'+t('Preuzmi srpski tekst (TXT)','Download Serbian text (TXT)')+'</a></p>'+rawArchive+tx+'<h3>'+t('Uslovi korišćenja','Terms of use')+'</h3>'+conditionsOfUse(w)+(globalThis.TheoriaSearch?globalThis.TheoriaSearch.citationButtons(w,searchOptions()):'')+'</section>';
 }
 
 // Content-addressed references are independent of text order, UI script and reader layout.
@@ -809,11 +822,11 @@ function paragraphCitation(w,lang,p,href,archive){
  const reference=canonicalAuthor+', '+citedTitle+'. '+source+'. '+editionType+status+'. '+(lang==='en'?t('Engleski prevod; ','English translation; '):'')+identity+(archive?' ('+t('verzija','version')+' '+archive.commit.slice(0,12)+')':'')+'. Theoria. '+href;
  return '“'+p.text.trim()+'”\n\n'+reference+(archive?'\n'+t('Arhivirana verzija teksta (digitalni redovi)','Archived text version (digital lines)')+': '+archivedHref(archive):'');
 }
-function passageControls(w,lang,p,archive){
- const wrap=document.createElement('span');wrap.className='passage-tools';wrap.setAttribute('role','group');wrap.setAttribute('aria-label',t('Citiranje pasusa','Paragraph citation'));
- const link=document.createElement('a');link.className='passage-link';link.href=durableParagraphHref(w,lang,p,archive);link.title=t('Trajna veza do pasusa','Permanent paragraph link');link.setAttribute('aria-label',link.title);
- const button=document.createElement('button');button.type='button';button.className='passage-cite';button.dataset.cite='true';button.title=t('Kopiraj citat sa izvorom i vezom','Copy quotation with source and link');button.setAttribute('aria-label',button.title);
- citationRecords.set(button,{w,lang,p,href:'https://serbian-literature.github.io/theoria/'+durableParagraphHref(w,lang,p,archive),archive});wrap.append(link,button);return wrap;
+function passageControls(w,lang,p,archive,copyText=p.text){
+ const wrap=document.createElement('span');wrap.className='passage-tools';wrap.setAttribute('role','group');wrap.setAttribute('aria-label',t('Kopiranje pasusa','Copy paragraph'));
+ const sign=document.createElement('span');sign.className='paragraph-sign';sign.setAttribute('aria-hidden','true');
+ const button=document.createElement('button');button.type='button';button.className='passage-copy';button.dataset.cite='true';button.title=t('Kopiraj pasus','Copy paragraph');button.setAttribute('aria-label',button.title);
+ citationRecords.set(button,{copyText:String(copyText).trim()});wrap.append(sign,button);return wrap;
 }
 function showCitationStatus(message,copyText='',archive=null){
  const status=$('#citation-status');if(!status)return;
@@ -823,14 +836,14 @@ function showCitationStatus(message,copyText='',archive=null){
 }
 async function copyPassageCitation(button){
  const record=citationRecords.get(button);if(!record)return;
- const text=paragraphCitation(record.w,record.lang,record.p,record.href,record.archive);
- try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);button.classList.add('copied');setTimeout(()=>button.classList.remove('copied'),1800);showCitationStatus(t('Citat i trajna veza su kopirani.','Quotation and permanent link copied.'));return;}}catch{}
+ const text=record.copyText;
+ try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);button.classList.add('copied');setTimeout(()=>button.classList.remove('copied'),1800);return;}}catch{}
  try{
   const field=document.createElement('textarea');field.value=text;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();
   const copied=document.execCommand('copy');field.remove();
-  if(copied){button.classList.add('copied');setTimeout(()=>button.classList.remove('copied'),1800);showCitationStatus(t('Citat i trajna veza su kopirani.','Quotation and permanent link copied.'));return;}
+  if(copied){button.classList.add('copied');setTimeout(()=>button.classList.remove('copied'),1800);return;}
  }catch{}
- showCitationStatus(t('Označite i kopirajte citat.','Select and copy the quotation.'),text);
+ showCitationStatus(t('Označite i kopirajte pasus.','Select and copy the paragraph.'),text);
 }
 // Source apparatus is rendered without changing the underlying text or the exact
 // digital passage IDs. Hidden markers/definitions retain their raw display text
@@ -879,7 +892,7 @@ function openSourceFootnote(trigger,context,key,extra=[],focus=false,selectedPar
  const rawNote=context.rawPlan.notes.find(n=>n.key===key);
  const para=selectedParagraph||context.original.find(p=>p.start<=rawNote.bodyStart&&p.end>rawNote.bodyStart);
  if(para){
-  const controls=passageControls(context.w,context.lang,para,archivedPassage(context.version,para,context.raw,context.lineStarts));
+  const controls=passageControls(context.w,context.lang,para,archivedPassage(context.version,para,context.raw,context.lineStarts),note.body);
   controls.classList.add('source-footnote-citation');tip.append(controls);
  }
  const dismiss=document.createElement('button');dismiss.className='source-footnote-close';dismiss.type='button';dismiss.textContent='×';dismiss.setAttribute('aria-label',t('Zatvori napomenu','Close note'));dismiss.addEventListener('click',()=>{closeSourceFootnote(trigger);focusAfterNoteClose(trigger)});tip.append(dismiss);
@@ -970,6 +983,25 @@ function revealSourceNote(result,req,rawMatches,selected){
  openSourceFootnote(trigger,context,note.key,[],false,para);return true;
 }
 
+// Source colophons are kept in downloaded TXT and the canonical paragraph index,
+ // but moved to the separate Source and edition panel in the reading display.
+function isSourceColophon(w,lang,p){const value=w['source_colophon_'+lang];return typeof value==='string'&&p.text.trim()===value.trim();}
+function visibleCopyParagraph(text,start,context){
+ if(!context)return text;
+ const end=start+text.length,hidden=context.plan.hidden.slice();
+ for(const r of context.plan.refs){
+  if(r.end<=r.start)continue;
+  let a=r.start;while(a>r.anchorEnd&&/[ \t]/.test(context.display[a-1]||''))a--;
+  hidden.push({start:a,end:r.end});
+ }
+ let out='',cursor=start;
+ for(const h of hidden.filter(h=>h.start<end&&h.end>start).sort((a,b)=>a.start-b.start)){
+  if(h.start>cursor)out+=context.display.slice(cursor,Math.min(h.start,end));
+  cursor=Math.max(cursor,h.end);
+ }
+ if(cursor<end)out+=context.display.slice(cursor,end);
+ return out;
+}
 // The original TXT determines IDs, while the independent display stream retains
 // historical typography, reflow, verse lineation and source-script conversion.
 function renderReaderPassages(target,w,lang,raw,version=null){
@@ -987,8 +1019,7 @@ function renderReaderPassages(target,w,lang,raw,version=null){
    if(p.start>cursor)target.append(document.createTextNode(raw.slice(cursor,p.start)));
    const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
    const text=lang==='sr'?sourceDisplayText(w,p.text):p.text;
-   if(lang==='en')renderAnnotatedText(span,text,w.notes_en,prepared);else span.textContent=text;
-   span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts)));target.append(span);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
+   if(isSourceColophon(w,lang,p)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(lang==='en')renderAnnotatedText(span,text,w.notes_en,prepared);else span.textContent=text;span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
   }
   if(cursor<raw.length)target.append(document.createTextNode(raw.slice(cursor)));
   return {target,raw,display:target.textContent,rendered,offsetsComparable:false};
@@ -998,13 +1029,13 @@ function renderReaderPassages(target,w,lang,raw,version=null){
  for(let i=0;i<blocks.length;i++){
   const b=blocks[i],p=original[i];if(b.start>cursor){const gap=display.slice(cursor,b.start);if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
   const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
-  const entirelyHidden=sourceNotes?.plan.hidden.some(h=>h.start<=b.start&&h.end>=b.end);
+  const entirelyHidden=isSourceColophon(w,lang,p)||sourceNotes?.plan.hidden.some(h=>h.start<=b.start&&h.end>=b.end);
   if(entirelyHidden){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=b.text;}
   else if(sourceNotes)appendSourceNoteText(span,b.text,b.start,sourceNotes,prepared);
   else if(lang==='en')renderAnnotatedText(span,b.text,w.notes_en,prepared);else span.textContent=b.text;
   const markerOnly=sourceNotes?.plan.refs.some(r=>r.title&&r.marker&&r.start<=b.start&&r.end>=b.end);
   if(markerOnly){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');}
-  span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts)));target.append(span);rendered.push({p,displayText:b.text,span,start:b.start,end:b.end});cursor=b.end;
+  if(!entirelyHidden&&!markerOnly)span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),visibleCopyParagraph(b.text,b.start,sourceNotes)));target.append(span);rendered.push({p,displayText:b.text,span,start:b.start,end:b.end});cursor=b.end;
  }
  if(cursor<display.length){const gap=display.slice(cursor);if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
  appendTitleSourceNotes(target,sourceNotes);
@@ -1065,6 +1096,7 @@ function revealReaderPassage(w,req,result){
  if(ranges.length&&globalThis.CSS?.highlights&&globalThis.Highlight){
   CSS.highlights.set('theoria-quotation',new Highlight(...ranges));
  }
+ if(selected&&isSourceColophon(w,req.lang,selected.p)){$('.provenance')?.scrollIntoView?.({block:'start'});return;}
  if(req.paragraphId&&!selected&&matches.length)showCitationStatus(t('Izdanje je promenjeno; citat je pronađen u sadašnjem tekstu.','The edition has changed; the quotation was found in the current text.'),'',req.archived);
  else if(req.quoteId&&!matches.length)showCitationStatus(t('Citat nije pronađen u sadašnjem izdanju; prikazan je sačuvani pasus.','The quotation was not found in the current edition; the surviving paragraph is shown.'),'',req.archived);
  else if(matches.length>1&&!selected)showCitationStatus(t('Citat se pojavljuje više puta; označena su mesta na kojima se nalazi.','This quotation occurs more than once; matching passages are highlighted.'));

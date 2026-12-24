@@ -512,19 +512,22 @@
     "chronology_source_note": "Original citation at end of source text: Borba I/9, 1 May 1910, pp.321–326.",
     "raw_source_url": "https://sr.wikisource.org/wiki/%D0%90%D0%BB%D0%B1%D0%B0%D0%BD%D1%81%D0%BA%D0%BE_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5",
     "raw_source_revisions": "",
-    "raw_edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "raw_edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "raw_edition_reference_sr": "\"Борба\", књ. I, бр. 9, 1. мај 1910, стр. 321—326.",
+    "raw_edition_reference_en": "Borba, vol. I, no. 9, 1 May 1910, pp. 321–326.",
     "raw_source_kind": "wikisource",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "edition_reference_sr": "\"Борба\", књ. I, бр. 9, 1. мај 1910, стр. 321—326.",
+    "edition_reference_en": "Borba, vol. I, no. 9, 1 May 1910, pp. 321–326.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%90%D0%BB%D0%B1%D0%B0%D0%BD%D1%81%D0%BA%D0%BE_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5",
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "source_colophon_sr": "Извор: \"Борба\", књ. I, бр. 9, 1. мај 1910, стр. 321—326.",
+    "source_colophon_in_edition": true,
+    "source_colophon_en": "Source: Borba, vol. I, no. 9, 1 May 1910, pp. 321–326."
   },
   {
     "id": "T188",
@@ -1006,19 +1009,22 @@
     "chronology_source_note": "Original citation at end of text: Radničke novine no.137, 19 November 1909.",
     "raw_source_url": "https://sr.wikisource.org/wiki/%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE_%D1%83_%D0%90%D1%83%D1%81%D1%82%D1%80%D0%BE-%D0%A3%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D1%98",
     "raw_source_revisions": "",
-    "raw_edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "raw_edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "raw_edition_reference_sr": "„Радничке новине\", бр. 137, 19. новембар 1909.",
+    "raw_edition_reference_en": "Workers' News, no. 137, 19 November 1909.",
     "raw_source_kind": "wikisource",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "edition_reference_sr": "„Радничке новине\", бр. 137, 19. новембар 1909.",
+    "edition_reference_en": "Workers' News, no. 137, 19 November 1909.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE_%D1%83_%D0%90%D1%83%D1%81%D1%82%D1%80%D0%BE-%D0%A3%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D1%98",
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "source_colophon_sr": "Извор: „Радничке новине\", бр. 137, 19. новембар 1909.",
+    "source_colophon_in_edition": true,
+    "source_colophon_en": "Source: Workers' News, no. 137, 19 November 1909."
   },
   {
     "id": "T194",
@@ -1086,19 +1092,22 @@
     "chronology_source_note": "Original citation at end of text: Borba I/1, 1 January 1910, pp.2–4.",
     "raw_source_url": "https://sr.wikisource.org/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%98%D0%B0_%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D1%85_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%98%D0%B0",
     "raw_source_revisions": "",
-    "raw_edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "raw_edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "raw_edition_reference_sr": "„Борба\", књ. И, бр. 1, 1. јануар 1910, стр. 2—4.",
+    "raw_edition_reference_en": "Borba, vol. I, no. 1, 1 January 1910, pp. 2–4.",
     "raw_source_kind": "wikisource",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "edition_reference_sr": "„Борба\", књ. И, бр. 1, 1. јануар 1910, стр. 2—4.",
+    "edition_reference_en": "Borba, vol. I, no. 1, 1 January 1910, pp. 2–4.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%98%D0%B0_%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D1%85_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%98%D0%B0",
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "source_colophon_sr": "Извор: „Борба\", књ. И, бр. 1, 1. јануар 1910, стр. 2—4.",
+    "source_colophon_in_edition": true,
+    "source_colophon_en": "Source: Borba, vol. I, no. 1, 1 January 1910, pp. 2–4."
   },
   {
     "id": "T192",
@@ -1245,19 +1254,22 @@
     "chronology_source_note": "Original citation at end of text: Borba II/13, 1 July 1910, pp.481–485.",
     "raw_source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B5%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE",
     "raw_source_revisions": "",
-    "raw_edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "raw_edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "raw_edition_reference_sr": "\"Борба\", књига II, бр. 13, 1. јул 1910, стр. 481—485.",
+    "raw_edition_reference_en": "Borba, vol. II, no. 13, 1 July 1910, pp. 481–485.",
     "raw_source_kind": "wikisource",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "edition_reference_sr": "\"Борба\", књига II, бр. 13, 1. јул 1910, стр. 481—485.",
+    "edition_reference_en": "Borba, vol. II, no. 13, 1 July 1910, pp. 481–485.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B5%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE",
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "source_colophon_sr": "Извор: \"Борба\", књига II, бр. 13, 1. јул 1910, стр. 481—485.",
+    "source_colophon_in_edition": true,
+    "source_colophon_en": "Source: Borba, vol. II, no. 13, 1 July 1910, pp. 481–485."
   },
   {
     "id": "T197",
@@ -1410,19 +1422,22 @@
     "chronology_source_url": "https://sr.wikisource.org/sr/Аутор:Димитрије_Туцовић",
     "raw_source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
     "raw_source_revisions": "",
-    "raw_edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "raw_edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "raw_edition_reference_sr": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+    "raw_edition_reference_en": "Dimitrije Tucović, Collected Works, Book Two, Belgrade, 1975.",
     "raw_source_kind": "wikisource",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "edition_reference_sr": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+    "edition_reference_en": "Dimitrije Tucović, Collected Works, Book Two, Belgrade, 1975.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "Извор: Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+    "source_colophon_in_edition": true,
+    "source_colophon_en": "Source: Dimitrije Tucović, Collected Works, Book Two, Belgrade, 1975."
   },
   {
     "id": "T191",
@@ -1558,19 +1573,22 @@
     "chronology_source_note": "Source text gives the original standalone edition, Belgrade 1909.",
     "raw_source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
     "raw_source_revisions": "",
-    "raw_edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "raw_edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "raw_edition_reference_sr": "Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+    "raw_edition_reference_en": "Dimitrije Tucović, For Social Policy, Belgrade, 1909.",
     "raw_source_kind": "wikisource",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "edition_reference_sr": "Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+    "edition_reference_en": "Dimitrije Tucović, For Social Policy, Belgrade, 1909.",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
     "edition_additional_urls": [],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "source_colophon_sr": "Извор: Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+    "source_colophon_in_edition": true,
+    "source_colophon_en": "Source: Dimitrije Tucović, For Social Policy, Belgrade, 1909."
   },
   {
     "id": "T089",
@@ -5992,19 +6010,22 @@
     "chronology_source_note": "Source of transcript dates the speech to 6 February 1914.",
     "raw_source_url": "https://sr.wikisource.org/wiki/%D0%93%D0%BE%D0%B2%D0%BE%D1%80_%D0%BE_%D0%B0%D0%BB%D0%B1%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D1%83",
     "raw_source_revisions": "",
-    "raw_edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "raw_edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "raw_edition_reference_sr": "Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine",
+    "raw_edition_reference_en": "Serbia and the Albanians: A Survey of Serbia's Policy towards the Albanians from 1878 to 1914 (Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine).",
     "raw_source_kind": "wikisource",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Vikiizvornik; štampano izdanje nije navedeno.",
-    "edition_reference_en": "Serbian Wikisource; printed edition not specified.",
+    "edition_reference_sr": "Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine",
+    "edition_reference_en": "Serbia and the Albanians: A Survey of Serbia's Policy towards the Albanians from 1878 to 1914 (Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine).",
     "edition_reference_reading_sha256": "",
     "edition_reference_source_url": "https://sr.wikisource.org/wiki/%D0%93%D0%BE%D0%B2%D0%BE%D1%80_%D0%BE_%D0%B0%D0%BB%D0%B1%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D1%83",
     "edition_additional_urls": [],
     "type": "govor",
     "type_sr": "Govor",
-    "type_en": "Speech"
+    "type_en": "Speech",
+    "source_colophon_sr": "Извор: Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine",
+    "source_colophon_in_edition": true,
+    "source_colophon_en": "Source: Serbia and the Albanians: A Survey of Serbia's Policy towards the Albanians from 1878 to 1914 (Srbija i Albanci, Pregled politike Srbije prema Albancima od 1878. do 1914. godine)."
   },
   {
     "id": "T124",
@@ -11554,7 +11575,8 @@
     "edition_additional_urls": [],
     "type": "polemička-rasprava",
     "type_sr": "Polemička rasprava",
-    "type_en": "Polemical essay"
+    "type_en": "Polemical essay",
+    "source_colophon_en": "Serbian Literary Herald, 1 September 1911. Vol. XXVII, No. 5, pp. 348–363."
   },
   {
     "id": "T180",
@@ -23361,7 +23383,8 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_en": "Srpski književni glasnik, new series, XVI (1925)."
   },
   {
     "id": "T263",
@@ -23637,7 +23660,10 @@
     "reading_chars": 34801,
     "reading_bytes": 62175,
     "translation_source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
-    "translation_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+    "translation_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b",
+    "source_colophon_sr": "(Српски Књижевни Гласник, Н. С. IV 1921, 16. септ. и 1 октобар).",
+    "source_colophon_en": "(Srpski književni glasnik, new series IV, 1921, 16 September and 1 October).",
+    "source_colophon_in_edition": true
   },
   {
     "id": "T278",
@@ -24331,7 +24357,9 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "Српски Књижевни Гласник, VIII, 1903.",
+    "source_colophon_en": "Serbian Literary Herald, VIII, 1903."
   },
   {
     "id": "T273",
@@ -24737,7 +24765,9 @@
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "Српски Књижевни Гласник, XVIII, 1907.",
+    "source_colophon_en": "Srpski književni glasnik, XVIII, 1907."
   },
   {
     "id": "T270",
@@ -26871,7 +26901,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Српски књижевни гласник, XI. НС, 1924, стр. 40-49, 124-132)",
+    "source_colophon_display_en": "Srpski književni glasnik, new series XI, 1924, pp. 40–49, 124–132."
   },
   {
     "id": "T152",
@@ -26929,7 +26961,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Прилози за књижевност, језик, историју и фолклор, III, 1923, стр. 123-132)",
+    "source_colophon_display_en": "Prilozi za književnost, jezik, istoriju i folklor, III, 1923, pp. 123–132."
   },
   {
     "id": "T162",
@@ -27733,7 +27767,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Српски књижевни гласник, XXIV, 1910, стр. 779-780)",
+    "source_colophon_en": "(Srpski književni glasnik, XXIV, 1910, pp. 779–780)"
   },
   {
     "id": "T157",
@@ -28162,7 +28198,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Годишњица Николе Чупића, XXXV, 1923, стр. 152-163)",
+    "source_colophon_display_en": "Godišnjica Nikole Čupića, XXXV, 1923, pp. 152–163."
   },
   {
     "id": "T146",
@@ -28278,7 +28316,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Крфски »Забавник«, 15.септ. 1918, стр. 19-22)",
+    "source_colophon_display_en": "The Corfu Zabavnik, 15 September 1918, pp. 19–22."
   },
   {
     "id": "T153",
@@ -28336,7 +28376,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Архив за арбанаску старину, језик и етнологију, I, 1923, стр.54-67)",
+    "source_colophon_display_en": "Arhiv za arbanasku starinu, jezik i etnologiju, I, 1923, pp. 54–67."
   },
   {
     "id": "T238",
@@ -29789,7 +29831,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Архив за арбанаску старину, језик и етнологију, I, 1923, стр. 68-77)",
+    "source_colophon_display_en": "Arhiv za arbanasku starinu, jezik i etnologiju, I, 1923, pp. 68–77."
   },
   {
     "id": "T164",
@@ -30251,7 +30295,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Годишњица Николе Чупића, XXXIV, 1921, стр. 258-288)",
+    "source_colophon_display_en": "Godišnjica Nikole Čupića, XXXIV, 1921, pp. 258–288."
   },
   {
     "id": "T149",
@@ -30452,7 +30498,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Нови живот, 12, 1922, 17-23)",
+    "source_colophon_en": "(Novi život, vol. 12, 1922, pp. 17–23)"
   },
   {
     "id": "T237",
@@ -30564,7 +30612,9 @@
     ],
     "type": "predavanje",
     "type_sr": "Predavanje",
-    "type_en": "Lecture"
+    "type_en": "Lecture",
+    "source_colophon_sr": "(Београд, 1912, издање Хришћанске заједнице студената Беогр. универзитета)",
+    "source_colophon_display_en": "Belgrade, 1912, published by the Christian Fellowship of University of Belgrade students."
   },
   {
     "id": "T169",
@@ -30789,7 +30839,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Гласник Географског друштва, 7-8,1922, 336-338)",
+    "source_colophon_en": "(Glasnik Geografskog društva, 7–8, 1922, pp. 336–338)"
   },
   {
     "id": "T143",
@@ -31165,7 +31217,9 @@
     ],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "source_colophon_sr": "(Српски књижевни гласник, XXXII, 1914, 79–80)",
+    "source_colophon_en": "(Srpski književni glasnik [Serbian Literary Herald], XXXII, 1914, pp. 79–80)"
   },
   {
     "id": "T160",
@@ -32108,7 +32162,9 @@
     ],
     "type": "članak",
     "type_sr": "Članak",
-    "type_en": "Article"
+    "type_en": "Article",
+    "source_colophon_sr": "(Нови живот, 2, 1921, 196-199)",
+    "source_colophon_en": "(Novi život, 2, 1921, pp. 196–199)"
   },
   {
     "id": "T159",
@@ -32833,7 +32889,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Старинар, VI, 1914, стр. 153-157)",
+    "source_colophon_en": "(Starinar, VI, 1914, pp. 153–157)"
   },
   {
     "id": "T155",
@@ -32891,7 +32949,9 @@
     ],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "source_colophon_sr": "(Српски књижевни гласник, IX, НС, 1923, стр. 268-284)",
+    "source_colophon_display_en": "Srpski književni glasnik, new series IX, 1923, pp. 268–284."
   },
   {
     "id": "T167",
@@ -34449,7 +34509,9 @@
     "edition_additional_urls": [],
     "type": "predgovor",
     "type_sr": "Predgovor",
-    "type_en": "Preface"
+    "type_en": "Preface",
+    "source_colophon_sr": "[Издавачки податак: Вук Стефановић, Српски Рјечник, истолкован њемачким и латинским ријечма. Беч, 1818, стр. III–XX (предговор). Препис према Скупљеним граматичким и полемичким списима, II, 1894–1895, стр. 3–26, уз поређење одабраних мјеста с првим издањем. Списак пренумераната који слиједи у првом издању није дио овог предговора.]",
+    "source_colophon_en": "[Editorial source information: Vuk Stefanović, Serbian Dictionary, Interpreted in German and Latin Words. Vienna, 1818, pp. III–XX (preface). Transcription based on Collected Grammatical and Polemical Writings, II, 1894–1895, pp. 3–26, compared at selected passages with the first edition. The subscriber list that follows in the first edition is outside the scope of this preface.]"
   },
   {
     "id": "T105",

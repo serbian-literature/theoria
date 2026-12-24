@@ -39,7 +39,7 @@ class Element {
  getBoundingClientRect(){return {top:50,left:50,bottom:70}} closest(){return null}
 }
 const main=new Element('main'),status=new Element('status'),doc={querySelector:s=>s==='main'?main:s==='#citation-status'?status:null,createElement:t=>new Element(t),createTextNode:s=>String(s),addEventListener:()=>{},body:new Element('body')};
-const context=vm.createContext({document:doc,window:{addEventListener(){},scrollY:0,scrollTo(){}},localStorage:{getItem(){return null}},URL,URLSearchParams,TextEncoder,crypto:webcrypto,navigator:{},TheoriaPassages:P,console});
+const context=vm.createContext({document:doc,window:{addEventListener(){},scrollY:0,scrollTo(){}},localStorage:{getItem(){return null}},URL,URLSearchParams,TextEncoder,crypto:webcrypto,navigator:{clipboard:{writeText:async value=>{context.lastCopied=value}}},setTimeout,TheoriaPassages:P,console});
 vm.runInContext(app.replace(/\bstart\(\);\s*$/,''),context);
 context.catalog=catalog;context.versionFixture=versions;
 vm.runInContext("works=catalog; textVersions=versionFixture; readerScript='original'; srScript='Cyrl'; en=false",context);
@@ -58,8 +58,9 @@ for(const id of ['T008','T009','T006','T089','T121']){
   assert.deepEqual(ids,P.paragraphPassages(raw).map(x=>x.id),id+' '+lang+' canonical IDs');
   for(const x of result.rendered){
    assert.equal(x.span.id,lang+'-'+x.p.id);
-   const controls=x.span.children.at(-1);assert.equal(controls.className,'passage-tools');
-   const permalink=controls.children[0].href;const req=P.parsePassageHash(permalink);
+   const controls=x.span.children.at(-1);if(x.span.hidden)continue;assert.equal(controls.className,'passage-tools');
+   assert.equal(controls.children[0].tagName,'span');assert.equal(controls.children[0].className,'paragraph-sign');assert(!controls.children[0].href);assert.equal(controls.children[1].className,'passage-copy');
+   const permalink=call('durableParagraphHref',w,lang,x.p,call('archivedPassage',v,x.p,raw));const req=P.parsePassageHash(permalink);
    assert.equal(req.paragraphId,x.p.id);assert(req.archived);
    const selectedLine=(raw.slice(0,x.p.start).match(/\r\n|\r|\n/g)||[]).length+1;
    assert.equal(req.archived.startLine,selectedLine);
@@ -75,6 +76,17 @@ for(const id of ['T008','T009','T006','T089','T121']){
   rendered+=result.rendered.length;
  }
 }
+let movedColophons=0;
+for(const w of catalog)for(const lang of ['sr','en']){
+ const colophon=w['source_colophon_'+lang];if(!colophon)continue;
+ const raw=get(w,lang),target=new Element('div'),v=versions.find(x=>x.work_id===w.id&&x.lang===lang);
+ const result=call('renderReaderPassages',target,w,lang,raw,v),matches=result.rendered.filter(x=>x.p.text.trim()===colophon.trim());
+ assert.equal(matches.length,1,w.id+' '+lang+' exact source colophon');
+ assert(matches[0].span.hidden,w.id+' '+lang+' colophon visible in reading text');
+ assert(!matches[0].span.children.some(x=>x?.className==='passage-tools'));
+ movedColophons++;
+}
+assert(movedColophons>=45);
 assert(annotationSpans>100);
 const w=byId('T008'),p=P.paragraphPassages(get(w,'sr'))[3],v=versions.find(x=>x.work_id===w.id&&x.lang==='sr');
 const archive=call('archivedPassage',v,p,get(w,'sr')),href=call('durableParagraphHref',w,'sr',p,archive),citation=call('paragraphCitation',w,'sr',p,href,archive);
@@ -85,6 +97,7 @@ assert.equal(call('facsimileKind','https://x.example/file.pdf'),'pdf');
 assert(call('facsimileToolbar',byId('T005')).includes('digital.bms.rs'));
 assert(call('facsimileToolbar',byId('T009')).includes('reader-facsimile'));
 (async()=>{
+ const control=call('passageControls',w,'sr',p,archive,'Only this paragraph.');await call('copyPassageCitation',control.children[1]);assert.equal(context.lastCopied,'Only this paragraph.');
  assert.equal((await call('verifiedTextVersion',w,'sr',get(w,'sr'))).commit,v.commit);
  assert.equal(await call('verifiedTextVersion',w,'sr',get(w,'sr')+'x'),null);
  console.log(JSON.stringify({verifiedFiles:files,stableParagraphIds:paras,actualRenderedParagraphs:rendered,annotationSpans,archiveLink:citation.slice(-160),sha256MismatchRejected:true}));

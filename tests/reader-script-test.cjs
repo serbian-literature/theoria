@@ -52,7 +52,17 @@ assert(render('T256',lat,'auto','Cyrl').includes('Намеран сам да г�
 assert(render('T256',lat,'auto','Cyrl').includes('suffrage universel'));
 assert(render('T256',lat,'auto','Cyrl').includes('Physique sociale, par Quetelet, Bruxelles'));
 const ocr=fs.readFileSync('corpus/sr/T045.txt','utf8');assert.equal(render('T045',ocr,'auto','Cyrl'),e('formatSerbianReading('+JSON.stringify(ocr)+')'));
-assert(e("readerScriptControls(byId('T045'))").includes('data-reading-script="Cyrl" disabled'));
+assert.equal(e("readerScriptControls(byId('T045'))"),'');
+assert.equal(e("readerScriptControls(byId('T158'))"),'');
+for(const id of ['T005','T007','T104']){
+ const controls=e("readerScriptControls(byId('"+id+"'))");
+ assert(controls.includes('data-reading-script="original"'));
+ assert(controls.includes('data-reading-script="Cyrl"'));
+ assert(!controls.includes('data-reading-script="Latn"'));
+}
+assert.equal(render('T005','Слово подъ и мысліе, дѣло.','auto','Latn'),'Слово подъ и мысліе, дѣло.');
+assert(render('T005','Слово подъ и мысліе, дѣло.','Cyrl','Latn').includes('Слово под'));
+assert.equal(render('T005','Слово подъ и мысліе, дѣло.','Latn','Latn'),'Слово подъ и мысліе, дѣло.');
 assert.equal(e("workPath(byId('T158'),'sr')"),'corpus/sr_reading/T158.txt');
 assert.equal(e("writerHref('Veselin Čajkanović')"),'#pisac/Veselin%20%C4%8Cajkanovi%C4%87');
 // About feature links open actual views, once per hash, without blocking subsequent reader controls.
