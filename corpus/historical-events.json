@@ -234,6 +234,42 @@
     "region": "World"
   },
   {
+    "year": 1859,
+    "scope": "sr",
+    "event_sr": "Knez Miloš se vraća u Srbiju",
+    "event_en": "Prince Miloš returns to Serbia",
+    "source_url": "https://borski.okrug.gov.rs/na-danasnji-dan-228/",
+    "source_label": "Borski upravni okrug",
+    "region": "Serbia"
+  },
+  {
+    "year": 1859,
+    "scope": "world",
+    "event_sr": "Darvin objavljuje Poreklo vrsta",
+    "event_en": "Darwin publishes On the Origin of Species",
+    "source_url": "https://library.si.edu/digital-library/book/onoriginofspec00darw",
+    "source_label": "Smithsonian Libraries",
+    "region": "World"
+  },
+  {
+    "year": 1863,
+    "scope": "sr",
+    "event_sr": "Licej prerasta u Veliku školu",
+    "event_en": "The Lyceum becomes the Great School",
+    "source_url": "https://ucsh.rect.bg.ac.rs/nastanak-i-razvoj/",
+    "source_label": "Univerzitet u Beogradu",
+    "region": "Serbia"
+  },
+  {
+    "year": 1863,
+    "scope": "world",
+    "event_sr": "Bitka kod Getisburga",
+    "event_en": "Battle of Gettysburg",
+    "source_url": "https://www.nps.gov/gett/learn/historyculture/gettysburg-overview.htm",
+    "source_label": "National Park Service",
+    "region": "World"
+  },
+  {
     "year": 1866,
     "scope": "sr",
     "event_sr": "Osnivanje Ujedinjene omladine srpske u Novom Sadu",
@@ -249,6 +285,24 @@
     "event_en": "Prussia defeats Austria at the Battle of Königgrätz",
     "source_url": "https://www.dhm.de/en/exhibitions/archive/2016/focus-koeniggraetz/",
     "source_label": "Deutsches Historisches Museum",
+    "region": "World"
+  },
+  {
+    "year": 1867,
+    "scope": "sr",
+    "event_sr": "Predaja ključeva Beogradske tvrđave knezu Mihailu",
+    "event_en": "Handing over the keys of Belgrade Fortress to Prince Mihailo",
+    "source_url": "https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a87149/Mesto-predaje-kljuceva-Beograda.html",
+    "source_label": "Grad Beograd",
+    "region": "Serbia"
+  },
+  {
+    "year": 1867,
+    "scope": "world",
+    "event_sr": "Stvaranje Dominiona Kanade",
+    "event_en": "Formation of the Dominion of Canada",
+    "source_url": "https://www.historymuseum.ca/teachers-zone/think-like-a-historian-working-with-primary-source-evidence/documents/british-north-america-act-1867/",
+    "source_label": "Canadian Museum of History",
     "region": "World"
   },
   {
@@ -324,6 +378,24 @@
     "region": "World"
   },
   {
+    "year": 1872,
+    "scope": "sr",
+    "event_sr": "Knez Milan preuzima vlast od Namesništva",
+    "event_en": "Prince Milan assumes power from the regency",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Zbornika-zakona-i-uredaba-u-Knjazestvu-Srbiji-za-1872.%20godinu%2C%20knjigaXXV.pdf#page=50",
+    "source_label": "Zbornik zakona i uredaba, 1872",
+    "region": "Serbia"
+  },
+  {
+    "year": 1872,
+    "scope": "world",
+    "event_sr": "Osnivanje Nacionalnog parka Jeloustoun",
+    "event_en": "Establishment of Yellowstone National Park",
+    "source_url": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+    "source_label": "National Park Service",
+    "region": "World"
+  },
+  {
     "year": 1874,
     "event_sr": "Narodna skupština prvi put obara vladu",
     "event_en": "The National Assembly brings down a government for the first time",
@@ -357,6 +429,24 @@
     "event_en": "The General Act of the Berlin Conference on the colonisation of Africa is signed",
     "source_url": "https://sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885-0",
     "source_label": "South African History Online (General Act of the Berlin Conference)",
+    "region": "World"
+  },
+  {
+    "year": 1891,
+    "scope": "sr",
+    "event_sr": "Početak elektrifikacije Beograda i ugovor o izgradnji tramvajske mreže",
+    "event_en": "Beginning of Belgrade's electrification and agreement to build the tram network",
+    "source_url": "https://tokovi.istorije.rs/cir/uploaded/2%202014/CLANAK%20-%20GASIC%20RANKA.pdf#page=2",
+    "source_label": "Tokovi istorije, Institut za noviju istoriju Srbije",
+    "region": "Serbia"
+  },
+  {
+    "year": 1891,
+    "scope": "world",
+    "event_sr": "Početak izgradnje Transsibirske železnice",
+    "event_en": "Construction of the Trans-Siberian Railway begins",
+    "source_url": "https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/development/trans-siberian-railroad/",
+    "source_label": "Library of Congress",
     "region": "World"
   },
   {

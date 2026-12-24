@@ -2505,7 +2505,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T101",
@@ -3937,7 +3940,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T255",
@@ -4000,7 +4006,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T251",
@@ -4104,7 +4113,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T254",
@@ -4248,7 +4260,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T252",
@@ -4356,7 +4371,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T245",
@@ -4444,7 +4462,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T249",
@@ -4532,7 +4553,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T250",
@@ -4704,7 +4728,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T248",
@@ -4784,7 +4811,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T246",
@@ -4859,7 +4889,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T103",
@@ -5150,7 +5183,10 @@
     "edition_additional_urls": [],
     "type": "esej",
     "type_sr": "Esej",
-    "type_en": "Essay"
+    "type_en": "Essay",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T027",
@@ -5385,7 +5421,10 @@
     "edition_additional_urls": [],
     "type": "predgovor",
     "type_sr": "Predgovor",
-    "type_en": "Preface"
+    "type_en": "Preface",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ]
   },
   {
     "id": "T241",
@@ -23731,8 +23770,8 @@
     "category": "Literary history",
     "topic": "Comparative history",
     "acquisition_status": "ocr_draft",
-    "status": "Full scan OCR draft; requires collation",
-    "quality": "Readable Latin-script original; occasional OCR errors",
+    "status": "Complete 1918 scan-based reading edition; partial manual collation.",
+    "quality": "YELLOW – readable new scan-derived OCR but not complete independent proofread; OCR errors in names, numerals, rare forms, paragraphing and quotations may remain. Original dates/spellings preserved in manual pages; index manually transcribed with some blurred p158 names/numbers warranting review.",
     "source_url": "https://archive.org/details/jugoslovenskakn00unkngoog",
     "source_edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
     "revision_urls": "",
@@ -23746,11 +23785,11 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "e97fe9e91efa441cfd149dc8e85e90ee43440b85a73dd246bf9ff6c7fb7cc15b",
-    "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
-    "status_sr": "OCR nacrt prema celovitom skenu; potrebno je poređenje s izdanjem.",
-    "editorial_note_sr": "Uređeni razmaci, izričite oznake stranica iz postupka preuzimanja i nesumnjivo suvišni naslovi i oznake stranica. Poređenje sa štampanim izvorom i preoblikovanje pasusa OCR prepisa predstoje.",
-    "quality_sr": "Čitljiv izvorni latinični tekst; povremene OCR greške.",
+    "editorial_status": "new_ocr_reading_draft",
+    "editorial_note": "Preface, contents, printed pp.1–4, 152, 153–159 manually compared/transcribed from scans (14 pages). Remaining 147 content pages rerun with Serbian Latin Tesseract best model at 250dpi, maintain original historic spellings, preserve numbered headings, quotations, author index, no intentional omission. Remove running chapter headers and printer gathering marks by coordinate/text match only. Reflow OCR paragraphs via layout and join syntactically obvious page continuations.",
+    "status_sr": "Celovito izdanje iz 1918, delimično ručno upoređeno sa snimkom.",
+    "editorial_note_sr": "Celovita knjiga iz 1918: predgovor, sadržaj i str. 1–159, uključujući indeks. Četrnaest strana ručno provereno, ostale ponovo obrađene OCR-om; svih 200 uočenih neslaganja u brojevima provereno na snimcima. Uklonjeni su Google uvod, bibliotečki pečati i ponovljeni naslovi.",
+    "quality_sr": "Novo čitalačko izdanje; moguće su greške u imenima, brojevima, retkim oblicima i citatima.",
     "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; istorijska publikacija. Pre ponovnog objavljivanja proveriti uslove digitalizacije i uslove u relevantnoj jurisdikciji. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
     "chronology_year": 1918,
     "chronology_label_sr": "1918 · godina izdanja",
@@ -23764,14 +23803,30 @@
     "raw_source_kind": "archive",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Internet Archive; digitalni snimak istorijskog štampanog izdanja.",
-    "edition_reference_en": "Internet Archive; digitized historical printed edition.",
-    "edition_reference_reading_sha256": "",
-    "edition_reference_source_url": "https://archive.org/details/jugoslovenskakn00unkngoog",
-    "edition_additional_urls": [],
+    "edition_reference_sr": "Pavle Popović, Jugoslovenska književnost, Cambridge University Press, 1918, predgovor, sadržaj, str. 1–159.",
+    "edition_reference_en": "Pavle Popović, Jugoslovenska književnost, Cambridge University Press, 1918, preface, contents, pp. 1–159.",
+    "edition_reference_reading_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa",
+    "edition_reference_source_url": "https://archive.org/download/jugoslovenskakn00unkngoog/jugoslovenskakn00unkngoog.pdf",
+    "edition_additional_urls": [
+      "https://archive.org/details/jugoslovenskakn00unkngoog"
+    ],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "sr_reading_path": "corpus/sr_reading/T045.txt",
+    "reading_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa",
+    "reading_words": 40657,
+    "reading_chars": 255167,
+    "reading_bytes": 266788,
+    "reading_source_url": "https://archive.org/download/jugoslovenskakn00unkngoog/jugoslovenskakn00unkngoog.pdf",
+    "reading_scope": "161 content images: preface and contents plus all 159 numbered pages. Front/back library stamps, covers, Google notice, blank pages, colophon separate excluded as non-author paratext; source and title metadata retained. Preface, contents, printed pp.1–4, 152, 153–159 manually compared/transcribed from scans (14 pages). Remaining 147 content pages rerun with Serbian Latin Tesseract best model at 250dpi, maintain original historic spellings, preserve numbered headings, quotations, author index, no intentional omission. Remove running chapter headers and printer gathering marks by coordinate/text match only. Reflow OCR paragraphs via layout and join syntactically obvious page continuations.",
+    "reading_scope_sr": "Celovita knjiga iz 1918: predgovor, sadržaj i str. 1–159, uključujući indeks. Četrnaest strana ručno provereno, ostale ponovo obrađene OCR-om; svih 200 uočenih neslaganja u brojevima provereno na snimcima. Uklonjeni su Google uvod, bibliotečki pečati i ponovljeni naslovi.",
+    "facsimile_urls": [
+      "https://archive.org/download/jugoslovenskakn00unkngoog/jugoslovenskakn00unkngoog.pdf",
+      "https://archive.org/details/jugoslovenskakn00unkngoog"
+    ],
+    "ocr_uncertain": true,
+    "ocr_severity": "moderate"
   },
   {
     "id": "T266",
@@ -25339,13 +25394,13 @@
     "death": 1939,
     "title_sr": "Три комедије Ј. С. Поповића",
     "title_latn": "Tri komedije J. S. Popovića",
-    "date_or_collection": "1938",
+    "date_or_collection": "1921–1928",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
-    "quality": "Complete OCR/text extraction of published work; verify against print",
+    "status": "Complete historical text and translation; all pages manually collated.",
+    "quality": "Full manual visual collation against all 26 pages of the 1938 reprint, all 16 original footnotes and final author’s note included. Uncertain historical cobbler’s term fordita retained and annotated (Jović, 2022).",
     "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
     "source_edition": "Из књижевности, collected independently published studies, 1938; PDF pages 83–108",
     "revision_urls": "",
@@ -25356,20 +25411,20 @@
     "bytes": 67732,
     "sha256": "370805a1b512ac9806233eb8785a2a7a6cf2fed7475136f6b6d67a453b3b87cf",
     "sr_path": "corpus/sr/T271.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T271.txt",
+    "translation_status": "complete",
     "source_sha256": "898b7ec4a7298b59440d3b097329c2ae7d40eec9dc171f626c1fa7000aef5a6a",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
-    "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
-    "quality_sr": "Celovit OCR ili tekst izdvojen iz objavljenog dela; proveriti prema štampanom izdanju.",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "All 26 consecutive scanned pages (PDF 83–108, printed 73–98) manually transcribed against page images and compared to raw OCR. All three studies, introductory paragraphs, 16 author footnotes (numbered consecutively, including note spanning pp. 96–97), all quoted passages, all 3 periodical publication colophons and the separate endnote on Sedaine preserved. Running heads, duplicate title, page numbers and printer signatures removed; paragraphs and words joined. Historical forms, foreign bibliographies and uncatalogued spelling errors (e.g. printed metomorphosed, Slavia IV 1925–1936) retained. Fordita (verified as printed) retained in English: its precise meaning and origin remain uncertain according to Nadežda Jović (2022), doi:10.46630/ish.8.2022.6. Gozzi’s heroine name Geva verified from Italian original. Foreign quoted dialogue rendered from Popović’s Serbian quotations, not claimed as original-language transcription. No comparison against separate first-periodical witnesses.",
+    "status_sr": "Celovito delo i prevod; svih 26 strana ručno provereno.",
+    "editorial_note_sr": "Celovito delo; svih 26 strana (73–98) ručno upoređeno. Sve tri studije, svih 16 autorskih fusnota i posebna završna napomena sačuvane.",
+    "quality_sr": "Свих 26 страна у потпуности ручно упоређено са скеном. Сачувани су историјски облици, стране библиографске јединице, свих 16 ауторских фуснота и завршна напомена.",
     "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
-    "chronology_year": 1928,
-    "chronology_label_sr": "1928 · objava",
-    "chronology_label_en": "1928 · publication",
-    "chronology_basis": "publication",
-    "chronology_source_note": "Original citation at end of main text: Srpski književni glasnik, n.s. XXIII, 1 January 1928.",
+    "chronology_year": 1921,
+    "chronology_label_sr": "1921–1928",
+    "chronology_label_en": "1921–1928",
+    "chronology_basis": "original_publication_range",
+    "chronology_source_note": "Dates from the three original-periodical colophons in the 1938 reprint.",
     "raw_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
     "raw_source_revisions": "",
     "raw_edition_reference_sr": "Из књижевности IV, 1938, PDF str. 83–108.",
@@ -25377,14 +25432,218 @@
     "raw_source_kind": "scan",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Из књижевности IV, 1938, PDF str. 83–108.",
-    "edition_reference_en": "Iz književnosti IV, 1938, PDF pp. 83–108.",
-    "edition_reference_reading_sha256": "",
+    "edition_reference_sr": "Павле Поповић, Из књижевности IV (Београд, 1938), стр. 73–98 (PDF стр. 83–108). Први прилог је објављен у Прилозима за књижевност, језик, историју и фолклор, I (1921), други и трећи у Српском књижевном гласнику, н. с. XXIII (1. јануар 1928), према напоменама у издању. Задржане су и накнадне ауторске напомене из 1938.",
+    "edition_reference_en": "Pavle Popović, Iz književnosti IV (Belgrade, 1938), printed pp. 73–98 (PDF pp. 83–108). The first study originally appeared in Prilozi za književnost, jezik, istoriju i folklor I (1921); the second and third studies in Srpski književni glasnik, new series XXIII (1 January 1928), as stated in the reprint. The later 1938 author notes are retained.",
+    "edition_reference_reading_sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
-    "type_en": "Study"
+    "type_en": "Study",
+    "sr_reading_path": "corpus/sr_reading/T271.txt",
+    "reading_sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
+    "reading_words": 6786,
+    "reading_chars": 38303,
+    "reading_bytes": 67280,
+    "reading_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+    "reading_scope": "All 26 consecutive scanned pages (PDF 83–108, printed 73–98) manually transcribed against page images and compared to raw OCR. All three studies, introductory paragraphs, 16 author footnotes (numbered consecutively, including note spanning pp. 96–97), all quoted passages, all 3 periodical publication colophons and the separate endnote on Sedaine preserved. Running heads, duplicate title, page numbers and printer signatures removed; paragraphs and words joined. Historical forms, foreign bibliographies and uncatalogued spelling errors (e.g. printed metomorphosed, Slavia IV 1925–1936) retained. Fordita (verified as printed) retained in English: its precise meaning and origin remain uncertain according to Nadežda Jović (2022), doi:10.46630/ish.8.2022.6. Gozzi’s heroine name Geva verified from Italian original. Foreign quoted dialogue rendered from Popović’s Serbian quotations, not claimed as original-language transcription. No comparison against separate first-periodical witnesses.",
+    "reading_scope_sr": "Celovito delo; svih 26 strana (73–98) ručno upoređeno. Sve tri studije, svih 16 autorskih fusnota i posebna završna napomena sačuvane.",
+    "facsimile_urls": [
+      "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf"
+    ],
+    "translation_source_sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
+    "translation_sha256": "45f5f7bd497015c58632049789d3af0ca7aa52348ec48178342e5c2a9f9c30ee",
+    "notes_en": [
+      {
+        "term": "Jovan Sterija Popović",
+        "note": "Jovan Sterija Popović (1806–1856), a foundational Serbian dramatist, satirist and educator, is conventionally referred to as Sterija, avoiding confusion with the critic Pavle Popović."
+      },
+      {
+        "term": "The Liar and the Arch-Liar",
+        "note": "Laža i paralaža (1830), a comedy in which deception and pretensions to cultured refinement are satirized. The English rendering of its title retains the wordplay."
+      },
+      {
+        "term": "The Pretentious Gourd",
+        "note": "Pokondirena tikva (1830), also rendered The Upstart. The Serbian proverbial expression mocks a person who has pretensions to a higher social station."
+      },
+      {
+        "term": "Marriage for Men and Women",
+        "note": "Ženidba i udadba literally contrasts the distinct Serbian terms for a man's marrying (ženidba) and a woman's marrying (udadba)."
+      },
+      {
+        "term": "The Wicked Wife",
+        "note": "Zla žena (1838) is Sterija's three-act character comedy. Like its Western European antecedents, it uses a wife-reformation plot based on coercion, a convention of the historical farce considered here."
+      },
+      {
+        "term": "Weiße",
+        "note": "Christian Felix Weiße (1726–1804) was an Enlightenment-era German writer of plays, librettos and literature for children. His comedy's German title is given by Popović in note [2]."
+      },
+      {
+        "term": "Straparola",
+        "note": "Giovanni Francesco Straparola, a sixteenth-century Italian writer, whose Le piacevoli notti collected tales from a variety of narrative traditions."
+      },
+      {
+        "term": "Arcadia",
+        "note": "Philip Sidney's pastoral prose romance The Countess of Pembroke's Arcadia first appeared posthumously in 1590."
+      },
+      {
+        "term": "Noddy",
+        "note": "Jevon's character is a satirical nonconformist (Protestant dissenting) parson attached to Lady Lovemore's household; Popović describes him in Serbian as her priest and confessor."
+      },
+      {
+        "term": "A Terrible Confusion, or the Exchanged Wives",
+        "note": "This is a literal back-translation of Popović's Serbian descriptive title. Coffey's actual English title was The Devil to Pay, or the Wives Metamorphos'd (as cited in the author's note [4])."
+      },
+      {
+        "term": "Gasparo Gozzi",
+        "note": "Gasparo Gozzi (1713–1786), Venetian writer and journalist. His tale Le donne cambiate is printed as no. 80 in the collection cited in Popović's note [5]."
+      },
+      {
+        "term": "Addison's Spectator",
+        "note": "The London periodical The Spectator, begun by Joseph Addison and Richard Steele in 1711, was an influential model for eighteenth-century European moral and literary periodicals."
+      },
+      {
+        "term": "Geva",
+        "note": "The unusual name is Geva in Gozzi's original Italian (Le donne cambiate), rendered Ђева in Popović's Serbian text; it is not Eva."
+      },
+      {
+        "term": "Obilić",
+        "note": "Sterija's tragedy Miloš Obilić, or the Fall of the Serbian Empire, treats the Battle of Kosovo and its legendary tradition."
+      },
+      {
+        "term": "Vladislav",
+        "note": "Sterija's historical tragedy Vladislav, a drama about the medieval Nemanjić dynasty."
+      },
+      {
+        "term": "Menaechmi",
+        "note": "Plautus's Roman comedy about identical twins separated in childhood, a model for Shakespeare's Comedy of Errors. Here Popović invokes their motif of mistaken identity."
+      },
+      {
+        "term": "Countess Sultana Trifić",
+        "note": "Sultana's name evokes Ottoman court rank in Serbian usage, adding an implication of imperiousness; the character is a fictional countess, not an Ottoman ruler."
+      },
+      {
+        "term": "Kir Janja",
+        "note": "The central figure of Sterija's comedy The Miser (Tvrdica). Kir, a form of address of Greek origin (kyrios), marks Janja's Greek or Aromanian merchant milieu in the Habsburg context."
+      },
+      {
+        "term": "fordita",
+        "note": "An old bootmaker’s term retained in the translation: its precise meaning and origin remain uncertain in Nadežda D. Jović’s 2022 linguistic study of the play (doi:10.46630/ish.8.2022.6). Ćiriš denotes cobbler’s glue, described in Sterija’s play as prepared with glue and resin."
+      },
+      {
+        "term": "Singspiel",
+        "note": "A German theatrical form combining spoken dialogue and musical numbers. Popović uses its structural differences from Sterija's brief play to question a proposed line of influence."
+      },
+      {
+        "term": "kumovi",
+        "note": "Kum (plural kumovi) denotes a godparent, wedding sponsor or ritual kinsman; this relationship carries recognized social and moral obligations in Serbian tradition."
+      },
+      {
+        "term": "harčlija",
+        "note": "Harčlija, from Ottoman-era vocabulary for spending or expense, denotes a spendthrift. The paired character types in the title are kamatnik (moneylender) and harčlija."
+      },
+      {
+        "term": "V. Vrčević",
+        "note": "Vuk Vrčević (1811–1882), collector of Serbo-Croatian oral tales and a collaborator of Vuk Karadžić, published many humorous narratives from the southern Adriatic and hinterland."
+      },
+      {
+        "term": "ducats",
+        "note": "Gold coins used widely across Central and Southeastern Europe; a ducat (dukat) is a substantial monetary unit in Serbian historical narratives."
+      },
+      {
+        "term": "Kića",
+        "note": "A Serbian humorous periodical, published in Niš, which printed anecdotes and oral prose. Popović uses it as a witness to a variant recorded long after Sterija's play was written."
+      },
+      {
+        "term": "Vićentije Rakić",
+        "note": "Vićentije Rakić (1750–1818), a Serbian Orthodox cleric, translator and writer who published a bilingual Illyrian–Italian manual in 1810. 'Illyrian' in this title is an older designation for South Slavic vernacular speech."
+      },
+      {
+        "term": "thalers",
+        "note": "Talir denotes the large silver thaler coin and its historical monetary equivalents, in wide circulation in Central and Southeastern Europe."
+      },
+      {
+        "term": "Lyceum",
+        "note": "Licej, founded in Kragujevac in 1838 and transferred to Belgrade in 1841, was the higher educational institution that preceded the Belgrade Higher School and university."
+      },
+      {
+        "term": "Atanasije Nikolić",
+        "note": "Atanasije Nikolić (1803–1882), mathematician, educator and playwright, helped establish early Serbian institutional theatre in the Belgrade customs house."
+      },
+      {
+        "term": "customs-house building",
+        "note": "Đumrukana, the customs house on the river Sava in Belgrade, accommodated the early theatrical troupe in 1841–1842; the source uses the old expression Đumručko zdanije."
+      },
+      {
+        "term": "Lj. P. Nenadović",
+        "note": "Ljubomir P. Nenadović (1826–1895), Serbian writer especially known for travel accounts, wit and satirical observations in prose."
+      },
+      {
+        "term": "B. Nušić",
+        "note": "Branislav Nušić (1864–1938), a major Serbian playwright whose comedies expose bureaucratic and social pretensions."
+      },
+      {
+        "term": "The Tale of Stanac",
+        "note": "Novela od Stanca, a sixteenth-century comedy by Marin Držić from Dubrovnik, about young townsmen who play a cruel practical joke upon a credulous countryman."
+      },
+      {
+        "term": "Hodja",
+        "note": "Hodža (from Turkish hoca) is a title for a Muslim religious teacher or learned man; the folk tale portrays him as a schoolmaster."
+      },
+      {
+        "term": "human being",
+        "note": "The folk tale has iksan, a regional form of insan (from Turkish insan), meaning a human being; together with biva (roughly 'so, then') it marks the narrator's Ottoman-influenced colloquial vocabulary."
+      },
+      {
+        "term": "Hero's mare",
+        "note": "Hero or Ero is a conventional protagonist of South Slavic humorous anecdotes, often a wily or ostensibly naive Herzegovinian. The name need not designate an actual individual."
+      },
+      {
+        "term": "turn Turk",
+        "note": "Poturčiti se in historical Serbian idiom meant becoming Muslim or adopting the identity and customs associated with Ottoman Muslims; the turban (čalma) is a marker used in the proverb's joke. It is not a literal claim of a change in ethnic ancestry."
+      },
+      {
+        "term": "bashas",
+        "note": "Baše were men bearing or associated with the Ottoman title başa, often local notables or members of a military or urban milieu. The Sarajevo tale mocks their treatment of the countryman."
+      },
+      {
+        "term": "turned into an effendi",
+        "note": "The joke uses the comic verb zaefendijala se (has turned into an effendi), built from efendi, an Ottoman title of respect for an educated or socially prominent man."
+      },
+      {
+        "term": "J. Polívka",
+        "note": "Jiří Polívka (1858–1933), Czech Slavist and folklorist, investigated comparative narrative traditions; the citation in the source has the unusual date range 1925–1936, retained as printed."
+      },
+      {
+        "term": "Strani pregled",
+        "note": "An interwar Serbian journal devoted to foreign literature and literary scholarship. Popović's note acknowledges Radosav Medenica's newly published alternative source hypothesis."
+      },
+      {
+        "term": "Magazine for Children",
+        "note": "Avram Mrazović (1756–1826), Serbian teacher, translator and grammarian, translated an eighteenth-century collection of instructive tales for children (Poučitelni magazin za decu). The joke asks a credulous adult to consult fantastic children's stories."
+      },
+      {
+        "term": "idealist",
+        "note": "In the comic dialogue, philosophical idealism is caricatured as denying the existence of external objects apart from perception; the hair-pulling tests that caricature through bodily sensation."
+      },
+      {
+        "term": "Sedaine",
+        "note": "Michel-Jean Sedaine (1719–1797), French dramatist and librettist. Le diable à quatre ou la femme acariâtre is a French comic opera on the exchanged-wives theme."
+      },
+      {
+        "term": "Prilozi za književnost, jezik, istoriju i folklor",
+        "note": "Contributions to Literature, Language, History and Folklore, a scholarly journal launched by Pavle Popović. The first part of this collected study appeared in its 1921 first volume."
+      },
+      {
+        "term": "Srpski književni glasnik",
+        "note": "Serbian Literary Herald, a leading Belgrade literary periodical. The second and third parts carry a first-publication reference to volume XXIII of its new series (1 January 1928)."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English translation, checked against the reading text; original author apparatus and quotations retained.",
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema čitalačkom tekstu; sačuvane originalne napomene i citati.",
+    "title_en": "Three Comedies by J. S. Popović",
+    "ocr_uncertain": false,
+    "chronology_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf"
   },
   {
     "id": "T267",
@@ -36835,5 +37094,659 @@
     "translation_status": "complete",
     "translation_source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
     "translation_sha256": "fe3edf5197796be07d693ff78db810525a4bbcf15fe6229e6f1d594c2ce2a645"
+  },
+  {
+    "id": "T288",
+    "author_sr": "Коста Руварац",
+    "author_latn": "Kosta Ruvarac",
+    "death": 1864,
+    "title_sr": "Значајност дубровачке књижевности",
+    "title_latn": "Značajnost dubrovačke književnosti",
+    "title_en": "The Significance of Dubrovnik Literature",
+    "date_or_collection": "1863",
+    "tier": "Literary theory / criticism",
+    "category": "Literary theory and history",
+    "topic": "National literature; Vernacular language; Classical style; Ancient Greek influence; Dubrovnik literature; Slavic reciprocity",
+    "acquisition_status": "full_text",
+    "status": "Complete independent essay, manually collated against all printed pages in the 1866 collected edition.",
+    "quality": "Manually transcribed from historical facsimile; source orthography and complete original text retained.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "source_edition": "Коста Руварац, Скупљени списи Косте Руварца, део I, Нови Сад: Ђорђе Поповић, 1866 (Печатња Игњата Фукса), стр. 461–469; ауторска година у издању: 1863.",
+    "revision_urls": "",
+    "rights": "Public domain; author died in 1864 and this historical collection appeared in 1866 (Serbia and United States). Independent manual transcription from the Library of Matica Srpska facsimile.",
+    "filename": "corpus/sr/NEW-RUVARAC-DUBROVNIK.txt",
+    "words": 1576,
+    "chars": 9419,
+    "bytes": 17030,
+    "sha256": "138239c6674cb1069a6781de881749e64b1f418a00348e925bdd79218b4fac4c",
+    "sr_path": "corpus/sr/T288.txt",
+    "en_path": "corpus/en/T288.txt",
+    "translation_status": "complete",
+    "source_sha256": "138239c6674cb1069a6781de881749e64b1f418a00348e925bdd79218b4fac4c",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "All nine print pages visually transcribed. Retain historical grammar, lexical forms and apparent 1866 typesetting slips (Дубовник, подстанке, озмеђу); join line-end divisions and remove page furniture. No original footnotes. National classification and historical assertions retained and contextualised in English notes. The collection gives the year 1863; earliest periodical imprint not independently collated.",
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "reading_scope": "Complete separately titled essay in Skupljeni spisi Koste Ruvarca I, 1866, pp. 461–469 (physical scan images 465–473); title and terminal date preserved in metadata and text respectively.",
+    "reading_scope_sr": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 461–469 (снимци 465–473); наслов у метаподацима, година на крају текста.",
+    "translation_source_sha256": "138239c6674cb1069a6781de881749e64b1f418a00348e925bdd79218b4fac4c",
+    "translation_sha256": "fdf817bfcab18fef9475c64b808685d41eb6c018a184e5e3c9e9e0c48fe8322f",
+    "translation_attribution": "Complete English translation from the visually collated historical Serbian text.",
+    "notes_en": [
+      {
+        "term": "the Serbian spirit",
+        "note": "Ruvarac writes from the nineteenth-century Serbian national movement. Dubrovnik (Ragusa) was a historically autonomous Adriatic republic with a multilingual literary culture; the author’s national classification is a historical position, not an exclusive modern attribution of that heritage."
+      },
+      {
+        "term": "an Asiatic power",
+        "note": "A polemical reference to the Ottoman Empire, which progressively incorporated medieval Balkan states. The wording reflects nineteenth-century nationalist rhetoric."
+      },
+      {
+        "term": "Hungarian crown",
+        "note": "After the Treaty of Zadar in 1358, Ragusa acknowledged the Hungarian-Croatian crown while retaining substantial autonomy. It subsequently maintained its autonomy through tribute to the Ottoman sultan."
+      },
+      {
+        "term": "Constantinople fell",
+        "note": "Ottoman forces took Constantinople in 1453, ending the Byzantine Empire; scholarship on the diffusion of Greek learning into Renaissance Italy also encompasses migration before this event."
+      },
+      {
+        "term": "Joseph Lascaris",
+        "note": "The text gives Јосифа Ласкариса. The Lascaris family included prominent Greek Renaissance scholars, notably Janus Lascaris and Constantine Lascaris; this identification is retained as printed rather than silently substituted."
+      },
+      {
+        "term": "Demetrius Chalcondyles",
+        "note": "Demetrios Chalkokondyles (1423–1511), Greek scholar active in Italy, an important figure in the transmission of Greek texts in the Renaissance."
+      },
+      {
+        "term": "Manuel Marullus",
+        "note": "The name is printed Манојла Марула; it evokes the Greek humanist Marullus family. The historical text’s particular identification is retained without correction."
+      },
+      {
+        "term": "in Italian",
+        "note": "The author adduces an Italian-language regulation while describing the increasing use of vernacular languages. Italian/Latin and Slavic vernacular contexts must be distinguished."
+      },
+      {
+        "term": "Hvar (Lesina)",
+        "note": "Hvar is a Dalmatian island and town; Lesina is its historical Italian name. Split is called Сплет in the historical text."
+      },
+      {
+        "term": "srbulje",
+        "note": "Early Serbian Church Slavonic manuscript and printed liturgical books, commonly understood in a broader literary-historical sense here."
+      },
+      {
+        "term": "Gundulić, Palmotić and Đorđić",
+        "note": "Ivan Gundulić (1589–1638), Junije Palmotić (1607–1657) and Ignjat Đurđević (1675–1737), major writers of Dubrovnik’s Baroque literary tradition."
+      },
+      {
+        "term": "Chakavian dialect",
+        "note": "One of the three conventional South Slavic dialect groups named after their interrogative pronouns: ča, što and kaj. This historical account’s generalisation about Dubrovnik’s earliest language is the author’s own periodisation."
+      },
+      {
+        "term": "Vetranić, Držić or Lucić",
+        "note": "Mavro Vetranović (1482–1576), Dubrovnik poet and dramatist; the Držić family included poets Džore and dramatist Marin; Hanibal Lucić (1485–1553) was a poet and dramatist of Hvar."
+      },
+      {
+        "term": "vernacular theatre",
+        "note": "Ruvarac contrasts theatre performed in the local Slavic language with Italian-language theatre, in the context of Dubrovnik’s Renaissance dramatic tradition."
+      },
+      {
+        "term": "Christiade",
+        "note": "Junije Palmotić’s Kristijada (Rome, 1670), an epic rendering of Marco Girolamo Vida’s Latin Christias."
+      },
+      {
+        "term": "Gundulić's Osman",
+        "note": "Ivan Gundulić’s unfinished Baroque epic about Sultan Osman II and the Ottoman-Polish conflict of 1621, culminating in the sultan’s death."
+      },
+      {
+        "term": "Slavic reciprocity",
+        "note": "A nineteenth-century cultural and political ideal of mutual solidarity among Slavic-speaking peoples. The author reads this idea retrospectively into the seventeenth-century epic."
+      },
+      {
+        "term": "earthquake of 1667",
+        "note": "The major earthquake of 6 April 1667 devastated Dubrovnik; the historic republic continued to exist until the Napoleonic period."
+      },
+      {
+        "term": "Serbs of Hungary",
+        "note": "Serbian communities in the lands of the historical Kingdom of Hungary, including the Habsburg territories north of the Sava and Danube."
+      },
+      {
+        "term": "Church Slavonic stuffed with Russianisms",
+        "note": "Russian Church Slavonic came into Serbian liturgical and educational use in the eighteenth century; Slavonic-Serbian was a hybrid literary idiom distinct from that liturgical tradition."
+      },
+      {
+        "term": "Dositej",
+        "note": "Dositej Obradović (1739/1742–1811), Enlightenment writer and advocate of vernacular literary language, central to Serbian literary reform."
+      },
+      {
+        "term": "Vuk and his opponents",
+        "note": "Vuk Stefanović Karadžić’s nineteenth-century reform of vernacular literary Serbian and phonemic orthography met sustained opposition, including from Jovan Hadžić."
+      }
+    ],
+    "publication_id": "ruvarac-spisi",
+    "first_publication_year": 1863,
+    "chronology_year": 1863,
+    "chronology_label_sr": "1863",
+    "chronology_label_en": "1863",
+    "chronology_basis": "original_publication",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "chronology_source_note": "Date as stated in the original historical edition or its source-collated reprint.",
+    "ocr_uncertain": false,
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Treatise",
+    "status_sr": "Celovito delo i prevod, ručno upoređeno sa istorijskim izdanjem.",
+    "quality_sr": "Tekst ručno upoređen s izvornim snimkom.",
+    "editorial_note_sr": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 461–469 (снимци 465–473); наслов у метаподацима, година на крају текста.",
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "raw_source_kind": "historical_print",
+    "raw_edition_reference_sr": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 461–469 (снимци 465–473); наслов у метаподацима, година на крају текста.",
+    "raw_edition_reference_en": "Коста Руварац, Скупљени списи Косте Руварца, део I, Нови Сад: Ђорђе Поповић, 1866 (Печатња Игњата Фукса), стр. 461–469; ауторска година у издању: 1863.",
+    "edition_reference_sr": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 461–469 (снимци 465–473); наслов у метаподацима, година на крају текста.",
+    "edition_reference_en": "Коста Руварац, Скупљени списи Косте Руварца, део I, Нови Сад: Ђорђе Поповић, 1866 (Печатња Игњата Фукса), стр. 461–469; ауторска година у издању: 1863.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "edition_reference_reading_sha256": "138239c6674cb1069a6781de881749e64b1f418a00348e925bdd79218b4fac4c",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/2672"
+    ],
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu."
+  },
+  {
+    "id": "T289",
+    "author_sr": "Коста Руварац",
+    "author_latn": "Kosta Ruvarac",
+    "death": 1864,
+    "title_sr": "Колико се и како се до сада код нас са грчкога преводило",
+    "title_latn": "Koliko se i kako se do sada kod nas sa grčkoga prevodilo",
+    "title_en": "How Much and in What Manner We Have Hitherto Translated from Greek",
+    "date_or_collection": "1859",
+    "tier": "Literary theory / criticism",
+    "category": "Philology and folklore",
+    "topic": "Translation theory; Comparative poetics; Homer; Serbian folk epic; Classical reception; Vernacular language",
+    "acquisition_status": "full_text",
+    "status": "Complete independent essay, manually collated against all printed pages in the 1866 collected edition.",
+    "quality": "Manually transcribed from historical facsimile; source orthography and complete original text retained.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "source_edition": "Коста Руварац, Скупљени списи Косте Руварца, део I, Нови Сад: Ђорђе Поповић, 1866 (Печатња Игњата Фукса), стр. 301–313; ауторска година у издању: 1859.",
+    "revision_urls": "",
+    "rights": "Public domain; author died in 1864 and this historical collection appeared in 1866 (Serbia and United States). Independent manual transcription from the Library of Matica Srpska facsimile.",
+    "filename": "corpus/sr/NEW-RUVARAC-GREEK.txt",
+    "words": 2364,
+    "chars": 13585,
+    "bytes": 24408,
+    "sha256": "5e6655ac1c11d10654dc9ad3670ddbf2f61f5426a2e06b953881888d7a128c70",
+    "sr_path": "corpus/sr/T289.txt",
+    "en_path": "corpus/en/T289.txt",
+    "translation_status": "complete",
+    "source_sha256": "5e6655ac1c11d10654dc9ad3670ddbf2f61f5426a2e06b953881888d7a128c70",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "All thirteen print pages visually transcribed; historical grammar and typesetting retained, including уђе, Алила, third/fourth period numbering. Correctly preserve title as printed on p. 301, not the differing wording in contents. No original footnotes. The collection gives the year 1859; earliest periodical imprint not independently collated.",
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "reading_scope": "Complete separately titled essay in Skupljeni spisi Koste Ruvarca I, 1866, pp. 301–313 (physical scan images 305–317); title and terminal date preserved in metadata and text respectively.",
+    "reading_scope_sr": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 301–313 (снимци 305–317); наслов у метаподацима, година на крају текста.",
+    "translation_source_sha256": "5e6655ac1c11d10654dc9ad3670ddbf2f61f5426a2e06b953881888d7a128c70",
+    "translation_sha256": "65f4c47190d452a9cbaf6e290312cf45a93a933585c1c538bbe0b6baf8a74b00",
+    "translation_attribution": "Complete English translation from the visually collated historical Serbian text.",
+    "notes_en": [
+      {
+        "term": "the Arabs to the latter",
+        "note": "This judgement is part of the author’s nineteenth-century account of cultural transmission. Medieval Arabic-language scholars preserved, translated, criticised and extended Greek philosophical, mathematical and medical works; these developments also shaped later European scholarship."
+      },
+      {
+        "term": "Voss",
+        "note": "Johann Heinrich Voss (1751–1826), German classicist and translator whose Homeric verse translations became central to German literary reception of antiquity."
+      },
+      {
+        "term": "Dositej",
+        "note": "Dositej Obradović, Serbian Enlightenment writer, published his collection of fables in Leipzig in 1788; he adapted materials of Aesopic and other European provenance."
+      },
+      {
+        "term": "Old Slavonic language",
+        "note": "In the context of Serbian literary-language debates, resistance to vernacular reform involved inherited Church Slavonic and Slavonic-Serbian forms. Ruvarac uses “Old Slavonic” broadly in this historical account."
+      },
+      {
+        "term": "Georgije Zaharijević",
+        "note": "Georgios Zachariadis (also Georgije Zaharijević, c. 1770–1850), a Greek scholar and translator associated with Zemun. His 1808 Buda translation Zercalo supružestva rendered Plutarch into Slavonic-Serbian via the modern Greek vernacular."
+      },
+      {
+        "term": "V. Radišić",
+        "note": "Vukašin Radišić (1810–1843), Serbian poet, diplomat and translator of classical literature."
+      },
+      {
+        "term": "Golubica and Uranija",
+        "note": "Nineteenth-century Serbian literary almanacs and journals; Golubica was published in Belgrade (1839–1844), while Uranija was an almanac edited by Dimitrije Tirol in Belgrade for 1837–1838."
+      },
+      {
+        "term": "Demelić, who in 1832",
+        "note": "Petar Demelić’s Iliad appeared in Buda in 1832, containing the first three books in hexameters. Ruvarac’s wording “as far as the fourth” is retained as printed."
+      },
+      {
+        "term": "Gorjanović",
+        "note": "Josif Gorjanović, translator of Lucian and of the mock-heroic Battle of Frogs and Mice. His Boj žaba s miševi was subsequently reissued in Pančevo."
+      },
+      {
+        "term": "Letopis",
+        "note": "Letopis Matice srpske, the long-running Serbian literary and scholarly periodical, founded in 1824 under an earlier title."
+      },
+      {
+        "term": "Batrachomyomachia",
+        "note": "The Battle of Frogs and Mice, a Greek mock-heroic poem traditionally attributed to Homer; its actual authorship is uncertain."
+      },
+      {
+        "term": "decasyllabic metre",
+        "note": "The author refers to the traditional Serbian epic deseterac, a ten-syllable verse usually divided by a caesura after the fourth syllable. The Serbian text says desetostopno (“ten-footed”). It is distinct from Greek dactylic hexameter."
+      },
+      {
+        "term": "Mušicki",
+        "note": "Lukijan Mušicki (1777–1837), Serbian poet and Orthodox bishop who cultivated classical metres and translated ancient Greek and Latin poetry."
+      },
+      {
+        "term": "the third period",
+        "note": "The original inconsistently calls 1830–1850 the second period and then refers to it as the third before commencing a fourth. The numerals are reproduced faithfully."
+      },
+      {
+        "term": "gymnasiums",
+        "note": "Central European academically oriented secondary schools, historically offering a classical curriculum including Latin and Greek; not physical education facilities."
+      },
+      {
+        "term": "Dobroplodni",
+        "note": "Sava Dobroplodni (1820–1894), Bulgarian Revival writer and educator who taught Greek at the Sremski Karlovci Gymnasium during the 1850s."
+      },
+      {
+        "term": "Miklošič",
+        "note": "Franz Miklošič (1813–1891), Slovenian comparative philologist at Vienna, a major figure in the development of modern Slavic studies."
+      },
+      {
+        "term": "Karlovci school Programme",
+        "note": "Annual printed reports of the gymnasium in Sremski Karlovci. Such school programmes commonly carried substantial scholarly articles alongside examination and school reports."
+      },
+      {
+        "term": "Neven",
+        "note": "South Slavic literary periodical (1852–1858), initially published in Zagreb and later in Rijeka."
+      },
+      {
+        "term": "Orsat Pucić",
+        "note": "Orsat (Medo) Pucić, also known as Orsatto Pozza (1821–1882), Dubrovnik nobleman, poet, translator and public figure."
+      },
+      {
+        "term": "Odisice",
+        "note": "The title is recorded as Одисице in the 1866 edition; it is retained in transliteration, rather than replacing its historical form with the modern title Odiseja."
+      },
+      {
+        "term": "Sundečić",
+        "note": "Jovan Sundečić (1825–1900), Orthodox priest, poet and translator associated with Dalmatia and Montenegro."
+      },
+      {
+        "term": "Miloš Svetić",
+        "note": "Literary pseudonym of Jovan Hadžić (1799–1869), prominent Serbian writer, jurist and opponent of aspects of Vuk Karadžić’s language reform. Hadžić’s own works also appear in Theoria."
+      },
+      {
+        "term": "Alil and Hector",
+        "note": "The 1866 print reads Алила и Хектора (“Alil and Hector”), apparently an error or unfamiliar form in the name of Achilles. The reading is preserved rather than silently emended."
+      },
+      {
+        "term": "Sedmica",
+        "note": "Serbian literary periodical published in Novi Sad (1852–1858)."
+      },
+      {
+        "term": "Zhukovsky",
+        "note": "Vasily Andreyevich Zhukovsky (1783–1852), Russian Romantic poet and translator whose Odyssey in Russian verse was completed with intermediating scholarly aid rather than direct mastery of ancient Greek."
+      },
+      {
+        "term": "Laza Kostić",
+        "note": "Laza Kostić (1841–1910), Serbian poet, dramatist, critic and translator. His later writing and theoretical works are also represented in Theoria."
+      },
+      {
+        "term": "Hector's parting",
+        "note": "The famous farewell of Hector to Andromache and their child in Iliad VI; the author distinguishes this excerpt from Kostić’s subsequent translation of the first book."
+      },
+      {
+        "term": "Church Slavonic words",
+        "note": "The criticism reflects the period’s debate about a literary vernacular: Ruvarac argues that the inherited liturgical and learned lexicon is ill suited to the idiom of Homeric epic."
+      }
+    ],
+    "publication_id": "ruvarac-spisi",
+    "first_publication_year": 1859,
+    "chronology_year": 1859,
+    "chronology_label_sr": "1859",
+    "chronology_label_en": "1859",
+    "chronology_basis": "original_publication",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "chronology_source_note": "Date as stated in the original historical edition or its source-collated reprint.",
+    "ocr_uncertain": false,
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Treatise",
+    "status_sr": "Celovito delo i prevod, ručno upoređeno sa istorijskim izdanjem.",
+    "quality_sr": "Tekst ručno upoređen s izvornim snimkom.",
+    "editorial_note_sr": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 301–313 (снимци 305–317); наслов у метаподацима, година на крају текста.",
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "raw_source_kind": "historical_print",
+    "raw_edition_reference_sr": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 301–313 (снимци 305–317); наслов у метаподацима, година на крају текста.",
+    "raw_edition_reference_en": "Коста Руварац, Скупљени списи Косте Руварца, део I, Нови Сад: Ђорђе Поповић, 1866 (Печатња Игњата Фукса), стр. 301–313; ауторска година у издању: 1859.",
+    "edition_reference_sr": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 301–313 (снимци 305–317); наслов у метаподацима, година на крају текста.",
+    "edition_reference_en": "Коста Руварац, Скупљени списи Косте Руварца, део I, Нови Сад: Ђорђе Поповић, 1866 (Печатња Игњата Фукса), стр. 301–313; ауторска година у издању: 1859.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "edition_reference_reading_sha256": "5e6655ac1c11d10654dc9ad3670ddbf2f61f5426a2e06b953881888d7a128c70",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/2672"
+    ],
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu."
+  },
+  {
+    "id": "T290",
+    "author_sr": "Васа Пелагић",
+    "author_latn": "Vasa Pelagić",
+    "death": 1899,
+    "title_sr": "Светосавска светковина у Бањалучкој богословији",
+    "title_latn": "Svetosavska svetkovina u Banjalučkoj bogosloviji",
+    "title_en": "The Celebration of St Sava’s Day at the Banja Luka Seminary",
+    "date_or_collection": "1867",
+    "tier": "Theoretical work",
+    "category": "Social and educational thought",
+    "topic": "Education; civic duty; moral theology; role of teachers",
+    "acquisition_status": "full_text",
+    "status": "Complete standalone work; full original printed text transcribed and all text-bearing pages checked against institutional facsimile.",
+    "quality": "Full manual page-by-page transcription of all thirteen text pages, source title and back cover checked. Older Serbian spelling retained in a graphemically normalized reading text.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2142",
+    "source_edition": "Светосавска светковина у Бањалучкој Богословіи, Нови Сад: Платонова кньигопечатня, 1867, стр. 1–13. Библиотека Матице српске, Р19Ср I 375.1. Ауторство Васе Пелагића према каталогу БМС.",
+    "revision_urls": "",
+    "rights": "Original publication 1867; author died 1899, public domain in Serbia and United States. Historical source Library of Matica Srpska; original reading text transcribed and credited; scans not republished.",
+    "filename": "corpus/sr/NEW-PEL-1867.txt",
+    "words": 2066,
+    "chars": 11982,
+    "bytes": 21461,
+    "sha256": "df32a233c85e7619873a0905d07bd48892087a16617e381656599fbbf0590ca7",
+    "sr_path": "corpus/sr/T290.txt",
+    "en_path": "corpus/en/T290.txt",
+    "translation_status": "complete",
+    "source_sha256": "df32a233c85e7619873a0905d07bd48892087a16617e381656599fbbf0590ca7",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Manual transcription. The old print uses pre-reform Cyrillic graphemes; historical yat ѣ, lexical and morphological forms retained, positional historical letters mapped to modern е/је, ј, љ, њ as reading transcription; typography and line-wrap normalised. Source is a pedagogical dialogue voiced by pupils, not cross-author polemic. Original song translated as embedded text only.",
+    "reading_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2142",
+    "reading_scope": "Complete independent 1867 pamphlet, all 13 numbered pages (physical BMS leaves 3–15), title and final cover; whole education dialogue, ceremony frame and concluding song retained.",
+    "reading_scope_sr": "Целовита засебна публикација из 1867, свих 13 нумерисаних страна (дигитални листови 3–15, БМС), насловна и задња корица. Сачувани цео разговор о просвети, оквир свечаности и завршна песма.",
+    "translation_source_sha256": "df32a233c85e7619873a0905d07bd48892087a16617e381656599fbbf0590ca7",
+    "translation_sha256": "8ce5453c3a241682195e86456990e0532462a854dc2c4c7b57cc1c14ed7663da",
+    "translation_attribution": "Complete English working translation from full manually collated historical print edition; embedded poem, prefatory and author notes retained. Contextual linguistic and cultural annotations supplied.",
+    "notes_en": [
+      {
+        "term": "newly founded Seminary at Banja Luka",
+        "note": "Pelagić established this Serbian Orthodox theological school in Ottoman Bosnia in 1866. Funded in part by local benefactors, it educated future priests and teachers until 1875. The dialogue reflects that educational setting.",
+        "source": "https://blupress.unibl.org/ff/catalog/book/3?setLocale=en"
+      },
+      {
+        "term": "koljivo",
+        "note": "Boiled wheat, sweetened and prepared for blessing at Orthodox commemorations and patronal celebrations. The same ceremonial food is offered again at the conclusion."
+      },
+      {
+        "term": "\"Many Years\"",
+        "note": "The text uses the Church Slavonic formula mnogaja ljeta, a blessing for long life commonly sung for Orthodox clergy, benefactors and honoured persons."
+      },
+      {
+        "term": "reigning emperor",
+        "note": "In 1867 Bosnia was an Ottoman province, and the reigning sovereign was Sultan Abdülaziz. The ceremonial blessing of the emperor and vizier reflects the seminary’s status under Ottoman rule."
+      },
+      {
+        "term": "14 January",
+        "note": "The feast is dated by the Julian (old-style) calendar; the Serbian Orthodox Church now observes it on 27 January Gregorian. The date of St Sava’s death is traditionally reckoned in 1236.",
+        "source": "https://spc.rs/en/saint-sava-first-serbian-archbishop-and-enlightener-2/"
+      },
+      {
+        "term": "St Simeon the Myrrh-streamer",
+        "note": "Stefan Nemanja (c. 1113–1199), the Serbian grand župan or grand prince, took the monastic name Simeon. His son Stefan, Sava’s brother, was crowned king in 1217; the dialogue’s designation of Nemanja himself as king is historical devotional rhetoric.",
+        "source": "https://spc.rs/en/saint-sava-first-serbian-archbishop-and-enlightener-2/"
+      },
+      {
+        "term": "Emperor Dušan",
+        "note": "Stefan Dušan (r. 1331–1355), ruler of the medieval Serbian Empire; his legal code, promulgated in 1349 and supplemented in 1354, is invoked here as part of the dialogue’s patriotic educational argument."
+      },
+      {
+        "term": "national schools",
+        "note": "Narodne škole in this nineteenth-century Ottoman context refers to schools established for the local Serbian community, often through ecclesiastical and private benefactors rather than a universal public-school system.",
+        "source": "https://blupress.unibl.org/ff/catalog/book/3?setLocale=en"
+      },
+      {
+        "term": "F. Rajko, darling child",
+        "note": "The dialogue-song addresses baba, a regional term meaning father in this context, not the standard Serbian word baba meaning grandmother. The source alternates the abbreviations О. and Ђ. (otac, đak: father, pupil)."
+      }
+    ],
+    "chronology_year": 1867,
+    "chronology_label_sr": "1867",
+    "chronology_label_en": "1867",
+    "chronology_basis": "original_publication",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2142",
+    "chronology_source_note": "Date as stated in the original historical edition or its source-collated reprint.",
+    "ocr_uncertain": false,
+    "type": "dijalog",
+    "type_sr": "Dijalog",
+    "type_en": "Dialogue",
+    "status_sr": "Celovito delo i prevod, ručno upoređeno sa istorijskim izdanjem.",
+    "quality_sr": "Tekst ručno upoređen s izvornim snimkom.",
+    "editorial_note_sr": "Целовита засебна публикација из 1867, свих 13 нумерисаних страна (дигитални листови 3–15, БМС), насловна и задња корица. Сачувани цео разговор о просвети, оквир свечаности и завршна песма.",
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2142",
+    "raw_source_kind": "historical_print",
+    "raw_edition_reference_sr": "Целовита засебна публикација из 1867, свих 13 нумерисаних страна (дигитални листови 3–15, БМС), насловна и задња корица. Сачувани цео разговор о просвети, оквир свечаности и завршна песма.",
+    "raw_edition_reference_en": "Светосавска светковина у Бањалучкој Богословіи, Нови Сад: Платонова кньигопечатня, 1867, стр. 1–13. Библиотека Матице српске, Р19Ср I 375.1. Ауторство Васе Пелагића према каталогу БМС.",
+    "edition_reference_sr": "Целовита засебна публикација из 1867, свих 13 нумерисаних страна (дигитални листови 3–15, БМС), насловна и задња корица. Сачувани цео разговор о просвети, оквир свечаности и завршна песма.",
+    "edition_reference_en": "Светосавска светковина у Бањалучкој Богословіи, Нови Сад: Платонова кньигопечатня, 1867, стр. 1–13. Библиотека Матице српске, Р19Ср I 375.1. Ауторство Васе Пелагића према каталогу БМС.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2142",
+    "edition_reference_reading_sha256": "df32a233c85e7619873a0905d07bd48892087a16617e381656599fbbf0590ca7",
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/2142"
+    ],
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu."
+  },
+  {
+    "id": "T291",
+    "author_sr": "Васа Пелагић",
+    "author_latn": "Vasa Pelagić",
+    "death": 1899,
+    "title_sr": "Пир бездушника и величанство радника",
+    "title_latn": "Pir bezdušnika i veličanstvo radnika",
+    "title_en": "The Feast of the Heartless and the Majesty of the Worker",
+    "date_or_collection": "1891",
+    "tier": "Theoretical work",
+    "category": "Social and political theory",
+    "topic": "Socialism; labour; poverty; economic equality; cooperatives",
+    "acquisition_status": "full_text",
+    "status": "Complete standalone work; full original printed text transcribed and all text-bearing pages checked against institutional facsimile.",
+    "quality": "Complete printed pamphlet manually proofread against all 34 numbered text pages, title pages, appendix, original footnotes and author statement on final unnumbered leaf. Historical names, facts and typographical irregularities retained with contextual notes; some name identifications tentative.",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_38B71A17B3AC197B705FAB46A7E98629",
+    "source_edition": "Васа Пелагић, Пир бездушника и величанство радника, Београд: Штампарија Мате Јовановића, 1891, стр. 3–36, ненумерисана насловна и последња страна. Народна библиотека Србије, COBISS 15820295.",
+    "revision_urls": "",
+    "rights": "Original 1891 edition; author died 1899, public domain in Serbia and United States; NBS record PDM, digitised-object attribution and noncommercial terms observed. Complete original text independently transcribed; scan not redistributed. NBS https://digitalna.nb.rs/Terms.jsp.",
+    "filename": "corpus/sr/NEW-PEL-1891.txt",
+    "words": 9082,
+    "chars": 53769,
+    "bytes": 96764,
+    "sha256": "b4a6f0ea7c88096c46b4011a7921f77e7512469b7304edf4a9b96945f01b0e0b",
+    "sr_path": "corpus/sr/T291.txt",
+    "en_path": "corpus/en/T291.txt",
+    "translation_status": "complete",
+    "source_sha256": "b4a6f0ea7c88096c46b4011a7921f77e7512469b7304edf4a9b96945f01b0e0b",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "Transcribed from first historical edition, all pages checked against facsimile, complete parts I and II, appendix, concluding song, four notes, back-page author’s publishing notice. The title-page epigraphs repeat at the start of Part I and are preserved once rather than duplicated. Historic figures and printing peculiarities retained; unclear names conservatively rendered. Hansard confirms proper English names Hartington, Derby, Hicks Beach; original Serbian spellings preserved. A later 1906 Simplon opening and incorrect Belgian anniversary and Cologne dates contextualised, not altered. No extract represented as work.",
+    "reading_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_38B71A17B3AC197B705FAB46A7E98629",
+    "reading_scope": "Full original work including Part I, Part II, Supplement, conclusion, complete embedded Workers’ Song, all four author notes and unnumbered author statement; printed pp. 3–36 (PDF physical pages 7–40) plus title (p.5) and concluding author statement (p.42).",
+    "reading_scope_sr": "Целина издања 1891, два одељка, додатак, завршна реч, песма Радниковац, четири ауторске напомене и ауторова белешка на ненумерисаном последњем листу; штампане стр. 3–36 (ПДФ 7–40), насловна (ПДФ 5) и последњи лист (ПДФ 42).",
+    "translation_source_sha256": "b4a6f0ea7c88096c46b4011a7921f77e7512469b7304edf4a9b96945f01b0e0b",
+    "translation_sha256": "f88bc6143666906bf1a73369525e3b25c7eb3b540730b25f2e9198c0a47e55ea",
+    "translation_attribution": "Complete English working translation from full manually collated historical print edition; embedded poem, prefatory and author notes retained. Contextual linguistic and cultural annotations supplied.",
+    "notes_en": [
+      {
+        "term": "title and honour of majesty",
+        "note": "The conventional monarchical address veličanstvo (Majesty) is deliberately transferred to the working people. The term is the organising rhetorical and political concept of the pamphlet."
+      },
+      {
+        "term": "render unto God what is God's",
+        "note": "The passage alludes to Christ’s answer about paying tribute to Caesar (Matthew 22:15–22; Mark 12:13–17; Luke 20:20–26). Pelagić redirects the maxim towards the people as the source of legitimate claims."
+      },
+      {
+        "term": "dinars",
+        "note": "The dinar became the Principality of Serbia’s official currency in 1873. The sums should be read as Pelagić’s contemporary cross-currency estimates, not modern values.",
+        "source": "https://www.nbs.rs/en/scripts/showcontent/index.html?id=19404&konverzija=no"
+      },
+      {
+        "term": "The Simplon Tunnel",
+        "note": "The Alpine railway tunnel was still a projected work in 1891. Construction began in 1898 and the first tunnel opened in 1906; the author’s 12,000-metre estimate is retained.",
+        "source": "https://www.alptransit-portal.ch/en/events/ereignis/the-second-tunnel"
+      },
+      {
+        "term": "Cologne Cathedral, built from 1824 to 1885",
+        "note": "These dates are printed in the 1891 source. The cathedral was begun in 1248, its final construction phase resumed in 1842 and it was completed in 1880.",
+        "source": "https://whc.unesco.org/en/list/292/"
+      },
+      {
+        "term": "last year in Paris",
+        "note": "The author later explicitly dates the exhibition to 1889, which celebrated a century since the French Revolution. “Last year” probably reflects an earlier composition date or delayed printing; it is not silently updated to 1890.",
+        "source": "https://expo.bie-paris.org/site/en/1889-paris"
+      },
+      {
+        "term": "the new constitution",
+        "note": "The Serbian Constitution of 1888 strengthened parliamentary government and civil rights, including protections for the press; Pelagić criticises what he saw as their restricted practical operation.",
+        "source": "https://www.parlament.gov.rs/народна-скупштина/историјат/историјат-1804---1918.1918.117.html"
+      },
+      {
+        "term": "Ripanj passage (tunnel)",
+        "note": "The railway tunnel at Ripanj, south of Belgrade, belonged to the Belgrade–Niš railway construction of the 1880s. Pelagić invokes the local workers’ suffering as an example of the human cost of the new infrastructure."
+      },
+      {
+        "term": "five-hundredth anniversary of its independence",
+        "note": "The original print reads petsto-godišnjicu (five-hundredth). Belgium declared independence in 1830, and the first railway operated from Brussels to Mechelen in 1835; 1885 marked the fiftieth anniversary of the railway, not five hundred years of independence.",
+        "source": "https://www.monarchie.be/en/royal-family/history"
+      },
+      {
+        "term": "joint household",
+        "note": "Zadruga: a traditional extended-family household, typically with property held in common and organised labour. Pelagić takes it as a precedent for the collective cooperatives he advocates, not as an identical institution.",
+        "source": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/yu/yugoslaviacountr00curt_0/yu/yugoslaviacountr00curt_0.pdf#page=146"
+      },
+      {
+        "term": "Serbian family zadruga",
+        "note": "A traditional kin-based household and property-holding group. The author contrasts its communal labour with the private-property system and proposes a distinct, larger socialist cooperative order.",
+        "source": "https://ehrafworldcultures.yale.edu/cultures/ef06/summary"
+      },
+      {
+        "term": "held at Hull",
+        "note": "The Church Congress at Hull, England, in 1890. Bishop of Durham Brooke Foss Westcott delivered a paper on socialism there; the print transliterates the location as Hum.",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Life_and_letters_of_Brooke_Foss_Westcott%2C_D.D.%2C_D.C.L.%2C_sometime_bishop_of_Durham%3B_%28IA_cu31924032363560%29.pdf#page=131"
+      },
+      {
+        "term": "Sir John Gorst",
+        "note": "Sir John Eldon Gorst, a British politician and participant in the 1890 International Labour Conference convened in Berlin. The Serbian source has the historical spelling Jovan Gort."
+      },
+      {
+        "term": "Prince Dortije",
+        "note": "The name is reproduced conservatively from the printed Дортије. The specific Italian nobleman could not be identified securely; Prince Odescalchi is named immediately afterwards."
+      },
+      {
+        "term": "the Marquess of Hartington himself, the Earl of Derby, Sir Michael Hicks Beach",
+        "note": "The names are identifiable from the appointment of Britain’s Royal Commission on Labour in 1891. They are rendered by their attested English forms rather than the book’s phonetically distorted Serbian names.",
+        "source": "https://api.parliament.uk/historic-hansard/commons/1891/apr/10/the-labour-commission"
+      },
+      {
+        "term": "Pope himself, Leo XIII",
+        "note": "The encyclical Rerum Novarum, issued on 15 May 1891, discussed labour conditions, just wages, workers’ associations and duties of capital and labour. This is distinct from an endorsement of Pelagić’s collectivist programme; the encyclical defended private property.",
+        "source": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+      },
+      {
+        "term": "women of Pirot",
+        "note": "Pirot in southeastern Serbia is renowned for kilim weaving, a historically women-led craft. The author uses the exceptionally low wages of local weavers as an example of gendered labour exploitation.",
+        "source": "https://nkns.rs/en/popis-nkns/rug-making-pirot"
+      },
+      {
+        "term": "forty paras of a dinar",
+        "note": "The para is one hundredth of the dinar; forty paras equal 0.40 dinars. Pelagić specifies that Pirot carpet weavers also supplied their own food."
+      },
+      {
+        "term": "Pastor Stub",
+        "note": "The printed source names him as Stub. His precise identification remains uncertain; the Bishop of Durham’s role at the 1890 Hull Church Congress is independently documented."
+      }
+    ],
+    "chronology_year": 1891,
+    "chronology_label_sr": "1891",
+    "chronology_label_en": "1891",
+    "chronology_basis": "original_publication",
+    "chronology_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_38B71A17B3AC197B705FAB46A7E98629",
+    "chronology_source_note": "Date as stated in the original historical edition or its source-collated reprint.",
+    "ocr_uncertain": false,
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Treatise",
+    "status_sr": "Celovito delo i prevod, ručno upoređeno sa istorijskim izdanjem.",
+    "quality_sr": "Tekst ručno upoređen s izvornim snimkom.",
+    "editorial_note_sr": "Целина издања 1891, два одељка, додатак, завршна реч, песма Радниковац, четири ауторске напомене и ауторова белешка на ненумерисаном последњем листу; штампане стр. 3–36 (ПДФ 7–40), насловна (ПДФ 5) и последњи лист (ПДФ 42).",
+    "raw_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_38B71A17B3AC197B705FAB46A7E98629",
+    "raw_source_kind": "historical_print",
+    "raw_edition_reference_sr": "Целина издања 1891, два одељка, додатак, завршна реч, песма Радниковац, четири ауторске напомене и ауторова белешка на ненумерисаном последњем листу; штампане стр. 3–36 (ПДФ 7–40), насловна (ПДФ 5) и последњи лист (ПДФ 42).",
+    "raw_edition_reference_en": "Васа Пелагић, Пир бездушника и величанство радника, Београд: Штампарија Мате Јовановића, 1891, стр. 3–36, ненумерисана насловна и последња страна. Народна библиотека Србије, COBISS 15820295.",
+    "edition_reference_sr": "Целина издања 1891, два одељка, додатак, завршна реч, песма Радниковац, четири ауторске напомене и ауторова белешка на ненумерисаном последњем листу; штампане стр. 3–36 (ПДФ 7–40), насловна (ПДФ 5) и последњи лист (ПДФ 42).",
+    "edition_reference_en": "Васа Пелагић, Пир бездушника и величанство радника, Београд: Штампарија Мате Јовановића, 1891, стр. 3–36, ненумерисана насловна и последња страна. Народна библиотека Србије, COBISS 15820295.",
+    "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_38B71A17B3AC197B705FAB46A7E98629",
+    "edition_reference_reading_sha256": "b4a6f0ea7c88096c46b4011a7921f77e7512469b7304edf4a9b96945f01b0e0b",
+    "facsimile_urls": [
+      "https://digitalna.nb.rs/view/URN:NB:RS:ND_38B71A17B3AC197B705FAB46A7E98629"
+    ],
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu."
+  },
+  {
+    "id": "T292",
+    "author_sr": "Светозар Марковић",
+    "author_latn": "Svetozar Marković",
+    "death": 1875,
+    "title_sr": "Србија на истоку",
+    "title_latn": "Srbija na istoku",
+    "title_en": "Serbia in the East",
+    "date_or_collection": "1872",
+    "tier": "Core theory",
+    "category": "Social and political theory",
+    "topic": "Social and political history of Serbia",
+    "acquisition_status": "full_text",
+    "status": "Complete author-text coverage in scan-based OCR draft; not fully proofread.",
+    "status_sr": "Ceo autorski tekst prema skenu, OCR izdanje.",
+    "quality": "Complete OCR draft; possible letter and punctuation errors; original author notes preserved, anchors uncertain.",
+    "quality_sr": "OCR – moguće greške.",
+    "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+    "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); collected works, vol. VIII (Belgrade: Narodna knjiga, 1987), pp. 3–97.",
+    "revision_urls": "",
+    "rights": "Original author died 1875; first edition 1872, public domain. Only author text, no modern editorial commentary or scans republished.",
+    "rights_sr": "Izvorni autorski tekst je u javnom vlasništvu. Noviji urednički aparat nije prenet.",
+    "filename": "01 Full texts/Светозар Марковић — Србија на истоку.txt",
+    "words": 35600,
+    "chars": 212019,
+    "bytes": 383441,
+    "sha256": "1d08e97cf980a6b81f66df28b7bafed0f2480700c8c211fdbe280c900182a85b",
+    "sr_path": "corpus/sr/T292.txt",
+    "en_path": "",
+    "translation_status": "not_started",
+    "source_sha256": "1d08e97cf980a6b81f66df28b7bafed0f2480700c8c211fdbe280c900182a85b",
+    "editorial_status": "new_ocr_reading_draft",
+    "editorial_note": "Entire separately published 1872 author work as reproduced in 1987 edition, from preface through chapter XIII and 1872 colophon; no 1987 editorial commentary, annexes, periodical variants or translations.",
+    "editorial_note_sr": "Obuhvaćen je ceo autorov tekst: predgovor, uvod, svih 13 poglavlja, izvorni kolofon i 20 autorskih fusnota. OCR prema izdanju iz 1987, samo autorov tekst; bez novijeg uredničkog aparata. Moguće greške u prepisu, a izvorne oznake fusnota nisu sve pouzdano prepoznate.",
+    "ocr_uncertain": true,
+    "ocr_severity": "moderate",
+    "reading_scope": "Entire separately published 1872 author work as reproduced in 1987 edition, from preface through chapter XIII and 1872 colophon; no 1987 editorial commentary, annexes, periodical variants or translations.",
+    "reading_scope_sr": "Obuhvaćen je ceo autorov tekst: predgovor, uvod, svih 13 poglavlja, izvorni kolofon i 20 autorskih fusnota. OCR prema izdanju iz 1987, samo autorov tekst; bez novijeg uredničkog aparata. Moguće greške u prepisu, a izvorne oznake fusnota nisu sve pouzdano prepoznate.",
+    "raw_source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+    "raw_source_kind": "historical_print",
+    "raw_edition_reference_sr": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+    "raw_edition_reference_en": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); collected works, vol. VIII (Belgrade: Narodna knjiga, 1987), pp. 3–97.",
+    "edition_reference_sr": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+    "edition_reference_en": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); collected works, vol. VIII (Belgrade: Narodna knjiga, 1987), pp. 3–97.",
+    "edition_reference_source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+    "edition_reference_reading_sha256": "1d08e97cf980a6b81f66df28b7bafed0f2480700c8c211fdbe280c900182a85b",
+    "facsimile_urls": [
+      "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf"
+    ],
+    "edition_additional_urls": [
+      "https://www.marxists.org/srpshrva/biblioteka/markovic/1872/srbija-na-istoku/1.htm"
+    ],
+    "chronology_year": 1872,
+    "chronology_label_sr": "1872",
+    "chronology_label_en": "1872",
+    "chronology_basis": "original_publication",
+    "chronology_source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+    "chronology_source_note": "Original edition imprint reproduced in the 1987 edition.",
+    "type": "rasprava",
+    "type_sr": "Rasprava",
+    "type_en": "Treatise"
   }
 ]

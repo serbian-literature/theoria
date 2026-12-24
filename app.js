@@ -521,12 +521,16 @@ const externalWorkCount=()=>externalWorks.filter(validExternalWork).length;
 function externalAuthorIndex(){
  const groups=new Map();for(const w of externalWorks.filter(validExternalWork)){if(!groups.has(w.author_latn))groups.set(w.author_latn,[]);groups.get(w.author_latn).push(w)}
  if(!groups.size)return '';
- return '<section class="external-author-index"><h2>'+t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries')+'</h2><p>'+t('Celoviti tekstovi dostupni na stranicama ustanova; nije potvrđena dozvola za ponovno objavljivanje.','Full texts at institutional sources; republication permission has not been established.')+'</p><div class="publication-grid">'+[...groups].sort(([a],[b])=>a.localeCompare(b,'sr-Latn')).map(([name,arr])=>'<a class="publication-card" href="#spoljna-dela/'+encodeURIComponent(name)+'"><h3>'+esc(en?name:displaySr(arr[0].author_sr))+'</h3><span class="publication-count">'+esc(workCount(arr.length))+'</span><span class="publication-arrow" aria-hidden="true">↗</span></a>').join('')+'</div></section>';
+ return '<section class="external-author-index"><h2>'+t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries')+'</h2><p>'+t('Celoviti izvori dostupni na drugim digitalnim stranicama.','Complete sources available on other digital sites.')+'</p><div class="publication-grid">'+[...groups].sort(([a],[b])=>a.localeCompare(b,'sr-Latn')).map(([name,arr])=>'<a class="publication-card" href="#spoljna-dela/'+encodeURIComponent(name)+'"><h3>'+esc(en?name:displaySr(arr[0].author_sr))+'</h3><span class="publication-count">'+esc(workCount(arr.length))+'</span><span class="publication-arrow" aria-hidden="true">↗</span></a>').join('')+'</div></section>';
+}
+function externalPartialReadings(w){
+ const items=(Array.isArray(w.partial_readings)?w.partial_readings:[]).filter(x=>/^corpus\/linked\/[a-z0-9-]+\.txt$/.test(x.path)&&x.label_sr&&x.label_en);
+ return items.length?'<div class="external-reads">'+items.map(x=>'<a href="'+esc(x.path)+'" download>'+esc(bilingual(x,'label'))+'</a>').join(' · ')+'</div>':'';
 }
 function externalWorkListing(name=''){
  const list=externalWorks.filter(validExternalWork).filter(w=>!name||w.author_latn===name);
  const groups=new Map();for(const w of list){if(!groups.has(w.author_latn))groups.set(w.author_latn,[]);groups.get(w.author_latn).push(w)}
- return '<a href="#pisci">'+t('Svi pisci','All writers')+'</a><h1>'+esc(name?en?name:displaySr(list[0]?.author_sr||name):t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries'))+'</h1><p class="desc">'+t('Dela su dostupna na digitalnim stranicama institucija. Dozvola za ponovno objavljivanje i prevod nije potvrđena; tekstovi nisu preneti na Theoria.','These works are available from institutional sources. Republication and translation permission has not been established; the texts are not hosted on Theoria.')+'</p>'+[...groups].map(([author,rows])=>(name?'':'<h2>'+esc(en?author:displaySr(rows[0].author_sr))+'</h2>')+'<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul><p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>').join('');
+ return '<a href="#pisci">'+t('Svi pisci','All writers')+'</a><h1>'+esc(name?en?name:displaySr(list[0]?.author_sr||name):t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries'))+'</h1><p class="desc">'+t('Celoviti izvori dostupni su na navedenim digitalnim stranicama.','Complete sources are available through the listed digital collections.')+'</p>'+[...groups].map(([author,rows])=>(name?'':'<h2>'+esc(en?author:displaySr(rows[0].author_sr))+'</h2>')+'<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+'<p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>').join('');
 }
 function indexPage(){
  let content;
@@ -636,7 +640,13 @@ function convertNarrative(text,script){
   return script==='Latn'?cyrillicWordToLatin(word):latinWordToCyrillic(word)
  });
 }
-function pane(lang,w={}){const label=lang==='sr'?displaySr('Srpski'):'English';return '<article class="text-pane" lang="'+(lang==='sr'?'sr':'en')+'"><div class="label pane-language">'+label+'</div><div class="pane-title-notes"></div><div class="reading-text" data-pane="'+lang+'" role="region" aria-label="'+esc(label)+'" tabindex="0" aria-busy="true">'+t('Učitavanje teksta…','Loading text…')+'</div></article>'}
+function chapterPaneContext(w,lang){
+ const n=chapterNumbers[w.id],p=n||w.id==='T243'?publications.find(x=>x.id==='dositej-sobranije'):w.id==='T103'?publications.find(x=>x.id==='dositej-zivot-prikljucenija'):null;
+ if(!p)return '';
+ const label=lang==='en'?(n?'Chapter '+n+' of':'From'):(n?displaySr(n+'. poglavlje dela'):displaySr('Iz dela'));
+ return '<div class="pane-chapter-context">'+esc(label)+' <a href="'+publicationHref(p)+'">'+esc(lang==='en'?p.title_en:displaySr(p.title_sr))+'</a></div>';
+}
+function pane(lang,w={}){const label=lang==='sr'?displaySr('Srpski'):'English';return '<article class="text-pane" lang="'+(lang==='sr'?'sr':'en')+'"><div class="label pane-language">'+label+'</div>'+chapterPaneContext(w,lang)+'<div class="pane-title-notes"></div><div class="reading-text" data-pane="'+lang+'" role="region" aria-label="'+esc(label)+'" tabindex="0" aria-busy="true">'+t('Učitavanje teksta…','Loading text…')+'</div></article>'}
 function readerTranslationNotice(w,mode){
  if(!hasTranslation(w))return '';
  const original=w.original_language||'sr',translated=original==='en'?'sr':'en';
@@ -1175,8 +1185,9 @@ function facsimileToolbar(w){
  const scan=candidates.filter(u=>facsimileKind(u)==='scan'),pdf=candidates.filter(u=>facsimileKind(u)==='pdf');
  const items=scan.map(u=>link(u,(u===current?t('Faksimil izvora','Source facsimile'):t('Faksimil dostupnog izdanja','Facsimile of available edition'))+' · '+sourceLinkLabel(u)));
  const extra=pdf.map(u=>link(u,t('Digitalno izdanje (PDF)','Digital edition (PDF)')+' · '+sourceLinkLabel(u)));
- if(items.length||extra.length)return '<div class="reader-facsimile">'+[...items,...extra].join(' · ')+'</div>';
- return '<div class="reader-facsimile">'+link(current,t('Digitalni izvor (prepis)','Digital source (transcription)'))+'<span>'+t('Faksimil nije povezan sa ovim izdanjem.','No facsimile is linked to this edition.')+'</span></div>';
+ const transcription=current&&!facsimileKind(current)?link(current,t('Digitalni izvor (prepis)','Digital source (transcription)')):'';
+ const links=[transcription,...items,...extra].filter(Boolean);
+ return links.length?'<div class="reader-facsimile">'+links.join(' · ')+'</div>':'';
 }
 
 function reader(w,version){

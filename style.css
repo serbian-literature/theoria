@@ -619,3 +619,6 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .external-index-link{margin:22px 0 0;font-weight:600}
 
 .work-parent{font-size:.85rem;line-height:1.45;color:var(--muted,#625d51);margin:.45rem 0 .65rem}.work-parent em,.work-parent a{font-style:italic}.reader .work-parent{text-align:center;font-size:.98rem;margin:.6rem auto 1rem;max-width:48rem}.reader .work-parent a{color:inherit}
+
+.pane-chapter-context{font:500 .92rem/1.45 var(--ui,system-ui,sans-serif);color:#625d51;margin:.25rem 0 1rem}.pane-chapter-context a{font-style:italic;color:inherit}
+.external-reads{padding:.8rem 0;margin:.5rem 0;border-top:1px solid #d9cbb4;display:flex;flex-wrap:wrap;gap:.4rem}.external-reads a{font-weight:600}

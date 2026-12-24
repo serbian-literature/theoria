@@ -321,7 +321,7 @@
     "title_sr": "Sobranije raznih naravoučitelnih veščej",
     "title_en": "Collection of Various Moral and Instructive Pieces",
     "edition": "1793",
-    "source_url": "https://pretraziva.rs/pregled/sobran%D1%96e-raznih-nravoucitelnih-vescej-1793",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
     "sections": [
       {
         "label_sr": "",
@@ -341,7 +341,7 @@
           "T254",
           "T255"
         ],
-        "source_url": "https://pretraziva.rs/pregled/sobran%D1%96e-raznih-nravoucitelnih-vescej-1793"
+        "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756"
       }
     ]
   },
@@ -493,6 +493,25 @@
           "T286"
         ],
         "source_url": "https://files.makedonskadrzava.com/books/Balkanska_pitanja_Stojan_Novakovic_1906.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ruvarac-spisi",
+    "author": "Kosta Ruvarac",
+    "title_sr": "Skupljeni spisi Koste Ruvarca",
+    "title_en": "Collected Writings of Kosta Ruvarac",
+    "edition": "1866",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+    "sections": [
+      {
+        "label_sr": "Knjiga I · 1866",
+        "label_en": "Volume I · 1866",
+        "work_ids": [
+          "T288",
+          "T289"
+        ],
+        "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672"
       }
     ]
   }

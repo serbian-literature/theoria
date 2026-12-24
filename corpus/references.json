@@ -90,9 +90,9 @@
     "target_author": "Bogdan Popović",
     "work_id": "T045",
     "kind": "citation",
-    "quote_sr": "Na čelu današnje književne kritike stoji Bogdan\nPopović (rogj. 1863). \" On je stvorio modemu književnu\nkritiku srpsku.\"",
-    "source_path": "corpus/sr/T045.txt",
-    "source_sha256": "623cf453c90d1dcae4a8f2b11b9a20c0d64f43c5055207eb3abcb8c3d68ab02e"
+    "quote_sr": "Na čelu današnje književne kritike stoji Bogdan Popović (rogj. 1863). “ On je stvorio modernu književnu kritiku srpsku.”",
+    "source_path": "corpus/sr_reading/T045.txt",
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
   },
   {
     "id": "ref-t129-2794d08c5196",
@@ -399,9 +399,9 @@
     "target_author": "Jovan Dučić",
     "work_id": "T045",
     "kind": "mention",
-    "quote_sr": "Prvi je megju srpskim pesnicima Jovan Dučić (rogj.\n1874).",
-    "source_path": "corpus/sr/T045.txt",
-    "source_sha256": "623cf453c90d1dcae4a8f2b11b9a20c0d64f43c5055207eb3abcb8c3d68ab02e"
+    "quote_sr": "Prvi je megju srpskim pesnicima Jovan Dučić (rogj. 1874).",
+    "source_path": "corpus/sr_reading/T045.txt",
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
   },
   {
     "id": "ref-t052-10cbaf1aa813",
@@ -468,9 +468,9 @@
     "target_author": "Jovan Hadžić",
     "work_id": "T045",
     "kind": "mention",
-    "quote_sr": "Druga važnija dela\nMilutinovićeva jesu : \" Dika crnogorska,'* drama iz istorije\nCrne Gore ; \" Obilić,\" tragedija ; \" Istorija Srbije,\" koja\nobuhvata samo 1813 — 1815; \"Istorija Crne Gore,\" od\npočetka do novijeg vremena ; kraći spevovi i pesme. — Jovan\nHadžić (1799 — 1869) više se pročuo svojim suparništvom\nprema Vuku i njegovoj reformi nego svojom poezijom.",
-    "source_path": "corpus/sr/T045.txt",
-    "source_sha256": "623cf453c90d1dcae4a8f2b11b9a20c0d64f43c5055207eb3abcb8c3d68ab02e"
+    "quote_sr": "Jovan Hadžić (1799—1869) više se pročuo svojim suparništvom prema Vuku i njegovoj reformi nego svojom poezijom.",
+    "source_path": "corpus/sr_reading/T045.txt",
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
   },
   {
     "id": "ref-t269-065ece7aeda0",
@@ -530,9 +530,9 @@
     "target_author": "Jovan Skerlić",
     "work_id": "T045",
     "kind": "mention",
-    "quote_sr": "Skerlić je poklanjao pažnju\ni hrvatskim piscima, i njegov ogled o A. Starčeviću je jedan\nod najboljih i najsrećnijih.",
-    "source_path": "corpus/sr/T045.txt",
-    "source_sha256": "623cf453c90d1dcae4a8f2b11b9a20c0d64f43c5055207eb3abcb8c3d68ab02e"
+    "quote_sr": "Skerlić je poklanjao pažnju i hrvatskim piscima, i njegov ogled o A. Starčeviću je jedan od najboljih i najsrećnijih.",
+    "source_path": "corpus/sr_reading/T045.txt",
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
   },
   {
     "id": "ref-t130-501df7745ea6",
@@ -570,9 +570,12 @@
     "target_author": "Jovan Sterija Popović",
     "work_id": "T271",
     "kind": "citation",
-    "quote_sr": "Ja сам писао о комедијама Јована Стерије По-\nповића још 1902 у расправи Српска драма у XIX\nвеку,*) и то о гдавним комедијама његовим; као што\nсу Лажа и паралажа, Тврдица, Зла жена, Покон-\nдирена тиква, Женидба и удадба. Ја сам о њима\nписао само књижевну оцену, естетичку критику.",
-    "source_path": "corpus/sr/T271.txt",
-    "source_sha256": "370805a1b512ac9806233eb8785a2a7a6cf2fed7475136f6b6d67a453b3b87cf"
+    "quote_sr": "Ја сам писао о комедијама Јована Стерије Поповића још 1902 у расправи Српска драма у XIX веку,[1] и то о главним комедијама његовим као што су Лажа и паралажа, Тврдица, Зла жена, Покондирена тиква, Женидба и удадба. Ја сам о њима писао само књижевну оцену, естетичку критику.",
+    "source_path": "corpus/sr_reading/T271.txt",
+    "source_sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
+    "quote_en": "I wrote about Jovan Sterija Popović's comedies as early as 1902, in my study Serbian Drama in the Nineteenth Century,[1] dealing with his principal comedies, such as The Liar and the Arch-Liar, The Miser, The Wicked Wife, The Pretentious Gourd, and Marriage for Men and Women. I wrote only a literary appraisal of them, an aesthetic critique.",
+    "en_path": "corpus/en/T271.txt",
+    "en_sha256": "45f5f7bd497015c58632049789d3af0ca7aa52348ec48178342e5c2a9f9c30ee"
   },
   {
     "id": "ref-t272-e73252eee009",
@@ -848,9 +851,9 @@
     "target_author": "Ljubomir Nedić",
     "work_id": "T045",
     "kind": "mention",
-    "quote_sr": "Književnu kritiku je\nobnovio i vrednost joj jako podigao Ljubomir Nedić\n(1858 — 1902).",
-    "source_path": "corpus/sr/T045.txt",
-    "source_sha256": "623cf453c90d1dcae4a8f2b11b9a20c0d64f43c5055207eb3abcb8c3d68ab02e"
+    "quote_sr": "Književnu kritiku je obnovio i vrednost joj jako podigao Ljubomir Nedić (1858—1902).",
+    "source_path": "corpus/sr_reading/T045.txt",
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
   },
   {
     "id": "ref-t278-29b768bb8dc5",
@@ -1201,9 +1204,9 @@
     "target_author": "Svetozar Marković",
     "work_id": "T045",
     "kind": "mention",
-    "quote_sr": "Društveni\nmislilac Svetozar Marković (1846 — 1875) ušao je takogje\nu književnu kritiku, tražeći realizam — bolje reći utilitari-\nzam — u književnosti.",
-    "source_path": "corpus/sr/T045.txt",
-    "source_sha256": "623cf453c90d1dcae4a8f2b11b9a20c0d64f43c5055207eb3abcb8c3d68ab02e"
+    "quote_sr": "Društveni mislilac Svetozar Marković (1846—1875) ušao je takogje u književnu kritiku",
+    "source_path": "corpus/sr_reading/T045.txt",
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
   },
   {
     "id": "ref-t269-a76c6e9bb61a",

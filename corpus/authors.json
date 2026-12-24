@@ -332,6 +332,62 @@
     "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   {
+    "author": "Jovan Cvijić",
+    "birth": "1865",
+    "death": "1927",
+    "portrait_path": "art/authors/jovan-cvijic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Cviji%C4%87.jpg",
+    "portrait_credit": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
+    "portrait_license": "Public domain",
+    "lifespan_source_url": "https://www.sanu.ac.rs/en/member/cvijic-jovan/",
+    "portrait_credit_sr": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
+    "portrait_credit_en": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
+    "portrait_license_sr": "Javno vlasništvo",
+    "portrait_license_en": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "biography_links": [
+      {
+        "url": "https://www.gi.sanu.ac.rs/jovan-cvijic/",
+        "label_sr": "Geografski institut „Jovan Cvijić“ SANU",
+        "label_en": "Jovan Cvijić Geographical Institute, SASA"
+      },
+      {
+        "url": "https://www.sanu.ac.rs/en/member/cvijic-jovan/",
+        "label_sr": "SANU — biografija na engleskom",
+        "label_en": "SASA — English biography"
+      },
+      {
+        "url": "https://8neimara.unilib.rs/en/jc/",
+        "label_sr": "Univerzitetska biblioteka — Osam neimara",
+        "label_en": "University Library — The Eight Founders"
+      }
+    ],
+    "biography_sr": {
+      "text": "Јован Цвијић (Лозница, 11. октобар 1865 — Београд, 16. јануар 1927) био је српски географ, етнолог, универзитетски професор и академик. Оснивач је Српског географског друштва, председник Српске краљевске академије, професор и ректор Београдског универзитета, почасни доктор Универзитета Сорбоне и Карловог универзитета у Прагу. Од оснивања Београдског универзитета 12. октобра 1905, постао је један од осам првих редовних професора на Универзитету.\n\nЦвијић је почео да се бави науком још као студент Велике школе и тада је настао његов рад Прилог географској терминологији нашој, а наставио као средњошколски професор и бечки студент проучавајући крашке појаве у источној Србији, Истри и Јадранском приморју. На основу тих проучавања написао је више радова као и своју докторску дисертацију. Читав живот посветио је проучавању Србије и Балканског полуострва путујући скоро сваке године по Балкану. Током живота, односно за преко тридесет година интензивног научног рада, објавио је неколико стотина научних радова. Једно од најважнијих дела је „Балканско полуострво”.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31939354",
+      "source_label": "Vikipedija, „Jovan Cvijić“, saradnici članka (revizija 31939354)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A6%D0%B2%D0%B8%D1%98%D0%B8%D1%9B&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez wiki-formatiranja.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    },
+    "biography_en": {
+      "text": "Jovan Cvijić (Serbian Cyrillic: Јован Цвијић, pronounced [jǒʋan tsʋǐːjitɕ]; 11 October [O.S. 29 September] 1865 – 16 January 1927) was a Serbian geographer, ethnologist, university professor and academic.\n\nHe was the president of the Serbian Royal Academy of Sciences and rector of the University of Belgrade. Cvijić is considered the founder of geography in Serbia. He began his scientific career as a geographer and geologist, and continued his activity as a human geographer and sociologist. He initiated the Serbian Ethnographic Collection (Srpski etnološki zbornik), within which 102 books were published, representing a unique scientific and interdisciplinary project on a global scale. Jovan Cvijić received numerous awards and medals, both domestically and internationally, for his work.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1385108028",
+      "source_label": "Wikipedia, “Jovan Cvijić”, article contributors (revision 1385108028)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Jovan_Cviji%C4%87&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez wiki-formatiranja.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    }
+  },
+  {
     "author": "Jovan Dučić",
     "birth": "1871?",
     "death": "1943",
@@ -514,6 +570,57 @@
     }
   },
   {
+    "author": "Kosta Ruvarac",
+    "birth": "1837",
+    "death": "1864",
+    "portrait_path": "art/authors/kosta-ruvarac.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Kosta_Ruvarac.pdf",
+    "portrait_credit": "Nepoznati autor, Znameniti Srbi 19. veka II (1903), Zavičajno odeljenje Biblioteke grada Beograda / Wikimedia Commons",
+    "portrait_license": "Public domain",
+    "lifespan_source_url": "https://snp.org.rs/enciklopedija/?p=15215",
+    "portrait_credit_sr": "Nepoznati autor, Znameniti Srbi 19. veka II (1903), Zavičajno odeljenje Biblioteke grada Beograda / Wikimedia Commons",
+    "portrait_credit_en": "Unknown artist, Znameniti Srbi 19. veka II (1903), Local History Department of Belgrade City Library / Wikimedia Commons",
+    "portrait_license_sr": "Javno vlasništvo",
+    "portrait_license_en": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "biography_links": [
+      {
+        "url": "https://snp.org.rs/enciklopedija/?p=15215",
+        "label_sr": "Enciklopedija Srpskog narodnog pozorišta",
+        "label_en": "Serbian National Theatre Encyclopedia"
+      },
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+        "label_sr": "Biblioteka Matice srpske — Skupljeni spisi I (1866), biografija",
+        "label_en": "Matica Srpska Library — Collected Writings I (1866), biography"
+      }
+    ],
+    "biography_sr": {
+      "text": "Коста Руварац (Стари Бановци, 1837 — Пешта, 5. јануар 1864) био је омладински вођа и књижевник. Био је рођени брат калуђера и историчара Илариона Руварца.\n\nКоста је рођен 1837. године у Старим Бановцима у Срему, у свештеничкој породици. Основну школу је завршио у Сремским Карловцима, а вишу немачку школу у Сланкамену.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/30372374",
+      "source_label": "Vikipedija, „Коста Руварац“, saradnici članka (rev. 30372374)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%9A%D0%BE%D1%81%D1%82%D0%B0_%D0%A0%D1%83%D0%B2%D0%B0%D1%80%D0%B0%D1%86&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Dva odabrana odlomka iz navedenog izvora, bez viki-formatiranja.",
+      "extract_note_en": "Two selected excerpts from the cited source, without wiki markup."
+    },
+    "biography_en": {
+      "text": "Kosta Ruvarac (Stari Banovci, 1837 – Pest, 5 January 1864) was a Serbian writer and literary critic.\n\nKosta Ruvarac was educated in his hometown, Slankamen, Karlovci, Buda and Pest, where he studied law, philosophy and aesthetics.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1242180275",
+      "source_label": "Wikipedia, „Kosta Ruvarac“, article contributors (rev. 1242180275)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Kosta_Ruvarac&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Dva odabrana odlomka iz navedenog izvora, bez viki-formatiranja.",
+      "extract_note_en": "Two selected excerpts from the cited source, without wiki markup."
+    }
+  },
+  {
     "author": "Laza Kostić",
     "birth": "1841",
     "death": "1910",
@@ -648,6 +755,62 @@
       "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
     },
     "portrait_identity_source_url": "https://almagi.mg.edu.rs/uploads/files/publikacije/trideset_godina.pdf#page=91"
+  },
+  {
+    "author": "Milan Kujundžić Aberdar",
+    "birth": "1842",
+    "death": "1893",
+    "portrait_path": "art/authors/milan-kujundzic-aberdar.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Milan_Kujund%C5%BEic_Aberdar.pdf",
+    "portrait_credit": "Unknown photographer, Znameniti Srbi 19. veka, vol. III (1904); Belgrade City Library, Local History Department. Rendered from historical portrait PDF without alteration.",
+    "portrait_license": "Public domain (PD-Serbia; published in 1904, also public domain in the United States); Commons structured data additionally lists CC BY-SA 4.0.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/kujundzic-milan/",
+    "portrait_credit_sr": "Nepoznati fotograf, Znameniti Srbi 19. veka, III tom (1904); Biblioteka grada Beograda, Zavičajno odeljenje",
+    "portrait_credit_en": "Unknown photographer, Distinguished Serbs of the 19th Century, vol. III (1904); Belgrade City Library, Local History Department",
+    "portrait_license_sr": "Javno vlasništvo",
+    "portrait_license_en": "Public domain",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/kujundzic-milan/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://www.sanu.ac.rs/en/member/kujundzic-milan/",
+        "label_sr": "SANU — biografija na engleskom",
+        "label_en": "SASA — English biography"
+      },
+      {
+        "url": "https://teatroslov.mpus.org.rs/licnost.php?id=13324&jezik=lat",
+        "label_sr": "Muzej pozorišne umetnosti Srbije",
+        "label_en": "Museum of Theatrical Arts of Serbia"
+      }
+    ],
+    "biography_sr": {
+      "text": "Гимназију је учио у Београду и Панчеву, а уписао се на правни одсек Лицеја у Београду. Због турског бомбардовања Београда 1862. године прекинуо је студије и постао коњички десетар. Након тога добија стипендију српске владе и одлази да студира филозофију у Бечу, Минхену и Паризу, а онда и на Оксфорду. Пре него што је завршио студије, 1866. године министар просвете га враћа у Србију да преузме катедру филозофије на Великој школи.\n\nБио је професор филозофије на Великој школи два пута: 1866-1867. и 1873-1882. године. У јавном животу, он је секретар Српског ученог друштва (од 1873. до 1882), председник Народне скупштине (од 1880. до 1885), министар просвете (1886-1887), посланик у Риму, уредник Младе Србадије и песник.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31967010",
+      "source_label": "Vikipedija, „Milan Kujundžić Aberdar“, saradnici članka (revision 31967010)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%9A%D1%83%D1%98%D1%83%D0%BD%D1%9F%D0%B8%D1%9B_%D0%90%D0%B1%D0%B5%D1%80%D0%B4%D0%B0%D1%80&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez viki-formatiranja.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    },
+    "biography_en": {
+      "text": "After that, he received a scholarship from the Serbian government to study philosophy in Vienna, Munich, Paris, and London. Before finishing his studies at Oxford, in 1866 he was back in Serbia, recalled by the Minister of Education, to take over the Department of Philosophy at the Velika škola.\n\nHe was a professor of philosophy at Belgrade's Velika škola, Secretary of the Serbian Learned Society (from 1873 to 1882), President of the National Assembly (from 1880 to 1885), Minister of Education (1886-1887), envoy of Rome, Youth Editor of Srbadije and poet.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1363868026",
+      "source_label": "Wikipedia, “Milan Kujundžić Aberdar”, article contributors (revision 1363868026)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Milan_Kujund%C5%BEi%C4%87_Aberdar&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez viki-formatiranja.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    },
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   {
     "author": "Pavle Popović",
@@ -785,6 +948,62 @@
     }
   },
   {
+    "author": "Stojan Novaković",
+    "birth": "1842",
+    "death": "1915",
+    "portrait_path": "art/authors/stojan-novakovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Stojan_Novakovi%C4%87,_portrait_by_Uro%C5%A1_Predi%C4%87.jpg",
+    "portrait_credit": "Uroš Predić (1857–1953), portrait of Stojan Novaković, source SANU; Commons marks publication before 1929.",
+    "portrait_license": "Public domain",
+    "lifespan_source_url": "https://www.sanu.ac.rs/en/member/novakovic-stojan/",
+    "portrait_credit_sr": "Урош Предић, портрет Стојана Новаковића; извор САНУ",
+    "portrait_credit_en": "Uroš Predić, portrait of Stojan Novaković; source SASA",
+    "portrait_license_sr": "Јавно власништво",
+    "portrait_license_en": "Public domain",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/en/member/novakovic-stojan/",
+        "label_sr": "САНУ — биографија на енглеском",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://www.sanu.ac.rs/izlozba-galerija-sanu-stojan-novakovic-i-njegovo-doba/",
+        "label_sr": "САНУ — Стојан Новаковић и његово доба",
+        "label_en": "SASA — Stojan Novaković and His Era"
+      },
+      {
+        "url": "https://srpskaknjizevnazadruga.rs/stojan-novakovic-1842-1915/?pismo=cir",
+        "label_sr": "Српска књижевна задруга",
+        "label_en": "Serbian Literary Cooperative"
+      }
+    ],
+    "biography_sr": {
+      "text": "Стојан Новаковић (Шабац, 1/13. новембар 1842 — Ниш, 4/17. фебруар 1915) био је српски државник, дипломата, историчар, хералдичар, филолог, критичар, књижевник, преводилац, професор и академик.\n\nКао књижевник, писао је песме и прозна дела а бавио се и преводилачким радом. Бавио се научним радом и истраживањима, првенствено у областима филологије и историје. Као филолог, проучавао је српски језик и историју српске књижевности. Као историчар, проучавао је правну и друштвену историју српског народа. Написао је педесет књига и преко пет стотина научних радова. Сматра се за једног од водећих српских историчара деветнаестог века.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31997817",
+      "source_label": "Vikipedija, „Stojan Novaković“, saradnici članka (revision 31997817)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD_%D0%9D%D0%BE%D0%B2%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Одабрана два пасуса из наведеног извора, без вики-форматирања.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    },
+    "biography_en": {
+      "text": "Stojan Novaković (Serbian Cyrillic: Стојан Новаковић; 13 November 1842 – 17 February 1915) was a Serbian politician, historian, diplomat, writer, bibliographer, literary critic, literary historian, and translator. He held the post of Prime Minister of the Kingdom of Serbia on two occasions, post of minister of education on three occasions, minister of interior on one occasion and leading the foremost liberal political party of that time in Serbia, the Progressive Party. He was also one of the most successful and skilled Serbian diplomats, holding the post of envoy to Constantinople, Paris, Vienna and Saint Petersburg.\n\nNoted intellectual, Stojan Novaković was the president of the Serbian Academy of Sciences and Arts, head of the National Library the first president and a founding member of Serbian Literary Guild, Professor at the Belgrade's Velika škola, member of Serbian, Yugoslav, French, Czech, Polish and Russian academies. Stojan Novaković is considered one of the foremost Serbian historians of the nineteenth century and one of the founders of modern Serbian historiography.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391185707",
+      "source_label": "Wikipedia, “Stojan Novaković”, article contributors (revision 1391185707)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Stojan_Novakovi%C4%87&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Одабрана два пасуса из наведеног извора, без вики-форматирања.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    },
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
     "author": "Svetozar Marković",
     "birth": "1846",
     "death": "1875",
@@ -872,6 +1091,63 @@
       "excerpt": true,
       "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
       "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
+    }
+  },
+  {
+    "author": "Vasa Pelagić",
+    "birth": "1833/1838",
+    "death": "1899",
+    "portrait_path": "art/authors/vasa-pelagic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vasa_Pelagic.jpg",
+    "portrait_credit": "Historical photograph, photographer unidentified, reproduced in Komunisti Jugoslavije 1919–1979 (Belgrade: Eksport pres, 1979); Commons marks original public domain including US publication before 1931. Unmodified original 2013 upload used.",
+    "portrait_license": "Public domain (Commons PD-old-70 / PD-US-expired)",
+    "lifespan_source_url": "https://www.enciklopedija.hr/Clanak/pelagic-vasa?handler=ButtonSnimi",
+    "lifespan_note_sr": "Godina rođenja navodi se kao 1833. (Hrvatska enciklopedija) ili 1838. (Muzej Jugoslavije i COBISS); ovde su navedene obe.",
+    "lifespan_note_en": "Birth year is given as 1833 by the Croatian Encyclopaedia, and 1838 by the Museum of Yugoslavia and COBISS; both are retained here.",
+    "portrait_credit_sr": "Istorijska fotografija, nepoznati autor; reprodukovana u Komunisti Jugoslavije 1919–1979 (Beograd, 1979), Vikimedijina ostava",
+    "portrait_credit_en": "Historical photograph, unknown photographer; reproduced in Komunisti Jugoslavije 1919–1979 (Belgrade, 1979), Wikimedia Commons",
+    "portrait_license_sr": "Javno vlasništvo",
+    "portrait_license_en": "Public domain",
+    "biography_links": [
+      {
+        "url": "https://muzej-jugoslavije.org/rs/art/pesma-vase-pelagica/",
+        "label_sr": "Muzej Jugoslavije",
+        "label_en": "Museum of Yugoslavia"
+      },
+      {
+        "url": "https://enciklopedija.hr/Clanak/pelagic-vasa?handler=ButtonSnimi",
+        "label_sr": "Hrvatska enciklopedija",
+        "label_en": "Croatian Encyclopaedia"
+      },
+      {
+        "url": "https://blupress.unibl.org/ff/catalog/book/3?setLocale=en",
+        "label_sr": "Univerzitet u Banjoj Luci — Pelagićeva bogoslovija",
+        "label_en": "University of Banja Luka — Pelagić’s Seminary"
+      }
+    ],
+    "biography_sr": {
+      "text": "После две године боравка у Русији, вратио се у Бањалуку и постао је 1866. године управник тада основане Српско православне богословије, која је била и прва средња школа у Босни. За школске потребе и ради ширења просвете у народу штампао је 1867. године у Београду „Руковођу за српско-босанске, херцеговачке, старосрбијанске и македонске учитеље“. Примио је чин архимандрита да би заштитио Богословију у Бањој Луци од реакционарних елемената све три вере, којима се није допадао његов слободоуман школски програм. Био је 1867. године \"Василије С. Пелагић\" професор и управитељ бањалучке богословије пренумерант Вукове књиге и дародавац 10 примерака исте, сиротим богословцима. Чинио је оно што је проповедао и следеће 1868. године.\n\nВасо 1888. године сарађује у социјалистичком листу Српски занатлија. Учествује на скупштини Занатлијског удружења у Врању 1892. године и настоји да се оснује Социјалистичка партија Србије. Издаје низ брошура и књига о социјализму и сарађује у листовима Занатлијски савез и Социјал-демократ којима је био и један од оснивача. Чланке објављује и у бугарској социјалистичкој штампи, а радови се преводе и на бугарски.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31932826",
+      "source_label": "Vikipedija, „Vasa Pelagić“, saradnici članka (revision 31932826)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%92%D0%B0%D1%81%D0%B0_%D0%9F%D0%B5%D0%BB%D0%B0%D0%B3%D0%B8%D1%9B&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez viki-formatiranja.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    },
+    "biography_en": {
+      "text": "Vasilije \"Vasa\" Pelagić (Serbian: Василије \"Васа\" Пелагић; 1833 – 25 January 1899) was a Bosnian Serb writer, physician, educator, clergyman, nationalist and a proponent of utopian socialism among the Serbs in the second half of the nineteenth century. Today he is considered one of the first theoreticians of physical education in the Balkans. He is also remembered as a revolutionary democrat and one of the leaders of the national liberation and socialist movement in Serbia and Bosnia-Herzegovina.\n\nBorn into a middle-class Serb family, Pelagić was educated at a high school (gymnasium) in Sarajevo and went on to pursue further studies at the Velika škola in Belgrade, graduating from the Faculty of Theology in 1857. In 1860 he served as teacher in Brčko where he founded a Serbian reading room, one of the first in Bosnia. From there, via Belgrade, he went to Russia for his post-graduate studies. At the Moscow State University, he attended lectures in political issues facing medicine and history of medicine, from 1863 to 1865. He returned to Bosnia where he served in Banja Luka as an archimandrite and rector of a newly founded Serbian Orthodox Seminary. There he preached progressive ideas and taught gymnastics. His world view was greatly influenced not only by the Russian Revolutionary Democrats but by the decline of the vassal and tributary states of the Ottoman Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391195239",
+      "source_label": "Wikipedia, “Vasa Pelagić”, article contributors (revision 1391195239)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Vasa_Pelagi%C4%87&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez viki-formatiranja.",
+      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
     }
   },
   {
@@ -1008,173 +1284,5 @@
       "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
       "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
     }
-  },
-  {
-    "author": "Jovan Cvijić",
-    "birth": "1865",
-    "death": "1927",
-    "portrait_path": "art/authors/jovan-cvijic.jpg",
-    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Cviji%C4%87.jpg",
-    "portrait_credit": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
-    "portrait_license": "Public domain",
-    "lifespan_source_url": "https://www.sanu.ac.rs/en/member/cvijic-jovan/",
-    "portrait_credit_sr": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
-    "portrait_credit_en": "Marko Stojanović (1844–1923), 1900, Wikimedia Commons",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
-    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "biography_links": [
-      {
-        "url": "https://www.gi.sanu.ac.rs/jovan-cvijic/",
-        "label_sr": "Geografski institut „Jovan Cvijić“ SANU",
-        "label_en": "Jovan Cvijić Geographical Institute, SASA"
-      },
-      {
-        "url": "https://www.sanu.ac.rs/en/member/cvijic-jovan/",
-        "label_sr": "SANU — biografija na engleskom",
-        "label_en": "SASA — English biography"
-      },
-      {
-        "url": "https://8neimara.unilib.rs/en/jc/",
-        "label_sr": "Univerzitetska biblioteka — Osam neimara",
-        "label_en": "University Library — The Eight Founders"
-      }
-    ],
-    "biography_sr": {
-      "text": "Јован Цвијић (Лозница, 11. октобар 1865 — Београд, 16. јануар 1927) био је српски географ, етнолог, универзитетски професор и академик. Оснивач је Српског географског друштва, председник Српске краљевске академије, професор и ректор Београдског универзитета, почасни доктор Универзитета Сорбоне и Карловог универзитета у Прагу. Од оснивања Београдског универзитета 12. октобра 1905, постао је један од осам првих редовних професора на Универзитету.\n\nЦвијић је почео да се бави науком још као студент Велике школе и тада је настао његов рад Прилог географској терминологији нашој, а наставио као средњошколски професор и бечки студент проучавајући крашке појаве у источној Србији, Истри и Јадранском приморју. На основу тих проучавања написао је више радова као и своју докторску дисертацију. Читав живот посветио је проучавању Србије и Балканског полуострва путујући скоро сваке године по Балкану. Током живота, односно за преко тридесет година интензивног научног рада, објавио је неколико стотина научних радова. Једно од најважнијих дела је „Балканско полуострво”.",
-      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31939354",
-      "source_label": "Vikipedija, „Jovan Cvijić“, saradnici članka (revizija 31939354)",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "lang": "sr",
-      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A6%D0%B2%D0%B8%D1%98%D0%B8%D1%9B&action=history",
-      "excerpt": true,
-      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez wiki-formatiranja.",
-      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
-    },
-    "biography_en": {
-      "text": "Jovan Cvijić (Serbian Cyrillic: Јован Цвијић, pronounced [jǒʋan tsʋǐːjitɕ]; 11 October [O.S. 29 September] 1865 – 16 January 1927) was a Serbian geographer, ethnologist, university professor and academic.\n\nHe was the president of the Serbian Royal Academy of Sciences and rector of the University of Belgrade. Cvijić is considered the founder of geography in Serbia. He began his scientific career as a geographer and geologist, and continued his activity as a human geographer and sociologist. He initiated the Serbian Ethnographic Collection (Srpski etnološki zbornik), within which 102 books were published, representing a unique scientific and interdisciplinary project on a global scale. Jovan Cvijić received numerous awards and medals, both domestically and internationally, for his work.",
-      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1385108028",
-      "source_label": "Wikipedia, “Jovan Cvijić”, article contributors (revision 1385108028)",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "lang": "en",
-      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Jovan_Cviji%C4%87&action=history",
-      "excerpt": true,
-      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez wiki-formatiranja.",
-      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
-    }
-  },
-  {
-    "author": "Stojan Novaković",
-    "birth": "1842",
-    "death": "1915",
-    "portrait_path": "art/authors/stojan-novakovic.jpg",
-    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Stojan_Novakovi%C4%87,_portrait_by_Uro%C5%A1_Predi%C4%87.jpg",
-    "portrait_credit": "Uroš Predić (1857–1953), portrait of Stojan Novaković, source SANU; Commons marks publication before 1929.",
-    "portrait_license": "Public domain",
-    "lifespan_source_url": "https://www.sanu.ac.rs/en/member/novakovic-stojan/",
-    "portrait_credit_sr": "Урош Предић, портрет Стојана Новаковића; извор САНУ",
-    "portrait_credit_en": "Uroš Predić, portrait of Stojan Novaković; source SASA",
-    "portrait_license_sr": "Јавно власништво",
-    "portrait_license_en": "Public domain",
-    "biography_links": [
-      {
-        "url": "https://www.sanu.ac.rs/en/member/novakovic-stojan/",
-        "label_sr": "САНУ — биографија на енглеском",
-        "label_en": "Serbian Academy of Sciences and Arts"
-      },
-      {
-        "url": "https://www.sanu.ac.rs/izlozba-galerija-sanu-stojan-novakovic-i-njegovo-doba/",
-        "label_sr": "САНУ — Стојан Новаковић и његово доба",
-        "label_en": "SASA — Stojan Novaković and His Era"
-      },
-      {
-        "url": "https://srpskaknjizevnazadruga.rs/stojan-novakovic-1842-1915/?pismo=cir",
-        "label_sr": "Српска књижевна задруга",
-        "label_en": "Serbian Literary Cooperative"
-      }
-    ],
-    "biography_sr": {
-      "text": "Стојан Новаковић (Шабац, 1/13. новембар 1842 — Ниш, 4/17. фебруар 1915) био је српски државник, дипломата, историчар, хералдичар, филолог, критичар, књижевник, преводилац, професор и академик.\n\nКао књижевник, писао је песме и прозна дела а бавио се и преводилачким радом. Бавио се научним радом и истраживањима, првенствено у областима филологије и историје. Као филолог, проучавао је српски језик и историју српске књижевности. Као историчар, проучавао је правну и друштвену историју српског народа. Написао је педесет књига и преко пет стотина научних радова. Сматра се за једног од водећих српских историчара деветнаестог века.",
-      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31997817",
-      "source_label": "Vikipedija, „Stojan Novaković“, saradnici članka (revision 31997817)",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "lang": "sr",
-      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD_%D0%9D%D0%BE%D0%B2%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B&action=history",
-      "excerpt": true,
-      "extract_note_sr": "Одабрана два пасуса из наведеног извора, без вики-форматирања.",
-      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
-    },
-    "biography_en": {
-      "text": "Stojan Novaković (Serbian Cyrillic: Стојан Новаковић; 13 November 1842 – 17 February 1915) was a Serbian politician, historian, diplomat, writer, bibliographer, literary critic, literary historian, and translator. He held the post of Prime Minister of the Kingdom of Serbia on two occasions, post of minister of education on three occasions, minister of interior on one occasion and leading the foremost liberal political party of that time in Serbia, the Progressive Party. He was also one of the most successful and skilled Serbian diplomats, holding the post of envoy to Constantinople, Paris, Vienna and Saint Petersburg.\n\nNoted intellectual, Stojan Novaković was the president of the Serbian Academy of Sciences and Arts, head of the National Library the first president and a founding member of Serbian Literary Guild, Professor at the Belgrade's Velika škola, member of Serbian, Yugoslav, French, Czech, Polish and Russian academies. Stojan Novaković is considered one of the foremost Serbian historians of the nineteenth century and one of the founders of modern Serbian historiography.",
-      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1391185707",
-      "source_label": "Wikipedia, “Stojan Novaković”, article contributors (revision 1391185707)",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "lang": "en",
-      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Stojan_Novakovi%C4%87&action=history",
-      "excerpt": true,
-      "extract_note_sr": "Одабрана два пасуса из наведеног извора, без вики-форматирања.",
-      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
-    },
-    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
-  },
-  {
-    "author": "Milan Kujundžić Aberdar",
-    "birth": "1842",
-    "death": "1893",
-    "portrait_path": "art/authors/milan-kujundzic-aberdar.jpg",
-    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Milan_Kujund%C5%BEic_Aberdar.pdf",
-    "portrait_credit": "Unknown photographer, Znameniti Srbi 19. veka, vol. III (1904); Belgrade City Library, Local History Department. Rendered from historical portrait PDF without alteration.",
-    "portrait_license": "Public domain (PD-Serbia; published in 1904, also public domain in the United States); Commons structured data additionally lists CC BY-SA 4.0.",
-    "lifespan_source_url": "https://www.sanu.ac.rs/clan/kujundzic-milan/",
-    "portrait_credit_sr": "Nepoznati fotograf, Znameniti Srbi 19. veka, III tom (1904); Biblioteka grada Beograda, Zavičajno odeljenje",
-    "portrait_credit_en": "Unknown photographer, Distinguished Serbs of the 19th Century, vol. III (1904); Belgrade City Library, Local History Department",
-    "portrait_license_sr": "Javno vlasništvo",
-    "portrait_license_en": "Public domain",
-    "biography_links": [
-      {
-        "url": "https://www.sanu.ac.rs/clan/kujundzic-milan/",
-        "label_sr": "Srpska akademija nauka i umetnosti",
-        "label_en": "Serbian Academy of Sciences and Arts"
-      },
-      {
-        "url": "https://www.sanu.ac.rs/en/member/kujundzic-milan/",
-        "label_sr": "SANU — biografija na engleskom",
-        "label_en": "SASA — English biography"
-      },
-      {
-        "url": "https://teatroslov.mpus.org.rs/licnost.php?id=13324&jezik=lat",
-        "label_sr": "Muzej pozorišne umetnosti Srbije",
-        "label_en": "Museum of Theatrical Arts of Serbia"
-      }
-    ],
-    "biography_sr": {
-      "text": "Гимназију је учио у Београду и Панчеву, а уписао се на правни одсек Лицеја у Београду. Због турског бомбардовања Београда 1862. године прекинуо је студије и постао коњички десетар. Након тога добија стипендију српске владе и одлази да студира филозофију у Бечу, Минхену и Паризу, а онда и на Оксфорду. Пре него што је завршио студије, 1866. године министар просвете га враћа у Србију да преузме катедру филозофије на Великој школи.\n\nБио је професор филозофије на Великој школи два пута: 1866-1867. и 1873-1882. године. У јавном животу, он је секретар Српског ученог друштва (од 1873. до 1882), председник Народне скупштине (од 1880. до 1885), министар просвете (1886-1887), посланик у Риму, уредник Младе Србадије и песник.",
-      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31967010",
-      "source_label": "Vikipedija, „Milan Kujundžić Aberdar“, saradnici članka (revision 31967010)",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "lang": "sr",
-      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%9A%D1%83%D1%98%D1%83%D0%BD%D1%9F%D0%B8%D1%9B_%D0%90%D0%B1%D0%B5%D1%80%D0%B4%D0%B0%D1%80&action=history",
-      "excerpt": true,
-      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez viki-formatiranja.",
-      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
-    },
-    "biography_en": {
-      "text": "After that, he received a scholarship from the Serbian government to study philosophy in Vienna, Munich, Paris, and London. Before finishing his studies at Oxford, in 1866 he was back in Serbia, recalled by the Minister of Education, to take over the Department of Philosophy at the Velika škola.\n\nHe was a professor of philosophy at Belgrade's Velika škola, Secretary of the Serbian Learned Society (from 1873 to 1882), President of the National Assembly (from 1880 to 1885), Minister of Education (1886-1887), envoy of Rome, Youth Editor of Srbadije and poet.",
-      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1363868026",
-      "source_label": "Wikipedia, “Milan Kujundžić Aberdar”, article contributors (revision 1363868026)",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "lang": "en",
-      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Milan_Kujund%C5%BEi%C4%87_Aberdar&action=history",
-      "excerpt": true,
-      "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez viki-formatiranja.",
-      "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
-    },
-    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
   }
 ]
