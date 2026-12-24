@@ -8,13 +8,22 @@ vm.runInContext(app,context);
 vm.runInContext('works=rows;',context);
 for(const lang of ['sr','en']){
  vm.runInContext('en='+String(lang==='en'),context);
- for(const id of ['T104','T146']){
+ for(const id of ['T104','T146'].filter(id=>rows.find(w=>w.id===id)?.editorial_status==='incomplete_source')){
   vm.runInContext('reader(works.find(w=>w.id==="'+id+'"),0)',context);
   const h=main.innerHTML, before=h.slice(0,h.indexOf('<div class="spread'));
   assert.match(before,lang==='en'?/Incomplete source/:/Nepotpun izvor/);
   assert.match(before,lang==='en'?/Do not cite this as the complete work/:/Ne citirajte ovu verziju kao celovito delo/);
   assert.match(before,/source-note warn/);
   assert.equal((before.match(/ disabled title=/g)||[]).length,2);
+ }
+ if(rows.find(w=>w.id==='T104')?.sr_reading_path){
+  vm.runInContext('reader(works.find(w=>w.id==="T104"),0)',context);
+  const h=main.innerHTML,before=h.slice(0,h.indexOf('<div class="spread'));
+  assert.match(before,lang==='en'?/Reading edition · awaiting specialist review/:/Čitalačko izdanje · čeka stručnu redakturu/);
+  assert(!before.includes('INCOMPLETE SOURCE'));assert.match(before,/source-note warn/);
+  assert.match(h,/corpus\/sr_reading\/T104.txt/);
+  assert.match(h.slice(h.indexOf('<details class="raw-input"')),/INCOMPLETE SOURCE/);
+  if(!rows.find(w=>w.id==='T104').en_path)assert.equal((before.match(/ disabled title=/g)||[]).length,2);
  }
  for(const id of ['T122','T143']){
   vm.runInContext('reader(works.find(w=>w.id==="'+id+'"),0)',context);
