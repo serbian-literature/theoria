@@ -644,14 +644,20 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 /* Collection figures use the same warm paper and ink as the reader. */
 .brand{font-family:var(--display);font-weight:400;letter-spacing:0;font-size:1.63rem}
 .footer-wordmark{font-family:var(--display);font-weight:400;letter-spacing:0}
-.corpus-summary{padding:32px 0 5px}
-.corpus-summary h2{font:600 clamp(1.5rem,2.5vw,2.1rem)/1.2 var(--serif);color:var(--deep);margin:0 0 17px}
-.corpus-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,2vw,22px)}
-.corpus-stat-card{display:flex;flex-direction:column;justify-content:center;min-height:108px;padding:18px 21px;border:1px solid var(--line);border-radius:7px;background:var(--sheet);color:var(--ink)}
-.corpus-stat-card strong{font:600 clamp(1.45rem,2.4vw,2.05rem)/1.15 var(--serif);font-variant-numeric:tabular-nums}
-.corpus-stat-card span{font-size:.94rem;line-height:1.4;color:var(--muted);margin-top:7px}
-.corpus-stat-note{margin:11px 0 0;color:var(--muted);font-size:.79rem;line-height:1.5}
-@media(max-width:1050px){.brand{font-size:1.4rem}.corpus-stat-card{padding:15px 16px}}
-@media(max-width:900px){.brand{font-size:1.25rem}}
-@media(max-width:760px){.corpus-summary{padding-top:24px}.corpus-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.corpus-stat-card{min-height:92px}}
-@media(max-width:360px){.brand{font-size:1.1rem}.corpus-stat-card{padding:12px 10px}.corpus-stat-card strong{font-size:1.23rem}.corpus-stat-card span{font-size:.82rem}}
+.corpus-summary{padding:32px 0 7px}
+.corpus-summary h2{font:600 clamp(1.5rem,2.5vw,2.1rem)/1.2 var(--serif);color:var(--deep);margin:0 0 20px;display:flex;align-items:center;gap:12px}
+.corpus-summary h2::before{content:"";width:17px;height:17px;flex:none;border:1px solid #957c5f;background:url("art/design/resnik-pigment.jpg") 20% center/cover;box-shadow:inset 0 0 0 2px #fdf7e199;transform:rotate(45deg)}
+.corpus-stat-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.corpus-stat-card{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:116px;padding:24px 19px 17px;border:1px solid #cabda6;border-radius:4px;background:linear-gradient(155deg,#fffdf6 0%,#f6efe1 100%);color:var(--deep);box-shadow:0 3px 9px #4d392010}
+.corpus-stat-card::before{content:"";display:block;position:absolute;top:0;left:0;right:0;height:7px;background:url("art/design/resnik-pigment.jpg") 0% 56%/500% auto;border-bottom:1px solid #aa8a626e}
+.corpus-stat-card:nth-child(2)::before{background-position:25% 56%}
+.corpus-stat-card:nth-child(3)::before{background-position:50% 56%}
+.corpus-stat-card:nth-child(4)::before{background-position:75% 56%}
+.corpus-stat-card:nth-child(5)::before{background-position:100% 56%}
+.corpus-stat-card strong{font:600 clamp(1.35rem,2.25vw,2.05rem)/1.15 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.corpus-stat-card span{font-size:.85rem;line-height:1.4;letter-spacing:.04em;color:#725544;margin-top:8px}
+.corpus-stat-note{margin:12px 0 0;color:var(--muted);font-size:.79rem;line-height:1.5}
+@media(max-width:1050px){.brand{font-size:1.4rem}.corpus-stat-card{padding:21px 13px 15px}}
+@media(max-width:900px){.brand{font-size:1.25rem}.corpus-stat-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.corpus-stat-card{grid-column:span 2}.corpus-stat-card:nth-child(n+4){grid-column:span 3}}
+@media(max-width:620px){.corpus-summary{padding-top:24px}.corpus-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.corpus-stat-card,.corpus-stat-card:nth-child(n+4){grid-column:span 1;min-height:94px}.corpus-stat-card:last-child{grid-column:span 2}}
+@media(max-width:360px){.brand{font-size:1.1rem}.corpus-stat-card{padding:19px 10px 12px}.corpus-stat-card strong{font-size:1.23rem}.corpus-stat-card span{font-size:.82rem}}

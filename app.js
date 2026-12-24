@@ -485,8 +485,9 @@ function corpusTotals(){
 function collectionSummary(){
  const totals=corpusTotals(),n=works.length+externalWorkCount(),a=authors().length;
  const format=x=>x==null?'—':new Intl.NumberFormat(en?'en-US':srLang()).format(x);
- const cards=[{value:n,label:t('dela','works')+' · '+writerCount(a)},
-  {value:totals?.words,label:t('reči','words')},{value:totals?.paragraphs,label:t('pasusa','paragraphs')},{value:totals?.sentences,label:t('rečenica','sentences')}];
+ const noun=(value,sr,english)=>en?english[value===1?0:1]:displaySr(sr[value==null?2:countForm(value)]);
+ const cards=[{value:n,label:noun(n,['delo','dela','dela'],['work','works'])},{value:a,label:noun(a,['pisac','pisca','pisaca'],['writer','writers'])},
+  {value:totals?.words,label:noun(totals?.words,['reč','reči','reči'],['word','words'])},{value:totals?.paragraphs,label:noun(totals?.paragraphs,['pasus','pasusa','pasusa'],['paragraph','paragraphs'])},{value:totals?.sentences,label:noun(totals?.sentences,['rečenica','rečenice','rečenica'],['sentence','sentences'])}];
  return '<section class="wrap corpus-summary" aria-labelledby="corpus-summary-title"><h2 id="corpus-summary-title">'+t('Zbirka u brojkama','Collection at a glance')+'</h2><div class="corpus-stat-grid">'+cards.map(c=>'<div class="corpus-stat-card"><strong>'+esc(format(c.value))+'</strong><span>'+esc(c.label)+'</span></div>').join('')+'</div><p class="corpus-stat-note">'+t('Reči, pasusi i rečenice računati su automatski iz tekstova dostupnih u srpskoj čitaonici.','Word, paragraph and sentence counts are calculated automatically from the texts available in the Serbian reading room.')+'</p></section>';
 }
 function home(){

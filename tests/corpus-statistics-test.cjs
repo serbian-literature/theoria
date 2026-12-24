@@ -13,11 +13,11 @@ vm.runInContext(app,ctx);const e=x=>vm.runInContext(x,ctx);e('works=worksFixture
 assert.deepEqual(JSON.parse(e('JSON.stringify(corpusTotals())')),totals);
 for(const [lang,script,label] of [[false,'Cyrl','Збирка у бројкама'],[false,'Latn','Zbirka u brojkama'],[true,'Latn','Collection at a glance']]){
  e('en='+lang+';srScript='+JSON.stringify(script)+';route="dela";home()');const html=el('main').innerHTML;
- assert(html.includes(label));assert.equal((html.match(/class="corpus-stat-card"/g)||[]).length,4);
+ assert(html.includes(label));assert.equal((html.match(/class="corpus-stat-card"/g)||[]).length,5);
  assert(html.indexOf('class="hero"')<html.indexOf('class="wrap corpus-summary"'));
  assert(html.indexOf('class="wrap corpus-summary"')<html.indexOf('class="wrap section"'));
  const locale=lang?'en-US':'sr-'+script;
- for(const n of [works.length+external.length,totals.words,totals.paragraphs,totals.sentences])assert(html.includes(new Intl.NumberFormat(locale).format(n)));
+ for(const n of [works.length+external.length,32,totals.words,totals.paragraphs,totals.sentences])assert(html.includes(new Intl.NumberFormat(locale).format(n)));
  assert(!html.includes('class="hero-stat"'));
 }
 e('corpusStatistics=stats.slice(1)');assert.equal(e('corpusTotals()'),null);
