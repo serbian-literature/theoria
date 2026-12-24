@@ -27,7 +27,7 @@ assert.equal(e("title(byId('T169'))"),'Oleum et opera');
 assert.equal(e("title(byId('T211'))"),'М. М. Ускоковић — Под животом и Vitae fragmenta');
 assert.equal(e("translateScript('Ljubomir, Njegoš, Džon, LJILJANA, NJEGOŠ, DŽON; injekcija, konjugacija, nadživeti, podžanr, odžak, odživeti.', 'Cyrl')"),'Љубомир, Његош, Џон, ЉИЉАНА, ЊЕГОШ, ЏОН; инјекција, конјугација, надживети, поджанр, оџак, одживети.');
 assert.equal(e("translateScript('Љубомир, Његош, Џон, ЉИЉАНА, ЊЕГОШ, ЏОН; дѣло, язык, Vitae fragmenta, PDF, https://example.org/latin.', 'Latn')"),'Ljubomir, Njegoš, Džon, LJILJANA, NJEGOŠ, DŽON; дѣло, язык, Vitae fragmenta, PDF, https://example.org/latin.');
-assert.equal(e("displaySr('Wikimedia Commons, Lovely Sofia BG, Resavska BG, Public Domain Mark, PD-old-70-expired (1924), Knjiga IV, POJMOVI i knjige')"),'Wikimedia Commons, Lovely Sofia BG, Resavska BG, Public Domain Mark, PD-old-70-expired (1924), Књига IV, ПОЈМОВИ и књиге');
+assert.equal(e("displaySr('Wikimedia Commons, Lobster, Lora, Public Domain Mark, PD-old-70-expired (1924), Knjiga IV, POJMOVI i knjige')"),'Wikimedia Commons, Lobster, Lora, Public Domain Mark, PD-old-70-expired (1924), Књига IV, ПОЈМОВИ и књиге');
 assert.equal(e("yearPunctuation('1909')"),'1909.');assert.equal(e("yearPunctuation('1905–1909 · raspon objava')"),'1905–1909. · raspon objava');
 assert(e("timelineMarkup([byId('T158')])").includes('<h3>1924.</h3>'));assert(e("timelineMarkup([byId('T158')])").includes('1924. · година издања'));
 assert(e("query='Чајкановић';workMatch(byId('T158'))"));assert(e("query='Cajkanovic';workMatch(byId('T158'))"));
@@ -54,4 +54,9 @@ const ocr=fs.readFileSync('corpus/sr/T045.txt','utf8');assert.equal(render('T045
 assert(e("readerScriptControls(byId('T045'))").includes('data-reading-script="Cyrl" disabled'));
 assert.equal(e("workPath(byId('T158'),'sr')"),'corpus/sr_reading/T158.txt');
 assert.equal(e("writerHref('Veselin Čajkanović')"),'#pisac/Veselin%20%C4%8Cajkanovi%C4%87');
+// About feature links open actual views, once per hash, without blocking subsequent reader controls.
+e('location.hash="#dela/chronology";workView="grid";draw()');assert.equal(e('workView'),'timeline');
+e('reader=(w)=>{document.lastReaderId=w.id;document.lastReaderMode=readerMode};location.hash="#delo/T001/split";draw()');assert.equal(document.lastReaderId,'T001');assert.equal(document.lastReaderMode,'split');
+e('readerMode="sr";draw()');assert.equal(document.lastReaderMode,'sr');
+e('location.hash="#delo/T001/en";draw()');assert.equal(document.lastReaderMode,'en');
 console.log('Three persisted interface modes, Cyrillic default/migration, paired title/author data, digraphs/foreign text protection, exact links, chronology punctuation, cross-script search, and conservative reading/script controls passed.');

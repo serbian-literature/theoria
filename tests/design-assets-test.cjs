@@ -10,9 +10,9 @@ for(const lang of ['sr','en']){
  e('works=rows;route="dela";en='+(lang==='en')+';renderHeader();home()');
  const h=el('main').innerHTML,foot=el('footer').innerHTML;
  assert(h.includes('art/design/zica.jpg'));assert(h.includes('class="hero-painting"'));
- assert(h.includes('width="1440" height="847"'));assert(h.includes(lang==='sr'?'Narodni muzej Srbije':'National Museum of Serbia'));
- assert.equal((foot.match(/https:\/\/commons.wikimedia.org\/wiki\/File:/g)||[]).length,3);
- assert(foot.includes(lang==='sr'?'Javno vlasništvo':'Public domain'));
+ assert(h.includes('width="1440" height="847"'));assert(h.includes(lang==='sr'?'Slikarstvo u dizajnu':'Art in the design'));
+ assert.equal((foot.match(/https:\/\/commons.wikimedia.org\/wiki\/File:/g)||[]).length,0);
+ assert(e('designArtworkCredits()').includes('https://commons.wikimedia.org/wiki/File:'));
  assert.equal((el('.grid').innerHTML.match(/href="#delo\//g)||[]).length,200);
 }
 const paths=[...new Set(Array.from(css.matchAll(/url\("?(art\/design\/[^")]+)"?\)/g),m=>m[1]).concat('art/design/zica.jpg'))];
@@ -21,4 +21,4 @@ assert.equal(paths.length,6);
 assert(css.includes('text-decoration:underline dotted')&&css.includes('text-decoration:none!important'));
 assert(css.includes('main:has(.reader .parallel)::before'));
 assert(css.includes('@media(max-width:610px)'));
-console.log('All '+paths.length+' historical design assets exist; bilingual primary artwork and all three credited originals, preserved 200 works, link styling, annotation rule, clear parallel-reading rule, mobile CSS present.');
+console.log('All '+paths.length+' historical design assets exist; bilingual primary artwork and About-only credits, preserved 200 works, link styling, annotation rule, clear parallel-reading rule, mobile CSS present.');
