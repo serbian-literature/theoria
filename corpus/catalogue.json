@@ -38110,10 +38110,6 @@
         "note": "Here red (“order”) is the integer defined by the indicated contour integral; it should not be confused with the growth order of an entire function. The author treats those cases in which such contour integrals are well-defined."
       },
       {
-        "term": "∫ₖ",
-        "note": "The subscript k indicates the small circle about the point a described by the author. The printed formula is retained in unambiguous linear notation suitable for plain text."
-      },
-      {
         "term": "residue of the logarithmic derivative",
         "note": "Serbian ostatak is used here in its historical complex-analysis sense of residue, rather than the ordinary-language sense of a remainder."
       },

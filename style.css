@@ -637,3 +637,5 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .work-view-toggle .external-view-link{display:inline-flex;align-items:center;justify-content:center;padding:7px 14px;border-radius:3px;font-size:.9rem;text-decoration:none;color:var(--ink,#243a33);border-left:1px solid var(--line)}.work-view-toggle .external-view-link:hover{background:#fff8e8}.work-view-toggle{max-width:100%;flex-wrap:wrap}@media(max-width:650px){.work-view-toggle .external-view-link{border-left:0;border-top:1px solid var(--line);flex-basis:100%;justify-content:flex-start}.work-view-toggle{width:100%}}
 
 .project-tip-paragraph{display:block;margin-top:.8em}
+
+.grid.other-view{display:block}.other-catalogue-note{font:normal 1rem/1.65 var(--ui,Arial,sans-serif);max-width:85ch;color:var(--muted);padding:1rem 0 1.35rem}.external-author-works{margin:0 0 2rem}.external-author-works>h3{font-size:1.5rem;margin:0 0 .8rem}.work-view-toggle button[data-work-view="other"]{border-left:1px solid var(--line)}

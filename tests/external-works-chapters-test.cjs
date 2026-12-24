@@ -24,3 +24,8 @@ c.profiles=JSON.parse(fs.readFileSync('corpus/authors.json'));e('authorProfiles=
 for(const p of c.profiles.filter(p=>/^PD$|^CC0/i.test(p.portrait_license)))assert(!e('authorImageCredit('+JSON.stringify(p)+')').includes('Јавно власништво'),p.author);
 
 e('route="pisac";key="Isidora Sekulić";indexPage()');assert(el('main').innerHTML.includes('Beogradski stil')||el('main').innerHTML.includes('Београдски стил'));
+e('en=false;srScript="Latn";route="dela";workView="other";query="";home()');
+assert(el('main').innerHTML.includes('data-work-view="other"'));assert(el('main').innerHTML.includes('Ostalo'));
+assert(el('.grid').innerHTML.includes('other-catalogue-note'));assert(el('.grid').innerHTML.includes('Slobodan Jovanović'));assert(el('.grid').innerHTML.includes('Za pojedina dela nije utvrđeno'));
+e('route="pisci";key="";indexPage()');assert(!el('main').innerHTML.includes('external-author-index'));
+e('route="o";key="";indexPage()');assert(el('main').innerHTML.includes('Napomena iz teksta'));assert(el('main').innerHTML.includes('Napomena prevodioca'));assert(el('main').innerHTML.includes('Svi prevodi su mašinski'));

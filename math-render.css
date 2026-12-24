@@ -1,0 +1,15 @@
+/* Native presentation MathML, restricted to verified mathematical passages. */
+.reading-text .math-linear-source[hidden]{display:none!important}
+.reading-text .rendered-math{direction:ltr;text-indent:0;color:inherit}
+.reading-text .math-inline{white-space:normal}
+.reading-text .math-visual{
+  font-family:math,"STIX Two Math","Cambria Math","Latin Modern Math",serif;
+  font-size:1.02em;white-space:normal;line-height:normal;text-align:start;
+}
+.reading-text .math-display{
+  display:inline-block;box-sizing:border-box;width:calc(100% - 4rem);max-width:100%;
+  padding:.28em .1em;vertical-align:middle;overflow-x:auto;white-space:normal;
+  text-align:center;scrollbar-width:thin;
+}
+.reading-text .math-display .math-visual{margin-inline:auto;font-size:1.08em}
+@media(max-width:480px){.reading-text .math-display{width:calc(100% - 3.7rem);padding-inline:0}}
