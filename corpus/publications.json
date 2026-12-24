@@ -586,6 +586,8 @@
         "label_sr": "Sv. 1 (1912)",
         "label_en": "No. 1 (1912)",
         "work_ids": [
+          "T450",
+          "T447",
           "T441",
           "T443",
           "T442"
@@ -604,6 +606,32 @@
           "T435"
         ],
         "source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1914-B003-04"
+      }
+    ]
+  },
+  {
+    "id": "petronijevic-misao",
+    "author": "Branislav Petronijević",
+    "title_sr": "Misao",
+    "title_en": "Misao (Thought)",
+    "edition": "1923–1925",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/70.pdf",
+    "sections": [
+      {
+        "label_sr": "1923. godina",
+        "label_en": "1923",
+        "work_ids": [
+          "T446"
+        ],
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/70.pdf"
+      },
+      {
+        "label_sr": "1925. godina",
+        "label_en": "1925",
+        "work_ids": [
+          "T444"
+        ],
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/19.pdf"
       }
     ]
   }

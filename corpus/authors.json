@@ -2575,5 +2575,42 @@
       "lang": "en",
       "excerpt": true
     }
+  },
+  {
+    "author": "Jovan Žujović",
+    "birth": "1856",
+    "death": "1936",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/zujovic-jovan/",
+    "portrait_path": "art/authors/jovan-zujovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Prvi_profesori.jpg",
+    "portrait_credit": "Први професори Београдског универзитета, 1905, САНУ; исечак групне фотографије.",
+    "portrait_credit_sr": "Први професори Београдског универзитета, 1905, САНУ; исечак групне фотографије.",
+    "portrait_credit_en": "First professors of the University of Belgrade, 1905, SASA; crop from the group photograph.",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/zujovic-jovan/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://sgd.rs/istorijat/predsednici-sgd-a/jovan-m-zujovic-osnivac-i-prvi-predsednik-sgd-1891-1935/",
+        "label_sr": "Српско геолошко друштво",
+        "label_en": "Serbian Geological Society"
+      }
+    ],
+    "biography_sr": {
+      "text": "Геолог и политичар; професор универзитета у Београду, министар иностраних дела и министар просвете и црквених дела.",
+      "source_url": "https://www.sanu.ac.rs/clan/zujovic-jovan/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Geologist and politician; professor at the University of Belgrade, minister of foreign affairs and minister of education and religious affairs.",
+      "source_url": "https://www.sanu.ac.rs/clan/zujovic-jovan/",
+      "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
   }
 ]

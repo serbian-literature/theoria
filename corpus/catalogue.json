@@ -52880,5 +52880,641 @@
       "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00004",
       "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00061"
     ]
+  },
+  {
+    "id": "T444",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О планети Марсу",
+    "title_latn": "O planeti Marsu",
+    "title_en": "On the Planet Mars",
+    "date_or_collection": "1925",
+    "chronology_year": 1925,
+    "chronology_label_sr": "1925",
+    "chronology_label_en": "1925",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/19.pdf",
+    "tier": "Scientific theory",
+    "category": "Astronomy",
+    "category_en": "Astronomy",
+    "category_latn": "Astronomija",
+    "category_sr": "Астрономија",
+    "type": "predavanje",
+    "type_sr": "Предавање",
+    "type_en": "Lecture",
+    "topic": "Historical astronomy; Mars",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/19.pdf",
+    "source_edition": "Мисао, год. VII, књ. XVII, св. 3 (1 February 1925), pp.161–168; lecture 14 Dec. 1924.",
+    "edition_reference_sr": "Мисао, год. VII, књ. XVII, св. 3 (1 February 1925), pp.161–168; lecture 14 Dec. 1924.",
+    "edition_reference_en": "Мисао, год. VII, књ. XVII, св. 3 (1 February 1925), pp.161–168; lecture 14 Dec. 1924.",
+    "edition_reference_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/19.pdf",
+    "raw_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/19.pdf",
+    "raw_source_kind": "manual_transcription_from_historical_scan",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1925; author deceased 1954. Authorial historical text; cited institution preserves the original edition.",
+    "rights_sr": "Историјско издање из 1925. године; дигитализовано према наведеном извору.",
+    "reading_scope": "All eight printed pages and six original figure references.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене и легенде илустрација задржане, где их има.",
+    "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/19.pdf",
+    "filename": "corpus/sr/T444.txt",
+    "sr_path": "corpus/sr/T444.txt",
+    "en_path": "corpus/en/T444.txt",
+    "words": 2498,
+    "chars": 14922,
+    "bytes": 26590,
+    "sha256": "58f714ed045a8cd44c80b152d0d1da3eb35cb68a5d8f7f6c7bc7d1189e066bd0",
+    "source_sha256": "58f714ed045a8cd44c80b152d0d1da3eb35cb68a5d8f7f6c7bc7d1189e066bd0",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "крајем Августа 1924 године",
+        "note": "Реч је о изузетно повољној опозицији Марса у августу 1924, поводом које су астрономи интензивно посматрали планету. Текст одражава тадашња астрономска знања."
+      },
+      {
+        "term": "Извесне тамне пеге на Марсу несумњиво су мора",
+        "note": "Ово је историјско тумачење, а не савремени научни закључак. Тамне области попут Syrtis Major данас се објашњавају површинским материјалима и различитим албедом, не течним морима."
+      },
+      {
+        "term": "на Марсу нема планина",
+        "note": "Ово је историјска претпоставка заснована на телескопским посматрањима. Међу потврђеним планинама на Марсу налази се Olympus Mons, огроман штитасти вулкан."
+      },
+      {
+        "term": "американски астроном Ловел",
+        "note": "Персивал Ловел (1855–1916) био је амерички астроном који је заступао хипотезу о вештачким каналима на Марсу. Савремена посматрања и свемирске мисије нису потврдили ту хипотезу."
+      },
+      {
+        "term": "професор Миланковић",
+        "note": "Милутин Миланковић (1879–1958), математичар и астроном, Методе небеске механике и математичке климатологије примењивао је и на друге планете. Овде се наводи његов тадашњи прорачун."
+      },
+      {
+        "term": "Кант—Лапаласовој теорији",
+        "note": "Историјска небуларна хипотеза о настанку Сунчевог система; данас се планете објашњавају процесима акреције у протопланетарном диску, а не одвајањем из Сунца."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "the end of August 1924",
+        "note": "The unusually favourable opposition of Mars in August 1924 prompted intensive telescopic observations. The lecture reflects contemporary astronomical knowledge."
+      },
+      {
+        "term": "Certain dark spots on Mars are undoubtedly seas",
+        "note": "This is a historical interpretation, not a modern scientific conclusion. Dark regions such as Syrtis Major are now explained by surface materials and differences in albedo, rather than liquid seas."
+      },
+      {
+        "term": "there are no mountains on Mars",
+        "note": "This is a historical assumption based on telescopic observation. Among the confirmed mountains on Mars is Olympus Mons, an enormous shield volcano."
+      },
+      {
+        "term": "American astronomer Lowell",
+        "note": "Percival Lowell (1855–1916) advocated the hypothesis of artificial Martian canals. Modern observations and space missions have not confirmed that hypothesis."
+      },
+      {
+        "term": "Professor Milanković",
+        "note": "Milutin Milanković (1879–1958), mathematician and astronomer, applied celestial mechanics and mathematical climatology to other planets as well. His historical estimate is quoted here."
+      },
+      {
+        "term": "Kant–Laplace theory",
+        "note": "The historical nebular hypothesis of the formation of the solar system. Modern accounts explain planetary formation by accretion in a protoplanetary disc, not separation from the Sun."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "translation_source_sha256": "58f714ed045a8cd44c80b152d0d1da3eb35cb68a5d8f7f6c7bc7d1189e066bd0",
+    "translation_sha256": "a651c673c49892ad142af503d67cb923dfe1c10022d0121622b912cc93de20de",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026)."
+  },
+  {
+    "id": "T445",
+    "author_sr": "Јевто Дедијер",
+    "author_latn": "Jevto Dedijer",
+    "birth": 1880,
+    "death": 1918,
+    "title_sr": "Киша у карсту и њене хидрографске посљедице",
+    "title_latn": "Kiša u karstu i njene hidrografske posljedice",
+    "title_en": "Rain in Karst and Its Hydrographic Consequences",
+    "date_or_collection": "1912",
+    "chronology_year": 1912,
+    "chronology_label_sr": "1912",
+    "chronology_label_en": "1912",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "tier": "Scientific theory",
+    "category": "Geography",
+    "category_en": "Geography",
+    "category_latn": "Geografija",
+    "category_sr": "Географија",
+    "type": "naučni-rad",
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "topic": "Karst hydrography",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "source_edition": "Гласник Српског географског друштва, св. 1 (1912), стр. 110–112",
+    "edition_reference_sr": "Гласник Српског географског друштва, св. 1 (1912), стр. 110–112",
+    "edition_reference_en": "Гласник Српског географског друштва, св. 1 (1912), стр. 110–112",
+    "edition_reference_source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00063",
+    "raw_source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "raw_source_kind": "manual_transcription_from_historical_scan",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1912; author deceased 1918. Authorial historical text; cited institution preserves the original edition.",
+    "rights_sr": "Историјско издање из 1912. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Complete separately signed field study starting after Cvijić’s unrelated contribution on p110, ending signed J. Dedijer before Туристика on p112. Historical Ijekavian spelling and printed usages retained.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене и легенде илустрација задржане, где их има.",
+    "facsimile_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00063",
+    "filename": "corpus/sr/T445.txt",
+    "sr_path": "corpus/sr/T445.txt",
+    "en_path": "corpus/en/T445.txt",
+    "words": 708,
+    "chars": 4125,
+    "bytes": 7357,
+    "sha256": "6cd9a8e2a1ea08a6eb48be7cf15888272ad712c44dbd785369da556b15af6657",
+    "source_sha256": "6cd9a8e2a1ea08a6eb48be7cf15888272ad712c44dbd785369da556b15af6657",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "old style",
+        "note": "The printed abbreviation п. с. is read as referring to the old-style calendar; the original observation was made in 1906."
+      },
+      {
+        "term": "Vrelina",
+        "note": "The local name for the intermittent springs feeding Čepelica."
+      },
+      {
+        "term": "Dr Grund",
+        "note": "Alfred Grund (1875–1914), Austrian geographer, whose karst groundwater theory Cvijić and his contemporaries debated."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "translation_source_sha256": "6cd9a8e2a1ea08a6eb48be7cf15888272ad712c44dbd785369da556b15af6657",
+    "translation_sha256": "98d6635e11dbd311d419f8fa5b6fb39b905b639b6930c92b8561e23a4f179b50",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "page_range": "110–112",
+    "raw_source_additional_urls": [
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00063"
+    ],
+    "edition_additional_urls": []
+  },
+  {
+    "id": "T446",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Проналазак галијума",
+    "title_latn": "Pronalazak galijuma",
+    "title_en": "The Discovery of Gallium",
+    "date_or_collection": "1923",
+    "chronology_year": 1923,
+    "chronology_label_sr": "1923",
+    "chronology_label_en": "1923",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/70.pdf",
+    "tier": "Scientific theory",
+    "category": "Chemistry",
+    "category_en": "Chemistry",
+    "category_latn": "Hemija",
+    "category_sr": "Хемија",
+    "type": "predavanje",
+    "type_sr": "Предавање",
+    "type_en": "Lecture",
+    "topic": "History of chemistry and periodic law",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/70.pdf",
+    "source_edition": "Мисао, књ. XIII, св. 7, 1 December 1923, pp. 1749–1753.",
+    "edition_reference_sr": "Мисао, књ. XIII, св. 7, 1 December 1923, pp. 1749–1753.",
+    "edition_reference_en": "Мисао, књ. XIII, св. 7, 1 December 1923, pp. 1749–1753.",
+    "edition_reference_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/70.pdf",
+    "raw_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/70.pdf",
+    "raw_source_kind": "manual_transcription_from_historical_scan",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1923; author deceased 1954. Authorial historical text; cited institution preserves the original edition.",
+    "rights_sr": "Историјско издање из 1923. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Entire five-page signed separate lecture, ending signature; excludes next book review. Original periodic table and two comparison charts transcribed from source visuals.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене и легенде илустрација задржане, где их има.",
+    "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/70.pdf",
+    "filename": "corpus/sr/T446.txt",
+    "sr_path": "corpus/sr/T446.txt",
+    "en_path": "corpus/en/T446.txt",
+    "words": 1380,
+    "chars": 9574,
+    "bytes": 16308,
+    "sha256": "c4a488a1f69da64b423766cb6bfa077c37c3e256ab3c309f06be2a13b2e0ff80",
+    "source_sha256": "c4a488a1f69da64b423766cb6bfa077c37c3e256ab3c309f06be2a13b2e0ff80",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "галијум долази у четврту групу",
+        "note": "Аутор броји нулту групу племенитих гасова у историјском систему приказаном у таблици. Галијум је у данашњем систему у групи 13, са бором и алуминијумом."
+      },
+      {
+        "term": "Атомска тежина 45. Специфична тежина 5,95.",
+        "note": "У изворном отиску 1923. обе вредности атомске тежине екаалуминијума и галијума грешком су 45. У ауторовој брошури из 1917. стоје предвиђена 68 и измерена 70; у истом чланку ниже наводи се 69,698. Изворне вредности су задржане."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "gallium belongs to the fourth group",
+        "note": "The author counts the zero group of noble gases in the historical system represented in this table. In the modern periodic table gallium is in group 13 with boron and aluminium."
+      },
+      {
+        "term": "Atomic weight 45. Specific weight 5.95.",
+        "note": "In the 1923 printing both atomic weights for eka-aluminium and gallium are mistakenly given as 45. The author's 1917 pamphlet gives 68 and 70 respectively; the same article below gives 69.698. The printed values have been retained."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "translation_source_sha256": "c4a488a1f69da64b423766cb6bfa077c37c3e256ab3c309f06be2a13b2e0ff80",
+    "translation_sha256": "7562f6a4bc944aa40ec817676dccffac747e7ed1edc483c546202565bd2abe28",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "source_figures": [
+      {
+        "path": "art/source/T446-periodic-table.jpg",
+        "match_sr": "[Изворна таблица, стр. 1750; историјске ознаке и бројеви.]",
+        "match_en": "[Original table, p. 1750; historical symbols and numbers.]",
+        "alt_sr": "Изворна Мендељејевљева таблица из 1923.",
+        "alt_en": "Original Mendeleev table printed in 1923",
+        "width": 1548,
+        "height": 841
+      }
+    ]
+  },
+  {
+    "id": "T447",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Сува планина и карст Валожја",
+    "title_latn": "Suva planina i karst Valožja",
+    "title_en": "Suva Planina and the Karst of Valožje",
+    "date_or_collection": "1912",
+    "chronology_year": 1912,
+    "chronology_label_sr": "1912",
+    "chronology_label_en": "1912",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "tier": "Scientific theory",
+    "category": "Geography",
+    "category_en": "Geography",
+    "category_latn": "Geografija",
+    "category_sr": "Географија",
+    "type": "naučni-rad",
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "topic": "Karst geomorphology and speleology",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "source_edition": "Гласник Српског географског друштва, св. 1 (1912), стр. 92–99",
+    "edition_reference_sr": "Гласник Српског географског друштва, св. 1 (1912), стр. 92–99",
+    "edition_reference_en": "Гласник Српског географског друштва, св. 1 (1912), стр. 92–99",
+    "edition_reference_source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00054",
+    "raw_source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "raw_source_kind": "manual_transcription_from_historical_scan",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1912; author deceased 1927. Authorial historical text; cited institution preserves the original edition.",
+    "rights_sr": "Историјско издање из 1912. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Complete signed independent paper, including both sections on ridge and Valožje; all eight printed pages 92–99 transcribed visually. Three original figures supplied captions and facsimile links; labels embedded in drawings accessible via scans. Minor archaic topographic words and toponym readings may warrant facsimile review, including камивао (p94).",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене и легенде илустрација задржане, где их има.",
+    "facsimile_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00054",
+    "filename": "corpus/sr/T447.txt",
+    "sr_path": "corpus/sr/T447.txt",
+    "en_path": "corpus/en/T447.txt",
+    "words": 3067,
+    "chars": 18800,
+    "bytes": 33681,
+    "sha256": "14ba47284dbc59b65ca512ebf1e1e77f71d79d23dc13b4752a8f22cd8bba4ddb",
+    "source_sha256": "14ba47284dbc59b65ca512ebf1e1e77f71d79d23dc13b4752a8f22cd8bba4ddb",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "Catena mundi",
+        "note": "A historical cartographic notion of a central mountain chain traversing the Balkan peninsula."
+      },
+      {
+        "term": "Gundulić",
+        "note": "Ivan Gundulić (1589–1638), Ragusan Baroque poet; Junije Palmotić (1607–1657), also a Ragusan poet and dramatist."
+      },
+      {
+        "term": "Danica",
+        "note": "The almanac published by Vuk Stefanović Karadžić in Vienna during the 1820s and 1830s."
+      },
+      {
+        "term": "Liassic",
+        "note": "Historical term for the Lower Jurassic."
+      },
+      {
+        "term": "Aufbruch",
+        "note": "German geological term for an erosional opening exposing older underlying strata, here used in a geomorphological comparison."
+      },
+      {
+        "term": "valoge",
+        "note": "Local term for elongated karst depressions described in this paper; it gives the place name Valožje."
+      },
+      {
+        "term": "padine",
+        "note": "Local term in eastern Serbia for karstified former river valleys."
+      },
+      {
+        "term": "vrtopi",
+        "note": "Local term for dolines, reflected in the names of Mali and Veliki Vrtop."
+      },
+      {
+        "term": "karren",
+        "note": "Fissures, grooves and small solution forms developed on exposed limestone."
+      },
+      {
+        "term": "Crnovunci",
+        "note": "Historical local name for transhumant pastoral communities, often identified with Sarakatsani shepherds."
+      },
+      {
+        "term": "zvekare",
+        "note": "Local name for shafts that continue into horizontal caves, distinguished by Cvijić from blind shaft dolines."
+      },
+      {
+        "term": "St Elijah's Day",
+        "note": "A feast traditionally associated with the height of summer (2 August on the modern civil calendar in the Serbian Orthodox tradition)."
+      },
+      {
+        "term": "Vaucluse type",
+        "note": "Large karst springs rising from subterranean conduits, named after the Fontaine de Vaucluse in France."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "translation_source_sha256": "14ba47284dbc59b65ca512ebf1e1e77f71d79d23dc13b4752a8f22cd8bba4ddb",
+    "translation_sha256": "6d6473b76577172a972000ba678c721efc8c28b9b3960d1d1f4d8d2fd98ed743",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "page_range": "92–99",
+    "raw_source_additional_urls": [
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00054",
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00054",
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00056",
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00057"
+    ],
+    "edition_additional_urls": [
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00054",
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00056",
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00057"
+    ]
+  },
+  {
+    "id": "T448",
+    "author_sr": "Јован Жујовић",
+    "author_latn": "Jovan Žujović",
+    "birth": 1856,
+    "death": 1936,
+    "title_sr": "Камено доба",
+    "title_latn": "Kameno doba",
+    "title_en": "The Stone Age",
+    "date_or_collection": "1893",
+    "chronology_year": 1893,
+    "chronology_label_sr": "1893",
+    "chronology_label_en": "1893",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.gutenberg.org/ebooks/11291",
+    "tier": "Scientific theory",
+    "category": "Archaeology",
+    "category_en": "Archaeology",
+    "category_latn": "Arheologija",
+    "category_sr": "Археологија",
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "topic": "Prehistory, archaeology, palaeontology",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.gutenberg.org/ebooks/11291",
+    "source_edition": "Јован Жујовић, Камено доба. Београд: Српска књижевна задруга, 1893, 207 стр.",
+    "edition_reference_sr": "Јован Жујовић, Камено доба. Београд: Српска књижевна задруга, 1893, 207 стр. Препис: Distributed Proofreaders Europe, пројекат Растко; обрада Никола Смоленски.",
+    "edition_reference_en": "Jovan Žujović, Kameno doba. Belgrade: Srpska književna zadruga, 1893, 207 pp. Digital transcription: Distributed Proofreaders Europe, Project Rastko; post-processing Nikola Smolenski.",
+    "edition_reference_source_url": "https://www.digitalna.resavskabiblioteka.rs/index.php/items/show/1019",
+    "raw_source_url": "https://www.gutenberg.org/cache/epub/11291/pg11291.txt",
+    "raw_source_kind": "proofread_digital_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "digital_transcription_light_cleanup",
+    "rights": "Historical publication 1893; author deceased 1936. Distributed Proofreaders Europe/Project Gutenberg, digitised edition attribution.",
+    "rights_sr": "Историјско издање из 1893. године; дигитални препис Distributed Proofreaders Europe, пројекат Растко и Project Gutenberg.",
+    "reading_scope": "Complete 1893 monograph, all original chapters, bibliography, glossary, original table of contents (moved to end for reading), 73 original illustrations’ captions and two native author notes. Digital text from Distributed Proofreaders Europe/Project Gutenberg; illustration images available in source edition.",
+    "reading_scope_sr": "Целовита књига, сва поглавља, ауторска библиографија и речник, преглед садржаја на крају, 73 легенде слика и две изворне напомене. Слике су доступне у повезаном издању.",
+    "facsimile_url": "https://www.digitalna.resavskabiblioteka.rs/index.php/items/show/1019",
+    "filename": "corpus/sr/T448.txt",
+    "sr_path": "corpus/sr/T448.txt",
+    "en_path": "",
+    "words": 36430,
+    "chars": 222814,
+    "bytes": 397717,
+    "sha256": "e9d8443eaeb64e434289c6e996def0ea01db5298b779707a33ec85c7d59405ff",
+    "source_sha256": "e9d8443eaeb64e434289c6e996def0ea01db5298b779707a33ec85c7d59405ff",
+    "translation_status": "not_started",
+    "notes_sr": [
+      {
+        "term": "примарне, секундарне, терцијарне",
+        "note": "Жујовић користи геолошку периодизацију из XIX века. Савремена геохронолошка подела и датирање су прецизирани и делимично другачији."
+      },
+      {
+        "term": "најсавршенији створ у облику човека",
+        "note": "Развој живог света се у савременој еволуционој биологији не тумачи као усмерено напредовање ка човеку; став припада историјском контексту дела."
+      }
+    ],
+    "notes_en": [],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "raw_source_additional_urls": [
+      "https://rastko.rs/arheologija/zujovic-kameno-doba/index.html",
+      "https://www.digitalna.resavskabiblioteka.rs/index.php/items/show/1019"
+    ],
+    "edition_additional_urls": [
+      "https://www.gutenberg.org/cache/epub/11291/pg11291-images.html",
+      "https://commons.wikimedia.org/wiki/Category:Kameno_doba"
+    ]
+  },
+  {
+    "id": "T449",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Руђер Јосиф Бошковић",
+    "title_latn": "Ruđer Josif Bošković",
+    "title_en": "Roger Joseph Boscovich",
+    "date_or_collection": "1911",
+    "chronology_year": 1911,
+    "chronology_label_sr": "1911",
+    "chronology_label_en": "1911",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/08.pdf",
+    "tier": "Scientific theory",
+    "category": "History of science and technology",
+    "category_en": "History of science and technology",
+    "category_latn": "Istorija nauke i tehnike",
+    "category_sr": "Историја науке и технике",
+    "type": "predavanje",
+    "type_sr": "Предавање",
+    "type_en": "Lecture",
+    "topic": "Boscovich; history and philosophy of science",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/08.pdf",
+    "source_edition": "Дело, год. XVI, књ. 59, св. 2 (мај), стр. 225–231 и књ. 61, св. 3 (децембар), стр. 430–434. Јавно предавање, 8. мај 1911.",
+    "edition_reference_sr": "Дело, год. XVI, књ. 59, св. 2 (мај), стр. 225–231 и књ. 61, св. 3 (децембар), стр. 430–434. Јавно предавање, 8. мај 1911.",
+    "edition_reference_en": "Дело, год. XVI, књ. 59, св. 2 (мај), стр. 225–231 и књ. 61, св. 3 (децембар), стр. 430–434. Јавно предавање, 8. мај 1911.",
+    "edition_reference_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/08.pdf",
+    "raw_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/08.pdf",
+    "raw_source_kind": "manual_transcription_from_historical_scan",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1911; author deceased 1954. Authorial historical text; cited institution preserves the original edition.",
+    "rights_sr": "Историјско издање из 1911. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Both independently published installments of same signed lecture as one work. Original dates, all three native note anchors and bibliographic title list restored against scan; two original illustration references preserved; source typo 1847 retained.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене и легенде илустрација задржане, где их има.",
+    "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/08.pdf",
+    "filename": "corpus/sr/T449.txt",
+    "sr_path": "corpus/sr/T449.txt",
+    "en_path": "",
+    "words": 3638,
+    "chars": 22956,
+    "bytes": 40922,
+    "sha256": "a475f9fc0733f7fe366a239f9b6cad6b71f8c5f609400917088e730fe1201fdd",
+    "source_sha256": "a475f9fc0733f7fe366a239f9b6cad6b71f8c5f609400917088e730fe1201fdd",
+    "translation_status": "not_started",
+    "notes_sr": [
+      {
+        "term": "1847 г.",
+        "note": "Година 1847. тако је одштампана у извoрнику (стр. 228), али је очигледна штампарска грешка, будући да је Бошковић умро 1787."
+      }
+    ],
+    "notes_en": [],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr"
+  },
+  {
+    "id": "T450",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Географско друштво и Гласник",
+    "title_latn": "Geografsko društvo i Glasnik",
+    "title_en": "The Geographical Society and Its Bulletin",
+    "date_or_collection": "1912",
+    "chronology_year": 1912,
+    "chronology_label_sr": "1912",
+    "chronology_label_en": "1912",
+    "chronology_basis": "first edition/publication",
+    "chronology_source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "tier": "Scientific theory",
+    "category": "Geography",
+    "category_en": "Geography",
+    "category_latn": "Geografija",
+    "category_sr": "Географија",
+    "type": "članak",
+    "type_sr": "Чланак",
+    "type_en": "Article",
+    "topic": "Geographical research programme and methodology",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "source_edition": "Гласник Српског географског друштва, год. I, св. 1, март 1912, стр. 1–5",
+    "edition_reference_sr": "Гласник Српског географског друштва, год. I, св. 1, март 1912, стр. 1–5",
+    "edition_reference_en": "Гласник Српског географског друштва, год. I, св. 1, март 1912, стр. 1–5",
+    "edition_reference_source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00008",
+    "raw_source_url": "https://www.digitalna.nb.rs/view/URN:NB:RS:SD_009D9BE9B60FF0ED17AA71C7413495B7-1912-B001",
+    "raw_source_kind": "manual_transcription_from_historical_scan",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Historical publication 1912; author deceased 1927. Authorial historical text; cited institution preserves the original edition.",
+    "rights_sr": "Историјско издање из 1912. године; дигитализовано према наведеном извору.",
+    "reading_scope": "Founding issue of the Bulletin (March 1912), author byline J. Cvijić printed p1, full theoretical program and scholarly methods through p5 before independent P. Vujević article. All five pages visually transcribed; paragraph and list alignment.",
+    "reading_scope_sr": "Целовит самостални текст; изворне напомене и легенде илустрација задржане, где их има.",
+    "facsimile_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00008",
+    "filename": "corpus/sr/T450.txt",
+    "sr_path": "corpus/sr/T450.txt",
+    "en_path": "corpus/en/T450.txt",
+    "words": 1776,
+    "chars": 11783,
+    "bytes": 21480,
+    "sha256": "32c86ffd9567b1c6be26e247ae56e62419bc0fdb7d52a449be2731a7d0ee0693",
+    "source_sha256": "32c86ffd9567b1c6be26e247ae56e62419bc0fdb7d52a449be2731a7d0ee0693",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "Feast of the Annunciation",
+        "note": "Blagovesti, the Serbian Orthodox feast observed on 7 April civil calendar (25 March Julian), which in 1910 marked the foundation of the Serbian Geographical Society."
+      },
+      {
+        "term": "Anthropogeography",
+        "note": "Historical academic term for human geography and the study of relationships between geographical environments and people."
+      },
+      {
+        "term": "Landeskunde",
+        "note": "German term for integrated regional geographical description and study."
+      },
+      {
+        "term": "printed sheet",
+        "note": "Traditional publishing and printing unit, typically folded to form multiple printed pages; not the same as a single page."
+      },
+      {
+        "term": "Carniola",
+        "note": "Historical region largely corresponding to present-day Slovenia."
+      },
+      {
+        "term": "Geographical Institute",
+        "note": "The geographical research institution at the University of Belgrade, whose earlier Review Cvijić distinguishes from the newly founded Society's Bulletin."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "translation_source_sha256": "32c86ffd9567b1c6be26e247ae56e62419bc0fdb7d52a449be2731a7d0ee0693",
+    "translation_sha256": "87ea170591da583446696420349d1b2c17f3c933d674d67ecfc102aed80408be",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026).",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "page_range": "1–5",
+    "raw_source_additional_urls": [
+      "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00008"
+    ],
+    "edition_additional_urls": []
   }
 ]
