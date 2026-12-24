@@ -130,7 +130,7 @@ function portraitMarkup(name,p,cls=''){
 }
 function authorImageCredit(p){
  if(!portraitPath(p))return '';
- const credit=esc(p.portrait_credit||t('Autor portreta nije naveden','Portrait creator not stated')),license=link(p.portrait_license_url,p.portrait_license)||esc(p.portrait_license);
+ const credit=esc(bilingual(p,'portrait_credit')||p.portrait_credit||t('Autor portreta nije naveden','Portrait creator not stated')),licenseLabel=bilingual(p,'portrait_license')||p.portrait_license,license=link(p.portrait_license_url,licenseLabel)||esc(licenseLabel);
  return '<p class="portrait-credit">'+credit+' · '+license+' · '+link(p.portrait_source_url,t('Izvor portreta','Portrait source'))+'</p>';
 }
 function writerCard(name){

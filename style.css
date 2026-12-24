@@ -140,3 +140,6 @@ nav{gap:clamp(14px,2.4vw,30px)}
 .timeline-year.undated .timeline-marker h3{font-size:1.07rem;line-height:1.3}
 @media(max-width:930px){.timeline-year{grid-template-columns:105px minmax(0,1fr);gap:24px}.timeline-year::before{left:117px}.timeline-year::after{left:113px}.timeline-events{grid-template-columns:1fr}}
 @media(max-width:520px){.work-view-toggle{display:flex;width:fit-content}.work-view-toggle button{padding:7px 12px}.timeline-year{grid-template-columns:minmax(0,1fr);gap:10px;padding-left:18px}.timeline-year::before{left:4px}.timeline-year::after{left:0;top:14px}.timeline-marker h3{display:inline;margin-right:10px;font-size:1.4rem}.timeline-events{gap:9px}.timeline-card .inner{padding:12px 45px 12px 12px}.timeline-card h3{font-size:1.22rem}.timeline-year.undated{padding-left:0}}
+
+.sub .writer-card>a.writer-card-link{text-decoration:none}
+.sub .writer-card>a.writer-card-link:hover h3{text-decoration:underline;text-underline-offset:3px}
