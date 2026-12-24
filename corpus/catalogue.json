@@ -43922,7 +43922,10 @@
     "category_en": "Social and political theory",
     "category_latn": "Društvena i politička teorija",
     "category_sr": "Друштвена и политичка теорија",
-    "translation_source_previous_sha256": "9f5ab699a61dd726918ca8a420939262267a49186a16e86c95fdc444e3b27db4"
+    "translation_source_previous_sha256": "9f5ab699a61dd726918ca8a420939262267a49186a16e86c95fdc444e3b27db4",
+    "chapter_manifest": "corpus/chapters/T292.json",
+    "chapter_manifest_sha256": "4fc0d11bab75a7094d04d690c1d87968f8e46b75da1167bccbdf07d76da98a75",
+    "chapter_count": 15
   },
   {
     "id": "T293",

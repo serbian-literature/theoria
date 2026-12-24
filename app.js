@@ -661,7 +661,7 @@ async function readChapterManifest(w){
  const path=w.chapter_manifest;if(typeof path!=='string'||path!=='corpus/chapters/'+w.id+'.json'||!/^[a-f0-9]{64}$/.test(w.chapter_manifest_sha256||''))return null;
  if(!chapterManifests.has(path))chapterManifests.set(path,fetch(path+'?v='+w.chapter_manifest_sha256.slice(0,12),{cache:'no-cache'}).then(async r=>{
   if(!r.ok)throw Error('Chapter index unavailable');const raw=await r.text();if(!await verifyChapterBytes(raw,w.chapter_manifest_sha256))throw Error('Chapter index does not match edition');
-  const m=JSON.parse(raw),sr=hasReadingEdition(w)?w.reading_sha256:w.source_sha256;
+  const m=JSON.parse(raw),sr=hasReadingEdition(w)?w.reading_sha256:(w.sha256||w.source_sha256);
   if(m.work_id!==w.id||m.source_sha256?.sr!==sr||hasReaderLanguages(w)&&m.source_sha256?.en!==(w.translation_sha256||w.en_sha256)||!Array.isArray(m.chapters)||!m.chapters.length||
     m.chapters.some(c=>!/^c[0-9]+$/.test(c.id)||!c.title_sr||!c.title_en||!validChapterFile(c.sr,w,'sr')||(hasReaderLanguages(w)&&!validChapterFile(c.en,w,'en'))))throw Error('Invalid chapter index');
   return m;
