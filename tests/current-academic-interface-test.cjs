@@ -8,6 +8,9 @@ for(const mode of ['Cyrl','Latn','en']){
  assert(e("translationTag(byId('T204'))").includes('translation-pending'));
  assert.equal(e("translationTag(byId('T001'))"),'');
  assert(e("workCard(byId('T204'))").includes('translation-pending'));
+ assert(e("workCard(byId('T131'))").includes('badge ocr severe'));
+ assert(e("workCard(byId('T033'))").includes('badge ocr severe'));
+ assert(!e("workCard(byId('T005'))").includes('badge ocr severe'));
  assert(e("timelineCard(byId('T204'))").includes('translation-pending'));
  assert(e("workRow(byId('T204'))").includes('translation-pending'));
  assert(!e("workCard(byId('T280'))").includes('translation-pending'));

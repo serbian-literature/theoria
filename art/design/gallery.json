@@ -438,7 +438,9 @@
     "height": 2133,
     "landscape": true,
     "rights_note_sr": "Reprodukciju je ustupio Muzej rudničko-takovskog kraja u okviru programa stažiranja Vikimedije Srbije; dozvola je potvrđena u sistemu VRT. Digitalna reprodukcija je kompresovana bez kadriranja; prikaz na sajtu može biti kadriran.",
-    "rights_note_en": "Reproduction donated by the Museum of Rudnik and Takovo Region as part of Wikimedia Serbia’s Wikipedian in Residence programme, with VRT-confirmed permission. The digital copy was compressed without cropping; display on the site may be cropped."
+    "rights_note_en": "Reproduction donated by the Museum of Rudnik and Takovo Region as part of Wikimedia Serbia’s Wikipedian in Residence programme, with VRT-confirmed permission. The digital copy was compressed without cropping; display on the site may be cropped.",
+    "rights_display_sr": "Reprodukciju je ustupio Muzej rudničko-takovskog kraja u okviru programa stažiranja Vikimedije Srbije.",
+    "rights_display_en": "Reproduction provided by the Museum of Rudnik and Takovo Region as part of Wikimedia Serbia’s internship programme."
   },
   {
     "id": "portrait-bogdan-popovic",

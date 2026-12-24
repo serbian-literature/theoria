@@ -1268,9 +1268,12 @@
     "target_author": "Veselin Čajkanović",
     "work_id": "T270",
     "kind": "mention",
-    "quote_sr": "Тражени су остаци старе религије и митолошки\nмотиви (Г. В. Чајкановић).",
-    "source_path": "corpus/sr/T270.txt",
-    "source_sha256": "732b635b7b23e36aa9219576352751dd493e3ddafc86a4f0b94a8a6bb2a6b7fe"
+    "quote_sr": "Тражени су остаци старе религије и митолошки мотиви (Г. В. Чајкановић).",
+    "source_path": "corpus/sr_reading/T270.txt",
+    "source_sha256": "c4248349c4bda03ec91dd7f8a142cedd0bd5463a2e7477577a93002b039c6a21",
+    "quote_en": "Survivals of an older religion and mythological motifs have been sought (Mr V. Čajkanović).",
+    "en_path": "corpus/en/T270.txt",
+    "en_sha256": "a8398f5a5e122244c0edfca9eb6ad283e7feb2a6b5a207130033f692396fd583"
   },
   {
     "id": "ref-t005-a3279445f0a4",
@@ -1439,9 +1442,12 @@
     "target_author": "Vuk Stefanović Karadžić",
     "work_id": "T270",
     "kind": "citation",
-    "quote_sr": "Замислите: Вукова збирка, главна\nза песме у десетерцу, датира од пре сто година\nод прилике; ова ерлангенска, од још сто година\nраније.",
-    "source_path": "corpus/sr/T270.txt",
-    "source_sha256": "732b635b7b23e36aa9219576352751dd493e3ddafc86a4f0b94a8a6bb2a6b7fe"
+    "quote_sr": "Замислите: Вукова збирка, главна за песме у десетерцу, датира од пре сто година од прилике; ова ерлангенска, од још сто година раније.",
+    "source_path": "corpus/sr_reading/T270.txt",
+    "source_sha256": "c4248349c4bda03ec91dd7f8a142cedd0bd5463a2e7477577a93002b039c6a21",
+    "quote_en": "Consider: Vuk's collection, the principal one for songs in the decasyllabic metre, dates from roughly a hundred years ago; this Erlangen collection is yet another hundred years older.",
+    "en_path": "corpus/en/T270.txt",
+    "en_sha256": "a8398f5a5e122244c0edfca9eb6ad283e7feb2a6b5a207130033f692396fd583"
   },
   {
     "id": "ref-t119-6ba6f55ef4ed",
@@ -1567,8 +1573,8 @@
     "work_id": "T131",
     "kind": "citation",
     "quote_sr": "Nar. pj. izd. Vuk St. Karadžić u Beču 1866. 332.",
-    "source_path": "corpus/sr/T131.txt",
-    "source_sha256": "f6c0023f4494c116b66186a84a9c834a23d2a93711776d2652e3c884b8278f39"
+    "source_path": "corpus/sr_reading/T131.txt",
+    "source_sha256": "e0edee5c65b502cd815db826d6277ac1c81581a6e9a6b39ed316e6f6a325420f"
   },
   {
     "id": "ref-t031-bc62eaca776d",

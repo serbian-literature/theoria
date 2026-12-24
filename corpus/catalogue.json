@@ -24781,8 +24781,8 @@
     "category": "Folklore and poetics",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
-    "quality": "Complete OCR/text extraction of published work; verify against print",
+    "status": "Complete historical text and translation; all pages manually collated.",
+    "quality": "Full manual visual collation against all 20 pages of the 1938 reprint; historical forms and quoted manuscript examples retained, including printed MCCCXXXII (for MDCCCXXXII), explained in annotation.",
     "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
     "source_edition": "Из књижевности, collected independently published studies, 1938; PDF pages 11–30",
     "revision_urls": "",
@@ -24793,14 +24793,14 @@
     "bytes": 53427,
     "sha256": "732b635b7b23e36aa9219576352751dd493e3ddafc86a4f0b94a8a6bb2a6b7fe",
     "sr_path": "corpus/sr/T270.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T270.txt",
+    "translation_status": "complete",
     "source_sha256": "2295d2f398ab18777919f3bd9ec4e0cee94c0f67d3d1dabac78391be8b2deabb",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
-    "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
-    "quality_sr": "Celovit OCR ili tekst izdvojen iz objavljenog dela; proveriti prema štampanom izdanju.",
+    "editorial_status": "manual_transcription",
+    "editorial_note": "All 20 consecutive scanned pages, printed 1–20, PDF 11–30, manually transcribed against page images and checked against the existing raw OCR; all three sections, all prose, philological examples in original script, all four author footnotes, and original-publication colophon included. Running heads/page numbers/signatures and duplicate initial title removed; paragraph breaks restored; line-end breaks joined. Historical forms (специални, Университета, варианата, материал) retained; printed Roman date MCCCXXXII (evident misprint for MDCCCXXXII) retained and explained in English annotation. Translated book titles are descriptive unless verified English originals. Embedded quotations from foreign-language sources are translated from Popović’s Serbian, not represented as newly compared originals. Original notes marked [1]–[4] and collected after text. No claim of independent comparison against 1932 periodical witness.",
+    "status_sr": "Celovito delo i prevod; svih 20 strana ručno provereno.",
+    "editorial_note_sr": "Celovit tekst; svih 20 skeniranih strana (1–20) ručno upoređeno. Sačuvane sve tri celine, četiri napomene autora, jezički primeri i podatak o prvom izdanju.",
+    "quality_sr": "Свих 20 страна у потпуности ручно упоређено са скеном; сачувани историјски облици и наведени примери из рукописа. Штампарска грешка MCCCXXXII (уместо MDCCCXXXII) задржана је као у извору и објашњена у енглеској напомени.",
     "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
     "chronology_year": 1932,
     "chronology_label_sr": "1932 · objava",
@@ -24814,14 +24814,260 @@
     "raw_source_kind": "scan",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Из књижевности IV, 1938, PDF str. 11–30.",
-    "edition_reference_en": "Iz književnosti IV, 1938, PDF pp. 11–30.",
-    "edition_reference_reading_sha256": "",
+    "edition_reference_sr": "Павле Поповић, Из књижевности IV (Београд, 1938), стр. 1–20 (PDF стр. 11–30). Првобитно објављено у Мисли, књ. XL, 1. децембра 1932, према напомени у издању из 1938.",
+    "edition_reference_en": "Pavle Popović, Iz književnosti IV (Belgrade, 1938), printed pp. 1–20 (PDF pp. 11–30), originally published Misao XL, 1 December 1932, as stated in the reprint colophon.",
+    "edition_reference_reading_sha256": "c4248349c4bda03ec91dd7f8a142cedd0bd5463a2e7477577a93002b039c6a21",
     "edition_reference_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
     "edition_additional_urls": [],
     "type": "kritički-prikaz",
     "type_sr": "Kritički prikaz",
-    "type_en": "Critical review"
+    "type_en": "Critical review",
+    "sr_reading_path": "corpus/sr_reading/T270.txt",
+    "reading_sha256": "c4248349c4bda03ec91dd7f8a142cedd0bd5463a2e7477577a93002b039c6a21",
+    "reading_words": 4905,
+    "reading_chars": 29309,
+    "reading_bytes": 52538,
+    "reading_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+    "reading_scope": "All 20 consecutive scanned pages, printed 1–20, PDF 11–30, manually transcribed against page images and checked against the existing raw OCR; all three sections, all prose, philological examples in original script, all four author footnotes, and original-publication colophon included. Running heads/page numbers/signatures and duplicate initial title removed; paragraph breaks restored; line-end breaks joined. Historical forms (специални, Университета, варианата, материал) retained; printed Roman date MCCCXXXII (evident misprint for MDCCCXXXII) retained and explained in English annotation. Translated book titles are descriptive unless verified English originals. Embedded quotations from foreign-language sources are translated from Popović’s Serbian, not represented as newly compared originals. Original notes marked [1]–[4] and collected after text. No claim of independent comparison against 1932 periodical witness.",
+    "reading_scope_sr": "Celovit tekst; svih 20 skeniranih strana (1–20) ručno upoređeno. Sačuvane sve tri celine, četiri napomene autora, jezički primeri i podatak o prvom izdanju.",
+    "facsimile_urls": [
+      "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf"
+    ],
+    "translation_source_sha256": "c4248349c4bda03ec91dd7f8a142cedd0bd5463a2e7477577a93002b039c6a21",
+    "translation_sha256": "a8398f5a5e122244c0edfca9eb6ad283e7feb2a6b5a207130033f692396fd583",
+    "notes_en": [
+      {
+        "term": "bugarštice",
+        "note": "South Slavic narrative songs in a long verse, typically fifteen or sixteen syllables, preserved especially in early Dalmatian and coastal manuscripts. They are distinguished here from the later epic decasyllable."
+      },
+      {
+        "term": "V. Čajkanović",
+        "note": "Veselin Čajkanović (1881–1946), Serbian classical philologist and scholar of religion, investigated pre-Christian beliefs, rituals and mythological motifs in Serbian oral tradition."
+      },
+      {
+        "term": "Tih. R. Đorđević",
+        "note": "Tihomir R. Đorđević (1868–1944), a Serbian ethnologist and historian of material and social culture."
+      },
+      {
+        "term": "Yugoslav Popular Ballads",
+        "note": "The actual English title of Dragutin Subotić’s 1932 book is Yugoslav Popular Ballads: Their Origin and Development, published by Cambridge University Press."
+      },
+      {
+        "term": "Marko: The King's Son",
+        "note": "Clarence Augustus Manning translated and adapted stories of Kraljević Marko in Marko: The King's Son, Hero of the Serbs (New York, 1932)."
+      },
+      {
+        "term": "guslar songs",
+        "note": "Guslar denotes a performer of epic song to the accompaniment of the gusle, a bowed instrument usually with a single string in the western South Slavic tradition."
+      },
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga, founded in Belgrade in 1892, published affordable editions aimed at a broad Serbian reading public. Savremenici was one of its book series."
+      },
+      {
+        "term": "Youth movement",
+        "note": "Omladina refers here to the nineteenth-century Serbian youth movement, associated especially with the United Serbian Youth (founded in 1866), which linked Serbian student and cultural organizations across state boundaries."
+      },
+      {
+        "term": "The Fall of the Serbian Empire",
+        "note": "Propast carstva srpskoga is a Kosovo-cycle song in Vuk Karadžić’s collection; Lazar is offered a choice between an earthly and a heavenly kingdom."
+      },
+      {
+        "term": "Erlangen Manuscript",
+        "note": "The early eighteenth-century manuscript, kept in Erlangen University Library, contains more than two hundred South Slavic songs. Gerhard Gesemann published it as Erlangenski rukopis in 1925 through the Royal Serbian Academy."
+      },
+      {
+        "term": "Vuk's collection",
+        "note": "The multi-volume collections of oral songs made by Vuk Stefanović Karadžić (1787–1864), whose principal nineteenth-century editions became a standard point of reference for Serbian folklore."
+      },
+      {
+        "term": "Роксанта",
+        "note": "The cited spellings are retained in Cyrillic because Popović’s argument concerns their exact letters. The sequence illustrates, among other features, German-influenced recording of consonants in Serbian names and vocabulary."
+      },
+      {
+        "term": "хастија",
+        "note": "Azdija (аздија) denotes a costly or ornate garment; tutun means tobacco, bula denotes a Muslim woman (historically), buzdovan is a mace, and biserno zrno a pearl. These examples are presented for their spellings, not proposed as modern usage."
+      },
+      {
+        "term": "конче умеана",
+        "note": "Popović understands the distorted sequence as gonce Umijana (гонце Умијана), i.e. the messengers of Umijan in the accusative plural. The original spellings have been retained."
+      },
+      {
+        "term": "women's songs",
+        "note": "Vuk Karadžić conventionally classified Serbian oral poetry into 'women’s' songs, chiefly lyric, and 'men’s' songs, chiefly heroic or epic. The distinction concerns genre and traditional performance, not an absolute rule about who sings them."
+      },
+      {
+        "term": "N. Banašević",
+        "note": "Nikola Banašević (1895–1992), Serbian scholar of Romance literature, explored parallels with French epic traditions and argued for a later literary genesis of the Kosovo songs."
+      },
+      {
+        "term": "Kosovo toast",
+        "note": "The epic motif of Lazar’s feast before the Battle of Kosovo (1389), at which the ruler questions Miloš Obilić's loyalty. Vuk Branković appears in the traditional narrative as Miloš’s accuser; the betrayal motif is not securely established historical fact."
+      },
+      {
+        "term": "Song of William",
+        "note": "La Chanson de Guillaume, an Old French chanson de geste known from a manuscript brought to scholarly attention at the beginning of the twentieth century."
+      },
+      {
+        "term": "Tsar Lazar",
+        "note": "The epic tradition often styles Lazar Hrebeljanović 'Tsar Lazar'; historically he ruled as a prince (knez), not as the crowned emperor of Serbia."
+      },
+      {
+        "term": "Bédier's theory",
+        "note": "Joseph Bédier’s four-volume Les légendes épiques (1908–1913) argued that the surviving French chansons de geste were formed much later than the historical events narrated, often around monastic institutions and pilgrimage routes. Popović presents its application as a debated hypothesis."
+      },
+      {
+        "term": "Epic Songs of the South Slavs",
+        "note": "André Vaillant, Les chants épiques des Slaves du Sud (Paris: Boivin, 1932), published from a lecture and in the Revue des cours et conférences."
+      },
+      {
+        "term": "Władysław Jagiełło",
+        "note": "Władysław II Jagiełło, grand duke of Lithuania and king of Poland, ruled Poland from 1386 to 1434. The 1415 reference is evidence cited in the historical argument under review."
+      },
+      {
+        "term": "Polish Ukraine",
+        "note": "Here the historical Ukrainian lands that formed part of the Polish–Lithuanian Commonwealth, not a designation of modern Ukrainian territory or sovereignty."
+      },
+      {
+        "term": "The Tale of Igor's Campaign",
+        "note": "Slovo o polku Igoreve, an East Slavic epic about Prince Igor’s campaign of 1185, conventionally dated to the late twelfth century. Vaillant’s fifteenth-century dating and his ethnic identification of its singer Boyan are historical hypotheses, not settled conclusions."
+      },
+      {
+        "term": "Great Russian",
+        "note": "Velikorusskii, rendered here as 'Great Russian,' was a historical linguistic and ethnographic designation for Russian as distinguished from Ukrainian and Belarusian in Slavic scholarship of the period."
+      },
+      {
+        "term": "political verse",
+        "note": "Greek politikos stichos, a Byzantine vernacular verse of fifteen syllables; the technical name does not mean that the verse deals with politics."
+      },
+      {
+        "term": "Prince Marko",
+        "note": "Kraljević Marko, meaning 'king’s son Marko,' was the son of King Vukašin Mrnjavčević and became a central hero of the South Slavic epic tradition. Historically he ruled territory around Prilep and was an Ottoman vassal."
+      },
+      {
+        "term": "Rovine",
+        "note": "The battle of Rovine, traditionally dated to 1395, was fought in Wallachia; Marko died there while serving in the Ottoman army. The identification with epic Mount Urvina was Vaillant’s proposed explanation."
+      },
+      {
+        "term": "Mina of Kostur",
+        "note": "An antagonist in the epic cycle of Prince Marko; Kostur is the South Slavic name of Kastoria, now in northern Greece."
+      },
+      {
+        "term": "Azak dungeon",
+        "note": "Azak is the Ottoman name for Azov, near the mouth of the Don River; captivity in a foreign dungeon is an epic narrative motif."
+      },
+      {
+        "term": "ailing Dojčin",
+        "note": "Bolani Dojčin is a hero in South Slavic epic who, notwithstanding severe illness, rises to defend his city and family. Popović draws a literary parallel to the Old French story of Olivier and Fierabras."
+      },
+      {
+        "term": "Marko's Monastery",
+        "note": "Markov manastir near Skopje, the monastery dedicated to St Demetrius, was founded by King Vukašin and completed under Marko. Its association with the historical Marko makes it relevant to Vaillant’s hypothesis."
+      },
+      {
+        "term": "Relja of Pazar",
+        "note": "Epic Relja is associated by Vaillant with the historical lord Hrelja, a prominent fourteenth-century benefactor of the Rila Monastery in present-day Bulgaria. The name 'Pazar' refers to the epic epithet, not a secure historical identification."
+      },
+      {
+        "term": "Ravanica",
+        "note": "The monastery in central Serbia founded by Prince Lazar in the late fourteenth century; after his death it became a centre of his cult."
+      },
+      {
+        "term": "Roman Jakobson",
+        "note": "The Russian-born linguist and literary theorist (1896–1982), then working in Czechoslovakia, was a central figure in the Prague Linguistic Circle; his comparative work examined the structure of Slavic verse."
+      },
+      {
+        "term": "Vavila",
+        "note": "The Russian byliny tradition includes a song about Vavila and wandering entertainers (skomorokhi). Jakobson used its verse in his comparative investigation of the Slavic decasyllable."
+      },
+      {
+        "term": "Of the Body of God",
+        "note": "An old Czech devotional song on the Eucharist, cited by Popović as a possible early instance of a metre resembling the South Slavic trochaic decasyllable."
+      },
+      {
+        "term": "Pulkava's Czech chronicle",
+        "note": "Přibík Pulkava of Radenín was a fourteenth-century chronicler commissioned by Emperor Charles IV. The manuscript date does not on its own establish the date of a poem written into it, as Popović notes."
+      },
+      {
+        "term": "Hasanaginica",
+        "note": "The ballad of Hasan Aga’s wife, a Muslim woman repudiated by her husband and separated from her children. Its circulation in European translation made it emblematic of South Slavic oral poetry."
+      },
+      {
+        "term": "Fortis",
+        "note": "Alberto Fortis (1741–1803), an Italian traveller and naturalist, published the ballad in his Viaggio in Dalmazia (Venice, 1774), alongside an Italian translation."
+      },
+      {
+        "term": "Dr Bajamonti",
+        "note": "Julije (Giulio) Bajamonti (1744–1800), a physician, musicologist and intellectual from Split, was associated with Fortis's Dalmatian circle."
+      },
+      {
+        "term": "Nova Evropa",
+        "note": "A cultural and intellectual journal published in Zagreb between the world wars, edited by Milan Ćurčin and concerned with Yugoslav and European cultural affairs."
+      },
+      {
+        "term": "MCCCXXXII: MCMXXXII",
+        "note": "The 1938 printed text gives the first Roman date as MCCCXXXII (1332), evidently a misprint for MDCCCXXXII (1832), the year of Goethe’s death. The brochure commemorated his centenary in 1932."
+      },
+      {
+        "term": "Meštrović",
+        "note": "Ivan Meštrović (1883–1962), the prominent sculptor from Dalmatia. His remembered childhood version is important to the argument about the interaction of oral memory and printed texts."
+      },
+      {
+        "term": "Šipan",
+        "note": "An island in the Elaphiti archipelago near Dubrovnik (formerly Ragusa), now part of Croatia."
+      },
+      {
+        "term": "Svetislav Vulović",
+        "note": "Serbian literary historian and critic (1847–1898). The cited study appeared in Godišnjica Nikole Čupića, an annual scholarly publication in Belgrade."
+      },
+      {
+        "term": "since the war",
+        "note": "The First World War. The essay was originally published in 1932, when Serbia formed part of the Kingdom of Yugoslavia."
+      },
+      {
+        "term": "all Serbian regions are ours",
+        "note": "Popović is writing from the political perspective of the interwar Kingdom of Yugoslavia, created in 1918. The description reflects his historical national terminology, not a statement about contemporary national borders or identities."
+      },
+      {
+        "term": "Sanjak of Novi Pazar",
+        "note": "The former Ottoman administrative and strategic region between Serbia and Montenegro, now divided between the two states. Here it is a fieldwork region, after the end of Ottoman rule."
+      },
+      {
+        "term": "Oral Epic Poetry in Yugoslavia at the Beginning of the Twentieth Century",
+        "note": "Matija (Mathias) Murko, La poésie populaire épique en Yougoslavie au début du XXe siècle (Paris, 1929), a major early study of living performance."
+      },
+      {
+        "term": "Southern Serbia",
+        "note": "The interwar Yugoslav administrative and political designation then often applied to territories including present-day North Macedonia. Popović lists cities now chiefly in North Macedonia."
+      },
+      {
+        "term": "Shopluk",
+        "note": "A historical ethnographic region associated with the Shopi population around western Bulgaria and adjacent areas of eastern Serbia and North Macedonia."
+      },
+      {
+        "term": "academies for the blind",
+        "note": "The expression refers to organized settings and local traditions in which blind singers learned and transmitted song repertories, not necessarily formal modern academic institutions."
+      },
+      {
+        "term": "Neo-Štokavian accentuation",
+        "note": "A South Slavic dialectal accent system with characteristic pitch and stress distinctions; the language of the bugarštice and the historical origins of their metre were still debated in Popović’s time."
+      },
+      {
+        "term": "Royal Serbian Academy",
+        "note": "Srpska kraljevska akademija, founded in 1886, was the predecessor of today’s Serbian Academy of Sciences and Arts."
+      },
+      {
+        "term": "Misao XL",
+        "note": "Misao (Thought) was a Belgrade literary and cultural periodical. The source colophon identifies volume XL, 1 December 1932, as the original publication."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English translation, checked against the reading text; original author apparatus and quotations retained.",
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema čitalačkom tekstu; sačuvane originalne napomene i citati.",
+    "title_en": "Recent Studies of Our Oral Poetry",
+    "ocr_uncertain": false,
+    "source_colophon_sr": "(Мисао XL, 1932, 1 децембар).",
+    "source_colophon_en": "(Misao XL, 1 December 1932).",
+    "source_colophon_in_edition": true
   },
   {
     "id": "T046",
@@ -28321,66 +28567,6 @@
     "source_colophon_display_en": "The Corfu Zabavnik, 15 September 1918, pp. 19–22."
   },
   {
-    "id": "T153",
-    "author_sr": "Веселин Чајкановић",
-    "author_latn": "Veselin Čajkanović",
-    "death": 1946,
-    "title_sr": "Једна арнаутска варијанта о боју на Косову",
-    "title_latn": "Jedna arnautska varijanta o boju na Kosovu",
-    "date_or_collection": "1910–1924",
-    "tier": "Core theory / philology",
-    "category": "Folklore, myth, religious theory",
-    "topic": "",
-    "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
-    "quality": "PDF conversion; transcription seems readable, not collated",
-    "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
-    "revision_urls": "",
-    "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
-    "filename": "02 OCR drafts/Веселин Чајкановић — Једна арнаутска варијанта о боју на Косову (OCR).txt",
-    "words": 2801,
-    "chars": 14768,
-    "bytes": 25720,
-    "sha256": "fbb16cef9ac7aad8528343a63b0f1be78f15a683caa52ef50fde87d819c2cc85",
-    "sr_path": "corpus/sr/T153.txt",
-    "en_path": null,
-    "translation_status": "not_started",
-    "source_sha256": "1bec9e3c74fb90e29d5c57533c0675d05a7adaf861f76b4a417e3b54934d0ccf",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
-    "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
-    "quality_sr": "Tekst konvertovan iz PDF-a; prepis deluje čitljivo, ali nije upoređen sa izdanjem.",
-    "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
-    "chronology_year": 1923,
-    "chronology_label_sr": "1923 · objava",
-    "chronology_label_en": "1923 · publication",
-    "chronology_basis": "publication",
-    "chronology_source_note": "Original citation at end: Arhiv za arbanasku starinu, jezik i etnologiju I, 1923, pp.54–67.",
-    "raw_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "raw_source_revisions": "",
-    "raw_edition_reference_sr": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "raw_edition_reference_en": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "raw_source_kind": "svetlostistine",
-    "raw_source_additional_urls": [
-      "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ],
-    "raw_source_incomplete": false,
-    "edition_reference_sr": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "edition_reference_en": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "edition_reference_reading_sha256": "",
-    "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "edition_additional_urls": [
-      "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
-    ],
-    "type": "studija",
-    "type_sr": "Studija",
-    "type_en": "Study",
-    "source_colophon_sr": "(Архив за арбанаску старину, језик и етнологију, I, 1923, стр.54-67)",
-    "source_colophon_display_en": "Arhiv za arbanasku starinu, jezik i etnologiju, I, 1923, pp. 54–67."
-  },
-  {
     "id": "T238",
     "author_sr": "Веселин Чајкановић",
     "author_latn": "Veselin Čajkanović",
@@ -29787,8 +29973,8 @@
     "category": "Folklore, myth, religious theory",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
-    "quality": "PDF conversion; transcription seems readable, not collated",
+    "status": "Complete historical text and translation; original indexed text compared with prior reading, not visually collated.",
+    "quality": "Indexed first print and later witness compared; limited uncertain citations; page images not accessible.",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
     "revision_urls": "",
@@ -29799,14 +29985,14 @@
     "bytes": 34882,
     "sha256": "80aa92b9d689675c4a6dea8e328f71ab53cd5cda260d12bdb5d45e67960b01a3",
     "sr_path": "corpus/sr/T154.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T154.txt",
+    "translation_status": "complete",
     "source_sha256": "779daeb95a5570bf1b791f981165e4738c29f4af0581c11022098c11e3cd1e0b",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
-    "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
-    "quality_sr": "Tekst konvertovan iz PDF-a; prepis deluje čitljivo, ali nije upoređen sa izdanjem.",
+    "editorial_status": "source_index_collated",
+    "editorial_note": "All 30 numbered entries and three verse excerpts retained; author signature restored; certain references and Greek expressions uncertain, no visual collation.",
+    "status_sr": "Celo delo i prevod; indeksirani tekst prvog izdanja upoređen sa ranijim prepisom.",
+    "editorial_note_sr": "Sačuvano svih 30 numerisanih komentara, tri stihovna odlomka i potpis autora. Pojedini bibliografski navodi i grčke reči nisu potpuno sigurni.",
+    "quality_sr": "Upoređen indeksirani tekst prvog izdanja i raniji prepis; pojedini navodi nisu sigurni.",
     "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
     "chronology_year": 1923,
     "chronology_label_sr": "1923 · objava",
@@ -29822,18 +30008,227 @@
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
     ],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "edition_reference_en": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "edition_reference_reading_sha256": "",
-    "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+    "edition_reference_sr": "Веселин Чајкановић, Мотиви прве арнаутске песме о боју на Косову, Архив за арбанаску старину, језик и етнологију I, св. 1–2, Београд, 1923, стр. 68–77.",
+    "edition_reference_en": "Veselin Čajkanović, Motifs of the First Albanian Song about the Battle of Kosovo, Arhiv za arbanasku starinu, jezik i etnologiju I, nos. 1–2, Belgrade, 1923, pp. 68–77.",
+    "edition_reference_reading_sha256": "3a53c702f86d50544905080c92da3ccfe5ef6e22b66972370af94817245b6d0e",
+    "edition_reference_source_url": "https://olympias.lib.uoi.gr/jspui/handle/123456789/25737",
     "edition_additional_urls": [
-      "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
+      "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/25737/1/%CE%92%CE%9A%20%CE%9221.pdf#page=3"
     ],
     "type": "studija",
     "type_sr": "Studija",
     "type_en": "Study",
-    "source_colophon_sr": "(Архив за арбанаску старину, језик и етнологију, I, 1923, стр. 68-77)",
-    "source_colophon_display_en": "Arhiv za arbanasku starinu, jezik i etnologiju, I, 1923, pp. 68–77."
+    "sr_reading_path": "corpus/sr_reading/T154.txt",
+    "reading_sha256": "3a53c702f86d50544905080c92da3ccfe5ef6e22b66972370af94817245b6d0e",
+    "reading_words": 3584,
+    "reading_chars": 21011,
+    "reading_bytes": 34709,
+    "reading_source_url": "https://olympias.lib.uoi.gr/jspui/handle/123456789/25737",
+    "reading_scope": "Complete 1923 article pp.68–77, 30 numbered commentary entries and three verse excerpts. Compared with indexed text of first print and earlier reading; direct page images unavailable.",
+    "reading_scope_sr": "Celovit članak iz 1923, str. 68–77, svih 30 numerisanih komentara i tri stihovna odlomka. Upoređeno sa indeksiranim tekstom prvog izdanja i ranijim prepisom; snimci strana nisu bili dostupni.",
+    "facsimile_urls": [
+      "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/25737/1/%CE%92%CE%9A%20%CE%9221.pdf#page=3",
+      "https://olympias.lib.uoi.gr/jspui/handle/123456789/25737"
+    ],
+    "translation_source_sha256": "3a53c702f86d50544905080c92da3ccfe5ef6e22b66972370af94817245b6d0e",
+    "translation_sha256": "74fc4ce0c02d494c227c953f084462c3c935a866ad0c3a7306035fcb4a5f3d8c",
+    "notes_en": [
+      {
+        "term": "The Albanian song about the Battle of Kosovo published above",
+        "note": "The reference is to Gligorije Elezović’s article immediately preceding this one, ‘Jedna arnautska varijanta o boju na Kosovu’, pp.54–67. Elezović printed the Albanian text, his Serbian translation and a note on the circumstances of recording. Čajkanović’s numbered comments below refer to verses in that song, not footnote numbers.",
+        "source": "Arhiv za arbanasku starinu, jezik i etnologiju I, 1923, pp.54–67; https://olympias.lib.uoi.gr/jspui/handle/123456789/25737"
+      },
+      {
+        "term": "Kosovo myth",
+        "note": "The term denotes the poetic, legendary and religious tradition that accumulated around the historical Battle of Kosovo in 1389, not a claim that the battle itself is fictional. Čajkanović studies the shared Serbian and Albanian oral traditions relating to it.",
+        "source": "Čajkanović, 1923, pp.68–71."
+      },
+      {
+        "term": "Miloš Obilić",
+        "note": "The folk-epic hero associated with the death of Ottoman Sultan Murad I at Kosovo in 1389. His name, identity and deeds vary across historical accounts and oral tradition; this article compares those traditions rather than reconstructing the battle.",
+        "source": "Čajkanović, 1923, pp.68–70."
+      },
+      {
+        "term": "Lazar",
+        "note": "Prince Lazar Hrebeljanović (c.1329–1389), the Serbian ruler who died at Kosovo. Serbian epic and religious tradition often places him at the centre of the Kosovo cycle.",
+        "source": "Čajkanović, 1923, p.68."
+      },
+      {
+        "term": "Lazarica",
+        "note": "The designation for a collection or cycle of poems relating to Lazar and Kosovo. Čajkanović refers to Vuk Karadžić's dictionary and Sreta Stojković’s publication by that name.",
+        "source": "Čajkanović, 1923, p.68."
+      },
+      {
+        "term": "Vuk, Poems",
+        "note": "Vuk Stefanović Karadžić’s collections of Serbian oral songs, Srpske narodne pjesme. The references generally give volume, song number and verse number, and constitute the central comparative material of the study.",
+        "source": "Vuk Stefanović Karadžić, Srpske narodne pjesme."
+      },
+      {
+        "term": "Petranović’s collection",
+        "note": "Bogoljub Petranović (1830–1887) collected oral songs in Bosnia, published in Srpske narodne pjesme iz Bosne i Hercegovine. The title Old Epic Songs refers to the epic collection’s older-cycle section.",
+        "source": "Bogoljub Petranović, Srpske narodne pjesme iz Bosne i Hercegovine, epic songs of earlier times."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac, the verse drama by Petar II Petrović Njegoš (1847), repeatedly invokes Miloš Obilić as a heroic exemplar. It is a major work of Montenegrin and Serbian literary tradition.",
+        "source": "Petar II Petrović Njegoš, Gorski vijenac (1847)."
+      },
+      {
+        "term": "Albanian operations of 1912",
+        "note": "Čajkanović refers to his own experience during the First Balkan War, when Serbian forces entered Albanian territory. His testimony here concerns oral beliefs about Miloš in the Elbasan and Ohrid regions.",
+        "source": "Čajkanović, 1923, p.69."
+      },
+      {
+        "term": "old Milija",
+        "note": "Starac Milija was a singer of Serbian oral epic from the Kolašin region. Karadžić recorded a small number of his songs, including ‘The Sister of Leka the Captain’.",
+        "source": "Vuk Stefanović Karadžić, Srpske narodne pjesme, vol.2, no.39."
+      },
+      {
+        "term": "Filip Višnjić",
+        "note": "A blind Serbian epic singer and guslar (1767–1834), renowned for songs about the First Serbian Uprising and for the distinctive epic treatment of battle and fate. His songs were recorded by Vuk Karadžić.",
+        "source": "Vuk Stefanović Karadžić, Srpske narodne pjesme, vol.4."
+      },
+      {
+        "term": "incomparably superior to Albanian folk poetry",
+        "note": "This is Čajkanović’s comparative aesthetic judgement of 1923, not an objective measure of the worth of Serbian and Albanian traditions; the rest of the article recognises shared material and Albanian contributions to Serbian epic.",
+        "source": "Čajkanović, 1923, p.70."
+      },
+      {
+        "term": "Babin Most",
+        "note": "A place-name in Kosovo, literally ‘the old woman’s bridge’. Čajkanović speculates that a local origin legend may lie behind Serbian and Albanian variants alike; the article does not establish that hypothesis.",
+        "source": "Čajkanović, 1923, p.70."
+      },
+      {
+        "term": "Hahn’s collection",
+        "note": "Johann Georg von Hahn’s Griechische und albanesische Märchen (1864), a collection of Greek and Albanian folktales, frequently cited by Čajkanović by tale number.",
+        "source": "Johann Georg von Hahn, Griechische und albanesische Märchen (Leipzig, 1864)."
+      },
+      {
+        "term": "Ragnarök",
+        "note": "In Old Norse myth, the doom of the gods and destruction of the existing world. Čajkanović compares the legendary structure and moral interpretation of that catastrophe with Kosovo, rather than claiming the traditions recount the same event.",
+        "source": "Čajkanović, 1923, pp.71, 77."
+      },
+      {
+        "term": "Tsaritsa Milica",
+        "note": "Princess Milica (c.1335–1405), Lazar’s wife, who appears in the epic tradition as ‘Tsaritsa’ (empress). The title here follows the song tradition, not her historical title.",
+        "source": "M. S. Milojević, Putopis Dela Prave Stare Srbije (Belgrade, 1871), pp.47 ff., as cited."
+      },
+      {
+        "term": "Bogišić, Folk Songs",
+        "note": "Valtazar Bogišić's collection Narodne pjesme iz starijih, najviše primorskih zapisa (1878) preserves early South Slavic oral verse, including long-line songs (bugarštice).",
+        "source": "Valtazar Bogišić, Narodne pjesme iz starijih, najviše primorskih zapisa (1878)."
+      },
+      {
+        "term": "Upon the Turk!",
+        "note": "This is an apotropaic phrase from the historical oral-poetic repertoire, redirecting the ill omen towards the conventional adversary in the song rather than the speaker. It reflects the setting of the epic tradition, not a general prescription.",
+        "source": "Čajkanović, 1923, p.72."
+      },
+      {
+        "term": "guardian deity stands on the right shoulder",
+        "note": "The author compares Slavic beliefs about an ancestor, angel or family patron saint accompanying a person. The Serbian saint on the shoulder is illustrated in the song about how the slava, the family patron-saint feast, is observed.",
+        "source": "Vuk, Srpske narodne pjesme, vol.2, no.19, lines 28 ff.; Čajkanović, 1923, p.72."
+      },
+      {
+        "term": "received from Zoroastrianism",
+        "note": "Čajkanović follows a diffusionist theory of Iranian influence on Turkish and Balkan Muslim lunar symbolism. This is the cited author's historical hypothesis, not an established account of the origin of Muslim crescent or lunar symbolism.",
+        "source": "A. Jeremias, Allgemeine Religionsgeschichte (1918), p.124, as cited."
+      },
+      {
+        "term": "Komnen the Standard-bearer",
+        "note": "Komnen barjaktar is a heroic figure in South Slavic oral poetry. Tadija and Ivo of Senj are also figures in the epic songs of the Adriatic frontier, frequently associated with the Uskoks.",
+        "source": "Vuk, Srpske narodne pjesme, vol.3, nos.26, 39; vol.6, no.72."
+      },
+      {
+        "term": "ask and grant forgiveness",
+        "note": "The Serbian verb halaliti, borrowed through Ottoman Turkish from Arabic ḥalāl, here refers to ritually granting forgiveness or discharging a claim, especially at parting before death. Čajkanović compares Albanian and Serbian epic usage.",
+        "source": "Čajkanović, 1923, p.73."
+      },
+      {
+        "term": "Matica Hrvatska",
+        "note": "A Croatian cultural and publishing association founded in 1842. Its Hrvatske narodne pjesme includes material from South Slavic oral traditions; Čajkanović cites volume 1 (1896) as a comparative collection.",
+        "source": "Hrvatske narodne pjesme, vol.1 (Zagreb: Matica Hrvatska, 1896)."
+      },
+      {
+        "term": "Prince Marko",
+        "note": "Marko Kraljević, historical prince Marko Mrnjavčević (d.1395), became a hero of South Slavic oral epics with greatly elaborated mythical qualities.",
+        "source": "Vuk, Srpske narodne pjesme, vol.2, no.73."
+      },
+      {
+        "term": "ždralin",
+        "note": "A horse whose coat resembles that of a crane (ždral). Miloš's steed is called by this name in Serbian folk poetry; the unusual sex of the Albanian song’s horse is the focus of the comparison.",
+        "source": "Čajkanović, 1923, p.74."
+      },
+      {
+        "term": "vile-like",
+        "note": "Vilovit means endowed with the powers of a vila, a female supernatural being in South Slavic folklore; when applied to a horse it indicates wondrous or magical qualities.",
+        "source": "Čajkanović, 1923, p.74–75."
+      },
+      {
+        "term": "Šarac",
+        "note": "The celebrated horse of Prince Marko in South Slavic epic tradition. The name refers to its mottled or piebald colour, and the horse is often portrayed as an extraordinary companion.",
+        "source": "Vuk, Srpske narodne pjesme, vol.2, no.73."
+      },
+      {
+        "term": "atkinja",
+        "note": "A mare, with the name derived from at, a fine or vigorous riding horse (an Ottoman Turkish loanword). The distinction from a male horse matters to Čajkanović’s argument about Miloš’s legendary origin.",
+        "source": "Čajkanović, 1923, pp.74–75."
+      },
+      {
+        "term": "sworn brotherhood",
+        "note": "Pobratimstvo is a ritual bond of fictive kinship between two men, prominent in Serbian and Albanian oral traditions and customary life. A pobratim is a sworn brother rather than a biological sibling.",
+        "source": "Čajkanović, 1923, p.75."
+      },
+      {
+        "term": "Ivan Kosančić and Milan Toplica",
+        "note": "Two companions of Miloš in the Serbian Kosovo epic. Their bynames are associated with the Kosanica and Toplica regions. Čajkanović's claim that they are doublets is his interpretive hypothesis.",
+        "source": "Čajkanović, 1923, p.75."
+      },
+      {
+        "term": "qualities of a dragon",
+        "note": "The Serbian adjective zmajevit denotes someone endowed with the supernatural properties of a zmaj, the dragon-like being of South Slavic tradition, especially extraordinary strength and vitality.",
+        "source": "Čajkanović, 1923, p.75."
+      },
+      {
+        "term": "Syra",
+        "note": "Syros, an island of the Cyclades in the Aegean; the nineteenth-century source uses the alternative form Syra. Hahn’s tale no.68 supplies a Greek parallel for the key hidden in hair.",
+        "source": "J. G. von Hahn, Griechische und albanesische Märchen, no.68."
+      },
+      {
+        "term": "Saint Dionysius of Paris",
+        "note": "Saint Denis (Dionysius), a legendary early bishop and martyr of Paris, traditionally represented as carrying his own head after martyrdom. The date given here follows Čajkanović’s source and is not certain.",
+        "source": "Čajkanović, 1923, p.76."
+      },
+      {
+        "term": "The Finding of Prince Lazar’s Head",
+        "note": "Obretenije glave kneza Lazara, a Serbian oral song on the miraculous discovery of Lazar's head; obretenije is a Church Slavonic-influenced term used for the finding of sacred relics.",
+        "source": "Vuk, Srpske narodne pjesme, vol.2, no.52."
+      },
+      {
+        "term": "An onion in your eyes!",
+        "note": "An apotropaic Serbian saying (Luk ti u oči!) recorded by Karadžić; the utterance is intended in folk belief to neutralise harm thought to arise from excessive admiration or astonishment.",
+        "source": "Vuk, Srpske narodne poslovice, no.3323."
+      },
+      {
+        "term": "šēbu išaḫḫir amēlu",
+        "note": "The historical Akkadian transliteration refers to the plant of rejuvenation sought by Gilgamesh. The exact spelling in the 1923 print is given in Cyrillic and differs from modern Assyriological conventions; the English uses a conventional transliteration, not a new textual reconstruction.",
+        "source": "Čajkanović, 1923, pp.76–77; A. Ungnad and H. Gressmann, Das Gilgamesch-Epos (1911)."
+      },
+      {
+        "term": "our own soldiers, during the recent wars",
+        "note": "Written in 1923, this refers to the Balkan wars of 1912–1913 and the First World War, in which Čajkanović served. The discussion concerns historical ritual-purity beliefs attributed to soldiers.",
+        "source": "Čajkanović, 1923, p.75."
+      },
+      {
+        "term": "line [1074]",
+        "note": "The 1994-derived Serbian witness contains this cross-reference, but the primary PDF’s indexed text has an illegible or incomplete number. It does not correspond to a verse of the shorter Albanian song. A visual check of the original is needed.",
+        "source": "Arhiv za arbanasku starinu, jezik i etnologiju I, 1923, p.70; 1994-derived TXT."
+      }
+    ],
+    "translation_attribution": "Complete AI-assisted English translation, checked against the reading text; original author apparatus and quotations retained.",
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema čitalačkom tekstu; sačuvane originalne napomene i citati.",
+    "title_en": "Motifs of the First Albanian Song about the Battle of Kosovo",
+    "ocr_uncertain": true,
+    "chronology_source_url": "https://olympias.lib.uoi.gr/jspui/handle/123456789/25737"
   },
   {
     "id": "T164",
@@ -35566,8 +35961,8 @@
     "category": "Philology",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Full scan OCR draft; requires collation",
-    "quality": "LOW: accents and diacritics require exact verification; posthumous edition",
+    "status": "Full first-edition scan OCR, severely unreliable accent typography.",
+    "quality": "OCR severely corrupts or loses the accent signs central to this work.",
     "source_url": "https://archive.org/details/akcentiuglagola00danigoog",
     "source_edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
     "revision_urls": "",
@@ -35581,11 +35976,11 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "bee253f50889e079d1bf6e3bf676b1aadf09bd45a0c6918fc9b906cceaf43b9c",
-    "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
-    "status_sr": "OCR nacrt prema celovitom skenu; potrebno je poređenje s izdanjem.",
-    "editorial_note_sr": "Uređeni razmaci, izričite oznake stranica iz postupka preuzimanja i nesumnjivo suvišni naslovi i oznake stranica. Poređenje sa štampanim izvorom i preoblikovanje pasusa OCR prepisa predstoje.",
-    "quality_sr": "LOŠ KVALITET: akcenti i dijakritički znaci zahtevaju preciznu proveru; posthumno izdanje.",
+    "editorial_status": "new_ocr_reading_draft",
+    "editorial_note": "Full original 1869 scan OCR, first two pages and one exact citation visually checked; no Google metadata in reading text. The rest of the specialist accent typography requires manual collation.",
+    "status_sr": "OCR celovitog prvog izdanja; akcenatski znaci nisu pouzdani.",
+    "editorial_note_sr": "Celovit OCR prvog izdanja; prve dve strane i jedan citat ručno provereni; uklonjen tehnički uvod. Ostatak akcenatske tipografije zahteva ručnu proveru.",
+    "quality_sr": "Brojni akcenatski znaci nedostaju ili su pogrešni; čitati prema faksimilu.",
     "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; istorijska publikacija. Pre ponovnog objavljivanja proveriti uslove digitalizacije i uslove u relevantnoj jurisdikciji. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
     "chronology_year": 1869,
     "chronology_label_sr": "1869 · objava",
@@ -35600,14 +35995,30 @@
     "raw_source_kind": "archive",
     "raw_source_additional_urls": [],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Internet Archive; digitalni snimak istorijskog štampanog izdanja.",
-    "edition_reference_en": "Internet Archive; digitized historical printed edition.",
-    "edition_reference_reading_sha256": "",
-    "edition_reference_source_url": "https://archive.org/details/akcentiuglagola00danigoog",
-    "edition_additional_urls": [],
+    "edition_reference_sr": "Ђура Даничић, Акценти у глагола, Рад Југославенске академије знаности и умјетности, књ. VI, Загреб, 1869, стр. 47–158. Предато 7. октобра 1868.",
+    "edition_reference_en": "Đura Daničić, Accents in Verbs, Rad of the Yugoslav Academy of Sciences and Arts, vol. VI, Zagreb, 1869, pp. 47–158. Presented 7 October 1868.",
+    "edition_reference_reading_sha256": "e0edee5c65b502cd815db826d6277ac1c81581a6e9a6b39ed316e6f6a325420f",
+    "edition_reference_source_url": "https://dizbi.hazu.hr/d17b118n/main/5/r8/bzm/5r8bzmub839r.pdf",
+    "edition_additional_urls": [
+      "https://dizbi.hazu.hr/d17b118n/main/5/r8/bzm/5r8bzmub839r.pdf#page=89"
+    ],
     "type": "monografija",
     "type_sr": "Monografija",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "sr_reading_path": "corpus/sr_reading/T131.txt",
+    "reading_sha256": "e0edee5c65b502cd815db826d6277ac1c81581a6e9a6b39ed316e6f6a325420f",
+    "reading_words": 50879,
+    "reading_chars": 307909,
+    "reading_bytes": 319491,
+    "reading_source_url": "https://dizbi.hazu.hr/d17b118n/main/5/r8/bzm/5r8bzmub839r.pdf",
+    "reading_scope": "Original 1869 edition, all 112 pages pp.47–158; pp.47–48 manually checked, remaining primary OCR uncollated. Title and presentation metadata moved to source citation; verified Vuk citation p135. Accent marks critically corrupted in the OCR; facsimile is authoritative.",
+    "reading_scope_sr": "Prvo izdanje iz 1869, svih 112 strana (47–158); prve dve proverene ručno, ostatak je OCR izvornog snimka. Podaci o izdanju izdvojeni iz teksta; proveren citat na str. 135. Akcenatski znaci u OCR-u nisu pouzdani; koristiti faksimil.",
+    "facsimile_urls": [
+      "https://dizbi.hazu.hr/d17b118n/main/5/r8/bzm/5r8bzmub839r.pdf"
+    ],
+    "ocr_uncertain": true,
+    "ocr_severity": "severe",
+    "ocr_review_priority": "severe"
   },
   {
     "id": "T280",

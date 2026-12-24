@@ -600,3 +600,11 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .lang-sr,.lang-en{display:flex;gap:2px;align-items:center;background:#ede6d6;border:1px solid #c9bba2;border-radius:4px;padding:3px}
 .lang-en{background:var(--sheet,#fffefa)}
 @media(max-width:460px){.lang{gap:4px}.lang-sr,.lang-en{padding:2px}}
+
+/* Red is reserved for text too corrupted for dependable reading/citation. */
+.badge.ocr.severe{background:#f9dedb;color:#8b2922;border-color:#c76c62}
+.reader .source-note.severe{background:#f9dedb;color:#7b281f;border-left-color:#a93228}
+/* Keep the corpus selection title clearly separate from the indented prose. */
+.collection-sources>h2{margin-bottom:clamp(15px,2vw,23px)}
+.collection-sources>p{margin:0 0 22px clamp(10px,2.2vw,30px);max-width:82ch}
+@media(max-width:600px){.collection-sources>p{margin-left:8px}}

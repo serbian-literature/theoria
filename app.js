@@ -84,7 +84,7 @@ function balancedArtistColumns(groups,count=3){
 function designArtworkCredits(){
  const items=designArt.length?designArt:[fallbackArt],grouped=new Map();
  for(const a of items){if(!grouped.has(a.artist))grouped.set(a.artist,[]);grouped.get(a.artist).push(a)}
- const artistSection=([artist,rows])=>'<section class="art-artist-group"><h4>'+esc(t(artist,artist))+'</h4><ul>'+[...rows].sort((a,b)=>a.title_sr.localeCompare(b.title_sr,'sr-Latn')).map(a=>'<li>'+link(a.source_url,t(a.title_sr,a.title_en)+' ('+artYear(a)+')')+'<small>'+esc(t(a.credit_sr||a.credit||'Wikimedia Commons',a.credit_en||a.credit||'Wikimedia Commons'))+(a.license&&a.license!=='Public domain'?' · '+link(a.license_url,a.license):'')+'</small>'+(a.license!=='Public domain'&&a.rights_note_sr&&a.rights_note_en?'<small>'+esc(t(a.rights_note_sr,a.rights_note_en))+'</small>':'')+'</li>').join('')+'</ul></section>';
+ const artistSection=([artist,rows])=>'<section class="art-artist-group"><h4>'+esc(t(artist,artist))+'</h4><ul>'+[...rows].sort((a,b)=>a.title_sr.localeCompare(b.title_sr,'sr-Latn')).map(a=>'<li>'+link(a.source_url,t(a.title_sr,a.title_en)+' ('+artYear(a)+')')+'<small>'+esc(t(a.credit_sr||a.credit||'Wikimedia Commons',a.credit_en||a.credit||'Wikimedia Commons'))+(a.license&&a.license!=='Public domain'?' · '+link(a.license_url,a.license):'')+'</small>'+(a.license!=='Public domain'&&a.rights_note_sr&&a.rights_note_en?'<small>'+esc(t(a.rights_display_sr||a.rights_note_sr,a.rights_display_en||a.rights_note_en))+'</small>':'')+'</li>').join('')+'</ul></section>';
  const columns=balancedArtistColumns(grouped).map(groups=>'<div class="design-art-column">'+groups.map(artistSection).join('')+'</div>').join('');
  return '<div class="design-art-credit"><h3>'+t('Slikarstvo','Paintings')+'</h3><p>'+t('Vizuelni identitet sajta zasniva se na srpskom slikarstvu XIX i XX veka: pejzažima, portretima, istorijskim i žanr-scenama. Reprodukcije potiču sa Wikimedia Commons. Uz slike su navedene ustanove ili izvori reprodukcija.','The site’s visual identity draws on nineteenth- and twentieth-century Serbian painting: landscapes, portraits, historical scenes and genre scenes. Reproductions come from Wikimedia Commons. The holding institution or reproduction source is listed with each painting.')+'</p><p>'+link('https://creativecommons.org/publicdomain/mark/1.0/',t('Oznaka javnog vlasništva','Public Domain Mark'))+' · '+t('Za posebno licencirane reprodukcije navedena je odgovarajuća licenca.','Separately licensed reproductions carry their corresponding license.')+'</p><div class="design-art-grid">'+columns+'</div><p><a href="art/design/gallery.json">'+t('Podaci o reprodukcijama','Reproduction metadata')+'</a>'+'</p></div>';
 }
@@ -334,9 +334,10 @@ const ocrUncertain=w=>{
  const scope=[w.reading_scope,w.editorial_note].join(' ');
  return /(?:uncertain(?:ties|t)? (?:print|reading|dialectal|poetic|glyph)|(?:glyph|typograph|reading|wording|forms|diacritics|letters)[^.;]{0,45}(?:uncertain|ambigu|tentative|approximat|doubtful|pending)|residual transcription errors|unclear (?:form|word|reading|expression)|historical (?:glyphs|typography|diacritics|accents)[^.;]{0,50}(?:second|review|approximat)|faint (?:letter|page)|one incomplete word|ambiguous and doubtful|uncertainties noted|unresolved footnote marker|rare typographical ambiguities)/i.test(scope);
 };
-const isCurrentDraft=w=>isIncomplete(w)||ocrUncertain(w);
-const ocrLabel=w=>t('OCR - moguće greške','OCR - possible errors');
-const uncertaintyTag=w=>ocrUncertain(w)?'<span class="badge ocr">'+esc(ocrLabel(w))+'</span>':'';
+const severeOCR=w=>w.ocr_uncertain!==false&&(w.ocr_severity==='severe'||(w.id==='T131'&&!/^manual_transcription/.test(w.editorial_status||''))||(w.ocr_review_priority==='severe'&&!/^manual_transcription/.test(w.editorial_status||'')));
+const isCurrentDraft=w=>isIncomplete(w)||ocrUncertain(w)||severeOCR(w);
+const ocrLabel=w=>severeOCR(w)?t('OCR - teško nečitljiv','OCR - severely corrupted'):t('OCR - moguće greške','OCR - possible errors');
+const uncertaintyTag=w=>ocrUncertain(w)||severeOCR(w)?'<span class="badge ocr'+(severeOCR(w)?' severe':'')+'">'+esc(ocrLabel(w))+'</span>':'';
 const translationTag=w=>hasTranslation(w)?'':'<span class="badge translation-pending">'+esc(t('Engleski prevod nije dostupan','English translation unavailable'))+'</span>';
 const workStatusTags=w=>uncertaintyTag(w)+translationTag(w);
 const editorialComment=w=>{
@@ -541,8 +542,8 @@ function indexPage(){
  else content='<a href="#polemike">'+t('Sve polemike','All debates')+'</a><h1>'+esc(polemicName(p))+'</h1>'+'<div class="debate-sides">'+debateSides(p).map((s,i)=>'<section class="debate-side"><span class="label">'+esc(sideAuthorNames(s))+'</span><h2>'+esc(bilingual(s,'claim'))+'</h2>'+s.evidence.filter(validEvidence).map(evidenceCard).join('')+'</section>').join('')+'</div>';
  } else {
  const translated=works.filter(hasTranslation).length,incomplete=works.filter(isIncomplete).length,reading=works.filter(hasReadingEdition).length;
- const projectCopyEn=["Theoria is one of three parts of a project, initiated by three students, to digitize Serbian literature and present it to the world. The platform aims to present the most important publicly available {works}, together with their {translations}. The website enables {parallel} and provides {notes} for foreign readers, who cannot be assumed to be familiar with the context of Serbian culture and history.", "The {concepts} section of the website also offers an overview of the terms authors use in their works. Each term is accompanied by a direct quotation with an explanation; where several authors use the same term, a passage from each author is given. This leads directly to the {debates} page, which presents differences of opinion found in the texts.", "Concepts, debates and works can be filtered by {categories}. Curious readers can also explore a {timeline} on the homepage, accompanied by historical context from Serbia and around the world."];
- const projectCopySr=["Theoria je jedan od tri dela projekta koji su započela tri studenta radi digitalizacije i predstavljanja srpske književnosti u svetu. Cilj platforme je da predstavi najvažnija javno dostupna {works}, zajedno sa njihovim {translations}. Sajt omogućava {parallel} i pruža {notes} stranom čitaocu, čije se poznavanje konteksta srpske kulture i istorije ne može podrazumevati.", "Pored toga, odeljak sajta {concepts} služi za pregled termina koji autori koriste u svojim delima. Svaki termin prati direktan citat sa objašnjenjem, a u slučajevima u kojima više autora koristi isti termin, dat je odlomak svakog autora. Iz ovoga direktno proizilazi i stranica {debates}, koja prikazuje razlike u mišljenju pronađene u tekstovima.", "Pojmovi, polemike i dela mogu se razvrstati po {categories}. Takođe, radoznali čitalac može na početnoj stranici sajta videti i {timeline}, praćen istorijskim kontekstom, kako srpskim tako i svetskim."];
+ const projectCopyEn=["Theoria is one component of a project, initiated by three students, to digitize Serbian literature and present it to the world. The platform aims to present the most important publicly available {works}, together with their {translations}. The website enables {parallel} and provides {notes} for foreign readers, who cannot be assumed to be familiar with the context of Serbian culture and history.", "The {concepts} section of the website also offers an overview of the terms authors use in their works. Each term is accompanied by a direct quotation with an explanation; where several authors use the same term, a passage from each author is given. This leads directly to the {debates} page, which presents differences of opinion found in the texts.", "Concepts, debates and works can be filtered by {categories}. Curious readers can also explore a {timeline} on the homepage, accompanied by historical context from Serbia and around the world."];
+ const projectCopySr=["Theoria je jedan od sastavnih delova projekta koji su započela tri studenta radi digitalizacije i predstavljanja srpske književnosti u svetu. Cilj platforme je da predstavi najvažnija javno dostupna {works}, zajedno sa njihovim {translations}. Sajt omogućava {parallel} i pruža {notes} stranom čitaocu, čije se poznavanje konteksta srpske kulture i istorije ne može podrazumevati.", "Pored toga, odeljak sajta {concepts} služi za pregled termina koji autori koriste u svojim delima. Svaki termin prati direktan citat sa objašnjenjem, a u slučajevima u kojima više autora koristi isti termin, dat je odlomak svakog autora. Iz ovoga direktno proizilazi i stranica {debates}, koja prikazuje razlike u mišljenju pronađene u tekstovima.", "Pojmovi, polemike i dela mogu se razvrstati po {categories}. Takođe, radoznali čitalac može na početnoj stranici sajta videti i {timeline}, praćen istorijskim kontekstom, kako srpskim tako i svetskim."];
  const renderProjectCopy=english=>{
   const local=(sr,e)=>english?e:displaySr(sr);
   const features={works:['#dela',local('dela srpske teorijske proze','works of Serbian theoretical prose')],concepts:['#pojmovi',local('Pojmovi','Concepts')],debates:['#polemike',local('Polemike','Debates')],categories:['#kategorije',local('kategorijama','category')],timeline:['#dela/chronology',local('hronološki prikaz dela','chronological view of the works')]};
@@ -1008,6 +1009,14 @@ function revealSourceNote(result,req,rawMatches,selected){
 // Source colophons are kept in downloaded TXT and the canonical paragraph index,
  // but moved to the separate Source and edition panel in the reading display.
 function isSourceColophon(w,lang,p){const value=w['source_colophon_'+lang];return typeof value==='string'&&p.text.trim()===value.trim();}
+function technicalFrontmatterEnd(w,lang,raw){
+ if(lang!=='sr'||!/^Google\s*\n\s*This is a digital copy of a book/i.test(raw))return 0;
+ const markers={T045:'REČ U NAPRED',T131:'JVako sam prošlijeli godina pretraživao akcente'};
+ const marker=markers[w.id];if(!marker)return 0;
+ const i=raw.indexOf(marker);return i>0&&i<10000?i:0;
+}
+function isSourceApparatus(w,lang,p,end=0){return isSourceColophon(w,lang,p)||(end>0&&p.end<=end);}
+
 function visibleCopyParagraph(text,start,context){
  if(!context)return text;
  const end=start+text.length,hidden=context.plan.hidden.slice();
@@ -1028,7 +1037,7 @@ function visibleCopyParagraph(text,start,context){
 // historical typography, reflow, verse lineation and source-script conversion.
 function renderReaderPassages(target,w,lang,raw,version=null){
  const display=lang==='sr'?sourceDisplayText(w,raw):raw;
- const original=paragraphPassages(raw),blocks=paragraphPassages(display),lineStarts=version?sourceLineStarts(raw):[];
+ const original=paragraphPassages(raw),blocks=paragraphPassages(display),lineStarts=version?sourceLineStarts(raw):[],frontmatterEnd=technicalFrontmatterEnd(w,lang,raw);
  const rendered=[];
  const sourceNotes=original.length===blocks.length?sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts):null;
  if(sourceNotes)sourceNotes.display=display;
@@ -1038,10 +1047,10 @@ function renderReaderPassages(target,w,lang,raw,version=null){
   target.replaceChildren();let cursor=0;
   const prepared=lang==='en'?annotationPattern(w.notes_en):null;
   for(const p of original){
-   if(p.start>cursor)target.append(document.createTextNode(raw.slice(cursor,p.start)));
+   if(p.start>cursor){const gap=raw.slice(cursor,p.start);target.append(frontmatterEnd&&p.start<=frontmatterEnd?hiddenSourceSpan(gap):document.createTextNode(gap));}
    const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
    const text=lang==='sr'?sourceDisplayText(w,p.text):p.text;
-   if(isSourceColophon(w,lang,p)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(lang==='en')renderAnnotatedText(span,text,w.notes_en,prepared);else span.textContent=text;span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
+   if(isSourceApparatus(w,lang,p,frontmatterEnd)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(lang==='en')renderAnnotatedText(span,text,w.notes_en,prepared);else span.textContent=text;span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
   }
   if(cursor<raw.length)target.append(document.createTextNode(raw.slice(cursor)));
   return {target,raw,display:target.textContent,rendered,offsetsComparable:false};
@@ -1049,9 +1058,9 @@ function renderReaderPassages(target,w,lang,raw,version=null){
  target.replaceChildren();let cursor=0;
  const prepared=lang==='en'?annotationPattern(w.notes_en):null;
  for(let i=0;i<blocks.length;i++){
-  const b=blocks[i],p=original[i];if(b.start>cursor){const gap=display.slice(cursor,b.start);if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
+  const b=blocks[i],p=original[i];if(b.start>cursor){const gap=display.slice(cursor,b.start);if(frontmatterEnd&&p.start<=frontmatterEnd)target.append(hiddenSourceSpan(gap));else if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
   const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
-  const entirelyHidden=isSourceColophon(w,lang,p)||sourceNotes?.plan.hidden.some(h=>h.start<=b.start&&h.end>=b.end);
+  const entirelyHidden=isSourceApparatus(w,lang,p,frontmatterEnd)||sourceNotes?.plan.hidden.some(h=>h.start<=b.start&&h.end>=b.end);
   if(entirelyHidden){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=b.text;}
   else if(sourceNotes)appendSourceNoteText(span,b.text,b.start,sourceNotes,prepared);
   else if(lang==='en')renderAnnotatedText(span,b.text,w.notes_en,prepared);else span.textContent=b.text;
@@ -1118,7 +1127,7 @@ function revealReaderPassage(w,req,result){
  if(ranges.length&&globalThis.CSS?.highlights&&globalThis.Highlight){
   CSS.highlights.set('theoria-quotation',new Highlight(...ranges));
  }
- if(selected&&isSourceColophon(w,req.lang,selected.p)){$('.provenance')?.scrollIntoView?.({block:'start'});return;}
+ if(selected&&isSourceApparatus(w,req.lang,selected.p,technicalFrontmatterEnd(w,req.lang,result.raw))){$('.provenance')?.scrollIntoView?.({block:'start'});return;}
  if(req.paragraphId&&!selected&&matches.length)showCitationStatus(t('Izdanje je promenjeno; citat je pronađen u sadašnjem tekstu.','The edition has changed; the quotation was found in the current text.'),'',req.archived);
  else if(req.quoteId&&!matches.length)showCitationStatus(t('Citat nije pronađen u sadašnjem izdanju; prikazan je sačuvani pasus.','The quotation was not found in the current edition; the surviving paragraph is shown.'),'',req.archived);
  else if(matches.length>1&&!selected)showCitationStatus(t('Citat se pojavljuje više puta; označena su mesta na kojima se nalazi.','This quotation occurs more than once; matching passages are highlighted.'));
@@ -1151,9 +1160,9 @@ function reader(w,version){
  if(!hasTranslation(w))readerMode='sr';
  const modes=[['sr',t('Izvornik','Original')],['en',t('Engleski','English')],['split',t('Uporedo','Side by side')]];
  const warn=isCurrentDraft(w);
- const notice=isIncomplete(w)?t('Izvor nije potpun. Ne citirajte ovaj tekst kao celovito delo.','The source is incomplete. Do not cite this text as the complete work.'):w.ocr_review_priority==='severe'?t('Teško oštećen OCR. Za doslovno citiranje koristite digitalni snimak.','Severely corrupted OCR. Use the digitized scan for exact quotation.'):t('Moguće greške u prepisu; za doslovno citiranje pogledajte izvor.','Possible transcription errors; consult the source for exact quotation.');
+ const notice=isIncomplete(w)?t('Izvor nije potpun. Ne citirajte ovaj tekst kao celovito delo.','The source is incomplete. Do not cite this text as the complete work.'):severeOCR(w)?t('Teško oštećen OCR. Za doslovno citiranje koristite digitalni snimak.','Severely corrupted OCR. Use the digitized scan for exact quotation.'):t('Moguće greške u prepisu; za doslovno citiranje pogledajte izvor.','Possible transcription errors; consult the source for exact quotation.');
  const readerNotice=esc(notice)+' '+link(sourceUrl(w),t('Izvor','Source'));
- main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela">'+t('Zbirka dela','Collection')+'</a>'+bookmark(w,'outline')+'</div><span class="label"><a href="'+categoryHref(w.category)+'">'+esc(cat(w.category))+'</a>'+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h1>'+esc(title(w))+'</h1>'+(en&&title(w)!==w.title_sr?'<p class="native-title" lang="sr-Cyrl">'+esc(w.title_sr)+'</p>':'')+'<p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p><div class="reader-metadata">'+(w.words?'<span class="muted word-count">'+wordCount(w.reading_words||w.words)+' '+t('(približno)','(approx.)')+'</span>':'')+workStatusTags(w)+'</div>'+facsimileToolbar(w)+'<div id="citation-status" class="citation-status" role="status" hidden></div>'+(warn?'<div class="source-note'+(ocrUncertain(w)?' warn':'')+'">'+readerNotice+'</div>':'')+'<div class="tabs" role="group" aria-label="'+t('Način čitanja','Reading mode')+'">'+modes.map(([m,label])=>'<button type="button" data-mode="'+m+'"'+(m!=='sr'&&!hasTranslation(w)?' disabled title="'+t('Nema engleskog prevoda','No English translation')+'"':'')+' aria-pressed="'+(m===readerMode)+'" class="'+(m===readerMode?'active':'')+'">'+label+'</button>').join('')+'</div>'+(readerMode==='split'?'<div class="normal-reader-view"><button type="button" class="normal-view" data-mode="sr">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button></div>':'')+(readerMode==='en'?'':readerScriptControls(w))+readerTranslationNotice(w,readerMode)+'<div class="spread '+(readerMode==='split'?'parallel':'single')+'">'+(readerMode!=='en'?pane('sr',w):'')+(readerMode!=='sr'?pane('en',w):'')+'</div>'+workProvenance(w)+'</section>';
+ main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela">'+t('Zbirka dela','Collection')+'</a>'+bookmark(w,'outline')+'</div><span class="label"><a href="'+categoryHref(w.category)+'">'+esc(cat(w.category))+'</a>'+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h1>'+esc(title(w))+'</h1>'+(en&&title(w)!==w.title_sr?'<p class="native-title" lang="sr-Cyrl">'+esc(w.title_sr)+'</p>':'')+'<p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p><div class="reader-metadata">'+(w.words?'<span class="muted word-count">'+wordCount(w.reading_words||w.words)+' '+t('(približno)','(approx.)')+'</span>':'')+workStatusTags(w)+'</div>'+facsimileToolbar(w)+'<div id="citation-status" class="citation-status" role="status" hidden></div>'+(warn?'<div class="source-note'+(severeOCR(w)?' severe':ocrUncertain(w)?' warn':'')+'">'+readerNotice+'</div>':'')+'<div class="tabs" role="group" aria-label="'+t('Način čitanja','Reading mode')+'">'+modes.map(([m,label])=>'<button type="button" data-mode="'+m+'"'+(m!=='sr'&&!hasTranslation(w)?' disabled title="'+t('Nema engleskog prevoda','No English translation')+'"':'')+' aria-pressed="'+(m===readerMode)+'" class="'+(m===readerMode?'active':'')+'">'+label+'</button>').join('')+'</div>'+(readerMode==='split'?'<div class="normal-reader-view"><button type="button" class="normal-view" data-mode="sr">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button></div>':'')+(readerMode==='en'?'':readerScriptControls(w))+readerTranslationNotice(w,readerMode)+'<div class="spread '+(readerMode==='split'?'parallel':'single')+'">'+(readerMode!=='en'?pane('sr',w):'')+(readerMode!=='sr'?pane('en',w):'')+'</div>'+workProvenance(w)+'</section>';
  const langs=readerMode==='split'?['sr','en']:[readerMode];
  if(readerMode==='split')synchronizeReaderPanes($('[data-pane="sr"]'),$('[data-pane="en"]'));
  const request=parseReaderPassage(globalThis.location?.hash||''),loaded=new Map();
