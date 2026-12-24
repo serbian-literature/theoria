@@ -4954,16 +4954,16 @@
     "death": 1914,
     "title_sr": "Божидар Кнежевић",
     "title_latn": "Božidar Knežević",
-    "date_or_collection": "1907",
+    "date_or_collection": "1902 (1907 revised edition)",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete 1907 author-lifetime revised review, manually transcribed; 1902 signed first printing consulted; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
     "source_edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 75–92; page boundaries checked against table of contents/headings",
-    "revision_urls": "",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1902-05-01/389",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Божидар Кнежевић (OCR).txt",
     "words": 3908,
@@ -4971,11 +4971,230 @@
     "bytes": 40298,
     "sha256": "c75c43ee8d4fe5b7924723a0d420649933b1ee1cec4eb77aa0ff8ea61ff62225",
     "sr_path": "corpus/sr/T171.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T171.txt",
+    "translation_status": "complete",
     "source_sha256": "99268114086416922dce16c8aab7473ff11515becfa2a39b608376c783deb47a",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All 18 pages visually transcribed, headings, printed pagination and running titles removed, paragraph and quotation structure and author footnote preserved. Earlier first printing inspected; restored clear typo readings where verified. Unidentified manuscript amendments not incorporated. Historical ethnoracial rhetoric retained and contextualized in English notes. Independent human review pending.",
+    "sr_reading_path": "corpus/sr_reading/T171.txt",
+    "reading_sha256": "9e04f7494e16b32ee4c472988d89cee38cf3e2a52d2b91e64b4f01cc3db4772f",
+    "reading_words": 3623,
+    "reading_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+    "reading_scope": "Complete review of Misli (Thoughts), in the 1907 author-lifetime revised edition of Pisci i knjige I, pp. 75–92, PDF pp. 81–98; all 18 pages manually transcribed. Earlier signed review in Srpski književni glasnik VI, issue 4/34 (16 June 1902), pp. 1016–1027, visually consulted. Preserves the revised text, all nine consecutive quoted maxims, and the authorial footnote. Clear type errors corrected where confirmed; unidentified handwritten amendments not adopted. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит приказ Мисли у прерађеном ауторском издању Писци и књиге I (1907), стр. 75–92 (снимци 81–98); ручно преписано свих 18 страна. Првобитни потписани приказ у Српском књижевном гласнику VI, бр. 4/34 (16. јун 1902), стр. 1016–1027, прегледан ради поређења. Сачуван прерађени текст, свих девет узастопних цитираних афоризама и ауторска фуснота; исправљене јасне штампарске грешке, без уношења неатрибуираних рукописних измена. Независна стручна редактура предстоји.",
+    "title_en": "Božidar Knežević",
+    "translation_source_sha256": "9e04f7494e16b32ee4c472988d89cee38cf3e2a52d2b91e64b4f01cc3db4772f",
+    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "notes_en": [
+      {
+        "term": "Thoughts, Belgrade, 1902",
+        "note": "Božidar Knežević (1862–1905), Serbian philosopher, historian and translator, published Misli (Thoughts) in Belgrade in 1902. This review first appeared in Srpski književni glasnik VI, 16 June 1902, pp. 1016–1027; the translation follows Skerlić’s author-revised version in Pisci i knjige I (1907), pp. 75–92."
+      },
+      {
+        "term": "indolent, languid East",
+        "note": "Skerlić invokes a familiar nineteenth-century East/West opposition in polemical criticism of Serbian social stagnation. His sweeping ethnic and cultural characterisations are not historically or scientifically established explanations."
+      },
+      {
+        "term": "fatalistic and inferior race",
+        "note": "The phrase refers polemically to the Ottoman period in Serbia and reflects the author’s historically situated racial hierarchy, not an accepted account of human difference. Ottoman rule varied substantially across territories and periods; the four-century figure is a rhetorical generalisation."
+      },
+      {
+        "term": "calming passions",
+        "note": "Stišavanje strasti, a political expression for suppressing political agitation; the phrase is used ironically here."
+      },
+      {
+        "term": "shop-front",
+        "note": "Ćepenak, originally an Ottoman-style wooden shop shutter or counter opening to the street, used figuratively for the place of idle observation and gossip."
+      },
+      {
+        "term": "matricide",
+        "note": "The Roman poena cullei, punishment by the sack, was associated with parricide. Compare Justinian, Institutes 4.18.6; details and historical practice varied."
+      },
+      {
+        "term": "what those in the light are doing",
+        "note": "Quoted wording is preserved as in the source; its precise intertextual origin has not been established."
+      },
+      {
+        "term": "moralist literature",
+        "note": "The literary moralist examines manners, character and human conduct in aphorisms, portraits and essays, not necessarily by constructing a systematic moral philosophy."
+      },
+      {
+        "term": "Dositej",
+        "note": "Dositej Obradović (c.1739–1811), Serbian Enlightenment writer who represented philosophy as practical wisdom and virtue."
+      },
+      {
+        "term": "Pascal",
+        "note": "Blaise Pascal (1623–1662), French mathematician, philosopher and religious thinker; his Pensées were published posthumously in 1670."
+      },
+      {
+        "term": "La Bruyère",
+        "note": "Jean de La Bruyère (1645–1696), author of Les Caractères (1688)."
+      },
+      {
+        "term": "La Rochefoucauld",
+        "note": "François de La Rochefoucauld (1613–1680), author of the Maximes (1665)."
+      },
+      {
+        "term": "Vauvenargues",
+        "note": "Luc de Clapiers, marquis de Vauvenargues (1715–1747), writer of reflections and maxims."
+      },
+      {
+        "term": "Chamfort",
+        "note": "Sébastien-Roch Nicolas de Chamfort (1741–1794), French moralist and author of maxims and anecdotes."
+      },
+      {
+        "term": "Buckle",
+        "note": "Henry Thomas Buckle (1821–1862), English historian, author of History of Civilization in England (1857–1861), translated into Serbian by Knežević."
+      },
+      {
+        "term": "Principles of History",
+        "note": "Principi istorije, Knežević’s philosophical history, published in two volumes in 1898 and 1901."
+      },
+      {
+        "term": "metaphysical animal",
+        "note": "Skerlić attributes this phrase to an unnamed ancient philosopher. The familiar formulation animal metaphysicum is especially associated with Arthur Schopenhauer, The World as Will and Representation, vol. II, ch. 17. The precise ancient attribution has not been established."
+      },
+      {
+        "term": "The rest is silence",
+        "note": "William Shakespeare, Hamlet, act V, scene 2; Hamlet’s final words. The canonical English wording is restored in the translation."
+      },
+      {
+        "term": "the whole universe mute and man without light, left to himself",
+        "note": "Compare Pascal, Pensées, fragment Lafuma 198 / Brunschvicg 693, on the terrifying silence of the universe and the individual's isolation; Skerlić gives a Serbian rendering."
+      },
+      {
+        "term": "martyrology",
+        "note": "A register or account of martyrs; used figuratively of the persecution of intellectuals."
+      },
+      {
+        "term": "ad majorem Dei gloriam",
+        "note": "Latin: “for the greater glory of God,” a motto associated with the Society of Jesus; used ironically."
+      },
+      {
+        "term": "pantheists",
+        "note": "Pantheism identifies divinity with the totality of existence, rather than a wholly separate personal being. Skerlić uses it here in a broad sense."
+      },
+      {
+        "term": "catholic in the etymological sense",
+        "note": "Greek katholikos, universal or concerning the whole. The author explicitly contrasts the etymological meaning with a denomination."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet and politician."
+      },
+      {
+        "term": "The Fall of an Angel",
+        "note": "La Chute d’un ange (1838), Lamartine’s philosophical epic."
+      },
+      {
+        "term": "Bossuet",
+        "note": "Jacques-Bénigne Bossuet (1627–1704), French Catholic bishop and theologian, known for polemical works on religious authority. The maxim is reproduced from Skerlić’s wording."
+      },
+      {
+        "term": "Henry Ward Beecher",
+        "note": "American Congregationalist minister (1813–1887), prominent abolitionist and proponent of a liberal Protestant religious outlook."
+      },
+      {
+        "term": "Spencer",
+        "note": "Herbert Spencer (1820–1903), English philosopher and sociologist. First Principles (1862) discusses religion and science in relation to the Unknowable."
+      },
+      {
+        "term": "on dit",
+        "note": "French: “they say,” or “as it is said.” The speaker’s qualification causes Skerlić’s scandal."
+      },
+      {
+        "term": "Herald of the Serbian Church",
+        "note": "Vesnik Srpske Crkve, a Serbian Orthodox ecclesiastical periodical."
+      },
+      {
+        "term": "a fallen god",
+        "note": "A Romantic conception of man as fallen from divinity; compare Lamartine, L’Homme (Méditations poétiques), “L’homme est un dieu tombé qui se souvient des cieux.”"
+      },
+      {
+        "term": "Taine",
+        "note": "Hippolyte Taine (1828–1893), French historian and critic whose naturalistic explanations of human conduct influenced Skerlić. The gorilla phrase is given according to Skerlić’s wording."
+      },
+      {
+        "term": "blond beast",
+        "note": "Nietzsche, On the Genealogy of Morality, first essay, §11; a polemical image of aristocratic aggression, not a biological or racial category endorsed by the editors."
+      },
+      {
+        "term": "I will not",
+        "note": "Knežević’s distinction is between externally constrained abstention and morally autonomous refusal; the latter presupposes the capacity to act otherwise."
+      },
+      {
+        "term": "the modern and complete man",
+        "note": "The 1902 first printing, p. 1023, reads savremena (modern). The 1907 print has an apparent typographical error, with anonymous handwritten amendment suggesting savršena (perfect); the earlier authorial witness supports modern. See https://pretraziva.rs/show/srpski-knjizevni-glasnik/1902-05-01/396."
+      },
+      {
+        "term": "higher man",
+        "note": "Knežević’s hierarchy distinguishes spiritual and intellectual capacities rather than wealth, birth or position. The hierarchy is the author’s normative conception, not an objective classification of human worth."
+      },
+      {
+        "term": "Übermensch",
+        "note": "German: overman or superman, a central figure of Nietzsche’s Thus Spoke Zarathustra. The contrast with Knežević is Skerlić’s critical interpretation, not a comprehensive account of Nietzsche."
+      },
+      {
+        "term": "tree of knowledge",
+        "note": "Genesis 2–3, the tree of the knowledge of good and evil; here intellectual insight exacts an emotional cost."
+      },
+      {
+        "term": "Buddhist prayer",
+        "note": "The provenance of the quoted maxim is uncertain; it is retained as Skerlić’s attribution, not presented as an authenticated Buddhist liturgical text or as a general description of Buddhism."
+      },
+      {
+        "term": "hôtels of the seventeenth century",
+        "note": "Hôtel here means a grand urban private residence, such as the Hôtel de Rambouillet, not a commercial hotel."
+      },
+      {
+        "term": "salons of the eighteenth",
+        "note": "Gatherings in private homes that fostered conversation, literary criticism and philosophical exchange in Enlightenment France."
+      },
+      {
+        "term": "latentification of bestiality",
+        "note": "A deliberate rendering of Knežević’s coined latentiﬁkacija bestijalnosti, making beastliness latent. Skerlić criticises the scientific-sounding jargon."
+      },
+      {
+        "term": "bonification of things",
+        "note": "Bonifikacija, making things better or more beneficial; retained as an unusual Latinate coinage."
+      },
+      {
+        "term": "hominisation of an increasing number",
+        "note": "Hominizacija, the process of becoming human or humanised, here a philosophical and social term, rather than the later technical anthropological usage."
+      },
+      {
+        "term": "smith of his own fortune",
+        "note": "Traditional maxim, usually associated with Appius Claudius Caecus: faber est suae quisque fortunae. Knežević emphasises the unequal resources furnished by fate."
+      },
+      {
+        "term": "moral Stoicism",
+        "note": "Stoicism is an ancient philosophical tradition that treats virtue and rational self-command as central to living well; the term here also signals endurance amid disappointment."
+      },
+      {
+        "term": "harmony of the world with its eyes",
+        "note": "A synaesthetic metaphor conveying the union of intellectually perceived order and aesthetic experience."
+      },
+      {
+        "term": "Holy Land",
+        "note": "Reference to the medieval crusading era, when expeditions sought control of Jerusalem and the holy sites; a counterfactual image of devotion, not a call to action."
+      },
+      {
+        "term": "an opium against the ugly present",
+        "note": "Opium is used metaphorically for the relief offered by contemplation, not as a recommendation for drug use."
+      },
+      {
+        "term": "intellectual mysticism",
+        "note": "Skerlić acknowledges the apparent paradox of calling rational contemplation mystical."
+      },
+      {
+        "term": "Annals of Secular Youth",
+        "note": "The Serbian title Anali svetovne omladine is rendered literally; the French secular youth publication is cited as beginning 1 June 1902."
+      },
+      {
+        "term": "Ernest Lavisse",
+        "note": "French historian and educator (1842–1922), associated with secular republican education. The note quotes him in Skerlić’s Serbian translation; the present English rendering follows that wording."
+      }
+    ]
   },
   {
     "id": "T172",
