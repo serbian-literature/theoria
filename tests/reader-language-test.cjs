@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
 const app=fs.readFileSync('app.js','utf8').replace(/\nstart\(\);\s*$/,'\n');
 const mocked={innerHTML:'',textContent:'',value:'',classList:{remove(){},toggle(){}}};
 const document={querySelector:()=>mocked,addEventListener(){},documentElement:{}};
-const context=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,console});
+const context=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,console});
 vm.runInContext(app,context);
 const run=code=>vm.runInContext(code,context);
 run('en=false');

@@ -6,7 +6,7 @@ const app=fs.readFileSync('app.js','utf8').replace(/\nstart\(\);\s*$/,'\n');
 const main={innerHTML:''},els=new Map();
 const el=s=>{if(!els.has(s))els.set(s,{innerHTML:'',textContent:'',value:'',classList:{remove(){},toggle(){}}});return els.get(s)};
 const document={querySelector:s=>s==='main'?main:el(s),addEventListener(){},documentElement:{}};
-const c=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,console,rows,conceptData,debateData});
+const c=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,console,rows,conceptData,debateData});
 vm.runInContext(app,c);
 const evalUI=e=>vm.runInContext(e,c);
 evalUI('works=rows;concepts=conceptData;polemics=debateData');

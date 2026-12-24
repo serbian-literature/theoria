@@ -4,14 +4,14 @@ const rows=JSON.parse(fs.readFileSync('corpus/catalogue.json'));
 const conceptData=JSON.parse(fs.readFileSync('corpus/concepts.json'));
 const debateData=JSON.parse(fs.readFileSync('corpus/polemics.json'));
 const elements=new Map(),el=s=>{if(!elements.has(s))elements.set(s,{innerHTML:'',textContent:'',className:'',value:'',classList:{remove(){},toggle(){}}});return elements.get(s)};
-const context=vm.createContext({document:{querySelector:el,addEventListener(){},documentElement:{}},window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,console,rows,conceptData,debateData});
+const context=vm.createContext({document:{querySelector:el,addEventListener(){},documentElement:{}},window:{addEventListener(){}},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,console,rows,conceptData,debateData});
 vm.runInContext(app,context);const e=x=>vm.runInContext(x,context);
 e('works=rows;concepts=conceptData;polemics=debateData');
 for(const lang of ['sr','en']){
  e('en='+(lang==='en')+';route="o";category="";query="";indexPage()');
  const html=el('main').innerHTML;
  assert(html.includes('class="project-description"'));
- assert(html.includes(lang==='en'?'initiated by three students':'započeta od strane tri studenta'));
+ assert(html.includes(lang==='en'?'initiated by three students':'koji su započela tri studenta'));
  assert(html.includes(lang==='en'?'The CONCEPTS section':'odeljak sajta POJMOVI'));
  assert(html.includes(lang==='en'?'chronological view':'hronološki prikaz dela'));
  assert(!html.includes(lang==='en'?'Theoria is a digital reading room':'Theoria je digitalna čitaonica'));

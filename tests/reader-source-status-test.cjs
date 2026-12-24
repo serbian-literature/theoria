@@ -3,7 +3,7 @@ const rows=JSON.parse(fs.readFileSync('corpus/catalogue.json'));
 const app=fs.readFileSync('app.js','utf8').replace(/\nstart\(\);\s*$/,'\n');
 const main={innerHTML:''}, el={innerHTML:'',textContent:'',value:'',classList:{remove(){},toggle(){}}};
 const document={querySelector:s=>s==='main'?main:s==='#q'||s.startsWith('[data-pane=')?null:el,addEventListener(){},documentElement:{}};
-const context=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,fetch:async()=>({ok:true,headers:new Map([['content-type','text/plain']]),text:async()=>'fixture text'}),console,rows});
+const context=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,fetch:async()=>({ok:true,headers:new Map([['content-type','text/plain']]),text:async()=>'fixture text'}),console,rows});
 vm.runInContext(app,context);
 vm.runInContext('works=rows;',context);
 for(const lang of ['sr','en']){
@@ -22,7 +22,7 @@ for(const lang of ['sr','en']){
   assert.match(before,lang==='en'?/OCR - possible errors/:/OCR - moguće greške/);
   assert(!before.includes('INCOMPLETE SOURCE'));assert.match(before,/source-note warn/);
   assert.match(h,/corpus\/sr_reading\/T104.txt/);
-  assert(h.includes(lang==='en'?rows.find(w=>w.id==='T104').reading_scope:rows.find(w=>w.id==='T104').reading_scope_sr));
+  assert(h.includes(vm.runInContext("esc(editorialComment(byId('T104')))",context)));
   assert.match(h.slice(h.indexOf('<details class="raw-input"')),lang==='en'?/INCOMPLETE SOURCE/:/Napomena o prvobitnom prepisu/);
   if(!rows.find(w=>w.id==='T104').en_path)assert.equal((before.match(/ disabled title=/g)||[]).length,2);
  }

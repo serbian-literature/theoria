@@ -298,7 +298,7 @@
   {
     "year": 1920,
     "event_sr": "Izbori za Ustavotvornu skupštinu Kraljevine SHS",
-    "event_en": "Constituent Assembly elections in the Kingdom of SCS",
+    "event_en": "Constituent Assembly elections in the Kingdom of Serbs, Croats and Slovenes",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
     "region": "Serbia"
@@ -322,7 +322,7 @@
   {
     "year": 1923,
     "event_sr": "Parlamentarni izbori u Kraljevini SHS",
-    "event_en": "Parliamentary elections in the Kingdom of SCS",
+    "event_en": "Parliamentary elections in the Kingdom of Serbs, Croats and Slovenes",
     "source_url": "https://www.arhivyu.rs/biblioteka-arhiva/stampa/spisak-narodnih-poslanika-izabranih-18-marta-1923-godine",
     "source_label": "Arhiv Jugoslavije, spisak izabranih poslanika 1923",
     "region": "Serbia"
@@ -330,7 +330,7 @@
   {
     "year": 1924,
     "event_sr": "Rimski sporazum Kraljevine SHS i Italije",
-    "event_en": "Treaty of Rome between the Kingdom of SCS and Italy",
+    "event_en": "Treaty of Rome between the Kingdom of Serbs, Croats and Slovenes and Italy",
     "source_url": "https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2024/v24.pdf#page=33",
     "source_label": "League of Nations Treaty Series, Rimski sporazum",
     "region": "Serbia"
@@ -338,7 +338,7 @@
   {
     "year": 1925,
     "event_sr": "Radikali i Hrvatska seljačka stranka formiraju zajedničku vladu",
-    "event_en": "The Radicals and Croatian Peasant Party form a coalition government",
+    "event_en": "The Radicals and the Croatian Peasant Party form a coalition government",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
     "region": "Serbia"
@@ -362,7 +362,7 @@
   {
     "year": 1928,
     "event_sr": "Parlamentarna kriza u Kraljevini SHS",
-    "event_en": "Parliamentary crisis in the Kingdom of SCS",
+    "event_en": "Parliamentary crisis in the Kingdom of Serbs, Croats and Slovenes",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
     "region": "Serbia"
@@ -370,7 +370,7 @@
   {
     "year": 1929,
     "event_sr": "Šestojanuarska diktatura; država dobija ime Kraljevina Jugoslavija",
-    "event_en": "Royal dictatorship and the renaming of the state as Yugoslavia",
+    "event_en": "Royal dictatorship; the state is renamed the Kingdom of Yugoslavia",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
     "region": "Serbia"

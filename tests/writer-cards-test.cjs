@@ -11,7 +11,7 @@ const registry=actual?JSON.parse(fs.readFileSync(authorDataPath)):[
 ];
 const main={innerHTML:''},els=new Map(),el=s=>{if(!els.has(s))els.set(s,{innerHTML:'',textContent:'',value:''});return els.get(s)};
 const document={querySelector:s=>s==='main'?main:el(s),addEventListener(){},documentElement:{}};
-const c=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,registry});
+const c=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,registry});
 vm.runInContext(app,c);const run=expression=>vm.runInContext(expression,c);
 run('works=rows;authorProfiles=registry');
 for(const lang of ['sr','en']){

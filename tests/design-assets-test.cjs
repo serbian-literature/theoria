@@ -4,7 +4,7 @@ const css=fs.readFileSync('style.css','utf8');
 const rows=JSON.parse(fs.readFileSync('corpus/catalogue.json','utf8'));
 const elements=new Map();
 const el=s=>{if(!elements.has(s))elements.set(s,{innerHTML:'',textContent:'',className:'',value:'',classList:{remove(){},toggle(){}}});return elements.get(s)};
-const context=vm.createContext({document:{querySelector:el,addEventListener(){},documentElement:{}},window:{addEventListener(){}},localStorage:{getItem:()=>null},URL,console,rows});vm.runInContext(app,context);
+const context=vm.createContext({document:{querySelector:el,addEventListener(){},documentElement:{}},window:{addEventListener(){}},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,console,rows});vm.runInContext(app,context);
 const e=x=>vm.runInContext(x,context);
 for(const lang of ['sr','en']){
  e('works=rows;route="dela";en='+(lang==='en')+';renderHeader();home()');

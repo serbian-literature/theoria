@@ -5,7 +5,7 @@ const registry=JSON.parse(fs.readFileSync('corpus/authors.json'));
 const pubData=JSON.parse(fs.readFileSync('corpus/publications.json'));
 const elements=new Map(),el=s=>{if(!elements.has(s))elements.set(s,{innerHTML:'',textContent:'',className:'',value:''});return elements.get(s)};
 const document={querySelector:el,addEventListener(){},documentElement:{}};
-const c=vm.createContext({document,window:{addEventListener(){}},location:{hash:'#dela'},localStorage:{getItem:()=>null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,registry,pubData});
+const c=vm.createContext({document,window:{addEventListener(){}},location:{hash:'#dela'},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,registry,pubData});
 vm.runInContext(app,c);
 const e=x=>vm.runInContext(x,c);
 e('works=rows;authorProfiles=registry;publications=pubData');
@@ -50,7 +50,7 @@ for(const lang of ['sr','en']){
   if(p.posthumous)assert(html.includes(lang==='en'?'Posthumous edition':'Posthumno izdanje'));
   const found=[...html.matchAll(/href="#delo\/(T\d+)"/g)].map(m=>m[1]);
   assert.deepEqual(found,ids,p.id);
-  for(const s of p.sections)if(s['label_'+lang])assert(html.includes(e('esc('+JSON.stringify(s['label_'+lang])+')')));
+  for(const s of p.sections)if(s['label_'+lang])assert(html.includes(e('esc(yearPunctuation('+JSON.stringify(s['label_'+lang])+'))')));
  }
 }
 assert(e('publicationWorks({author:"Jovan Skerlić",sections:[{work_ids:["T158","T034","T034","T999"]}]}).map(w=>w.id).join(",")')==='T034');

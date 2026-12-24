@@ -7246,7 +7246,7 @@
     "source_sha256": "8e447bb879f95b6dc0bb92966f71586d6e6007963a522fcb2666a96f60576f09",
     "editorial_status": "contextual_ocr_correction_pass",
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "title_en": "Borisav Stanković's God's People",
+    "title_en": "Borisav Stanković’s God’s People",
     "translation_source_sha256": "9915c6399458dff96040c3960d1901680e34184e4f7c8058f06b41f760083a98",
     "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
     "notes_en": [
@@ -7640,7 +7640,7 @@
     "reading_source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-07-01/402",
     "reading_scope": "Complete first-print article, all 13 pages manually transcribed; 1922 reprint text compared and selected scan pages checked for explicit typographical corrections. Bibliographic opening, three separators, original quotations, page references and author signature preserved. Independent scholarly review pending.",
     "reading_scope_sr": "Цео чланак из Српског књижевног гласника, 1. септембар 1913, стр. 379–391; свих 13 страна ручно преписано. Упоређен каснији текст из 1922; сачувани цитати, три одељка и потпис.",
-    "title_en": "Two Women Writers",
+    "title_en": "Two Books by Women",
     "translation_source_sha256": "6f32c9b3b4de67b509a461c0d18d72a2943428fa87d5128212f708f42ef67f8a",
     "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
     "notes_en": [
@@ -27111,7 +27111,7 @@
     "reading_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
     "reading_scope": "Complete authored 1922 essay from the acquired transcription, with paragraph and verse layout restored, evident OCR errors corrected, original author note and publication reference retained. Biblical quotation 2 Samuel 1:22 checked against Daničić text. Original 1922 issue not located; full facsimile collation remains pending.",
     "reading_scope_sr": "Целовит ауторски оглед из 1922. према прибављеном препису; уређени пасуси и стихови, исправљене очигледне OCR грешке, сачувани ауторска напомена и библиографски податак. Цитат 2. Сам. 1, 22 проверен према Даничићевом тексту. Првотисак није пронађен; потпуна редактура према факсимилу предстоји.",
-    "title_en": "On Daničić's Translation of the Old Testament",
+    "title_en": "On Daničić’s Translation of the Old Testament",
     "translation_source_sha256": "4bf1df320f3240e2ab8071ec3b0db872389ecd6844a6aef3c0547bf66ac1bffa",
     "translation_attribution": "Complete AI-assisted English working translation; reread against the acquired Serbian authored text. Explanatory annotations supplied for English readers; independent source collation and human scholarly review pending.",
     "notes_en": [
@@ -30936,7 +30936,7 @@
     "source_sha256": "1197d96264eebbcf9af1a039c84d5af1e7b17d80f771ccff15b2e20e25f9ab03",
     "editorial_status": "formatting_pass_complete",
     "editorial_note": "Text presentation normalized; original transcription not independently collated.",
-    "title_en": "Vuk's Subscription Announcement for Serbian Folk Tales, 1853",
+    "title_en": "Vuk’s Subscription Announcement for Serbian Folk Tales, 1853",
     "notes_en": [
       {
         "term": "the dictionary",

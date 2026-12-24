@@ -5,7 +5,7 @@ const profiles=JSON.parse(fs.readFileSync('corpus/authors.json'));
 const events=JSON.parse(fs.readFileSync('corpus/historical-events.json'));
 const elements=new Map(),el=s=>{if(!elements.has(s))elements.set(s,{innerHTML:'',textContent:'',className:'',value:''});return elements.get(s)};
 const document={querySelector:el,addEventListener(){},documentElement:{}};
-const c=vm.createContext({document,window:{addEventListener(){}},location:{hash:'#dela'},localStorage:{getItem:()=>null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,profiles,events});vm.runInContext(app,c);const e=x=>vm.runInContext(x,c);
+const c=vm.createContext({document,window:{addEventListener(){}},location:{hash:'#dela'},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,profiles,events});vm.runInContext(app,c);const e=x=>vm.runInContext(x,c);
 e('works=rows;authorProfiles=profiles;historicalEvents=events;workView="timeline"');
 const years=new Set(rows.map(r=>r.chronology_year).filter(Number.isInteger));
 assert.equal(events.length,years.size);assert.deepEqual(new Set(events.map(r=>r.year)),years);

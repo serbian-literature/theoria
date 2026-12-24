@@ -7,7 +7,7 @@ const elements=new Map(),handlers={};
 const el=s=>{if(!elements.has(s))elements.set(s,{innerHTML:'',textContent:'',className:'',value:'',remove(){},classList:{remove(){},toggle(){}}});return elements.get(s)};
 const main=el('main'),saved={};
 const document={querySelector:el,addEventListener:(type,fn)=>handlers[type]=fn,documentElement:{}};
-const context=vm.createContext({document,window:{addEventListener(){}},location:{hash:'#dela'},localStorage:{getItem:k=>saved[k]||null,setItem:(k,v)=>saved[k]=v},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows});
+const context=vm.createContext({document,window:{addEventListener(){}},location:{hash:'#dela'},localStorage:{getItem:k=>saved[k]||(k==='theoria-language'?JSON.stringify('sr-Latn'):null),setItem:(k,v)=>saved[k]=v},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows});
 vm.runInContext(app,context);
 const e=s=>vm.runInContext(s,context);
 e('works=rows;route="dela";workView="grid";home()');
