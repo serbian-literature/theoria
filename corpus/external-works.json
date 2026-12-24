@@ -462,5 +462,189 @@
         "label_en": "French translation, 1901 edition"
       }
     ]
+  },
+  {
+    "id": "mm-kroz-vasionu-1928",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "Кроз васиону и векове: писма једног астронома",
+    "title_en": "Through Space and the Centuries: Letters of an Astronomer",
+    "year": 1928,
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2D6AE0C796940EAF51A08A363F7EDEDB",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Матица српска, Нови Сад, 212 стр. Ауторска права трају; дозвола за поновно објављивање није потврђена.",
+    "rights_en": "Matica Srpska, Novi Sad, 212 pp. Copyright remains in force; permission to republish has not been established.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/wb/NBS/RukopisiIKnjige/SD_2D6AE0C796940EAF51A08A363F7EDEDB",
+        "label_sr": "Дигитализовано издање, 1928.",
+        "label_en": "Digitised edition, 1928"
+      }
+    ]
+  },
+  {
+    "id": "mm-osnovi-nebeske-mehanike",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "Основи небеске механике",
+    "title_en": "Foundations of Celestial Mechanics",
+    "year": 1947,
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_8140217ABCD255716EA80C371F1C6F74",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Просвета, Београд, 97 стр. Ауторска права трају; дозвола за поновно објављивање није потврђена.",
+    "rights_en": "Prosveta, Belgrade, 97 pp. Copyright remains in force; permission to republish has not been established.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/wb/NBS/RukopisiIKnjige/SD_8140217ABCD255716EA80C371F1C6F74",
+        "label_sr": "Дигитализовано издање, 1947.",
+        "label_en": "Digitised edition, 1947"
+      }
+    ]
+  },
+  {
+    "id": "mm-istorija-astronomske-nauke",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "Историја астрономске науке од њених првих почетака до 1727",
+    "title_en": "History of Astronomy from its Beginnings to 1727",
+    "year": 1948,
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_BA82D1F4408323A4563A3AC5C166F679",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Научна књига, Београд, 167 стр. Ауторска права трају; дозвола за поновно објављивање није потврђена.",
+    "rights_en": "Naučna knjiga, Belgrade, 167 pp. Copyright remains in force; permission to republish has not been established.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/wb/NBS/RukopisiIKnjige/SD_BA82D1F4408323A4563A3AC5C166F679",
+        "label_sr": "Дигитализовано издање, 1948.",
+        "label_en": "Digitised edition, 1948"
+      }
+    ]
+  },
+  {
+    "id": "mm-astronomska-teorija-klime",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "Астрономска теорија климатских промена и њена примена у геофизици",
+    "title_en": "The Astronomical Theory of Climate Change and its Application in Geophysics",
+    "year": 1948,
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_5982AC64EE51715A5D1403D9BA82AF06",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Научна књига, Београд, V, 159 стр. Ауторска права трају; дозвола за поновно објављивање није потврђена.",
+    "rights_en": "Naučna knjiga, Belgrade, v, 159 pp. Copyright remains in force; permission to republish has not been established.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/wb/NBS/RukopisiIKnjige/SD_5982AC64EE51715A5D1403D9BA82AF06",
+        "label_sr": "Дигитализовано издање, 1948.",
+        "label_en": "Digitised edition, 1948"
+      }
+    ]
+  },
+  {
+    "id": "mm-kaloricna-godisnja-doba",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "Калорична годишња доба и њихова примена у палеоклиматском проблему",
+    "title_en": "Caloric Seasons and their Application to the Palaeoclimatic Problem",
+    "year": 1923,
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_FB25F858A06B729189FCBFF019A119D9",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Штампарија „Скерлић“, Београд, 30 стр. Ауторска права трају; дозвола за поновно објављивање није потврђена.",
+    "rights_en": "Skerlić printing house, Belgrade, 30 pp. Copyright remains in force; permission to republish has not been established.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/wb/NBS/RukopisiIKnjige/SD_FB25F858A06B729189FCBFF019A119D9",
+        "label_sr": "Дигитализовано издање, 1923.",
+        "label_en": "Digitised edition, 1923"
+      }
+    ]
+  },
+  {
+    "id": "mm-termicka-konstitucija",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "Испитивања о термичкој конституцији планетских атмосфера",
+    "title_en": "Studies of the Thermal Constitution of Planetary Atmospheres",
+    "year": 1926,
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_EED6D4921BD9A2D45067495F91D347AF",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Штампарија „Макарије“, Београд, стр. 19–31. Ауторска права трају; дозвола за поновно објављивање није потврђена.",
+    "rights_en": "Makarije printing house, Belgrade, pp. 19–31. Copyright remains in force; permission to republish has not been established.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/wb/NBS/RukopisiIKnjige/SD_EED6D4921BD9A2D45067495F91D347AF",
+        "label_sr": "Дигитализовано издање, 1926.",
+        "label_en": "Digitised edition, 1926"
+      }
+    ]
+  },
+  {
+    "id": "mm-sunceva-radijacija",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "О распореду сунчеве радијације на површини Земље",
+    "title_en": "On the Distribution of Solar Radiation over the Earth’s Surface",
+    "year": 1913,
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_8A98B5503F363A020FC23106A23B9147",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Државна штампарија Краљевине Србије, Београд, стр. 101–179. Ауторска права трају; дозвола за поновно објављивање није потврђена.",
+    "rights_en": "State Printing House of the Kingdom of Serbia, Belgrade, pp. 101–179. Copyright remains in force; permission to republish has not been established.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/wb/NBS/RukopisiIKnjige/SD_8A98B5503F363A020FC23106A23B9147",
+        "label_sr": "Дигитализовано издање, 1913.",
+        "label_en": "Digitised edition, 1913"
+      }
+    ]
+  },
+  {
+    "id": "mm-kinematicka-simetrija",
+    "author_sr": "Милутин Миланковић",
+    "author_latn": "Milutin Milanković",
+    "birth": 1879,
+    "death": 1958,
+    "title_sr": "О кинематичкој симетрији и њеној примени на квалитативна решења проблема динамике",
+    "title_en": "On Kinematic Symmetry and its Application to Qualitative Solutions of Dynamical Problems",
+    "year": 1911,
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2D8C78ADAF30F481F5B2E02F0D427F25",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "rights_sr": "Државна штампарија Краљевине Србије, Београд, стр. 109–163. Ауторска права трају; дозвола за поновно објављивање није потврђена.",
+    "rights_en": "State Printing House of the Kingdom of Serbia, Belgrade, pp. 109–163. Copyright remains in force; permission to republish has not been established.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/wb/NBS/RukopisiIKnjige/SD_2D8C78ADAF30F481F5B2E02F0D427F25",
+        "label_sr": "Дигитализовано издање, 1911.",
+        "label_en": "Digitised edition, 1911"
+      }
+    ]
   }
 ]
