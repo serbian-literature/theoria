@@ -4358,5 +4358,13 @@
     "commit": "b59510efff21776badb5af578a0a6beeb9983256",
     "sha256": "eb03c7f05988b2898bdbf7bfff9e2bacea1c7446d04777ba69011aeea543f4b5",
     "blob_sha": "3246fe3fca932a6aee0b108f5452f71bda8b614f"
+  },
+  {
+    "work_id": "T292",
+    "lang": "en",
+    "path": "corpus/en/T292.txt",
+    "commit": "97020c1ecacb756ae7f1233b6eb7442c8a9b1c1a",
+    "sha256": "654a5d1577ec624a5adc7bca270d3cfa15c908c8d5268c79e297e2fcd9fbae13",
+    "blob_sha": "a93d2e7a7feb5850047f639a16d3d70d579fd458"
   }
 ]

@@ -347,7 +347,7 @@ const severeOCR=w=>w.ocr_uncertain!==false&&(w.ocr_severity==='severe'||(w.id===
 const isCurrentDraft=w=>isIncomplete(w)||ocrUncertain(w)||severeOCR(w);
 const ocrLabel=w=>severeOCR(w)?t('OCR - teško nečitljiv','OCR - severely corrupted'):t('OCR - moguće greške','OCR - possible errors');
 const uncertaintyTag=w=>ocrUncertain(w)||severeOCR(w)?'<span class="badge ocr'+(severeOCR(w)?' severe':'')+'">'+esc(ocrLabel(w))+'</span>':'';
-const translationTag=w=>hasAbridgedEdition(w)?'<span class="badge abridged-edition">'+esc(t('Skraćeno izdanje','Abridged edition'))+'</span>':hasTranslation(w)?'':'<span class="badge translation-pending">'+esc(t('Engleski prevod nije dostupan','English translation unavailable'))+'</span>';
+const translationTag=w=>hasAbridgedEdition(w)?'<span class="badge abridged-edition">'+esc(w.translation_scope==='localized_condensation'?t('Prevod sa sažetim odlomcima','Translation with condensed passages'):t('Skraćeno izdanje','Abridged edition'))+'</span>':hasTranslation(w)?'':'<span class="badge translation-pending">'+esc(t('Engleski prevod nije dostupan','English translation unavailable'))+'</span>';
 const workStatusTags=w=>uncertaintyTag(w)+translationTag(w);
 const editorialComment=w=>{
  if(hasReadingEdition(w))return t(w.reading_scope_sr||w.editorial_note_sr||'Čitalačko izdanje; opis i izvor dostupni su u podacima o delu.',w.reading_scope||w.editorial_note||'');
@@ -695,7 +695,7 @@ function chapterPaneContext(w,lang){
 function pane(lang,w={}){const label=lang==='sr'?displaySr('Srpski'):'English';return '<article class="text-pane" lang="'+(lang==='sr'?'sr':'en')+'"><div class="label pane-language">'+label+'</div>'+chapterPaneContext(w,lang)+'<div class="pane-title-notes"></div><div class="reading-text" data-pane="'+lang+'" role="region" aria-label="'+esc(label)+'" tabindex="0" aria-busy="true">'+t('Učitavanje teksta…','Loading text…')+'</div></article>'}
 function readerAbridgedNotice(w){
  if(!hasAbridgedEdition(w))return '';
- const omitted=w.abridgement_count===4?t('Izvornik i prevod sadrže četiri označena izostavljanja.','The original-language reading text and translation contain four marked omissions.'):t('Ovo izdanje sadrži označena izostavljanja.','This edition contains marked omissions.');
+ const omitted=w.translation_scope==='localized_condensation'?t('Sva poglavlja i 20 napomena iz teksta prevedeni su na engleski. Dva odlomka su sažeto preneta i obeležena u prevodu.','All chapters and 20 source notes have been translated into English. Two passages are condensed and marked in the translation.'):w.abridgement_count===4?t('Izvornik i prevod sadrže četiri označena izostavljanja.','The original-language reading text and translation contain four marked omissions.'):t('Ovo izdanje sadrži označena izostavljanja.','This edition contains marked omissions.');
  return '<p class="reader-abridged-notice">'+esc(omitted)+'</p>';
 }
 function readerTranslationNotice(w,mode){
@@ -875,8 +875,8 @@ function workProvenance(w){
  const reverse=w.original_language==='en',abridged=hasAbridgedEdition(w),foreignFrench=w.original_language==='fr'&&/^corpus\/original\/T\d+\.fr\.txt$/.test(w.original_path||'');
  const textType=foreignFrench?t('Francuski izvornik','French original'):reverse?t('Izvorni engleski tekst','English original')+(abridged?t(' (sa izostavljanjima)',' (abridged)'):''):hasReading?t('Čitalačko izdanje','Reading edition'):t('Digitalni prepis','Digital transcription');
  const colophon=en?(w.source_colophon_en||w.source_colophon_display_en||w.source_colophon_sr||''):displaySr(w.source_colophon_sr||w.source_colophon_en||'');const originalPublication=colophon&&!w.source_colophon_in_edition?'<p class="source-colophon">'+esc(colophon)+'</p>':'';
- const credit=reverse?(bilingual(w,'translation_credit')||t('Theoria; srpski prevod.','Theoria; Serbian translation.')):/AI-assisted/i.test(w.translation_attribution||'')?t('Theoria; digitalni prevod uz pomoć veštačke inteligencije.','Theoria; AI-assisted digital translation.'):t('Theoria; engleski prevod.','Theoria; English translation.');
- const tx=foreignFrench?'<h3>'+t('Prevodi','Translations')+'</h3><p>'+esc(t(w.translation_attribution_sr||'',w.translation_attribution||''))+'</p><p><a href="'+workPath(w,'sr')+'" download>'+t('Preuzmi srpski prevod (TXT)','Download Serbian translation (TXT)')+'</a> · <a href="'+workPath(w,'en')+'" download>'+t('Preuzmi engleski prevod (TXT)','Download English translation (TXT)')+'</a></p>':hasReaderLanguages(w)?'<h3>'+(reverse?t('Srpski prevod','Serbian translation'):t('Engleski prevod','English translation'))+(abridged?t(' (sa izostavljanjima)',' (abridged)'):'')+'</h3><p>'+esc(credit)+' '+link('https://github.com/serbian-literature/theoria/blob/main/corpus/editorial-methodology.md',t('Urednička metodologija','Editorial methodology'))+'</p><p><a href="'+workPath(w,reverse?'sr':'en')+'" download>'+ (abridged?t('Preuzmi prevod sa izostavljanjima (TXT)','Download abridged translation (TXT)'):t('Preuzmi prevod (TXT)','Download translation (TXT)'))+'</a></p>':'';
+ const credit=bilingual(w,'translation_credit')||(reverse?t('Theoria; srpski prevod.','Theoria; Serbian translation.'):/AI-assisted/i.test(w.translation_attribution||'')?t('Theoria; digitalni prevod uz pomoć veštačke inteligencije.','Theoria; AI-assisted digital translation.'):t('Theoria; engleski prevod.','Theoria; English translation.'));
+ const tx=foreignFrench?'<h3>'+t('Prevodi','Translations')+'</h3><p>'+esc(t(w.translation_attribution_sr||'',w.translation_attribution||''))+'</p><p><a href="'+workPath(w,'sr')+'" download>'+t('Preuzmi srpski prevod (TXT)','Download Serbian translation (TXT)')+'</a> · <a href="'+workPath(w,'en')+'" download>'+t('Preuzmi engleski prevod (TXT)','Download English translation (TXT)')+'</a></p>':hasReaderLanguages(w)?'<h3>'+(reverse?t('Srpski prevod','Serbian translation'):t('Engleski prevod','English translation'))+(abridged?(w.translation_scope==='localized_condensation'?t(' (sa dva sažeta odlomka)',' (two condensed passages)'):t(' (sa izostavljanjima)',' (abridged)')):'')+'</h3><p>'+esc(credit)+' '+link('https://github.com/serbian-literature/theoria/blob/main/corpus/editorial-methodology.md',t('Urednička metodologija','Editorial methodology'))+'</p><p><a href="'+workPath(w,reverse?'sr':'en')+'" download>'+ (abridged?(w.translation_scope==='localized_condensation'?t('Preuzmi prevod (TXT)','Download translation (TXT)'):t('Preuzmi prevod sa izostavljanjima (TXT)','Download abridged translation (TXT)')):t('Preuzmi prevod (TXT)','Download translation (TXT)'))+'</a></p>':'';
  const originalDownload=foreignFrench?t('Preuzmi francuski izvornik (TXT)','Download French original (TXT)'):reverse?(abridged?t('Preuzmi engleski izvornik sa izostavljanjima (TXT)','Download abridged English original (TXT)'):t('Preuzmi engleski izvornik (TXT)','Download English original (TXT)')):t('Preuzmi srpski tekst (TXT)','Download Serbian text (TXT)');
  return '<section class="provenance"><h2>'+t('Izvor i izdanje','Source and edition')+'</h2><h3>'+textType+'</h3><p class="edition-reference">'+esc(editionReference(w))+'</p>'+originalPublication+(workDate(w)?'<p class="dating-basis">'+t('Datovanje: ','Dating: ')+esc(chronologyLabel(w))+'</p>':'')+'<p class="source-links">'+sourceLinks+'</p><p><a href="'+(foreignFrench?w.original_path:workPath(w,reverse?'en':'sr'))+'" download>'+originalDownload+'</a></p>'+rawArchive+tx+'<h3>'+t('Uslovi korišćenja','Terms of use')+'</h3>'+conditionsOfUse(w)+(globalThis.TheoriaSearch?globalThis.TheoriaSearch.citationButtons(w,searchOptions()):'')+'</section>';
 }
@@ -1361,7 +1361,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261224-2300',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261224-2340',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1370,14 +1370,14 @@ async function start(){
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261224-2300',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json?v=20261224-2300',p=>p&&typeof p.author==='string'),
-    optional('corpus/historical-events.json?v=20261224-2300',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
+    optional('corpus/polemics.json?v=20261224-2340',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/authors.json?v=20261224-2340',p=>p&&typeof p.author==='string'),
+    optional('corpus/historical-events.json?v=20261224-2340',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261224-2300',validTextVersion),
+    optional('corpus/text-versions.json?v=20261224-2340',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
-    optional('corpus/references.json?v=20261224-2300',validReference),
+    optional('corpus/references.json?v=20261224-2340',validReference),
     optional('corpus/external-works.json',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat)
   ]);

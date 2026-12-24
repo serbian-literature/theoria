@@ -37802,8 +37802,8 @@
     "bytes": 383441,
     "sha256": "1d08e97cf980a6b81f66df28b7bafed0f2480700c8c211fdbe280c900182a85b",
     "sr_path": "corpus/sr/T292.txt",
-    "en_path": "",
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T292.txt",
+    "translation_status": "abridged",
     "source_sha256": "1d08e97cf980a6b81f66df28b7bafed0f2480700c8c211fdbe280c900182a85b",
     "editorial_status": "localized_facsimile_collation_pending_full_review",
     "editorial_note": "All twenty author footnote anchor locations and definitions checked visually against the source scans. OCR corrections only on visually reviewed note-bearing pages; the rest of the whole-book body remains the prior complete OCR draft and may contain errors. Historical spelling respected, source typography normalized as plain text. Modern editorial apparatus, including superscript numerical references to the later edition, excluded.",
@@ -37840,7 +37840,684 @@
     "reading_words": 35517,
     "reading_chars": 211552,
     "reading_bytes": 382659,
-    "reading_source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf"
+    "reading_source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+    "unabridged": false,
+    "abridgement_count": 2,
+    "translation_scope": "localized_condensation",
+    "translation_language": "en",
+    "original_language": "sr",
+    "translation_sha256": "654a5d1577ec624a5adc7bca270d3cfa15c908c8d5268c79e297e2fcd9fbae13",
+    "translation_source_sha256": "9f5ab699a61dd726918ca8a420939262267a49186a16e86c95fdc444e3b27db4",
+    "translation_credit_en": "English machine translation by ChatGPT (2026). All chapters and 20 author’s notes translated; two passages condensed and marked.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026). Преведена су сва поглавља и 20 ауторских напомена; два одломка пренета су сажето и обележена.",
+    "translation_attribution": "English machine translation by ChatGPT (2026), covering the preface, introduction, 13 chapters and all 20 author’s notes. Two passages are condensed and marked in the translation.",
+    "translation_attribution_sr": "Машински превод на енглески: ChatGPT (2026), са предговором, уводом, свих 13 поглавља и 20 ауторских напомена. Два одломка пренета су сажето и обележена.",
+    "notes_en": [
+      {
+        "term": "Radnik",
+        "note": "A socialist newspaper in Belgrade founded in 1871, which carried Marković’s early work."
+      },
+      {
+        "term": "Defender of the Constitution Petronijević",
+        "note": "Avram Petronijević (1791–1852), one of the Ustavobranitelji, the political group that opposed Miloš Obrenović’s personal rule and supported constitutional limitations on the prince."
+      },
+      {
+        "term": "Nil Popov's book Serbia and Russia",
+        "note": "Nil Aleksandrovich Popov (1833–1891), Russian historian; his Serbia and Russia (Russian original, 1869) treated relations between Russia and the Serbian Principality."
+      },
+      {
+        "term": "the Vožd",
+        "note": "The title meaning leader, especially applied to Karađorđe Petrović (1762–1817), leader of the First Serbian Uprising from 1804."
+      },
+      {
+        "term": "Serbian Revolution",
+        "note": "The upheavals beginning in 1804 that ended direct Ottoman rule and gradually secured autonomy for the Serbian Principality. Here Marković stresses their social, not merely political, significance."
+      },
+      {
+        "term": "Leopold Ranke",
+        "note": "Leopold von Ranke (1795–1886), German historian whose Die serbische Revolution (1829) drew upon information and documents provided by Vuk Karadžić."
+      },
+      {
+        "term": "raya",
+        "note": "Ottoman reaya: tax-paying subjects, a term especially associated in this Balkan context with Christian peasants. Its historical legal usage was more complex than Marković’s simplified account."
+      },
+      {
+        "term": "timars and spahiluks",
+        "note": "Timar was a conditional revenue assignment supporting an Ottoman cavalryman (spahi); spahiluk denotes his revenue-holding district. Rights varied historically."
+      },
+      {
+        "term": "pashaluks",
+        "note": "Provinces governed by pashas; the Belgrade Pashaluk was administered as the Smederevo Sanjak."
+      },
+      {
+        "term": "district knezes",
+        "note": "Knez was the title of an elected or recognised local Serbian leader under Ottoman administration; the district (nahiye) was an administrative subdivision."
+      },
+      {
+        "term": "musellims",
+        "note": "Musellim or mütesellim: a local governor or executive deputy, commonly appointed by a provincial pasha."
+      },
+      {
+        "term": "Sheikh al-Islam",
+        "note": "Şeyhülislam, the highest authority of the Ottoman religious-legal hierarchy. Divan refers to the imperial council."
+      },
+      {
+        "term": "all Mohammedans",
+        "note": "The work presents a nineteenth-century polemic and uses a period term for Muslims. Its blanket descriptions of Ottoman legal, administrative and religious relations should not be treated as a comprehensive historical account."
+      },
+      {
+        "term": "hajduks",
+        "note": "Outlaws or irregular armed bands in the Balkans; they are often represented in Serbian oral tradition as popular defenders against Ottoman rule."
+      },
+      {
+        "term": "berats",
+        "note": "Ottoman documents granting an appointment, title or privilege."
+      },
+      {
+        "term": "oborknez",
+        "note": "A senior knez, a Serbian local leader whose jurisdiction extended over multiple communities or districts."
+      },
+      {
+        "term": "dahijas",
+        "note": "Four rebellious Janissary leaders who seized control of the Belgrade Pashaluk in the early nineteenth century. Their regime precipitated the uprising of 1804."
+      },
+      {
+        "term": "Serbian Patriarchate",
+        "note": "The restored Patriarchate of Peć, abolished by the Ottoman authorities in 1766; its dioceses came under the Patriarchate of Constantinople."
+      },
+      {
+        "term": "dimnica",
+        "note": "A household levy, literally associated with the hearth or chimney; church authorities levied it on families."
+      },
+      {
+        "term": "zadruga",
+        "note": "A traditional extended-family household with common property and shared labour, historically found among South Slavs and other Balkan peoples. Marković distinguishes it from the modern co-operative."
+      },
+      {
+        "term": "moba",
+        "note": "Voluntary communal labour mobilised for an urgent task, commonly harvesting or construction; the host provides food and drink rather than wages."
+      },
+      {
+        "term": "pozajmica",
+        "note": "An arrangement of reciprocal labour on loan between households; the work furnished is repaid at an agreed equivalent."
+      },
+      {
+        "term": "spreg",
+        "note": "Co-operative pooling of draught animals, particularly for ploughing, which enabled households with insufficient oxen to work their fields."
+      },
+      {
+        "term": "Austria-Hungary",
+        "note": "The Dual Monarchy was constituted only in 1867; Marković uses the contemporary name retrospectively for the Habsburg Monarchy in earlier centuries."
+      },
+      {
+        "term": "starešinstvo",
+        "note": "Authority of the household elder or senior, from Serbian stariji (older). The author connects the term with the customary principle of age-based authority."
+      },
+      {
+        "term": "mothers-in-law",
+        "note": "The Serbian original refers specifically to a husband’s mother (svekrva); a married woman traditionally entered her husband’s family household."
+      },
+      {
+        "term": "civil law",
+        "note": "The Serbian Civil Code of 1844, drawn up under Jovan Hadžić, incorporated aspects of Austrian civil law and regulated property and household relations."
+      },
+      {
+        "term": "bačijanje",
+        "note": "Seasonal collective pastoral production, in which livestock were grazed together and milk output allocated among households. The practice took its name from bačija, a mountain dairy or sheepfold."
+      },
+      {
+        "term": "M. Milićević",
+        "note": "Milan Đ. Milićević (1831–1908), Serbian ethnographer and writer, whose travel and ethnographic works document nineteenth-century rural life."
+      },
+      {
+        "term": "Military Frontier",
+        "note": "The Habsburg fortified frontier zone administered directly by military authorities; family household property was subject to special regulations."
+      },
+      {
+        "term": "communism",
+        "note": "Marković uses the word in the sense of communally owned property and shared labour and consumption, rather than to denote a later political party or state system."
+      },
+      {
+        "term": "povojnica",
+        "note": "Gifts, often food, brought to a household after childbirth; a traditional form of practical assistance to the mother and family."
+      },
+      {
+        "term": "slavas",
+        "note": "Slava is the annual family celebration of its patron saint, a Serbian Orthodox tradition commonly involving a meal and the gathering of relatives and neighbours."
+      },
+      {
+        "term": "zavetinas",
+        "note": "Communal or village vows and annual religious observances, often connected with a patron saint and prayers for crops or protection from misfortune."
+      },
+      {
+        "term": "never either prostitution",
+        "note": "This idealisation of pre-industrial Serbian society reflects Marković’s contrast with industrial capitalism; it is not evidence that prostitution or destitution were absent."
+      },
+      {
+        "term": "Tsar of Muscovy",
+        "note": "The original car moskovski is the traditional Serbian designation used here for the Russian emperor; the empire’s court was then in St Petersburg."
+      },
+      {
+        "term": "extended household",
+        "note": "The zadruga was an extended family household sharing labour, property and economic responsibilities."
+      },
+      {
+        "term": "moba and pozajmica",
+        "note": "Moba was collective reciprocal assistance with labour; pozajmica denoted forms of lending or reciprocal borrowing in the rural community."
+      },
+      {
+        "term": "slava and zavetina",
+        "note": "Slava is a family's annual patron-saint celebration; zavetina is a communal votive feast, often observed by a village."
+      },
+      {
+        "term": "Ranke",
+        "note": "Leopold von Ranke (1795–1886), whose Die serbische Revolution (1829) drew on Vuk Karadžić's testimony and materials."
+      },
+      {
+        "term": "rayah",
+        "note": "Ottoman reaya, the tax-paying subject population. In the nineteenth-century Balkan usage here, especially Christian peasants. Marković's ethnic and class generalizations are historically specific polemical claims."
+      },
+      {
+        "term": "sworn brotherhood",
+        "note": "Pobratimstvo, a custom creating an honorary kinship bond between persons who are not brothers by birth."
+      },
+      {
+        "term": "The Serbian people simply sought to exterminate the Turks.",
+        "note": "Marković's historical argument uses ethnic collective language and describes retaliatory violence. This is the author's nineteenth-century interpretation, not an endorsement or a characterization of every member of either population."
+      },
+      {
+        "term": "Freikorps",
+        "note": "Serbian volunteer formations in Habsburg service, particularly in the Austro-Ottoman war of 1788–1791."
+      },
+      {
+        "term": "Belgrade Pashalik",
+        "note": "The territory also called the Sanjak of Smederevo, which became the core of the emerging Serbian Principality."
+      },
+      {
+        "term": "subashas",
+        "note": "Ottoman local administrators or police officials (subaşı); kadis (kadı) were judges."
+      },
+      {
+        "term": "Dositej",
+        "note": "Dositej Obradović (c. 1739–1811), Enlightenment writer and educator, appointed the first minister of education of insurgent Serbia in 1811."
+      },
+      {
+        "term": "Šumadija",
+        "note": "Central Serbian region, a heartland of the uprising begun in 1804."
+      },
+      {
+        "term": "aga",
+        "note": "An Ottoman title applied in various contexts to officials, military officers and local notables."
+      },
+      {
+        "term": "Ćurčija",
+        "note": "Đorđe Ćurčija, also called Đorđe Obradović, an early uprising leader. Veljko here is Hajduk Veljko Petrović."
+      },
+      {
+        "term": "F. Višnjić",
+        "note": "Filip Višnjić (1767–1834), a gusle singer and composer of epic poems about the uprising; these phrases invoke the epic beginning of the revolt."
+      },
+      {
+        "term": "Cyprien Robert",
+        "note": "Cyprien Robert (1807–c. 1857), French scholar who wrote Les Slaves de Turquie, on the Christian peoples of the Ottoman Empire."
+      },
+      {
+        "term": "Supreme Leader",
+        "note": "Translation of vrhovni vožd, the title applied to Karađorđe Petrović, leader of the First Serbian Uprising."
+      },
+      {
+        "term": "Milenko and Petar",
+        "note": "Milenko Stojković and Petar Dobrnjac, prominent commanders and opponents of Karađorđe's centralizing authority; both were forced into exile in 1811."
+      },
+      {
+        "term": "spahi",
+        "note": "An Ottoman holder of assigned revenue rights (often linked to cavalry service), to whom villagers owed dues."
+      },
+      {
+        "term": "Vojvoda Luka Lazarević",
+        "note": "Luka Lazarević (1774–1852), commander in the First Serbian Uprising."
+      },
+      {
+        "term": "The Governing Serbian Council",
+        "note": "Vuk Stefanović Karadžić's history of the Praviteljstvujušči sovjet, the Governing Serbian Council founded in 1805."
+      },
+      {
+        "term": "Archpriest Matija Nenadović",
+        "note": "Matija Nenadović (1777–1854), an uprising leader, diplomat and the first president of the Governing Council."
+      },
+      {
+        "term": "Boža Grujović",
+        "note": "Božidar Grujović (born Teodor Filipović, 1776–1807), jurist educated in the Habsburg lands and secretary of the first Serbian Governing Council."
+      },
+      {
+        "term": "nahija",
+        "note": "An Ottoman administrative district, retained as a unit of Serbian administration during the early uprising."
+      },
+      {
+        "term": "Borak",
+        "note": "The assembly at Veliki Borak in August 1805 is associated with the establishment of the Governing Serbian Council."
+      },
+      {
+        "term": "ministries",
+        "note": "The Serbian term popečiteljstvo, an early executive department; in 1811 the Council was reorganized into six such departments."
+      },
+      {
+        "term": "House of Habsburg",
+        "note": "Marković invokes the traditional Swiss confederate struggle against Habsburg overlordship as an analogy for development from rural communal organization toward republican institutions."
+      },
+      {
+        "term": "V. Karadžić",
+        "note": "Vuk Stefanović Karadžić (1787–1864), philologist and chronicler of the Serbian uprisings."
+      },
+      {
+        "term": "Karađorđe",
+        "note": "Đorđe Petrović (1762–1817), known as Karađorđe, leader of the First Serbian Uprising of 1804–1813."
+      },
+      {
+        "term": "household community",
+        "note": "The zadruga was a South Slavic extended-family household sharing property, labour and economic responsibilities; it was distinct from the wider village commune (opština)."
+      },
+      {
+        "term": "kmetovi",
+        "note": "The kmetovi in this passage were local village elders acting as arbitrators. The term does not mean a serf here."
+      },
+      {
+        "term": "district princes",
+        "note": "The nahijski knezovi were Serbian district leaders under Ottoman rule. A nahija was an Ottoman administrative division."
+      },
+      {
+        "term": "kadi",
+        "note": "The Ottoman judge (kadı), exercising judicial authority under Islamic and imperial law."
+      },
+      {
+        "term": "vojvoda Moler",
+        "note": "Petar Nikolajević Moler (1775–1816), a commander and political figure of the First and Second Serbian Uprisings. Matija is Archpriest Matija Nenadović."
+      },
+      {
+        "term": "hajduks of Užice",
+        "note": "Hajduks were armed men living outside established authority; the term could denote insurgents against Ottoman power or outlaw groups. Užice is a town and region in western Serbia."
+      },
+      {
+        "term": "Council",
+        "note": "The Praviteljstvujušči sovjet, the Governing Council of Serbia established in 1805 during the First Serbian Uprising."
+      },
+      {
+        "term": "judicial districts",
+        "note": "The original kadiluk refers to the territorial jurisdiction of an Ottoman kadi (judge)."
+      },
+      {
+        "term": "Little Christmas",
+        "note": "Mali Božić is the feast of St Basil, celebrated on 14 January by the modern civil calendar (1 January in the Julian calendar)."
+      },
+      {
+        "term": "Vožd",
+        "note": "The title of Karađorđe Petrović, leader of the First Serbian Uprising (1804–1813). The word denotes a supreme leader or commander."
+      },
+      {
+        "term": "Maraşlı Ali Pasha",
+        "note": "The Ottoman governor who negotiated the settlement with Miloš Obrenović after the Second Serbian Uprising of 1815."
+      },
+      {
+        "term": "pashalik",
+        "note": "An Ottoman provincial territory governed by a pasha. The Belgrade Pashalik formed the territorial core of the emerging Serbian principality."
+      },
+      {
+        "term": "spahiluks and timars",
+        "note": "Ottoman arrangements for holding rights to revenue and obligations attached to land. Spahis held such revenue rights, often in return for military service."
+      },
+      {
+        "term": "reaya",
+        "note": "Raja in the Serbian text, from Ottoman reâyâ: the tax-paying subject population, as opposed to privileged members of the governing and military classes."
+      },
+      {
+        "term": "muselim",
+        "note": "An Ottoman deputy administrator or governor, acting locally on behalf of the pasha."
+      },
+      {
+        "term": "hatt-i sharif of 1793",
+        "note": "An imperial rescript issued by the Sultan. Ottoman concessions associated with 1793–1794 regulated Serbian local administration and tribute in the Belgrade Pashalik."
+      },
+      {
+        "term": "firman",
+        "note": "A formal decree or order issued in the name of the Ottoman Sultan."
+      },
+      {
+        "term": "Bekir Pasha",
+        "note": "The Ottoman representative sent to mediate during the First Serbian Uprising; the author contrasts the terms negotiated in 1804 with those following the Second Uprising."
+      },
+      {
+        "term": "Porte",
+        "note": "The Sublime Porte, meaning the central government of the Ottoman Empire."
+      },
+      {
+        "term": "groschen",
+        "note": "The Serbian groš, a monetary unit associated with the Ottoman kuruş. The amount later printed as 2,300.00 in the current OCR is malformed; the exact original figure requires comparison with the 1872 facsimile."
+      },
+      {
+        "term": "Hetaerists",
+        "note": "Members of the Greek revolutionary society Filiki Eteria (Society of Friends), which sought independence from Ottoman rule."
+      },
+      {
+        "term": "Defenders of the Constitution",
+        "note": "The Ustavobranitelji, the elite opposition to the personal rule of Miloš Obrenović, later associated with the constitutional government established in 1838."
+      },
+      {
+        "term": "Đak's Rebellion",
+        "note": "The popular uprising against the Serbian administration in 1825, identified with Miloje Popović Đak."
+      },
+      {
+        "term": "Mileta's Rebellion",
+        "note": "The movement against the arbitrary rule of Miloš in 1835, led by Mileta Radojković, which preceded the granting of the Sretenje Constitution."
+      },
+      {
+        "term": "Captain Golub",
+        "note": "The captain is Golub Petrović, a Serbian official in the early principality."
+      },
+      {
+        "term": "Wallachia",
+        "note": "The Danubian principality north of the river, now part of Romania, then autonomous under Ottoman suzerainty."
+      },
+      {
+        "term": "Stroganov",
+        "note": "Grigory Alexandrovich Stroganov, Russian diplomat and ambassador to the Ottoman Empire in 1816–1821."
+      },
+      {
+        "term": "Convention of Akkerman",
+        "note": "The Russo-Ottoman agreement of 1826, which reaffirmed earlier commitments concerning Serbia and the Danubian principalities."
+      },
+      {
+        "term": "peace terms of Adrianople",
+        "note": "The Treaty of Adrianople (Edirne) of 1829, following the Russo-Ottoman War, required the Ottoman Empire to honour autonomy provisions."
+      },
+      {
+        "term": "Treaty of Bucharest",
+        "note": "The Russo-Ottoman treaty of 1812. Its Article 8 provided for certain arrangements and privileges for the Serbs."
+      },
+      {
+        "term": "Ali Pasha in Ioannina",
+        "note": "Ali Pasha of Tepelena, the powerful Ottoman provincial ruler centred in Ioannina who sought greater independence from the Sultan."
+      },
+      {
+        "term": "Husein Kapetan",
+        "note": "Husein Gradaščević, known as Husein-kapetan, leader of the movement for Bosnian autonomy in 1831–1832."
+      },
+      {
+        "term": "berat of 1830",
+        "note": "An Ottoman patent of appointment; the 1830 berat formally recognised the hereditary princely dignity of Miloš Obrenović, accompanying the imperial rescript that confirmed Serbian autonomy."
+      },
+      {
+        "term": "Mileta Radojković",
+        "note": "Knez Mileta Radojković (1778–1852), a district leader associated with the political movement that forced Prince Miloš to accept a constitution in 1835."
+      },
+      {
+        "term": "Davidović's Constitution",
+        "note": "The Candlemas Constitution (Sretenjski ustav), drafted chiefly by Dimitrije Davidović (1789–1838), was adopted in 1835 and quickly suspended under diplomatic pressure."
+      },
+      {
+        "term": "Constantinople Constitution of 1839",
+        "note": "Marković refers to the Ottoman constitutional charter issued in December 1838 and put into effect in 1839."
+      },
+      {
+        "term": "Constitution of 1868",
+        "note": "The Serbian source gives 1868; the Regency Constitution was formally enacted in 1869."
+      },
+      {
+        "term": "Vidovdan",
+        "note": "A Belgrade political newspaper, not the later constitutional designation associated with the Kingdom of Serbs, Croats and Slovenes."
+      },
+      {
+        "term": "serdars",
+        "note": "District or regional chiefs, a title inherited from the earlier Balkan administrative and military hierarchy."
+      },
+      {
+        "term": "the Porte",
+        "note": "The Ottoman central government; the name refers to the Sublime Porte in Constantinople."
+      },
+      {
+        "term": "the Defenders of the Constitution",
+        "note": "Ustavobranitelji, the group that sought to limit the power of the Obrenović princes through a State Council and governed Serbia principally from 1842 to 1858."
+      },
+      {
+        "term": "Petronijević's defence",
+        "note": "Avram Petronijević (1791–1852), a prominent Constitutionalist and minister of the principality."
+      },
+      {
+        "term": "kadis",
+        "note": "Ottoman judges who administered Islamic law and exercised other local administrative functions."
+      },
+      {
+        "term": "subashis",
+        "note": "Ottoman local administrative or police officers; functions varied according to region and period."
+      },
+      {
+        "term": "Hatt-i Sharif",
+        "note": "An imperial rescript of the Ottoman sultan; the acts of 1830 and 1838 recognized and regulated the autonomous Serbian Principality."
+      },
+      {
+        "term": "Karađorđević",
+        "note": "Alexander Karađorđević (1806–1885), prince from 1842 to 1858, son of the leader of the First Serbian Uprising."
+      },
+      {
+        "term": "Nil Popov",
+        "note": "Nil Aleksandrovich Popov (1833–1891), Russian historian and author of Serbia and Russia, whose work Marković quotes at length."
+      },
+      {
+        "term": "Swabians",
+        "note": "In nineteenth-century Serbia Švabe commonly referred broadly to immigrants from the Habsburg lands, even when they were ethnically Serbian."
+      },
+      {
+        "term": "Matija Ban",
+        "note": "Matija Ban (1818–1903), Dubrovnik-born Serbian writer, educator and political activist."
+      },
+      {
+        "term": "Assembly of St Peter's Day",
+        "note": "Petrovska skupština, a national assembly named after the Orthodox feast of Saints Peter and Paul."
+      },
+      {
+        "term": "magistrate-knezes",
+        "note": "Lay local leaders serving in the early Serbian magistracies; they had limited access to formal legal training."
+      },
+      {
+        "term": "Vračar government",
+        "note": "A reference to the political upheaval in 1842 associated with the removal of Prince Mihailo Obrenović and the installation of Alexander Karađorđević."
+      },
+      {
+        "term": "Aromanians",
+        "note": "The Serbian name Cincari refers to Aromanians, a Romance-speaking Balkan population significant in nineteenth-century urban trade and crafts."
+      },
+      {
+        "term": "Austrian jurists",
+        "note": "Many Serbian officials and jurists were Serbs educated in the Habsburg lands. The Serbian Civil Code of 1844, drafted chiefly by Jovan Hadžić, drew substantially on the Austrian civil code."
+      },
+      {
+        "term": "spahi holdings",
+        "note": "Ottoman military-revenue assignments, commonly called spahiluks in Serbian; spahis were the holders of such rights."
+      },
+      {
+        "term": "corvée labour",
+        "note": "Compulsory unpaid labour owed to a landholder, local authority or the state; Serbian kuluk retained several usages."
+      },
+      {
+        "term": "single-family household",
+        "note": "Inokosna porodica, a household distinct from the larger joint zadruga."
+      },
+      {
+        "term": "goat-hair weavers",
+        "note": "Mutavdžije traditionally made coarse textiles, sacks, ropes and similar articles from goat hair."
+      },
+      {
+        "term": "fulling of cloth",
+        "note": "A process of cleansing and thickening woven wool, often performed in water-powered fulling mills in the Balkans."
+      },
+      {
+        "term": "Krivi Vir",
+        "note": "A village in eastern Serbia, used here in ironic contrast with major European commercial centres."
+      },
+      {
+        "term": "Pest and Győr",
+        "note": "Two Hungarian commercial centres within the Habsburg monarchy; Pest formed part of Budapest from 1873."
+      },
+      {
+        "term": "velvet libade",
+        "note": "A libade was a short, often richly embroidered women's jacket characteristic of nineteenth-century Serbian urban dress."
+      },
+      {
+        "term": "twenty ducats",
+        "note": "The transcription reads ‘20 #’; the sign conventionally denotes ducats in accounting, but the printed symbol has not been independently collated here."
+      },
+      {
+        "term": "opanci",
+        "note": "Traditional Balkan leather footwear, usually made with a pointed or rounded toe and leather straps."
+      },
+      {
+        "term": "petty-merchant morality",
+        "note": "Marković's polemical ćíftinski moral characterizes the pursuit of profit in commercial exchange rather than personal earning through productive labour."
+      },
+      {
+        "term": "great French Revolution",
+        "note": "The French Revolution began in 1789. Marković presents its political principles from a nineteenth-century socialist perspective."
+      },
+      {
+        "term": "guilds",
+        "note": "The Serbian esnaf denotes an organised craft guild; in Ottoman and neighbouring urban economies these corporations regulated entry into trades and professional practices."
+      },
+      {
+        "term": "by the “grace of God”",
+        "note": "A traditional European formula of royal legitimacy, claiming authority derived from God rather than a popular mandate."
+      },
+      {
+        "term": "Swiss constitution",
+        "note": "Marković was writing in 1872, when the Swiss Federal Constitution of 1848 was in force. A comprehensive revision followed in 1874."
+      },
+      {
+        "term": "executors of state power",
+        "note": "Marković's expression encompasses officials and agents of the administration as a class, not merely members of the executive branch in the modern constitutional sense."
+      },
+      {
+        "term": "Russian commune",
+        "note": "The obshchina or mir was the Russian village commune, with varying forms of communal tenure and responsibility."
+      },
+      {
+        "term": "artels",
+        "note": "Russian cooperative associations (arteli) of workers, traditionally pooling labour, resources or earnings."
+      },
+      {
+        "term": "Ural Cossacks",
+        "note": "Cossack communities of the Ural River area; their common fishing rights and communal economic practices attracted nineteenth-century socialist interest."
+      },
+      {
+        "term": "Great Russian commune",
+        "note": "Great Russian was a nineteenth-century ethnographic term distinguishing the Russian population of central and northern Russia from other East Slavic groups."
+      },
+      {
+        "term": "St Peter's Day Assembly",
+        "note": "Petrovska skupština, an assembly held on or around the Orthodox feast of Saints Peter and Paul. Marković's reference concerns the desire to limit the influence of incoming officials in the early Serbian state."
+      },
+      {
+        "term": "Austria",
+        "note": "The Habsburg lands, whence educated Serbs and other specialists moved to the developing Serbian principality."
+      },
+      {
+        "term": "holders of berats or kaymakams",
+        "note": "A berat was an Ottoman official patent or charter; a kaymakam was a deputy or district governor. Marković refers to the aspiration of early Serbian leaders to establish their authority through Ottoman-recognised titles."
+      },
+      {
+        "term": "rightless rayah",
+        "note": "Rayah (reaya) was an Ottoman term for tax-paying subjects, often used in Serbian historical writing particularly for the subjugated Christian population. The author uses it polemically for the political subordination of citizens after liberation."
+      },
+      {
+        "term": "Prince Karađorđević",
+        "note": "Aleksandar Karađorđević, Prince of Serbia from 1842 to 1858, son of Karađorđe. Marković is writing as a contemporary political critic, and his personal characterisations are polemical."
+      },
+      {
+        "term": "Society of Serbian Youth",
+        "note": "Družina mladeži srpske, a student and intellectual association established in Belgrade in 1847; its literary publication Neven sloge appeared in 1848."
+      },
+      {
+        "term": "St Peter's Day National Assembly",
+        "note": "The Petrovdan Assembly of 1848; the Serbian calendar commemorates the Apostles Peter and Paul on 29 June (Julian), corresponding to 11 July in the nineteenth century."
+      },
+      {
+        "term": "Second Uprising",
+        "note": "The Second Serbian Uprising began in 1815, led by Miloš Obrenović, and initiated the process of negotiated autonomy within the Ottoman Empire."
+      },
+      {
+        "term": "Assembly of 1858",
+        "note": "The St Andrew’s Day Assembly of 1858 deposed Aleksandar Karađorđević and restored Miloš Obrenović to the Serbian throne."
+      },
+      {
+        "term": "imperial hatti-sherif of 1838",
+        "note": "The Ottoman imperial decree granting Serbia a constitution in 1838, often called the Turkish Constitution (Turski ustav), established a Council intended to constrain the prince."
+      },
+      {
+        "term": "Transfiguration Assembly",
+        "note": "Preobraženska skupština, held in Kragujevac in 1861, enacted organic laws which substantially strengthened Prince Mihailo’s authority."
+      },
+      {
+        "term": "Prince Mihailo",
+        "note": "Mihailo Obrenović, son of Miloš, ruled Serbia in 1839–42 and again in 1860–68."
+      },
+      {
+        "term": "Mr Marinović",
+        "note": "Jovan Marinović (1821–1893), Serbian diplomat and politician; President of the Council of State and subsequently Prime Minister."
+      },
+      {
+        "term": "Constitution of 1869",
+        "note": "The so-called Regency Constitution (Namesnički ustav) adopted after Mihailo’s death and during Milan Obrenović’s minority, established a more regular legislative role for the National Assembly without introducing full parliamentary government."
+      },
+      {
+        "term": "Lassalle",
+        "note": "Ferdinand Lassalle (1825–1864), German socialist writer; in his 1862 lecture on constitutional questions he argued that constitutions rest upon actual relations of power."
+      },
+      {
+        "term": "Greater Serbia",
+        "note": "Marković uses this term for the specific dynastic and centralising territorial policy he is criticising; he contrasts it with a federation of equal communities and peoples."
+      },
+      {
+        "term": "Greater Sardinia",
+        "note": "The Kingdom of Sardinia-Piedmont became the nucleus of the Italian unification completed in stages during the 1860s; Prussia similarly led German unification in 1871."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "A historical Serbian political and geographical term of this period for Ottoman territories associated with medieval Serbian statehood, particularly Kosovo and adjacent regions; it is not a contemporary administrative name."
+      },
+      {
+        "term": "Eastern Question",
+        "note": "The nineteenth-century diplomatic designation for problems arising from Ottoman decline and the competing claims of Balkan peoples and European powers."
+      },
+      {
+        "term": "firmans and hatti-sherifs",
+        "note": "A firman was an Ottoman sovereign’s written decree; a hatti-sherif was an imperial rescript carrying the Sultan’s authoritative sanction."
+      },
+      {
+        "term": "Šumadija principality",
+        "note": "Šumadija is the central Serbian region that formed the core of the autonomous principality. Marković uses the expression critically to distinguish that state from a broader emancipated society."
+      },
+      {
+        "term": "two dynasties",
+        "note": "The Obrenović dynasty ruled Serbia in 1872 and the Petrović-Njegoš dynasty ruled Montenegro. The figures given in the ensuing discussion are contemporary estimates and do not describe present-day populations."
+      },
+      {
+        "term": "Cavour or Bismarck",
+        "note": "Camillo Benso, Count of Cavour (1810–1861), and Otto von Bismarck (1815–1898), the statesmen associated with Italian and German unification respectively; the author criticises imitation of their dynastic state-building."
+      },
+      {
+        "term": "federation of communes, counties and states",
+        "note": "Marković proposes a federation built from self-governing communes and larger territorial associations, rather than the incorporation of peoples into a single dynastic state."
+      },
+      {
+        "term": "N. Popov",
+        "note": "Nikolai A. Popov (1833–1891), Russian historian and author of Serbia and Russia, an important contemporary historical source for Marković."
+      },
+      {
+        "term": "Davidović",
+        "note": "Dimitrije Davidović (1789–1838), editor, diplomat and principal drafter of Serbia’s Sretenje Constitution of 1835."
+      },
+      {
+        "term": "rudimentary organ",
+        "note": "Marković uses this contemporary anatomical analogy to illustrate an institution that no longer performs a function. Modern biology recognises functional lungs in lungfish and other air-breathing fishes."
+      }
+    ]
   },
   {
     "id": "T293",
