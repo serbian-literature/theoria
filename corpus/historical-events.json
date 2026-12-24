@@ -558,6 +558,24 @@
     "region": "World"
   },
   {
+    "year": 1890,
+    "scope": "sr",
+    "event_sr": "Prvi savremeni popis stanovništva u Srbiji",
+    "event_en": "First modern population census in Serbia",
+    "source_url": "https://www.stat.gov.rs/sr-Latn/o-nama/history",
+    "source_label": "Republički zavod za statistiku",
+    "region": "Serbia"
+  },
+  {
+    "year": 1890,
+    "scope": "world",
+    "event_sr": "Vilhelm II smenjuje Ota fon Bizmarka",
+    "event_en": "Wilhelm II dismisses Otto von Bismarck",
+    "source_url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/introduction",
+    "source_label": "German History in Documents and Images",
+    "region": "World"
+  },
+  {
     "year": 1891,
     "scope": "sr",
     "event_sr": "Početak elektrifikacije Beograda i ugovor o izgradnji tramvajske mreže",
@@ -969,6 +987,24 @@
     "event_en": "The Panama Canal opens",
     "source_url": "https://pancanal.com/en/end-of-the-construction/",
     "source_label": "Panama Canal Authority",
+    "region": "World"
+  },
+  {
+    "year": 1915,
+    "scope": "sr",
+    "event_sr": "Povlačenje srpske vojske i stanovništva preko Albanije",
+    "event_en": "Retreat of the Serbian army and civilians through Albania",
+    "source_url": "https://iicbelgrado.esteri.it/sr/gli_eventi/calendario/preko-mora-spasavanje-1915-16-prica-o-italijansko-srpskom-prijateljstvu/",
+    "source_label": "Italian Cultural Institute, Belgrade",
+    "region": "Serbia"
+  },
+  {
+    "year": 1915,
+    "scope": "world",
+    "event_sr": "Italija ulazi u Prvi svetski rat",
+    "event_en": "Italy enters the First World War",
+    "source_url": "https://vive.cultura.gov.it/en/central-museum-risorgimento/history/museum-risorgimento-includes-great-war",
+    "source_label": "Central Museum of the Risorgimento",
     "region": "World"
   },
   {

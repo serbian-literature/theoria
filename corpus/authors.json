@@ -2172,5 +2172,261 @@
       "extract_note_sr": "Енглески превод кратког одломка из наведеног извора.",
       "extract_note_en": "English translation of a short extract from the cited source."
     }
+  },
+  {
+    "author": "Nikodim Milaš",
+    "birth": "1845",
+    "death": "1915",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/milas-nikodim/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/milas-nikodim/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Епископ, канониста и историчар (црквено право).",
+      "source_url": "https://www.sanu.ac.rs/clan/milas-nikodim/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "biography_en": {
+      "text": "Bishop, canonist and historian (canon law).",
+      "source_url": "https://www.sanu.ac.rs/clan/milas-nikodim/",
+      "source_label": "Serbian Academy of Sciences and Arts",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:NikodimMilas.jpg",
+    "portrait_credit_sr": "Фотографија с краја XIX века, непознати аутор.",
+    "portrait_credit_en": "Photograph from the end of the nineteenth century, unknown photographer."
+  },
+  {
+    "author": "Milan Grol",
+    "birth": "1876",
+    "death": "1952",
+    "lifespan_source_url": "https://www.narodnopozoriste.rs/lat/vesti/u-muzeju-narodnog-pozorista-promovisana-knjiga-o-milanu-grolu",
+    "biography_links": [
+      {
+        "url": "https://www.narodnopozoriste.rs/lat/vesti/u-muzeju-narodnog-pozorista-promovisana-knjiga-o-milanu-grolu",
+        "label_sr": "Народно позориште у Београду",
+        "label_en": "National Theatre in Belgrade"
+      }
+    ],
+    "biography_sr": {
+      "text": "Српски књижевник, политичар и дугогодишњи драматург и управник Народног позоришта у Београду.",
+      "source_url": "https://www.narodnopozoriste.rs/lat/vesti/u-muzeju-narodnog-pozorista-promovisana-knjiga-o-milanu-grolu",
+      "source_label": "Народно позориште у Београду",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "biography_en": {
+      "text": "Serbian writer, politician and long-serving dramaturg and director of the National Theatre in Belgrade.",
+      "source_url": "https://www.narodnopozoriste.rs/lat/vesti/u-muzeju-narodnog-pozorista-promovisana-knjiga-o-milanu-grolu",
+      "source_label": "National Theatre in Belgrade",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Milan_Grol.jpg",
+    "portrait_path": "art/authors/milan-grol.jpg",
+    "portrait_credit_sr": "Непознати аутор, до 1928; Дигитална библиотека Словеније (P6VWJ59N).",
+    "portrait_credit_en": "Unknown photographer, by 1928; Digital Library of Slovenia (P6VWJ59N).",
+    "portrait_credit": "Unknown photographer, by 1928; Digital Library of Slovenia (P6VWJ59N)."
+  },
+  {
+    "author": "Nedeljko Košanin",
+    "birth": "1874",
+    "death": "1934",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/kosanin-nedeljko/",
+    "biography_links": [
+      {
+        "url": "https://nhmbeo.rs/nedeljko-kosanin-1874-1934/?pismo=lat",
+        "label_sr": "Природњачки музеј у Београду",
+        "label_en": "Natural History Museum, Belgrade"
+      }
+    ],
+    "biography_sr": {
+      "text": "Један од најистакнутијих српских ботаничара и пионира биолошке науке у Србији.",
+      "source_url": "https://nhmbeo.rs/nedeljko-kosanin-1874-1934/?pismo=lat",
+      "source_label": "Природњачки музеј у Београду",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "biography_en": {
+      "text": "One of the most distinguished Serbian botanists and pioneers of biological science in Serbia.",
+      "source_url": "https://nhmbeo.rs/nedeljko-kosanin-1874-1934/?pismo=lat",
+      "source_label": "Natural History Museum, Belgrade",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    }
+  },
+  {
+    "author": "Jevto Dedijer",
+    "birth": "1880",
+    "death": "1918",
+    "lifespan_source_url": "https://snp.org.rs/enciklopedija/?p=2253",
+    "biography_links": [
+      {
+        "url": "https://snp.org.rs/enciklopedija/?p=2253",
+        "label_sr": "Енциклопедија Српског народног позоришта",
+        "label_en": "Encyclopaedia of the Serbian National Theatre"
+      }
+    ],
+    "biography_sr": {
+      "text": "До анексије Босне и Херцеговине 1908. службовао је у Земаљском музеју у Сарајеву.",
+      "source_url": "https://snp.org.rs/enciklopedija/?p=2253",
+      "source_label": "Енциклопедија Српског народног позоришта",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "biography_en": {
+      "text": "Until the annexation of Bosnia and Herzegovina in 1908 he worked at the National Museum in Sarajevo.",
+      "source_url": "https://snp.org.rs/enciklopedija/?p=2253",
+      "source_label": "Encyclopaedia of the Serbian National Theatre",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    }
+  },
+  {
+    "author": "Pavle Čubrović",
+    "birth": "1880",
+    "death": "1942",
+    "lifespan_source_url": "https://nb.rs/wp-content/uploads/2021/09/GLASNIK-2019.pdf#page=52",
+    "biography_links": [
+      {
+        "url": "https://nb.rs/wp-content/uploads/2021/09/GLASNIK-2019.pdf#page=52",
+        "label_sr": "Гласник Народне библиотеке Србије, 2019.",
+        "label_en": "Bulletin of the National Library of Serbia, 2019"
+      }
+    ],
+    "biography_sr": {
+      "text": "Студирао је у Јени и Лајпцигу филозофију, педагогију и економске науке.",
+      "source_url": "https://nb.rs/wp-content/uploads/2021/09/GLASNIK-2019.pdf#page=52",
+      "source_label": "Гласник Народне библиотеке Србије, 2019.",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "biography_en": {
+      "text": "He studied philosophy, pedagogy and economics in Jena and Leipzig.",
+      "source_url": "https://nb.rs/wp-content/uploads/2021/09/GLASNIK-2019.pdf#page=52",
+      "source_label": "Bulletin of the National Library of Serbia, 2019",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    }
+  },
+  {
+    "author": "Boško St. Petrović",
+    "birth": "1869",
+    "death": "1913",
+    "lifespan_source_url": "https://sr.wikisource.org/wiki/Аутор:Бошко_Ст._Петровић",
+    "biography_links": [
+      {
+        "url": "https://sr.wikisource.org/wiki/Аутор:Бошко_Ст._Петровић",
+        "label_sr": "Викизворник",
+        "label_en": "Wikisource"
+      }
+    ],
+    "biography_sr": {
+      "text": "Књижевник, професор гимназије и новинар.",
+      "source_url": "https://sr.wikisource.org/wiki/Аутор:Бошко_Ст._Петровић",
+      "source_label": "Викизворник",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "biography_en": {
+      "text": "Writer, grammar-school teacher and journalist.",
+      "source_url": "https://sr.wikisource.org/wiki/Аутор:Бошко_Ст._Петровић",
+      "source_label": "Wikisource",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    }
+  },
+  {
+    "author": "Dimitrije Gligorić Sokoljanin",
+    "birth": "1869",
+    "death": "1913",
+    "lifespan_source_url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom02.pdf#page=77",
+    "biography_links": [
+      {
+        "url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom02.pdf#page=77",
+        "label_sr": "Српски биографски речник, Матица српска.",
+        "label_en": "Serbian Biographical Dictionary, Matica Srpska"
+      }
+    ],
+    "biography_sr": {
+      "text": "Песник, педагошки писац, учитељ.",
+      "source_url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom02.pdf#page=77",
+      "source_label": "Српски биографски речник, Матица српска.",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "biography_en": {
+      "text": "Poet, educational writer and teacher.",
+      "source_url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom02.pdf#page=77",
+      "source_label": "Serbian Biographical Dictionary, Matica Srpska",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    }
+  },
+  {
+    "author": "Pavle Lagarić",
+    "birth": "1865",
+    "death": "1942",
+    "lifespan_source_url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom05.pdf#page=46",
+    "biography_links": [
+      {
+        "url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom05.pdf#page=46",
+        "label_sr": "Српски биографски речник, Матица српска",
+        "label_en": "Serbian Biographical Dictionary, Matica Srpska"
+      }
+    ],
+    "biography_sr": {
+      "text": "Службеник, писац, публициста (Земун, 17. X 1865 — Земун, 10. VIII 1942).",
+      "source_url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom05.pdf#page=46",
+      "source_label": "Српски биографски речник, Матица српска",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    },
+    "biography_en": {
+      "text": "Civil servant, writer and publicist (Zemun, 17 October 1865 – Zemun, 10 August 1942).",
+      "source_url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom05.pdf#page=46",
+      "source_label": "Serbian Biographical Dictionary, Matica Srpska",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short source extract; English translation where applicable."
+    }
   }
 ]
