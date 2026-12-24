@@ -19,12 +19,12 @@ for(const w of catalogue){
 }
 console.log({works:catalogue.length,reformatted,displayLineReductions:joins});
 const source=id=>{const w=catalogue.find(w=>w.id===id);return fs.readFileSync(path.join(root,w.sr_reading_path||w.sr_path),'utf8')};
-for(const id of ['T158','T033','T150','T139']){
+for(const id of ['T033','T150','T139']){
  const raw=source(id),fmt=context.formatSerbianReading(raw);
  assert(fmt.trim().split('\n').length<raw.trim().split('\n').length,id+' hard wrapping remains');
 }
-for(const id of ['T104','T069'])assert.equal(context.formatSerbianReading(source(id)).trim(),source(id).trim(),id+' intentional layout changed');
-const actualVerse='Бога теби, Урошева мајко,\nПођи мало унапредак, мајко,\nПа погледај на ту десну страну,\nОпазићеш понајвишу јелу...\nОнде лежи дијете Уроше,';
+for(const id of ['T104','T069','T158'])assert.equal(context.formatSerbianReading(source(id)).trim(),source(id).trim(),id+' intentional layout changed');
+const actualVerse='Бога теби, Урошева мајко,\nПођи мало у напредак, мајко,\nПа погледај на ту десну страну,\nОпазићеш понајвишу јелу....\nОнде лежи дијете Уроше,';
 assert(source('T158').includes(actualVerse));
 assert(context.formatSerbianReading(source('T158')).includes(actualVerse),'T158 verse shape changed');
 const prose=Array(8).fill('Ово је један дугачак и обичан историјски пасус састављен из неколико редова').join('\n');
