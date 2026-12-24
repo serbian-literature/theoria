@@ -22299,6 +22299,393 @@
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
   },
   {
+    "id": "T279",
+    "author_sr": "Веселин Чајкановић",
+    "author_latn": "Veselin Čajkanović",
+    "death": 1946,
+    "title_sr": "Људски и животињски полаженик",
+    "title_latn": "Ljudski i životinjski polaženik",
+    "title_en": "The Human and Animal Polaženik",
+    "date_or_collection": "1924",
+    "tier": "Core theory / philology",
+    "category": "Folklore, myth, religious theory",
+    "topic": "Ritual first visitor, comparative folklore and religion",
+    "acquisition_status": "full_text",
+    "status": "Complete manually transcribed source edition and English working translation; independent scholarly review pending.",
+    "quality": "Complete manual transcription of all seven original print pages and both author notes, checked against the 1924 first edition; no modern translation used.",
+    "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, pp.150–156; both original notes p.178 (p.180 errata checked).",
+    "revision_urls": "https://drive.google.com/file/d/1d4GxrydPVPRGGAadSQauao5Iqxa_tY9J/view?usp=sharing",
+    "rights": "Original authored paper first published in 1924; author died in 1946 (life+70 expired in Serbia); first-edition public-domain text, no modern translation or editorial material reproduced. Source facsimile attributed.",
+    "filename": "01 Complete transcriptions/Веселин Чајкановић — Људски и животињски полаженик.txt",
+    "words": 2421,
+    "chars": 13870,
+    "bytes": 24325,
+    "sha256": "b8fac5e3586e4ead6658559882e6d14e02e5ce9072d5b995cc8b5a977b286d4c",
+    "source_sha256": "b8fac5e3586e4ead6658559882e6d14e02e5ce9072d5b995cc8b5a977b286d4c",
+    "sr_path": "corpus/sr/T279.txt",
+    "en_path": "corpus/en/T279.txt",
+    "translation_status": "complete",
+    "editorial_status": "source_edition_collated",
+    "editorial_note": "New direct manual transcription based on the 1924 source pp.150–156; both endnotes on p.178, errata p.180 checked; historical terminology and doubtful readings documented.",
+    "translation_source_sha256": "b8fac5e3586e4ead6658559882e6d14e02e5ce9072d5b995cc8b5a977b286d4c",
+    "translation_attribution": "Complete AI-assisted English working translation, reread against the source-compared Serbian transcription. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "primitive man",
+        "note": "Čajkanović writes within the framework of early twentieth-century comparative religion. His terms “primitive,” “higher” and “lower” reflect historical evolutionist classifications of religion, not an accepted hierarchy of peoples or beliefs today."
+      },
+      {
+        "term": "Hospitality and Theophany",
+        "note": "A separate essay at the beginning of the same 1924 volume, pp.1–24, on the disguised divine guest and traditions of hospitality. Theophany is the manifestation of a god or divine being."
+      },
+      {
+        "term": "highest religions",
+        "note": "The author distinguishes religions on a historical evolutionary scale, a conception characteristic of much scholarship of his period. This hierarchy is retained as his terminology, not endorsed."
+      },
+      {
+        "term": "Psalm 145, 18",
+        "note": "The cited Psalm declares that God is near to those who call upon him sincerely. The Hebrew-based numbering 145 can correspond to 144 in the Septuagint tradition."
+      },
+      {
+        "term": "Castor and Pollux",
+        "note": "The Dioscuri or divine twins in Greek and Roman myth. Roman tradition describes their supernatural assistance at the Battle of Lake Regillus."
+      },
+      {
+        "term": "Lake Regillus",
+        "note": "A legendary early Roman victory over the Latin League, traditionally dated around 496 BCE. The story of divine participation is legendary, not evidence of historical appearances."
+      },
+      {
+        "term": "Saint Demetrius",
+        "note": "The Christian martyr associated with Thessalonica (Solun in Serbian), venerated as the city’s protector; miracle collections recount his intervention in its defence."
+      },
+      {
+        "term": "Thessalonica",
+        "note": "The major Greek city called Solun in Serbian; its cult of Saint Demetrius is prominent in Byzantine and Orthodox tradition."
+      },
+      {
+        "term": "Vuk 2, 21",
+        "note": "Vuk Stefanović Karadžić’s collection of Serbian epic songs, volume 2, song 21, “Sveti Nikola.” Volume and song references follow the 1924 source."
+      },
+      {
+        "term": "fylgja",
+        "note": "Old Norse term for a being that accompanies a person, sometimes appearing as an animal or human figure. Čajkanović uses it comparatively for a supernatural double, not as a native Serbian term."
+      },
+      {
+        "term": "deified",
+        "note": "Deification is the attribution of divine status or powers. Čajkanović’s hypothesis is that certain saints and festival guests represent transformed or deified ancestors."
+      },
+      {
+        "term": "daća",
+        "note": "A traditional funeral or memorial meal for the dead, held in Serbian and related South Slavic customs, with forms varying by region and occasion."
+      },
+      {
+        "term": "sofra",
+        "note": "A low dining table or ritual table, the word borrowed through Ottoman Turkish. Often a portable table or tray at which people sit close to the floor."
+      },
+      {
+        "term": "slava",
+        "note": "The Serbian Orthodox household’s celebration of its patron saint, traditionally passed through the family. Čajkanović interprets the custom in terms of ancestral religion; this is his historical theory, distinct from the Orthodox understanding of the feast."
+      },
+      {
+        "term": "mythical ancestor",
+        "note": "Čajkanović’s interpretation of the household saint as a divinized mythical forebear is his reconstruction of a pre-Christian layer of the slava. It is not a general doctrinal or historical consensus."
+      },
+      {
+        "term": "E. Zb.",
+        "note": "Srpski etnografski zbornik, the Serbian Ethnographic Collection, published by the Serbian Royal Academy. The numbers refer to volumes and pages; Čajkanović’s 1924 book itself is volume XXXI."
+      },
+      {
+        "term": "Medaković, Živ. i Ob.",
+        "note": "Abbreviation for a work on life and customs by Medaković, probably Milan Đ. Medaković’s Život i običaji Crnogoraca; exact reference abbreviation retained from the original."
+      },
+      {
+        "term": "Tsar “Stepan’s”",
+        "note": "Stefan/Stepan, the ruler named in the epic song as Tsar; the epic tradition uses the name and title in conventional poetic forms."
+      },
+      {
+        "term": "Vuk Vrčević",
+        "note": "Vuk Vrčević (1811–1882), collector of South Slavic oral literature and ethnographic customs."
+      },
+      {
+        "term": "Tri glavne nar. svečan.",
+        "note": "Vrčević’s work Tri glavne narodne svečanosti (Three Chief Folk Festivities). The reference 94¹ denotes a note in the cited work, not an original note of this essay."
+      },
+      {
+        "term": "Patron Saint’s Name",
+        "note": "Krсno ime, literally “baptismal name,” here the household's patron saint and its feast, synonymous in many contexts with slava."
+      },
+      {
+        "term": "Saint George",
+        "note": "Christian martyr and saint, a prominent figure in folk legends and a widely venerated household patron saint. His role in the epic is supernatural."
+      },
+      {
+        "term": "ŽSS²",
+        "note": "Milićević, Život Srba seljaka (Life of Serbian Peasants), second edition. Superscript ² is the edition number."
+      },
+      {
+        "term": "Transylvania",
+        "note": "Erdelj in Serbian, the historical region now chiefly within Romania. The cited belief concerns a specific ethnographic report, not all modern Romanians."
+      },
+      {
+        "term": "Sartori",
+        "note": "Paul Sartori (1857–1936), German folklorist and scholar of customs and rituals. The cited article appeared in Archiv für Religionswissenschaft."
+      },
+      {
+        "term": "zadušnice",
+        "note": "Serbian Orthodox days of commemoration of the dead, corresponding to certain memorial Saturdays; regional customs include visiting graves and distributing food."
+      },
+      {
+        "term": "polaženik",
+        "note": "The first ceremonial visitor to the household at Christmas or another auspicious seasonal feast, believed to bring good fortune. Regional variants include položajnik, polažajnik, and animal visitors; retained as a Serbian term throughout."
+      },
+      {
+        "term": "ceremonial bread",
+        "note": "Kolač may mean a loaf or ritual bread rather than a sweet cake. At Christmas and slava, special breads are distinguished by form, ritual use or blessing."
+      },
+      {
+        "term": "Montenegro and the Bay of Kotor",
+        "note": "Vuk Karadžić’s Crna Gora i Boka Kotorska, an account of Montenegro and the Gulf of Kotor, with observations of customary life."
+      },
+      {
+        "term": "divine ancestor",
+        "note": "Čajkanović’s argument is that the customary first visitor embodies an ancestral spirit. The theory is posed as the author’s historical reconstruction and need not be accepted as the sole interpretation of the custom."
+      },
+      {
+        "term": "Indo-Europeans",
+        "note": "The historical linguistic family is used here as a comparative framework for religion. Common ancestry of languages does not imply a uniform religion or culture across all communities."
+      },
+      {
+        "term": "Levač",
+        "note": "A region in central Serbia in which the ethnographic source records walnuts scattered over the visitor."
+      },
+      {
+        "term": "chthonic food",
+        "note": "Chthonic means associated with earth, the underworld or the dead; the author interprets walnuts as a food of ancestral spirits."
+      },
+      {
+        "term": "Godišnjica",
+        "note": "Abbreviated reference to Godišnjica Nikole Čupića, a Serbian scholarly yearbook. The original cited year, volume and pages are retained."
+      },
+      {
+        "term": "honey rakija",
+        "note": "Honey-sweetened fruit brandy. Rakija is a distilled spirit widespread in the Balkans."
+      },
+      {
+        "term": "Saint Nicholas",
+        "note": "The Christian saint traditionally associated with gifts and protection. The comparison is with Germanic or German-speaking Saint Nicholas gift customs; it is not an identification of different personages."
+      },
+      {
+        "term": "Boljevac",
+        "note": "A district in eastern Serbia. The source cites a local customary observance, which should not be generalized to all Serbs."
+      },
+      {
+        "term": "Saint Ignatius’s day",
+        "note": "The feast of Ignatius of Antioch falls on 20 December in the traditional Orthodox calendar; the 1924 text specifically prints 21 December. The stated date is retained rather than silently altered; feast customs and local dating may differ."
+      },
+      {
+        "term": "Podravlje",
+        "note": "The region along the River Drava, including the Đurđevac area in Croatia, historically noted for regional South Slavic customs."
+      },
+      {
+        "term": "Đurđ Mađerec",
+        "note": "The person named as Čajkanović’s oral informant, a professor from the Đurđevac district. The name is transliterated from the printed Ђурђа Мађереца."
+      },
+      {
+        "term": "Kosovo",
+        "note": "The historical and geographic region in which the author’s ethnographic sources document particular Christmas and Saint Ignatius customs. These observations belong to the historical sources, not blanket descriptions of present-day communities."
+      },
+      {
+        "term": "pogača",
+        "note": "A round bread or flat loaf, commonly used in ritual and hospitality contexts in the Balkans."
+      },
+      {
+        "term": "badnjak",
+        "note": "A ceremonial Christmas Eve log or oak branch, brought into the house or burned in the hearth in Serbian Orthodox seasonal custom."
+      },
+      {
+        "term": "Stari Vlah",
+        "note": "A mountainous historical region of southwestern Serbia and adjoining areas, cited for a local parallel."
+      },
+      {
+        "term": "theriomorphic",
+        "note": "Represented in animal form, from Greek thērion, wild animal, and morphē, form. The contrast is with anthropomorphic, represented in human form."
+      },
+      {
+        "term": "anthropomorphic",
+        "note": "Represented with human form or characteristics. Čajkanović’s general claim that animal-form gods necessarily precede human-form gods reflects a historically situated theory, rather than an established universal evolutionary sequence."
+      },
+      {
+        "term": "De Visser",
+        "note": "Marinus Willem de Visser (1875–1930), scholar of religion; his cited Die nicht menschengestaltige Götter der Griechen examines Greek deities in non-human forms."
+      },
+      {
+        "term": "“attribute”",
+        "note": "Here an iconographic or mythic companion, object or characteristic associated with a deity, not necessarily evidence that it was once an independent animal deity."
+      },
+      {
+        "term": "thunder god",
+        "note": "The eagle is an attribute of Zeus/Jupiter among other examples; the proposed evolution from an eagle deity to a human-shaped god is the author’s historical hypothesis."
+      },
+      {
+        "term": "Aesculapius",
+        "note": "Latin name of Asclepius, the Greek deity of healing, associated with the snake and the healing staff."
+      },
+      {
+        "term": "satyrs",
+        "note": "Companions of Dionysus in Greek mythology, frequently represented with animal characteristics. Their representations varied widely, often equine in early Greek art and goat-like in later tradition."
+      },
+      {
+        "term": "“goggle-eyed”",
+        "note": "The author’s rendering of Homeric glaukōpis, Athena’s epithet, whose interpretation is disputed (often “bright-eyed” or “grey-eyed”). His animal-origin interpretation should be distinguished from the philological uncertainty."
+      },
+      {
+        "term": "“cow-eyed”",
+        "note": "Hera’s Homeric epithet boōpis is commonly translated “cow-eyed,” “ox-eyed,” or “large-eyed.” The inference of an earlier animal divinity is the author's theory."
+      },
+      {
+        "term": "Adonis or Tammuz",
+        "note": "Adonis in Greek myth is killed by a boar; Tammuz is related to the Mesopotamian Dumuzi tradition. Their identification and derivation from earlier animal deities are comparative hypotheses rather than settled facts."
+      },
+      {
+        "term": "domuz",
+        "note": "Turkish for “pig”; Čajkanović draws an association with the name Tammuz. Similarity in sound alone does not establish etymological relationship."
+      },
+      {
+        "term": "Artio",
+        "note": "A Celtic bear-associated goddess known from inscriptions and depictions. The author's description of her riding a bear is retained as printed; a well-known bronze group instead represents a seated goddess facing a bear."
+      },
+      {
+        "term": "a pure Ignatius’s Day",
+        "note": "The greeting “Добро јутро и чисти ви Игњат” is preserved literally as a local formula; “pure” may denote the feast's auspicious or ritual character."
+      },
+      {
+        "term": "Dena Debeljković",
+        "note": "Collector of Serbian customs in Kosovo, cited by Čajkanović for the performance of the animal-like ritual visit."
+      },
+      {
+        "term": "Christmas Straw",
+        "note": "Čajkanović’s earlier study of the custom of bringing or strewing straw at Christmas, cited here in Prilozi za književnost, jezik, istoriju i folklor (1923)."
+      },
+      {
+        "term": "Miljkovac near Niš",
+        "note": "A village in the Niš region, the source of the quoted invitation to “every feast-day.”"
+      },
+      {
+        "term": "panica",
+        "note": "A regional term for a plate or bowl, explicitly glossed by the original source as tanjir."
+      },
+      {
+        "term": "zeljanik",
+        "note": "A traditional savoury pie with greens, often made with layers of pastry; the specific ingredients vary by locality."
+      },
+      {
+        "term": "sinija",
+        "note": "A low round dining table or tray, related in use to the sofra; in this account it is laden with food and carried outside."
+      },
+      {
+        "term": "polecats",
+        "note": "Tvorovi, polecats or related mustelids, named in these ritual invitations among animals that might harm livestock."
+      },
+      {
+        "term": "you will be sorry",
+        "note": "Pišman, a loanword from Turkish pişman, meaning regretful or sorry."
+      },
+      {
+        "term": "E. Zb. 35 7, 288",
+        "note": "The 1924 edition prints this anomalous sequence “35 7” in the citation on p.154. It is retained without silently guessing the intended reference; nearby citations use volume 7."
+      },
+      {
+        "term": "kvo, kvo",
+        "note": "A written imitation of a hen's clucking; the succeeding syllables imitate the calls of chicks, lambs, kids and calves."
+      },
+      {
+        "term": "Štrpci and in Sirinić",
+        "note": "The printed ethnographic references identify places where similar customs were observed. Sirinić is a historical regional name in the Šar mountain area; the specific Štrpci locality is not independently identified here."
+      },
+      {
+        "term": "feast-days” (praznici)",
+        "note": "Praznik ordinarily means a holiday or feast-day; the ritual personification of feast-days in this quoted invitation is puzzling to the author, who interprets it as a reference to ancestral spirits."
+      },
+      {
+        "term": "souls of the departed",
+        "note": "The claim that these souls cause storms and hail is explicitly part of the author’s account of traditional supernatural beliefs, not a statement about meteorology."
+      },
+      {
+        "term": "Frazer, Golden Bough³",
+        "note": "James George Frazer, The Golden Bough, third edition, a foundational but historically situated work of comparative anthropology. Its synthetic conclusions have often been revised or challenged."
+      },
+      {
+        "term": "metempsychosis",
+        "note": "The transmigration of souls, or passage of a soul into another body after death; distinct formulations occur in a variety of religious and philosophical traditions."
+      },
+      {
+        "term": "the Indians, Thracians and Celts",
+        "note": "The Serbian source prints Индијанци, ordinarily “American Indians,” rather than Индијци (“Indians of India”). The Indo-European context suggests a reference to India, but this uncertain printed usage is translated as “Indians” without silently correcting it."
+      },
+      {
+        "term": "Rel. Gesch. Gegenw.",
+        "note": "Die Religion in Geschichte und Gegenwart, a German reference work on religion; A. Meyer’s contribution is cited by volume and page."
+      },
+      {
+        "term": "E. Rohde",
+        "note": "Erwin Rohde (1845–1898), classical scholar, author of Psyche, a study of the Greek cult of souls and belief in immortality; superscript ⁷ identifies the cited edition."
+      },
+      {
+        "term": "E. Mogk",
+        "note": "Eugen Mogk (1854–1939), scholar of Germanic philology, folklore and mythology."
+      },
+      {
+        "term": "Hoops Reallex.",
+        "note": "Reallexikon der Germanischen Altertumskunde edited by Johannes Hoops, a reference work on Germanic antiquity."
+      },
+      {
+        "term": "R. M. Meyer",
+        "note": "Richard Moritz Meyer (1860–1914), Germanist and author of Altgermanische Religionsgeschichte, a study of ancient Germanic religion."
+      },
+      {
+        "term": "“As They Did, So They Fared”",
+        "note": "A Serbian folktale collected by Vuk Karadžić, Kako su radile, onako su i prošle, no.36. The narrative concerns the contrasting fortunes of two girls."
+      },
+      {
+        "term": "ala",
+        "note": "A monstrous supernatural being of South Slavic folklore, often associated with storms, destructive weather and enormous appetite. The author interprets the creature's domain as the other world."
+      },
+      {
+        "term": "“her fowl.”",
+        "note": "Živina ordinarily denotes poultry or domestic fowl; in the fantastical tale the animals that gather are actually wild birds and beasts, a contrast on which the author’s argument depends."
+      },
+      {
+        "term": "harriers",
+        "note": "The printed word еје is the plural of eja, a bird of prey (often a harrier). Sovuljage are large owls, rendered as eagle-owls."
+      },
+      {
+        "term": "Frau Holle",
+        "note": "“Mother Holle,” no.24 of the Grimms’ Kinder- und Hausmärchen, a tale of two girls who encounter a supernatural woman in another realm. Its classification is invoked here as a folkloric parallel."
+      },
+      {
+        "term": "Karl Spiess",
+        "note": "Karl von Spiess, writer on German folk tales and myth. The cited work is Das deutsche Volksmärchen."
+      },
+      {
+        "term": "other world",
+        "note": "“On the other world” (na onom svetu), i.e. the realm of the departed; the folktale’s journey is interpreted by the author as a passage into that realm."
+      },
+      {
+        "term": "animals that embody the shades",
+        "note": "Senovite životinje, literally “shade-bearing animals,” believed in this author's reconstruction to embody souls or spirits of deceased humans (sen or shade)."
+      },
+      {
+        "term": "[1]",
+        "note": "The first original note, printed with the essay’s endnotes on p.178 of the 1924 volume; preserved in full, apart from modern presentation of the note marker."
+      },
+      {
+        "term": "[2]",
+        "note": "The second original note, printed on p.178; preserved in full. The reference to the Lower World in the Pit is another essay in the same volume, pp.135 ff."
+      }
+    ]
+  },
+  {
     "id": "T158",
     "author_sr": "Веселин Чајкановић",
     "author_latn": "Veselin Čajkanović",
