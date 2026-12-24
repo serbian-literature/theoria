@@ -451,26 +451,6 @@
     ]
   },
   {
-    "id": "boskovic-o-srpskom-jeziku",
-    "author": "Jovan Bošković",
-    "title_sr": "O srpskom jeziku",
-    "title_en": "On the Serbian Language",
-    "edition": "1888",
-    "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
-    "sections": [
-      {
-        "label_sr": "Sveska II · 1888",
-        "label_en": "Volume II · 1888",
-        "work_ids": [
-          "T280",
-          "T281",
-          "T282"
-        ],
-        "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
-      }
-    ]
-  },
-  {
     "id": "cvijic-govori-i-clanci",
     "author": "Jovan Cvijić",
     "title_sr": "Govori i članci",
@@ -524,6 +504,33 @@
           "T289"
         ],
         "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672"
+      }
+    ]
+  },
+  {
+    "id": "boskovic-o-srpskom-jeziku",
+    "author": "Jovan Bošković",
+    "title_sr": "O srpskom jeziku: skupljeni spisi",
+    "title_en": "On the Serbian Language: Collected Writings",
+    "edition": "1888",
+    "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "sections": [
+      {
+        "label_sr": "Sveska II · 1888",
+        "label_en": "Volume II · 1888",
+        "work_ids": [
+          "T363",
+          "T364",
+          "T365",
+          "T366",
+          "T367",
+          "T280",
+          "T368",
+          "T281",
+          "T282",
+          "T369"
+        ],
+        "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
       }
     ]
   }

@@ -252,6 +252,24 @@
     "region": "World"
   },
   {
+    "year": 1856,
+    "scope": "sr",
+    "event_sr": "Париским миром велике силе гарантују аутономију Србије",
+    "event_en": "The Treaty of Paris guarantees Serbia’s autonomy",
+    "source_url": "https://istrazivanja.ff.uns.ac.rs/index.php/istr/article/download/2134/2170/",
+    "source_label": "Istraživanja",
+    "region": "Serbia"
+  },
+  {
+    "year": 1856,
+    "scope": "world",
+    "event_sr": "Почиње Други опијумски рат",
+    "event_en": "The Second Opium War begins",
+    "source_url": "https://origins.osu.edu/read/second-opium-war",
+    "source_label": "Ohio State University",
+    "region": "World"
+  },
+  {
     "year": 1857,
     "scope": "sr",
     "event_sr": "Otkrivena Tenkina zavera protiv kneza Aleksandra Karađorđevića",
@@ -468,6 +486,24 @@
     "region": "World"
   },
   {
+    "year": 1879,
+    "scope": "sr",
+    "event_sr": "Попис становништва у ослобођеним крајевима Србије",
+    "event_en": "Census in Serbia’s newly liberated districts",
+    "source_url": "https://stat.gov.rs/en-us/o-nama/history/",
+    "source_label": "Statistical Office of the Republic of Serbia",
+    "region": "Serbia"
+  },
+  {
+    "year": 1879,
+    "scope": "world",
+    "event_sr": "Едисон јавно приказује електрично осветљење",
+    "event_en": "Edison publicly demonstrates electric lighting",
+    "source_url": "https://www.si.edu/collections/snapshot/edison-light-bulb",
+    "source_label": "Smithsonian Institution",
+    "region": "World"
+  },
+  {
     "year": 1885,
     "scope": "sr",
     "event_sr": "Izbija Srpsko-bugarski rat",
@@ -483,6 +519,24 @@
     "event_en": "The General Act of the Berlin Conference on the colonisation of Africa is signed",
     "source_url": "https://sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885-0",
     "source_label": "South African History Online (General Act of the Berlin Conference)",
+    "region": "World"
+  },
+  {
+    "year": 1887,
+    "scope": "sr",
+    "event_sr": "Образована либерално-радикалска влада Јована Ристића",
+    "event_en": "Jovan Ristić forms a Liberal–Radical coalition government",
+    "source_url": "https://balcanica.rs/index.php/journal/article/download/437/420/402",
+    "source_label": "Balcanica",
+    "region": "Serbia"
+  },
+  {
+    "year": 1887,
+    "scope": "world",
+    "event_sr": "Мајкелсонов и Морлијев експеримент",
+    "event_en": "Michelson–Morley experiment",
+    "source_url": "https://www.aps.org/funding-recognition/historic-sites/case",
+    "source_label": "American Physical Society",
     "region": "World"
   },
   {

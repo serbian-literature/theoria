@@ -1728,5 +1728,89 @@
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short excerpt from the cited source."
     }
+  },
+  {
+    "author": "Marko Car",
+    "birth": "1859",
+    "death": "1953",
+    "portrait_path": "art/authors/marko-car.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Marko_Car.jpg",
+    "portrait_credit": "Nepoznati fotograf, oko 1885; Stare srpske slike, Wikimedia Commons.",
+    "portrait_credit_sr": "Nepoznati fotograf, oko 1885; Stare srpske slike, Wikimedia Commons.",
+    "portrait_credit_en": "Unknown photographer, c. 1885; Stare srpske slike, Wikimedia Commons.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/car-marko/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/car-marko/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Марко Цар (Херцег Нови, 30. август 1859 — Београд, 1. новембар 1953) био је српски књижевни критичар, есејиста и путописац.",
+      "source_url": "https://sr.wikipedia.org/wiki/Марко_Цар",
+      "source_label": "Vikipedija, „Марко Цар“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Марко_Цар&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    },
+    "biography_en": {
+      "text": "Marko Car (1859–1953) was a Serbian literary critic, essayist and travel writer.",
+      "source_url": "https://sr.wikipedia.org/wiki/Марко_Цар",
+      "source_label": "Vikipedija, „Марко Цар“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Марко_Цар&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Енглески превод кратког одломка из српског извора (ChatGPT).",
+      "extract_note_en": "English translation by ChatGPT of the short cited Serbian excerpt."
+    }
+  },
+  {
+    "author": "Vladimir Ćorović",
+    "birth": "1885",
+    "death": "1941",
+    "portrait_path": null,
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vladimir_%C4%86orovi%C4%87.jpg",
+    "portrait_credit": "Архивски портрет: Ронаи, 1929.",
+    "portrait_credit_sr": "Архивски портрет: Ронаи, 1929.",
+    "portrait_credit_en": "Archival portrait: Rónai, 1929.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/corovic-vladimir/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/corovic-vladimir/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Владимир Ћоровић (Мостар, 27. октобар 1885 — Еласона, 16. април 1941) био је српски историчар, универзитетски професор и академик.",
+      "source_url": "https://sr.wikipedia.org/wiki/Владимир_Ћоровић",
+      "source_label": "Vikipedija, „Владимир Ћоровић“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=Владимир_Ћоровић&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    },
+    "biography_en": {
+      "text": "Vladimir Ćorović was a Europe-wide renowned scholar.",
+      "source_url": "https://en.wikipedia.org/wiki/Vladimir_Ćorović",
+      "source_label": "Wikipedia, „Vladimir Ćorović“",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Vladimir_Ćorović&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short excerpt from the cited source."
+    }
   }
 ]
