@@ -113,8 +113,8 @@ function translateScript(value,script){
  if(Array.isArray(value))return value.map(v=>translateScript(v,script));
  if(typeof value!=='string')return value;
  // URLs, source links, Latin alphanumerical abbreviations and formal font/brand names retain their spelling.
- return value.replace(/https?:\/\/[^\s<>"'„“”]+|(?:Wikimedia Commons|Marxists Internet Archive|Internet Archive|Google Arts & Culture|World Radio History|The Electrical Experimenter|Electrical Experimenter|My Inventions|Library of Congress|George Grantham Bain Collection|George Grantham Bain|Napoleon Sarony|Vitae fragmenta|Oleum et opera|Public Domain Mark|PD-(?:Serbia|old(?:-70)?(?:-expired)?)|CC0(?: 1\.0)?)|(?:Knjiga|knjiga|str\.|vek|poglavlje|mitologije|književnosti|spisi|zbornik|Petar|Aleksandar|Milan|Mihailo|Nikola|Stefan|Uroš|Simeon|Pavle|Selim)\s+[IVXLCDM]+(?!\p{L})|\p{L}[\p{L}\p{M}]*/gu,word=>{
-  if(word.includes('://')||/^(?:Public Domain Mark|PD-|CC0)/.test(word)||['Wikimedia Commons','Marxists Internet Archive','Internet Archive','Google Arts & Culture','World Radio History','The Electrical Experimenter','Electrical Experimenter','My Inventions','Library of Congress','George Grantham Bain Collection','George Grantham Bain','Napoleon Sarony'].includes(word)||word==='Vitae fragmenta'||word==='Oleum et opera')return word;
+ return value.replace(/https?:\/\/[^\s<>"'„“”]+|(?:Wikimedia Commons|Marxists Internet Archive|Internet Archive|JSTOR Early Journal Content|NUMDAM|Persée|dolus eventualis|sin(?!\p{L})|cos(?!\p{L})|Google Arts & Culture|World Radio History|The Electrical Experimenter|Electrical Experimenter|My Inventions|Library of Congress|George Grantham Bain Collection|George Grantham Bain|Napoleon Sarony|Vitae fragmenta|Oleum et opera|Public Domain Mark|PD-(?:Serbia|old(?:-70)?(?:-expired)?)|CC0(?: 1\.0)?)|(?:Knjiga|knjiga|str\.|vek|poglavlje|mitologije|književnosti|spisi|zbornik|Petar|Aleksandar|Milan|Mihailo|Nikola|Stefan|Uroš|Simeon|Pavle|Selim)\s+[IVXLCDM]+(?!\p{L})|\p{L}[\p{L}\p{M}]*/gu,word=>{
+  if(word.includes('://')||/^(?:Public Domain Mark|PD-|CC0)/.test(word)||['Wikimedia Commons','Marxists Internet Archive','Internet Archive','JSTOR Early Journal Content','NUMDAM','Persée','dolus eventualis','sin','cos','Google Arts & Culture','World Radio History','The Electrical Experimenter','Electrical Experimenter','My Inventions','Library of Congress','George Grantham Bain Collection','George Grantham Bain','Napoleon Sarony'].includes(word)||word==='Vitae fragmenta'||word==='Oleum et opera')return word;
   const numeral=word.match(/^(.+?)(\s+[IVXLCDM]+)$/);
   if(numeral)return translateScript(numeral[1],script)+numeral[2];
   return script==='Cyrl'?latinWordToCyrillic(word):cyrillicWordToLatin(word);
@@ -495,7 +495,7 @@ function collectionSummary(){
  const noun=(value,sr,english)=>en?english[value===1?0:1]:displaySr(sr[value==null?2:countForm(value)]);
  const cards=[{value:n,label:noun(n,['delo','dela','dela'],['work','works'])},{value:a,label:noun(a,['pisac','pisca','pisaca'],['writer','writers'])},
   {value:totals?.words,label:noun(totals?.words,['reč','reči','reči'],['word','words'])},{value:totals?.paragraphs,label:noun(totals?.paragraphs,['pasus','pasusa','pasusa'],['paragraph','paragraphs'])},{value:totals?.sentences,label:noun(totals?.sentences,['rečenica','rečenice','rečenica'],['sentence','sentences'])}];
- return '<section class="wrap corpus-summary" aria-labelledby="corpus-summary-title"><h2 id="corpus-summary-title">'+t('Zbirka u brojkama','Collection at a glance')+'</h2><div class="corpus-stat-grid">'+cards.map(c=>'<div class="corpus-stat-card"><strong>'+esc(format(c.value))+'</strong><span>'+esc(c.label)+'</span></div>').join('')+'</div><p class="corpus-stat-note">'+t('Reči, pasusi i rečenice računati su automatski iz tekstova dostupnih u srpskoj čitaonici.','Word, paragraph and sentence counts are calculated automatically from the texts available in the Serbian reading room.')+'</p></section>';
+ return '<section class="wrap corpus-summary" aria-labelledby="corpus-summary-title"><h2 id="corpus-summary-title">'+t('Zbirka u brojkama','Collection at a glance')+'</h2><div class="corpus-stat-grid">'+cards.map(c=>'<div class="corpus-stat-card"><strong>'+esc(format(c.value))+'</strong><span>'+esc(c.label)+'</span></div>').join('')+'</div><p class="corpus-stat-note">'+t('Reči, pasusi i rečenice odnose se samo na tekstove u srpskoj čitaonici, ne na povezana dela.','Word, paragraph and sentence counts cover only texts in the Serbian reading room, not externally linked works.')+'</p></section>';
 }
 function home(){
  let saved=route==='sacuvano';if(saved&&workView==='other')workView='grid';
@@ -575,7 +575,7 @@ function externalPartialReadings(w){
  return items.length?'<div class="external-reads">'+items.map(x=>'<a href="'+esc(x.path)+'" download>'+esc(bilingual(x,'label'))+'</a>').join(' · ')+'</div>':'';
 }
 function externalWorkCards(rows){
- return '<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+(w.rights_url||w.terms_url?'<p class="external-license">'+(w.rights_url?link(w.rights_url,t('Autorska prava','Copyright')):'')+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p>':'')+'</article>').join('')+'</div>';
+ return '<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+(w.type_sr&&w.type_en?' · '+esc(bilingual(w,'type')):'')+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p>'+(w.edition_reference?'<p class="external-rights">'+esc(w.edition_reference)+'</p>':'')+'<ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+(w.rights_url||w.terms_url?'<p class="external-license">'+(w.rights_url?link(w.rights_url,t('Autorska prava','Copyright')):'')+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p>':'')+'</article>').join('')+'</div>';
 }
 function externalWorkListing(name=''){
  const list=externalWorks.filter(validExternalWork).filter(w=>!name||w.author_latn===name);
@@ -1370,7 +1370,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261225-0555',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261225-0610',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1379,15 +1379,15 @@ async function start(){
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261225-0555',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json?v=20261225-0555',p=>p&&typeof p.author==='string'),
-    optional('corpus/historical-events.json?v=20261225-0555',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
-    optional('corpus/publications.json?v=20261225-0555',validPublication),
+    optional('corpus/polemics.json?v=20261225-0610',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/authors.json?v=20261225-0610',p=>p&&typeof p.author==='string'),
+    optional('corpus/historical-events.json?v=20261225-0610',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
+    optional('corpus/publications.json?v=20261225-0610',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261225-0555',validTextVersion),
+    optional('corpus/text-versions.json?v=20261225-0610',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
-    optional('corpus/references.json?v=20261225-0555',validReference),
-    optional('corpus/external-works.json?v=20261225-0555',validExternalWork),
+    optional('corpus/references.json?v=20261225-0610',validReference),
+    optional('corpus/external-works.json?v=20261225-0610',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat)
   ]);
   const homeArt=designArt.filter(a=>landscapeArt(a)&&!reservedArtworkIds.has(a.id)); chosenArt=selectArtwork(homeArt.length?homeArt:[fallbackArt]);pageArt.clear();

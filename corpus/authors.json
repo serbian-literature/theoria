@@ -2677,5 +2677,360 @@
       "lang": "en",
       "excerpt": true
     }
+  },
+  {
+    "author": "Milan Đ. Milićević",
+    "birth": "1831",
+    "death": "1908",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/milicevic-milan/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/milicevic-milan/",
+        "label_sr": "SANU – Milan Đ. Milićević",
+        "label_en": "SANU – Milan Đ. Milićević"
+      }
+    ],
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Stevan_Todorovi%C4%87_-_Portrait_of_Milan_%C4%90._Mili%C4%87evi%C4%87,_1866.jpg",
+    "portrait_credit": "Stevan Todorović, 1866. Digital photograph: Sadko, Wikipedia; CC0",
+    "biography_sr": {
+      "text": "Књижевник, политичар и етнограф; библиотекар Народне библиотеке (Београд) и државни саветник",
+      "source_url": "https://www.sanu.ac.rs/clan/milicevic-milan/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Writer, politician and ethnographer; librarian of the National Library (Belgrade) and state councillor.",
+      "source_url": "https://www.sanu.ac.rs/clan/milicevic-milan/",
+      "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
+  },
+  {
+    "author": "Đorđe Pavlović",
+    "birth": "1838",
+    "death": "1921",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/pavlovic-djordje/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/pavlovic-djordje/",
+        "label_sr": "SANU – Đorđe Pavlović",
+        "label_en": "SANU – Đorđe Pavlović"
+      }
+    ],
+    "biography_sr": {
+      "text": "Правник и политичар; професор Велике школе у Београду; министар иностраних послова, финансија, правде и председник Касационог суда",
+      "source_url": "https://www.sanu.ac.rs/clan/pavlovic-djordje/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Jurist and politician; professor at the Grande École in Belgrade; minister of foreign affairs, finance and justice, and president of the Court of Cassation.",
+      "source_url": "https://www.sanu.ac.rs/clan/pavlovic-djordje/",
+      "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
+  },
+  {
+    "author": "Gligorije Geršić",
+    "birth": "1842",
+    "death": "1918",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/gersic-gligorije/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/gersic-gligorije/",
+        "label_sr": "SANU – Gligorije Geršić",
+        "label_en": "SANU – Gligorije Geršić"
+      }
+    ]
+  },
+  {
+    "author": "Toma Živanović",
+    "birth": "1884",
+    "death": "1971",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/zivanovic-toma/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/zivanovic-toma/",
+        "label_sr": "SANU – Toma Živanović",
+        "label_en": "SANU – Toma Živanović"
+      }
+    ],
+    "biography_sr": {
+      "text": "Др права, професор универзитета у Београду; кривично право, филозофија права, управник Криминалистичког института",
+      "source_url": "https://www.sanu.ac.rs/clan/zivanovic-toma/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Doctor of law, professor at the University of Belgrade; criminal law and philosophy of law, director of the Institute of Criminology.",
+      "source_url": "https://www.sanu.ac.rs/clan/zivanovic-toma/",
+      "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
+  },
+  {
+    "author": "Živojin M. Perić",
+    "birth": "1868",
+    "death": "1953",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/peric-zivojin/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/peric-zivojin/",
+        "label_sr": "SANU – Živojin M. Perić",
+        "label_en": "SANU – Živojin M. Perić"
+      }
+    ],
+    "biography_sr": {
+      "text": "Правник; професор универзитета (Велика школа, Универзитет у Београду)",
+      "source_url": "https://www.sanu.ac.rs/clan/peric-zivojin/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Jurist; university professor at the Grande École and University of Belgrade.",
+      "source_url": "https://www.sanu.ac.rs/clan/peric-zivojin/",
+      "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
+  },
+  {
+    "author": "Jovan Radonić",
+    "birth": "1873",
+    "death": "1956",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/radonic-jovan/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/radonic-jovan/",
+        "label_sr": "SANU – Jovan Radonić",
+        "label_en": "SANU – Jovan Radonić"
+      }
+    ],
+    "biography_sr": {
+      "text": "Историчар",
+      "source_url": "https://www.sanu.ac.rs/clan/radonic-jovan/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Historian.",
+      "source_url": "https://www.sanu.ac.rs/clan/radonic-jovan/",
+      "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
+  },
+  {
+    "author": "Jaša M. Prodanović",
+    "birth": "1867",
+    "death": "1948",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/prodanovic-jasa/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/prodanovic-jasa/",
+        "label_sr": "SANU – Jaša M. Prodanović",
+        "label_en": "SANU – Jaša M. Prodanović"
+      }
+    ],
+    "biography_sr": {
+      "text": "Политичар и књижевни критичар, уредник Српског књижевног гласника",
+      "source_url": "https://www.sanu.ac.rs/clan/prodanovic-jasa/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Politician and literary critic, editor of Srpski književni glasnik.",
+      "source_url": "https://www.sanu.ac.rs/clan/prodanovic-jasa/",
+      "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
+      "lang": "en",
+      "excerpt": true
+    }
+  },
+  {
+    "author": "Teodor Taranovski",
+    "birth": "1875",
+    "death": "1936",
+    "lifespan_source_url": "https://www.sanu.ac.rs/en/member/taranovski-teodor-vasil%D1%8Cevic/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/en/member/taranovski-teodor-vasil%D1%8Cevic/",
+        "label_sr": "SANU – Teodor Taranovski",
+        "label_en": "SANU – Teodor Taranovski"
+      }
+    ]
+  },
+  {
+    "author": "Miloje Milojević",
+    "birth": "1884",
+    "death": "1946",
+    "lifespan_source_url": "https://krlezijana.lzmk.hr/clanak/1894",
+    "biography_links": [
+      {
+        "url": "https://krlezijana.lzmk.hr/clanak/1894",
+        "label_sr": "Leksikografski zavod Miroslav Krleža – Miloje Milojević",
+        "label_en": "Leksikografski zavod Miroslav Krleža – Miloje Milojević"
+      }
+    ]
+  },
+  {
+    "author": "Vladimir Karić",
+    "birth": "1848",
+    "death": "1894",
+    "lifespan_source_url": "https://www.wikidata.org/wiki/Q12749873",
+    "biography_links": [
+      {
+        "url": "https://www.wikidata.org/wiki/Q12749873",
+        "label_sr": "Wikidata – Vladimir Karić",
+        "label_en": "Wikidata – Vladimir Karić"
+      }
+    ],
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Kari%C4%87_(portrait).jpg",
+    "portrait_credit": "Znameniti Srbi 19. veka III (1904), Biblioteka grada Beograda; historical photograph"
+  },
+  {
+    "author": "Živko Topalović",
+    "birth": "1886",
+    "death": "1972",
+    "lifespan_source_url": "https://infoera.rs/sr-latn/vazno-je-da-se-ne-zaborave",
+    "biography_links": [
+      {
+        "url": "https://www.rts.rs/lat/vesti/srbija-danas/3974944/.html?print=true",
+        "label_sr": "RTS – Živko Topalović",
+        "label_en": "RTS – Živko Topalović"
+      }
+    ]
+  },
+  {
+    "author": "Đorđe Tasić",
+    "birth": "1892",
+    "death": "1943",
+    "lifespan_source_url": "https://pseudonimi.unilib.rs/pregled-lat/t-009",
+    "biography_links": [
+      {
+        "url": "https://pseudonimi.unilib.rs/pregled-lat/t-009",
+        "label_sr": "Univerzitetska biblioteka Svetozar Marković – Đorđe Tasić",
+        "label_en": "Univerzitetska biblioteka Svetozar Marković – Đorđe Tasić"
+      },
+      {
+        "url": "https://www.vranje.org.rs/sr/loktekst/djordje-tasic",
+        "label_sr": "Grad Vranje – Đorđe Tasić",
+        "label_en": "City of Vranje – Đorđe Tasić"
+      }
+    ]
+  },
+  {
+    "author": "Čedomir Marković",
+    "author_sr": "Чедомир Марковић",
+    "birth": "1876",
+    "death": "1937",
+    "lifespan_source_url": "https://had.org.rs/knjiznica/Pravni_Fakultet_Knjiga_Final.pdf#page=45",
+    "biography_links": [
+      {
+        "url": "https://had.org.rs/knjiznica/Pravni_Fakultet_Knjiga_Final.pdf#page=45",
+        "label_sr": "Pravni fakultet u Subotici 1920–1941 – Čedomir Marković",
+        "label_en": "Pravni fakultet u Subotici 1920–1941 – Čedomir Marković"
+      }
+    ]
+  },
+  {
+    "author": "Aleksandar Arnautović",
+    "author_sr": "Александар Арнаутовић",
+    "birth": "1888",
+    "death": "1982",
+    "lifespan_source_url": "https://teatroslov.mpus.org.rs/licnost.php?id=147",
+    "biography_links": [
+      {
+        "url": "https://teatroslov.mpus.org.rs/licnost.php?id=147",
+        "label_sr": "Muzej pozorišne umetnosti Srbije – Aleksandar Arnautović",
+        "label_en": "Muzej pozorišne umetnosti Srbije – Aleksandar Arnautović"
+      }
+    ]
+  },
+  {
+    "author": "Krsta Cicvarić",
+    "author_sr": "Крста Цицварић",
+    "birth": "1879",
+    "death": "1944",
+    "lifespan_source_url": "https://pseudonimi.unilib.rs/pregled-lat/auth-cicvarick",
+    "biography_links": [
+      {
+        "url": "https://pseudonimi.unilib.rs/pregled-lat/auth-cicvarick",
+        "label_sr": "Univerzitetska biblioteka Svetozar Marković – Krsta Cicvarić",
+        "label_en": "Univerzitetska biblioteka Svetozar Marković – Krsta Cicvarić"
+      },
+      {
+        "url": "https://www.uns.org.rs/sr/desk/Putovanje-kroz-istoriju-srpske-stampe/Iz-istorije-beogradske-stampe/124070/cicvaric--nekrunisani-kralj-tabloida.html?print=true",
+        "label_sr": "Udruženje novinara Srbije – Krsta Cicvarić",
+        "label_en": "Journalists' Association of Serbia – Krsta Cicvarić"
+      }
+    ]
+  },
+  {
+    "author": "Ninko Perić",
+    "author_sr": "Нинко Перић",
+    "birth": "1886",
+    "death": "1960",
+    "lifespan_source_url": "https://tokovi.istorije.rs/cir/uploaded/1%202%202003/1%202%202003/2003_1-2_07_Miletic.pdf#page=1",
+    "biography_links": [
+      {
+        "url": "https://tokovi.istorije.rs/cir/uploaded/1%202%202003/1%202%202003/2003_1-2_07_Miletic.pdf#page=1",
+        "label_sr": "Institut za noviju istoriju Srbije – Tokovi istorije – Ninko Perić",
+        "label_en": "Institut za noviju istoriju Srbije – Tokovi istorije – Ninko Perić"
+      }
+    ]
+  },
+  {
+    "author": "Dimitrije Kirilović",
+    "author_sr": "Димитрије Кириловић",
+    "birth": "1894",
+    "death": "1956",
+    "lifespan_source_url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/212703751",
+    "biography_links": [
+      {
+        "url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/212703751",
+        "label_sr": "COBISS – Dimitrije Kirilović",
+        "label_en": "COBISS – Dimitrije Kirilović"
+      },
+      {
+        "url": "https://www.021.rs/novi-sad/vodic/215917/izlozba-o-dimitriju-kirilovicu-u-biblioteci-matice-srpske",
+        "label_sr": "Izložba Biblioteke Matice srpske – Dimitrije Kirilović",
+        "label_en": "Matica Srpska Library exhibition – Dimitrije Kirilović"
+      }
+    ]
+  },
+  {
+    "author": "Aleksandar Belić",
+    "birth": "1876",
+    "death": "1960",
+    "lifespan_source_url": "https://www.persee.fr/doc/slave_0080-2557_1960_num_37_1_1721",
+    "biography_links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1960_num_37_1_1721",
+        "label_sr": "Revue des études slaves — биографски запис",
+        "label_en": "Revue des études slaves — biographical notice"
+      }
+    ]
+  },
+  {
+    "author": "Nikola Banašević",
+    "birth": "1895",
+    "death": "1992",
+    "lifespan_source_url": "https://www.persee.fr/doc/slave_0080-2557_1992_num_64_3_6072",
+    "biography_links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1992_num_64_3_6072",
+        "label_sr": "Revue des études slaves — биографски запис",
+        "label_en": "Revue des études slaves — biographical notice"
+      }
+    ]
   }
 ]

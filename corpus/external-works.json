@@ -646,5 +646,3110 @@
         "label_en": "Digitised edition, 1911"
       }
     ]
+  },
+  {
+    "id": "sanu-petronijevic-01",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Основи метафизике, I: Општа онтологија и формалне категорије, с додатком Елементи нове геометрије",
+    "title_en": "Principles of Metaphysics, I: General Ontology and the Formal Categories, with Elements of a New Geometry",
+    "year": 1904,
+    "type_sr": "Књига",
+    "type_en": "Book",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/01.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/01.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Principien der Metaphysik, Bd. I (Allgemeine Ontologie und die formalen Kategorien), Heidelberg, Carl Winter."
+  },
+  {
+    "id": "sanu-petronijevic-02",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О величини непосредног додира двеју тачака",
+    "title_en": "On the Magnitude of the Immediate Contact of Two Points: A Contribution to Discrete Geometry",
+    "year": 1905,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/02.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/02.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Annalen der Naturphilosophie IV, 239–268; Über die Grösse der unmittelbaren Berührung zweier Punkte."
+  },
+  {
+    "id": "sanu-petronijevic-04",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Типичне геометрије и бесконачно",
+    "title_en": "The Typical Geometries and the Infinite",
+    "year": 1907,
+    "type_sr": "Књига",
+    "type_en": "Book",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/04.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/04.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Die typischen Geometrien und das Unendliche, Heidelberg, Carl Winter."
+  },
+  {
+    "id": "sanu-petronijevic-09",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О немогућности бесконачно великих правих са крајњом тачком у бесконачности",
+    "title_en": "On the Impossibility of Infinitely Large Straight Lines with an Endpoint at Infinity",
+    "year": 1911,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/09.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/09.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Annalen der Naturphilosophie X, 353–368."
+  },
+  {
+    "id": "sanu-petronijevic-12",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О Фонтенеловим бесконачним бројевима",
+    "title_en": "On Fontenelle’s Infinite Numbers",
+    "year": 1917,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/12.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/12.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Rendiconti della R. Accademia dei Lincei XXVI, 309–316. Sur les nombres infinis de Fontenelle."
+  },
+  {
+    "id": "sanu-petronijevic-14",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Извођење извода тригонометријских функција геометријском методом граница",
+    "title_en": "Derivation of Circular-Function Derivatives by the Geometric Method of Limits",
+    "year": 1922,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/14.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/14.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "L’Enseignement mathématique, 195–208."
+  },
+  {
+    "id": "sanu-petronijevic-15",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Геометријско извођење израза за полупречник кривине",
+    "title_en": "Geometric Derivation of the Expression for the Radius of Curvature",
+    "year": 1922,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/15.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/15.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "L’Enseignement mathématique, 209–214; sa J. M. Child."
+  },
+  {
+    "id": "sanu-petronijevic-16",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Основни закони аритметичког сабирања и принцип математичке индукције",
+    "title_en": "Fundamental Laws of Arithmetic Addition and the Principle of Mathematical Induction",
+    "year": 1924,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/16.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/16.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Revue générale des sciences, 30 VI 1924, 358–365."
+  },
+  {
+    "id": "sanu-petronijevic-17",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Геометријско извођење виших извода функција sin x и cos x",
+    "title_en": "Geometric Derivation of Higher Derivatives of the Functions sin x and cos x",
+    "year": 1924,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/17.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/17.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "L’Enseignement mathématique, 297–304; sa Ivanom Arnovljevićem."
+  },
+  {
+    "id": "sanu-petronijevic-20",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Извођење диференцијалних квоцијената израза 𝑦=√(𝑎²−𝑥²), 𝑦=(𝑏/𝑎)√(𝑎²−𝑥²) и 𝑦=√(2𝑎𝑥)",
+    "title_en": "Derivation of Differential Quotients of y=√(a²−x²), y=(b/a)√(a²−x²) and y=√(2ax)",
+    "year": 1926,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/20.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/20.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glasnik Jugoslovenskog profesorskog društva VI/2, zaseban otisak."
+  },
+  {
+    "id": "sanu-petronijevic-21",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Како је замишљана васиона у току векова",
+    "title_en": "How the Universe Was Conceived Through the Ages",
+    "year": 1927,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/21.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/21.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Učitelj, 1927 i 1929, prema katalogu MISANU; digitalno izdanje u navedenom repozitoriju."
+  },
+  {
+    "id": "sanu-petronijevic-22",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О истовременим проналазачима",
+    "title_en": "On Simultaneous Discoverers",
+    "year": 1927,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/22.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/22.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Letopis Matice srpske 101, knj. 313, sv. 1–3."
+  },
+  {
+    "id": "sanu-petronijevic-23",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Дискретни простор и неевклидска геометрија",
+    "title_en": "Discrete Space and Non-Euclidean Geometry",
+    "year": 1928,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/23.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/23.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Archiv für systematische Philosophie und Soziologie XXXI, 297–305."
+  },
+  {
+    "id": "sanu-petronijevic-25",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Ново извођење неевклидових геометрија",
+    "title_en": "A New Derivation of Non-Euclidean Geometries",
+    "year": 1928,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/25.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/25.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glas SKA CXXXIV."
+  },
+  {
+    "id": "sanu-petronijevic-26",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Основи астрономије и математичке географије",
+    "title_en": "Foundations of Astronomy and Mathematical Geography",
+    "year": 1928,
+    "type_sr": "Уџбеник",
+    "type_en": "Textbook",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/26.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/26.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Beograd, 1928; sa Borivojem Ž. Milojevićem."
+  },
+  {
+    "id": "sanu-petronijevic-67",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Еволуција васионе",
+    "title_en": "The Evolution of the Universe",
+    "year": 1929,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/67.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/67.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Vreme, božićni dodatak, 6–9 I 1929, str. 22."
+  },
+  {
+    "id": "sanu-petronijevic-71",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Уран, Нептун и Плутон",
+    "title_en": "Uranus, Neptune and Pluto",
+    "year": 1930,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/71.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/71.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Vreme, uskršnji broj, 19–22 IV 1930, str. 5."
+  },
+  {
+    "id": "sanu-petronijevic-31",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Основи логике: формална логика и општа методологија",
+    "title_en": "Foundations of Logic: Formal Logic and General Methodology",
+    "year": 1932,
+    "type_sr": "Уџбеник",
+    "type_en": "Textbook",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/31.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/31.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Beograd, 1932."
+  },
+  {
+    "id": "sanu-petronijevic-33",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Како је пронађена нова, девета планета Сунчевог система",
+    "title_en": "How the New Ninth Planet of the Solar System Was Discovered",
+    "year": 1932,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/33.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/33.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Učitelj 45/8, 561–572."
+  },
+  {
+    "id": "sanu-petronijevic-32",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Исак Њутон и његова теорија гравитације",
+    "title_en": "Isaac Newton and His Theory of Gravitation",
+    "year": 1933,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/32.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/32.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Misao 15, knj. 41, sv. 7–8, 385–390."
+  },
+  {
+    "id": "sanu-petronijevic-34",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Прилог дијалектици броја",
+    "title_en": "A Contribution to the Dialectic of Number",
+    "year": 1933,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/34.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/34.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glas SKA CLIII."
+  },
+  {
+    "id": "sanu-petronijevic-35",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Диференцијални квоцијент и геометријска метода граница",
+    "title_en": "Differential Quotient and the Geometric Method of Limits",
+    "year": 1933,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/35.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/35.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glas SKA CLVII; prilog logici diferencijalnog računa."
+  },
+  {
+    "id": "sanu-petronijevic-36",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Закони централног кретања, по Њутону и другима",
+    "title_en": "Laws of Central Motion According to Newton and Others",
+    "year": 1933,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/36.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/36.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Zaseban otisak iz Glasnika Jugoslovenskog profesorskog društva, Planeta, Beograd, 64 str."
+  },
+  {
+    "id": "sanu-petronijevic-37",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Основни ставови прве атомске теорије Борове",
+    "title_en": "Basic Propositions of Bohr’s First Atomic Theory",
+    "year": 1934,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/37.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/37.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glasnik Jugoslovenskog profesorskog društva XIV/8."
+  },
+  {
+    "id": "sanu-petronijevic-38",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Примедбе о логичкој природи математичког доказа",
+    "title_en": "Remarks on the Logical Nature of Mathematical Proof",
+    "year": 1934,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/38.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/38.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glas SKA CLXI."
+  },
+  {
+    "id": "sanu-petronijevic-39",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О Лајбницовој методи непосредног диференцирања",
+    "title_en": "On Leibniz’s Method of Direct Differentiation",
+    "year": 1934,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/39.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/39.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Isis XXII, 69–75; Beitrag zur Geschichte der Differentialrechnung."
+  },
+  {
+    "id": "sanu-petronijevic-43",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Елементарно решење два позната случаја проблема трију тела",
+    "title_en": "An Elementary Solution of Two Known Cases of the Three-Body Problem",
+    "year": 1935,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/43.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/43.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glasnik Jugoslovenskog profesorskog društva XV/10, jun; sa Antonom Bilimovićem."
+  },
+  {
+    "id": "sanu-petronijevic-44",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Нове теореме у проблему трију тела",
+    "title_en": "New Theorems in the Three-Body Problem",
+    "year": 1935,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/44.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/44.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glasnik Jugoslovenskog profesorskog društva XVI/3."
+  },
+  {
+    "id": "sanu-petronijevic-45",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Још неке теореме у проблему трију тела",
+    "title_en": "Some Further Theorems in the Three-Body Problem",
+    "year": 1935,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/45.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/45.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Saturn I/11–12, decembar."
+  },
+  {
+    "id": "sanu-petronijevic-47",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Елементарно извођење неевклидових геометрија",
+    "title_en": "Elementary Derivation of Non-Euclidean Geometries",
+    "year": 1937,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/47.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/47.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Publications mathématiques de l’Université de Belgrade VI."
+  },
+  {
+    "id": "sanu-petronijevic-48",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Прилог основама опште аритметике",
+    "title_en": "A Contribution to the Foundations of General Arithmetic",
+    "year": 1938,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/48.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/48.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glas SKA CLXXIX."
+  },
+  {
+    "id": "sanu-petronijevic-49",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Логичке примедбе о четвртој директној аритметичкој операцији",
+    "title_en": "Logical Remarks on the Fourth Direct Arithmetic Operation",
+    "year": 1938,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/49.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/49.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glas SKA CLXXIX."
+  },
+  {
+    "id": "sanu-petronijevic-54",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Извођење диференцијалних квоцијената израза 𝑦=sin 2𝑥 и 𝑦=2 sin 𝑥",
+    "title_en": "Derivation of Differential Quotients of y=sin 2x and y=2 sin x",
+    "year": 1939,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/54.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/54.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glasnik Jugoslovenskog profesorskog društva XX/1, zaseban otisak."
+  },
+  {
+    "id": "sanu-petronijevic-55",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Примедба о кретању тела на стрмој равни",
+    "title_en": "A Note on the Motion of Bodies on an Inclined Plane",
+    "year": 1939,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/55.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/55.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glasnik Jugoslovenskog profesorskog društva XX/1."
+  },
+  {
+    "id": "sanu-petronijevic-56",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Систем постулата Еуклидове n-димензионалне геометрије",
+    "title_en": "A System of Postulates of n-Dimensional Euclidean Geometry",
+    "year": 1951,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/56.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/56.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Zbornik radova Matematičkog instituta SANU I, 58–63."
+  },
+  {
+    "id": "sanu-petronijevic-58",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Примена хиперболних функција на извођење тригонометријских формула праволинијског правоуглог троугла Лобачевскове равни чисто планиметријским путем",
+    "title_en": "Application of Hyperbolic Functions to the Derivation of Trigonometric Formulae for the Rectilinear Right Triangle in the Lobachevskian Plane",
+    "year": 1953,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/58.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/58.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Zbornik radova Matematičkog instituta SANU III, 289–299."
+  },
+  {
+    "id": "sanu-petronijevic-76",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О Хербартовом учењу о интелигибилном простору",
+    "title_en": "On Herbart’s Doctrine of Intelligible Space",
+    "year": 1914,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/76.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/76.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Archiv für Geschichte der Philosophie XXVII/2, 129–170."
+  },
+  {
+    "id": "sanu-petronijevic-63",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Џон Њуландс и проналазак периодног система хемијских елемената",
+    "title_en": "John Newlands and the Discovery of the Periodic System of Chemical Elements",
+    "year": 1922,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/63.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/63.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Spomenica pedesetogodišnjice profesorskog rada Sime Lozanića, Beograd, 287–294."
+  },
+  {
+    "id": "sanu-petronijevic-64",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Чарлс Дарвин и Алфред Расел Волас: прилог вишој психологији и историји науке",
+    "title_en": "Charles Darwin and Alfred Russel Wallace: A Contribution to Higher Psychology and History of Science",
+    "year": 1925,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/64.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/64.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Isis VII/1."
+  },
+  {
+    "id": "sanu-petronijevic-65",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "Димитрије Мендељејев и Лотар Мајер: прилог вишој психологији и историји науке",
+    "title_en": "Dmitri Mendeleev and Lothar Meyer: A Contribution to Higher Psychology and History of Science",
+    "year": 1932,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/65.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/65.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Glas SKA CXLVII."
+  },
+  {
+    "id": "sanu-petronijevic-entropy",
+    "author_sr": "Бранислав Петронијевић",
+    "author_latn": "Branislav Petronijević",
+    "birth": 1875,
+    "death": 1954,
+    "title_sr": "О ентропији васионе",
+    "title_en": "On the Entropy of the Universe",
+    "year": 1901,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
+    "institution_en": "Mathematical Institute of SASA — Digital Repository",
+    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/72.pdf",
+    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
+    "links": [
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/72.pdf",
+        "label_sr": "Део 1",
+        "label_en": "Part 1"
+      },
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/73.pdf",
+        "label_sr": "Део 2",
+        "label_en": "Part 2"
+      },
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/74.pdf",
+        "label_sr": "Део 3",
+        "label_en": "Part 3"
+      },
+      {
+        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/75.pdf",
+        "label_sr": "Део 4",
+        "label_en": "Part 4"
+      }
+    ],
+    "edition_reference": "Srpski književni glasnik II, sv. 2–5, str. 125–134, 203–214, 274–281, 363–369."
+  },
+  {
+    "id": "numdam-alas-1",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Квалитативна интеграција диференцијалних једначина",
+    "title_en": "Qualitative Integration of Differential Equations",
+    "original_title": "Intégration qualitative des équations différentielles",
+    "year": 1931,
+    "type_sr": "Књига",
+    "type_en": "Book",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/item/MSM_1931__48__1_0/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/item/MSM_1931__48__1_0/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/MSM_1931__48__1_0.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Intégration qualitative des équations différentielles. Mémorial des sciences mathématiques, (1931) no. 48."
+  },
+  {
+    "id": "numdam-alas-2",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "О реалним интегралима линеарне једначине другог реда",
+    "title_en": "On the Real Integrals of a Second-Order Linear Equation",
+    "original_title": "Sur les intégrales réelles de l'équation linéaire du second ordre",
+    "year": 1925,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.1086/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.1086/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.1086.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Sur les intégrales réelles de l'équation linéaire du second ordre. Bulletin de la Société Mathématique de France, Tome 53 (1925) p. 127-134."
+  },
+  {
+    "id": "numdam-alas-3",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Аритметички проблеми диференцијалних једначина",
+    "title_en": "Arithmetic Problems Concerning Differential Equations",
+    "original_title": "Problèmes arithmétiques sur les équations différentielles",
+    "year": 1924,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.1066/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.1066/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.1066.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Problèmes arithmétiques sur les équations différentielles. Bulletin de la Société Mathématique de France, Tome 52 (1924) p. 514-519."
+  },
+  {
+    "id": "numdam-alas-4",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Аритметичка својства једне класе рационалних бројева",
+    "title_en": "Arithmetic Properties of a Class of Rational Numbers",
+    "original_title": "Propriétés arithmétiques d'une classe de nombres rationnels",
+    "year": 1920,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.1002/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.1002/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.1002.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Propriétés arithmétiques d'une classe de nombres rationnels. Bulletin de la Société Mathématique de France, Tome 48 (1920) p. 27-32."
+  },
+  {
+    "id": "numdam-alas-5",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Неки посебни облици теореме о средњој вредности",
+    "title_en": "Some Special Forms of the Mean-Value Theorem",
+    "original_title": "Quelques formes spéciales du théorème de la moyenne",
+    "year": 1914,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/item/NAM_1914_4_14__179_1/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/item/NAM_1914_4_14__179_1/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/NAM_1914_4_14__179_1.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Quelques formes spéciales du théorème de la moyenne. Nouvelles annales de mathématiques : journal des candidats aux écoles polytechnique et normale, Tome 14 (1914) p. 179-184."
+  },
+  {
+    "id": "numdam-alas-6",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Једна цела трансцендентна функција и њена улога као елемента поређења",
+    "title_en": "An Entire Transcendental Function and Its Role as a Comparison Element",
+    "original_title": "Une transcendante entière et son rôle d'élément de comparaison",
+    "year": 1914,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/asens.679/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/asens.679/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/asens.679.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Une transcendante entière et son rôle d'élément de comparaison. Annales scientifiques de l'École Normale Supérieure, Tome 31 (1914) p. 441-454."
+  },
+  {
+    "id": "numdam-alas-7",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Алгебарске и трансцендентне једначине без реалних корена",
+    "title_en": "Algebraic and Transcendental Equations Without Real Roots",
+    "original_title": "Équations algébriques et transcendantes dépourvues de racines réelles",
+    "year": 1913,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.927/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.927/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.927.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Équations algébriques et transcendantes dépourvues de racines réelles. Bulletin de la Société Mathématique de France, Tome 41 (1913) p. 194-206."
+  },
+  {
+    "id": "numdam-alas-8",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Теореме о средњој вредности без ограничења",
+    "title_en": "Mean-Value Theorems Without Restrictions",
+    "original_title": "Théorèmes de la moyenne sans restrictions",
+    "year": 1913,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/item/NAM_1913_4_13__400_1/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/item/NAM_1913_4_13__400_1/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/NAM_1913_4_13__400_1.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Théorèmes de la moyenne sans restrictions. Nouvelles annales de mathématiques : journal des candidats aux écoles polytechnique et normale, Tome 13 (1913) p. 400-406."
+  },
+  {
+    "id": "numdam-alas-9",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Криве које на фиксној правој одсецају дужине што представљају бесконачан низ простих бројева",
+    "title_en": "Curves Cutting Off Lengths on a Fixed Straight Line Representing the Infinite Sequence of Prime Numbers",
+    "original_title": "Courbes découpant sur une droite fixe les longueurs représentant la suite indéfinie des nombres premiers",
+    "year": 1913,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/item/NAM_1913_4_13__406_1/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/item/NAM_1913_4_13__406_1/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/NAM_1913_4_13__406_1.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Courbes découpant sur une droite fixe les longueurs représentant la suite indéfinie des nombres premiers. Nouvelles annales de mathématiques : journal des candidats aux écoles polytechnique et normale, Tome 13 (1913) p. 406-409."
+  },
+  {
+    "id": "numdam-alas-10",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "О низу рационалних функција повезаних са алгебарским једначинама",
+    "title_en": "On a Sequence of Rational Functions Associated with Algebraic Equations",
+    "original_title": "Sur une suite de fonctions rationnelles rattachés aux équations algébriques",
+    "year": 1908,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.824/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.824/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.824.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Sur une suite de fonctions rationnelles rattachés aux équations algébriques. Bulletin de la Société Mathématique de France, Tome 36 (1908) p. 141-150."
+  },
+  {
+    "id": "numdam-alas-11",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Елементарни поступак примене реалних одређених интеграла на алгебарске и трансцендентне једначине",
+    "title_en": "An Elementary Method of Applying Real Definite Integrals to Algebraic and Transcendental Equations",
+    "original_title": "Procédé élémentaire d'application des intégrales définies réelles aux équations algébriques et transcendantes",
+    "year": 1908,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/item/NAM_1908_4_8__1_0/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/item/NAM_1908_4_8__1_0/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/NAM_1908_4_8__1_0.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Procédé élémentaire d'application des intégrales définies réelles aux équations algébriques et transcendantes. Nouvelles annales de mathématiques : journal des candidats aux écoles polytechnique et normale, Tome 8 (1908) p. 1-15."
+  },
+  {
+    "id": "numdam-alas-12",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "О извесним целим трансцендентним функцијама",
+    "title_en": "On Certain Entire Transcendental Functions",
+    "original_title": "Sur certaines transcendantes entières",
+    "year": 1906,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.778/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.778/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.778.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Sur certaines transcendantes entières. Bulletin de la Société Mathématique de France, Tome 34 (1906) p. 165-177."
+  },
+  {
+    "id": "numdam-alas-13",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "О функцијама представљеним широком класом одређених интеграла",
+    "title_en": "On Functions Represented by a Broad Class of Definite Integrals",
+    "original_title": "Sur les fonctions représentées par une classe étendue d'intégrales définies",
+    "year": 1904,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.712/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.712/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.712.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Sur les fonctions représentées par une classe étendue d'intégrales définies. Bulletin de la Société Mathématique de France, Tome 32 (1904) p. 67-103."
+  },
+  {
+    "id": "numdam-alas-14",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Напомена о нулама Тејлорових редова",
+    "title_en": "A Note on the Zeros of Taylor Series",
+    "original_title": "Remarque sur les zéros des séries de Taylor",
+    "year": 1901,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.648/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.648/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.648.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Remarque sur les zéros des séries de Taylor. Bulletin de la Société Mathématique de France, Tome 29 (1901) p. 303-312."
+  },
+  {
+    "id": "numdam-alas-15",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Графичка интеграција одређених типова диференцијалних једначина првог реда",
+    "title_en": "Graphical Integration of Certain Types of First-Order Differential Equations",
+    "original_title": "Intégration graphique de certains types d'équations différentielles du premier ordre",
+    "year": 1899,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.607/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.607/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.607.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Intégration graphique de certains types d'équations différentielles du premier ordre. Bulletin de la Société Mathématique de France, Tome 27 (1899) p. 200-205."
+  },
+  {
+    "id": "numdam-alas-16",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "О линеарној диференцијалној једначини другог реда",
+    "title_en": "On a Second-Order Linear Differential Equation",
+    "original_title": "Sur l'équation différentielle linéaire du second ordre",
+    "year": 1897,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.566/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.566/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.566.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Sur l'équation différentielle linéaire du second ordre. Bulletin de la Société Mathématique de France, Tome 25 (1897) p. 221-235."
+  },
+  {
+    "id": "numdam-alas-17",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Алгебарске напомене о функцијама дефинисаним диференцијалним једначинама првог реда",
+    "title_en": "Algebraic Remarks on Functions Defined by First-Order Differential Equations",
+    "original_title": "Remarques algébriques sur les fonctions définies par les équations différentielles du premier ordre",
+    "year": 1896,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/articles/10.24033/bsmf.536/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/articles/10.24033/bsmf.536/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/10.24033/bsmf.536.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Remarques algébriques sur les fonctions définies par les équations différentielles du premier ordre. Bulletin de la Société Mathématique de France, Tome 24 (1896) p. 58-80."
+  },
+  {
+    "id": "numdam-alas-18",
+    "author_sr": "Михаило Петровић Алас",
+    "author_latn": "Mihailo Petrović Alas",
+    "birth": 1868,
+    "death": 1943,
+    "title_sr": "Један проблем о редовима",
+    "title_en": "A Problem Concerning Series",
+    "original_title": "Un problème sur les séries",
+    "year": 1896,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "NUMDAM — Француска дигитална математичка библиотека",
+    "institution_en": "NUMDAM — French Digital Mathematics Library",
+    "source_url": "https://www.numdam.org/item/NAM_1896_3_15__58_1/",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "terms_url": "https://www.numdam.org/conditions/",
+    "access_verified": "Official journal/monograph record and direct PDF header HTTP 206",
+    "links": [
+      {
+        "url": "https://www.numdam.org/item/NAM_1896_3_15__58_1/",
+        "label_sr": "Издање и библиографски подаци",
+        "label_en": "Edition and bibliographic details"
+      },
+      {
+        "url": "https://www.numdam.org/item/NAM_1896_3_15__58_1.pdf",
+        "label_sr": "Дигитализовано издање (PDF)",
+        "label_en": "Digitised edition (PDF)"
+      }
+    ],
+    "edition_reference": "Un problème sur les séries. Nouvelles annales de mathématiques : journal des candidats aux écoles polytechnique et normale, Tome 15 (1896) p. 58-63."
+  },
+  {
+    "id": "cvijic-hydrographie",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Подземна хидрографија и морфолошка еволуција карста",
+    "title_en": "Underground Hydrography and the Morphological Evolution of Karst",
+    "year": 1918,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Persée — дигитална библиотека научних часописа",
+    "institution_en": "Persée — Digital Library of Scholarly Journals",
+    "source_url": "https://www.persee.fr/doc/rga_0249-6178_1918_num_6_4_4727",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Full digitised source edition verified in institutional article/archive viewer",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/rga_0249-6178_1918_num_6_4_4727",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Recueil des travaux de l'Institut de Géographie Alpine VI/4, 375–426."
+  },
+  {
+    "id": "cvijic-forme",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Облик Балканског полуострва",
+    "title_en": "The Shape of the Balkan Peninsula",
+    "year": 1900,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Persée — дигитална библиотека научних часописа",
+    "institution_en": "Persée — Digital Library of Scholarly Journals",
+    "source_url": "https://www.persee.fr/doc/globe_0398-3412_1900_num_39_1_2193",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Full digitised source edition verified in institutional article/archive viewer",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/globe_0398-3412_1900_num_39_1_2193",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Le Globe XXXIX, 11–24."
+  },
+  {
+    "id": "cvijic-egy",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Старо Егејско језеро",
+    "title_en": "The Ancient Aegean Lake",
+    "year": 1911,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Persée — дигитална библиотека научних часописа",
+    "institution_en": "Persée — Digital Library of Scholarly Journals",
+    "source_url": "https://www.persee.fr/doc/geo_0003-4010_1911_num_20_111_7343",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Full digitised source edition verified in institutional article/archive viewer",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/geo_0003-4010_1911_num_20_111_7343",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Annales de géographie XX/111."
+  },
+  {
+    "id": "cvijic-macedonia",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Проматрања о етнографији Македоније",
+    "title_en": "Remarks on the Ethnography of Macedonia",
+    "year": 1906,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Persée — дигитална библиотека научних часописа",
+    "institution_en": "Persée — Digital Library of Scholarly Journals",
+    "source_url": "https://www.persee.fr/doc/geo_0003-4010_1906_num_15_80_5098",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Full digitised source edition verified in institutional article/archive viewer",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/geo_0003-4010_1906_num_15_80_5098",
+        "label_sr": "Део 1",
+        "label_en": "Part 1"
+      },
+      {
+        "url": "https://www.persee.fr/doc/geo_0003-4010_1906_num_15_81_5146",
+        "label_sr": "Део 2",
+        "label_en": "Part 2"
+      }
+    ],
+    "edition_reference": "Annales de géographie XV/80–81, oba dela."
+  },
+  {
+    "id": "cvijic-glaciation",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Глацијална епоха на Балканском полуострву",
+    "title_en": "The Glacial Epoch on the Balkan Peninsula",
+    "year": 1917,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Persée — дигитална библиотека научних часописа",
+    "institution_en": "Persée — Digital Library of Scholarly Journals",
+    "source_url": "https://www.persee.fr/doc/geo_0003-4010_1917_num_26_141_8628",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Full digitised source edition verified in institutional article/archive viewer",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/geo_0003-4010_1917_num_26_141_8628",
+        "label_sr": "Део 1",
+        "label_en": "Part 1"
+      },
+      {
+        "url": "https://www.persee.fr/doc/geo_0003-4010_1917_num_26_142_8581",
+        "label_sr": "Део 2",
+        "label_en": "Part 2"
+      }
+    ],
+    "edition_reference": "Annales de géographie XXVI/141–142, 189–218, 273–290; oba dela."
+  },
+  {
+    "id": "cvijic-migrations",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Миграције у југословенским земљама: прилагођавање средини и последице",
+    "title_en": "Migrations in the Yugoslav Lands: Adaptation to the Environment and Consequences",
+    "year": 1923,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Persée — дигитална библиотека научних часописа",
+    "institution_en": "Persée — Digital Library of Scholarly Journals",
+    "source_url": "https://www.persee.fr/doc/slave_0080-2557_1923_num_3_1_7268",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Full digitised source edition verified in institutional article/archive viewer",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1923_num_3_1_7268",
+        "label_sr": "Део 1",
+        "label_en": "Part 1"
+      },
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1923_num_3_3_7288",
+        "label_sr": "Део 2",
+        "label_en": "Part 2"
+      }
+    ],
+    "edition_reference": "Revue des études slaves III/1–2 i III/3–4; povezane rasprave u jednom zapisu."
+  },
+  {
+    "id": "erdeljanovic-geographie",
+    "author_sr": "Јован Ердељановић",
+    "author_latn": "Jovan Erdeljanović",
+    "birth": 1874,
+    "death": 1944,
+    "title_sr": "Проучавања антропогеографије у српским земљама",
+    "title_en": "Studies of Human Geography in Serbian Lands",
+    "year": 1905,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Persée — дигитална библиотека научних часописа",
+    "institution_en": "Persée — Digital Library of Scholarly Journals",
+    "source_url": "https://www.persee.fr/doc/geo_0003-4010_1905_num_14_78_2931",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Full digitised source edition verified in institutional article/archive viewer",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/geo_0003-4010_1905_num_14_78_2931",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition_reference": "Annales de géographie XIV/78, 424–432."
+  },
+  {
+    "id": "cvijic-balkan-distribution",
+    "author_sr": "Јован Цвијић",
+    "author_latn": "Jovan Cvijić",
+    "birth": 1865,
+    "death": 1927,
+    "title_sr": "Географска распрострањеност балканских народа",
+    "title_en": "The Geographical Distribution of the Balkan Peoples",
+    "year": 1918,
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "institution_sr": "Internet Archive — JSTOR Early Journal Content",
+    "institution_en": "Internet Archive — JSTOR Early Journal Content",
+    "source_url": "https://archive.org/details/jstor-207466",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "access_verified": "Full digitised source edition verified in institutional article/archive viewer",
+    "links": [
+      {
+        "url": "https://archive.org/details/jstor-207466",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      },
+      {
+        "url": "https://archive.org/download/jstor-207466/207466_djvu.txt",
+        "label_sr": "Текст (TXT)",
+        "label_en": "Text (TXT)"
+      }
+    ],
+    "edition_reference": "Geographical Review V/5, 345–361."
+  },
+  {
+    "id": "uzzpro-79",
+    "author_latn": "Stojan Novaković",
+    "title_sr": "Законик Стефана Душана, цара српског (1349. и 1354), издао и објаснио Стојан Новаковић",
+    "title_en": "The Code of Emperor Stefan Dušan (1349 and 1354), edited and explained by Stojan Novaković",
+    "year": 1870,
+    "type": "kritičko izdanje / komentar",
+    "category": "History of law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Zakonik%20Stefana%20Dusana%20cara%20srpskog%201349.%20i%201354.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Zakonik%20Stefana%20Dusana%20cara%20srpskog%201349.%20i%201354.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Стојан Новаковић",
+    "type_sr": "Критичко издање и коментар",
+    "type_en": "Critical edition and commentary"
+  },
+  {
+    "id": "uzzpro-83",
+    "author_latn": "Dimitrije Radović",
+    "title_sr": "Теорија казненог поступка, с погледом на Законик о поступку судском у кривичним делима",
+    "title_en": "Theory of Criminal Procedure with Reference to the Code of Criminal Procedure",
+    "year": 1870,
+    "type": "monografija",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1870-Teorija-kaznenog-postupka-s-pogledom-na-Zakonik.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1870-Teorija-kaznenog-postupka-s-pogledom-na-Zakonik.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Димитрије Радовић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph"
+  },
+  {
+    "id": "uzzpro-107",
+    "author_latn": "Milan Đ. Milićević",
+    "title_sr": "Кнежевина Србија",
+    "title_en": "The Principality of Serbia",
+    "year": 1876,
+    "type": "monografija",
+    "category": "Geography",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/knezevina%20srbija.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/knezevina%20srbija.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Милан Ђ. Милићевић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1831,
+    "death": 1908
+  },
+  {
+    "id": "uzzpro-122",
+    "author_latn": "Đorđe Pavlović",
+    "title_sr": "Објашњење грађанског законика: О јемству, §§ 827–846",
+    "title_en": "Commentary on the Civil Code: On Suretyship, §§ 827–846",
+    "year": 1879,
+    "type": "komentar",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Objasnjenje%20gradjanskog%20zakonika.O%20jemstvu%2C%201879.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Objasnjenje%20gradjanskog%20zakonika.O%20jemstvu%2C%201879.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Ђорђе Павловић",
+    "type_sr": "Коментар",
+    "type_en": "Commentary",
+    "birth": 1838,
+    "death": 1921
+  },
+  {
+    "id": "uzzpro-140",
+    "author_latn": "Milan Đ. Milićević",
+    "title_sr": "Краљевина Србија: нови крајеви",
+    "title_en": "The Kingdom of Serbia: The New Regions",
+    "year": 1884,
+    "type": "monografija",
+    "category": "Geography",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1884-Kraljevina-Srbija-Novi-Krajevi.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1884-Kraljevina-Srbija-Novi-Krajevi.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Милан Ђ. Милићевић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1831,
+    "death": 1908
+  },
+  {
+    "id": "uzzpro-144",
+    "author_latn": "Gligorije Geršić",
+    "title_sr": "Природа државине и основа њене правне заштите",
+    "title_en": "The Nature of Possession and the Basis of Its Legal Protection",
+    "year": 1885,
+    "type": "rasprava",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Priroda%20drzavine.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Priroda%20drzavine.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Глигорије Гершић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "birth": 1842,
+    "death": 1918
+  },
+  {
+    "id": "uzzpro-145",
+    "author_latn": "Stojan Novaković",
+    "title_sr": "Служба логотета (или великог логотета) у старој српској држави: прилог к тумачењу Душановог закона",
+    "title_en": "The Office of Logothete in the Medieval Serbian State",
+    "year": 1886,
+    "type": "studija",
+    "category": "History of law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Sluzba%20logoteta.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 7 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Sluzba%20logoteta.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Стојан Новаковић",
+    "type_sr": "Студија",
+    "type_en": "Study"
+  },
+  {
+    "id": "uzzpro-147",
+    "author_latn": "Vladimir Karić",
+    "title_sr": "Србија: опис земље, народа и државе",
+    "title_en": "Serbia: A Description of the Land, People and State",
+    "year": 1887,
+    "type": "monografija",
+    "category": "Geography",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Prof%20B.Karic%201887.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Prof%20B.Karic%201887.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Владимир Карић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1848,
+    "death": 1894
+  },
+  {
+    "id": "uzzpro-157",
+    "author_latn": "M. Milanović",
+    "title_sr": "Лична слобода и безбедност: философска, правна и политичка расправа",
+    "title_en": "Personal Liberty and Security: A Philosophical, Legal and Political Treatise",
+    "year": 1890,
+    "type": "rasprava",
+    "category": "Political philosophy",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1890-licna-sloboda-i-bezbednost.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 53 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1890-licna-sloboda-i-bezbednost.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "М. Милановић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise"
+  },
+  {
+    "id": "uzzpro-332",
+    "author_latn": "Toma Živanović",
+    "title_sr": "Појам узрочности у кривичном праву; Теорија воље и теорија свести (представе) о умишљају и dolus eventualis",
+    "title_en": "Causation in Criminal Law; Theories of Will and Cognition in Intent and Dolus Eventualis",
+    "year": 1910,
+    "type": "zbirka rasprava",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Pojam%20uzrocnosti%20u%20krivicnom%20pravu.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 12 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Pojam%20uzrocnosti%20u%20krivicnom%20pravu.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Тома Живановић",
+    "type_sr": "Збирка расправа",
+    "type_en": "Collection of treatises",
+    "birth": 1884,
+    "death": 1971
+  },
+  {
+    "id": "uzzpro-344",
+    "author_latn": "Toma Živanović",
+    "title_sr": "Основни проблеми кривичног права",
+    "title_en": "Fundamental Problems of Criminal Law",
+    "year": 1910,
+    "type": "monografija",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Osnovni%20problemi%20krivicnog%20prava.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Osnovni%20problemi%20krivicnog%20prava.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Тома Живановић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1884,
+    "death": 1971
+  },
+  {
+    "id": "uzzpro-375",
+    "author_latn": "Živko Topalović",
+    "title_sr": "Граничне међе умишљаја и нехата",
+    "title_en": "The Boundary between Intent and Negligence",
+    "year": 1911,
+    "type": "rasprava",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/12.02.2025/Granicne%20medje%20umisljaja%20i%20nehata%201911.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/12.02.2025/Granicne%20medje%20umisljaja%20i%20nehata%201911.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Живко Топаловић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "birth": 1886,
+    "death": 1972
+  },
+  {
+    "id": "uzzpro-377",
+    "author_latn": "Živojin M. Perić",
+    "title_sr": "Један нов рад на кодификацији приватнога права",
+    "title_en": "A New Work on the Codification of Private Law",
+    "year": 1911,
+    "type": "studija",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/30.09.2025/Jedan%20nov%20rad%20na%20kodifikaciji%201911.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 10 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/30.09.2025/Jedan%20nov%20rad%20na%20kodifikaciji%201911.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Живојин М. Перић",
+    "type_sr": "Студија",
+    "type_en": "Study",
+    "birth": 1868,
+    "death": 1953
+  },
+  {
+    "id": "uzzpro-378",
+    "author_latn": "Josif Kasanović",
+    "title_sr": "Министарска одговорност у српском јавном праву",
+    "title_en": "Ministerial Responsibility in Serbian Public Law",
+    "year": 1911,
+    "type": "studija",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/30.09.2025/Ministarska%20odgovornost%20u%20srpskom%20javnom%20pravu%201911.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/30.09.2025/Ministarska%20odgovornost%20u%20srpskom%20javnom%20pravu%201911.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Јосиф Касановић",
+    "type_sr": "Студија",
+    "type_en": "Study"
+  },
+  {
+    "id": "uzzpro-380",
+    "author_latn": "Toma Živanović",
+    "title_sr": "Др Франц фон Лист; Појам кривичног дела у пројекту немачког казненог законика; Принципи законодавног регулисања основних проблема позивне тајне",
+    "title_en": "Dr Franz von Liszt; The Concept of a Criminal Offence in the Draft German Penal Code; Principles for Legislating Professional Secrecy",
+    "year": 1911,
+    "type": "zbirka rasprava",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/Septembar/08.09.2026/Dr%20Franz%20Liszt.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 17 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/Septembar/08.09.2026/Dr%20Franz%20Liszt.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Тома Живановић",
+    "type_sr": "Збирка расправа",
+    "type_en": "Collection of treatises",
+    "birth": 1884,
+    "death": 1971
+  },
+  {
+    "id": "uzzpro-390",
+    "author_latn": "Aleksandar Arnautović",
+    "title_sr": "Штампарије у Србији у XIX веку",
+    "title_en": "Printing Houses in Serbia in the Nineteenth Century",
+    "year": 1912,
+    "type": "monografija",
+    "category": "History of printing",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1912-stamparije-u-srbiji.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 58 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1912-stamparije-u-srbiji.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Александар Арнаутовић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1888,
+    "death": 1982
+  },
+  {
+    "id": "uzzpro-391",
+    "author_latn": "Ž. Spasojević",
+    "title_sr": "О јуриспруденцији",
+    "title_en": "On Jurisprudence",
+    "year": 1912,
+    "type": "rasprava",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1912-o-jurisprudenciji.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 13 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1912-o-jurisprudenciji.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Ж. Спасојевић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "identity_note": "Initial printed, full identity not confirmed in authority sources"
+  },
+  {
+    "id": "uzzpro-392",
+    "author_latn": "Gligorije Geršić",
+    "title_sr": "После педесет година: успомене и рефлексије о српском покрету г. 1848",
+    "title_en": "After Fifty Years: Recollections and Reflections on the Serbian Movement of 1848",
+    "year": 1912,
+    "type": "rasprava",
+    "category": "History",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1912-posle-pedeset-godina.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1912-posle-pedeset-godina.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Глигорије Гершић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "birth": 1842,
+    "death": 1918
+  },
+  {
+    "id": "uzzpro-393",
+    "author_latn": "Ninko Perić",
+    "title_sr": "Теорија злоупотребе права и грађанско законодавство",
+    "title_en": "The Theory of Abuse of Rights and Civil Legislation",
+    "year": 1912,
+    "type": "monografija",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1912-teorija-zloupotrebe-prava.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1912-teorija-zloupotrebe-prava.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Нинко Перић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1886,
+    "death": 1960
+  },
+  {
+    "id": "uzzpro-674",
+    "author_latn": "Čedomir Marković",
+    "title_sr": "Политичко-правно питање религије",
+    "title_en": "The Political and Legal Question of Religion",
+    "year": 1924,
+    "type": "rasprava",
+    "category": "Political philosophy",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Politicko%20pravno%20pitanje%20religije.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 11 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Politicko%20pravno%20pitanje%20religije.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Чедомир Марковић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "birth": 1876,
+    "death": 1937
+  },
+  {
+    "id": "uzzpro-675",
+    "author_latn": "Miloje Milojević",
+    "title_sr": "Сметана: живот и дела",
+    "title_en": "Smetana: Life and Works",
+    "year": 1924,
+    "type": "studija",
+    "category": "Musicology",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/05.02.2025/4.%20SMETANA%20zivot%20i%20dela%201924.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/05.02.2025/4.%20SMETANA%20zivot%20i%20dela%201924.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Милоје Милојевић",
+    "type_sr": "Студија",
+    "type_en": "Study",
+    "birth": 1884,
+    "death": 1946
+  },
+  {
+    "id": "uzzpro-676",
+    "author_latn": "Branislav Petronijević",
+    "title_sr": "Хегел и Хартман",
+    "title_en": "Hegel and Hartmann",
+    "year": 1924,
+    "type": "rasprava",
+    "category": "Philosophy",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/05.02.2025/8.%20Hegel%20i%20Hartman%20-%20Branislav%20Petronijevic%201924.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/05.02.2025/8.%20Hegel%20i%20Hartman%20-%20Branislav%20Petronijevic%201924.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Бранислав Петронијевић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise"
+  },
+  {
+    "id": "uzzpro-678",
+    "author_latn": "Jelenko Petrović",
+    "title_sr": "Прелаз сељака у вароши и раднике",
+    "title_en": "The Transition of Peasants to Towns and Wage Labour",
+    "year": 1924,
+    "type": "studija",
+    "category": "Sociology",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/19.02.2025/Prelaz%20seljaka%20u%20varosi%20i%20radnike%201924.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/19.02.2025/Prelaz%20seljaka%20u%20varosi%20i%20radnike%201924.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Јеленко Петровић",
+    "type_sr": "Студија",
+    "type_en": "Study"
+  },
+  {
+    "id": "uzzpro-830",
+    "author_latn": "Toma Živanović",
+    "title_sr": "Дуалитет кривичних санкција, казне и мере безбедности",
+    "title_en": "Duality of Criminal Sanctions: Punishments and Security Measures",
+    "year": 1928,
+    "type": "rasprava",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/Septembar/08.09.2026/Dualitet%20krivicnih%20sankcija%201928.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/Septembar/08.09.2026/Dualitet%20krivicnih%20sankcija%201928.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Тома Живановић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "birth": 1884,
+    "death": 1971
+  },
+  {
+    "id": "uzzpro-838",
+    "author_latn": "Jovan Radonić",
+    "title_sr": "Ђорђе Бранковић, деспот „Илирика”",
+    "title_en": "Đorđe Branković, Despot of Illyricum",
+    "year": 1929,
+    "type": "istorijska studija",
+    "category": "History",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1929-Djordje-Brankovic.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1929-Djordje-Brankovic.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Јован Радонић",
+    "type_sr": "Историјска студија",
+    "type_en": "Historical study",
+    "birth": 1873,
+    "death": 1956
+  },
+  {
+    "id": "uzzpro-1040",
+    "author_latn": "Vladislav Milenković",
+    "title_sr": "Економска историја Београда",
+    "title_en": "The Economic History of Belgrade",
+    "year": 1932,
+    "type": "monografija",
+    "category": "Economics",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/Jun/23.06.2026/Ekonomska%20istorija%20Beograda%201932.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/Jun/23.06.2026/Ekonomska%20istorija%20Beograda%201932.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Владислав Миленковић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph"
+  },
+  {
+    "id": "uzzpro-1102",
+    "author_latn": "Teodor Taranovski",
+    "title_sr": "Увод у историју словенских права",
+    "title_en": "Introduction to the History of Slavic Laws",
+    "year": 1933,
+    "type": "monografija",
+    "category": "History of law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/23.12.2025/Uvod%20u%20istoriju%20slovenskih%20prava%201933.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/23.12.2025/Uvod%20u%20istoriju%20slovenskih%20prava%201933.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Теодор Тарановски",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1875,
+    "death": 1936
+  },
+  {
+    "id": "uzzpro-1114",
+    "author_latn": "Čedomir Marković",
+    "title_sr": "У колико је препоручљиво ограничење права својине",
+    "title_en": "To What Extent Is Limitation of Property Rights Advisable?",
+    "year": 1933,
+    "type": "rasprava",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/Mart/31.03.2026/U%20koliko%20je%20preporucljivo%20ogranicenje%20prava%20svojine%201933.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 9 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/Mart/31.03.2026/U%20koliko%20je%20preporucljivo%20ogranicenje%20prava%20svojine%201933.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Чедомир Марковић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "birth": 1876,
+    "death": 1937
+  },
+  {
+    "id": "uzzpro-1115",
+    "author_latn": "Danilo J. Danić",
+    "title_sr": "Интестатско наследно право",
+    "title_en": "Intestate Succession Law",
+    "year": 1933,
+    "type": "monografija",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/April/14.04.2026/Intestatsko%20nasledno%20pravo%201933.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/2026/April/14.04.2026/Intestatsko%20nasledno%20pravo%201933.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Данило Ј. Данић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph"
+  },
+  {
+    "id": "uzzpro-1177",
+    "author_latn": "Dimitrije Kirilović",
+    "title_sr": "Помађаривање у бившој Угарској: прилог историји српских школа",
+    "title_en": "Magyarisation in Former Hungary: A Contribution to the History of Serbian Schools",
+    "year": 1935,
+    "type": "monografija",
+    "category": "History of education",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1935-pomadjarivanje-u-bivsoj-Ugarskoj.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 74 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1935-pomadjarivanje-u-bivsoj-Ugarskoj.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Димитрије Кириловић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1894,
+    "death": 1956
+  },
+  {
+    "id": "uzzpro-1247",
+    "author_latn": "Jaša M. Prodanović",
+    "title_sr": "Уставни развитак и уставне борбе у Србији",
+    "title_en": "Constitutional Development and Constitutional Struggles in Serbia",
+    "year": 1936,
+    "type": "monografija",
+    "category": "Political history",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1936-Ustavni-razvitak-i-ustavne-borbe-u-Srbiji.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1936-Ustavni-razvitak-i-ustavne-borbe-u-Srbiji.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Јаша М. Продановић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1867,
+    "death": 1948
+  },
+  {
+    "id": "uzzpro-1320",
+    "author_latn": "Jovan V. Koštunica",
+    "title_sr": "Психоанализа и ново кривично законодавство",
+    "title_en": "Psychoanalysis and New Criminal Legislation",
+    "year": 1937,
+    "type": "rasprava",
+    "category": "Law and psychology",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/30.04.2025/Psihoanaliza%20%20i%20novo%20krivicno%20zakonodavstvo%201937.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 13 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/30.04.2025/Psihoanaliza%20%20i%20novo%20krivicno%20zakonodavstvo%201937.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Јован В. Коштуница",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "evidence": "https://www.uzzpro.gov.rs/doc/biblioteka/Sajt-monografske23.12.2016.pdf#page=1632"
+  },
+  {
+    "id": "uzzpro-1527",
+    "author_latn": "Đorđe Tasić",
+    "title_sr": "Увод у правне науке",
+    "title_en": "Introduction to Legal Science",
+    "year": 1941,
+    "type": "monografija",
+    "category": "Law",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Uvod%20u%20pravne%20nauke.pdf",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, HTTP 206 application/pdf confirmed on range request",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Uvod%20u%20pravne%20nauke.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Ђорђе Тасић",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "birth": 1892,
+    "death": 1943
+  },
+  {
+    "id": "cicvaric-darvin",
+    "author_latn": "Krsta Cicvarić",
+    "title_sr": "Дарвин или Ламарк: пад дарвинистичке доктрине",
+    "title_en": "Darwin or Lamarck: The Fall of the Darwinian Doctrine",
+    "year": 1910,
+    "type": "rasprava",
+    "category": "History of biology",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Darvin%20ili%20Lamark%201910.pdf",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 34 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Darvin%20ili%20Lamark%201910.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Крста Цицварић",
+    "type_sr": "Расправа",
+    "type_en": "Treatise",
+    "birth": 1879,
+    "death": 1944
+  },
+  {
+    "id": "novakovic-vaskrs",
+    "author_latn": "Stojan Novaković",
+    "title_sr": "Васкрс државе српске и његови историци",
+    "title_en": "The Resurrection of the Serbian State and Its Historians",
+    "year": 1910,
+    "type": "studija",
+    "category": "History",
+    "source_url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Vaskrs%20drzave%20srpske%201910.pdf",
+    "institution_sr": "Управа за заједничке послове републичких органа – Дигитална библиотека",
+    "institution_en": "Administration for Joint Services of the Republic Bodies – Digital Library",
+    "listing_url": "https://uzzpro.gov.rs/latinica/biblioteka-digit.html",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци.",
+    "rights_en": "The work is available to read in the digital library.",
+    "access_verified": "Public institutional PDF, 27 pages confirmed",
+    "links": [
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Vaskrs%20drzave%20srpske%201910.pdf",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "author_sr": "Стојан Новаковић",
+    "type_sr": "Студија",
+    "type_en": "Study"
+  },
+  {
+    "id": "banasevic-kacic",
+    "author_sr": "Никола Банашевић",
+    "author_latn": "Nikola Banašević",
+    "birth": 1895,
+    "death": 1992,
+    "title_original": "Andrija Kačić Miošić : son orientation idéologique et politique",
+    "title_sr": "Андрија Качић Миошић: његово идеолошко и политичко усмерење",
+    "title_en": "Andrija Kačić Miošić: His Ideological and Political Orientation",
+    "year": 1964,
+    "institution_sr": "Persée",
+    "institution_en": "Persée",
+    "source_url": "https://www.persee.fr/doc/slave_0080-2557_1964_num_40_1_1830",
+    "terms_url": "https://www.persee.fr/cgu",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1964_num_40_1_1830",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition": "Revue des études slaves, 40 (1964), pp. 16–25",
+    "language": "fr",
+    "type_sr": "Научни чланак",
+    "type_en": "Scholarly article",
+    "edition_reference": "Revue des études slaves, 40 (1964), pp. 16–25"
+  },
+  {
+    "id": "banasevic-romantizam",
+    "author_sr": "Никола Банашевић",
+    "author_latn": "Nikola Banašević",
+    "birth": 1895,
+    "death": 1992,
+    "title_original": "La note serbo-croate dans le romantisme européen",
+    "title_sr": "Српскохрватска нота у европском романтизму",
+    "title_en": "The Serbo-Croatian Note in European Romanticism",
+    "year": 1962,
+    "institution_sr": "Persée",
+    "institution_en": "Persée",
+    "source_url": "https://www.persee.fr/doc/slave_0080-2557_1962_num_41_1_1793",
+    "terms_url": "https://www.persee.fr/cgu",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1962_num_41_1_1793",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition": "Revue des études slaves, 41/1–4 (1962), pp. 119–124",
+    "language": "fr",
+    "type_sr": "Научни чланак",
+    "type_en": "Scholarly article",
+    "edition_reference": "Revue des études slaves, 41/1–4 (1962), pp. 119–124"
+  },
+  {
+    "id": "banasevic-pad-andjela",
+    "author_sr": "Никола Банашевић",
+    "author_latn": "Nikola Banašević",
+    "birth": 1895,
+    "death": 1992,
+    "title_original": "La Chute d'un Ange et la poésie populaire serbe",
+    "title_sr": "„Пад једног анђела“ и српска народна поезија",
+    "title_en": "The Fall of an Angel and Serbian Folk Poetry",
+    "year": 1954,
+    "institution_sr": "Persée",
+    "institution_en": "Persée",
+    "source_url": "https://www.persee.fr/doc/slave_0080-2557_1954_num_31_1_1617",
+    "terms_url": "https://www.persee.fr/cgu",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1954_num_31_1_1617",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition": "Revue des études slaves, 31/1–4 (1954), pp. 33–38",
+    "language": "fr",
+    "type_sr": "Научни чланак",
+    "type_en": "Scholarly article",
+    "edition_reference": "Revue des études slaves, 31/1–4 (1954), pp. 33–38"
+  },
+  {
+    "id": "banasevic-kosovski-ciklus",
+    "author_sr": "Никола Банашевић",
+    "author_latn": "Nikola Banašević",
+    "birth": 1895,
+    "death": 1992,
+    "title_original": "Le cycle de Kosovo et les chansons de geste",
+    "title_sr": "Косовски циклус и јуначки спевови",
+    "title_en": "The Kosovo Cycle and the Chansons de Geste",
+    "year": 1926,
+    "institution_sr": "Persée",
+    "institution_en": "Persée",
+    "source_url": "https://www.persee.fr/doc/slave_0080-2557_1926_num_6_3_1125",
+    "terms_url": "https://www.persee.fr/cgu",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1926_num_6_3_1125",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition": "Revue des études slaves, 6/3–4 (1926), pp. 224–244",
+    "language": "fr",
+    "type_sr": "Научни чланак",
+    "type_en": "Scholarly article",
+    "edition_reference": "Revue des études slaves, 6/3–4 (1926), pp. 224–244"
+  },
+  {
+    "id": "belic-treca-palatalizacija",
+    "author_sr": "Александар Белић",
+    "author_latn": "Aleksandar Belić",
+    "birth": 1876,
+    "death": 1960,
+    "title_original": "La troisième ou la plus récente palatalisation des gutturales",
+    "title_sr": "Трећа или најновија палатализација задњонепчаних сугласника",
+    "title_en": "The Third or Most Recent Palatalization of Gutturals",
+    "year": 1928,
+    "institution_sr": "Persée",
+    "institution_en": "Persée",
+    "source_url": "https://www.persee.fr/doc/slave_0080-2557_1928_num_8_1_7399",
+    "terms_url": "https://www.persee.fr/cgu",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1928_num_8_1_7399",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition": "Revue des études slaves, 8/1–2 (1928), pp. 50–67",
+    "language": "fr",
+    "type_sr": "Научни чланак",
+    "type_en": "Scholarly article",
+    "edition_reference": "Revue des études slaves, 8/1–2 (1928), pp. 50–67"
+  },
+  {
+    "id": "belic-klasifikacija-imenica",
+    "author_sr": "Александар Белић",
+    "author_latn": "Aleksandar Belić",
+    "birth": 1876,
+    "death": 1960,
+    "title_original": "Principes du classement des substantifs en serbo-croate",
+    "title_sr": "Начела класификације именица у српскохрватском",
+    "title_en": "Principles for the Classification of Nouns in Serbo-Croatian",
+    "year": 1922,
+    "institution_sr": "Persée",
+    "institution_en": "Persée",
+    "source_url": "https://www.persee.fr/doc/slave_0080-2557_1922_num_2_1_1027",
+    "terms_url": "https://www.persee.fr/cgu",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1922_num_2_1_1027",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition": "Revue des études slaves, 2/1–2 (1922), pp. 69–79",
+    "language": "fr",
+    "type_sr": "Научни чланак",
+    "type_en": "Scholarly article",
+    "edition_reference": "Revue des études slaves, 2/1–2 (1922), pp. 69–79"
+  },
+  {
+    "id": "belic-srpskohrvatski-slovenacki",
+    "author_sr": "Александар Белић",
+    "author_latn": "Aleksandar Belić",
+    "birth": 1876,
+    "death": 1960,
+    "title_original": "Les rapports mutuels du serbo-croate et du slovène",
+    "title_sr": "Међусобни односи српскохрватског и словеначког језика",
+    "title_en": "The Mutual Relations of Serbo-Croatian and Slovene",
+    "year": 1921,
+    "institution_sr": "Persée",
+    "institution_en": "Persée",
+    "source_url": "https://www.persee.fr/doc/slave_0080-2557_1921_num_1_1_1000",
+    "terms_url": "https://www.persee.fr/cgu",
+    "rights_sr": "Целовито издање у наведеној дигиталној библиотеци.",
+    "rights_en": "Complete edition in the linked digital library.",
+    "links": [
+      {
+        "url": "https://www.persee.fr/doc/slave_0080-2557_1921_num_1_1_1000",
+        "label_sr": "Дигитализовано издање",
+        "label_en": "Digitised edition"
+      }
+    ],
+    "edition": "Revue des études slaves, 1/1–2 (1921), pp. 20–27",
+    "language": "fr",
+    "type_sr": "Научни чланак",
+    "type_en": "Scholarly article",
+    "edition_reference": "Revue des études slaves, 1/1–2 (1921), pp. 20–27"
   }
 ]
