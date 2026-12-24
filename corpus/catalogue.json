@@ -26243,15 +26243,15 @@
     "death": 1946,
     "title_sr": "Магични смеј",
     "title_latn": "Magični smej",
-    "date_or_collection": "1910–1924",
+    "date_or_collection": "1924",
     "tier": "Core theory / philology",
     "category": "Folklore, myth, religious theory",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "PDF conversion; transcription seems readable, not collated",
     "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
-    "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
+    "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, pp.25–42; original author endnotes pp.172–173; erratum p.180.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Магични смеј (OCR).txt",
@@ -26260,13 +26260,13 @@
     "bytes": 72914,
     "sha256": "d1ef34f67c564d1269dc0ce7c15f08fdf8a0095b4e8d5caf29818c438d6fea0a",
     "sr_path": "corpus/sr/T158.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T158.txt",
+    "translation_status": "complete",
     "source_sha256": "3804dd44ecfce86b53421321aff1197c66332bb23d321aa791c4d90071992eef",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
-    "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "First-edition page images and author endnotes checked; residual historical or typographical uncertainties documented. Independent specialist review pending.",
+    "status_sr": "Celovito čitalačko izdanje upoređeno sa izvorom; nezavisna stručna redaktura predstoji.",
+    "editorial_note_sr": "Proverene su strane prvog izdanja i autorske napomene; zabeležena preostala nesigurna istorijska ili tipografska mesta. Nezavisna stručna redaktura predstoji.",
     "quality_sr": "Tekst konvertovan iz PDF-a; prepis deluje čitljivo, ali nije upoređen sa izdanjem.",
     "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
     "chronology_year": 1924,
@@ -26274,7 +26274,265 @@
     "chronology_label_en": "1924 · edition year",
     "chronology_basis": "edition",
     "chronology_source_note": "Article in historical 1924 Studije iz religije i folklora; earlier print not independently identified.",
-    "chronology_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+    "chronology_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "sr_reading_path": "corpus/sr_reading/T158.txt",
+    "reading_sha256": "9cc9470230b613e7df96ffa884737498e7c098db253f014cb22e9a5abee40738",
+    "reading_words": 7577,
+    "reading_source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+    "reading_scope": "Complete 1924 article, all 18 printed pages 25–42 and all 14 original author notes visually transcribed and checked against the first edition. Printed erratum restoring note marker 12 applied. Foreign quotations, verse and original citations preserved; a few Greek accents and citation typography require specialist review. Historical comparative hypotheses are contextualized. Independent specialist review pending.",
+    "reading_scope_sr": "Celovit članak iz Studija iz religije i folklora, 1924, svih 18 strana (str. 25–42) i svih 14 izvornih autorovih napomena, ručno prepisanih i upoređenih sa prvim izdanjem. Primenjena štampana ispravka oznake napomene 12. Sačuvani su strani citati, stihovi i bibliografske reference; pojedini grčki akcenti i tipografija citata zahtevaju stručnu proveru. Istorijske komparativne hipoteze stavljene su u kontekst. Nezavisna stručna redaktura predstoji.",
+    "ocr_uncertain": true,
+    "title_en": "Magical Laughter",
+    "translation_source_sha256": "9cc9470230b613e7df96ffa884737498e7c098db253f014cb22e9a5abee40738",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Contextual notes for English readers. Independent human scholarly review pending.",
+    "translation_attribution_sr": "Celovit radni prevod na engleski uz pomoć veštačke inteligencije, ponovo pročitan prema srpskom tekstu upoređenom sa izvorom. Napomene daju kontekst čitaocima na engleskom jeziku. Nezavisna stručna redaktura predstoji.",
+    "notes_en": [
+      {
+        "term": "Old Milija",
+        "note": "Starac Milija, a Serbian epic singer from the Montenegrin region whom Vuk Karadžić recorded in the early nineteenth century; his long narratives are famous for their psychological detail.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Vuk's collection",
+        "note": "Vuk Stefanović Karadžić's multivolume collection Srpske narodne pjesme (Serbian Folk Songs). Čajkanović cites volume, song, and frequently verse numbers, not page numbers.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "The Death of Emperor Uroš",
+        "note": "A Serbian epic song about Stefan Uroš V (r. 1355–1371), the last Nemanjić emperor. The epic allegation that Vukašin murdered him differs from the historical chronology: Vukašin died in September 1371, before Uroš in December.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "his uncle Vukašin",
+        "note": "Vukašin Mrnjavčević, a medieval Serbian king and Uroš's co-ruler. The epic genealogy and murder narrative should not be taken as verified historical facts.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "hallowed body",
+        "note": "The song depicts Uroš's body as miraculously consecrated; this alludes to Orthodox traditions of saints' relics and the veneration of Uroš V.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Attic historian Demon",
+        "note": "Demon was one of the Atthidographers, writers of Attic local history; the cited testimony survives in later scholia rather than a complete work of his own.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Carthaginian victim",
+        "note": "Greek and Roman accounts of Carthaginian sacrifice have long been debated; the historical extent, circumstances, and interpretation of these practices are not settled simply by the literary traditions Čajkanović cites.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "pharmakoi",
+        "note": "A Greek ritual category of scapegoats driven out or otherwise subjected to purification rites; the ancient evidence is fragmentary, and whether they were regularly killed is disputed.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Indo-European past",
+        "note": "Early comparative folklorists often inferred a common prehistoric custom from geographically scattered stories. The author's reconstruction of universal elder-killing is a historical hypothesis, not an established ethnographic fact.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "sexagenarii de ponte",
+        "note": "A Roman proverbial expression meaning 'sixty-year-olds off the bridge.' Ancient sources and later scholars offered different interpretations of the saying; it is not by itself proof of a general practice.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Lapot i prokletije u Srba",
+        "note": "Sima Trojanović's study of lapot (the alleged traditional killing of elderly people) and curses or imprecations among Serbs. The documented evidence includes legends and folklore; the reality of a widespread institution is disputed.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "T. R. Georgevitch",
+        "note": "Tihomir R. Đorđević (1868–1944), Serbian ethnographer. The anglophone article cited here appeared under the transliteration Georgevitch in Folklore in 1918.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Etn. Zbornik",
+        "note": "Srpski etnografski zbornik, the Serbian Ethnographic Collection published by the Serbian Royal Academy and its successors, containing regional ethnographies and studies.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Etn. Zborn.",
+        "note": "Abbreviated reference to Srpski etnografski zbornik, the Serbian Ethnographic Collection.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "bridge over the Drina",
+        "note": "The bridge and apparitions evoke South Slavic lore about haunting spirits attached to bridges and other dangerous crossings; the Drina is a river on the Serbia–Bosnia border.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Život Srba seljaka²",
+        "note": "Milan Đ. Milićević's ethnographic study The Life of Serbian Peasants; the cited second edition records local customs and beliefs.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "S. K. Akad.",
+        "note": "Srpska kraljevska akademija, Serbian Royal Academy, founded in 1886; the collection named here was one of its major ethnographic publications.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Gerzelez Alija",
+        "note": "Đerzelez Alija (also Gerz Ilyas), legendary Muslim epic hero in Bosnian and South Slavic traditions, whose historical identity is uncertain. These stories are folklore, not an authenticated account of his death.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Buda",
+        "note": "The historic city on the western bank of the Danube, now part of Budapest; the Ottoman conquest referred to in the tradition took place in 1541.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Semitic peoples",
+        "note": "Čajkanović uses an early twentieth-century ethnographic classification derived from language families to generalize about diverse ancient peoples; the quoted claims about a uniform sacrificial practice should not be read as established facts.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "2 Reg. 23",
+        "note": "The older scholarly abbreviation Regum here denotes the Second Book of Kings; the cited verse describes Josiah's reform.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "3 Mos. 16",
+        "note": "The older scholarly abbreviation for the third book of Moses, Leviticus. The biblical account actually specifies a goat rather than a ram as the animal sent away bearing Israel's sins; Čajkanović calls it a ram.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "St George's Day",
+        "note": "Đurđevdan (6 May on the civil calendar in Serbian Orthodox observance), a major spring festival traditionally associated with livestock, greenery, water, and the ritual preparation of a lamb.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "for the soul",
+        "note": "Serbian za dušu: food offered or shared on behalf of a deceased person's soul, often at a memorial meal or in remembrance of the dead.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "ius primae noctis",
+        "note": "Here part of the author's comparative reconstruction of the first portion belonging to a supernatural power. The alleged widespread customary 'right of the first night' is not securely documented as a general historical institution.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "days of commemoration",
+        "note": "The Serbian term zadušnice denotes designated Orthodox days for commemoration of the dead, often including cemetery visits and offerings.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "forty days",
+        "note": "Orthodox and South Slavic folk observances often distinguish the forty-day period after childbirth and the forty-day commemoration of the dead; the article discusses these as religiously liminal intervals.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Foundling Simeun",
+        "note": "The epic song Nahod Simeun recounts the fate of an abandoned child found by a churchman and raised by him. The title nahod means foundling; the figure Patriarch Sava belongs to the song's narrative.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "signed with the cross",
+        "note": "Serbian znamenovanje, a ritual marking/blessing with the cross, distinct from full baptism; it can precede the latter in popular religious practice.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "nepelo",
+        "note": "In Vuk's proverb collection, an expression for a region or state beyond ordinary life, literally associated with the absence of cock-crow; Čajkanović connects it with the world of the dead.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Karadžić 2, 1900",
+        "note": "The ethnographic periodical Karadžić, rather than a volume of Vuk's own song collection; the numbers here identify volume, year, and page.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Lešnica",
+        "note": "A town in western Serbia near the Drina, the locality given for this oral tale.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "when the Jews crucified Christ",
+        "note": "This wording reproduces a recorded Christian folk legend and its inherited anti-Jewish formula, not a historical assertion. Crucifixion was a Roman judicial punishment; collective Jewish guilt is false.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "St John's Day",
+        "note": "Ivajndan/Ivanjdan, the feast of the Nativity of St John the Baptist, celebrated on 7 July civil calendar in Serbian Orthodox practice; traditional midsummer observances include fires and greenery.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Nodilo",
+        "note": "Natko Nodilo (1834–1912), Croatian historian and early comparative investigator of South Slavic mythology; his Religija Srba i Hrvata appeared serially in the Academy's Rad.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Rad Jugosl. Akad.",
+        "note": "Rad Jugoslavenske akademije znanosti i umjetnosti, the scholarly journal of the Yugoslav Academy in Zagreb; the number is the volume of the journal.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Petrijanci",
+        "note": "Petrijanci is a settlement in Slavonia, in present-day Croatia, where this variant was recorded.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Krauss",
+        "note": "Friedrich Salomo Krauss (1859–1938), ethnographer and collector of South Slavic folk traditions; his German-language collections were a major source for early comparative folklorists.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Vuk, who",
+        "note": "Vuk means 'wolf' in Serbian and is a familiar masculine given name. The tale plays on that name and the child's wolf form.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Todor by the sea",
+        "note": "The phrase na moru Todor identifies Todor in the song as living by the sea; Todor is the South Slavic form of Theodore.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Jovo",
+        "note": "A familiar form of Jovan, the Serbian name for John.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Lužane",
+        "note": "A village in the Aleksinac area of central Serbia, the locality attached to the reported funeral practice.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Homolje district",
+        "note": "Homolje is a mountainous region in eastern Serbia, historically administered under the district of that name (omo(l)jski srez in the original spelling).",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "kolo",
+        "note": "A circular communal dance, performed at village gatherings and festive occasions; joining the dance here is deliberately at odds with usual mourning restrictions.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "from the standpoint of the history of religion",
+        "note": "The author reasons within early comparative history of religion. His inference of prehistoric Serbian human sacrifice from funeral customs is speculative; these customs do not establish that conclusion or justify violence.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "funeral repasts",
+        "note": "Daća (plural daće), food and drink shared in commemoration of the deceased, customarily after burial or on designated memorial days.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "the slava",
+        "note": "A Serbian Orthodox household celebration honouring the family's patron saint, typically involving ritual bread, wheat, a candle, prayer, and hospitality. Čajkanović's interpretation emphasizes ancestor worship.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Grbalj code",
+        "note": "Grbalj is a coastal region near the Bay of Kotor in today's Montenegro; its customary law traditions were collected by Vuk Vrčević.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      },
+      {
+        "term": "Aryans",
+        "note": "The cited 1922 author uses now-discredited racialized cultural classifications. Čajkanović explicitly rejects Beer's sweeping proposition; the terms in this discussion reflect the scholarship of the period.",
+        "source": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302"
+      }
+    ]
   },
   {
     "id": "T142",
