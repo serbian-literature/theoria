@@ -649,6 +649,61 @@ function indexPage(){
  if(['pojmovi','polemike'].includes(route)&&$('#category'))$('#category').value=category;
  if($('#q'))listing();
 }
+
+const chapterManifests=new Map(),chapterFiles=new Map(),chapterSelection=new Map();
+const validChapterFile=(entry,w,lang)=>entry&&typeof entry.path==='string'&&new RegExp('^corpus/chapters/'+w.id+'/c[0-9]+\\.'+lang+'\\.json$').test(entry.path)&&/^[a-f0-9]{64}$/.test(entry.sha256);
+async function verifyChapterBytes(text,sha){
+ if(!globalThis.crypto?.subtle)return false;
+ const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));
+ return [...new Uint8Array(digest)].map(x=>x.toString(16).padStart(2,'0')).join('')===sha;
+}
+async function readChapterManifest(w){
+ const path=w.chapter_manifest;if(typeof path!=='string'||path!=='corpus/chapters/'+w.id+'.json'||!/^[a-f0-9]{64}$/.test(w.chapter_manifest_sha256||''))return null;
+ if(!chapterManifests.has(path))chapterManifests.set(path,fetch(path+'?v='+w.chapter_manifest_sha256.slice(0,12),{cache:'no-cache'}).then(async r=>{
+  if(!r.ok)throw Error('Chapter index unavailable');const raw=await r.text();if(!await verifyChapterBytes(raw,w.chapter_manifest_sha256))throw Error('Chapter index does not match edition');
+  const m=JSON.parse(raw),sr=hasReadingEdition(w)?w.reading_sha256:w.source_sha256;
+  if(m.work_id!==w.id||m.source_sha256?.sr!==sr||hasReaderLanguages(w)&&m.source_sha256?.en!==(w.translation_sha256||w.en_sha256)||!Array.isArray(m.chapters)||!m.chapters.length||
+    m.chapters.some(c=>!/^c[0-9]+$/.test(c.id)||!c.title_sr||!c.title_en||!validChapterFile(c.sr,w,'sr')||(hasReaderLanguages(w)&&!validChapterFile(c.en,w,'en'))))throw Error('Invalid chapter index');
+  return m;
+ }).catch(e=>{chapterManifests.delete(path);throw e}));
+ return chapterManifests.get(path);
+}
+async function readChapterFile(w,chapter,lang){
+ const e=chapter[lang];if(!validChapterFile(e,w,lang))throw Error('Invalid chapter');
+ const k=e.path+'?v='+e.sha256.slice(0,12);
+ if(!chapterFiles.has(k))chapterFiles.set(k,fetch(k,{cache:'no-cache'}).then(async r=>{
+  if(!r.ok)throw Error('Chapter unavailable');const raw=await r.text();if(!await verifyChapterBytes(raw,e.sha256))throw Error('Chapter does not match edition');
+  const d=JSON.parse(raw);if(typeof d.text!=='string'||!d.text.trim()||!Array.isArray(d.ids)||d.ids.some(id=>!TheoriaPassages.validParagraph(id))||d.ids.length!==paragraphPassages(d.text).length||!Array.isArray(d.lines)||d.lines.length!==d.ids.length)throw Error('Invalid chapter text');
+  return d;
+ }).catch(e=>{chapterFiles.delete(k);throw e}));
+ return chapterFiles.get(k);
+}
+function chapterLabel(chapter){return en?chapter.title_en:displaySr(chapter.title_sr);}
+function selectedChapterParam(){return new URLSearchParams((location.hash.split('?')[1]||'')).get('chapter');}
+function goReaderChapter(w,id){
+ if(!/^c[0-9]+$/.test(id))return;
+ chapterSelection.set(w.id,id);
+ location.hash='#delo/'+w.id+'/'+readerMode+'?chapter='+id;
+}
+async function resolveReaderChapter(w,m,request){
+ const chapters=m.chapters,byId=id=>chapters.find(c=>c.id===id);
+ let chosen=byId(request?.paragraphId&&m.paragraph_index?.[request.lang]?.[request.paragraphId])||byId(request?.quoteId&&m.quote_index?.[request.lang]?.[request.quoteId]);
+ if(!chosen&&request?.quoteId){
+  const quote=indexedQuote(w,request);
+  if(quote){for(const chapter of chapters){if(!chapter[request.lang])continue;const part=await readChapterFile(w,chapter,request.lang);if(TheoriaPassages.findQuoteRanges(part.text,quote).length){chosen=chapter;break}}}
+ }
+ return chosen||byId(selectedChapterParam())||byId(chapterSelection.get(w.id))||chapters[0];
+}
+function renderChapterNavigation(w,m,chapter){
+ const n=m.chapters.indexOf(chapter),sel=$('#reader-chapter-nav');if(!sel)return;
+ const opts=m.chapters.map((c,i)=>'<option value="'+esc(c.id)+'"'+(c.id===chapter.id?' selected':'')+'>'+esc(chapterLabel(c))+'</option>').join('');
+ const button=(c,label,sign)=>'<button type="button" class="chapter-step" data-reader-chapter="'+(c?esc(c.id):'')+'"'+(c?'':' disabled')+' aria-label="'+esc(label)+'">'+sign+' <span>'+esc(label)+'</span></button>';
+ sel.innerHTML='<div class="chapter-select"><label for="reader-chapter-select">'+t('Odeljak','Section')+'</label><select id="reader-chapter-select">'+opts+'</select><span class="chapter-count">'+(n+1)+' / '+m.chapters.length+'</span></div><div class="chapter-steps">'+button(m.chapters[n-1],t('Prethodni','Previous'),'‹')+button(m.chapters[n+1],t('Sledeći','Next'),'›')+'</div>';
+ const bottom=$('#reader-chapter-bottom');if(bottom)bottom.innerHTML=button(m.chapters[n-1],t('Prethodni odeljak','Previous section'),'‹')+button(m.chapters[n+1],t('Sledeći odeljak','Next section'),'›');
+}
+function verifiedChapterVersion(w,lang,manifest){
+ const sha=manifest.source_sha256[lang];return textVersions.find(v=>validTextVersion(v)&&v.work_id===w.id&&v.lang===lang&&v.path===workPath(w,lang)&&v.sha256===sha)||null;
+}
 function getText(w,lang){
  const path=workPath(w,lang);
  if(!textCache.has(path))textCache.set(path,fetch(path,{cache:"no-cache"}).then(r=>{if(!r.ok||r.headers.get('content-type')?.includes('text/html'))throw Error('HTTP '+r.status);return r.text()}).then(s=>{if(!s.trim())throw Error('empty text');return s}).catch(e=>{textCache.delete(path);throw e}));
@@ -917,6 +972,7 @@ function sourceLineStarts(raw){
 }
 function archivedPassage(version,p,raw,starts=sourceLineStarts(raw)){
  if(!version)return null;
+ if(Array.isArray(p.archiveLines)&&p.archiveLines.length===2)return {commit:version.commit,path:version.path,startLine:p.archiveLines[0],endLine:p.archiveLines[1],sha256:version.sha256};
  const lineAt=x=>{let lo=0,hi=starts.length;while(lo<hi){const mid=(lo+hi)>>>1;if(starts[mid]<=x)lo=mid+1;else hi=mid;}return lo;};
  const startLine=lineAt(p.start),endLine=lineAt(Math.max(p.start,p.end-1));
  return {commit:version.commit,path:version.path,startLine,endLine,sha256:version.sha256};
@@ -983,10 +1039,10 @@ async function copyPassageCitation(button){
 // Source apparatus is rendered without changing the underlying text or the exact
 // digital passage IDs. Hidden markers/definitions retain their raw display text
 // in the DOM so selection and archival citation offsets remain meaningful.
-function sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts){
+function sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts,segment=null){
  const api=globalThis.TheoriaFootnotes;
  if(!api)return null;
- const rawPlan=api.parse(raw,w.id,lang),plan=api.displayPlan(raw,display,rawPlan);
+ const rawPlan=segment?(segment.notePlan?api.finalise(raw,segment.notePlan):null):api.parse(raw,w.id,lang),plan=api.displayPlan(raw,display,rawPlan);
  if(!plan)return null; // Never suppress a note if exact display mapping fails.
  const context={w,lang,raw,rawPlan,plan,original,version,lineStarts,triggers:new Map(),notes:new Map(plan.notes.map(n=>[n.key,n]))};
  return context;
@@ -1158,17 +1214,17 @@ function isChapterHeading(text,previous='',work={}){
  const chapterTitle=explicit.test(prev)&&prev.length<65&&x.length<100&&!/[.!?;]$/.test(x)&&!x.includes('\n');
  return shortHeading||numberHeading||labelledTitle||chapterTitle;
 }
-function renderReaderPassages(target,w,lang,raw,version=null){
+function renderReaderPassages(target,w,lang,raw,version=null,segment=null){
  const display=lang==='sr'?sourceDisplayText(w,raw):raw;
- const original=paragraphPassages(raw),blocks=paragraphPassages(display),lineStarts=version?sourceLineStarts(raw):[],frontmatterEnd=technicalFrontmatterEnd(w,lang,raw);
+ const original=paragraphPassages(raw).map((p,i)=>segment?({...p,id:segment.ids[i],archiveLines:segment.lines[i]}):p),blocks=paragraphPassages(display),lineStarts=version?sourceLineStarts(raw):[],frontmatterEnd=technicalFrontmatterEnd(w,lang,raw);
  const rendered=[];
- const sourceNotes=original.length===blocks.length?sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts):null;
+ const sourceNotes=original.length===blocks.length?sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts,segment):null;
  if(sourceNotes)sourceNotes.display=display;
  if(original.length!==blocks.length){
   // Never assign the wrong raw identity if a formatter changes the block
   // structure. In this uncommon case preserve the canonical raw block structure.
   target.replaceChildren();let cursor=0;
-  const notes=readerAnnotations(w,lang),prepared=notes.length?annotationPattern(notes):null;
+  const notes=readerAnnotations(w,lang).filter(n=>!segment||[n.term,...(n.aliases||[])].some(term=>typeof term==='string'&&display.includes(term))),prepared=notes.length?annotationPattern(notes):null;
   for(const p of original){
    if(p.start>cursor){const gap=raw.slice(cursor,p.start);target.append(frontmatterEnd&&p.start<=frontmatterEnd?hiddenSourceSpan(gap):document.createTextNode(gap));}
    const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
@@ -1180,11 +1236,11 @@ function renderReaderPassages(target,w,lang,raw,version=null){
   return {target,raw,display:target.textContent,rendered,offsetsComparable:false};
  }
  target.replaceChildren();let cursor=0;
- const notes=readerAnnotations(w,lang),prepared=notes.length?annotationPattern(notes):null;
+ const notes=readerAnnotations(w,lang).filter(n=>!segment||[n.term,...(n.aliases||[])].some(term=>typeof term==='string'&&display.includes(term))),prepared=notes.length?annotationPattern(notes):null;
  for(let i=0;i<blocks.length;i++){
   const b=blocks[i],p=original[i];if(b.start>cursor){const gap=display.slice(cursor,b.start);if(frontmatterEnd&&p.start<=frontmatterEnd)target.append(hiddenSourceSpan(gap));else if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
   const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
-  if(isChapterHeading(b.text,blocks[i-1]?.text,w))span.classList.add('chapter-heading');
+  if(isChapterHeading(b.text,blocks[i-1]?.text,w)||(segment&&i===0&&b.text.trim().length<150))span.classList.add('chapter-heading');
   const entirelyHidden=isSourceApparatus(w,lang,p,frontmatterEnd)||sourceNotes?.plan.hidden.some(h=>h.start<=b.start&&h.end>=b.end);
   if(entirelyHidden){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=b.text;}
   else if(sourceNotes)appendSourceNoteText(span,b.text,b.start,sourceNotes,prepared);
@@ -1284,25 +1340,28 @@ function facsimileToolbar(w){
  return links.length?'<div class="reader-facsimile">'+links.join(' · ')+'</div>':'';
 }
 
-function reader(w,version){
+async function reader(w,version){
  if(!hasReaderLanguages(w))readerMode='sr';
  const reverse=w.original_language==='en';
  const modes=[['sr',reverse||['fr','de'].includes(w.original_language)?t('Srpski prevod','Serbian translation'):t('Izvornik','Original')],['en',reverse?(w.historical_translation?t('Istorijski engleski prevod','Historical English translation'):t('Engleski izvornik','English original')):t('Engleski','English')],['split',t('Uporedo','Side by side')]];
  const warn=isCurrentDraft(w);
  const notice=isIncomplete(w)?t('Izvor nije potpun. Ne citirajte ovaj tekst kao celovito delo.','The source is incomplete. Do not cite this text as the complete work.'):severeOCR(w)?t('Teško oštećen OCR. Za doslovno citiranje koristite digitalni snimak.','Severely corrupted OCR. Use the digitized scan for exact quotation.'):t('Moguće greške u prepisu; za doslovno citiranje pogledajte izvor.','Possible transcription errors; consult the source for exact quotation.');
  const readerNotice=esc(notice)+' '+link(sourceUrl(w),t('Izvor','Source'));
- main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela">'+t('Zbirka dela','Collection')+'</a>'+bookmark(w,'outline')+'</div><span class="label"><a href="'+categoryHref(w.category)+'">'+esc(cat(w.category))+'</a>'+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h1>'+esc(title(w))+'</h1>'+(en&&title(w)!==w.title_sr?'<p class="native-title" lang="sr-Cyrl">'+esc(w.title_sr)+'</p>':'')+'<p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p>'+chapterParent(w,true)+'<div class="reader-metadata">'+(w.words?'<span class="muted word-count">'+wordCount(w.reading_words||w.words)+' '+t('(približno)','(approx.)')+'</span>':'')+workStatusTags(w)+'</div>'+facsimileToolbar(w)+'<div id="citation-status" class="citation-status" role="status" hidden></div>'+(warn?'<div class="source-note'+(severeOCR(w)?' severe':ocrUncertain(w)?' warn':'')+'">'+readerNotice+'</div>':'')+'<div class="tabs" role="group" aria-label="'+t('Način čitanja','Reading mode')+'">'+modes.map(([m,label])=>'<button type="button" data-mode="'+m+'"'+(m!=='sr'&&!hasReaderLanguages(w)?' disabled title="'+t('Nema engleskog prevoda','No English translation')+'"':'')+' aria-pressed="'+(m===readerMode)+'" class="'+(m===readerMode?'active':'')+'">'+label+'</button>').join('')+'</div>'+(readerMode==='split'?'<div class="normal-reader-view"><button type="button" class="normal-view" data-mode="sr">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button></div>':'')+(readerMode==='en'?'':readerScriptControls(w))+readerAbridgedNotice(w)+readerTranslationNotice(w,readerMode)+'<div class="spread '+(readerMode==='split'?'parallel':'single')+'">'+(readerMode!=='en'?pane('sr',w):'')+(readerMode!=='sr'?pane('en',w):'')+'</div>'+workProvenance(w)+'</section>';
+ main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela">'+t('Zbirka dela','Collection')+'</a>'+bookmark(w,'outline')+'</div><span class="label"><a href="'+categoryHref(w.category)+'">'+esc(cat(w.category))+'</a>'+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h1>'+esc(title(w))+'</h1>'+(en&&title(w)!==w.title_sr?'<p class="native-title" lang="sr-Cyrl">'+esc(w.title_sr)+'</p>':'')+'<p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p>'+chapterParent(w,true)+'<div class="reader-metadata">'+(w.words?'<span class="muted word-count">'+wordCount(w.reading_words||w.words)+' '+t('(približno)','(approx.)')+'</span>':'')+workStatusTags(w)+'</div>'+facsimileToolbar(w)+'<div id="citation-status" class="citation-status" role="status" hidden></div>'+(warn?'<div class="source-note'+(severeOCR(w)?' severe':ocrUncertain(w)?' warn':'')+'">'+readerNotice+'</div>':'')+'<div class="tabs" role="group" aria-label="'+t('Način čitanja','Reading mode')+'">'+modes.map(([m,label])=>'<button type="button" data-mode="'+m+'"'+(m!=='sr'&&!hasReaderLanguages(w)?' disabled title="'+t('Nema engleskog prevoda','No English translation')+'"':'')+' aria-pressed="'+(m===readerMode)+'" class="'+(m===readerMode?'active':'')+'">'+label+'</button>').join('')+'</div>'+(readerMode==='split'?'<div class="normal-reader-view"><button type="button" class="normal-view" data-mode="sr">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button></div>':'')+(readerMode==='en'?'':readerScriptControls(w))+readerAbridgedNotice(w)+readerTranslationNotice(w,readerMode)+(w.chapter_manifest?'<div class="reader-chapter-nav" id="reader-chapter-nav"><p role="status">'+t('Učitavanje sadržaja…','Loading contents…')+'</p></div>':'')+'<div class="spread '+(readerMode==='split'?'parallel':'single')+'">'+(readerMode!=='en'?pane('sr',w):'')+(readerMode!=='sr'?pane('en',w):'')+'</div>'+(w.chapter_manifest?'<div class="reader-chapter-bottom" id="reader-chapter-bottom"></div>':'')+workProvenance(w)+'</section>';
  const langs=readerMode==='split'?['sr','en']:[readerMode];
  if(readerMode==='split')synchronizeReaderPanes($('[data-pane="sr"]'),$('[data-pane="en"]'));
  const request=parseReaderPassage(globalThis.location?.hash||''),loaded=new Map();
+ let chapters=null,chapter=null;
+ if(w.chapter_manifest){try{chapters=await readChapterManifest(w);if(!chapters)throw Error('Chapter index unavailable');chapter=await resolveReaderChapter(w,chapters,request);if(version!==renderVersion)return;chapterSelection.set(w.id,chapter.id);renderChapterNavigation(w,chapters,chapter);}catch(e){if(version!==renderVersion)return;for(const lang of langs){const target=$('[data-pane="'+lang+'"]');if(target){target.textContent=t('Odeljak nije moguće učitati. Osvežite stranicu ili preuzmite ceo TXT iz izvora.','The section could not be loaded. Refresh or download the complete TXT below.');target.setAttribute('aria-busy','false');target.classList.add('load-error')}}return;}}
  Promise.all(langs.map(async lang=>{
  try{
-  const txt=await getText(w,lang);
+  const segment=chapter?await readChapterFile(w,chapter,lang):null;
+  const txt=segment?segment.text:await getText(w,lang);
   if(version!==renderVersion)return;
   const target=$('[data-pane="'+lang+'"]');if(!target)return;
-  const textVersion=await verifiedTextVersion(w,lang,txt);
+  const textVersion=segment?verifiedChapterVersion(w,lang,chapters):await verifiedTextVersion(w,lang,txt);
   if(version!==renderVersion)return;
-  loaded.set(lang,renderReaderPassages(target,w,lang,txt,textVersion));target.setAttribute('aria-busy','false');
+  loaded.set(lang,renderReaderPassages(target,w,lang,txt,textVersion,segment));target.setAttribute('aria-busy','false');
  }catch(e){
   if(version!==renderVersion)return;
   const target=$('[data-pane="'+lang+'"]');if(!target)return;
@@ -1316,7 +1375,7 @@ function draw(){
  globalThis.CSS?.highlights?.delete('theoria-quotation');
  const version=++renderVersion;
  const hash=location.hash;
- let raw=hash.slice(1).split('/');
+ let raw=hash.slice(1).split('?')[0].split('/');
  route=raw[0]||'dela';try{key=decodeURIComponent(raw.slice(1).join('/'))}catch{key=''}
  if(route==='spoljna-dela'&&key==='Nikola Tesla'&&byId('T295')){route='delo';key='T295';}
  else if(route==='spoljna-dela'&&!key){route='dela';key='ostalo';workView='other';}
@@ -1344,7 +1403,7 @@ function draw(){
  home();
 }
 document.addEventListener('input',e=>{if(e.target.id==='q'){query=e.target.value;listing()}});
-document.addEventListener('change',e=>{if(e.target.id==='category'){category=e.target.value;listing()}});
+document.addEventListener('change',e=>{if(e.target.id==='category'){category=e.target.value;listing()}else if(e.target.id==='reader-chapter-select'&&route==='delo'){const w=byId(key);if(w)goReaderChapter(w,e.target.value)}});
 document.addEventListener('click',e=>{
  const passageCard=e.target.closest('[data-passage-card]');
  if(passageCard&&!e.target.closest('a,button,input,select,textarea')&&!e.defaultPrevented){
@@ -1355,6 +1414,7 @@ document.addEventListener('click',e=>{
   }
  }
  const button=e.target.closest('button');
+ if(button?.dataset.readerChapter&&!button.disabled&&route==='delo'){const w=byId(key);if(w)goReaderChapter(w,button.dataset.readerChapter);return}
  if(button?.dataset.cite){copyPassageCitation(button);return}
  if(button?.dataset.projectSplit){aboutSplit=button.dataset.projectSplit==='true';draw();$('.project-description')?.scrollIntoView?.({block:'start',behavior:'smooth'});return}
  if(['sr-Cyrl','sr-Latn','en','sr'].includes(button?.dataset.lang)){const next=button.dataset.lang;en=next==='en';if(!en)srScript=next==='sr-Latn'?'Latn':'Cyrl';readerScript='auto';store('theoria-language',uiLang());draw()}
@@ -1372,7 +1432,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261225-0745',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261225-0800',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1381,15 +1441,15 @@ async function start(){
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261225-0745',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json?v=20261225-0745',p=>p&&typeof p.author==='string'),
-    optional('corpus/historical-events.json?v=20261225-0745',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
-    optional('corpus/publications.json?v=20261225-0745',validPublication),
+    optional('corpus/polemics.json?v=20261225-0800',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/authors.json?v=20261225-0800',p=>p&&typeof p.author==='string'),
+    optional('corpus/historical-events.json?v=20261225-0800',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
+    optional('corpus/publications.json?v=20261225-0800',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261225-0745',validTextVersion),
+    optional('corpus/text-versions.json?v=20261225-0800',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
-    optional('corpus/references.json?v=20261225-0745',validReference),
-    optional('corpus/external-works.json?v=20261225-0745',validExternalWork),
+    optional('corpus/references.json?v=20261225-0800',validReference),
+    optional('corpus/external-works.json?v=20261225-0800',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat)
   ]);
   const homeArt=designArt.filter(a=>landscapeArt(a)&&!reservedArtworkIds.has(a.id)); chosenArt=selectArtwork(homeArt.length?homeArt:[fallbackArt]);pageArt.clear();

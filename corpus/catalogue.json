@@ -14238,7 +14238,10 @@
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
     "translation_attribution": "Complete English machine translation of the preface and main authorial narrative by ChatGPT (2026).",
     "translation_attribution_sr": "Целовит машински превод предговора и главног ауторског текста на енглески: ChatGPT (2026).",
-    "facsimile_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti"
+    "facsimile_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+    "chapter_manifest": "corpus/chapters/T031.json",
+    "chapter_manifest_sha256": "c272047890ef58f3d528f3a5725a968d07220b0442f2f55c10516932b96cfa34",
+    "chapter_count": 27
   },
   {
     "id": "T229",
