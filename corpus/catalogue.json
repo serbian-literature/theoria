@@ -75,10 +75,10 @@
     "category": "Literary theory and aesthetics",
     "topic": "Selection and canon",
     "acquisition_status": "ocr_draft",
-    "status": "Full scan OCR draft; requires collation",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "Readable OCR; errors in letters, line breaks and headers",
     "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
-    "source_edition": "NBS 1912 edition, PDF pages 13–40 (duplicate scan p.17 skipped); extract of the complete independent preface, not poetry; first edition 1911",
+    "source_edition": "1912 author-revised second edition, Belgrade, S. B. Cvijanović, pp. III–XXIX, Digital National Library of Serbia (PDM).",
     "revision_urls": "",
     "rights": "Author life+70; Digital NBS record marked PDM; cite author and source. NBS digital-object terms restrict commercial use; review before publishing: https://digitalna.nb.rs/Terms.jsp; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Богдан Поповић — Антологија новије српске лирике — Предговор (OCR).txt",
@@ -87,11 +87,327 @@
     "bytes": 66506,
     "sha256": "d2eec478dd63bbdf5d60b446d92c51164f68ad06e474c6ddf3d1f7410e7a06a9",
     "sr_path": "corpus/sr/T014.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T014.txt",
+    "translation_status": "complete",
     "source_sha256": "a05675573663c5335efc073dd956da9b9e5e9d696c9d39c28a1b680a4efa46d9",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Manual source reading; pXXV уред[ник] supplied, pXVI Чаура uncertain, pXIV апстракне retained.",
+    "sr_reading_path": "corpus/sr_reading/T014.txt",
+    "reading_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+    "reading_words": 5999,
+    "reading_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+    "reading_scope": "Complete preface, all 27 unique printed pages III–XXIX manually transcribed from 1912 edition; duplicated scan page V excluded. All nine sections, four original notes and both Easter dates including authorial 1912 addendum retained. Historical language examples and uncertain print readings documented. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит предговор, свих 27 јединствених штампаних страна III–XXIX ручно преписано из издања 1912; изостављен дуплирани снимак стране V. Сачувано свих девет одељака, четири ауторске напомене и допуна из 1912. Стручна редактура предстоји.",
+    "title_en": "Preface to the Anthology of Recent Serbian Lyric Poetry",
+    "translation_source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "flowers of recent Serbian lyric poetry",
+        "note": "The Greek root of anthology means a gathering of flowers. Bogdan Popović (1863–1944), Serbian critic and professor of comparative literature, explicitly invokes that meaning when he defines an anthology as a collection of poems distinguished by beauty, rather than a representative literary history. This reading follows his author-revised second edition, Belgrade: S. B. Cvijanović, 1912, pp. III–XXIX, including the 1912 addendum.",
+        "source": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9"
+      },
+      {
+        "term": "Šapčanin",
+        "note": "Milorad Popović Šapčanin (1841–1895), Serbian poet, prose writer and dramatist. Here the anthologist distinguishes a poet's established reputation from the beauty of individual poems."
+      },
+      {
+        "term": "Jovan Ilić",
+        "note": "Jovan Ilić (1824–1901), Serbian poet and prominent father of a literary family, including Vojislav Ilić."
+      },
+      {
+        "term": "Kaćanski",
+        "note": "Stevan Vladislav Kaćanski (1828–1890), known particularly for patriotic verse."
+      },
+      {
+        "term": "Aberdar",
+        "note": "Pen name of Milan Kujundžić (1842–1893), Serbian philosopher, poet and politician."
+      },
+      {
+        "term": "Milorad Mitrović",
+        "note": "Milorad J. Mitrović (1867–1907), Serbian poet and lawyer."
+      },
+      {
+        "term": "Mirko Korolija",
+        "note": "Mirko Korolija (1886–1934), South Slavic poet and dramatist, included here despite his then limited reputation."
+      },
+      {
+        "term": "Dušan Simić",
+        "note": "A young poet whose early death Popović mentions; the editor later uses Simić's En plein air as an example of literary imitation."
+      },
+      {
+        "term": "Youth",
+        "note": "The omladinsko doba refers to the Serbian national-cultural youth movement of the 1860s and 1870s, associated especially with the United Serbian Youth (Ujedinjena omladina srpska)."
+      },
+      {
+        "term": "Rakić",
+        "note": "Milan Rakić (1876–1938), Serbian poet and diplomat, distinguished in Popović's account by polished form."
+      },
+      {
+        "term": "Ćurčin",
+        "note": "Milan Ćurčin (1880–1960), poet, critic and editor whose early verse challenged conventional lyric diction."
+      },
+      {
+        "term": "ray",
+        "note": "The original examples are zrak (‘ray’), svetlost (‘light’) and mrak (‘darkness’): zrak rhymes with mrak, not svetlost. Popović illustrates how rhyme can override genuine associations of thought."
+      },
+      {
+        "term": "men, gods, and booksellers' windows alike",
+        "note": "An allusion to Horace's Ars Poetica, lines 372–373, which declares that neither gods, nor men, nor booksellers' pillars permit poets to be mediocre."
+      },
+      {
+        "term": "Homer",
+        "note": "The allusion is likewise to Horace's Ars Poetica, line 359: ‘quandoque bonus dormitat Homerus’, even good Homer sometimes nods."
+      },
+      {
+        "term": "by metonymy",
+        "note": "Metonymy substitutes an associated term for another; Popović provocatively treats the designation of a ‘good poet’ as derived from the observable qualities of good poems."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904), major Serbian lyricist, satirist and children's poet. Popović excludes much of his valuable satire as outside his conception of lyric poetry."
+      },
+      {
+        "term": "Three Hajduks",
+        "note": "Hajduks were historical outlaws and armed fighters celebrated in South Slavic traditions. This is the title of the poem that Popović excludes as a ballad."
+      },
+      {
+        "term": "Bildung",
+        "note": "German for education, formation or cultivation of the self; the title is left in its German form."
+      },
+      {
+        "term": "Vidovdan",
+        "note": "St Vitus's Day, 28 June in the present Gregorian calendar, an important commemorative date in the Serbian cultural tradition."
+      },
+      {
+        "term": "Jututun",
+        "note": "An invented or satirical designation in Zmaj's verse; Popović lists its anthem among poems too satirical for his narrowly conceived lyric anthology."
+      },
+      {
+        "term": "Aromanians",
+        "note": "Cincari in Serbian usage, referring to the Aromanian people. The historical title is translated without adopting a hostile or stereotypical implication."
+      },
+      {
+        "term": "A Gypsy Praises His Horse",
+        "note": "The historical title contains an ethnonym now often considered offensive. The title is preserved in translation as evidence of the period and not as an endorsed designation."
+      },
+      {
+        "term": "jumping crackers",
+        "note": "The original žabice is used after an acknowledged Gallicism, likely referring to French pétards sautants or grenouilles, small jumping firecrackers. The point is a sudden comic disruption of the anthology's sustained high tone."
+      },
+      {
+        "term": "Selim Bey",
+        "note": "Beg/bey, an Ottoman title of rank, preserved in transliterated form."
+      },
+      {
+        "term": "In Memory of Ruvarac",
+        "note": "The title of a commemorative poem. Popović argues that it transcends the limitations of ordinary occasional verse."
+      },
+      {
+        "term": "Matica Hrvatska",
+        "note": "The Croatian cultural and publishing society, which commissioned and published the 1911 first edition in Latin script; the 1912 edition followed in Cyrillic."
+      },
+      {
+        "term": "Branko Radičević",
+        "note": "Branko Radičević (1824–1853), Serbian Romantic poet, associated with vernacular literary reform and the turn towards folk lyric poetry."
+      },
+      {
+        "term": "round dance",
+        "note": "Kolo, the traditional circle dance. Popović figuratively describes Radičević as beginning a dance of succeeding poetic generations."
+      },
+      {
+        "term": "Jakšić and Jovanović",
+        "note": "Đura Jakšić (1832–1878), Romantic poet and painter, and Jovan Jovanović Zmaj, two central figures of Serbian nineteenth-century poetry."
+      },
+      {
+        "term": "Voislav Ilić",
+        "note": "Vojislav Ilić (1860–1894), Serbian poet known for descriptive, classical and finely crafted verse. The spelling Voislav reflects this edition's Serbian text."
+      },
+      {
+        "term": "Dučić, Šantić, Rakić",
+        "note": "Jovan Dučić (1871–1943), Aleksa Šantić (1868–1924) and Milan Rakić are identified with the polished, highly artistic stage of Popović's narrative of poetic development."
+      },
+      {
+        "term": "neo-barbarism",
+        "note": "The editor's polemical label for an aspect of recent stylistic renewal and decadence; it is an aesthetic judgement, not a neutral cultural or historical category."
+      },
+      {
+        "term": "twelve-syllable line",
+        "note": "Dvanaesterac, a line of twelve syllables, here contrasted with the shorter rhythms of folk lyric and dance."
+      },
+      {
+        "term": "run-ons",
+        "note": "Popović's original note supplies French terminology enjambements (syntax continuing across line boundaries) and rejets (short displaced elements). The English retains the technical concepts."
+      },
+      {
+        "term": "Sv. Stefanović",
+        "note": "Svetislav Stefanović (1877–1944), poet, physician and translator whose translations and interest in English literature contributed to the literary influences described here."
+      },
+      {
+        "term": "Croatian kinsmen",
+        "note": "Saplemenici hrvatski, a phrase reflecting the author's South Slavic cultural kinship ideal. It expresses a historical political-cultural outlook, not a determination of contemporary national identities."
+      },
+      {
+        "term": "must have emotion",
+        "note": "The three-part criterion — emotion, clarity, beauty throughout — is the foundational formula of Popović's aesthetic selection. The source emphasizes these terms typographically."
+      },
+      {
+        "term": "Du bist wie eine Blume",
+        "note": "German: ‘You are like a flower’, the opening and conventional title of Heinrich Heine's lyric. Popović distinguishes its affective delicacy from its modest formal means."
+      },
+      {
+        "term": "Attically discreet",
+        "note": "Attic, referring to the traditional ideal of clarity, restraint and elegance associated with classical Athens."
+      },
+      {
+        "term": "Rodin",
+        "note": "Auguste Rodin (1840–1917), French sculptor."
+      },
+      {
+        "term": "Third Period",
+        "note": "The third of three chronological groupings in Popović's anthology, covering the most recent lyric poetry included in the collection."
+      },
+      {
+        "term": "catachreses",
+        "note": "Catachresis, a strained, abusive or incongruous use of a figurative expression, used here as a stylistic fault."
+      },
+      {
+        "term": "Mileta Jakšić",
+        "note": "Mileta Jakšić (1869–1935), Serbian poet and priest, whom Popović praises particularly for concrete observations of rural nature, though he finds the poems technically uneven."
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, influential Belgrade literary journal founded in 1901. Popović was its first editor."
+      },
+      {
+        "term": "Delo",
+        "note": "Literally ‘Work’, a Serbian literary, scholarly and cultural journal."
+      },
+      {
+        "term": "Chronicle of Matica Srpska",
+        "note": "Letopis Matice srpske, the long-running literary and scholarly journal of the Serbian cultural institution."
+      },
+      {
+        "term": "Brankovo Kolo",
+        "note": "Serbian literary periodical published in Sremski Karlovci, its name invoking Branko Radičević's poem and legacy."
+      },
+      {
+        "term": "Bosanska Vila",
+        "note": "Bosnian literary and cultural periodical, published in Sarajevo."
+      },
+      {
+        "term": "Shanfara and Chaura",
+        "note": "The source reads Šanfara and Čaura. The former is probably the pre-Islamic Arabic poet al-Shanfarā; the latter spelling is left in transliteration because the exact intended referent has not been independently established."
+      },
+      {
+        "term": "Thanatopsis",
+        "note": "William Cullen Bryant's poem meditating on death and nature, first published in 1817."
+      },
+      {
+        "term": "Roma lyric poetry",
+        "note": "The Serbian source uses the period ethnonym ciganska. The translation uses the contemporary neutral English designation in this descriptive passage, while retaining the historically printed quoted title elsewhere."
+      },
+      {
+        "term": "Celebration",
+        "note": "Svetkovina, by Sima Pandurović (1883–1960), a controversial modern poem. Popović includes it for its aesthetic merit rather than its provocative theme."
+      },
+      {
+        "term": "Guelphs",
+        "note": "Alongside the Ghibellines, rival political factions in medieval and Renaissance Italy. The aphorism is cited as a defence of intellectual independence; the Florentine speaker is unnamed in the source."
+      },
+      {
+        "term": "de Vigny's",
+        "note": "Alfred de Vigny (1797–1863), French Romantic poet and novelist."
+      },
+      {
+        "term": "Heredia's",
+        "note": "José-Maria de Heredia (1842–1905), French Parnassian poet celebrated for meticulously crafted sonnets."
+      },
+      {
+        "term": "personal equation",
+        "note": "A phrase originally used in scientific measurement to describe observer-specific systematic differences; Popović applies it to the critical individual's biases and associations."
+      },
+      {
+        "term": "Đulići",
+        "note": "Zmaj's lyric sequence, its title a diminutive derived from đul, ‘rose’. The cited poem numbers are preserved."
+      },
+      {
+        "term": "Pevanija",
+        "note": "The title of Zmaj's collected poetic works, literally a collection of songs or singing."
+      },
+      {
+        "term": "Nocturni Flores",
+        "note": "Latin: ‘Night flowers’, the title of Mileta Jakšić's poetic sequence."
+      },
+      {
+        "term": "En plein air",
+        "note": "French, ‘in the open air’. Popović regards this poem as excessively derivative of Rakić's work."
+      },
+      {
+        "term": "Echtermeyer",
+        "note": "Ernst Theodor Echtermeyer (1805–1844), German educator and anthologist, associated with a widely used anthology of German poems."
+      },
+      {
+        "term": "Ritchie, Gowans",
+        "note": "Anthologists' surnames as rendered from Ричи and Гауенс; the source provides no further initials or titles here. Their precise editions have not been established."
+      },
+      {
+        "term": "Golden Treasury of English Lyric Poetry",
+        "note": "Francis Turner Palgrave's The Golden Treasury of the Best Songs and Lyrical Poems in the English Language (1861), the anthologist's principal model for arranging beautiful poems into a coherent sequence."
+      },
+      {
+        "term": "Stedman",
+        "note": "Edmund Clarence Stedman (1833–1908), American poet, critic and anthologist."
+      },
+      {
+        "term": "nasmijala: zasijala",
+        "note": "The Ijekavian forms rhyme. Popović objects to editors who replace nasmijala (‘laughed’) with the Ekavian nasmejala, which breaks the rhyme with zasijala (‘shone’). The original language forms are deliberately retained."
+      },
+      {
+        "term": "Leid",
+        "note": "German Leid means suffering; Lied means song. Popović argues that Goethe's Dedication should read Lied, not Leid. This is his textual-critical assertion, not a silent correction of Goethe."
+      },
+      {
+        "term": "coloured windows in churches",
+        "note": "Goethe's poem Gedichte sind gemalte Fensterscheiben compares poems to painted church windows. The English here is a translation of Popović's quoted Serbian prose rendering rather than the full German poem."
+      },
+      {
+        "term": "Serbian Literary Cooperative",
+        "note": "Srpska književna zadruga, founded in Belgrade in 1892, a major Serbian literary publishing institution. The reciprocal programme is presented here as a Serbian-Croatian cultural initiative."
+      },
+      {
+        "term": "Badalić",
+        "note": "Hugo Badalić (1851–1900), Croatian writer and editor."
+      },
+      {
+        "term": "Sundečić's",
+        "note": "Jovan Sundečić (1825–1900), poet and Orthodox priest active in the South Slavic cultural sphere."
+      },
+      {
+        "term": "Yugoslav Art",
+        "note": "Popović's essay on South Slavic art predates the formation of a Yugoslav state. The adjective expresses a cultural-political ideal of the period."
+      },
+      {
+        "term": "At Easter 1912",
+        "note": "The second-edition note is part of this 1912 author-lifetime witness. It records the addition of section VI, changes to the selected poems and titles, and small editorial revisions; it is not a modern editorial insertion."
+      },
+      {
+        "term": "Boka",
+        "note": "Aleksa Šantić's poem on the Bay of Kotor, commonly called Boka Kotorska, restored to this second edition."
+      },
+      {
+        "term": "Cic!...",
+        "note": "The earlier printed title, replaced by the authorial title Ribarčeta san according to an autograph letter of Branko Radičević."
+      },
+      {
+        "term": "Kluge's Anthology",
+        "note": "The source cites Kluge and its prefaces without supplying a full bibliographic title or edition."
+      },
+      {
+        "term": "Witkowski and Erich Schmidt",
+        "note": "Georg Witkowski (1863–1939) and Erich Schmidt (1853–1913), German literary scholars and editors associated with Goethe's texts."
+      }
+    ]
   },
   {
     "id": "T195",
@@ -5064,10 +5380,10 @@
     "category": "Literary theory and criticism",
     "topic": "",
     "acquisition_status": "full_text",
-    "status": "Complete source transcription; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "Existing Wikisource transcription; not checked line by line against print",
     "source_url": "https://sr.wikisource.org/wiki/%D0%94%D0%B2%D0%B0_%D0%BD%D0%BE%D0%B2%D0%B0_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%B8%D0%BA%D0%B0",
-    "source_edition": "Политика, 6. новембар 1922. Бр. 5222. Стр. 3—5.",
+    "source_edition": "Politika, issue 5222, 6 November 1922, printed pp.3–5.",
     "revision_urls": "https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B2%D0%B0_%D0%BD%D0%BE%D0%B2%D0%B0_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%B8%D0%BA%D0%B0&oldid=145106",
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Дучић — Два нова уметника.txt",
@@ -5076,12 +5392,255 @@
     "bytes": 18485,
     "sha256": "38056368c21b530ff58a00af483b6d4a09c2c8974772c41d01626171d1b2dd39",
     "sr_path": "corpus/sr/T124.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T124.txt",
+    "translation_status": "complete",
     "source_sha256": "38056368c21b530ff58a00af483b6d4a09c2c8974772c41d01626171d1b2dd39",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source has repeated substantive corruption; collate against print.",
-    "ocr_review_priority": "source_check"
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "Source corrected against all original pages; one difficult philosophical term retained and annotated.",
+    "ocr_review_priority": "source_check",
+    "sr_reading_path": "corpus/sr_reading/T124.txt",
+    "reading_sha256": "9c3b870d56ebbd9535fcf4287821a82a4ff0a31fa86e7bf8667d83f9923c0da8",
+    "reading_words": 1798,
+    "reading_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1922-11-06",
+    "reading_scope": "Complete original newspaper article, all ten relevant columns compared against NBS first print; headline/subtitle, anonymous journalistic framing, Dučić speech, closing exhibition notice and section break retained. Restored omitted clause, corrected OCR; unclear philosophical expression marked. Independent scholarly review pending.",
+    "reading_scope_sr": "Цео чланак из Политике (6. новембар 1922), свих десет релевантних стубаца на стр. 3–5 упоређено с првотиском; сачуван оквир новинарског извештаја, говор и завршна обавест.",
+    "title_en": "Two New Artists",
+    "translation_source_sha256": "9c3b870d56ebbd9535fcf4287821a82a4ff0a31fa86e7bf8667d83f9923c0da8",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Two New Artists",
+        "note": "The full newspaper report Dva nova umetnika appeared in Politika, issue 5222, 6 November 1922, pp.3–5. Its anonymous introduction and conclusion frame Dučić’s quoted opening address. This reading includes the entire article, not only the speech."
+      },
+      {
+        "term": "J. Dučić",
+        "note": "Jovan Dučić (1871–1943), Serbian poet, essayist and diplomat, noted for his lyrical poetry, travel writing and essays on art and culture. Here he speaks at the artists’ exhibition opening in Belgrade."
+      },
+      {
+        "term": "Milunović",
+        "note": "Milo Milunović (1897–1967), painter born in Cetinje, trained in Florence and active in Paris before returning to Belgrade in 1922. He later became a major figure in Yugoslav painting. See the Serbian Academy’s biographical record: https://www.sanu.ac.rs/clan/milunovic-milo/"
+      },
+      {
+        "term": "Stojanović",
+        "note": "Sreten Stojanović (1898–1960), sculptor born in Prijedor, trained in Vienna and Paris and later professor and academician in Belgrade, admired particularly for portrait sculpture. See https://www.sanu.ac.rs/clan/stojanovic-sreten/"
+      },
+      {
+        "term": "opened yesterday",
+        "note": "The issue is dated Monday, 6 November 1922; the exhibition opened on Sunday, 5 November. Contemporary reports identify it as an early joint exhibition in Belgrade."
+      },
+      {
+        "term": "the new University",
+        "note": "The University of Belgrade, established as a university in 1905 from the Great School, was the venue. The newspaper does not name the precise building beyond “the hall of the new University.”"
+      },
+      {
+        "term": "President of Parliament",
+        "note": "The state at this date was the Kingdom of Serbs, Croats and Slovenes (renamed Yugoslavia in 1929). The President of Parliament was the presiding officer of its National Assembly."
+      },
+      {
+        "term": "Dr E. Lukinić",
+        "note": "Edo (Edmund or Eduard) Lukinić (1870–1928), Croatian lawyer and politician, president of the National Assembly in 1922–23. Biographical entry: https://hbl.lzmk.hr/clanak/lukinic-edo"
+      },
+      {
+        "term": "I do not know how it is done",
+        "note": "The newspaper prints као (twice in the opening part) for expected како; both unmistakable typesetting omissions have been corrected in the Serbian reading."
+      },
+      {
+        "term": "the taste for beauty",
+        "note": "Dučić’s aesthetic argument treats an appreciation of beauty as rooted in human nature, but developed by social habit and individual sensibility."
+      },
+      {
+        "term": "the inhabitants of Australia",
+        "note": "Dučić’s claim that the Indigenous peoples of Australia lacked speech or counting before producing art is false, reflecting an outdated colonial stereotype. Indigenous Australian societies have long possessed sophisticated languages, modes of reckoning and artistic traditions. The historical wording is retained to represent and contextualize the author’s argument."
+      },
+      {
+        "term": "snobs",
+        "note": "The original newspaper clearly reads снобова (snobs), not снова (dreams), as in the earlier digital transcription. This materially changes the sense of Dučić’s critique of conformity."
+      },
+      {
+        "term": "collective rather than individual",
+        "note": "The opposition between collective and individual taste underlies Dučić’s account of shared aesthetic standards and personal responses to the same work."
+      },
+      {
+        "term": "turning point in history",
+        "note": "Dučić repeatedly uses the metaphor of historical crossroads (раскршћа) for shifts in taste and artistic sensibility."
+      },
+      {
+        "term": "a clear opinion",
+        "note": "The newspaper reads чисто мишљење, literally a clear or pure opinion. The surrounding argument emphasizes general agreement, but the printed adjective is retained rather than conjecturally changed to исто."
+      },
+      {
+        "term": "substantially the same",
+        "note": "The important phrase општи и у главном једнак, он ће (general and substantially the same, it will) is legible at the transition from the second to the third newspaper column on p.3; the earlier digital text omitted it."
+      },
+      {
+        "term": "an understanding of one's own",
+        "note": "The newspaper’s phrase ко што да in the preceding sentence is awkward and possibly misprinted. The Serbian reading records the visible wording and the translation follows the evident sense of cultural cultivation developing individual judgement."
+      },
+      {
+        "term": "as a mirror stands before a face",
+        "note": "This reversal of the usual analogy makes the observer a mirror of the artwork: in the work we seek aspects of our own spiritual life."
+      },
+      {
+        "term": "definitions of beauty can accordingly be given",
+        "note": "The print reads да је тако дати и дефиниције, an elliptical or defective construction. The English follows its contextual sense rather than silently supplying conjectural Serbian words."
+      },
+      {
+        "term": "the world seen through a temperament",
+        "note": "A likely allusion to Émile Zola’s nineteenth-century naturalist aesthetics, in which a work of art is a portion of nature or creation seen through an individual temperament. Dučić himself leaves the speaker unidentified; this is a contextual attribution, not an asserted verbatim quotation."
+      },
+      {
+        "term": "absolute and universal",
+        "note": "Dučić contrasts a shared, purportedly absolute aesthetic element with the relative and personal element conditioned by temperament."
+      },
+      {
+        "term": "cultured peoples",
+        "note": "The writer’s early twentieth-century terminology carries an implicit cultural hierarchy. His claim about an almost universal artistic taste should be read in its historical context, not as a modern anthropology of cultures."
+      },
+      {
+        "term": "the so-called modernists",
+        "note": "The term encompasses experimental artistic movements of the early twentieth century. Dučić contrasts their innovations with historically sedimented habits of taste; he also praises individual innovation."
+      },
+      {
+        "term": "The beautiful has remained Greek",
+        "note": "The author’s classicist conviction that Greek aesthetics remains the standard for beauty is a normative philosophical judgement, not an exhaustive history of aesthetic traditions."
+      },
+      {
+        "term": "beauty in harmony",
+        "note": "Dučić identifies the classical ideal with proportion, harmony, restraint and the reconciliation of parts within a whole."
+      },
+      {
+        "term": "mēden agan",
+        "note": "Greek μηδὲν ἄγαν, literally “nothing in excess,” a Delphic maxim of moderation. Dučić interprets it here more freely as “Do not become excited!” to emphasize composure."
+      },
+      {
+        "term": "Anaxagoras",
+        "note": "Pre-Socratic philosopher (c. 500–428 BCE), whose account of cosmic order invokes nous, the ordering mind. The newspaper appears to print Анаксагорин „није“ (Anaxagoras’s “is not”); despite the conceptual possibility of an allusion to nous, the exact intended expression is unclear. The visible wording is retained rather than guessing a substitute."
+      },
+      {
+        "term": "Phidias",
+        "note": "Athenian sculptor of the fifth century BCE associated with monumental classical sculpture, including works for the Acropolis and the renowned statues of Athena and Zeus. Dučić invokes the serenity of classical sculpture."
+      },
+      {
+        "term": "Michelangelo",
+        "note": "Michelangelo Buonarroti (1475–1564), Renaissance sculptor, painter, architect and poet. The words cited derive from the epigram written in the voice of his sculpture Night in response to Giovanni Strozzi. The English here translates Dučić’s Serbian rendering, not a modern published verse translation."
+      },
+      {
+        "term": "Do not wake me; speak softly",
+        "note": "The last thought of Michelangelo’s epigram about Night in the Medici Chapel in Florence; the sleeping marble figure prefers to remain unseeing and unhearing amid contemporary disgrace and suffering. Dučić cites it to evoke artistic repose."
+      },
+      {
+        "term": "sensibility",
+        "note": "Serbian sensibilitet, from French sensibilité, denotes the character and responsiveness of feeling rather than mere sensitivity. It is central to Dučić’s distinction between a new era of art and an original artistic personality."
+      },
+      {
+        "term": "Hellenic in spirit",
+        "note": "The newspaper prints јелинско (Hellenic), not јединско as in the earlier digital text. Dučić characterizes Italian Catholic art through classical ideals; the characterization is his own artistic generalization."
+      },
+      {
+        "term": "the orthodoxy of Judaism",
+        "note": "Dučić’s association of Spanish Catholic art with a supposed Jewish orthodoxy is a historically situated religious stereotype, not a sound explanation of either Judaism or the diverse art of Catholic Spain. The wording is retained as evidence of his period perspective."
+      },
+      {
+        "term": "this war",
+        "note": "The First World War (1914–1918), only four years past when Dučić delivered the address. The assertion that war does not fundamentally change humanity is part of his philosophical thesis, not a historical finding."
+      },
+      {
+        "term": "Symbolists",
+        "note": "The late nineteenth-century Symbolist movement in poetry and the visual arts, whose artists sought expression through suggestion, correspondences and symbol rather than a simple depiction of external reality."
+      },
+      {
+        "term": "Novalis",
+        "note": "The pen name of Friedrich von Hardenberg (1772–1801), German Romantic poet and thinker, whose mystical and philosophical writings influenced later Symbolist currents."
+      },
+      {
+        "term": "Bergson",
+        "note": "Henri Bergson (1859–1941), French philosopher associated with duration, intuition, creativity and the philosophy of life. His thought was influential among many early twentieth-century artists and intellectuals."
+      },
+      {
+        "term": "Lord's Prayer",
+        "note": "The Christian prayer beginning “Our Father” (Serbian Očenaš). Dučić metaphorically treats the great historical arts as forms of worship."
+      },
+      {
+        "term": "there is no new art without a new religion",
+        "note": "A central, provocative assertion of Dučić’s lecture. He distinguishes genuinely new artistic epochs rooted in a new understanding of life and death from individual artistic innovation. It is a theoretical claim, not a universally accepted law of art history."
+      },
+      {
+        "term": "Cimabue",
+        "note": "Italian painter (c. 1240–1302), traditionally associated with the transition from Italo-Byzantine styles towards early Renaissance painting."
+      },
+      {
+        "term": "Raphael",
+        "note": "Raffaello Sanzio (1483–1520), major Renaissance painter and architect, whose distinctive artistic personality is invoked alongside Cimabue."
+      },
+      {
+        "term": "Cézanne",
+        "note": "Paul Cézanne (1839–1906), French painter whose experimentation with form and colour influenced twentieth-century modern art."
+      },
+      {
+        "term": "Renoir",
+        "note": "Pierre-Auguste Renoir (1841–1919), French painter associated with Impressionism. Dučić’s present tense is rhetorical; Renoir had died three years before this speech."
+      },
+      {
+        "term": "followers of Cézanne and Renoir",
+        "note": "The original coined terms сезанисти and реноаристи refer to epigones, those whose artistic practice follows an already established master rather than expressing an independent vision."
+      },
+      {
+        "term": "extreme modernists",
+        "note": "Dučić’s terminology for radical artistic innovators. He distinguishes their collective programme from the originality of an individual genius able to express it."
+      },
+      {
+        "term": "Bogdan Popović",
+        "note": "Bogdan Popović (1863–1944), Serbian literary critic and aesthetician, whose work was central to the discussion of artistic taste in early twentieth-century Serbia."
+      },
+      {
+        "term": "Branko Popović",
+        "note": "Branko Popović (1882–1944), painter, art critic and professor in Belgrade. Not to be confused with his elder namesake Bogdan Popović, whom Dučić mentions separately."
+      },
+      {
+        "term": "Todor Manojlović",
+        "note": "Todor Manojlović (1883–1968), Serbian poet, dramatist and art critic associated with modernist artistic circles and European avant-garde ideas."
+      },
+      {
+        "term": "pagan myth",
+        "note": "Dučić treats myth and religion as systems of common belief that make the art of a historical period intelligible to its public; his account is theoretical and selective."
+      },
+      {
+        "term": "on the verge of ruin",
+        "note": "A vivid diagnosis of spiritual and social dislocation in post-war Europe, stated in the rhetoric of the 1922 address."
+      },
+      {
+        "term": "line and colouring",
+        "note": "The Serbian terms linija and kolorit concern drawing, contour and the organization of colours. Dučić’s contrast between intellectual line and temperamental colour belongs to his aesthetic theory, not a universal empirical distinction."
+      },
+      {
+        "term": "a particularly fine colourist",
+        "note": "Dučić’s emphasis on Milunović’s colour anticipates a characteristic concern of the artist’s mature work; it is a contemporaneous assessment of the young painter rather than a retrospective survey."
+      },
+      {
+        "term": "artistic ferment",
+        "note": "The word previranje suggests the artist’s transitional creative development, not political unrest."
+      },
+      {
+        "term": "an artist of synthesis",
+        "note": "The adjective sintetičan implies an artist capable of integrating compositional, colouristic and intellectual elements into a coherent whole."
+      },
+      {
+        "term": "some exceptional sculptured heads",
+        "note": "Stojanović became especially distinguished for sculptural portraiture. The report does not name or catalogue the individual works shown at this exhibition."
+      },
+      {
+        "term": "two or three torsos",
+        "note": "The print appears to read те се главе посађене; the transparent auxiliary error се for су has been corrected. Torsos are sculptural studies of the body excluding the head and often limbs."
+      },
+      {
+        "term": "in love with stone",
+        "note": "Dučić’s closing image expresses the sculptor’s devotion to his material and the vitality he draws from it."
+      },
+      {
+        "term": "the 15th of this month",
+        "note": "The newspaper’s closing notice gives 15 November 1922 as the exhibition end date."
+      }
+    ]
   },
   {
     "id": "T204",
@@ -5366,10 +5925,10 @@
     "category": "Literary theory and criticism",
     "topic": "",
     "acquisition_status": "full_text",
-    "status": "Complete source transcription; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "Existing Wikisource transcription; not checked line by line against print",
     "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%88%D0%B5_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5",
-    "source_edition": "Политика, 26. новембар 1929. Бр. 7746. Стр. 9.",
+    "source_edition": "Politika, 26 November 1929, printed p.9.",
     "revision_urls": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D1%88%D0%B5_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5&oldid=145863",
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Дучић — Наше књижевно време.txt",
@@ -5378,12 +5937,116 @@
     "bytes": 7409,
     "sha256": "c015f2be208e5d65be2bf5d6acac90656c1170a141e3cf92e3c514ce26ad29a7",
     "sr_path": "corpus/sr/T126.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T126.txt",
+    "translation_status": "complete",
     "source_sha256": "c015f2be208e5d65be2bf5d6acac90656c1170a141e3cf92e3c514ce26ad29a7",
-    "editorial_status": "formatting_pass_complete",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source contains uncertain readings and substantial wording corruption; collate against print.",
-    "ocr_review_priority": "source_check"
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "Original confirms апашима, Маргерит, париских, original unusual readings мање логично and надреализма.",
+    "ocr_review_priority": "source_check",
+    "sr_reading_path": "corpus/sr_reading/T126.txt",
+    "reading_sha256": "416cfd0cb5ea1b08fdf9b642b7bbf59d9c1f818874e0b3e211839dfe4cb66320",
+    "reading_words": 703,
+    "reading_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1929-11-26",
+    "reading_scope": "Complete article on three columns of p.9, verified against original NBS scan. Original signature restored, clear transcription errors corrected, apparent original print errors retained and annotated. Independent scholarly review pending.",
+    "reading_scope_sr": "Цео чланак из Политике (26. новембар 1929), сва три ступца стр. 9 упоређена с првотиском. Враћен потпис; исправљене грешке преписа, штампарске особености забележене.",
+    "title_en": "Our Literary Age",
+    "translation_source_sha256": "416cfd0cb5ea1b08fdf9b642b7bbf59d9c1f818874e0b3e211839dfe4cb66320",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "de Flers and Caillavet",
+        "note": "Robert de Flers (1872–1927) and Gaston Arman de Caillavet (1869–1915), French playwrights noted for collaborative comedies."
+      },
+      {
+        "term": "Rosny brothers",
+        "note": "J.-H. Rosny was the shared pen name of Joseph and Séraphin Boex, Belgian-born French novelists who eventually wrote separately as Rosny aîné and Rosny jeune."
+      },
+      {
+        "term": "Margueritte brothers",
+        "note": "Paul and Victor Margueritte, French novelists and collaborators. The original newspaper transliterates their surname Маргерит."
+      },
+      {
+        "term": "Old Sachs",
+        "note": "Hans Sachs (1494–1576), Nuremberg shoemaker and prolific poet, dramatist, and Meistersinger."
+      },
+      {
+        "term": "Jakob Böhme",
+        "note": "German Christian mystic and philosopher (1575–1624), a shoemaker in Görlitz. The 1929 original explicitly calls him a founder of German surrealism; this is a historical anachronism or loose characterization, not an accurate classification."
+      },
+      {
+        "term": "Johan Bojer",
+        "note": "Norwegian novelist (1872–1959), known for his depiction of impoverished people and fishermen. The newspaper renders his surname Бохер."
+      },
+      {
+        "term": "ruffians",
+        "note": "The original newspaper reads апашима (apašima), a borrowing from French apache, a period word for an urban criminal or ruffian. The digital transcription had mistaken п for л. The original also misspells English outlaws as outlows.",
+        "source": "https://imj.ukim.edu.mk/CMS/Upload/dokumenti/ETYMOLOGICA%20MACEDONICA-za%20WEB%20stranica%20na%20AJ1.pdf#page=160"
+      },
+      {
+        "term": "Jack London",
+        "note": "American novelist (1876–1916), who worked in various manual occupations before becoming an internationally successful writer. The quotation is translated from the Serbian version printed in this essay."
+      },
+      {
+        "term": "Pierre Loti",
+        "note": "Pen name of Julien Viaud (1850–1923), French naval officer and novelist."
+      },
+      {
+        "term": "George Sand",
+        "note": "Pen name of Amantine Lucile Aurore Dupin (1804–1876), French novelist. The original newspaper uses the Serbianized feminine form Жорж Сандока."
+      },
+      {
+        "term": "Let no one enter here who is not a geometer",
+        "note": "Traditional maxim attributed to Plato's Academy; its historical status as an actual inscription is uncertain."
+      },
+      {
+        "term": "Pitigrilli",
+        "note": "Pen name of Dino Segre (1893–1975), a prolific Italian author of popular fiction."
+      },
+      {
+        "term": "Pirandello",
+        "note": "Luigi Pirandello (1867–1936), Italian dramatist and novelist."
+      },
+      {
+        "term": "Maurice Dekobra",
+        "note": "French writer Maurice Tessier (1885–1973), known for popular cosmopolitan novels."
+      },
+      {
+        "term": "Maurice Barrès",
+        "note": "French novelist and political writer (1862–1923)."
+      },
+      {
+        "term": "Black musician in the jazz band",
+        "note": "The source's historically racialized and derogatory characterization of jazz is preserved in substance as part of the author's cultural polemic, not endorsed."
+      },
+      {
+        "term": "Maxim Gorky",
+        "note": "Aleksei Maksimovich Peshkov (1868–1936), Russian author whose early life included itinerant manual work."
+      },
+      {
+        "term": "Knut Hamsun",
+        "note": "Norwegian novelist (1859–1952), awarded the Nobel Prize in Literature in 1920. Dučić groups him with writers who emerged from hardship."
+      },
+      {
+        "term": "a touch of American publicity-seeking",
+        "note": "The Serbian безарност (bezarnost) in this passage carries the sense of brazen or shameless self-promotion."
+      },
+      {
+        "term": "literary trade",
+        "note": "Dučić distinguishes writing as a commercial occupation from a calling; London’s quotation comes through Dučić’s Serbian rendition, not an independently verified English original."
+      },
+      {
+        "term": "less logical",
+        "note": "The unusual phrase мање логично is visible in the 1929 print and is retained."
+      },
+      {
+        "term": "Dubrovnik",
+        "note": "The old Republic of Ragusa on the Adriatic; Dučić invokes its Renaissance and early modern culture as an ideal of learned poetry."
+      },
+      {
+        "term": "A Textbook for Becoming a Writer",
+        "note": "Dučić cites the Serbian descriptive title Уџбеник да се постане писац without authors; the exact French publication is not independently identified."
+      }
+    ]
   },
   {
     "id": "T122",
@@ -5397,10 +6060,10 @@
     "category": "Literary theory and criticism",
     "topic": "",
     "acquisition_status": "full_text",
-    "status": "Complete source transcription; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "INCOMPLETE SOURCE: the available transcription explicitly omits material or contains only part of the original. Do not cite as the complete work; restoration from the original edition is pending. Existing Wikisource transcription; not checked line by line against print",
     "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%88%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D0%B8_%D0%BD%D0%B0%D1%88%D0%B8_%D1%87%D0%B8%D1%82%D0%B0%D0%BE%D1%86%D0%B8",
-    "source_edition": "Политика, 26. април 1908. Бр. 1535. Стр. 3.",
+    "source_edition": "Politika, issue 1535, 26 April 1908, printed p.3.",
     "revision_urls": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D1%88%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D0%B8_%D0%BD%D0%B0%D1%88%D0%B8_%D1%87%D0%B8%D1%82%D0%B0%D0%BE%D1%86%D0%B8&oldid=145091",
     "rights": "Serbia life+70; source PD notice; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "01 Full texts/Јован Дучић — Наши писци и наши читаоци.txt",
@@ -5409,11 +6072,98 @@
     "bytes": 8248,
     "sha256": "d908a00578cf164d26e12e5590f2b54d0c8cb3a20e93e9b8875a9f471e85bdd8",
     "sr_path": "corpus/sr/T122.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T122.txt",
+    "translation_status": "complete",
     "source_sha256": "d908a00578cf164d26e12e5590f2b54d0c8cb3a20e93e9b8875a9f471e85bdd8",
-    "editorial_status": "incomplete_source",
-    "editorial_note": "Text presentation normalized; original transcription not independently collated. Source explicitly contains missing passages marked […]; locate complete original before translating."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "Original NBS newspaper resolves the digital transcription lacunae.",
+    "sr_reading_path": "corpus/sr_reading/T122.txt",
+    "reading_sha256": "62bb3c107c06bc9a140dcfee1344db601f22489c65113a98a02ddccb522bdbb5",
+    "reading_words": 809,
+    "reading_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1908-04-26",
+    "reading_scope": "Entire two-column newspaper essay, first print visually compared. Restored missing connective and onoliko, corrected čitalac rather than talenat, final signature retained. Slight edge damage; restorations documented. Independent scholarly review pending.",
+    "reading_scope_sr": "Цео чланак са треће стране Политике (26. април 1908), упоређен са првотиском. Враћене недостајуће речи, исправљено „читалац“, сачуван потпис. Оштећење на ивици забележено.",
+    "title_en": "Our Writers and Our Readers",
+    "translation_source_sha256": "62bb3c107c06bc9a140dcfee1344db601f22489c65113a98a02ddccb522bdbb5",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Musset's line",
+        "note": "Alfred de Musset (1810–1857), French Romantic poet and dramatist. The article paraphrases rather than specifies the line; the exact poem is not independently identified."
+      },
+      {
+        "term": "Flaubert",
+        "note": "Gustave Flaubert (1821–1880), French novelist whose rigorous art of prose was influential in European literary criticism."
+      },
+      {
+        "term": "Anatole France",
+        "note": "French novelist and essayist (1844–1924), associated with cultivated scepticism and literary humanism."
+      },
+      {
+        "term": "Dante",
+        "note": "Dante Alighieri (1265–1321), Italian poet, author of the Divine Comedy."
+      },
+      {
+        "term": "Goethe",
+        "note": "Johann Wolfgang von Goethe (1749–1832), German poet, dramatist, novelist and thinker."
+      },
+      {
+        "term": "Shelley",
+        "note": "Percy Bysshe Shelley (1792–1822), English Romantic poet."
+      },
+      {
+        "term": "Sully Prudhomme",
+        "note": "René François Armand Prudhomme (1839–1907), French poet and the first recipient of the Nobel Prize in Literature (1901)."
+      },
+      {
+        "term": "Beethoven and Chopin",
+        "note": "Ludwig van Beethoven and Frédéric Chopin, emblematic composers of the European concert repertoire."
+      },
+      {
+        "term": "Sremac's Kalča",
+        "note": "Kalča, a colourful Niš character in Stevan Sremac's humorous short-story collection Ivkova slava (1895). Dučić treats the character as emblematic of a provincial readership."
+      },
+      {
+        "term": "Veselinović and Glišić",
+        "note": "Janko Veselinović (1862–1905) and Milovan Glišić (1847–1908), Serbian prose writers known for village life and earlier literary realism; Dučić's assessment reflects his aesthetic polemic."
+      },
+      {
+        "term": "Romani musicians of Šabac",
+        "note": "Šabac is a town on the Sava in western Serbia. The Serbian newspaper uses the historical, now often derogatory ethnonym цигана. Dučić contrasts regional musical culture with European elite concert culture; the hierarchy is his period judgement."
+      },
+      {
+        "term": "foreign languages",
+        "note": "The author's own education abroad and the European-oriented generation of Serbian writers and readers inform the essay's contrast between literary generations."
+      },
+      {
+        "term": "Shakespeare",
+        "note": "William Shakespeare (1564–1616), English poet and dramatist."
+      },
+      {
+        "term": "Verlaine",
+        "note": "Paul Verlaine (1844–1896), French lyric poet associated with Symbolism; his ranking as a writer of the middle order is Dučić's judgement."
+      },
+      {
+        "term": "Hugo",
+        "note": "Victor Hugo (1802–1885), French Romantic poet, novelist and dramatist."
+      },
+      {
+        "term": "Heine",
+        "note": "Heinrich Heine (1797–1856), German lyric poet and essayist."
+      },
+      {
+        "term": "common race",
+        "note": "The original 1908 text reads заједничке расе, a period term in the author's nationalist cultural vocabulary. It is reproduced faithfully, not as a contemporary biological assertion."
+      },
+      {
+        "term": "bohemia",
+        "note": "The literary bohemian circle is contrasted with the cultivated internationally oriented readership of the new generation; not a reference to the Czech historical region."
+      },
+      {
+        "term": "most refined reader",
+        "note": "The 1908 scan has читалац (reader), not таленат (talent) as previously mis-transcribed. The phrase and missing connective are recovered from the first print."
+      }
+    ]
   },
   {
     "id": "T120",
@@ -9688,11 +10438,11 @@
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "source_edition": "Historical volume 1909, PDF pages 136–143; verified article boundaries against printed titles",
-    "revision_urls": "",
+    "source_edition": "Pisci i knjige IV (1909), pp.132–139; Pod životom originally Srpski književni glasnik XV no.2 (1905), pp.149–152.",
+    "revision_urls": "https://pretraziva.rs/show/pisci-i-knjige-iv/136; https://pretraziva.rs/show/srpski-knjizevni-glasnik/1905-07-01/170",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — М. М. Ускоковић — Под животом (OCR).txt",
     "words": 1512,
@@ -9703,17 +10453,17 @@
     "en_path": "corpus/en/T211.txt",
     "translation_status": "complete",
     "source_sha256": "cf80ed4a574d0035bb88b332987c1eabcf8c5c072fd8467dec827172f1863bdf",
-    "editorial_status": "manual_transcription_pending_second_collation",
-    "editorial_note": "Manually transcribed from all cited original pages; paragraph boundaries, historical orthography, quotes and substantive headings preserved. Independent second collation pending.",
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "Second visual collation corrected textual and foreign-title anomalies and preserved 1909 authorial rewrites.",
     "sr_reading_path": "corpus/sr_reading/T211.txt",
-    "reading_sha256": "3e13330e7da30b4085fc77278598b66b9379cf724245954420f85eeb25fdc78a",
-    "reading_words": 1483,
+    "reading_sha256": "45e694271788ce752660954f1538b5c86e84c71ccffd8c295ce7ff7b6bbea195",
+    "reading_words": 1488,
     "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
-    "reading_scope": "Complete paired reviews of Pod životom (1905) and Vitae fragmenta (1908) under the collected chapter M. M. Uskoković, Pisci i knjige IV (1909), printed pp. 132–139, digital images 136–143. Restored all foreign titles, quotations, both bibliographic subtitles and section break. Independent scholarly review pending.",
-    "reading_scope_sr": "Целовита два приказа, Под животом (1905) и Vitae fragmenta (1908), у одељку М. М. Ускоковић, Писци и књиге IV (1909), штампане стр. 132–139. Обновљени страни наслови, цитати, оба библиографска поднаслова и одељци. Друга стручна колација предстоји.",
+    "reading_scope": "Both complete reviews, all eight pages of 1909 authorial edition independently reread against images; first review compared against all four pages of 1905 first print, earlier printing of second review not identified. Foreign titles and original signature restored, authorial rewrites preserved. Independent scholarly review pending.",
+    "reading_scope_sr": "Обе целе критике, свих осам страна ауторског издања из 1909 поново упоређено са снимцима; прва критика и са првотиском из 1905. Враћен потпис и исправљени страни наслови; сачуване ауторске измене.",
     "title_en": "M. M. Uskoković — Under Life and Vitae fragmenta",
-    "translation_source_sha256": "3e13330e7da30b4085fc77278598b66b9379cf724245954420f85eeb25fdc78a",
-    "translation_attribution": "Complete AI-assisted English working translation; reread for completeness and fidelity against the cited Serbian transcription. Explanatory annotations supplied for English readers; awaiting independent human scholarly review.",
+    "translation_source_sha256": "45e694271788ce752660954f1538b5c86e84c71ccffd8c295ce7ff7b6bbea195",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
     "notes_en": [
       {
         "term": "Under Life",
@@ -9753,7 +10503,7 @@
       },
       {
         "term": "world-weariness",
-        "note": "The Serbian svet ski bol (world-sorrow) evokes Weltschmerz, the Romantic and post-Romantic sense of estrangement or suffering in the world; malady of the century evokes the French mal du siècle."
+        "note": "The Serbian svetski bol (world-sorrow) evokes Weltschmerz, the Romantic and post-Romantic sense of estrangement or suffering in the world; “malady of the century” evokes the French mal du siècle."
       },
       {
         "term": "Byronism",
@@ -9797,7 +10547,7 @@
       },
       {
         "term": "Vitae fragmenta",
-        "note": "Latin: ‘fragments of life’; a collection of Uskoković's prose sketches and poems in prose, published at Mostar in 1908 with the subtitle A Book for Weary People."
+        "note": "Latin, “fragments of life,” a collection of Uskoković’s prose sketches and prose poems published at Mostar in 1908, with the subtitle A Book for Weary People. Although Skerlić calls the Latin dubious, the genitive vitae with the neuter plural fragmenta is grammatically intelligible; his criticism is also directed against the fashion for foreign literary titles."
       },
       {
         "term": "Mala biblioteka",
@@ -9845,7 +10595,51 @@
       },
       {
         "term": "a desire for air and freedom",
-        "note": "The 1909 printing has želja sa vazduhom i slobodom, apparently a typesetting error for želja za vazduhom i slobodom; the translation renders the intended sense."
+        "note": "The 1909 printing has želja sa vazduhom i slobodom, a typographical error confirmed by the 1905 first printing, p.151, which reads želja za vazduhom i slobodom. The reading has been corrected against that witness."
+      },
+      {
+        "term": "M. M. USKOKOVIĆ",
+        "note": "The heading over the two reviews in the author’s 1909 collection Writers and Books IV. Milutin M. Uskoković (1884–1915) was a Serbian writer and journalist; Skerlić later reviewed his novel Čedomir Ilić in 1914 (Theoria T180)."
+      },
+      {
+        "term": "J. S.",
+        "note": "Initials with which Skerlić signed the first review in Srpski književni glasnik XV, no.2, 16 July 1905, pp.149–152; restored from the original periodical printing. The 1909 collection omits the signature and incorporates both reviews as a single section."
+      },
+      {
+        "term": "Radoje Dedinac and Milorad Kurtović",
+        "note": "The two young publishers of Uskoković’s Pod životom, as named in both the first printing of 1905 and the 1909 collected edition. Their undertaking prompts Skerlić’s discussion of the material conditions of literary production."
+      },
+      {
+        "term": "Velimir Rajić and Jovan Tanović",
+        "note": "The young publishers of the third volume of stories by Petar Kočić, cited by Skerlić in both witnesses. Velimir Rajić (1879–1915) was a Serbian poet."
+      },
+      {
+        "term": "Oriental negligence",
+        "note": "A historically situated polemical stereotype in Skerlić’s discussion of publishing and the Serbian intelligentsia, not a factual generalization about Eastern cultures."
+      },
+      {
+        "term": "literary sophistication",
+        "note": "The criticism concerns the conspicuously foreign titles of works written in Serbian rather than the legality or actual value of multilingual literary culture; Skerlić treats this vogue as a gesture of pretension."
+      },
+      {
+        "term": "Cicero and Virgil",
+        "note": "Marcus Tullius Cicero (106–43 BCE), Roman orator and prose author, and Publius Vergilius Maro (70–19 BCE), Latin poet. Their names stand here for mastery of the classical Latin language."
+      },
+      {
+        "term": "Watercolors",
+        "note": "Akvaréli (Акварели) in the source, literally watercolours; the title exemplifies the literature of impressions and pictorial language that Skerlić is discussing."
+      },
+      {
+        "term": "Užice",
+        "note": "A town in western Serbia, Uskoković’s birthplace."
+      },
+      {
+        "term": "the dream flees",
+        "note": "The Serbian san can denote sleep or a dream; the context contrasts “I want to dream” with vanishing illusions."
+      },
+      {
+        "term": "funereal black covers",
+        "note": "Skerlić connects the physical design of the book with its pessimistic, fin-de-siècle literary motifs; the later review similarly comments on the subtitle A Book for Weary People."
       }
     ]
   },
@@ -18229,15 +19023,15 @@
     "death": 1943,
     "title_sr": "Једна заједничка црта науке и поезије",
     "title_latn": "Jedna zajednička crta nauke i poezije",
-    "date_or_collection": "Collected edition, 1997",
+    "date_or_collection": "1925",
     "tier": "Core theory / philology",
     "category": "Philosophy of science and aesthetics",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
-    "source_edition": "Метафоре и алегорије, 1997; complete author text, PDF pages 146–150; edition editorial materials excluded",
+    "source_edition": "Srpski književni glasnik, new series XVI, no.7, 1 December 1925, pp.482–488 (p.483 portrait plate).",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Михаило Петровић Алас — Једна заједничка црта науке и поезије (OCR).txt",
@@ -18246,11 +19040,158 @@
     "bytes": 19715,
     "sha256": "5e15b029af47380a24279a04386095a8b258b82f7bb00789505f2cd722d92870",
     "sr_path": "corpus/sr/T260.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T260.txt",
+    "translation_status": "complete",
     "source_sha256": "b767d33fa1e43599b84a40a216cf73f0b6ef4c8fd55eb4d277a760ccb8e74744",
-    "editorial_status": "initial_formatting_pass",
-    "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "1925 first print replaces corrupted later-edition OCR; duplicated printed preposition retained in SR, note in English.",
+    "sr_reading_path": "corpus/sr_reading/T260.txt",
+    "reading_sha256": "a4a346ca21daa37e6c693b22195e3fb997ea9a2e00c290eddebee1263d4df091",
+    "reading_words": 1663,
+    "reading_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1925-K003",
+    "reading_scope": "Complete first-print article on pp.482 and 484–488, all six text pages manually transcribed and translated, original signature retained. Unrelated portrait plate and adjacent contributions excluded. Not based on the later 1997 edition. Independent scholarly review pending.",
+    "reading_scope_sr": "Цео чланак из Српског књижевног гласника, нова серија XVI, бр. 7, 1. децембар 1925, стр. 482–488, свих шест страна текста ручно преписано из првотиска. Сачуван потпис; портретна табла није део текста.",
+    "title_en": "A Common Feature of Science and Poetry",
+    "translation_source_sha256": "a4a346ca21daa37e6c693b22195e3fb997ea9a2e00c290eddebee1263d4df091",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Explanatory annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Mih. Petrović",
+        "note": "Mihailo Petrović (1868–1943), known as Mihailo Petrović Alas, was a Serbian mathematician and professor at the University of Belgrade. His programme of mathematical phenomenology sought structural commonalities among otherwise unrelated phenomena."
+      },
+      {
+        "term": "Science and poetry",
+        "note": "This essay appeared in the Njegoš commemorative issue of Srpski književni glasnik (Serbian Literary Herald), new series XVI, no. 7, 1 December 1925, pp. 482–488. The discussion of Njegoš is accordingly integral to its occasion."
+      },
+      {
+        "term": "logical laws of thought",
+        "note": "Petrović contrasts reasoning from observed facts with poetic imaginative insight, but immediately qualifies the contrast by identifying a shared practice of analogy."
+      },
+      {
+        "term": "rain of words in a desert of thought",
+        "note": "The first printing places this phrase in quotation marks without attributing it. No particular source is supplied here."
+      },
+      {
+        "term": "river of time",
+        "note": "The image recalls a widespread metaphor for irreversible succession. Here the author uses it illustratively; his later remarks on relativity concern a different theoretical context."
+      },
+      {
+        "term": "photographic plate",
+        "note": "A light-sensitive emulsion coated onto a rigid support, commonly glass, used in early photography. Petrović repeatedly draws on its observable physical behaviour."
+      },
+      {
+        "term": "aberrations of the mind",
+        "note": "Aberration is a technical term in optics and astronomy as well as a figurative term for deviation. The passage inventories language borrowed from physical phenomena."
+      },
+      {
+        "term": "core of similarity",
+        "note": "Jezgro sličnosti, Petrović's central expression: a set of relations or facts found to be identical once the particular outward forms of different phenomena are abstracted away."
+      },
+      {
+        "term": "driving cause",
+        "note": "Impulsivni uzrok, literally 'impulsive cause': the factor supplying impetus to a process, not necessarily a momentary mechanical impulse in the modern technical sense."
+      },
+      {
+        "term": "retarding cause",
+        "note": "Depresivni uzrok, literally 'depressive cause': a factor checking or diminishing the motion or tendency in question, such as damping in a physical oscillator."
+      },
+      {
+        "term": "type theories",
+        "note": "Tipske teorije denotes a shared formal theory of phenomena from disparate domains. This anticipates the structural approach of Petrović's mathematical phenomenology; it is not a reference to logical type theory."
+      },
+      {
+        "term": "discharge of electrical capacitors",
+        "note": "Under suitable circuit conditions, electrical charge and current display damped oscillation mathematically analogous to the motion of a pendulum in a resisting medium. The analogy concerns form, not the identity of the physical mechanisms."
+      },
+      {
+        "term": "periodicity of economic crises",
+        "note": "A historical example of Petrović's comparative modelling. The analogy is not by itself proof that economics, disease and photographic sensitivity have a common physical cause."
+      },
+      {
+        "term": "natural philosophy",
+        "note": "The philosophical study of the physical world and the general principles underlying natural science, an expression with wider historical scope than modern disciplinary physics."
+      },
+      {
+        "term": "positive sciences",
+        "note": "Here, sciences based on observable facts and their relations, in the nineteenth- and early twentieth-century sense of positive knowledge."
+      },
+      {
+        "term": "time is the best sieve",
+        "note": "Translated from the Ijekavian phrase ‘вријеме је најбоље решето’, which contrasts time with a humble physical sieve; the author leaves the quotation unattributed."
+      },
+      {
+        "term": "red-hot crucible",
+        "note": "A heat-resistant vessel used to test or refine metals. The proverbial analogy compares testing gold by fire to discerning genuine friends in hardship."
+      },
+      {
+        "term": "Njegoš",
+        "note": "Petar II Petrović-Njegoš (1813–1851), prince-bishop of Montenegro and poet of The Mountain Wreath and The Ray of the Microcosm. The magazine issue commemorates him."
+      },
+      {
+        "term": "fluidity of things",
+        "note": "The quotation is ‘течности стварих’; the historical genitive plural ending in Njegoš's quoted diction is retained in Serbian rather than modernised."
+      },
+      {
+        "term": "Napoleon's omnipotence",
+        "note": "Napoleon Bonaparte (1769–1821), French ruler. The analogy with a spreading circular wave evokes the diminishing intensity of a power extended over increasing distance."
+      },
+      {
+        "term": "ocean of air, sown with shining islands",
+        "note": "Petrović quotes Njegoš's poetic cosmic imagery in the original Serbian as ‘океан ваздушни, насијат сјајним островима’."
+      },
+      {
+        "term": "sacred magnetism",
+        "note": "Njegoš's poetic image of heavenly bodies held in relation to one another; it should not be read as a literal account of magnetism in modern astrophysics."
+      },
+      {
+        "term": "anthropomorphism",
+        "note": "The representation of non-human or abstract phenomena through human figures or human attributes."
+      },
+      {
+        "term": "Chronos",
+        "note": "The personification of time, often conflated in later visual tradition with the Titan Cronus (Saturn), whose scythe became an attribute of Father Time."
+      },
+      {
+        "term": "Aeolus",
+        "note": "In Greek myth, the figure charged with the keeping of the winds, particularly in Homer's Odyssey."
+      },
+      {
+        "term": "Nemesis",
+        "note": "Greek divine personification associated with retribution and the punishment of excess; invoked here as a personification of justice."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac, Njegoš's dramatic poem published in Vienna in 1847."
+      },
+      {
+        "term": "The Ray of the Microcosm",
+        "note": "Luča mikrokozma (1845), Njegoš's philosophical and religious poem about creation, humanity and the soul."
+      },
+      {
+        "term": "P. Popović",
+        "note": "Pavle Popović (1868–1939), Serbian literary historian and major scholar of Njegoš. The article gives only his initial and surname and no bibliographic locator for the quotation."
+      },
+      {
+        "term": "Lucretius",
+        "note": "Titus Lucretius Carus, Roman poet and Epicurean thinker of the first century BCE, author of De rerum natura (On the Nature of Things)."
+      },
+      {
+        "term": "modern theory of relativity",
+        "note": "Einstein's special (1905) and general (1915) relativity were recent developments in 1925. Petrović's retrospective comparison with Lucretius is a claim of poetic anticipation, not an assertion of mathematical equivalence between their theories."
+      },
+      {
+        "term": "Darwin",
+        "note": "Charles Darwin (1809–1882), whose On the Origin of Species (1859) developed natural selection and a broad conception of the struggle for existence. Petrović compares Njegoš's poetic insight, not a formulation of Darwinian theory."
+      },
+      {
+        "term": "universal and everlasting struggle",
+        "note": "The author extends the metaphor of struggle beyond biology to relations among factors in disparate phenomena. This is a historically situated interpretation, not a universal scientific law established by the essay."
+      },
+      {
+        "term": "Le Dantec's work La Lutte Universelle",
+        "note": "Félix Le Dantec (1869–1917), French biologist and philosophical writer; La Lutte universelle means ‘The Universal Struggle’. The original prints the citation without a publication date or page number."
+      }
+    ]
   },
   {
     "id": "T257",
