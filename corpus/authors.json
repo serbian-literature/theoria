@@ -2069,12 +2069,12 @@
         "label_en": "САНУ / Serbian Academy of Sciences and Arts"
       }
     ],
-    "portrait_source_url": "https://www.sanu.ac.rs/clan/trojanovic-sima/",
-    "portrait_credit_sr": "САНУ, фотографија САНУ–Ф 414, 414/1; извор је доступан путем везе.",
-    "portrait_credit_en": "SASA, photograph SASA–F 414, 414/1; available via the source link.",
+    "portrait_source_url": "https://sr.wikipedia.org/wiki/Датотека:TrojanovicSima.jpg",
+    "portrait_credit_sr": "Српска академија наука и уметности (САНУ); фотографија из академијског архива, уступљена уз потврђену дозволу 2009072410055859.",
+    "portrait_credit_en": "Serbian Academy of Sciences and Arts (SASA); archival photograph released with confirmed permission 2009072410055859.",
     "portrait_credit": "САНУ, фотографија САНУ–Ф 414, 414/1; извор је доступан путем везе.",
-    "portrait_path": null,
-    "portrait_license": null,
+    "portrait_path": "art/authors/sima-trojanovic.jpg",
+    "portrait_license": "GFDL 1.2 or later (no invariant sections, no front- or back-cover texts)",
     "biography_sr": {
       "text": "Етнолог и антрополог; др биологије и антропологије, професор универзитета и управник Етнографског музеја (Београд). СКА: дописник Академије философских наука од 19. 2. 1921.",
       "source_url": "https://www.sanu.ac.rs/clan/trojanovic-sima/",
@@ -2092,7 +2092,15 @@
       "excerpt": true,
       "extract_note_sr": "Енглески превод кратког одломка из наведеног извора.",
       "extract_note_en": "English translation of a short extract from the cited source."
-    }
+    },
+    "portrait_blob_sha": "0263086eb340d678f8137dc0cbf20c40a0b947ea",
+    "portrait_sha256": "fb58d58de765b410aa89416abf3314d2bc123cc3faf7a7a38e20fc1d42d1c3e2",
+    "portrait_original_source_url": "https://archive.today/20121221230804/http://www.sanu.ac.rs/Clanstvo/IstClan.aspx?arg=583",
+    "portrait_license_url": "licenses/GFDL-1.2.txt",
+    "portrait_license_source_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "portrait_license_blob_sha": "d897927ae9d7d98a66d5e81a81a0642dcf37f892",
+    "portrait_changes_sr": "Изворна датотека без измена (90 × 135 px).",
+    "portrait_changes_en": "Original file unmodified (90 × 135 px)."
   },
   {
     "author": "Nikola Zega",
@@ -2705,7 +2713,16 @@
       "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
       "lang": "en",
       "excerpt": true
-    }
+    },
+    "portrait_path": "art/authors/milan-dj-milicevic.jpg",
+    "portrait_blob_sha": "65a9796eafe7d0f9eac47875ed9f216f58877e79",
+    "portrait_sha256": "257857e81a543fac0a65f4fbbd14791ad874d68417097605936944284967eacd",
+    "portrait_credit_sr": "Стеван Тодоровић, Портрет Милана Ђ. Милићевића, 1866, Народни музеј Србије; фотографија Sadko, Wikimedia Commons.",
+    "portrait_credit_en": "Stevan Todorović, Portrait of Milan Đ. Milićević, 1866, National Museum of Serbia; photograph by Sadko, Wikimedia Commons.",
+    "portrait_license": "CC0",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "portrait_changes_sr": "Смањена резолуција, без кадрирања.",
+    "portrait_changes_en": "Reduced resolution, no cropping."
   },
   {
     "author": "Đorđe Pavlović",
@@ -2826,7 +2843,20 @@
       "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
       "lang": "en",
       "excerpt": true
-    }
+    },
+    "portrait_path": "art/authors/jovan-radonic.jpg",
+    "portrait_blob_sha": "40220c559febcc227e2e9e6a59ba228688554126",
+    "portrait_sha256": "6b4aeeec4294de483ec16ed19b55be9529860dbd606c9a44c9555be8aee272ee",
+    "portrait_source_url": "https://sr.wikipedia.org/wiki/Датотека:Radonic_Jovan.jpg",
+    "portrait_original_source_url": "https://web.archive.org/web/20160305014117/http://www.sanu.ac.rs/Clanstvo/IstClan.aspx?arg=479",
+    "portrait_credit_sr": "Српска академија наука и уметности (САНУ); фотографија из академијског архива, уступљена уз потврђену дозволу 2009072410055859.",
+    "portrait_credit_en": "Serbian Academy of Sciences and Arts (SASA); archival photograph released with confirmed permission 2009072410055859.",
+    "portrait_license": "GFDL 1.2 or later (no invariant sections, no front- or back-cover texts)",
+    "portrait_license_url": "licenses/GFDL-1.2.txt",
+    "portrait_license_source_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "portrait_license_blob_sha": "d897927ae9d7d98a66d5e81a81a0642dcf37f892",
+    "portrait_changes_sr": "Изворна датотека без измена (90 × 135 px).",
+    "portrait_changes_en": "Original file unmodified (90 × 135 px)."
   },
   {
     "author": "Jaša M. Prodanović",
@@ -2866,7 +2896,40 @@
         "label_sr": "SANU – Teodor Taranovski",
         "label_en": "SANU – Teodor Taranovski"
       }
-    ]
+    ],
+    "portrait_path": "art/authors/teodor-taranovski.jpg",
+    "portrait_blob_sha": "7a45be03ae73119ff366098153bb0b50ef522b3f",
+    "portrait_sha256": "743be8ec83f3510234ec11c3e4c34ad586181c9e98f0bd83bd11b4bc6f476b5d",
+    "portrait_source_url": "https://sr.wikipedia.org/wiki/Датотека:Teodor_Taranovski.jpg",
+    "portrait_original_source_url": "https://web.archive.org/web/20160305013621/http://www.sanu.ac.rs/Clanstvo/IstClan.aspx?arg=561",
+    "portrait_credit_sr": "Српска академија наука и уметности (САНУ); фотографија из академијског архива, уступљена уз потврђену дозволу 2009072410055859.",
+    "portrait_credit_en": "Serbian Academy of Sciences and Arts (SASA); archival photograph released with confirmed permission 2009072410055859.",
+    "portrait_license": "GFDL 1.2 or later (no invariant sections, no front- or back-cover texts)",
+    "portrait_license_url": "licenses/GFDL-1.2.txt",
+    "portrait_license_source_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "portrait_license_blob_sha": "d897927ae9d7d98a66d5e81a81a0642dcf37f892",
+    "portrait_changes_sr": "Изворна датотека без измена (90 × 135 px).",
+    "portrait_changes_en": "Original file unmodified (90 × 135 px).",
+    "biography_sr": {
+      "text": "Правник и историчар словенског права; др права, професор универзитета (Варшава, Петроград, Харков, Симферопољ и Београд)",
+      "source_url": "https://www.sanu.ac.rs/clan/taranovski-teodor-vasil%D1%8Cevic/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Jurist and historian of Slavonic law; PhD in law, university professor (Warsaw, Petrograd, Kharkiv, Simferopol and Belgrade).",
+      "source_url": "https://www.sanu.ac.rs/clan/taranovski-teodor-vasil%D1%8Cevic/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   },
   {
     "author": "Miloje Milojević",
@@ -2894,7 +2957,36 @@
       }
     ],
     "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Kari%C4%87_(portrait).jpg",
-    "portrait_credit": "Znameniti Srbi 19. veka III (1904), Biblioteka grada Beograda; historical photograph"
+    "portrait_credit": "Znameniti Srbi 19. veka III (1904), Biblioteka grada Beograda; historical photograph",
+    "portrait_path": "art/authors/vladimir-karic.jpg",
+    "portrait_blob_sha": "209f4b320e9c84575c556c85bf6c94c0bc49aff1",
+    "portrait_sha256": "f8dcd20f9d0d5cfbe274bb91fb4b1a4f0bc0184dd88ab2acb0870e94de3555b0",
+    "portrait_credit_sr": "Анониман портрет, Знаменити Срби XIX века, III том, 1904; Библиотека града Београда / Wikimedia Commons.",
+    "portrait_credit_en": "Anonymous portrait, Famous Serbs of the Nineteenth Century, volume III, 1904; Belgrade City Library / Wikimedia Commons.",
+    "portrait_license": "",
+    "portrait_changes_sr": "Смањена резолуција, без кадрирања.",
+    "portrait_changes_en": "Reduced resolution, no cropping.",
+    "biography_sr": {
+      "text": "Након полагања професорског испита 1873. предавао је географију у шабачкој, пожаревачкој а затим и у београдској вишој гимназији.",
+      "source_url": "https://srpskaenciklopedija.org/doku.php?id=%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%BA%D0%B0%D1%80%D0%B8%D1%9B",
+      "source_label": "Српска енциклопедија (srpskaenciklopedija.org)",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "After passing his teaching examination in 1873, he taught geography at the secondary schools in Šabac, Požarevac and then the higher secondary school in Belgrade.",
+      "source_url": "https://srpskaenciklopedija.org/doku.php?id=%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%BA%D0%B0%D1%80%D0%B8%D1%9B",
+      "source_label": "Serbian Encyclopedia (srpskaenciklopedija.org)",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "portrait_rights_verified": "PD-Serbia"
   },
   {
     "author": "Živko Topalović",
@@ -2986,7 +3078,37 @@
         "label_sr": "Institut za noviju istoriju Srbije – Tokovi istorije – Ninko Perić",
         "label_en": "Institut za noviju istoriju Srbije – Tokovi istorije – Ninko Perić"
       }
-    ]
+    ],
+    "portrait_path": "art/authors/ninko-peric.jpg",
+    "portrait_blob_sha": "67c9166866e05a7ffe890233f9151bcc2b44d9ad",
+    "portrait_sha256": "3a9b2fd870112f3387122597d7b730b1feff14eb30cf1311b1180a5a437e9a02",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Ninko_Peri%C4%87.jpg",
+    "portrait_credit_sr": "Анониман портрет, објављен најкасније 1928; Дигитална библиотека Словеније, B3R3Z326 / Wikimedia Commons.",
+    "portrait_credit_en": "Anonymous portrait, published by 1928; Digital Library of Slovenia, B3R3Z326 / Wikimedia Commons.",
+    "portrait_license": "",
+    "portrait_changes_sr": "Без кадрирања; JPEG.",
+    "portrait_changes_en": "No cropping; JPEG.",
+    "biography_sr": {
+      "text": "U oktobru 1917. godine postavljen je za sekretara prve klase u Ministarstvu spoljnih poslova i od tada je neprestano pratio Nikolu Pašića.",
+      "source_url": "https://tokovi.istorije.rs/cir/uploaded/1%202%202003/1%202%202003/2003_1-2_07_Miletic.pdf#page=1",
+      "source_label": "Александар Р. Милетић, Токови историје (2003)",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "In October 1917 he was appointed first-class secretary in the Ministry of Foreign Affairs, and from then on he accompanied Nikola Pašić constantly.",
+      "source_url": "https://tokovi.istorije.rs/cir/uploaded/1%202%202003/1%202%202003/2003_1-2_07_Miletic.pdf#page=1",
+      "source_label": "Александар Р. Милетић, Токови историје (2003)",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "portrait_rights_verified": "PD-Slovenia"
   },
   {
     "author": "Dimitrije Kirilović",
@@ -3763,6 +3885,351 @@
       "lang": "en",
       "excerpt": true,
       "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Dimitrije Radović",
+    "author_sr": "Димитрије Радовић",
+    "birth": "1837",
+    "death": "1909",
+    "lifespan_source_url": "https://www.iib.ac.rs/assets/files/MiscellaneaNS21%282003%29.pdf#page=140",
+    "biography_links": [
+      {
+        "url": "https://www.iib.ac.rs/assets/files/MiscellaneaNS21%282003%29.pdf#page=140",
+        "label_sr": "Историјски институт, Miscellanea XXI (2003), нап. 60",
+        "label_en": "Institute of History, Miscellanea XXI (2003), n. 60"
+      },
+      {
+        "url": "https://vrh.sud.rs/sr-lat/stalna-postavka-fotografija-svih-predsednika-suda",
+        "label_sr": "Врховни суд — председници суда",
+        "label_en": "Supreme Court — presidents"
+      }
+    ],
+    "portrait_source_url": "https://vrh.sud.rs/sr-lat/stalna-postavka-fotografija-svih-predsednika-suda",
+    "biography_sr": {
+      "text": "Димитрије Радовић (1837–1909), правник, 1881. председник Апелационог суда, 1875. и 1881–1883. министар правде.",
+      "source_url": "https://www.iib.ac.rs/assets/files/MiscellaneaNS21%282003%29.pdf#page=140",
+      "source_label": "Историјски институт, Miscellanea XXI (2003), нап. 60",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Dimitrije Radović (1837–1909), jurist, president of the Court of Appeal in 1881, minister of justice in 1875 and 1881–1883.",
+      "source_url": "https://www.iib.ac.rs/assets/files/MiscellaneaNS21%282003%29.pdf#page=140",
+      "source_label": "Institute of History, Miscellanea XXI (2003), n. 60",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Miloš Milovanović",
+    "author_sr": "Милош Миловановић",
+    "birth": "1850",
+    "death": "1924",
+    "lifespan_source_url": "https://www.maticasrpska.org.rs/letopis/letopis_512_3/Letopis%20512%203%20PRINT.pdf#page=79",
+    "biography_links": [
+      {
+        "url": "https://www.maticasrpska.org.rs/letopis/letopis_512_3/Letopis%20512%203%20PRINT.pdf#page=79",
+        "label_sr": "Летопис Матице српске, 512/3, стр. 289",
+        "label_en": "Annals of Matica Srpska, 512/3, p. 289"
+      },
+      {
+        "url": "https://www.biblioteka-uzice.rs/site/Bibliografija%207-74.pdf#page=43",
+        "label_sr": "Библиографија Ужичког зборника, бр. 427",
+        "label_en": "Bibliography of Užice Annual, no. 427"
+      },
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1890-licna-sloboda-i-bezbednost.pdf#page=2",
+        "label_sr": "Оригинално издање, Лична слобода и безбедност (1890)",
+        "label_en": "Original edition, Personal Liberty and Security (1890)"
+      }
+    ],
+    "biography_sr": {
+      "text": "Кујунџићев ученик Милош Миловановић (1850–1924).",
+      "source_url": "https://www.maticasrpska.org.rs/letopis/letopis_512_3/Letopis%20512%203%20PRINT.pdf#page=79",
+      "source_label": "Летопис Матице српске, 512/3, стр. 289",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Kujundžić’s pupil Miloš Milovanović (1850–1924).",
+      "source_url": "https://www.maticasrpska.org.rs/letopis/letopis_512_3/Letopis%20512%203%20PRINT.pdf#page=79",
+      "source_label": "Annals of Matica Srpska, 512/3, p. 289",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Josif Kasanović",
+    "author_sr": "Јосиф Касановић",
+    "birth": "",
+    "death": "",
+    "lifespan_source_url": "https://pretraziva.rs/anzeigen/delo/1911-10-01/314",
+    "biography_links": [
+      {
+        "url": "https://pretraziva.rs/anzeigen/delo/1911-10-01/314",
+        "label_sr": "Дело, 1. октобар 1911, стр. 314",
+        "label_en": "Delo, 1 October 1911, p. 314"
+      },
+      {
+        "url": "https://pretraziva.rs/show/sluzbeni-list-srpske-knjizevne-zadruge--1911-01-01.pdf#page=103",
+        "label_sr": "Службени лист Српске књижевне задруге (1911)",
+        "label_en": "Official Bulletin of the Serbian Literary Cooperative (1911)"
+      }
+    ],
+    "biography_sr": {
+      "text": "Ова врло опсежна студија младог правника Касановића позната је већ читаоцима „Дела“, пошто је она прво штампана у „Делу“.",
+      "source_url": "https://pretraziva.rs/anzeigen/delo/1911-10-01/314",
+      "source_label": "Дело, 1. октобар 1911, стр. 314",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "This very extensive study by the young jurist Kasanović is already known to readers of Delo, since it was first published in Delo.",
+      "source_url": "https://pretraziva.rs/anzeigen/delo/1911-10-01/314",
+      "source_label": "Delo, 1 October 1911, p. 314",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Živan Spasojević",
+    "author_sr": "Живан Спасојевић",
+    "birth": "1876",
+    "death": "1938",
+    "lifespan_source_url": "https://anali.rs/xml/199-/1990c/1990-4c/Anali_1990-4c-02.pdf#page=2",
+    "biography_links": [
+      {
+        "url": "https://anali.rs/xml/199-/1990c/1990-4c/Anali_1990-4c-02.pdf#page=2",
+        "label_sr": "Божидар Марковић, Допринос Живана Спасојевића теорији права, Анали 4/1990, стр. 410",
+        "label_en": "Božidar Marković, Contribution of Živan Spasojević to legal theory, Annals 4/1990, p. 410"
+      },
+      {
+        "url": "https://www.prafak.ni.ac.rs/files/biblioteka/Bilten-prinovljenih-knjiga-2022.pdf#page=100",
+        "label_sr": "Правни факултет у Нишу — регистар аутора",
+        "label_en": "University of Niš Faculty of Law — author register"
+      },
+      {
+        "url": "https://ius.bg.ac.rs/katedra-za-teoriju-sociologiju-i-filozofiju-prava/?pismo=lat",
+        "label_sr": "Правни факултет у Београду — историјат катедре",
+        "label_en": "University of Belgrade Faculty of Law — department history"
+      }
+    ],
+    "biography_sr": {
+      "text": "Спасојевић је рођен 1876. у Београду, где је 1900. године завршио и Правни факултет.",
+      "source_url": "https://anali.rs/xml/199-/1990c/1990-4c/Anali_1990-4c-02.pdf#page=2",
+      "source_label": "Божидар Марковић, Допринос Живана Спасојевића теорији права, Анали 4/1990, стр. 410",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Spasojević was born in 1876 in Belgrade, where he also graduated from the Faculty of Law in 1900.",
+      "source_url": "https://anali.rs/xml/199-/1990c/1990-4c/Anali_1990-4c-02.pdf#page=2",
+      "source_label": "Božidar Marković, Contribution of Živan Spasojević to legal theory, Annals 4/1990, p. 410",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Jelenko Petrović",
+    "author_sr": "Јеленко Петровић",
+    "birth": "1876",
+    "death": "",
+    "lifespan_source_url": "https://pretraziva.rs/show/ko-je-ko-u-jugoslaviji.pdf#page=119",
+    "biography_links": [
+      {
+        "url": "https://pretraziva.rs/show/ko-je-ko-u-jugoslaviji.pdf#page=119",
+        "label_sr": "Ко је ко у Југославији (1928), стр. 115",
+        "label_en": "Who's Who in Yugoslavia (1928), p. 115"
+      },
+      {
+        "url": "https://pretraziva.rs/show/ekonomist--1928-05-01.pdf#page=2",
+        "label_sr": "Економист, мај–јун 1928",
+        "label_en": "Ekonomist, May–June 1928"
+      }
+    ],
+    "biography_sr": {
+      "text": "Petrović, Jelenko S. Rodj. 14. X. 1876, Vel. Jovanovac (pirotski). Šk.: pravni fakultet u Beogradu, kameralne nauke u Minhenu. Načelnik Statističkog Odeljenja G. D. Carina Ministarstva Finansija.",
+      "source_url": "https://pretraziva.rs/show/ko-je-ko-u-jugoslaviji.pdf#page=119",
+      "source_label": "Ко је ко у Југославији (1928), стр. 115",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Petrović, Jelenko S. Born 14 October 1876, Veliki Jovanovac (Pirot district). Educated at the Faculty of Law in Belgrade and in cameral sciences in Munich. Head of the Statistical Department of the General Customs Directorate, Ministry of Finance.",
+      "source_url": "https://pretraziva.rs/show/ko-je-ko-u-jugoslaviji.pdf#page=119",
+      "source_label": "Who's Who in Yugoslavia (1928), p. 115",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Vladislav Milenković",
+    "author_sr": "Владислав Миленковић",
+    "birth": "1900",
+    "death": "1991",
+    "lifespan_source_url": "https://uns.org.rs/sr/o-nama/organizacija/president/Predsednici1.html?print=true",
+    "biography_links": [
+      {
+        "url": "https://uns.org.rs/sr/o-nama/organizacija/president/Predsednici1.html?print=true",
+        "label_sr": "Удружење новинара Србије — председници",
+        "label_en": "Journalists' Association of Serbia — presidents"
+      },
+      {
+        "url": "https://pretraziva.rs/anzeigen/%D0%B1%D0%BE%D1%80%D0%B1%D0%B0/1991-11-01/19",
+        "label_sr": "Борба, 1. новембар 1991, сећање",
+        "label_en": "Borba, 1 November 1991, remembrance"
+      }
+    ],
+    "portrait_source_url": "https://uns.org.rs/sr/o-nama/organizacija/president/Predsednici1.html?print=true",
+    "biography_sr": {
+      "text": "Vladislav Milenković (Ćuprija, 24. IX 1900 – Beograd, 28. X 1991), predsednik od 17. V 1954. do 25. V 1956. Studirao prava.",
+      "source_url": "https://uns.org.rs/sr/o-nama/organizacija/president/Predsednici1.html?print=true",
+      "source_label": "Удружење новинара Србије — председници",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Vladislav Milenković (Ćuprija, 24 September 1900 – Belgrade, 28 October 1991), president from 17 May 1954 to 25 May 1956. He studied law.",
+      "source_url": "https://uns.org.rs/sr/o-nama/organizacija/president/Predsednici1.html?print=true",
+      "source_label": "Journalists' Association of Serbia — presidents",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Danilo J. Danić",
+    "author_sr": "Данило Ј. Данић",
+    "birth": "1885",
+    "death": "1969",
+    "lifespan_source_url": "https://srpskaenciklopedija.rs/books/slovo-d/page/danic-danilo",
+    "biography_links": [
+      {
+        "url": "https://srpskaenciklopedija.rs/books/slovo-d/page/danic-danilo",
+        "label_sr": "Ратко Марковић, Српска енциклопедија III/1 (2018)",
+        "label_en": "Ratko Marković, Serbian Encyclopedia III/1 (2018)"
+      },
+      {
+        "url": "https://uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/Izjednacenje%20obligacionog%20prava%20u%20slovenskim%20drzavama.pdf#page=4",
+        "label_sr": "Изједначење облигационог права у словенским државама",
+        "label_en": "Unification of the law of obligations in Slavic states"
+      }
+    ],
+    "biography_sr": {
+      "text": "ДАНИЋ, Данило, правник, судија Касационог суда (Београд, 4. XI 1885 – Београд, 10. IX 1969).",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-d/page/danic-danilo",
+      "source_label": "Ратко Марковић, Српска енциклопедија III/1 (2018)",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "DANIĆ, Danilo, jurist, judge of the Court of Cassation (Belgrade, 4 November 1885 – Belgrade, 10 September 1969).",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-d/page/danic-danilo",
+      "source_label": "Ratko Marković, Serbian Encyclopedia III/1 (2018)",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Jovan V. Koštunica",
+    "author_sr": "Јован В. Коштуница",
+    "birth": "",
+    "death": "",
+    "lifespan_source_url": "https://zbornik.pf.uns.ac.rs/wp-content/uploads/2018/07/2012-2.pdf#page=200",
+    "biography_links": [
+      {
+        "url": "https://zbornik.pf.uns.ac.rs/wp-content/uploads/2018/07/2012-2.pdf#page=200",
+        "label_sr": "Зборник радова Правног факултета у Новом Саду, 2012/2, стр. 200, нап. 20",
+        "label_en": "Collected Papers of the University of Novi Sad Faculty of Law, 2012/2, p. 200, n. 20"
+      },
+      {
+        "url": "https://unilib.rs/wp-content/uploads/2016/02/frojd-biblio1.pdf#page=17",
+        "label_sr": "Универзитетска библиотека, библиографија Фројда",
+        "label_en": "University Library, Freud bibliography"
+      }
+    ],
+    "biography_sr": {
+      "text": "Тадашњег судије Окружног суда у Новом Саду; Јован Коштуница, Психоанализа и ново кривично законодавство, Београд 1937.",
+      "source_url": "https://zbornik.pf.uns.ac.rs/wp-content/uploads/2018/07/2012-2.pdf#page=200",
+      "source_label": "Зборник радова Правног факултета у Новом Саду, 2012/2, стр. 200, нап. 20",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "[Of] the then judge of the Novi Sad District Court; Jovan Koštunica, Psychoanalysis and New Criminal Legislation, Belgrade 1937.",
+      "source_url": "https://zbornik.pf.uns.ac.rs/wp-content/uploads/2018/07/2012-2.pdf#page=200",
+      "source_label": "Collected Papers of the University of Novi Sad Faculty of Law, 2012/2, p. 200, n. 20",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Jovan Rajić",
+    "author_sr": "Јован Рајић",
+    "birth": "1726",
+    "death": "1801",
+    "portrait_path": "art/authors/jovan-rajic.jpg",
+    "portrait_blob_sha": "12aecb9f3f1ba255a879ae076d0de5c299b76e8d",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Rajic.jpg",
+    "portrait_credit_sr": "Анастас Јовановић, литографија (1852), Народна библиотека Србије, Збирка графика Анастаса Јовановића.",
+    "portrait_credit_en": "Anastas Jovanović, lithograph (1852), National Library of Serbia, Anastas Jovanović print collection.",
+    "portrait_kind": "portrait",
+    "portrait_rights_verified": "historic public domain",
+    "lifespan_source_url": "https://digitalizacija.ns.rs/lat/jovan-rajic/tab-os-fotografije",
+    "biography_links": [
+      {
+        "url": "https://digitalizacija.ns.rs/lat/jovan-rajic/tab-os-fotografije",
+        "label_sr": "Дигитализација културног наслеђа Новог Сада",
+        "label_en": "Digitisation of Novi Sad cultural heritage"
+      }
+    ],
+    "biography_sr": {
+      "text": "Цео остатак свога живота провео је у манастиру, као чувен богословски писац, пишући богословске књиге и уџбенике и спремајући своју велику историју. Неколико пута нуђено му је да буде владика, али се он није хтео примити.",
+      "source_url": "https://serbian-literature.github.io/theoria/#delo/T031",
+      "source_label": "Јован Скерлић, Историја нове српске књижевности, 1914, стр. 52.",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "He spent the remainder of his life in the monastery as a renowned theological writer, writing theological books and textbooks and preparing his great history. On several occasions he was offered a bishopric, but declined to accept it.",
+      "source_url": "https://serbian-literature.github.io/theoria/#delo/T031",
+      "source_label": "Јован Скерлић, Историја нове српске књижевности, 1914, стр. 52.",
+      "lang": "en",
+      "excerpt": true,
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
     }

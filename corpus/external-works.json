@@ -2641,7 +2641,9 @@
     ],
     "author_sr": "Димитрије Радовић",
     "type_sr": "Монографија",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "birth": 1837,
+    "death": 1909
   },
   {
     "id": "uzzpro-107",
@@ -2811,7 +2813,7 @@
   },
   {
     "id": "uzzpro-157",
-    "author_latn": "M. Milanović",
+    "author_latn": "Miloš Milovanović",
     "title_sr": "Лична слобода и безбедност: философска, правна и политичка расправа",
     "title_en": "Personal Liberty and Security: A Philosophical, Legal and Political Treatise",
     "year": 1890,
@@ -2831,9 +2833,11 @@
         "label_en": "Digitised edition"
       }
     ],
-    "author_sr": "М. Милановић",
+    "author_sr": "Милош Миловановић",
     "type_sr": "Расправа",
-    "type_en": "Treatise"
+    "type_en": "Treatise",
+    "birth": 1850,
+    "death": 1924
   },
   {
     "id": "uzzpro-332",
@@ -3031,7 +3035,7 @@
   },
   {
     "id": "uzzpro-391",
-    "author_latn": "Ž. Spasojević",
+    "author_latn": "Živan Spasojević",
     "title_sr": "О јуриспруденцији",
     "title_en": "On Jurisprudence",
     "year": 1912,
@@ -3051,10 +3055,12 @@
         "label_en": "Digitised edition"
       }
     ],
-    "author_sr": "Ж. Спасојевић",
+    "author_sr": "Живан Спасојевић",
     "type_sr": "Расправа",
     "type_en": "Treatise",
-    "identity_note": "Initial printed, full identity not confirmed in authority sources"
+    "identity_note": "Initial printed, full identity not confirmed in authority sources",
+    "birth": 1876,
+    "death": 1938
   },
   {
     "id": "uzzpro-392",
@@ -3218,7 +3224,8 @@
     ],
     "author_sr": "Јеленко Петровић",
     "type_sr": "Студија",
-    "type_en": "Study"
+    "type_en": "Study",
+    "birth": 1876
   },
   {
     "id": "uzzpro-830",
@@ -3300,7 +3307,9 @@
     ],
     "author_sr": "Владислав Миленковић",
     "type_sr": "Монографија",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "birth": 1900,
+    "death": 1991
   },
   {
     "id": "uzzpro-1102",
@@ -3382,7 +3391,9 @@
     ],
     "author_sr": "Данило Ј. Данић",
     "type_sr": "Монографија",
-    "type_en": "Monograph"
+    "type_en": "Monograph",
+    "birth": 1885,
+    "death": 1969
   },
   {
     "id": "uzzpro-1177",
@@ -3751,5 +3762,32 @@
     "type_sr": "Научни чланак",
     "type_en": "Scholarly article",
     "edition_reference": "Revue des études slaves, 1/1–2 (1921), pp. 20–27"
+  },
+  {
+    "id": "bms-314-rajic",
+    "author_sr": "Јован Рајић",
+    "author_latn": "Jovan Rajić",
+    "birth": 1726,
+    "death": 1801,
+    "title_sr": "Краткаја Серблии, Рассии, Босни и Рами кралевств историа",
+    "title_en": "A Short History of the Kingdoms of Serbia, Rascia, Bosnia and Rama",
+    "year": 1793,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "History",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/314",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Full BMS original facsimile",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?id=314&m=2&type=publications",
+        "label_sr": "Дигитализовано издање (1793)",
+        "label_en": "Digitised edition (1793)"
+      }
+    ]
   }
 ]

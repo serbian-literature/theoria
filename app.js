@@ -254,7 +254,7 @@ function portraitMarkup(name,p,cls=''){
 }
 function authorImageCredit(p){
  if(!portraitPath(p))return safeUrl(p?.portrait_source_url)?'<p class="portrait-credit">'+link(p.portrait_source_url,t('Izvor portreta','Portrait source'))+'</p>':'';
- const credit=esc(bilingual(p,'portrait_credit')||p.portrait_credit||t('Autor portreta nije naveden','Portrait creator not stated')),licenseLabel=bilingual(p,'portrait_license')||p.portrait_license,isPublic=!p.portrait_license,license=isPublic?(/CC BY-SA 4\.0/i.test(String(p.portrait_license||''))?link('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0'):''):link(p.portrait_license_url,licenseLabel)||esc(licenseLabel);
+ const credit=esc(bilingual(p,'portrait_credit')||p.portrait_credit||t('Autor portreta nije naveden','Portrait creator not stated')),licenseLabel=bilingual(p,'portrait_license')||p.portrait_license,isPublic=!p.portrait_license,license=isPublic?(/CC BY-SA 4\.0/i.test(String(p.portrait_license||''))?link('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0'):''):(p.portrait_license_url==='licenses/GFDL-1.2.txt'?'<a href="licenses/GFDL-1.2.txt" target="_blank" rel="noopener noreferrer">'+esc(licenseLabel)+'</a>':link(p.portrait_license_url,licenseLabel)||esc(licenseLabel));
  return '<p class="portrait-credit">'+credit+(license?' · '+license:'')+' · '+link(p.portrait_source_url,p?.portrait_kind==='document_facsimile'?t('Izvor faksimila','Facsimile source'):t('Izvor slike','Image source'))+(safeUrl(p.portrait_identity_source_url)?' · '+link(p.portrait_identity_source_url,t('Izvor portreta ili biografski zapis','Portrait source or biographical record')):'')+'</p>';
 }
 function writerCard(name){
@@ -678,7 +678,7 @@ async function readChapterFile(w,chapter,lang){
  }).catch(e=>{chapterFiles.delete(k);throw e}));
  return chapterFiles.get(k);
 }
-function chapterLabel(chapter){return en?chapter.title_en:displaySr(chapter.title_sr);}
+function chapterLabel(chapter){if(en)return chapter.title_en;const x=chapter.title_sr,m=x.match(/^([IVXLCDM]{1,8}\.?(?:\s+))(.*)$/s);return m?m[1]+displaySr(m[2]):displaySr(x);}
 function selectedChapterParam(){return new URLSearchParams((location.hash.split('?')[1]||'')).get('chapter');}
 function goReaderChapter(w,id){
  if(!/^c[0-9]+$/.test(id))return;
