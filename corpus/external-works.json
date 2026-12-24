@@ -3816,5 +3816,143 @@
         "label_en": "Digitised edition (1810)"
       }
     ]
+  },
+  {
+    "id": "nbs-atanasijevic-eticka-1927",
+    "author_latn": "Ksenija Atanasijević",
+    "author_sr": "Ксенија Атанасијевић",
+    "birth": 1894,
+    "death": 1981,
+    "title_sr": "Етичка подлога феминизма",
+    "title_en": "The Ethical Foundation of Feminism",
+    "year": 1927,
+    "type": "esej",
+    "type_sr": "Есеј",
+    "type_en": "Essay",
+    "category": "Ethics",
+    "institution_sr": "Народна библиотека Србије / Институт за књижевност и уметност",
+    "institution_en": "National Library of Serbia / Institute for Literature and Art",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_7220578B8A0C6650CF7E01E1359E86A7-1927-03-B003",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци; ауторска права трају, а дозвола за поновно објављивање није утврђена.",
+    "rights_en": "Available for reading in the digital library; copyright remains in force and republication permission has not been established.",
+    "access_verified": "Complete institutionally digitised text, source and author verified",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/attach/NBS/Periodika/SD_7220578B8A0C6650CF7E01E1359E86A7/1927/03/b003/output.pdf#page=3",
+        "label_sr": "Женски покрет VIII, бр. 3, 1. март 1927, стр. 1",
+        "label_en": "Ženski pokret VIII, no. 3, 1 March 1927, p. 1"
+      }
+    ]
+  },
+  {
+    "id": "unilib-djuric-panhumanizam",
+    "author_latn": "Miloš N. Đurić",
+    "author_sr": "Милош Н. Ђурић",
+    "birth": 1892,
+    "death": 1967,
+    "title_sr": "Философија панхуманизма: један покушај нове југословенске синтагме",
+    "title_en": "The Philosophy of Panhumanism: An Attempt at a New Yugoslav Synthesis",
+    "year": 1922,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philosophy",
+    "institution_sr": "Универзитетска библиотека „Светозар Марковић“",
+    "institution_en": "Svetozar Marković University Library",
+    "source_url": "https://pretraziva.rs/pregled/filosofija-panhumanizma",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци; ауторска права трају, а дозвола за поновно објављивање није утврђена.",
+    "rights_en": "Available for reading in the digital library; copyright remains in force and republication permission has not been established.",
+    "access_verified": "Complete institutionally digitised text, source and author verified",
+    "links": [
+      {
+        "url": "https://pretraziva.rs/show/filosofija-panhumanizma.pdf",
+        "label_sr": "Целовито дигитализовано издање (1922)",
+        "label_en": "Complete digitised edition (1922)"
+      }
+    ]
+  },
+  {
+    "id": "unilib-djuric-sunceva-sestra",
+    "author_latn": "Miloš N. Đurić",
+    "author_sr": "Милош Н. Ђурић",
+    "birth": 1892,
+    "death": 1967,
+    "title_sr": "Мит о сунчевој сестри или познато и непознато у митској философији",
+    "title_en": "The Myth of the Sun’s Sister, or the Known and Unknown in Mythical Philosophy",
+    "year": 1925,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philosophy",
+    "institution_sr": "Универзитетска библиотека „Светозар Марковић“",
+    "institution_en": "Svetozar Marković University Library",
+    "source_url": "https://pretraziva.rs/pregled/mit-o-suncevoj-sestri-ili-poznato-i-nepoznato-u-mitskoj-filosofiji",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци; ауторска права трају, а дозвола за поновно објављивање није утврђена.",
+    "rights_en": "Available for reading in the digital library; copyright remains in force and republication permission has not been established.",
+    "access_verified": "Complete institutionally digitised text, source and author verified",
+    "links": [
+      {
+        "url": "https://pretraziva.rs/show/mit-o-suncevoj-sestri-ili-poznato-i-nepoznato-u-mitskoj-filosofiji.pdf",
+        "label_sr": "Целовито дигитализовано издање (1925)",
+        "label_en": "Complete digitised edition (1925)"
+      }
+    ]
+  },
+  {
+    "id": "leskovac-lazarevic-filozofija-kritike",
+    "author_latn": "Branko Lazarević",
+    "author_sr": "Бранко Лазаревић",
+    "birth": 1883,
+    "death": 1968,
+    "title_sr": "Филозофија критике и други есеји",
+    "title_en": "The Philosophy of Criticism and Other Essays",
+    "year": 1941,
+    "type": "zbirka-eseja",
+    "type_sr": "Збирка есеја",
+    "type_en": "Essay collection",
+    "category": "Aesthetics",
+    "institution_sr": "Народна библиотека „Радоје Домановић“, Лесковац",
+    "institution_en": "Radoje Domanović Public Library, Leskovac",
+    "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2022/04/Filozofija-kritike-drugi-eseji.pdf",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци; ауторска права трају, а дозвола за поновно објављивање није утврђена.",
+    "rights_en": "Available for reading in the digital library; copyright remains in force and republication permission has not been established.",
+    "access_verified": "Complete institutionally digitised text, source and author verified",
+    "links": [
+      {
+        "url": "https://digitalnabiblioteka.rs/wp-content/uploads/2022/04/Filozofija-kritike-drugi-eseji.pdf",
+        "label_sr": "Београд, Геца Кон, 1941; целовито издање",
+        "label_en": "Belgrade, Geca Kon, 1941; complete edition"
+      }
+    ]
+  },
+  {
+    "id": "ffh-savic-curie-1938",
+    "author_latn": "Pavle Savić",
+    "author_sr": "Павле Савић",
+    "birth": 1909,
+    "death": 1994,
+    "title_sr": "О радиоелементима насталим у уранијуму озраченом неутронима. II",
+    "title_en": "On the Radioelements Formed in Uranium Irradiated by Neutrons. II",
+    "year": 1938,
+    "type": "naucni-rad",
+    "type_sr": "Научни рад",
+    "type_en": "Scientific paper",
+    "category": "Natural sciences",
+    "institution_sr": "Факултет за физичку хемију Универзитета у Београду / HAL",
+    "institution_en": "University of Belgrade Faculty of Physical Chemistry / HAL",
+    "source_url": "https://radiohemija.ffh.bg.ac.rs/dodatna_literatura/Otkrice_fisije/ajp-jphysrad_1938_9_9_355_0.pdf",
+    "rights_sr": "Дело је доступно за читање у дигиталној библиотеци; ауторска права трају, а дозвола за поновно објављивање није утврђена.",
+    "rights_en": "Available for reading in the digital library; copyright remains in force and republication permission has not been established.",
+    "access_verified": "Complete institutionally digitised text, source and author verified",
+    "links": [
+      {
+        "url": "https://radiohemija.ffh.bg.ac.rs/dodatna_literatura/Otkrice_fisije/ajp-jphysrad_1938_9_9_355_0.pdf",
+        "label_sr": "Ирена Кири и Павле Савић, Journal de Physique et le Radium 9 (1938), 355–359",
+        "label_en": "Irène Curie and Pavle Savić, Journal de Physique et le Radium 9 (1938), 355–359"
+      }
+    ],
+    "coauthors": [
+      "Irène Curie"
+    ]
   }
 ]

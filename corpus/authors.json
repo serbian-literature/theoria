@@ -1775,11 +1775,11 @@
     "author": "Vladimir Ćorović",
     "birth": "1885",
     "death": "1941",
-    "portrait_path": null,
-    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vladimir_%C4%86orovi%C4%87.jpg",
+    "portrait_path": "art/authors/vladimir-corovic-document.jpg",
+    "portrait_source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-1UU51YQE",
     "portrait_credit": "Архивски портрет: Ронаи, 1929.",
-    "portrait_credit_sr": "Архивски портрет: Ронаи, 1929.",
-    "portrait_credit_en": "Archival portrait: Rónai, 1929.",
+    "portrait_credit_sr": "Насловна страна словеначког издања Раса и вера у српској прошлости, Љубљана 1921; Народна и универзитетска библиотека Словеније. Ово није портрет.",
+    "portrait_credit_en": "Cover of the Slovenian edition of Race and Religion in the Serbian Past, Ljubljana 1921; National and University Library of Slovenia. This is not a portrait.",
     "lifespan_source_url": "https://www.sanu.ac.rs/clan/corovic-vladimir/",
     "biography_links": [
       {
@@ -1811,7 +1811,17 @@
       "excerpt": true,
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short excerpt from the cited source."
-    }
+    },
+    "portrait_blob_sha": "befce808b9266cc214cce03d683028760a63771e",
+    "portrait_sha256": "85baeb88666f0c81a9914be44634cb02743ec4e17fed97f0f79491da71b66140",
+    "portrait_license": "",
+    "portrait_changes_sr": "Смањена резолуција, без кадрирања.",
+    "portrait_changes_en": "Reduced resolution, no cropping.",
+    "portrait_is_facsimile": true,
+    "document_facsimile": true,
+    "portrait_rights_verified": "PD original publication (1921)",
+    "portrait_kind": "document_facsimile",
+    "portrait_identity_source_url": "https://commons.wikimedia.org/wiki/File:Vladimir_%C4%86orovi%C4%87.jpg"
   },
   {
     "author": "Jelica Belović-Bernadžikovska",
@@ -1881,10 +1891,20 @@
       "extract_note_sr": "Engleski prevod kratkog odlomka iz navedenog izvora.",
       "extract_note_en": "English translation of a short extract from the cited source."
     },
-    "portrait_source_url": "https://www.sanu.ac.rs/clan/bakic-vojislav/",
-    "portrait_credit_sr": "Портрет у биографском запису САНУ.",
-    "portrait_credit_en": "Portrait in SANU’s biographical record.",
-    "portrait_credit": "Портрет у биографском запису САНУ."
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Vojislav_Baki%C4%87,_iz_zbirke_Pedago%C5%A1kog_muzeja_u_Beogradu_33.jpg",
+    "portrait_credit_sr": "Анонимна фотографија др Војислава Бакића на разгледници Српски педагози, издање Учитeљског календара, Земун; Први свесрпски учитељски конгрес, 6–8. августа 1906. Педагошки музеј у Београду. Савремена фотографија: Mickey Mystique, 2017, CC BY-SA 4.0.",
+    "portrait_credit_en": "Anonymous portrait of Dr Vojislav Bakić on the Serbian Educators postcard, Teacher's Calendar, Zemun, for the First All-Serbian Teachers' Congress, 6–8 August 1906. Pedagogical Museum, Belgrade. Modern photograph: Mickey Mystique, 2017, CC BY-SA 4.0.",
+    "portrait_credit": "Портрет у биографском запису САНУ.",
+    "portrait_path": "art/authors/vojislav-bakic.jpg",
+    "portrait_blob_sha": "1f219c2f918b03f746000dde595b33c9956c55a3",
+    "portrait_sha256": "25f0d3ffe3ec81872b437aa251a04c9427c60eb65b3244cf040dabedb04046ef",
+    "portrait_license": "CC BY-SA 4.0 (modern photograph); postcard portrait published 1906",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "portrait_changes_sr": "Кадриран портрет са разгледнице, смањена резолуција; објављено под CC BY-SA 4.0.",
+    "portrait_changes_en": "Portrait cropped from postcard and reduced in resolution; shared under CC BY-SA 4.0.",
+    "portrait_is_facsimile": false,
+    "document_facsimile": false,
+    "portrait_kind": "portrait"
   },
   {
     "author": "Svetozar Miletić",
@@ -2307,7 +2327,8 @@
       "excerpt": true,
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short source extract; English translation where applicable."
-    }
+    },
+    "portrait_source_url": "https://nhmbeo.rs/nedeljko-kosanin-1874-1934/?pismo=lat"
   },
   {
     "author": "Jevto Dedijer",
@@ -2338,7 +2359,8 @@
       "excerpt": true,
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short source extract; English translation where applicable."
-    }
+    },
+    "portrait_source_url": "https://scindeks-clanci.ceon.rs/data/pdf/1450-7552/2009/1450-75520957299P.pdf"
   },
   {
     "author": "Pavle Čubrović",
@@ -2819,7 +2841,8 @@
       "citation_only": true,
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
-    }
+    },
+    "portrait_source_url": "https://sr.wikipedia.org/wiki/Датотека:Глигорије_Гершић.jpg"
   },
   {
     "author": "Toma Živanović",
@@ -2846,7 +2869,8 @@
       "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
       "lang": "en",
       "excerpt": true
-    }
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Toma_%C5%BDivanovi%C4%87.jpg"
   },
   {
     "author": "Živojin M. Perić",
@@ -2873,7 +2897,21 @@
       "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
       "lang": "en",
       "excerpt": true
-    }
+    },
+    "portrait_path": "art/authors/zivojin-peric-document.jpg",
+    "portrait_blob_sha": "f2acf497d771cc9193aabe9c71d8a8117dbf6054",
+    "portrait_sha256": "11ee6f9a915b7910051f8191004def1eb4b047cec47d2899985d125f46e658ea",
+    "portrait_source_url": "https://dlib.si/details/URN:NBN:SI:DOC-3EBKYC0O",
+    "portrait_credit_sr": "Прва страна чланка Међународно приватно право и рат (у односу на Србију), Slovenski pravnik, 1. август 1921, стр. 128; Народна и универзитетска библиотека Словеније. Ово није портрет.",
+    "portrait_credit_en": "Opening page of International Private Law and War (in Relation to Serbia), Slovenski pravnik, 1 August 1921, p. 128; National and University Library of Slovenia. This is not a portrait.",
+    "portrait_license": "",
+    "portrait_changes_sr": "Смањена резолуција, без кадрирања.",
+    "portrait_changes_en": "Reduced resolution, no cropping.",
+    "portrait_is_facsimile": true,
+    "document_facsimile": true,
+    "portrait_rights_verified": "PD original publication (1921)",
+    "portrait_kind": "document_facsimile",
+    "portrait_identity_source_url": "https://commons.wikimedia.org/wiki/File:Zivojin_Peric.jpg"
   },
   {
     "author": "Jovan Radonić",
@@ -2940,7 +2978,8 @@
       "source_label": "Serbian Academy of Sciences and Arts (translated excerpt)",
       "lang": "en",
       "excerpt": true
-    }
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Ja%C5%A1a_Prodanovi%C4%87.jpg"
   },
   {
     "author": "Teodor Taranovski",
@@ -3108,7 +3147,8 @@
       "citation_only": true,
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
-    }
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:%C5%BDivko_Topalovi%C4%87.jpg"
   },
   {
     "author": "Đorđe Tasić",
@@ -3180,7 +3220,8 @@
       "citation_only": true,
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
-    }
+    },
+    "portrait_source_url": "https://www.had.org.rs/knjiznica/Pravni_Fakultet_Knjiga_Final.pdf#page=45"
   },
   {
     "author": "Aleksandar Arnautović",
@@ -3253,7 +3294,8 @@
       "citation_only": true,
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
-    }
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Krsta_Cicvari%C4%87_(large).jpg"
   },
   {
     "author": "Ninko Perić",
@@ -3454,8 +3496,7 @@
       "translation_type": "machine",
       "citation_only": true
     },
-    "author_sr": "Михајло Пупин",
-    "person_only": true
+    "author_sr": "Михајло Пупин"
   },
   {
     "author": "Đorđe Stanojević",
@@ -3587,8 +3628,7 @@
       "translation_type": "machine",
       "citation_only": true
     },
-    "author_sr": "Ксенија Атанасијевић",
-    "person_only": true
+    "author_sr": "Ксенија Атанасијевић"
   },
   {
     "author": "Josif Pančić",
@@ -3629,8 +3669,7 @@
       "translation_type": "machine",
       "citation_only": true
     },
-    "author_sr": "Јосиф Панчић",
-    "person_only": true
+    "author_sr": "Јосиф Панчић"
   },
   {
     "author": "Dimitrije Mitrinović",
@@ -3799,7 +3838,6 @@
       "translation_type": "machine"
     },
     "author_sr": "Милош Н. Ђурић",
-    "person_only": true,
     "portrait_kind": "group_photo"
   },
   {
@@ -3972,7 +4010,6 @@
       "translation_type": "machine"
     },
     "author_sr": "Павле Савић",
-    "person_only": true,
     "portrait_kind": "stamp"
   },
   {
@@ -4015,8 +4052,7 @@
     "portrait_credit_en": "National Digital Archives of Poland, Warsaw, 3 May 1935, reference 3/1/0/6/2873; Lazarević is second from the left in the original group photograph.; Cropped from group photograph; reduced resolution.",
     "portrait_changes_sr": "Кадар издвојен из групне фотографије; смањена резолуција.",
     "portrait_changes_en": "Cropped from group photograph; reduced resolution.",
-    "author_sr": "Бранко Лазаревић",
-    "person_only": true
+    "author_sr": "Бранко Лазаревић"
   },
   {
     "author": "Božidar Knežević",
