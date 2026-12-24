@@ -288,6 +288,24 @@
     "region": "World"
   },
   {
+    "year": 1862,
+    "scope": "sr",
+    "event_sr": "Sukob kod Čukur-česme i bombardovanje Beograda",
+    "event_en": "Clash at Čukur Fountain and bombardment of Belgrade",
+    "source_url": "https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a85488/Razbijeni-krcag-vode-prekretnica-u-istoriji-Beograda.html",
+    "source_label": "Grad Beograd",
+    "region": "Serbia"
+  },
+  {
+    "year": 1862,
+    "scope": "world",
+    "event_sr": "Bitka kod Entitama",
+    "event_en": "Battle of Antietam",
+    "source_url": "https://www.nps.gov/anti/index.htm",
+    "source_label": "National Park Service",
+    "region": "World"
+  },
+  {
     "year": 1863,
     "scope": "sr",
     "event_sr": "Licej prerasta u Veliku školu",
