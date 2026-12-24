@@ -3070,5 +3070,21 @@
     "commit": "47de3431e4460ad4c252b25b1833ae5ce88b291a",
     "sha256": "0af4d1039f3c92f4efa06f9f0926a34fe39932d692cf213a9c5c8019e598b892",
     "blob_sha": "d82aed34d4d534a68e74829673f247417fafcac2"
+  },
+  {
+    "work_id": "T294",
+    "lang": "sr",
+    "path": "corpus/sr/T294.txt",
+    "commit": "0e3b3d8f35e60ae45f94e0b7854c380eca4bb246",
+    "sha256": "d878aeed0f67185d982ef2e0fc3fc778ff22b62b4d4ff47d4eda0fc1c55741b4",
+    "blob_sha": "82497ebce7af04c084d451bb1cdbe060c78c1b21"
+  },
+  {
+    "work_id": "T294",
+    "lang": "en",
+    "path": "corpus/en/T294.txt",
+    "commit": "0e3b3d8f35e60ae45f94e0b7854c380eca4bb246",
+    "sha256": "dec85d927adeb498872fca1635ffb56477c2a8a1cd041a57addde081a6d88aed",
+    "blob_sha": "d7208d45c304d3bcc2422089eb826ebb611d91da"
   }
 ]
