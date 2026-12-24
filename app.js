@@ -788,7 +788,7 @@ function indexedQuote(w,req){
  return all.filter(e=>e.work_id===w.id).map(e=>e['quote_'+req.lang]).find(q=>q&&'q-'+TheoriaPassages.digest(q)===req.quoteId)||'';
 }
 function paragraphCitation(w,lang,p,href,archive){
- const source=editionReference(w);
+ const source=editionReference(w).replace(/\.+$/,'');
  const identity=t('digitalni pasus','digital paragraph')+' '+p.id;
  const canonicalAuthor=lang==='en'?(w.author_latn||w.author_sr):(w.author_sr||w.author_latn);
  const nativeTitle=w.title_sr||w.title_latn;
@@ -802,7 +802,7 @@ function passageControls(w,lang,p,archive){
  const wrap=document.createElement('span');wrap.className='passage-tools';wrap.setAttribute('role','group');wrap.setAttribute('aria-label',t('Citiranje pasusa','Paragraph citation'));
  const link=document.createElement('a');link.className='passage-link';link.href=durableParagraphHref(w,lang,p,archive);link.title=t('Trajna veza do pasusa','Permanent paragraph link');link.setAttribute('aria-label',link.title);
  const button=document.createElement('button');button.type='button';button.className='passage-cite';button.dataset.cite='true';button.title=t('Kopiraj citat sa izvorom i vezom','Copy quotation with source and link');button.setAttribute('aria-label',button.title);
- citationRecords.set(button,{w,lang,p,href:link.href,archive});wrap.append(link,button);return wrap;
+ citationRecords.set(button,{w,lang,p,href:'https://serbian-literature.github.io/theoria/'+durableParagraphHref(w,lang,p,archive),archive});wrap.append(link,button);return wrap;
 }
 function showCitationStatus(message,copyText='',archive=null){
  const status=$('#citation-status');if(!status)return;
