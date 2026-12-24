@@ -3032,5 +3032,222 @@
         "label_en": "Revue des études slaves — biographical notice"
       }
     ]
+  },
+  {
+    "author": "Mihajlo Pupin",
+    "birth": "1854",
+    "death": "1935",
+    "portrait_path": "art/authors/mihajlo-pupin.jpg",
+    "portrait_blob_sha": "644aebf67d4fcd0c4846f13fe098f550ec5608e8",
+    "portrait_sha256": "5068729c40a22fef9155b36099346ff5721259924f8c57a707cece96613d3be7",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Mihajlo_Pupin.jpg",
+    "portrait_credit": "Fotografija iz 1890, nepoznati autor",
+    "portrait_credit_sr": "Fotografija iz 1890, nepoznati autor",
+    "portrait_credit_en": "Photograph from 1890, unknown photographer",
+    "portrait_changes_sr": "Smanjena rezolucija; bez kadrovanja.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/pupin-mihajlo/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/pupin-mihajlo/",
+        "label_sr": "SANU — biografija",
+        "label_en": "SANU — biographical notice"
+      }
+    ],
+    "biography_sr": {
+      "text": "Електроинжењер, физичар и проналазач. Његов најпознатији проналазак је метод повећања домета телефонских линија помоћу посебних специјалних калемова, познат и као пупинизација.",
+      "source_url": "https://www.sanu.ac.rs/clan/pupin-mihajlo/",
+      "source_label": "SANU",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Electrical engineer, physicist and inventor. His best-known invention is a method of extending the range of telephone lines by means of special coils, also known as Pupin loading.",
+      "source_url": "https://www.sanu.ac.rs/clan/pupin-mihajlo/",
+      "source_label": "SANU",
+      "lang": "en",
+      "excerpt": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine",
+      "citation_only": true
+    },
+    "author_sr": "Михајло Пупин",
+    "person_only": true
+  },
+  {
+    "author": "Đorđe Stanojević",
+    "birth": "1858",
+    "death": "1921",
+    "portrait_path": "art/authors/djordje-stanojevic.jpg",
+    "portrait_blob_sha": "2f95ddf198acba4f4133261a4127d78309ca66fe",
+    "portrait_sha256": "c950fb1b9f341c270009539ce05cd0e5fb228ff857fd8bbed850479c51866a8f",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:%C4%90or%C4%91e_Stanojevi%C4%87_1887.jpg",
+    "portrait_credit": "Nepoznati fotograf, Istorijski arhiv u Negotinu; donacija u okviru programa Vikimedije Srbije",
+    "portrait_credit_sr": "Nepoznati fotograf, Istorijski arhiv u Negotinu; donacija u okviru programa Vikimedije Srbije; Smanjena rezolucija; bez kadrovanja.",
+    "portrait_credit_en": "Unknown photographer, Historical Archive of Negotin; donated through Wikimedia Serbia's residency programme; Reduced resolution; no cropping.",
+    "portrait_license": "CC BY-SA 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "portrait_changes_sr": "Smanjena rezolucija; bez kadrovanja.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.zis.gov.rs/prava/patenti/pronalazaci/djordje-stanojevic/",
+    "biography_links": [
+      {
+        "url": "https://www.zis.gov.rs/prava/patenti/pronalazaci/djordje-stanojevic/",
+        "label_sr": "Zavod za intelektualnu svojinu Republike Srbije — biografija",
+        "label_en": "Zavod za intelektualnu svojinu Republike Srbije — biographical notice"
+      }
+    ],
+    "biography_sr": {
+      "text": "Ђорђе Станојевић је пре свега остао запамћен као човек који је одлучујуће утицао на почетак коришћења електричне енергије у Србији.",
+      "source_url": "https://www.zis.gov.rs/prava/patenti/pronalazaci/djordje-stanojevic/",
+      "source_label": "Zavod za intelektualnu svojinu Republike Srbije",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Đorđe Stanojević is remembered above all as the man who decisively influenced the beginnings of the use of electrical energy in Serbia.",
+      "source_url": "https://www.zis.gov.rs/prava/patenti/pronalazaci/djordje-stanojevic/",
+      "source_label": "Zavod za intelektualnu svojinu Republike Srbije",
+      "lang": "en",
+      "excerpt": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine",
+      "citation_only": true
+    },
+    "author_sr": "Ђорђе Станојевић",
+    "person_only": true
+  },
+  {
+    "author": "Ilarion Ruvarac",
+    "birth": "1832",
+    "death": "1905",
+    "portrait_path": "art/authors/ilarion-ruvarac.jpg",
+    "portrait_blob_sha": "8e5724c18ed3813c620d11e2b449a43af7196f9d",
+    "portrait_sha256": "4b7cf4dcc2a3b16b622101a9bc61bd328463f6d83cab376dd2f22fb5e832a8e4",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:IlarionRuvarac.jpg",
+    "portrait_credit": "Istorijski portret Ilariona Ruvarca, nepoznati autor",
+    "portrait_credit_sr": "Istorijski portret Ilariona Ruvarca, nepoznati autor",
+    "portrait_credit_en": "Historical portrait of Ilarion Ruvarac, unknown photographer",
+    "portrait_changes_sr": "Smanjena rezolucija; bez kadrovanja.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/ruvarac-ilarion/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/ruvarac-ilarion/",
+        "label_sr": "SANU — biografija",
+        "label_en": "SANU — biographical notice"
+      }
+    ],
+    "biography_sr": {
+      "text": "Свештеник и историчар. Позив: архимандрит манастира Гргетег и ректор Карловачке богословије.",
+      "source_url": "https://www.sanu.ac.rs/clan/ruvarac-ilarion/",
+      "source_label": "SANU",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Priest and historian. Vocation: archimandrite of Grgeteg Monastery and rector of the Karlovci Seminary.",
+      "source_url": "https://www.sanu.ac.rs/clan/ruvarac-ilarion/",
+      "source_label": "SANU",
+      "lang": "en",
+      "excerpt": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine",
+      "citation_only": true
+    },
+    "author_sr": "Иларион Руварац",
+    "person_only": true
+  },
+  {
+    "author": "Ksenija Atanasijević",
+    "birth": "1894",
+    "death": "1981",
+    "portrait_path": "art/authors/ksenija-atanasijevic.jpg",
+    "portrait_blob_sha": "6ca795c2f7d9b63002b968b24065153b24b6cc7f",
+    "portrait_sha256": "f496a640d7e5af02745690848f3f8f635ee11f50edb5b5ee0778ab95b736daed",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Predi%C4%87_-_Portret_Ksenije_Atanasijevi%C4%87%2C_SANU%2C_1917.jpg",
+    "portrait_credit": "Uroš Predić, portret Ksenije Atanasijević (1917), SANU",
+    "portrait_credit_sr": "Uroš Predić, portret Ksenije Atanasijević (1917), SANU",
+    "portrait_credit_en": "Uroš Predić, portrait of Ksenija Atanasijević (1917), SASA",
+    "portrait_changes_sr": "Smanjena rezolucija; bez kadrovanja.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.digitalizacija.ns.rs/sr/ksenija-atanasijevitsh/tab-os-biografija",
+    "biography_links": [
+      {
+        "url": "https://nauka.f.bg.ac.rs/archives/1292",
+        "label_sr": "Filozofski fakultet Univerziteta u Beogradu — biografija",
+        "label_en": "Filozofski fakultet Univerziteta u Beogradu — biographical notice"
+      },
+      {
+        "url": "https://www.digitalizacija.ns.rs/sr/ksenija-atanasijevitsh/tab-os-biografija",
+        "label_sr": "Digitalizacija Novog Sada — biografija",
+        "label_en": "Novi Sad Digitalization — biography"
+      }
+    ],
+    "biography_sr": {
+      "text": "Ксенија Атанасијевић је прва жена која је стекла титулу доктора наука на Универзитету у Београду, одбранивши докторску дисертацију под називом „Бруново учење о најмањем“.",
+      "source_url": "https://nauka.f.bg.ac.rs/archives/1292",
+      "source_label": "Filozofski fakultet Univerziteta u Beogradu",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Ksenija Atanasijević was the first woman to earn a doctorate at the University of Belgrade, defending her dissertation entitled Bruno's Doctrine of the Minimum.",
+      "source_url": "https://nauka.f.bg.ac.rs/archives/1292",
+      "source_label": "Filozofski fakultet Univerziteta u Beogradu",
+      "lang": "en",
+      "excerpt": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine",
+      "citation_only": true
+    },
+    "author_sr": "Ксенија Атанасијевић",
+    "person_only": true
+  },
+  {
+    "author": "Josif Pančić",
+    "birth": "1814",
+    "death": "1888",
+    "portrait_path": "art/authors/josif-pancic.jpg",
+    "portrait_blob_sha": "673e13fdf3cbc2a9ec8f739e7909800875d46d4d",
+    "portrait_sha256": "29cba98012a1e72f95bd5a43d17895a59c9c09d6c780563535aa4829150527de",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Josif_pancic.jpg",
+    "portrait_credit": "Đorđe Krstić, portret Josifa Pančića",
+    "portrait_credit_sr": "Đorđe Krstić, portret Josifa Pančića",
+    "portrait_credit_en": "Đorđe Krstić, portrait of Josif Pančić",
+    "portrait_changes_sr": "Smanjena rezolucija; bez kadrovanja.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/pancic-josif/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/pancic-josif/",
+        "label_sr": "SANU — biografija",
+        "label_en": "SANU — biographical notice"
+      }
+    ],
+    "biography_sr": {
+      "text": "Својим истраживањима на пољу ботанике и зоологије, као и минерологије и геологије поставио је темеље стручних проучавања ових наука у Србији.",
+      "source_url": "https://www.sanu.ac.rs/clan/pancic-josif/",
+      "source_label": "SANU",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Through his investigations in botany and zoology, as well as mineralogy and geology, he laid the foundations for professional study of these sciences in Serbia.",
+      "source_url": "https://www.sanu.ac.rs/clan/pancic-josif/",
+      "source_label": "SANU",
+      "lang": "en",
+      "excerpt": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine",
+      "citation_only": true
+    },
+    "author_sr": "Јосиф Панчић",
+    "person_only": true
   }
 ]
