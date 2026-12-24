@@ -3954,5 +3954,183 @@
     "coauthors": [
       "Irène Curie"
     ]
+  },
+  {
+    "id": "nbs-stojkovic-fisika",
+    "author_latn": "Atanasije Stojković",
+    "author_sr": "Атанасије Стојковић",
+    "birth": 1773,
+    "death": 1832,
+    "title_sr": "Фисика",
+    "title_en": "Physics",
+    "year": 1801,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Natural sciences",
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_93101FB8B7EDD0C768466C664BE40DE8",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete original edition digitised by the source institution",
+    "edition": "Будим, 1801–1803, 3 тома",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_93101FB8B7EDD0C768466C664BE40DE8",
+        "label_sr": "Први део (1801)",
+        "label_en": "Volume I (1801)"
+      },
+      {
+        "url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_54FBEAB5E2DABD04C3A92259029E10FD",
+        "label_sr": "Други део",
+        "label_en": "Volume II"
+      },
+      {
+        "url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_5F0E4CC8FD559B69815322C352E9FFA8",
+        "label_sr": "Трећи део (1803)",
+        "label_en": "Volume III (1803)"
+      }
+    ]
+  },
+  {
+    "id": "bms-stejic-4710",
+    "author_latn": "Jovan Stejić",
+    "author_sr": "Јован Стејић",
+    "birth": 1803,
+    "death": 1853,
+    "title_sr": "Србски правопис",
+    "title_en": "Serbian Orthography",
+    "year": 1852,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philology",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4710",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete original edition digitised by the source institution",
+    "edition": "1852, 20 стр.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/4710",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
+  },
+  {
+    "id": "bms-stejic-2686",
+    "author_latn": "Jovan Stejić",
+    "author_sr": "Јован Стејић",
+    "birth": 1803,
+    "death": 1853,
+    "title_sr": "Антропологија или наука о човеку",
+    "title_en": "Anthropology, or the Science of Man",
+    "year": 1850,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Natural sciences",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2686",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete original edition digitised by the source institution",
+    "edition": "1850, 76 стр.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/2686",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
+  },
+  {
+    "id": "bms-stejic-4767",
+    "author_latn": "Jovan Stejić",
+    "author_sr": "Јован Стејић",
+    "birth": 1803,
+    "death": 1853,
+    "title_sr": "Сабор истине и науке",
+    "title_en": "Assembly of Truth and Science",
+    "year": 1832,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philosophy",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4767",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete original edition digitised by the source institution",
+    "edition": "1832, 250 стр.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/4767",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
+  },
+  {
+    "id": "bms-stejic-4768",
+    "author_latn": "Jovan Stejić",
+    "author_sr": "Јован Стејић",
+    "birth": 1803,
+    "death": 1853,
+    "title_sr": "Огледи умне науке или забава за разум и срце",
+    "title_en": "Essays in Intellectual Science, or Diversion for the Mind and Heart",
+    "year": 1836,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philosophy",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4768",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete original edition digitised by the source institution",
+    "edition": "1836, 228 стр.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/4768",
+        "label_sr": "Дигитално издање",
+        "label_en": "Digitised edition"
+      }
+    ]
+  },
+  {
+    "id": "bms-muskatirovic-619",
+    "author_latn": "Jovan Muškatirović",
+    "author_sr": "Јован Мушкатировић",
+    "birth": 1743,
+    "death": 1809,
+    "title_sr": "Краткоје размишленије о праздници",
+    "title_en": "A Brief Reflection on Holidays",
+    "year": 1786,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Philosophy",
+    "institution_sr": "Библиотека Матице српске",
+    "institution_en": "Matica Srpska Library",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/619",
+    "rights_sr": "Изворно издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The original edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete original edition digitised by the source institution",
+    "edition": "Беч, 1786, 51+[3] стр.",
+    "links": [
+      {
+        "url": "https://digital.bms.rs/ebiblioteka/publications/view/619",
+        "label_sr": "Изворно издање (1786)",
+        "label_en": "Original edition (1786)"
+      }
+    ]
   }
 ]
