@@ -12,7 +12,7 @@ for(const [mode,script,lang]of [['cyr','Cyrl',false],['lat','Latn',false],['en',
  assert(h.includes('class="hero-tagline"'));assert(!h.includes('art/typography/'));
  e('route="o";indexPage()');
  const about=el('main').innerHTML;
- assert(about.includes('class="project-design"'));
+ assert(about.includes('class="project-design design-card"'));
  assert(!about.includes('Font files')&&!about.includes('Lobster')&&!about.includes('Lora'));
  assert(about.includes(lang?'Design':script==='Cyrl'?'Дизајн':'Dizajn'));
 }

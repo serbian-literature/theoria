@@ -442,3 +442,29 @@ body{--serif:"Lora",Georgia,"Times New Roman",serif;--display:"Lobster","Lora",G
 .intellectual-index .debate-side .evidence{border-top:1px solid #cfc1aa;margin:16px 0 0;padding:20px 17px}
 @media(max-width:940px){.concept-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.debate-grid{grid-template-columns:1fr}}
 @media(max-width:660px){.concept-grid,.intellectual-index .evidence-list{grid-template-columns:1fr;gap:12px}.intellectual-index .concept-card{min-height:105px;padding:20px 16px}.intellectual-index .evidence{padding:21px 17px}.intellectual-index .evidence blockquote{font-size:1.07rem}.debate-grid .claim-pair{grid-template-columns:1fr}.intellectual-index .debate-item h3{font-size:1.27rem}}
+
+/* The artwork's own proportions define the frame, without a fixed canvas. */
+.hero-painting img{width:auto;max-width:100%;height:auto;max-height:480px;aspect-ratio:auto;object-fit:initial;background:none;margin-inline:auto}
+.hero-painting{display:flex;flex-direction:column;align-items:center}
+.hero-painting figcaption{align-self:flex-end}
+@media(max-width:610px){.hero-painting img{max-height:420px}}
+.project-design.design-card{max-width:100%;border:1px solid var(--line);border-top:5px solid var(--copper);background:var(--sheet);padding:clamp(20px,3vw,34px);margin-top:28px}
+.project-design.design-card>h2{margin:0 0 16px}
+.design-typography{margin-top:22px}
+.type-sample{background:var(--paper);border:1px solid var(--line);padding:19px 24px}
+.type-display{font:3rem/1.15 var(--display);color:var(--ink)}
+.type-sample p{font:italic 1.3rem/1.5 var(--serif);margin:12px 0 0}
+button.project-feature{color:var(--red);font-weight:600;font:inherit;font-weight:600;padding:0;display:inline}
+button.project-feature:hover{background:#e9dcc8;color:#64291d}
+.project-footnote{position:relative;display:inline;cursor:help}
+.project-tip{visibility:hidden;opacity:0;pointer-events:none;position:absolute;z-index:8;bottom:calc(100% + 12px);left:50%;transform:translateX(-50%);width:min(320px,80vw);padding:13px 15px;border-radius:6px;background:#25463b;color:#fffcf3;font:normal .9rem/1.55 Arial,sans-serif;box-shadow:0 6px 20px #0003;text-decoration:none;white-space:normal;}
+.project-footnote:hover .project-tip,.project-footnote:focus .project-tip{visibility:visible;opacity:1}
+.normal-view{padding:9px 15px;background:#294b41;color:#fffdf5;border-radius:3px;font-weight:600;font-size:.88rem}
+.normal-view:hover,.normal-view:focus-visible{background:#784128;color:#fffdf5}
+.about-split-toolbar,.normal-reader-view{display:flex;justify-content:flex-end;margin:15px 0}
+.normal-reader-view{max-width:1000px;margin-inline:auto}
+.project-parallel{max-width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--line);background:var(--sheet);scroll-margin-top:16px}
+.project-parallel section{padding:24px clamp(16px,3vw,32px);min-width:0}
+.project-parallel section+section{border-left:1px solid var(--line)}
+.project-parallel h2{font-size:1.27rem;margin:0 0 15px;color:var(--red)}
+@media(max-width:700px){.project-parallel{grid-template-columns:1fr}.project-parallel section+section{border-left:0;border-top:1px solid var(--line)}.project-tip{left:0;transform:none}}

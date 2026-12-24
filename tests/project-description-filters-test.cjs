@@ -13,7 +13,7 @@ for(const lang of ['sr','en']){
  assert(html.includes('class="project-description"'));
  assert(html.includes(lang==='en'?'initiated by three students':'koji su započela tri studenta'));
  assert(html.includes(lang==='en'?'>Concepts</a>':'>Pojmovi</a>'));assert(html.includes(lang==='en'?'>Debates</a>':'>Polemike</a>'));
- assert(html.includes(lang==='en'?'chronological view':'hronološki prikaz dela'));for(const target of ['#dela','#delo/T001/en','#delo/T001/split','#pojmovi','#polemike','#kategorije','#dela/chronology'])assert(html.includes('href="'+target+'"'));
+ assert(html.includes(lang==='en'?'chronological view':'hronološki prikaz dela'));assert(html.includes('data-project-split="true"'));assert(html.includes('class="word project-footnote"'));assert(!html.includes('href="#delo/T001/en"'));assert(!html.includes('href="#delo/T001/split"'));assert(html.indexOf('class="project-data"')<html.indexOf('class="project-design design-card"'));for(const target of ['#dela','#pojmovi','#polemike','#kategorije','#dela/chronology'])assert(html.includes('href="'+target+'"'));
  assert(!html.includes(lang==='en'?'Theoria is a digital reading room':'Theoria je digitalna čitaonica'));
  for(const route of ['pojmovi','polemike']){
   e('route='+JSON.stringify(route)+';category="";indexPage()');assert(el('main').innerHTML.includes('id="category"'));
@@ -30,4 +30,7 @@ for(const lang of ['sr','en']){
   }
  }
 }
+e('en=false;srScript="Cyrl";route="o";aboutSplit=true;indexPage()');const split=el('main').innerHTML;
+assert(split.includes('class="project-description project-parallel"'));assert(split.includes('<section lang="sr-Cyrl">'));assert(split.includes('<section lang="en">'));assert(split.includes('data-project-split="false"'));assert(split.includes('Овако изгледа фуснота у тексту.'));assert(split.includes('This is what a footnote looks like'));
+e('aboutSplit=false;indexPage()');assert(!el('main').innerHTML.includes('class="project-description project-parallel"'));
 console.log('Owner-supplied project description in both languages and evidence-based category filters for concepts and debates passed.');
