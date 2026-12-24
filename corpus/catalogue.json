@@ -10942,15 +10942,15 @@
     "death": 1914,
     "title_sr": "Марко Цар",
     "title_latn": "Marko Car",
-    "date_or_collection": "1926",
+    "date_or_collection": "1897",
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
-    "source_edition": "Historical volume 1926, PDF pages 126–145; verified article boundaries against printed titles",
+    "source_edition": "Jovan Skerlić, Pisci i knjige VIII, Belgrade, 1926, pp.124–143; signed September 1897.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Марко Цар (OCR).txt",
@@ -10959,11 +10959,358 @@
     "bytes": 51030,
     "sha256": "166028fbf51cdd106ccf38c1d12a6e06e26f9ea81d27c2746434d6ea45a134aa",
     "sr_path": "corpus/sr/T224.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T224.txt",
+    "translation_status": "complete",
     "source_sha256": "dcedf2a1a7ea858a550fb17e3c5fdea3e30d025ab6f1febecc589ef0e429c1e1",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "French quotations as printed; English glosses supplied. Historical stylistic terminology retained.",
+    "sr_reading_path": "corpus/sr_reading/T224.txt",
+    "reading_sha256": "cb1bf6467b59e9f3a248666be15ea102878cf5ad8d56a5afe238de20dac2aa40",
+    "reading_words": 4712,
+    "reading_source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
+    "reading_scope": "Full review, all 20 pages manually transcribed, including bibliographic opening, four section divisions, Serbian and French quotations, all three author notes and date. First publication not independently identified. Independent scholarly review pending.",
+    "reading_scope_sr": "Цела критика, свих 20 страна ручно преписано, са четири одељка, српским и француским цитатима, све три ауторске напомене и датумом. Стручна редактура предстоји.",
+    "title_en": "Marko Car",
+    "translation_source_sha256": "cb1bf6467b59e9f3a248666be15ea102878cf5ad8d56a5afe238de20dac2aa40",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Contextual annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Mr Car",
+        "note": "Marko Car (1859–1953), Serbian literary critic, essayist and translator from Herceg Novi, active in Dalmatia and later Belgrade. Skerlić's review is dated September 1897 and reprinted in the 1926 collected edition."
+      },
+      {
+        "term": "My Sympathies",
+        "note": "Moje simpatije, literary portraits and studies; the book reviewed is its second series, published at Mostar in 1897."
+      },
+      {
+        "term": "Paher and Kisić",
+        "note": "Mostar booksellers and publishers whose imprint appears on the book's title citation."
+      },
+      {
+        "term": "I will, I won't",
+        "note": "Hoću-neću, a popular name of the shepherd's purse plant (Capsella bursa-pastoris); a joke about deciding by plucking a plant."
+      },
+      {
+        "term": "Carducci",
+        "note": "Giosuè Carducci (1835–1907), Italian poet and classical scholar."
+      },
+      {
+        "term": "Taine",
+        "note": "Hippolyte Taine (1828–1893), French critic, historian and philosopher whose method emphasised historical and social determinants."
+      },
+      {
+        "term": "Byron",
+        "note": "George Gordon, Lord Byron (1788–1824), British Romantic poet."
+      },
+      {
+        "term": "de Musset",
+        "note": "Alfred de Musset (1810–1857), French Romantic poet and dramatist."
+      },
+      {
+        "term": "Heine",
+        "note": "Heinrich Heine (1797–1856), German poet and critic."
+      },
+      {
+        "term": "Théophile Gautier",
+        "note": "French poet, novelist and critic (1811–1872), a major proponent of aesthetic autonomy."
+      },
+      {
+        "term": "Njegoš",
+        "note": "Petar II Petrović-Njegoš (1813–1851), Montenegrin prince-bishop and poet; the first mention is printed in the older variant Његуш."
+      },
+      {
+        "term": "Ljubiša",
+        "note": "Stefan Mitrov Ljubiša (1824–1878), writer and politician from the Bay of Kotor."
+      },
+      {
+        "term": "Dumas fils",
+        "note": "Alexandre Dumas the younger (1824–1895), French dramatist and author of La Dame aux camélias, as distinct from his novelist father."
+      },
+      {
+        "term": "Castelar",
+        "note": "Emilio Castelar (1832–1899), Spanish republican statesman, writer and orator."
+      },
+      {
+        "term": "de Vogüé",
+        "note": "Eugène-Melchior de Vogüé (1848–1910), French diplomat and critic whose Le Roman russe helped introduce Russian fiction to French readers."
+      },
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904), celebrated Serbian lyricist, satirist and children's poet."
+      },
+      {
+        "term": "Vojislav",
+        "note": "Vojislav Ilić (1860–1894), Serbian poet associated with new poetic forms and classical or exotic subject matter."
+      },
+      {
+        "term": "Laza Lazarević",
+        "note": "Laza K. Lazarević (1851–1891), Serbian writer and physician, known for psychologically nuanced short fiction."
+      },
+      {
+        "term": "Matavulj",
+        "note": "Simo Matavulj (1852–1908), major Serbian realist storyteller."
+      },
+      {
+        "term": "Chronicle of Matica Srpska",
+        "note": "Letopis Matice srpske, the long-running Serbian scholarly and literary journal."
+      },
+      {
+        "term": "Branko's Circle",
+        "note": "Brankovo kolo, literary periodical published in Sremski Karlovci (1895–1914)."
+      },
+      {
+        "term": "Dawn",
+        "note": "Zora, literary journal published in Mostar (1896–1901)."
+      },
+      {
+        "term": "Mr Nedić",
+        "note": "Ljubomir Nedić (1858–1902), Serbian literary critic and philosopher, author of studies on newer Serbian lyric poetry."
+      },
+      {
+        "term": "neo-idealism",
+        "note": "Here the late nineteenth-century intellectual and literary turn towards ethical ideals, compassion and spiritual aspirations in reaction to perceived limits of positivism and naturalism."
+      },
+      {
+        "term": "impressionist criticism",
+        "note": "A critical approach centred on the reader's response, aesthetic impression and perception of the author's temperament, rather than a single external explanatory system."
+      },
+      {
+        "term": "Hranilović",
+        "note": "Jovan Hranilović (1855–1924), poet and critic."
+      },
+      {
+        "term": "Vienac",
+        "note": "Vijenac, Croatian literary periodical published in Zagreb; in the historical printing Vienac."
+      },
+      {
+        "term": "Milan Savić",
+        "note": "Milan Savić (1845–1930), Serbian critic, writer and editor."
+      },
+      {
+        "term": "Javor",
+        "note": "Serbian literary periodical published in Novi Sad."
+      },
+      {
+        "term": "Laza Tomanović",
+        "note": "Lazar Tomanović (1845–1932), Montenegrin writer and politician."
+      },
+      {
+        "term": "Stražilovo",
+        "note": "Serbian literary periodical published in Novi Sad."
+      },
+      {
+        "term": "The son of one poet and the son-in-law of another",
+        "note": "Vojislav Ilić was the son of poet Jovan Ilić and married a daughter of poet Đura Jakšić."
+      },
+      {
+        "term": "gingerbread cakes",
+        "note": "Lecederski kolači, decorated honey or gingerbread confections sold at fairs, often inscribed with sentimental mottos."
+      },
+      {
+        "term": "ten- and eight-syllable lines",
+        "note": "The deseterac and osmerac are traditional Serbian verse forms, especially familiar from epic and lyric folk poetry."
+      },
+      {
+        "term": "Vojislavism",
+        "note": "Vojislavizam, the verse manner and literary following that grew up around Vojislav Ilić."
+      },
+      {
+        "term": "realist-verist",
+        "note": "Verismo, a realist tendency particularly associated with late nineteenth-century Italian literature; Skerlić mocks the label as applied to Ilić."
+      },
+      {
+        "term": "Fisherman",
+        "note": "Ribar, a longer poem by Vojislav Ilić, compared by enthusiastic critics to Goethe's Faust."
+      },
+      {
+        "term": "Gregorčič",
+        "note": "Simon Gregorčič (1844–1906), Slovene priest and poet."
+      },
+      {
+        "term": "Potemkin",
+        "note": "Grigory Potemkin (1739–1791), Russian statesman; the exclamation after Fonvizin's play is a reported anecdote."
+      },
+      {
+        "term": "Fonvizin",
+        "note": "Denis Fonvizin (1745–1792), Russian dramatist; The Minor (Nedorosl) was first performed in 1782."
+      },
+      {
+        "term": "Memorial Volume for Vojislav",
+        "note": "Vojislavljeva spomenica, a literary commemorative collection. Skerlić's mausoleum metaphor is an ironic judgment."
+      },
+      {
+        "term": "Mr Zima",
+        "note": "Skerlić cites a contemporary specialist named Zima; the exact bibliographic reference is not given here."
+      },
+      {
+        "term": "epigones",
+        "note": "Followers imitating the manner of an original artist; the word carries a disparaging implication."
+      },
+      {
+        "term": "hexameter",
+        "note": "A six-foot metre associated with ancient Greek and Latin epic; Ilić adapted a related line to Serbian."
+      },
+      {
+        "term": "Tibullus",
+        "note": "Albius Tibullus, Roman elegiac poet of the first century BCE, invoked as a figure in Ilić's poem."
+      },
+      {
+        "term": "Quirite",
+        "note": "Quiris, a Roman citizen, especially in civic rather than military usage."
+      },
+      {
+        "term": "Parnassians",
+        "note": "French poets associated with Le Parnasse contemporain and intentionally impersonal, polished forms and visual precision."
+      },
+      {
+        "term": "Leconte de Lisle",
+        "note": "Charles Marie René Leconte de Lisle (1818–1894), major French Parnassian poet."
+      },
+      {
+        "term": "de Heredia",
+        "note": "José-Maria de Heredia (1842–1905), French Parnassian poet renowned for sonnets."
+      },
+      {
+        "term": "Second Empire",
+        "note": "France under Napoleon III (1852–1870), following the 1851 coup d'état."
+      },
+      {
+        "term": "Gnedich",
+        "note": "Nikolai Gnedich (1784–1833), translator of Homer's Iliad into Russian hexameters."
+      },
+      {
+        "term": "Lucian's Dialogues of the Dead",
+        "note": "Satirical dialogues by Lucian of Samosata, second-century Greek-language author."
+      },
+      {
+        "term": "odi profanum vulgus",
+        "note": "Opening of Horace, Odes III.1; Skerlić condemns the attitude of disdain for the uninitiated public."
+      },
+      {
+        "term": "Uncle Jova",
+        "note": "Čika Jova, the affectionate name by which Zmaj was known to generations of readers of his children's poetry."
+      },
+      {
+        "term": "Pevanija",
+        "note": "Collection of Zmaj's poems, evoked by Skerlić as a record of Serbian spiritual life."
+      },
+      {
+        "term": "religion of human suffering",
+        "note": "Religija ljudskog stradanja, the ethical sympathy for suffering humanity associated here with Russian fiction and neo-idealism."
+      },
+      {
+        "term": "Georges Renard",
+        "note": "Georges Renard (1847–1930), French critic, academic and socialist thinker."
+      },
+      {
+        "term": "Zola",
+        "note": "Émile Zola (1840–1902), novelist and theorist of literary naturalism."
+      },
+      {
+        "term": "experimental method",
+        "note": "The idea of extending experimental, observational methods to imaginative literature, associated with Zola's Le Roman expérimental (1880)."
+      },
+      {
+        "term": "vanitas vanitatum",
+        "note": "Latin ‘vanity of vanities’, Ecclesiastes 1:2; a biblical expression of transience and futility."
+      },
+      {
+        "term": "neuropathic man",
+        "note": "Period terminology characterising fin-de-siècle nervousness and decadence; not a modern clinical diagnosis."
+      },
+      {
+        "term": "Slavic soul",
+        "note": "Skerlić employs a common nineteenth-century cultural generalisation; it is literary rhetoric rather than an empirical account of ethnic psychology."
+      },
+      {
+        "term": "humiliated and insulted",
+        "note": "Allusion to Dostoevsky's novel Humiliated and Insulted (1861)."
+      },
+      {
+        "term": "Lemaître",
+        "note": "Jules Lemaître (1853–1914), French critic and dramatist."
+      },
+      {
+        "term": "Brunetière",
+        "note": "Ferdinand Brunetière (1849–1906), French critic associated with the debate over the ‘bankruptcy of science’."
+      },
+      {
+        "term": "Eliot",
+        "note": "George Eliot, pen name of Mary Ann Evans (1819–1880), English novelist."
+      },
+      {
+        "term": "the intelligent pope of today",
+        "note": "Pope Leo XIII (pontificate 1878–1903), contemporary at the article's original date of 1897."
+      },
+      {
+        "term": "Tolstoy",
+        "note": "Leo Tolstoy (1828–1910), Russian writer whose later ethics emphasised Christian practice and social responsibility."
+      },
+      {
+        "term": "new, moral morality",
+        "note": "The seemingly redundant phrase is present in print (новог, моралног морала); no conjectural replacement is introduced."
+      },
+      {
+        "term": "Claretie",
+        "note": "Jules Claretie (1840–1913), French writer and critic."
+      },
+      {
+        "term": "Édouard Rod",
+        "note": "Swiss French-language novelist and critic (1857–1910), whose Les idées morales du temps présent is quoted in the review."
+      },
+      {
+        "term": "Sandoval",
+        "note": "F. de Sandoval, author cited in the original note for a French-language study of Emilio Castelar."
+      },
+      {
+        "term": "borrowings",
+        "note": "Skerlić's charge of unacknowledged translation is supported by parallel Serbian and French quotations. Both are reproduced in the original sequence; French text retains printed peculiarities and receives an English gloss."
+      },
+      {
+        "term": "Chateaubriand",
+        "note": "François-René de Chateaubriand (1768–1848), French writer, politician and diplomat."
+      },
+      {
+        "term": "Börne",
+        "note": "Ludwig Börne (1786–1837), German political writer and critic."
+      },
+      {
+        "term": "Guerrazzi",
+        "note": "Francesco Domenico Guerrazzi (1804–1873), Italian author and nationalist politician."
+      },
+      {
+        "term": "zadnji čas",
+        "note": "The critic inventories Serbian forms he regards as provincial. Original words and approximate English glosses are supplied; this is a historical judgment about linguistic usage."
+      },
+      {
+        "term": "sućut",
+        "note": "A word for sympathy or compassion common in Croatian and regional usage; Skerlić's objection concerns stylistic norms in his period."
+      },
+      {
+        "term": "kulentan",
+        "note": "The following list comprises forms Skerlić considered unnecessary borrowings. They are transliterated rather than replaced with standard English equivalents, since their foreign appearance is at issue."
+      },
+      {
+        "term": "literary mandarins",
+        "note": "A metaphor for an inaccessible elite of literary initiates."
+      },
+      {
+        "term": "Bogdan Popović",
+        "note": "Serbian literary critic (1863–1944), whose aesthetic criticism was influential in Skerlić's education."
+      },
+      {
+        "term": "My glass is not large",
+        "note": "Allusion to Alfred de Musset's verse about his own glass, a witty assertion of literary originality. Skerlić quotes it in Serbian translation."
+      },
+      {
+        "term": "September 1897",
+        "note": "Date printed at the conclusion in the 1926 reprint. The exact earlier publication has not been independently identified."
+      },
+      {
+        "term": "AUTHOR'S NOTES",
+        "note": "Three original authorial footnotes are preserved; the final note is renumbered [3] for unique reference in the reading text."
+      }
+    ]
   },
   {
     "id": "T173",
@@ -19828,10 +20175,10 @@
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf",
-    "source_edition": "Из књижевности, collected independently published studies, 1919; PDF pages 86–105",
+    "source_edition": "Pavle Popović, Iz književnosti II (Belgrade, 1919), pp.83–102; earlier publication Hrvatsko-srpski Almanah (Belgrade, 1911).",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Павле Поповић — Бранко Радичевић и његова „Туга и опомена“ (OCR).txt",
@@ -19840,11 +20187,278 @@
     "bytes": 43094,
     "sha256": "1f6a17375040fb73067162bf42928d203603c1a859f1147c564016b7694fb831",
     "sr_path": "corpus/sr/T265.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T265.txt",
+    "translation_status": "complete",
     "source_sha256": "affd1253313f4c789a078b1063cd053737e7c72f71f41aa9be20de0cdcd69ce5",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "Unusual verse diction and typography retained, uncertainties noted; first print not independently collated.",
+    "sr_reading_path": "corpus/sr_reading/T265.txt",
+    "reading_sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
+    "reading_words": 4316,
+    "reading_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+    "reading_scope": "All 20 pages manually transcribed; all verse examples, original bibliographic credit, historical spellings and manuscript gaps retained. No authentic author notes in the source. Independent scholarly review pending.",
+    "reading_scope_sr": "Свих 20 страна ручно преписано; сачувани стихови, библиографска напомена и историјски облици; у извору нема ауторских фуснота.",
+    "title_en": "Branko Radičević and His “Sorrow and Admonition”",
+    "translation_source_sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Contextual annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Branko Radičević",
+        "note": "Aleksije (Branko) Radičević (1824–1853), foundational poet of Serbian Romanticism, associated with vernacular reform and the influence of Vuk Stefanović Karadžić."
+      },
+      {
+        "term": "philological school",
+        "note": "Critics who emphasized language reform, popular oral traditions and historical philology in evaluating Serbian literature. Popović distinguishes their criteria from aesthetic literary criticism."
+      },
+      {
+        "term": "present generation",
+        "note": "The essay first appeared in 1911. The author's 'modern' poets and critics are his early twentieth-century contemporaries, not contemporary authors."
+      },
+      {
+        "term": "hey, Apollo, handsome naked fellow",
+        "note": "The Serbian original is 'бре Аполо, голаћу убави', juxtaposing colloquial address and classical reference. The unnamed critic's objection concerns its diction and register."
+      },
+      {
+        "term": "The Students' Farewell",
+        "note": "Đački rastanak, Radičević's celebrated long poem associated with his years at Sremski Karlovci."
+      },
+      {
+        "term": "Sorrow and Admonition",
+        "note": "Tuga i opomena, Radičević's long unfinished poem, preserved and published posthumously. Opomena can mean admonition, warning, or reminder; Popović explicitly differentiates it from uspomena, remembrance, later in the essay. The English title retains that distinction."
+      },
+      {
+        "term": "posthumous papers",
+        "note": "The literary critic discusses the transmitted unfinished poem and its manuscript evidence, rather than reconstructing missing sections. This essay is intact; incompleteness concerns Radičević's poem."
+      },
+      {
+        "term": "Milovan Vidaković",
+        "note": "Serbian novelist (1780–1841), representative of early nineteenth-century literary language and the author criticized by Vuk in debates over language and literature."
+      },
+      {
+        "term": "причина је љубве жар",
+        "note": "Archaizing diction, literally 'the cause is the ardour of love.' Both причина and љубве recall older Slavonic-inflected language."
+      },
+      {
+        "term": "Laza Kostić",
+        "note": "Serbian poet, dramatist and theorist (1841–1910), noted for lexical experiments and inventive verse forms."
+      },
+      {
+        "term": "тек",
+        "note": "The critic objects to Branko's unusual noun тек for ток ('flow'), rather than the common modern adverb тек."
+      },
+      {
+        "term": "пољубаца слад",
+        "note": "A compressed poetic expression meaning 'sweetness of kisses.' The unusual word forms are quoted exactly as Popović prints them."
+      },
+      {
+        "term": "зукајући јек",
+        "note": "A deliberately awkward original expression; Popović argues these participial constructions recall overly literal German translations."
+      },
+      {
+        "term": "тонеду",
+        "note": "Nonstandard third-person plural of 'to sink'; починьеду/почињеду likewise represents a nonstandard form of 'to begin'. Quoted defects are intentional, not OCR errors."
+      },
+      {
+        "term": "врулни",
+        "note": "The adjective is reproduced from the 1919 print and appears in Popović's example of affected language; its precise sense is uncertain. The English rendering is deliberately approximate."
+      },
+      {
+        "term": "iambics",
+        "note": "Iambic verse generally alternates a weak syllable and a strong one. Radičević alternates ten- and eleven-syllable lines in much of the poem."
+      },
+      {
+        "term": "ten-syllable trochee",
+        "note": "Serbian epic decasyllable (deseterac), often described as predominantly trochaic; it is characteristic of much South Slavic oral poetry."
+      },
+      {
+        "term": "A. Hadžić",
+        "note": "Antonije Hadžić (1831–1916), Serbian cultural worker, editor and long-time figure of Matica srpska. He and Savić supplied manuscript material to Popović."
+      },
+      {
+        "term": "M. Savić",
+        "note": "Milan Savić (1845–1930), Serbian writer and literary historian associated with Matica srpska."
+      },
+      {
+        "term": "literary estate",
+        "note": "The poet's manuscript and correspondence holdings (posmrtnina), newly accessible to Popović when preparing the essay."
+      },
+      {
+        "term": "15 March 1824",
+        "note": "Date as given by Popović. Radičević's birth date is also commonly rendered 27 March 1824 in Gregorian reckoning; the author does not specify the calendar here."
+      },
+      {
+        "term": "according to the Roman calendar",
+        "note": "'Po rimskom': the Gregorian or Western calendar, as distinguished from the Julian calendar (then in use in Serbian Orthodox contexts)."
+      },
+      {
+        "term": "Sad Admonition",
+        "note": "Tužna opomena, an earlier title Popović identifies from Branko's letter."
+      },
+      {
+        "term": "Svetislav Vulović",
+        "note": "Serbian critic and literary scholar (1847–1898), among the early practitioners of historical and biographical literary criticism."
+      },
+      {
+        "term": "Ernst Schulze",
+        "note": "Ernst Schulze (1789–1817), German Romantic poet. Popović argues that Radičević drew upon his narrative poem's stanzaic form and diction."
+      },
+      {
+        "term": "The Enchanted Rose",
+        "note": "Die bezauberte Rose (1817), Schulze's Romantic narrative poem. The critic proposes literary dependence of Radičević's work on its stanza form."
+      },
+      {
+        "term": "Nie hält mein Arm den theuren Leib umschlungen",
+        "note": "German quotation retained with its historical spelling theuren as printed by Popović. The translation following it is literal, for comparison with Branko's lines."
+      },
+      {
+        "term": "Đ. Magarašević",
+        "note": "Đorđe Magarašević (1793–1830), Serbian historian and editor, founder of the periodical that became Letopis Matice srpske."
+      },
+      {
+        "term": "Vuk",
+        "note": "Vuk Stefanović Karadžić (1787–1864), Serbian language reformer, lexicographer and collector of oral tradition."
+      },
+      {
+        "term": "Cäcilie",
+        "note": "Schulze's verse poem Cäcilie, named in the discussion of his reception in Serbian literary circles."
+      },
+      {
+        "term": "Šafárik",
+        "note": "Pavel Jozef Šafárik (1795–1861), Slovak scholar of Slavic languages and literatures, who lived and taught in Novi Sad."
+      },
+      {
+        "term": "Kopitar",
+        "note": "Jernej Kopitar (1780–1844), Slovene philologist and mentor of Vuk Karadžić in Vienna."
+      },
+      {
+        "term": "Daničić",
+        "note": "Đuro Daničić (1825–1882), Serbian philologist and collaborator of Vuk; his friendship with Branko is important to Popović's biographical argument."
+      },
+      {
+        "term": "personal love story",
+        "note": "Popović's reading of the poem as autobiographical is an interpretive hypothesis based on manuscript variants and perceived emotional sincerity, not verified identification of a specific relationship."
+      },
+      {
+        "term": "Temesvár",
+        "note": "Historical Hungarian name for present-day Timișoara, Romania; in Branko's youth it was within the Habsburg Monarchy."
+      },
+      {
+        "term": "Karlovci",
+        "note": "Sremski Karlovci, an important nineteenth-century Serbian educational and ecclesiastical centre where Radičević attended grammar school."
+      },
+      {
+        "term": "his twentieth year",
+        "note": "The author speculates about the chronology and place of a possible youthful romance; he acknowledges the heroine's identity is unknown."
+      },
+      {
+        "term": "slender linden",
+        "note": "Serbian 'код липова строма', an unusual, poetic form referring to a linden (lime) tree."
+      },
+      {
+        "term": "Omer and Merima",
+        "note": "The tragic lovers of a well-known South Slavic oral ballad; the poem also names Merima by the shortened form Mera."
+      },
+      {
+        "term": "flute",
+        "note": "Frula, a traditional end-blown wooden flute associated with Balkan pastoral life."
+      },
+      {
+        "term": "gentle elegy",
+        "note": "Elegiac poetry is characterized by meditative or mournful feeling, often concerning loss; the critic emphasizes the poem's tonal unity."
+      },
+      {
+        "term": "sorrow and remembrance",
+        "note": "Uspomena means memory or remembrance; this is the critic's explicit alternative to opomena in the poem's actual title."
+      },
+      {
+        "term": "eleven- and ten-syllable lines",
+        "note": "The original Serbian stanza alternates eleven- and ten-syllable iambic lines with masculine and feminine rhyme. English verse quotations here prioritize meaning, imagery and lineation, rather than purporting to reproduce metre or rhyme."
+      },
+      {
+        "term": "masculine and feminine",
+        "note": "Masculine rhyme ends on a stressed syllable, feminine rhyme on a stressed syllable followed by an unstressed syllable. The first six Serbian lines rhyme ABABAB and the last two form a couplet CC."
+      },
+      {
+        "term": "L. Kostić",
+        "note": "Laza Kostić, whose priority in introducing iambic verse into Serbian is disputed here by Popović."
+      },
+      {
+        "term": "my eye was not shedding tears",
+        "note": "The closing couplet contrasts present spring beauty with past unshadowed happiness; Popović uses the stanza repeatedly in his close reading."
+      },
+      {
+        "term": "poetic sentence",
+        "note": "The syntactic development of clauses across verse lines and stanza boundaries; the critic attends to both rhetorical structure and sentiment."
+      },
+      {
+        "term": "inversions",
+        "note": "Departures from ordinary syntactic word order, particularly common in poetry. The critic praises them here while criticizing forced constructions earlier."
+      },
+      {
+        "term": "periphrases",
+        "note": "Indirect expressions that describe a thing instead of naming it; for example, the day measuring out its half for noon."
+      },
+      {
+        "term": "of Omer and Mera",
+        "note": "Mera is the shorter name for Merima in the quoted folk-song allusion."
+      },
+      {
+        "term": "beneficent shade",
+        "note": "A phrase repeated in the critic's later account of the autumnal landscape to emphasize deliberate contrast."
+      },
+      {
+        "term": "slender grasses shed shining tears",
+        "note": "The repeated closing/opening line is an example of stanza-linking (anadiplosis) and personification; the tears evoke dew or droplets on grass."
+      },
+      {
+        "term": "foreshadowed that turn",
+        "note": "The critic notes two lines that presage the lovers' separation. The intervening stanzas explaining it are lacking in the transmitted poem and are not reconstructed here."
+      },
+      {
+        "term": "long-abandoned spring",
+        "note": "The counterpart to the earlier idyllic scene; Popović highlights the second description's systematic reversal of the details of the first."
+      },
+      {
+        "term": "presentiment",
+        "note": "Popović's reading of the simultaneous anxiety and death uses literary psychology; it does not establish a paranormal or biographically verified event."
+      },
+      {
+        "term": "star of day",
+        "note": "Poetic periphrasis for the sun, part of the gradually unfolding return-home scene."
+      },
+      {
+        "term": "She is no more, that was the sound",
+        "note": "The Serbian line 'Ње више нема, то је био звук' is praised for its simplicity and impact. The translation keeps the abruptness and literal 'sound' rather than reconstructing the omitted speaker."
+      },
+      {
+        "term": "Clothilde",
+        "note": "Heroine of Schulze's Enchanted Rose. Popović conjectures a possible thematic resemblance at the fragmentary conclusion of Branko's poem."
+      },
+      {
+        "term": "sixty stanzas",
+        "note": "The author compares the scale of the extant Branko manuscript with the first division of Schulze's narrative poem; his suggestion of further sections is explicitly conjectural."
+      },
+      {
+        "term": "folk-oriented movement",
+        "note": "Narodni pravac, the nineteenth-century literary orientation towards vernacular language and oral folk poetry, here treated as an aesthetic choice rather than a mark of inadequate culture."
+      },
+      {
+        "term": "Vuk's follower",
+        "note": "Vukovac, an adherent to Karadžić's vernacular reform and associated literary programme."
+      },
+      {
+        "term": "man of the West",
+        "note": "Zapadnjak, referring here to European (especially Western European) literary models as opposed to an exclusively folk-derived aesthetic; the opposition is Popović's critical framework."
+      },
+      {
+        "term": "Might it not even",
+        "note": "The concluding question reopens the generally celebrated association between Branko and Vuk, suggesting that vernacular and folk-poetic commitments may also have limited Branko's artistic development."
+      },
+      {
+        "term": "Hrvatsko-srpski Almanah",
+        "note": "The Croatian-Serbian Almanac, Belgrade, 1911; the collected 1919 essay ends with this bibliographic statement identifying the earlier publication."
+      }
+    ]
   },
   {
     "id": "T276",
@@ -20189,10 +20803,10 @@
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work; PDF text not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "OCR draft; compare with printed edition",
     "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf",
-    "source_edition": "Из књижевности, 1919; PDF pages 120–138",
+    "source_edition": "Pavle Popović, Iz književnosti II (Belgrade, 1919), pp.117–135; earlier publication Srpski književni glasnik VIII (1903).",
     "revision_urls": "",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Матија Бан и његов књижевни рад у Дубровнику (1849–1852) (OCR).txt",
@@ -20201,11 +20815,446 @@
     "bytes": 42223,
     "sha256": "438061b8b208cc318514fe7fd53839853a085d4a7a7c0945dffb59de9a26e38f",
     "sr_path": "corpus/sr/T272.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T272.txt",
+    "translation_status": "complete",
     "source_sha256": "99941b673b4f34280112e910ac0ab57cce01027d4dae0ba8a2c6c6bccacdb56b",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "Original local names and historical language labels contextualized; first print not independently collated.",
+    "sr_reading_path": "corpus/sr_reading/T272.txt",
+    "reading_sha256": "d84594794e950f8badecd9fee98fc752547f592af30ea1e336b8a00e433aaded",
+    "reading_words": 3949,
+    "reading_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+    "reading_scope": "Complete 19-page essay, both sections, both original author footnotes and journal credit. Printed duplicated words retained; handwritten marginalia excluded. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит чланак од 19 страна, оба одељка, обе ауторске фусноте и изворна библиографска напомена.",
+    "title_en": "Matija Ban and His Literary Activity in Dubrovnik (1849–1852)",
+    "translation_source_sha256": "d84594794e950f8badecd9fee98fc752547f592af30ea1e336b8a00e433aaded",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Contextual annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Matija Ban",
+        "note": "Matija Ban (1818–1903), writer, dramatist, publicist and political figure born near Dubrovnik, active subsequently in Serbia. The essay was first published on the occasion of his death in 1903 and collected in 1919."
+      },
+      {
+        "term": "Serbian Royal Academy",
+        "note": "Srpska kraljevska akademija (founded 1886), predecessor of the Serbian Academy of Sciences and Arts; Ban was among the writers associated with it."
+      },
+      {
+        "term": "Banovo Brdo",
+        "note": "Literally “Ban’s Hill”: a Belgrade locality named after Matija Ban and his estate. The author describes it when still a semi-rural setting."
+      },
+      {
+        "term": "Čukarica",
+        "note": "A locality near the Sava, now a municipality of Belgrade; its appearance at the end of the nineteenth century differed markedly from today."
+      },
+      {
+        "term": "Sava",
+        "note": "A major river of the western Balkans that joins the Danube at Belgrade. The river islands are known in Serbian as ade."
+      },
+      {
+        "term": "Petrovo Selo",
+        "note": "Village in the Dubrovnik hinterland where Ban was born."
+      },
+      {
+        "term": "Mokošica",
+        "note": "Settlement adjoining Rijeka Dubrovačka, the deeply indented estuary near Dubrovnik."
+      },
+      {
+        "term": "Sustjepan",
+        "note": "Settlement opposite Mokošica on the southern bank of Rijeka Dubrovačka. The place name derives from Saint Stephen."
+      },
+      {
+        "term": "Batakovina",
+        "note": "Local toponym on the banks of the Dubrovnik estuary; the essay evokes the setting of Ban’s youth."
+      },
+      {
+        "term": "Đorđe Hiđa",
+        "note": "Đuro, or Đorđe, Hiđa (Italian Giorgio Hidža), Dubrovnik poet and translator active around the turn of the nineteenth century."
+      },
+      {
+        "term": "Rijeka Dubrovačka",
+        "note": "The elongated Adriatic estuary northwest of historic Dubrovnik, containing settlements associated with the city’s former country houses."
+      },
+      {
+        "term": "Mihailovac",
+        "note": "Historical Belgrade locality near Banovo Brdo; the reference is to a café or leisure venue in the formerly rural surroundings."
+      },
+      {
+        "term": "Roma",
+        "note": "The 1919 Serbian witness uses the contemporary exonym Cigani. The English translation uses Roma; the disparaging imagery reflects the author’s period and viewpoint."
+      },
+      {
+        "term": "Venusberg",
+        "note": "German “Mountain of Venus”, associated with the medieval Tannhäuser legend and Wagner’s opera, suggesting a place of sensual pleasures and recreation."
+      },
+      {
+        "term": "Vulović",
+        "note": "Svetislav Vulović (1847–1898), Serbian literary historian and critic, prominent in nineteenth-century critical discussions."
+      },
+      {
+        "term": "Mejrima",
+        "note": "Historical tragedy by Ban, dated 1849 in Popović’s list; the name is sometimes rendered Merima in other sources."
+      },
+      {
+        "term": "Milijenko and Dobrila",
+        "note": "Ban’s drama (1850), drawn from the Dalmatian legend of the tragic lovers Miljenko and Dobrila. The text retains the spelling Milijenko of the 1919 witness."
+      },
+      {
+        "term": "Prince Dobroslav",
+        "note": "The name of a medieval South Slav ruler in Ban’s historical dramatic repertoire. Ban’s treatment is literary, not necessarily historical biography."
+      },
+      {
+        "term": "Uroš the Fifth",
+        "note": "Stefan Uroš V (r. 1355–1371), last ruler of the Nemanjić line, a frequent subject of nineteenth-century Serbian historical drama."
+      },
+      {
+        "term": "King Vukašin",
+        "note": "Vukašin Mrnjavčević, a major fourteenth-century Serbian magnate and king, killed in 1371. Traditions about his relations with Uroš V often inform historical drama."
+      },
+      {
+        "term": "Tsar Lazar",
+        "note": "Lazar Hrebeljanović (d. 1389), Serbian prince, known as tsar in epic and religious tradition."
+      },
+      {
+        "term": "The Takovo Uprising",
+        "note": "The Second Serbian Uprising of 1815, traditionally associated with Miloš Obrenović’s proclamation at Takovo."
+      },
+      {
+        "term": "Wanda, Queen of Poland",
+        "note": "Legendary Polish ruler Wanda, familiar from Polish medieval chronicles and later Romantic treatments. “Leshka” is an archaic designation for Polish."
+      },
+      {
+        "term": "Posadnitsa",
+        "note": "Feminine form associated with the posadnik, a high civic official in medieval Russian towns. Ban’s subject evokes Marfa Boretskaya of Novgorod."
+      },
+      {
+        "term": "Marojica Kaboga",
+        "note": "Marojica Kaboga (also Caboga), historical Dubrovnik nobleman associated with the city’s recovery after the devastating 1667 earthquake."
+      },
+      {
+        "term": "Jan Hus",
+        "note": "Bohemian religious reformer, condemned at the Council of Constance and executed in 1415, a celebrated figure of Czech and broader Slavic national traditions."
+      },
+      {
+        "term": "Prince Nikola Zrinski",
+        "note": "Nikola IV Zrinski (1508–1566), Croatian-Hungarian nobleman and military commander, associated with the defence of Szigetvár."
+      },
+      {
+        "term": "Louis Léger",
+        "note": "French Slavist Louis Léger (1843–1923), prominent scholar and promoter of Slavic literatures in France. Popović distinguishes scholarly patronage from literary-critical authority."
+      },
+      {
+        "term": "Barbanti",
+        "note": "Popović refers dismissively to an Italian commentator named Barbanti and gives a Serbian rendering of the title of his work. Full identity is not securely specified in the article."
+      },
+      {
+        "term": "Sterija",
+        "note": "Jovan Sterija Popović (1806–1856), Serbian playwright, poet and educator, author of both comedies and historical tragedies."
+      },
+      {
+        "term": "Lahan",
+        "note": "Historical drama by Sterija, set against the Bulgarian uprising of Ivaylo (Lahan) in the late thirteenth century. The author refers to a scene as literary evidence of dramatic emotion."
+      },
+      {
+        "term": "literary almanac Dubrovnik",
+        "note": "Dubrovnik, literary almanac appearing in three volumes in 1849, 1850 and 1852; the study concerns the circle of writers associated with its editorial work."
+      },
+      {
+        "term": "year 1848",
+        "note": "The revolutionary year in much of Europe, including the Habsburg lands, was accompanied by movements for constitutional reform, national rights and cultural development."
+      },
+      {
+        "term": "Austria took possession",
+        "note": "The former Republic of Ragusa was abolished in the Napoleonic era (1808); Dubrovnik came under Austrian administration following the Napoleonic wars, confirmed by the 1815 settlement."
+      },
+      {
+        "term": "the Republic",
+        "note": "The Republic of Ragusa (Dubrovnik), a maritime republic with centuries of independent institutions, abolished in 1808."
+      },
+      {
+        "term": "Ljubiša",
+        "note": "Stefan Mitrov Ljubiša (1824–1878), writer and politician from the coastal region of present-day Montenegro. His quotation extols liberation from local isolation."
+      },
+      {
+        "term": "Antun Kazali",
+        "note": "Antun Kazali (1815–1894), Dubrovnik poet, translator and cleric, known for wide classical learning and eccentric personal traits."
+      },
+      {
+        "term": "Mato Vodopić",
+        "note": "Mato Vodopić (1816–1893), Catholic priest, writer and Bishop of Dubrovnik; his fiction drew on the region’s everyday life."
+      },
+      {
+        "term": "Ivan-August Kaznačić",
+        "note": "Ivan August Kaznačić (1817–1883), Dubrovnik physician, writer, translator and bibliographer."
+      },
+      {
+        "term": "Pero Franasović",
+        "note": "Petar (Pero) Franasović (born 1819 according to the author's note), Dubrovnik-area priest and writer associated with ethnographic accounts and the almanac."
+      },
+      {
+        "term": "Niko Veliki Pucić",
+        "note": "Nikola/Niko Pucić, elder brother of Medo, called Veliki (“the Great”); a member of the Dubrovnik noble house of Pucić, Italian Pozza."
+      },
+      {
+        "term": "Medo Pucić",
+        "note": "Medo (Orsat/Orsatto) Pucić (1821–1882), Dubrovnik writer, poet, antiquarian and political figure identified with the nineteenth-century Serb-Catholic movement."
+      },
+      {
+        "term": "Ida von Düringsfeld",
+        "note": "Ida von Düringsfeld (1815–1876), German writer and traveller, author of Aus Dalmatien (From Dalmatia), a detailed account of the region’s society and intellectual figures."
+      },
+      {
+        "term": "Travanj",
+        "note": "The Croatian month-name for April; the title of a poetic cycle in Pucić’s body of work."
+      },
+      {
+        "term": "Karađurđevka",
+        "note": "Title referring to Karađorđe Petrović, leader of the First Serbian Uprising (1804)."
+      },
+      {
+        "term": "Cvijeta",
+        "note": "Title of a narrative poem by Medo Pucić concerning the downfall of the Dubrovnik Republic."
+      },
+      {
+        "term": "Serbian Monuments",
+        "note": "Spomenici srpski, Pucić’s historical documentary collection based on material from Dubrovnik’s rich archival holdings."
+      },
+      {
+        "term": "Dom Ivan Stojanović",
+        "note": "Dom (Dum) Ivan Stojanović (1829–1900), Catholic priest and writer, noted for historical and cultural writing on Dubrovnik."
+      },
+      {
+        "term": "lecture courante",
+        "note": "French for ordinary or habitual reading, preserved from the original text."
+      },
+      {
+        "term": "I. Vojnović",
+        "note": "Ivo Vojnović (1857–1929), playwright chiefly associated with Dubrovnik’s old aristocracy and its waning world."
+      },
+      {
+        "term": "Allons enfants",
+        "note": "French “Come, children!” (also the opening words of La Marseillaise), title used in Vojnović’s Dubrovnik trilogy."
+      },
+      {
+        "term": "M. Strahinić’s Revelation",
+        "note": "Obavljenje/Objavljenje (the 1919 witness prints Објављењу), a satirical imitation of Dante to which Popović refers; the author’s initial is as printed."
+      },
+      {
+        "term": "Antun Kaznačić",
+        "note": "Antun Kaznačić (1784–1874), Dubrovnik poet, father of Ivan August."
+      },
+      {
+        "term": "kolende",
+        "note": "Seasonal traditional songs, especially Christmas or New Year songs, often associated with groups visiting homes in Dubrovnik."
+      },
+      {
+        "term": "Brsalje",
+        "note": "Open space just outside Dubrovnik’s Pile Gate, a traditional site of urban sociability and public gatherings."
+      },
+      {
+        "term": "Franciscan monastery",
+        "note": "The Franciscan monastery in Dubrovnik is renowned for its historic collections, library and pharmacy."
+      },
+      {
+        "term": "Martecchini",
+        "note": "Dubrovnik printing and bookselling family, also associated with the almanac. The author here describes an editorial dispute rather than supplying evidence of publication history."
+      },
+      {
+        "term": "Mljet",
+        "note": "Adriatic island off the Dubrovnik coast, historically connected with the Dubrovnik Republic."
+      },
+      {
+        "term": "The Orphan Girl of Lopud",
+        "note": "Lopujska sirotica, a work named by Popović in his list of Kazali’s writings; Lopud is one of the Elaphiti islands."
+      },
+      {
+        "term": "Grobnik",
+        "note": "Place near Rijeka in Croatia associated in literary tradition with legends of medieval battles."
+      },
+      {
+        "term": "Tacitus",
+        "note": "Publius Cornelius Tacitus, Roman historian and author of the Annals, Histories and Germania, an emblem of classical erudition in the essay."
+      },
+      {
+        "term": "Ćosa",
+        "note": "Title of Kazali’s unusually long-gestating, unpublished work; ćosa is a vernacular term for a man without beard or moustache."
+      },
+      {
+        "term": "Gruda",
+        "note": "Settlement in Konavle, the coastal and inland region southeast of Dubrovnik."
+      },
+      {
+        "term": "pure and fine Serbian types",
+        "note": "Popović’s identification of local characters as Serbian belongs to the specific nineteenth- and early twentieth-century Serb-Catholic literary discourse. It is not a claim about modern identity or a substitute for individual self-identification."
+      },
+      {
+        "term": "Gruž",
+        "note": "The port and neighbourhood of Dubrovnik beyond the old city walls."
+      },
+      {
+        "term": "Đenevrija",
+        "note": "Title of a work by Vodopić. The text preserves Popović’s 1919 spelling."
+      },
+      {
+        "term": "Mali Ston",
+        "note": "Historic fortified settlement at the northeastern end of the Pelješac peninsula, near Ston."
+      },
+      {
+        "term": "rayah",
+        "note": "From Ottoman Turkish reaya, historically referring to tax-paying subjects, particularly non-Muslim peasants in Balkan usage. Popović’s rhetorical reference to Turkish outrages reflects the literary conventions of the age and is not an account of present communities."
+      },
+      {
+        "term": "Niko Lepeš",
+        "note": "A Dubrovnik epigrammatist referred to as still writing until shortly before Popović’s 1903 essay; no biographical dates are given by Popović."
+      },
+      {
+        "term": "Plautus",
+        "note": "Roman comic playwright Titus Maccius Plautus, whose work was read by classically educated Dubrovnik writers."
+      },
+      {
+        "term": "Horace",
+        "note": "Roman poet Quintus Horatius Flaccus, another author central to the Latin literary education portrayed here."
+      },
+      {
+        "term": "cast-off-cassock",
+        "note": "The Serbian derogatory idiom svrzimantija refers to one who has forsaken clerical life or religious orders."
+      },
+      {
+        "term": "The Female Educator",
+        "note": "Vospitatelj ženski, Ban’s didactic work published in 1847, according to Popović in three fascicles."
+      },
+      {
+        "term": "Zabavnik",
+        "note": "One of the names used for nineteenth-century literary almanacs. Dimitrije Davidović edited the influential Zabavnik alongside the rise of Serbian journalism."
+      },
+      {
+        "term": "Danica",
+        "note": "Literally “Morning Star”; Vuk Karadžić edited an influential literary almanac of this name in the 1820s and 1830s."
+      },
+      {
+        "term": "Svetić",
+        "note": "Miloš Svetić, the pen name of Jovan Hadžić (1799–1869), Serbian author and jurist, a prominent critic of Vuk’s language reform."
+      },
+      {
+        "term": "Catholic Serbs",
+        "note": "The Serb-Catholic movement was a historical intellectual and political movement in nineteenth-century Dubrovnik that articulated a Serbian national identification alongside Roman Catholic confession. Its boundaries and claims were contested, and Popović’s 1903 categories must not be projected onto present-day Dubrovnik."
+      },
+      {
+        "term": "Serbian-Dalmatian Magazine",
+        "note": "Srpsko-dalmatinski magazin, a nineteenth-century periodical of Dalmatian Serbs associated with the Orthodox clergy and intelligentsia."
+      },
+      {
+        "term": "Đorđe Nikolajević",
+        "note": "Đorđe Nikolajević (1807–1896), Serbian Orthodox cleric, scholar and periodical editor, later Metropolitan of Dabar-Bosnia."
+      },
+      {
+        "term": "Branko",
+        "note": "Branko Radičević (1824–1853), Serbian Romantic poet and supporter of Vuk’s vernacular literary language."
+      },
+      {
+        "term": "Njegoš",
+        "note": "Petar II Petrović-Njegoš (1813–1851), prince-bishop of Montenegro, poet and author of Gorski vijenac (The Mountain Wreath)."
+      },
+      {
+        "term": "The Foundation of a Pan-Slavic Language",
+        "note": "Osnova sveslavjanskoga jezika, Ban’s essay on constructing a common Slavic literary language. Popović’s deliberately ironic critique follows."
+      },
+      {
+        "term": "Pan-Slavist",
+        "note": "Pan-Slavism encompassed a variety of nineteenth-century programmes of solidarity or union among Slavic peoples. Ban’s particular project for a unified language is presented critically by Popović."
+      },
+      {
+        "term": "Tommaseo",
+        "note": "Niccolò Tommaseo (1802–1874), Dalmatian-born Italian writer, lexicographer and philologist with a strong interest in South Slav languages and traditions."
+      },
+      {
+        "term": "Šibenik",
+        "note": "Dalmatian Adriatic city, birthplace of Tommaseo."
+      },
+      {
+        "term": "Slovak “dialect”",
+        "note": "The quotation marks mark Ban’s historical conception of Slavic languages as dialects of a future or former common language. Modern linguistic classification recognises Slovak, Czech, Polish, Bulgarian and Serbian as distinct Slavic languages, with their own literary histories."
+      },
+      {
+        "term": "Cyrillic and Latin",
+        "note": "The two principal scripts associated with South Slavic literary history. Vuk’s reformed Serbian Cyrillic and the Latin orthography associated with Ljudevit Gaj were established in nineteenth-century reform movements."
+      },
+      {
+        "term": "The Mirror of Dubrovnik’s History",
+        "note": "Zrcalo povjesnice dubrovačke, Ban’s concise survey and defence of Dubrovnik’s historical and cultural importance."
+      },
+      {
+        "term": "Appendini",
+        "note": "Francesco Maria Appendini (1768–1837), Italian-born scholar associated with Dubrovnik and author of Notizie istorico-critiche sulle antichità, storia e letteratura de’ Ragusei."
+      },
+      {
+        "term": "Engel",
+        "note": "Johann Christian von Engel (1770–1814), historian of Hungary and Southeastern Europe, author of a history of the Republic of Ragusa."
+      },
+      {
+        "term": "Cyprien Robert",
+        "note": "French Slavist and publicist (1807–1857), author of studies of Slavic peoples and Pan-Slavic politics."
+      },
+      {
+        "term": "Kollár",
+        "note": "Ján Kollár (1793–1852), Slovak poet, scholar and advocate of Slavic literary reciprocity."
+      },
+      {
+        "term": "Faustino Gagliuffi",
+        "note": "Faustino Gagliuffi (1765–1834), Dubrovnik-born Latin poet remembered for his skill in extemporaneous verse."
+      },
+      {
+        "term": "Dositej",
+        "note": "Dositej Obradović (c. 1739–1811), Serbian Enlightenment writer, educator and reformer. The extent of influence of older Dubrovnik literature on him is contested here by Popović."
+      },
+      {
+        "term": "Vuk Stefanović",
+        "note": "Vuk Stefanović Karadžić (1787–1864), Serbian language reformer and collector of oral literature. Ban’s claim that he wrote on the model of Dubrovnik classics is rejected by Popović."
+      },
+      {
+        "term": "Moral and Historical Sparks",
+        "note": "Iskrice moralne i povjesničke, a collection of brief didactic pieces, treated by Popović as a single work despite its publication in two parts."
+      },
+      {
+        "term": "Damjan Juda",
+        "note": "Damjan Juda, a figure in medieval Dubrovnik historical tradition described as an oppressive ruler. The anecdote is transmitted through Ban’s moralising narrative, not as independent historical evidence."
+      },
+      {
+        "term": "Glinski",
+        "note": "A reference to the Glinski princely family, associated with the Lithuanian and Muscovite political worlds. The abbreviated anecdote does not fully specify the historical identification."
+      },
+      {
+        "term": "Sziget",
+        "note": "Szigetvár, the Hungarian fortress associated with the death of Nikola Zrinski in 1566."
+      },
+      {
+        "term": "Dolgorukov",
+        "note": "A Russian princely surname; Popović recounts Ban’s anecdote without supplying a given name."
+      },
+      {
+        "term": "Peter the Great",
+        "note": "Peter I of Russia (1672–1725), ruler whose reforms and reign were subjects of many historical anecdotes."
+      },
+      {
+        "term": "Sobieski",
+        "note": "Jan III Sobieski (1629–1696), king of Poland and grand duke of Lithuania, best known for his role in the relief of Vienna in 1683."
+      },
+      {
+        "term": "Mokronowski and Małachowski",
+        "note": "Polish noble surnames, rendered from the source’s Мокрановски and Малаковски; likely references to eighteenth-century political figures. Given names are not provided and identification is provisional."
+      },
+      {
+        "term": "Poniatowski",
+        "note": "Stanisław August Poniatowski (1732–1798), last king of the Polish-Lithuanian Commonwealth. Ban’s evaluation of his fitness is partisan historical rhetoric."
+      },
+      {
+        "term": "Catherine and Frederick II",
+        "note": "Catherine II of Russia and Frederick II of Prussia, major eighteenth-century rulers whose policies affected the Polish-Lithuanian Commonwealth."
+      },
+      {
+        "term": "Serbian Literary Herald",
+        "note": "Srpski književni glasnik, major Serbian literary journal. The collected witness closes with attribution to volume VIII, 1903; the first-print article has not been independently collated here."
+      }
+    ]
   },
   {
     "id": "T273",
@@ -20219,11 +21268,11 @@
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work; PDF text not independently collated",
+    "status": "Complete source-compared reading edition; independent scholarly review pending.",
     "quality": "OCR draft; compare with printed edition",
     "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf",
-    "source_edition": "Из књижевности, 1919; PDF pages 185–201",
-    "revision_urls": "",
+    "source_edition": "Pavle Popović, Iz književnosti II (Belgrade, 1919), pp.182–198; revised from Srpski književni glasnik XVIII (1907), pp.386–391.",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1907-01-01/407",
     "rights": "Original author died 1939; original author text in public domain in Serbia, before URAA date under life+50; edition/editorial material excluded",
     "filename": "02 OCR drafts/Павле Поповић — Мита Калић (OCR).txt",
     "words": 3529,
@@ -20231,11 +21280,382 @@
     "bytes": 33875,
     "sha256": "3a2c4f8eede1bd5b9c7acaf3b46a8b7f0bab4293229572e7118250b2329c6676",
     "sr_path": "corpus/sr/T273.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T273.txt",
+    "translation_status": "complete",
     "source_sha256": "2bc0f46cafc95afe27d51ae2e077554fdf56bf5e4a493d455fbf3b818ccad101",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "Earlier 1907 witness identified, later author-revised edition preserved; dialectal forms retained.",
+    "sr_reading_path": "corpus/sr_reading/T273.txt",
+    "reading_sha256": "e6a58e39e318f78bc9654d44a457a3b69b0b41a6d3d74ee90d34fa3249ba2503",
+    "reading_words": 3377,
+    "reading_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+    "reading_scope": "Complete revised 1919 essay, all 17 pages, both sections, all dramatic and verse quotations and closing bibliographic credit. Earlier 1907 review has a different opening and does not include posthumous biographical material. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовита проширена верзија из 1919, свих 17 страна, оба одељка, стихови, драмски цитати и библиографска напомена. Ранија верзија из 1907. разликује се.",
+    "title_en": "Mita Kalić",
+    "translation_source_sha256": "e6a58e39e318f78bc9654d44a457a3b69b0b41a6d3d74ee90d34fa3249ba2503",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Contextual annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Mita Kalić",
+        "note": "Dimitrije (Mita) Kalić (1847–1909), a Serbian playwright, poet and teacher, born in Novi Sad and associated with Sombor. See the Serbian National Theatre’s biographical encyclopedia: https://snp.org.rs/enciklopedija/?p=5820."
+      },
+      {
+        "term": "other side of the Sava",
+        "note": "The Sava river formed much of the boundary between the Kingdom of Serbia and Austria-Hungary before 1918. Popović contrasts the Belgrade literary milieu with the Serbian literary centres across the river, particularly Novi Sad and Sombor."
+      },
+      {
+        "term": "endowments",
+        "note": "Serbian fondovi, funds from which literary prizes or publications could be financed, often administered by institutions such as Matica Srpska."
+      },
+      {
+        "term": "Danica",
+        "note": "A Serbian literary periodical edited by Đorđe Popović in Novi Sad in the 1860s; its title means “Morning Star.”"
+      },
+      {
+        "term": "Matica, Javor",
+        "note": "Matica and Javor were Serbian literary periodicals; Javor means “Maple.”"
+      },
+      {
+        "term": "Zmaj",
+        "note": "A satirical periodical associated with the poet Jovan Jovanović Zmaj. Its title means “Dragon.”"
+      },
+      {
+        "term": "Letopis",
+        "note": "Letopis Matice srpske, the literary and scholarly periodical of Matica Srpska, founded in 1824, first issued for 1825."
+      },
+      {
+        "term": "Tolinger",
+        "note": "Robert Tolinger (1859–1911), composer and conductor. The Serbian National Theatre’s encyclopedia identifies the setting Kalić mentions as Voda i suze (“Water and Tears”), in Tolinger’s Rusanđanke collection."
+      },
+      {
+        "term": "The Daughter-in-Law's Revenge",
+        "note": "Snajina osveta. The title of Kalić’s poem is translated literally."
+      },
+      {
+        "term": "Matica Srpska",
+        "note": "Serbian literary and cultural institution founded in Pest in 1826, moved to Novi Sad in 1864. Its Literary Department was an important centre of publication, criticism and literary prizes."
+      },
+      {
+        "term": "M. Savić",
+        "note": "Milan Savić (1845–1930), Serbian writer, critic and long-serving participant in Matica Srpska’s literary activities."
+      },
+      {
+        "term": "J. Grčić",
+        "note": "Jovan Grčić (1855–1941), Serbian literary and theatrical critic."
+      },
+      {
+        "term": "Mileva Simić",
+        "note": "Mileva Simić (1859–1946), Serbian teacher and writer, especially associated with educational literature."
+      },
+      {
+        "term": "Green Apricots",
+        "note": "Zelene kajsije, one of the two stories Popović names."
+      },
+      {
+        "term": "Kniva",
+        "note": "The title is printed Kniva (Книва), not Kњiva, and is confirmed by the Serbian National Theatre’s encyclopedia as an unprinted novella dated 1882. It is retained without attempting to identify its subject."
+      },
+      {
+        "term": "Introducing Themselves as an Engaged Couple",
+        "note": "Kao verenici preporučuju se. The title is listed among translations or theatrical adaptations, not Kalić’s original comedies."
+      },
+      {
+        "term": "Two Married Couples",
+        "note": "Dva bračna para, a translated or adapted play."
+      },
+      {
+        "term": "A Drastic Remedy",
+        "note": "Preki lek, Kalić’s first comedy. Preki may suggest an urgent or drastic remedy; the critic Marković Adamov plays on the same adjective in a phrase about literature’s urgent need."
+      },
+      {
+        "term": "My Pocket",
+        "note": "Moj džep, a comedy which received a literary prize from Matica Srpska’s Naka endowment."
+      },
+      {
+        "term": "The Mother-in-Law",
+        "note": "Svekrva refers specifically to a husband’s mother, unlike the broader English term mother-in-law."
+      },
+      {
+        "term": "The Gusle and the Fairy",
+        "note": "Gusle i vila. Gusle is a traditional bowed string instrument used to accompany epic singing; a vila is a mythic female being in South Slavic folklore."
+      },
+      {
+        "term": "Maksim",
+        "note": "The given name of Kalić’s comedy title, presented here without anglicizing it."
+      },
+      {
+        "term": "In the Reserve",
+        "note": "U rezervi, a one-act comedy dated 1898 by the Serbian National Theatre encyclopedia."
+      },
+      {
+        "term": "By Command",
+        "note": "Po komandi, a comedy also awarded a prize by Matica Srpska."
+      },
+      {
+        "term": "The Forger",
+        "note": "Krivotvorac, a play the Serbian National Theatre encyclopedia dates to 1902 as a three-act revision of an earlier one-act version."
+      },
+      {
+        "term": "The Division of the Jakšić Brothers",
+        "note": "Deoba Jakšića, named for the medieval Serbian noble family also celebrated in folk poetry."
+      },
+      {
+        "term": "Rastko Nemanjić",
+        "note": "Personal name of Saint Sava, traditionally regarded as founder of the Serbian autocephalous Orthodox Church. This historical drama is the principal object of Popović’s satirical review."
+      },
+      {
+        "term": "King Vukašin",
+        "note": "Vukašin Mrnjavčević (d. 1371), medieval Serbian ruler and father of King Marko."
+      },
+      {
+        "term": "Serbian National Theatre",
+        "note": "Srpsko narodno pozorište, founded in Novi Sad in 1861, an important institution of Serbian theatre in the Habsburg lands."
+      },
+      {
+        "term": "Vojvodina",
+        "note": "The northern Serbian cultural region, at the time of Kalić’s career part of the Habsburg lands."
+      },
+      {
+        "term": "On the Stage and in Life",
+        "note": "Na pozornici i u životu, the comedy by Milan Šević put on the same evening as Kalić’s debut, according to Popović."
+      },
+      {
+        "term": "Milan Šević",
+        "note": "Milan Šević (1866–1934), Serbian writer and pedagogue. Popović is already ironic about the local acclaim for his “all-round” literary status."
+      },
+      {
+        "term": "M. Jovanović Batut",
+        "note": "Milan Jovanović Batut (1847–1940), physician and public-health pioneer who also wrote theatre criticism."
+      },
+      {
+        "term": "P. Marković Adamov",
+        "note": "Paja Marković Adamov (1855–1907), Serbian author, editor and critic associated with Brankovo kolo."
+      },
+      {
+        "term": "drastic need",
+        "note": "The original pun repeats forms of preki (“urgent,” “drastic”) in prekoj nam potrebi u Prekom leku; the translation preserves the repeated adjective rather than producing a literal English idiom."
+      },
+      {
+        "term": "Kosta Trifković",
+        "note": "Kosta Trifković (1843–1875), Serbian playwright known for comedies of social and domestic life."
+      },
+      {
+        "term": "our Aristophanes",
+        "note": "Aristophanes was the great surviving author of Old Attic Comedy. Marković Adamov’s analogy is quoted by Popović in a deliberately ironic account of local praise."
+      },
+      {
+        "term": "Serbian Writers",
+        "note": "Srpski književnici, Kalić’s multivolume literary biographies, published by Matica Srpska in the 1890s."
+      },
+      {
+        "term": "Dositej",
+        "note": "Dositej Obradović (c. 1739–1811), Enlightenment writer, former monk and advocate of educational and literary reform."
+      },
+      {
+        "term": "Branik, Zastava and Srpsko kolo",
+        "note": "Serbian newspapers and periodicals. Their titles mean “Defender,” “Flag” and “Serbian Circle,” respectively."
+      },
+      {
+        "term": "Brankovo kolo",
+        "note": "Literary periodical published in Sremski Karlovci from 1895 to 1914, named after the poet Branko Radičević."
+      },
+      {
+        "term": "Sombor",
+        "note": "Town in present-day Vojvodina in northern Serbia, where Kalić was a teacher. Popović regards it as a provincial literary context but his characterization is a critical judgment, not a general description of its culture."
+      },
+      {
+        "term": "Marinović Prize",
+        "note": "A literary award to which the author says the play was submitted; no award is asserted."
+      },
+      {
+        "term": "Nemanja",
+        "note": "Stefan Nemanja (c. 1113–1199), Grand Župan of Raška and founder of the Nemanjić dynasty; his three sons included Vukan, Stefan and Rastko."
+      },
+      {
+        "term": "Vukan",
+        "note": "Vukan Nemanjić, eldest son of Stefan Nemanja, whose contest for power with his brother Stefan informs the drama. “Good” and “bad” are Popović’s pointed summary of traditional characterization, not neutral historical analysis."
+      },
+      {
+        "term": "Homer's Iliad",
+        "note": "Ancient Greek epic traditionally attributed to Homer. Popović questions the likelihood of the depicted reading in a twelfth-century Serbian court; the passage does not establish what manuscripts could actually have circulated."
+      },
+      {
+        "term": "harpists",
+        "note": "The unusual original form harfonistkinje is one of the period-inappropriate details Popović ridicules. He is not making a general claim that medieval harps did not exist."
+      },
+      {
+        "term": "greš in the original",
+        "note": "Greš (греш) is the unusual noun that explicitly attracts the critic’s attention. The English “sinner” conveys the apparent sense without pretending to reproduce the awkward original coinage or diction."
+      },
+      {
+        "term": "nothing but noble fruit",
+        "note": "The critic mocks both the mixed language of the metaphor and the premature certainty with which young Rastko speaks of the dynasty’s achievements."
+      },
+      {
+        "term": "quack philosopher",
+        "note": "Nadrifilozof, a derisive word for a would-be philosopher, conspicuously modern-sounding in this historical scene."
+      },
+      {
+        "term": "Vojin",
+        "note": "A doorkeeper in Kalić’s play; Popović’s comment about medieval doorkeepers having permission to abuse princes is sarcastic, not an assertion of historical etiquette."
+      },
+      {
+        "term": "pup and cur",
+        "note": "The Serbian couplet is conspicuously regional: kuca, kera, kefće, dera. Popović ridicules the colloquial word choice and easy rhyme of kera/dera."
+      },
+      {
+        "term": "couleur locale",
+        "note": "French for local colour: the characteristic speech, customs and details used to give a setting its particular identity. Popović’s reference is ironic because Kalić supplies modern Sombor dialect to a medieval character."
+      },
+      {
+        "term": "Duklja",
+        "note": "A medieval South Slavic polity in the region of present-day Montenegro. Vukan ruled the coastal lands, including Zeta/Duklja."
+      },
+      {
+        "term": "Drenka",
+        "note": "A character in Kalić’s drama, presented as a forester’s daughter fond of Rastko; Popović discusses the playwright’s portrayal rather than documenting a historical relationship."
+      },
+      {
+        "term": "Ana",
+        "note": "Stefan Nemanja’s wife, known in monastic tradition as Anastasia; the play depicts her as the mother of Rastko."
+      },
+      {
+        "term": "runs ahead of the shafts",
+        "note": "The idiom trči pred rudu, literally running ahead of the carriage shaft, means acting ahead of the appropriate time, taking matters prematurely."
+      },
+      {
+        "term": "Holy Mountain",
+        "note": "Sveta Gora, Mount Athos in northern Greece, a major centre of Eastern Orthodox monasticism. Rastko became a monk there under the name Sava."
+      },
+      {
+        "term": "hermits",
+        "note": "Serbian pustinjaci, monks who lead a solitary or ascetic life; the term need not imply a literal geographical desert."
+      },
+      {
+        "term": "spiritual father",
+        "note": "A form of address for a monk or spiritual guide (duhovnik)."
+      },
+      {
+        "term": "Dositej would have embraced him",
+        "note": "Dositej’s writings contain criticism of monastic life, following his personal experience as a monk. The reference is humorous, contrasting his Enlightenment outlook with the saintly Rastko."
+      },
+      {
+        "term": "Grand Župan",
+        "note": "Veliki župan, the medieval title of the principal ruler of Raška, roughly “grand prince” or “grand chief”; not the same as “king.”"
+      },
+      {
+        "term": "spectacles yet",
+        "note": "Popović points to the apparently modern domestic diction and accessories Kalić assigns to the medieval ruler. His tone is deliberately sarcastic."
+      },
+      {
+        "term": "Gypsy women with their fortune-telling",
+        "note": "The Serbian source uses a now often derogatory name for Romani women, coupled with an ethnic stereotype. The quotation documents the play’s diction and Popović’s criticism, not the translator’s endorsement."
+      },
+      {
+        "term": "tarde venientibus ossa",
+        "note": "Latin proverbial phrase, “bones for the latecomers,” aptly reflected in the verse about an empty plate."
+      },
+      {
+        "term": "bourgeois fashion",
+        "note": "Purgerski, from German Bürger, suggests petit-bourgeois domestic ease. The contrast with a medieval grand prince is deliberate."
+      },
+      {
+        "term": "Don't peel the bark",
+        "note": "The original ne guli kore, biće još gore is a rhyming colloquial rebuke, whose incongruity is central to Popović’s criticism. The translation keeps the image rather than inventing an unrelated English rhyme."
+      },
+      {
+        "term": "I humbly beg to ask",
+        "note": "Molim pokorno, a formula of deferential Habsburg-era politeness, comparable to German gehorsamst bitten; Popović calls it Kalić’s homeland diction."
+      },
+      {
+        "term": "Daddy",
+        "note": "The play uses babo as a colloquial address to one's father (printed with an accent in Sava’s speech); the equivalent English familial register is intentional."
+      },
+      {
+        "term": "kalpak",
+        "note": "A traditional hat or cap; the dramatist’s combination of a kalpak and long yellow gloves is among the details Popović uses to ridicule the characterization."
+      },
+      {
+        "term": "koljivo",
+        "note": "Boiled wheat prepared for Orthodox memorial or other religious observances, here forming part of the mourning arrangements."
+      },
+      {
+        "term": "our present age",
+        "note": "The wording in Vukan's verse is conspicuously like that of a modern rationalist dismissing superstition. Popović mocks the anachronism."
+      },
+      {
+        "term": "Sava",
+        "note": "Rastko’s monastic name. Sava was later the first archbishop of the autocephalous Serbian Orthodox Church."
+      },
+      {
+        "term": "I strictly require",
+        "note": "A stage direction quoted from Kalić, not an instruction from Popović. The critic contrasts the author’s insistence on solemnity with the banal dialogue."
+      },
+      {
+        "term": "bagpipes",
+        "note": "Gajde, a traditional wind instrument. Popović highlights the incongruity of such a scene of domestic celebration after the solemn recognition."
+      },
+      {
+        "term": "a dozen",
+        "note": "Tuce, a colloquial term meaning twelve. Ana’s reply therefore implies nine children."
+      },
+      {
+        "term": "papal envoy",
+        "note": "Vukan had connections with the papacy and Hungary; the episode of a coronation and conversion is here an account of Kalić’s dramatic construction, not a precise historical reconstruction."
+      },
+      {
+        "term": "market gardener",
+        "note": "Bostandžija, a grower of melons or garden vegetables. The familiar saying about teaching a gardener cucumbers is comically incongruous in the solemn prelate’s speech."
+      },
+      {
+        "term": "Sorgocija",
+        "note": "A character named in the historical drama as the Hungarian king’s envoy; the review supplies no further evidence for the identity behind the character."
+      },
+      {
+        "term": "extra Hungariam non est vita",
+        "note": "Latin, “there is no life outside Hungary.” Popović notes that Kalić prints the saying in Cyrillic even though he himself quotes it in Latin script."
+      },
+      {
+        "term": "Hungarian women",
+        "note": "Part of Kalić’s caricature of the Hungarian envoy. The repeated stereotypes of wine, hospitality and waxed moustaches are quoted to criticize the lack of credible period characterization."
+      },
+      {
+        "term": "grey",
+        "note": "Serbian čilaš, a grey or dapple-grey horse; the translator retains the horse’s colour, rather than treating the term as its name."
+      },
+      {
+        "term": "waxed moustaches like awls",
+        "note": "The original ufitiljene (уфитиљене) suggests carefully twisted, pointed moustaches. The detail belongs to the play’s caricatured characterization."
+      },
+      {
+        "term": "Raška",
+        "note": "A medieval Serbian region and central polity governed by the Nemanjić rulers, rendered by its Serbian geographical name."
+      },
+      {
+        "term": "Scylla and Charybdis",
+        "note": "The two hazards of Greek myth, commonly invoked as a metaphor for a dangerous passage between opposing perils."
+      },
+      {
+        "term": "along those lines",
+        "note": "Popović’s sarcasm targets the supposedly medieval ruler’s modern political and bureaucratic phrasing (u tom pravcu)."
+      },
+      {
+        "term": "with Hungarian assistance",
+        "note": "Vukan displaced his brother Stefan in the early thirteenth century with Hungarian support; the dialogue about their struggle is presented in the play and ridiculed as an imagined scene."
+      },
+      {
+        "term": "furniture",
+        "note": "The bathos of a dynastic struggle reduced to rearranging furniture and the practicalities of moving house is the culmination of the critic’s argument against Kalić’s dramatic characterization."
+      },
+      {
+        "term": "the moustache too",
+        "note": "A deliberately petty, sarcastic final flourish. Popović’s apparent compliments from section II should be read in the context of his consistently ironic criticism."
+      },
+      {
+        "term": "Srpski književni glasnik, XVIII, 1907",
+        "note": "The Serbian Literary Herald is cited by the 1919 collection as the earlier source. The original review Rastko (Sava Nemanjić), 1907, vol. XVIII, pp.386–391, begins with direct criticism of the play and is substantively different from the 1919 version, which adds biography and memorials after Kalić’s 1909 death. Facsimile: https://pretraziva.rs/show/srpski-knjizevni-glasnik/1907-01-01/407."
+      }
+    ]
   },
   {
     "id": "T270",
@@ -28017,17 +29437,938 @@
     "bytes": 6249,
     "sha256": "aea3bc1ba6a3edef1b731e00ee39e33ee879dc0263176215cac0e4a23acd1236",
     "sr_path": "corpus/sr/T104.txt",
-    "en_path": null,
-    "translation_status": "in_progress",
+    "en_path": "corpus/en/T104.txt",
+    "translation_status": "complete",
     "source_sha256": "aea3bc1ba6a3edef1b731e00ee39e33ee879dc0263176215cac0e4a23acd1236",
     "editorial_status": "manual_transcription_pending_second_collation",
-    "editorial_note": "All 51 pages manually transcribed; selected second comparison and 15 corrections. Historical glyph uncertainties documented; no English publication until complete.",
+    "editorial_note": "All 51 pages manually transcribed; selected second comparison and 15 corrections. Historical glyph uncertainties documented; complete English working translation now available.",
     "sr_reading_path": "corpus/sr_reading/T104.txt",
     "reading_sha256": "2983768fbb5dbd5b5b4b5eaf7a19f022790029167146ff6a8c7eeace00358270",
     "reading_words": 20417,
     "reading_source_url": "https://archive.org/details/skupljenigramati01karauoft",
     "reading_scope": "Complete provisional reading transcribed from all 51 pages of the 1894 collected edition, including all eleven author notes and six historical prayer specimens. Selected second collation focused on historic glyphs and two-column examples; the 1817 first printing has not been compared. The 1894 editorial apparatus is separate. Rare dialectal forms and original type (especially decimal i, superscripts and medieval prayer glyphs) retain limited uncertainties; consult the cited facsimile for exact diplomatic quotation. Independent specialist review pending.",
-    "reading_scope_sr": "Целовит привремени препис свих 51 страна из сабраних списа 1894. године, са свих 11 ауторских напомена и шест историјских примера молитве. Изабране стране поново проверене, нарочито историјска слова и двостубачни примери. Првотисак из 1817. није упоређен; поједина ретка дијалекатска слова и ознаке остају несигурни. За дослован цитат проверити факсимил; стручна редактура предстоји."
+    "reading_scope_sr": "Целовит привремени препис свих 51 страна из сабраних списа 1894. године, са свих 11 ауторских напомена и шест историјских примера молитве. Изабране стране поново проверене, нарочито историјска слова и двостубачни примери. Првотисак из 1817. није упоређен; поједина ретка дијалекатска слова и ознаке остају несигурни. За дослован цитат проверити факсимил; стручна редактура предстоји.",
+    "title_en": "Second Serbian Review: Ljubomir in Elysium",
+    "translation_source_sha256": "2983768fbb5dbd5b5b4b5eaf7a19f022790029167146ff6a8c7eeace00358270",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against the source-compared Serbian text. Contextual annotations provided for English readers. Independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "Granny Smilana",
+        "note": "The opening maxim attributed to Pavle Kengelac recurs at the close of Vuk’s entire review. The figure of Granny Smilana stands sarcastically for arbitrary rules of writing, not an identified grammarian."
+      },
+      {
+        "term": "Archimandrite Kengelac",
+        "note": "Pavle Kengelac (1766–1834), Serbian Orthodox clergyman and author of Estestvoslovije, a work on natural science. Vuk quotes its preface in the original mixed learned register."
+      },
+      {
+        "term": "MILOVAN VIDAKOVIĆ",
+        "note": "Serbian author and educator (1780–1841), among the earliest Serbian novelists. The 1814 first part and 1817 second part of Ljubomir u Elisiumu are both reviewed in this essay."
+      },
+      {
+        "term": "LJUBOMIR IN ELYSIUM",
+        "note": "The title of Vidaković’s sentimental historical novel Ljubomir u Elisiumu, first part 1814. Elysium is the classical name for a blessed abode; in the novel it is an estate."
+      },
+      {
+        "term": "Buda",
+        "note": "Buda (Budim), the historical city opposite Pest, now part of Budapest. The book was printed at the University Press."
+      },
+      {
+        "term": "octavo",
+        "note": "A historical book format, in which a printing sheet is folded into eight leaves. The original bibliographic notation is 8°."
+      },
+      {
+        "term": "Schlözer",
+        "note": "August Ludwig von Schlözer (1735–1809), German historian and scholar, cited as an example of a writer who welcomed criticism."
+      },
+      {
+        "term": "Wieland or Goethe",
+        "note": "Christoph Martin Wieland (1733–1813) and Johann Wolfgang von Goethe (1749–1832), prominent German writers. Vuk sarcastically depicts Vidaković as claiming comparable literary standing."
+      },
+      {
+        "term": "mons Haemus",
+        "note": "Latin name for the Balkan mountain range, Stara Planina. Vuk questions the geography and itinerary of the ostensibly medieval novel."
+      },
+      {
+        "term": "palina",
+        "note": "A word Vidaković uses for rakija, a distilled spirit. Vuk later discusses this coinage critically in the linguistic section of the review."
+      },
+      {
+        "term": "ducats",
+        "note": "A historical gold coin. Vuk argues that Vidaković's stated sum is implausibly large; this is the critic’s assertion, not a verified medieval land-price estimate."
+      },
+      {
+        "term": "Rousseau",
+        "note": "Jean-Jacques Rousseau (1712–1778), Swiss-born philosopher and author of Émile, ou De l’éducation (1762). The review detects Rousseau’s educational ideas in the medieval hero’s programme."
+      },
+      {
+        "term": "that is Serbian for you!",
+        "note": "Vuk’s sarcastic comment aims at the hybrid Slavonic-Serbian language of the quoted text, not the merely religious content. The English translation cannot fully reproduce the lexical and grammatical contrast; compare the source in the split reader."
+      },
+      {
+        "term": "Larissa",
+        "note": "A city in Thessaly. Its setting is central to Vidaković’s fictional education and romance episodes."
+      },
+      {
+        "term": "mathesis",
+        "note": "A learned Greek-derived term for mathematical science or knowledge. Its list of school subjects is part of Vidaković's narrative criticized by Vuk."
+      },
+      {
+        "term": "Šokac",
+        "note": "Historically a name for Catholic South Slavs in Slavonia, Bačka and neighbouring regions. Vuk uses it derisively to criticize portrayed kneeling customs; the generalization reflects his polemical historical viewpoint."
+      },
+      {
+        "term": "iconostasis",
+        "note": "The partition or screen bearing icons in an Orthodox church. The review challenges Vidaković’s portrayal of kneeling in private devotion; actual Orthodox practice varies."
+      },
+      {
+        "term": "Dušan",
+        "note": "Stefan Uroš IV Dušan (r.1331–1355), Serbian king, subsequently emperor. The plot places him in the fourteenth century; Vuk repeatedly points out narrative anachronisms."
+      },
+      {
+        "term": "coffee",
+        "note": "Vuk states that coffee first came to Europe in 1652. This is his historical claim; Ottoman coffee consumption and earlier European encounters with coffee complicate the chronology."
+      },
+      {
+        "term": "firesteels",
+        "note": "The four firesteels (ocila) accompanying a cross, associated with heraldic imagery in the Serbian tradition. The review is about the novel's portrayal, not the historical authenticity of its detailed emblem."
+      },
+      {
+        "term": "Uroš",
+        "note": "Stefan Uroš V (1336/37–1371), son and successor of Dušan. The fictional scene concerns his childhood."
+      },
+      {
+        "term": "Athos",
+        "note": "Mount Athos, a monastic peninsula in northeastern Greece, with the Serbian Hilandar monastery."
+      },
+      {
+        "term": "Čupić",
+        "note": "Stojan Čupić (1765–1815), leader of the First Serbian Uprising. The comparison with blind Filip alludes to a more recent Serbian story involving the epic singer Filip Višnjić (1767–1834)."
+      },
+      {
+        "term": "Parmenion",
+        "note": "The teacher in the novel. Vuk ridicules Vidaković’s inconsistent depiction of his erudition and language and the anachronism of the education scene."
+      },
+      {
+        "term": "professor of philosophy",
+        "note": "The author's original note [3] ridicules the existence of teachers in fourteenth-century Athens. Its broad historical claim is Vuk’s polemical view, not a scholarly conclusion about all education after Justinian."
+      },
+      {
+        "term": "Hellene",
+        "note": "Greek; in Vidaković’s passage Parmenion is initially portrayed as an unrivalled Hellene, but his identity and language are later described differently."
+      },
+      {
+        "term": "Некемъ да пойдемъ сто имасъ браду!",
+        "note": "The novel imitates a foreigner's Serbian speech; Vuk attacks the inconsistency of the intended pronunciations. This excerpt preserves the unusual original Cyrillic orthography."
+      },
+      {
+        "term": "дчаномъ, душо",
+        "note": "The former is a term of endearment borrowed from Turkish canım (“my soul, my dear”), the latter Serbian for “my soul/dear.” The critic contrasts their sibilant spellings with the novel’s imitation of a speaker unable to pronounce š."
+      },
+      {
+        "term": "kum",
+        "note": "The term has ritual-kinship meanings, including godfather or wedding sponsor. Kuma is the feminine counterpart. The critic cites a bawdy joke about this relationship."
+      },
+      {
+        "term": "Cyril",
+        "note": "Kyrill, the deceased fictional fiancé of Melissa; not Cyril the missionary, who is mentioned later in the essay."
+      },
+      {
+        "term": "Сто е то дчаномъ?",
+        "note": "The printed quotation mimics an imperfect speaker’s pronunciation of Serbian. The source’s inconsistent distinctions between s and š are central to the critic’s objection."
+      },
+      {
+        "term": "Како да ме не познаесъ море?",
+        "note": "The forms познаесъ (instead of познаешъ) and море (an emphatic vocative interjection) are reproduced from the novel’s dialogue."
+      },
+      {
+        "term": "Albanian",
+        "note": "Vuk objects to the inconsistency in the narrative, which first presents Parmenion as an unrivalled Greek (Hellene) but afterwards tells us he is Albanian. The argument belongs to a polemic about literary language, not a general characterization of Albanian speakers."
+      },
+      {
+        "term": "hajduks",
+        "note": "Outlaws or irregular fighters in Balkan history, often idealized as heroic opponents of Ottoman authority in oral epic. In this fictional incident they are opponents of the protagonists."
+      },
+      {
+        "term": "kamilavka",
+        "note": "A cylindrical clerical headdress (kamilavkion/kamilavka) in Eastern Orthodox tradition. Vuk disputes the costume attributed to nuns; practices differ across periods and churches."
+      },
+      {
+        "term": "abbess",
+        "note": "Female head of a convent, Serbian igumanija; the novel’s abbess is subsequently identified as Kosara."
+      },
+      {
+        "term": "Pladič [Пладичь]",
+        "note": "Vuk calls attention to Vidaković's inconsistent spelling of the same name, Пладичь and Пладить, rendered here with the original forms in brackets."
+      },
+      {
+        "term": "distaff",
+        "note": "A spindle-related implement used to hold unspun fibre; the novel’s character makes it a symbol of women's domestic work, reflecting historical gender roles."
+      },
+      {
+        "term": "delibaša",
+        "note": "An Ottoman title for the commander of the delije, irregular cavalry. Vuk sarcastically compares the fictional medieval legal sanctuary with a contemporary Ottoman military context."
+      },
+      {
+        "term": "delije",
+        "note": "Ottoman irregular cavalrymen, literally “daring” or “mad” warriors (Turkish deli). Vuk’s comparison is a satirical objection to the novel's legal logic."
+      },
+      {
+        "term": "istočnik",
+        "note": "The learned Slavonic form for a spring or source. Vuk contrasts it with the illustration's label izvlečnik (извлечникъ), an unusual form confirmed in the 1894 print but whose precise intended meaning is not clear."
+      },
+      {
+        "term": "увида",
+        "note": "An unusual historical word in the quoted text, here provisionally interpreted as a spy or scout; spelling kept in brackets."
+      },
+      {
+        "term": "“commander of a thousand”",
+        "note": "A literal rendering of the author’s historical term тысящникъ (tysiashchnik), a commander of a thousand men."
+      },
+      {
+        "term": "Šokica",
+        "note": "Feminine counterpart of Šokac. Vuk employs the word in a sarcastic contrast between Catholic and Serbian Orthodox customs; the author’s claim of universal practice is historically situated."
+      },
+      {
+        "term": "convent of maidens",
+        "note": "Literal rendering of дѣвическїй монастырь, a women’s monastery or convent. Kosara has remained there without having formally taken monastic vows."
+      },
+      {
+        "term": "dolamas",
+        "note": "Dolama, a long or short coat from the Ottoman clothing tradition, here described as part of the ornate attire."
+      },
+      {
+        "term": "kalpaks",
+        "note": "Kalpak, a high cap or hat, often fur-lined or decorated, traditionally worn in various Balkan and Eurasian settings."
+      },
+      {
+        "term": "čelenkas",
+        "note": "Čelenka, an ornament on the headgear of a warrior, sometimes a feathered or metal distinction; Vuk's remark on how it was earned is his historical assertion."
+      },
+      {
+        "term": "kolo",
+        "note": "A traditional South Slavic circle dance."
+      },
+      {
+        "term": "stari svat",
+        "note": "A principal member of the traditional Serbian wedding party, often the senior wedding sponsor. The kum is another formal ritual sponsor. These terms refer to roles that vary across regions."
+      },
+      {
+        "term": "dodola",
+        "note": "The participant in a traditional rain-invoking rite, often a girl decked with leaves or flowers. Vuk ridicules the novel's description of a similarly decorated host at a wedding."
+      },
+      {
+        "term": "season of meat-eating",
+        "note": "Mesojeđe, a season of permitted meat consumption as opposed to a period of fasting, especially the festive time before Lent."
+      },
+      {
+        "term": "Dobrovský",
+        "note": "Josef Dobrovský (1753–1829), Czech philologist and foundational Slavist. The review later engages Vidaković's appeal to his linguistic authority."
+      },
+      {
+        "term": "Shishkov",
+        "note": "Aleksandr Semyonovich Shishkov (1754–1841), Russian statesman and writer, known for advocating a literary language grounded in established Slavic traditions."
+      },
+      {
+        "term": "Rumyantsev",
+        "note": "Nikolai Petrovich Rumyantsev (1754–1826), Russian statesman, patron of scholarship and collector of historical manuscripts."
+      },
+      {
+        "term": "Baron Zois",
+        "note": "Žiga (Sigismund) Zois (1747–1819), Slovenian Enlightenment patron of scholarship and literature, based in Ljubljana, then also known as Laibach."
+      },
+      {
+        "term": "Vater at Königsberg",
+        "note": "Johann Severin Vater (1771–1826), German linguist and biblical scholar, who taught at Königsberg."
+      },
+      {
+        "term": "Bačka",
+        "note": "A region now divided between Serbia and Hungary, in the Habsburg monarchy in Vuk's day. The writer contrasts local varieties of wedding customs."
+      },
+      {
+        "term": "Syrmia",
+        "note": "Srem, the region between the Danube and Sava rivers, then within Habsburg territory."
+      },
+      {
+        "term": "Dositej and Relković",
+        "note": "Dositej Obradović (c.1739–1811), Serbian Enlightenment writer, and Matija Antun Relković (1732–1798), Croatian writer and reformer, were critical of traditional practices they regarded as superstitious."
+      },
+      {
+        "term": "law, language and customs",
+        "note": "Zakon, jezik i običaji, the three “sacred” features of national identity in Vuk's account. Zakon can also denote the religious law or confession."
+      },
+      {
+        "term": "badnjaks",
+        "note": "Badnjak, a Christmas Eve log or oak branch used in household ritual. Vuk lists its burning among the popular customs he defends."
+      },
+      {
+        "term": "česnica",
+        "note": "Serbian ceremonial Christmas bread, often containing an object or coin and shared among household members."
+      },
+      {
+        "term": "ritual first visit",
+        "note": "Polaženje, the ritual visit to a household at a seasonal feast, traditionally expected to bring prosperity."
+      },
+      {
+        "term": "kiss of peace",
+        "note": "Mirbožiti se, to greet and exchange ritual embraces or kisses at Christmas with a formula proclaiming peace and Christ's birth."
+      },
+      {
+        "term": "ring game",
+        "note": "Igrati se prstena, a traditional guessing or hiding game involving a ring, played as a winter amusement."
+      },
+      {
+        "term": "White Week",
+        "note": "Bijela nedjelja, the week before the beginning of Great Lent (Cheesefare Week), associated with folk festivities and games."
+      },
+      {
+        "term": "Palm Sunday",
+        "note": "Cvijeti, the Sunday before Easter; ranilo refers to rising early, often associated with the ritual songs and practices of the spring season."
+      },
+      {
+        "term": "knocking red and painted eggs",
+        "note": "The Easter custom of tapping one dyed egg against another to see whose shell remains unbroken; celebrated in varied forms in Orthodox and other Christian traditions."
+      },
+      {
+        "term": "lovage",
+        "note": "Selen, the aromatic herb Levisticum officinale, used in some traditional Saint George's Day bathing rituals."
+      },
+      {
+        "term": "Saint George's Day",
+        "note": "Đurđevdan, an important spring feast celebrated on 23 April by the Julian calendar (6 May in contemporary Gregorian reckoning)."
+      },
+      {
+        "term": "Saint John's flowers",
+        "note": "Ivanjsko cvijeće, flowers associated with the feast of Saint John the Baptist in midsummer, woven into traditional wreaths."
+      },
+      {
+        "term": "communal vow-days",
+        "note": "Zavetine, locally observed patronal or votive religious feast days, often communal events."
+      },
+      {
+        "term": "crosses and processions",
+        "note": "Nosenje krsta and litije, religious processions involving a cross, especially on local festivals or for communal protection."
+      },
+      {
+        "term": "babine",
+        "note": "A traditional observance surrounding childbirth and the period following a birth, including visits, hospitality and care of mother and child."
+      },
+      {
+        "term": "give the apple",
+        "note": "Dati jabuku, a traditional gesture of betrothal. The fruit can function as a token of agreement or a formal proposal."
+      },
+      {
+        "term": "plaiting wreaths of them",
+        "note": "Vuk's list of customs covers the festive cycle from Christmas to midsummer, as well as family and communal observances. His argument is the social necessity of festival and communal recreation, not a recommendation that every historical rite be practised today."
+      },
+      {
+        "term": "Plato the philosopher",
+        "note": "Plato (c.427–347 BCE), ancient Greek philosopher. Vuk objects to Vidaković's assignment of familiar classical Greek names to fictional medieval characters."
+      },
+      {
+        "term": "Pelopidas the general",
+        "note": "Pelopidas (d. 364 BCE), a Theban leader of the fourth century BCE. The fictional character Pelopida in Vidaković's novel is a different person."
+      },
+      {
+        "term": "Ты кушь!",
+        "note": "A printed, unusual command in the quoted speech, probably “you be silent!” or “hush!” The original form is left unchanged because the precise archaic spelling and sense are uncertain."
+      },
+      {
+        "term": "парче",
+        "note": "Serbian “piece,” a loanword via Turkish parça. Vuk asks why Pelopida, presented as Greek, uses this rather than комадъ (komad)."
+      },
+      {
+        "term": "пезевенкъ",
+        "note": "A coarse historical insult borrowed from Ottoman Turkish pezevenk, meaning a pimp or procurer; retained in the source alongside the English rendering."
+      },
+      {
+        "term": "лепъ",
+        "note": "Ekavian form lep (beautiful), contrasted with Herzegovinian Ijekavian лїепъ (lijep) and Vidaković’s archaic spelling лѣпъ. The contrast matters to Vuk’s criticism of dialect inconsistency."
+      },
+      {
+        "term": "Savine",
+        "note": "A place in the fictional geography of the novel. Vuk regards the welcoming ceremony as anachronistic, probably derived from foreign literary models."
+      },
+      {
+        "term": "Savinac",
+        "note": "The named water or place of the fictional outing near Savine, not independently identified here."
+      },
+      {
+        "term": "votive lamp",
+        "note": "Kandilo, an oil lamp kept burning before icons or in churches and devotional spaces."
+      },
+      {
+        "term": "weaker sex",
+        "note": "A conventional expression from the period's sentimental and moral literature. The dialogue's assumptions about gender, sexuality and propriety are historical, not endorsed."
+      },
+      {
+        "term": "kyr Nastas",
+        "note": "Kir or kyr, from Greek kyrios, “sir” or “master,” a term of address historically used among Greeks and in the Balkans."
+      },
+      {
+        "term": "Lazar Grebljanović",
+        "note": "The source prints this spelling, not the modern Hrebeljanović. The novel appears to allude to Prince Lazar, the historical Serbian ruler (c.1329–1389); Vuk treats the portrayal as part of the novel."
+      },
+      {
+        "term": "Tatars",
+        "note": "Medieval and early modern European writers used “Tatars” for various peoples of the Eurasian steppe. The triumph narrated here belongs to Vidaković's fictional plot, not a verified historical account."
+      },
+      {
+        "term": "отъ велможевъ",
+        "note": "Vidaković's irregular genitive plural construction (“from magnates”); Vuk's criticism concerns the morphology of the form and inconsistent linguistic rules."
+      },
+      {
+        "term": "Wheeled carriages",
+        "note": "Vuk contrasts the novel's picture with his understanding of Herzegovina's terrain and transport; a satirical historical observation, not absolute evidence that no wheeled vehicles existed there."
+      },
+      {
+        "term": "Most Honourable Soul",
+        "note": "The recurring phrase честнѣйша душа is applied ironically by Vuk to the novel's widow Mara, in view of her subsequent conduct."
+      },
+      {
+        "term": "šapca",
+        "note": "A game mentioned in the historical source as played in Karlovci. The precise rules and local meaning of its name are not established in this edition."
+      },
+      {
+        "term": "Karlovci",
+        "note": "Sremski Karlovci, an important religious and educational centre in Habsburg Syrmia. Čerat and Magarčevo Brdo are named local areas."
+      },
+      {
+        "term": "Prater and in the Augarten",
+        "note": "Two public recreation areas of Vienna, cited by Vuk as contemporary settings for scenes he finds anachronistically transplanted into medieval Serbia."
+      },
+      {
+        "term": "little rose",
+        "note": "Ružica literally means “little rose”; Svetozar's antithesis between her name and a stinging nettle is a play on words."
+      },
+      {
+        "term": "Парїсъ",
+        "note": "Spelling used in the novel for Paris, which Vuk questions by proposing Паризъ, the Serbian adaptation with final z."
+      },
+      {
+        "term": "Veljko Petrović",
+        "note": "Hajduk Veljko Petrović (c.1780–1813), leader of the Serbian uprising, especially associated with the Negotin and Krajina region."
+      },
+      {
+        "term": "Field Marshal Kamensky",
+        "note": "Russian commander referred to by Vuk in the anecdote of the returned sabre; likely Nikolai Kamensky (1776–1811), commander of Russian forces in the Balkan theatre in 1810–11. The account is preserved as Vuk tells it."
+      },
+      {
+        "term": "Karađorđe",
+        "note": "Đorđe Petrović (1762–1817), leader of the First Serbian Uprising. “Alexander” in the same passage refers to the Russian emperor Alexander I."
+      },
+      {
+        "term": "Mon Ami",
+        "note": "French mon ami (“my friend”), the name or nickname of Vidaković's fictional French character. The critic points to the implausibility of his role in the medieval setting."
+      },
+      {
+        "term": "snuffbox",
+        "note": "A container for powdered tobacco, known as burmut in Serbian usage. The scene is one of several material-culture anachronisms criticized by Vuk."
+      },
+      {
+        "term": "tobacco was brought from America to Europe in 1530",
+        "note": "Vuk's stated date is retained. Tobacco reached Europe through contacts with the Americas from the late fifteenth century, while its wider diffusion and snuff use developed over subsequent decades; the date is not definitive."
+      },
+      {
+        "term": "unlängst, nuper",
+        "note": "German and Latin respectively, both meaning “recently,” used to contrast Vidaković's skoro with “quickly” in the quoted sentence."
+      },
+      {
+        "term": "Genius",
+        "note": "From classical Latin genius, a tutelary or personal guardian spirit; part of the novel's supernatural plot device."
+      },
+      {
+        "term": "Novak",
+        "note": "Here Vuk asks whether the fictional character is the same as Starina Novak, the celebrated South Slavic epic hajduk associated with Romanija, and his kinsmen Grujica and Radivoje."
+      },
+      {
+        "term": "Relja Krilatica",
+        "note": "A figure of South Slavic heroic song, sometimes called Relja of Pazar or the Winged Relja. Vuk juxtaposes an epic figure and the name of a more recent local character."
+      },
+      {
+        "term": "Aleksa Relja",
+        "note": "A local figure referred to by Vuk as “the Serbian Diogenes,” apparently a contemporary or near-contemporary of Zemun and Belgrade. The exact identification has not been independently established."
+      },
+      {
+        "term": "замокъ",
+        "note": "A word for a castle, used in Vidaković's prose and quoted sarcastically by Vuk. It differs from the ordinary dvor (“court” or “residence”)."
+      },
+      {
+        "term": "Congreve",
+        "note": "William Congreve (1772–1828), associated with an early nineteenth-century military rocket; Vuk's comparison is an example of a modern technology anachronistically placed in the medieval fiction."
+      },
+      {
+        "term": "the Serbian Diogenes",
+        "note": "A humorous comparison with the ancient Greek Cynic philosopher Diogenes, rather than a formal title."
+      },
+      {
+        "term": "illustration",
+        "note": "The review repeatedly compares narrative descriptions with illustrations in the book, identifying contradictions between characters’ positions, ages and appearance."
+      },
+      {
+        "term": "зеленку",
+        "note": "The epithet for a horse whose coat is zelen, a grey or greyish-green shade in Serbian horse terminology. The English rendering is approximate."
+      },
+      {
+        "term": "Iliad",
+        "note": "Homeric epic recounting the Trojan War. Vuk ironically parallels the novel's abduction plot to that of Helen, and its characters to Achilles and Odysseus (Ulysses)."
+      },
+      {
+        "term": "Congreve rockets",
+        "note": "The critic's comparison of the novel's projectile technology with early nineteenth-century inventions reinforces his charge of anachronism."
+      },
+      {
+        "term": "Priština",
+        "note": "A town in Kosovo, prominent in medieval Serbian history; the reference to handing Vlajko over to a court belongs to the fictional narrative."
+      },
+      {
+        "term": "гостилницамъ",
+        "note": "An inflected form in the original quotation. Vuk asks whether Vidaković intends the noun to be masculine гостилникъ or feminine гостилница, an example of inconsistent declension."
+      },
+      {
+        "term": "Stolac",
+        "note": "The place named in the novel's letter from Dušan. Vuk refers readers to page 280 of Vidaković’s second part for the imagined imperial letter in full."
+      },
+      {
+        "term": "Nationalität",
+        "note": "German “nationality” or national character. Vuk mocks the reduction of all Serbian cultural identity to a few foods and drinking customs."
+      },
+      {
+        "term": "Wieland's Agathon",
+        "note": "Christoph Martin Wieland’s Geschichte des Agathon (1766–67), an influential German philosophical novel."
+      },
+      {
+        "term": "Amadis, Oberon, Aristippus",
+        "note": "Wieland's poetic and prose works, including Der neue Amadis, Oberon and Aristipp und einige seiner Zeitgenossen. Vuk’s list spans genres rather than adhering strictly to modern classifications of the novel."
+      },
+      {
+        "term": "The Golden Mirror",
+        "note": "Wieland's Der goldne Spiegel oder die Könige von Scheschian (1772), a philosophical and political work in fictional form."
+      },
+      {
+        "term": "The Abderites",
+        "note": "Wieland's Geschichte der Abderiten, a satirical work concerning the follies of the people of Abdera."
+      },
+      {
+        "term": "Goethe's Wilhelm and Werther",
+        "note": "Goethe's Wilhelm Meisters Lehrjahre (1795–96) and Die Leiden des jungen Werthers (1774), central works of German literature."
+      },
+      {
+        "term": "Fénelon's Telemachus",
+        "note": "Les Aventures de Télémaque (1699), an educational novel by François Fénelon, a fictional continuation of the Odyssey concerned with moral and political instruction."
+      },
+      {
+        "term": "Barthélemy's Anacharsis",
+        "note": "Jean-Jacques Barthélemy’s Voyage du jeune Anacharsis en Grèce (1788), a fictional recreation of ancient Greek society."
+      },
+      {
+        "term": "Lesage's Gil Blas and The Devil upon Two Sticks",
+        "note": "Alain-René Lesage's Histoire de Gil Blas de Santillane (1715–35) and Le Diable boiteux (1707), Spanish-inspired satirical fiction."
+      },
+      {
+        "term": "Goldsmith's Vicar of Wakefield",
+        "note": "Oliver Goldsmith's novel The Vicar of Wakefield (1766), concerning the fortunes of a clergyman and his family."
+      },
+      {
+        "term": "Richardson's Clarissa",
+        "note": "Samuel Richardson's epistolary novel Clarissa (1747–48), a major work of sentimental fiction and moral psychology."
+      },
+      {
+        "term": "Fielding's Tom Jones",
+        "note": "Henry Fielding's The History of Tom Jones, a Foundling (1749), an influential comic novel."
+      },
+      {
+        "term": "Sterne's Shandy",
+        "note": "Laurence Sterne's The Life and Opinions of Tristram Shandy, Gentleman (1759–67), a famously digressive and experimental novel."
+      },
+      {
+        "term": "Serbian church at Pest",
+        "note": "The Serbian Orthodox community in Pest was a significant centre of Serbian cultural and literary life in the Habsburg monarchy."
+      },
+      {
+        "term": "его",
+        "note": "Slavonic/Russian pronoun forms are placed side by side with vernacular Serbian equivalents. Vuk's complaint is not that such forms never existed but that Vidaković mixes different grammatical systems without rules."
+      },
+      {
+        "term": "Slavonic language",
+        "note": "In the context of the 1817 debate, Slavonic (Slavenski) refers principally to the learned ecclesiastical or Church Slavonic language, especially as transmitted in its Russian recension. It does not mean all Slavic languages collectively."
+      },
+      {
+        "term": "нѣговъ, нѣга and га",
+        "note": "Historical spellings of njegоv (“his”), njega (“him,” stressed) and ga (“him,” unstressed). Vuk objects to using one learned form in place of distinct Serbian possessive and object pronouns."
+      },
+      {
+        "term": "нѣна or нѣзина",
+        "note": "Historical Serbian forms meaning “her” or “hers” (possessive), contrasted with the learned genitive pronoun ея."
+      },
+      {
+        "term": "Bohemians",
+        "note": "Czechs, then within the Habsburg monarchy. The cited authority is Josef Dobrovský, not a German speaking of Bohemia from outside."
+      },
+      {
+        "term": "Slavonic-Serbian",
+        "note": "Slaveno-Serbian, a mixed literary and written language drawing on the Serbian vernacular, Church Slavonic and Russian vocabulary and morphology. Vuk's attack is a polemical intervention in the historical replacement of that register by a vernacular-based standard."
+      },
+      {
+        "term": "kitchen language",
+        "note": "Kuinski or kujnски language, literally the language of the kitchen; Vidaković’s depreciatory description of ordinary speech is explicitly contested by Vuk."
+      },
+      {
+        "term": "вѣра, лѣпо, нїеси",
+        "note": "The old Cyrillic yat ѣ and sequences of decimal i with е are represented in the source's own orthography. Vuk distinguishes vowel length and dialect reflexes associated with modern Ekavian and Ijekavian forms."
+      },
+      {
+        "term": "grammar schools",
+        "note": "Grammatical schools, historically institutions where Latin or other learned languages were studied through grammatical training; not necessarily equivalent to present-day schools of that name."
+      },
+      {
+        "term": "theological seminary",
+        "note": "The Orthodox seminary (Bogoslovija) at Sremski Karlovci, a major centre of Serbian ecclesiastical education founded in the Habsburg period."
+      },
+      {
+        "term": "gymnasium",
+        "note": "A higher preparatory or secondary school in the Central European educational tradition, not a sports facility."
+      },
+      {
+        "term": "тркъ, крвъ, гркъ, трнъ, дрво, грмъ",
+        "note": "Examples of syllabic r or consonant clusters, contrasted with Vidaković's forms inserting written vowels. The orthographic final hard signs come from the historical witness and are unrelated to modern Serbian spelling."
+      },
+      {
+        "term": "умегкшаймо",
+        "note": "The intentionally retained mixed spelling in Vidaković’s formulation “let us soften.” Vuk makes fun of its unwieldy cluster of letters."
+      },
+      {
+        "term": "Rács",
+        "note": "Historical Hungarian and neighbouring usage for Serbs (Rác, Rašanin). The essay lists ethnonyms to discuss their derivation, not to specify current political or ethnic categories."
+      },
+      {
+        "term": "Carniolans",
+        "note": "Inhabitants of the historical Habsburg land of Carniola, principally in present-day Slovenia."
+      },
+      {
+        "term": "меникаръ, тебикаръ, нѣмукаръ, себикаръ",
+        "note": "Regional extended dative pronoun forms, approximately “to me,” “to you,” “to him,” “to oneself,” with additional emphatic or colloquial suffixes. Vuk later defends their possible aesthetic usefulness."
+      },
+      {
+        "term": "Tamiš",
+        "note": "A river in the historical Banat, now flowing through Romania and Serbia. The quoted phrase illustrates regional case usage."
+      },
+      {
+        "term": "продье, but пройде",
+        "note": "Competing historical spellings of a verb of motion meaning “go past/pass.” Their irregularities are discussed again under point 16."
+      },
+      {
+        "term": "Šumadija",
+        "note": "A district in central Serbia, one of the regions Vuk names in his survey of living vernacular speech."
+      },
+      {
+        "term": "Levač and Temnić",
+        "note": "Neighbouring regions of central Serbia, cited for their regional case forms."
+      },
+      {
+        "term": "Resava",
+        "note": "Geographical region of Serbia associated with a dialect that Vuk contrasts with other Serbian regional forms."
+      },
+      {
+        "term": "Karanovac",
+        "note": "Historical name of the city now called Kraljevo."
+      },
+      {
+        "term": "of the Greek rite",
+        "note": "Grčkog zakona refers to Eastern Orthodox Christian confession, not Greek ethnicity. Vuk’s categories throughout the regional survey belong to early nineteenth-century ethnolinguistic discourse, not current classifications of peoples or identities."
+      },
+      {
+        "term": "Bosnians",
+        "note": "Bošnjaci in the source, here a historical geographic name for inhabitants of Bosnia in Vuk’s comparative survey. It should not be taken to resolve contemporary Bosniak, Croat, Serb or other national identities."
+      },
+      {
+        "term": "nahiye",
+        "note": "Ottoman territorial-administrative subdivision (Turkish nahiye), used in the historical description of Serbian districts."
+      },
+      {
+        "term": "opanci",
+        "note": "Traditional South Slavic leather footwear, usually low shoes with a characteristic woven or curved construction."
+      },
+      {
+        "term": "я имамъ таковый вкусъ",
+        "note": "“I have such a taste,” Vidaković's justification for his linguistic choices that Vuk repeatedly ridicules."
+      },
+      {
+        "term": "кусъ",
+        "note": "Literally shortened, docked or truncated. Vuk toys with the sequence вкусъ (“taste”) and кусъ. The further wordplay on туне and куне refers to the fictional dialogue and is preserved without speculative expansion."
+      },
+      {
+        "term": "Adelung's dictionary",
+        "note": "Johann Christoph Adelung (1732–1806), German grammarian and lexicographer. Vuk refers to his dictionary's second part and page 1812 in the edition he had in mind."
+      },
+      {
+        "term": "Tasso",
+        "note": "Torquato Tasso (1544–1595), Italian poet. Vuk associates literary Italian with the cultivation of Florentine speech; this is an early historical argument rather than a complete account of Italian standardization."
+      },
+      {
+        "term": "ѣ",
+        "note": "The historic letter yat, used in Church Slavonic and pre-reform Serbian texts to represent an earlier Slavic vowel. Vuk differentiates its reflexes, with the exact manuscript/print typography approximated in Unicode where necessary."
+      },
+      {
+        "term": "їе",
+        "note": "Historical spelling for the sequence ie/ije; the author explicitly relates the pronunciation to syllable length. The notation precedes the later standardized Cyrillic system."
+      },
+      {
+        "term": "дь",
+        "note": "An old digraph for a palatalized d, used by Vuk in examples where modern orthography may use ђ, дј, or other forms depending on context."
+      },
+      {
+        "term": "this empire",
+        "note": "The Habsburg Monarchy, within which Vuk was writing; Serbia, Bosnia and Herzegovina were in different political circumstances in 1817. The comparison concerns historical educational and economic conditions."
+      },
+      {
+        "term": "primer",
+        "note": "A bukvar, an elementary book for learning letters. The sweeping claim about the absence of Serbian textbooks is part of Vuk’s argument for education in the vernacular."
+      },
+      {
+        "term": "Lessing",
+        "note": "Gotthold Ephraim Lessing (1729–1781), German writer and critic whose command of literary German serves as Vuk's analogy for the grammaticality of ordinary speech."
+      },
+      {
+        "term": "Куколь, гадъ and смрадъ",
+        "note": "Gender examples: Vidaković’s inflections are contrasted with the masculine gender assigned by Vuk to these nouns in the Serbian and Church Slavonic systems."
+      },
+      {
+        "term": "vocative case",
+        "note": "A grammatical case for addressing someone directly. Vuk objects to Vidaković using forms he considers nominative where a vocative is required."
+      },
+      {
+        "term": "сирота",
+        "note": "“Poor person” or “orphan,” treated as a substantive rather than an adjective in the grammatical argument."
+      },
+      {
+        "term": "отецъ нашъ, not отче нашъ",
+        "note": "Literally variants of “Our Father”; the second has the vocative required in Serbian/Slavonic prayer. Vuk's later prayer comparison makes further use of this familiar expression."
+      },
+      {
+        "term": "машетьи главомъ",
+        "note": "The source's examples contrast proposed present adverbial-participle forms with forms derived from the vernacular third-person plural verb. The exact old Cyrillic word forms are retained."
+      },
+      {
+        "term": "infinitive mood",
+        "note": "Naklonenije neopredeljeno, historical grammatical terminology for the infinitive (non-finite basic verb form)."
+      },
+      {
+        "term": "supine",
+        "note": "A traditional Latin non-finite verbal form, included among the principal parts of Latin verbs; amo, amavi, amatum, amare are forms of the verb “to love.”"
+      },
+      {
+        "term": "active past participle",
+        "note": "A traditional description of the Serbian past active participle, including forms in -o/-la/-lo. Vuk stresses that stems cannot be derived by an arbitrary uniform spelling rule."
+      },
+      {
+        "term": "творятъ творе",
+        "note": "Comparative Slavonic and Serbian third-person plural verb forms, illustrating Vuk’s rule concerning verbs whose Church Slavonic endings are -ятъ or -атъ."
+      },
+      {
+        "term": "обраница",
+        "note": "An erroneous or variant form of the word for a carrying-yoke; Vuk derives обравница from рамо (“shoulder”) via обрамница, presenting a historical sound-change argument."
+      },
+      {
+        "term": "мн",
+        "note": "The consonant cluster mn, which Vuk says is alternated in words such as mnogo (mlogo) or tamnica (tavnica). These examples and their proposed derivations are his historical linguistic analysis."
+      },
+      {
+        "term": "месѣцъ",
+        "note": "The competing spellings of “moon/month” illustrate Vuk's criticism that Vidaković confuses older Church Slavonic, Russian and Serbian lexical traditions."
+      },
+      {
+        "term": "рђа, рђаво, зарђа",
+        "note": "Serbian forms meaning rust, bad or badly, and to rust. The critic rejects insertion of a vowel before syllabic r."
+      },
+      {
+        "term": "Dialekt",
+        "note": "German “dialect.” The argument compares selection of a living vernacular as the basis of a literary standard."
+      },
+      {
+        "term": "Saxon dialect",
+        "note": "Vuk’s simplified historical view of German standardization. The development of written High German included multiple regional and scribal traditions; his account is preserved as an analogy in the polemic."
+      },
+      {
+        "term": "Swabian (southern German) dialect",
+        "note": "Swabian is a regional Upper German variety. The claim that it was previously the literary language of all Germans is Vuk’s historical generalization."
+      },
+      {
+        "term": "Athenian dialect",
+        "note": "Attic Greek. The development of Greek literary and eventually Koine usage was more complex than Vuk’s simplified analogy."
+      },
+      {
+        "term": "Dositej",
+        "note": "Dositej Obradović, whose publications in the 1780s promoted the intelligibility of literary expression. Vuk sees them as an opportunity for the rise of a living vernacular literary language."
+      },
+      {
+        "term": "Gospel of Wulfila",
+        "note": "Wulfila (Ulfilas, fourth century), Gothic bishop and translator of scripture; his Gothic Bible is one of the oldest extensive surviving records of a Germanic language."
+      },
+      {
+        "term": "Wulfila’s Lord’s Prayer",
+        "note": "The four numbered historical texts preserve Vuk's transcriptions as printed in 1894, not a modern critical edition. All are versions of the Lord's Prayer. Their shared sense: Our Father in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as in heaven; give us today our daily bread; forgive us our debts as we forgive our debtors; lead us not into temptation, but deliver us from evil."
+      },
+      {
+        "term": "Atta unsar, θu in himinam",
+        "note": "Gothic opening, “Our Father, thou in heaven.” The source employs a theta-shaped glyph for the Germanic dental fricative, here reproduced as θ rather than standardized thorn þ. Several original typographical details remain provisional."
+      },
+      {
+        "term": "The Lord’s Prayer of a monk on the Rhine",
+        "note": "This is one of Vuk's older Germanic witnesses, dated 850 by him. The text is reproduced according to his historical source, not normalized to standard Old High German editions."
+      },
+      {
+        "term": "The Lord’s Prayer in the work of another monk",
+        "note": "This third specimen is dated 890 by Vuk. Names, dates and manuscript identifications are retained as his historical understanding; modern scholarship may date or classify the texts differently."
+      },
+      {
+        "term": "The present-day Lord’s Prayer",
+        "note": "The modern German specimen is modern relative to 1817. The historic spellings Nahme and Uebel are left unchanged."
+      },
+      {
+        "term": "[A — left column]",
+        "note": "Editorial label, not an authorial heading. The 1894 print arranges two invented Gothic-German versions in columns; the first prose introduction has been joined to its corresponding version."
+      },
+      {
+        "term": "[B — right column]",
+        "note": "The second deliberately artificial amalgam of the previous specimens is supplied by Vuk to mock constructing literary language according to arbitrary individual taste."
+      },
+      {
+        "term": "Gothic-German",
+        "note": "Vuk’s satirical analogical construction, combining words and spellings from the four genetic/historical witnesses. It is not a historically spoken language."
+      },
+      {
+        "term": "Ostrog Bible",
+        "note": "The 1581 Ostrog Bible, printed at Ostroh (now in Ukraine), a landmark complete printed Church Slavonic Bible. The source historically describes Ostrog as being “in Russia”; the geopolitical description is Vuk's own."
+      },
+      {
+        "term": "гердный",
+        "note": "The list that follows gives original competing forms with page references in Vidaković’s book. Here, the contrast with грдно illustrates inconsistent use of vowels with consonantal r; a few precise older glyphs remain provisional."
+      },
+      {
+        "term": "жепъ",
+        "note": "The author lists four different spellings of the word for “pocket” (жепъ, джепъ, дчепъ, чебъ) to show inconsistent adaptation of its initial sound."
+      },
+      {
+        "term": "брана instead of капїя",
+        "note": "The former already denotes a kind of harrow or water barrier and the latter a gate. Vuk objects to coinages that ignore existing vernacular meanings."
+      },
+      {
+        "term": "die Thür",
+        "note": "German “door,” in historical spelling. The contrast is with das Thor, German “gate,” also in historical spelling."
+      },
+      {
+        "term": "ракїя",
+        "note": "Rakija, distilled fruit spirit. Vuk claims Indian origin, possibly through association with forms of arrack; modern etymology derives the Balkan word through Ottoman Turkish rakı and ultimately Arabic ʿaraq. His historically printed explanation is preserved."
+      },
+      {
+        "term": "Tóts",
+        "note": "A historical Hungarian term commonly applied to Slovaks and sometimes other Slavic peoples. In this example Vuk refers to speakers using the word pálené for distilled liquor."
+      },
+      {
+        "term": "палено",
+        "note": "A Slovak or related Slavic form associated with burning/distilling, comparable in meaning to German Branntwein. The source preserves Vuk's Cyrillic transcription."
+      },
+      {
+        "term": "Branntwein",
+        "note": "German term for distilled liquor, literally “burnt wine”; Vuk treats it as a parallel to the Slavic expression for distilled spirits."
+      },
+      {
+        "term": "фруштукъ",
+        "note": "A regional loanword from German Frühstück, “breakfast.” Vuk prefers the genuine vernacular доручакъ, rather than Vidaković's coined подручакъ."
+      },
+      {
+        "term": "рѣзнице",
+        "note": "A proposed replacement of маказе (“scissors”), contrasted with the vernacular ножице. This exemplifies Vuk's opposition to unnecessary puristic coinages even while approving the search for appropriate native terms."
+      },
+      {
+        "term": "a Serbian Aristophanes",
+        "note": "Aristophanes (c.446–386 BCE), the Athenian comic playwright; Vuk suggests colloquial regional expressions may have artistic value in comedy."
+      },
+      {
+        "term": "egomet, ipsemet",
+        "note": "Latin emphatic pronouns formed with the particle -met, roughly “I myself,” “he himself.” Vuk compares the function of additional endings or suffixes across languages."
+      },
+      {
+        "term": "farier, amarier",
+        "note": "Archaic Latin infinitival forms, used as additional examples of inherited morphological variants rather than defects requiring reform."
+      },
+      {
+        "term": "дойти, пойти, найти",
+        "note": "Slavonic forms of verbs of motion, contrasted with the vernacular derivatives; Vuk uses Vidaković's own compositional reasoning to show its inconsistency."
+      },
+      {
+        "term": "The Lonely Youth",
+        "note": "Usamljeni junoša (“The Lonely Youth”), another work by Vidaković and the occasion of Vuk’s first Serbian review in 1815."
+      },
+      {
+        "term": "Grammar of the Serbian Language",
+        "note": "Vuk's Pismenica serbskoga jezika (1814), an early grammar of vernacular Serbian. The reviewer alludes to his own anonymous authorship here, without explicitly acknowledging it in the main narrative."
+      },
+      {
+        "term": "Relković’s Šokac grammar",
+        "note": "Matija Antun Relković’s Nova slavonska i nimačka gramatika (1767), a Slavonian and German grammar; Vuk’s confessional or regional designation “Šokac” is historical and polemical."
+      },
+      {
+        "term": "Zelo",
+        "note": "A historical Cyrillic letter name (ѕ). The enumerated letter names represent the older Church Slavonic alphabet; the reading reproduces the printed names rather than inserting speculative glyph shapes."
+      },
+      {
+        "term": "yus",
+        "note": "Names for historical Cyrillic nasal-vowel letters, no longer representing nasal phonemes in vernacular Serbian. Vuk lists yus among obsolete letters he says Vidaković himself omits."
+      },
+      {
+        "term": "omega [ѡ]",
+        "note": "Historical Cyrillic omega, one of several letters used in older Church Slavonic orthography, subsequently excluded from modern Serbian Cyrillic."
+      },
+      {
+        "term": "ksi [кси], psi [пси]",
+        "note": "Historical letters ѯ and ѱ, used for Greek-derived consonant combinations; the source lists their names, not modern Serbian letters."
+      },
+      {
+        "term": "stylus medius",
+        "note": "Latin “middle style,” Dobrovský’s proposed intermediate literary register, as quoted by Vidaković and discussed critically by Vuk."
+      },
+      {
+        "term": "Власка, but Влашка",
+        "note": "Contrasting historical Cyrillic spellings for Wallachia. Vuk objects to an analogous misformed spelling of Bohemia."
+      },
+      {
+        "term": "Rudnik",
+        "note": "A region and town in central Serbia, cited as a place where Dobrovský might have observed vernacular speech directly."
+      },
+      {
+        "term": "Vienna is from Constantinople",
+        "note": "A figurative comparison of the distance between the two men's linguistic opinions. Constantinople (Carigrad) is modern Istanbul."
+      },
+      {
+        "term": "слза, слнце",
+        "note": "Church Slavonic-looking forms without the inserted Russian vowels, contrasted with vernacular Serbian суза and сунце. Vuk's final note connects them with Bulgarian usage."
+      },
+      {
+        "term": "слеза, солнце, долгъ",
+        "note": "Russian lexical spellings used by Vidaković, criticized by Vuk as neither the Serbian vernacular nor Dobrovský's more consistent proposed Slavonic register."
+      },
+      {
+        "term": "Count O'Rourke",
+        "note": "Joseph Cornelius O’Rourke (1772–1849), a Russian general of Irish descent active in the campaigns against the Ottoman Empire. His soldiers’ familiarity with Serbian is mentioned by Vuk."
+      },
+      {
+        "term": "Granny Smilana’s rules",
+        "note": "The closing sentence deliberately returns to the initial quotation of Kengelac, completing the rhetorical structure of the review."
+      },
+      {
+        "term": "при себи и при честныхъ мыслей",
+        "note": "The listed nonstandard constructions contrast case government and syntactic usage: for example “in possession of oneself and of honest thoughts,” “from among them,” “strengthen love between you,” “in all its dialects,” “in merchants’ hands,” “in small matters,” and so forth. Translation of these phrases alone would erase the point of the grammatical criticism."
+      },
+      {
+        "term": "Here is how he observes correctness and abides by his own rules",
+        "note": "The list of variants includes forms for darkness, embrace, cloth, defy, innkeeper, thorn, stumble, here, candle, roast meat, pronouns, emperor, dog, pocket, brat, kiss, beautiful, human being, heavy, future-tense formations, poor man, male, wounded, see, month, father, lion, vanity, brother, town, little cloud, day, lads, people, cap, sword, time, eyelashes, tale and books. Its purpose is to document inconsistent phonology, spelling and inflection with citations."
+      },
+      {
+        "term": "оремъ орати",
+        "note": "The long list of principal verb forms distinguishes first-person singular, infinitive and, where needed, active past participle; the examples mean plough, write, smell, cut, teach, resound, run, stand, turn, put, shout, race, weave, grow, pour, beat, trouble, trade, burn, shear and pull."
+      }
+    ]
   },
   {
     "id": "T131",
