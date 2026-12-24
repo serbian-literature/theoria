@@ -3249,5 +3249,522 @@
     },
     "author_sr": "Јосиф Панчић",
     "person_only": true
+  },
+  {
+    "author": "Dimitrije Mitrinović",
+    "birth": "1887",
+    "death": "1953",
+    "portrait_path": "art/authors/dimitrije-mitrinovic.jpg",
+    "portrait_blob_sha": "ffbc77945e86750a06ad77e55b7e4783c49af139",
+    "portrait_sha256": "3bc7f7877ecfa586381ce5db0c587f257a7a2785980f9dc44add37d6f6c59bc8",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Dimitrije_Mitrinovi%C4%87%2C_1920.jpg",
+    "portrait_credit_sr": "Анонимна фотографија, 1920; РТС / Wikimedia Commons.",
+    "portrait_credit_en": "Anonymous photograph, 1920; RTS / Wikimedia Commons.",
+    "portrait_changes_sr": "Смањена резолуција; без кадрирања.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.bradford.ac.uk/library/special-collections/our-collections/collections/mitrinovic-library-and-archive",
+    "biography_links": [
+      {
+        "url": "https://www.bradford.ac.uk/library/special-collections/our-collections/collections/mitrinovic-library-and-archive",
+        "label_sr": "University of Bradford, Special Collections",
+        "label_en": "University of Bradford, Special Collections"
+      }
+    ],
+    "biography_sr": {
+      "text": "Митриновић је рођен 1887. у Херцеговини. Као млад човек био је активан у покрету Млада Босна, који се супротстављао Аустроугарској.",
+      "source_url": "https://www.bradford.ac.uk/library/special-collections/our-collections/collections/mitrinovic-library-and-archive",
+      "source_label": "University of Bradford, Special Collections",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "biography_en": {
+      "text": "Mitrinovic was born in 1887 in Herzegovina. As a young man he was active in the Young Bosnia movement opposing the Austro-Hungarian empire",
+      "source_url": "https://www.bradford.ac.uk/library/special-collections/our-collections/collections/mitrinovic-library-and-archive",
+      "source_label": "University of Bradford, Special Collections",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "author_sr": "Димитрије Митриновић",
+    "person_only": true
+  },
+  {
+    "author": "Svetislav Vulović",
+    "birth": "1847",
+    "death": "1898",
+    "portrait_path": "art/authors/svetislav-vulovic.jpg",
+    "portrait_blob_sha": "3c6efa8a4e71d307de96b6e8e7fe27fd5682d417",
+    "portrait_sha256": "bdad18b28dd8b4718f258315642fefecfcb51f85f7714e53801cbba6465dcfde",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Svetislav_Vulovi%C4%87.jpg",
+    "portrait_credit_sr": "Анонимна фотографија, око 1880; разгледница „Задружне књиге“ / Wikimedia Commons.",
+    "portrait_credit_en": "Anonymous photograph, c. 1880; Zadružna knjiga postcard / Wikimedia Commons.",
+    "portrait_changes_sr": "Смањена резолуција; без кадрирања.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/vulovic-svetislav/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/vulovic-svetislav/",
+        "label_sr": "Српска академија наука и уметности",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Правник и књижевни критичар. […] Професор гимназије и Велике школе у Београду, југословенска књижевност.",
+      "source_url": "https://www.sanu.ac.rs/clan/vulovic-svetislav/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Jurist and literary critic. […] Professor of Yugoslav literature at the secondary school and Great School in Belgrade.",
+      "source_url": "https://www.sanu.ac.rs/clan/vulovic-svetislav/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "author_sr": "Светислав Вуловић",
+    "person_only": true
+  },
+  {
+    "author": "Rastko Petrović",
+    "birth": "1898",
+    "death": "1949",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%82%D0%BA%D0%BE_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B.jpg",
+    "portrait_credit_sr": "Анонимна фотографија; Пројекат Растко / Wikimedia Commons.",
+    "portrait_credit_en": "Anonymous photograph; Project Rastko / Wikimedia Commons.",
+    "portrait_changes_sr": "Смањена резолуција; без кадрирања.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.enciklopedija.hr/clanak/petrovic-rastko",
+    "biography_links": [
+      {
+        "url": "https://www.rts.rs/lat/vesti/drustvo/3521991/.html?print=true",
+        "label_sr": "Радио-телевизија Србије",
+        "label_en": "Радио-телевизија Србије"
+      }
+    ],
+    "biography_sr": {
+      "text": "Petrović je pripadao prvoj generaciji srpskih modernista između dva rata i bio sinonim za temperamentnu i nekonvencionalnu literaturu.",
+      "source_url": "https://www.rts.rs/lat/vesti/drustvo/3521991/.html?print=true",
+      "source_label": "Радио-телевизија Србије",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Petrović belonged to the first generation of interwar Serbian modernists and was synonymous with spirited, unconventional literature.",
+      "source_url": "https://www.rts.rs/lat/vesti/drustvo/3521991/.html?print=true",
+      "source_label": "Радио-телевизија Србије",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "portrait_rights_note": "Commons PDM; source-country status marked public domain, but no separate US tag; first publication not identified.",
+    "author_sr": "Растко Петровић",
+    "person_only": true
+  },
+  {
+    "author": "Miloš N. Đurić",
+    "birth": "1892",
+    "death": "1967",
+    "portrait_path": "art/authors/milos-n-djuric.jpg",
+    "portrait_blob_sha": "95173be55712df997e8cb9f80738ff2257820683",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Josip_Kulund%C5%BEi%C4%87_i_Milos_%C4%90uri%C4%87.tif",
+    "portrait_credit_sr": "Факултет драмских уметности у Београду, Јосип Кулунџић и Милош Ђурић, 1965. Фотографија уступљена у оквиру програма Викимедије Србије; смањена резолуција.",
+    "portrait_credit_en": "Faculty of Dramatic Arts, Belgrade, Josip Kulundžić and Miloš Đurić, 1965. Photograph donated through Wikimedia Serbia’s residency programme; reduced resolution.",
+    "portrait_license": "CC BY-SA 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/djuric-milos/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/djuric-milos/",
+        "label_sr": "Српска академија наука и уметности",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Историчар филозофије и лингвиста. […] професор Филозофског факултета Универзитета у Београду, редовни од 1950.",
+      "source_url": "https://www.sanu.ac.rs/clan/djuric-milos/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Historian of philosophy and linguist. […] Professor at the University of Belgrade Faculty of Philosophy, full professor from 1950.",
+      "source_url": "https://www.sanu.ac.rs/clan/djuric-milos/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "author_sr": "Милош Н. Ђурић",
+    "person_only": true,
+    "portrait_kind": "group_photo"
+  },
+  {
+    "author": "Jovan Ristić",
+    "birth": "1831",
+    "death": "1899",
+    "portrait_path": "art/authors/jovan-ristic.jpg",
+    "portrait_blob_sha": "1a12fee4b74b4e32dd772982c5b04fb26f365ec0",
+    "portrait_sha256": "9b9d6aa9bcb37e502ec5665b6ec10f376792a59f474f0b86880958a2ad20d2ce",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jovan_Risti%C4%87_1872_A._Palm.png",
+    "portrait_credit_sr": "А. Палм, Wiener Salonblatt, 13. октобар 1872, стр. 499; Аустријска национална библиотека / Wikimedia Commons.",
+    "portrait_credit_en": "A. Palm, Wiener Salonblatt, 13 October 1872, p. 499; Austrian National Library / Wikimedia Commons.",
+    "portrait_changes_sr": "Смањена резолуција; без кадрирања.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/ristic-jovan-2/",
+    "biography_links": [
+      {
+        "url": "https://pseudonimi.unilib.rs/pregled/auth-risticj",
+        "label_sr": "Универзитетска библиотека „Светозар Марковић“",
+        "label_en": "University Library Svetozar Marković"
+      }
+    ],
+    "biography_sr": {
+      "text": "Био је и представник Кнежевине Србије на Берлинском конгресу којим је призната независност Србије, а и редовни члан Српске краљевске академије",
+      "source_url": "https://pseudonimi.unilib.rs/pregled/auth-risticj",
+      "source_label": "Универзитетска библиотека „Светозар Марковић“",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "He also represented the Principality of Serbia at the Congress of Berlin, which recognised Serbia’s independence, and was a full member of the Serbian Royal Academy.",
+      "source_url": "https://pseudonimi.unilib.rs/pregled/auth-risticj",
+      "source_label": "Универзитетска библиотека „Светозар Марковић“",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "author_sr": "Јован Ристић",
+    "person_only": true
+  },
+  {
+    "author": "Stojan Protić",
+    "birth": "1857",
+    "death": "1923",
+    "portrait_path": "art/authors/stojan-protic.jpg",
+    "portrait_blob_sha": "9d094fe4609dbe9c08395cdc1858ce2a4443d580",
+    "portrait_sha256": "f09a57545ed729f260c3cca43428718019b44ccd5fa44ad9cbf817371538997d",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Stojan_protic.jpg",
+    "portrait_credit_sr": "Анонимна фотографија, Dom i sviet, 15. новембар 1923, бр. 22, стр. 595; Wikimedia Commons.",
+    "portrait_credit_en": "Anonymous photograph, Dom i sviet, 15 November 1923, no. 22, p. 595; Wikimedia Commons.",
+    "portrait_changes_sr": "Смањена резолуција; без кадрирања.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://pseudonimi.unilib.rs/pregled/auth-8170855",
+    "biography_links": [
+      {
+        "url": "https://pseudonimi.unilib.rs/pregled/auth-8170855",
+        "label_sr": "Универзитетска библиотека „Светозар Марковић“",
+        "label_en": "University Library Svetozar Marković"
+      }
+    ],
+    "biography_sr": {
+      "text": "После Првог светског рата образовао је прву владу Краљевства Срба, Хрвата и Словенаца и био је њен први премијер",
+      "source_url": "https://pseudonimi.unilib.rs/pregled/auth-8170855",
+      "source_label": "Универзитетска библиотека „Светозар Марковић“",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "After the First World War he formed the first government of the Kingdom of Serbs, Croats and Slovenes and became its first prime minister.",
+      "source_url": "https://pseudonimi.unilib.rs/pregled/auth-8170855",
+      "source_label": "Универзитетска библиотека „Светозар Марковић“",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "author_sr": "Стојан Протић",
+    "person_only": true
+  },
+  {
+    "author": "Sima Lozanić",
+    "birth": "1847",
+    "death": "1935",
+    "portrait_path": "art/authors/sima-lozanic.jpg",
+    "portrait_blob_sha": "ef9d29625ee8077c7d67dc36c54c9c40c10fd779",
+    "portrait_sha256": "3504000518b2c9fe88e9c389ad002cf2916441a4d81a2315defa144cd77bf670",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sima_Lozanic_by_Uros_Predic.jpg",
+    "portrait_credit_sr": "Урош Предић (1857–1953), портрет Симе Лозанића; Wikimedia Commons.",
+    "portrait_credit_en": "Uroš Predić (1857–1953), portrait of Sima Lozanić; Wikimedia Commons.",
+    "portrait_changes_sr": "Смањена резолуција; без кадрирања.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/lozanic-sima/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/lozanic-sima/",
+        "label_sr": "Српска академија наука и уметности",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Сима Лозанић је творац и утемељивач модерне хемијске терминологије у српској науци.",
+      "source_url": "https://www.sanu.ac.rs/clan/lozanic-sima/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Sima Lozanić was the creator and founder of modern chemical terminology in Serbian science.",
+      "source_url": "https://www.sanu.ac.rs/clan/lozanic-sima/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "author_sr": "Сима Лозанић",
+    "person_only": true
+  },
+  {
+    "author": "Pavle Savić",
+    "birth": "1909",
+    "death": "1994",
+    "portrait_path": "art/authors/pavle-savic.jpg",
+    "portrait_blob_sha": "915a4bb6c480d3385c4e3b5bb6aac45260cc6e0d",
+    "portrait_sha256": "61e23a8f788f80eb2951237d962a599beca640a097d1d2993d092839d5bd1010",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Pavle_Savi%C4%87_2009_Serbian_stamp.jpg",
+    "portrait_credit_sr": "Поштанска марка Србије поводом стогодишњице рођења Павла Савића, 2009; WNS / Wikimedia Commons.",
+    "portrait_credit_en": "Serbian postage stamp marking the centenary of Pavle Savić’s birth, 2009; WNS / Wikimedia Commons.",
+    "portrait_changes_sr": "Смањена резолуција; без кадрирања.",
+    "portrait_changes_en": "Reduced resolution; no cropping.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/savic-pavle/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/savic-pavle/",
+        "label_sr": "Српска академија наука и уметности",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Физикохемичар. […] Године 1935. добија шестомесечну стипендију француске владе за научно усавршавањe. По препоруци професора Јовановића одлази у познати Институт за радијум у Паризу.",
+      "source_url": "https://www.sanu.ac.rs/clan/savic-pavle/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Physical chemist. […] In 1935 he received a six-month grant from the French government for advanced scientific study. On Professor Jovanović’s recommendation, he went to the famous Radium Institute in Paris.",
+      "source_url": "https://www.sanu.ac.rs/clan/savic-pavle/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "author_sr": "Павле Савић",
+    "person_only": true,
+    "portrait_kind": "stamp"
+  },
+  {
+    "author": "Branko Lazarević",
+    "birth": "1883",
+    "death": "1968",
+    "lifespan_source_url": "https://www.enciklopedija.hr/clanak/lazarevic-branko",
+    "biography_links": [
+      {
+        "url": "https://www.enciklopedija.hr/clanak/lazarevic-branko",
+        "label_sr": "Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža",
+        "label_en": "Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža"
+      }
+    ],
+    "biography_sr": {
+      "text": "Od 1907. objavljivao književne kritike i eseje s područja estetike i teorije književnosti. Jedan od začetnika te najistaknutiji predstavnik impresionističke kritike u srpskoj književnosti.",
+      "source_url": "https://www.enciklopedija.hr/clanak/lazarevic-branko",
+      "source_label": "Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "From 1907 he published literary criticism and essays on aesthetics and literary theory. He was one of the founders and the most prominent exponent of impressionist criticism in Serbian literature.",
+      "source_url": "https://www.enciklopedija.hr/clanak/lazarevic-branko",
+      "source_label": "Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "portrait_path": "art/authors/branko-lazarevic.jpg",
+    "portrait_blob_sha": "fb4b5d747a407fec7c19ecfb269dfc6fc2d0e3f5",
+    "portrait_sha256": "765e15e1f8ec5dab69149d95db5115b74294393a579963ce0910b1a20c6e63e3",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Uroczysto%C5%9Bci_%C5%9Bwi%C4%99ta_3_Maja_w_katedrze_%C5%9Bw._Jana_w_Warszawie_Polska.jpg",
+    "portrait_credit_sr": "Народни дигитални архив Пољске, Варшава, 3. мај 1935, сигнатура 3/1/0/6/2873; Лазаревић је други слева на изворној групној фотографији.; Кадар издвојен из групне фотографије; смањена резолуција.",
+    "portrait_credit_en": "National Digital Archives of Poland, Warsaw, 3 May 1935, reference 3/1/0/6/2873; Lazarević is second from the left in the original group photograph.; Cropped from group photograph; reduced resolution.",
+    "portrait_changes_sr": "Кадар издвојен из групне фотографије; смањена резолуција.",
+    "portrait_changes_en": "Cropped from group photograph; reduced resolution.",
+    "author_sr": "Бранко Лазаревић",
+    "person_only": true
+  },
+  {
+    "author": "Božidar Knežević",
+    "birth": "1862",
+    "death": "1905",
+    "lifespan_source_url": "https://www.digitalizacija.ns.rs/lat/bozidar-knezevic/tab-os-biografija",
+    "biography_links": [
+      {
+        "url": "https://www.digitalizacija.ns.rs/lat/bozidar-knezevic/tab-os-biografija",
+        "label_sr": "Време је за Нови Сад, дигитализација",
+        "label_en": "Време је за Нови Сад, дигитализација"
+      },
+      {
+        "url": "https://doiserbia.nb.rs/img/doi/0351-2274/2017/0351-22741703155M.pdf",
+        "label_sr": "Борис Милосављевић, Божидар Кнежевић (1862–1905): биографија, дело, критика и рецепција",
+        "label_en": "Boris Milosavljević, Božidar Knežević (1862–1905): Biography, Work, Criticism and Reception"
+      },
+      {
+        "url": "https://www.uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1898-Principi-istorije-knjiga-prva-Red-u-istoriji.pdf#page=3",
+        "label_sr": "Принципи историје, 1898, насловна страна (УЗЗПРО)",
+        "label_en": "Principles of History, 1898, title page (UZZPRO)"
+      }
+    ],
+    "biography_sr": {
+      "text": "Profesor istorije, prevodilac nekoliko stručnih radova sa engleskog jezika i autor više naučnih dela iz oblasti filozofije istorije.",
+      "source_url": "https://www.digitalizacija.ns.rs/lat/bozidar-knezevic/tab-os-biografija",
+      "source_label": "Време је за Нови Сад, дигитализација",
+      "lang": "sr",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "History teacher, translator of several scholarly works from English and author of several scholarly works in the philosophy of history.",
+      "source_url": "https://www.digitalizacija.ns.rs/lat/bozidar-knezevic/tab-os-biografija",
+      "source_label": "Време је за Нови Сад, дигитализација",
+      "lang": "en",
+      "excerpt": true,
+      "license": "Source attribution",
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    },
+    "portrait_source_url": "https://www.uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/1898-Principi-istorije-knjiga-prva-Red-u-istoriji.pdf#page=3",
+    "portrait_credit_sr": "Божидар Кнежевић, Принципи историје I. Ред у историји (1898), насловна страна; факсимил, не портрет.",
+    "portrait_credit_en": "Božidar Knežević, Principles of History I. Order in History (1898), title page; facsimile, not a portrait.",
+    "author_sr": "Божидар Кнежевић",
+    "person_only": true,
+    "portrait_identity_source_url": "https://doiserbia.nb.rs/img/doi/0351-2274/2017/0351-22741703155M.pdf#page=18",
+    "portrait_blob_sha": "1bf2512ddd2cd836bfe194725e33e6f14b4074bc",
+    "portrait_path": "art/authors/bozidar-knezevic-facsimile.jpg",
+    "portrait_kind": "document_facsimile"
+  },
+  {
+    "author": "Sava Mrkalj",
+    "author_sr": "Сава Мркаљ",
+    "birth": "1783",
+    "death": "1833",
+    "person_only": true,
+    "portrait_path": "art/authors/sava-mrkalj-facsimile.jpg",
+    "portrait_blob_sha": "65c7bc6614cda58573e8b474f50cd02a6970c7f5",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:14_and_15_page_of_Azbukoprotres.png",
+    "portrait_credit_sr": "Сава Мркаљ, Сало дебелога јера либо азбукопротрес (1810), стр. 14–15. Факсимил, не портрет.",
+    "portrait_credit_en": "Sava Mrkalj, Salo debeloga jera libo azbukoprotres (1810), pp. 14–15. Facsimile, not a portrait.",
+    "portrait_kind": "document_facsimile",
+    "lifespan_source_url": "https://www.enciklopedija.hr/clanak/mrkalj-sava",
+    "biography_links": [
+      {
+        "url": "https://doiserbia.nb.rs/img/doi/0350-185X/2010/0350-185X1066311M.pdf",
+        "label_sr": "Dodatni izvor",
+        "label_en": "Additional source"
+      }
+    ],
+    "biography_sr": {
+      "text": "Сава Мркаљ, српски књижевник (Сјеничак крај Карловца, 1783 – Беч, 1833). „Својим је језичким стајалиштима и словописним приједлогом изазвао жестоке нападе, али је отворио пут Караџићевој књижевнојезичкој реформи српскога књижевног језика и азбуке.“",
+      "source_url": "https://www.enciklopedija.hr/clanak/mrkalj-sava",
+      "source_label": "Hrvatska enciklopedija, mrežno izdanje, Leksikografski zavod Miroslav Krleža",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Sava Mrkalj, Serbian writer (Sjeničak near Karlovac, 1783 – Vienna, 1833). “His linguistic views and proposal for spelling provoked fierce attacks, but opened the way for Karadžić’s literary-language reform of the Serbian literary language and alphabet.”",
+      "source_url": "https://www.enciklopedija.hr/clanak/mrkalj-sava",
+      "source_label": "Hrvatska enciklopedija, mrežno izdanje, Leksikografski zavod Miroslav Krleža",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
+  },
+  {
+    "author": "Jovan Tomić",
+    "author_sr": "Јован Томић",
+    "birth": "1869",
+    "death": "1932",
+    "person_only": true,
+    "portrait_path": "art/authors/jovan-n-tomic-facsimile.jpg",
+    "portrait_blob_sha": "d3d738799ffb41b2d389d59dc9a9a149188c2392",
+    "portrait_source_url": "https://archive.org/details/desetgodinaizist00tomiuoft/page/n4/mode/1up",
+    "portrait_credit_sr": "Јован Н. Томић, Десет година из историје српског народа и цркве под Турцима (1683–1693), Београд, 1902. Насловна страна; не портрет.",
+    "portrait_credit_en": "Jovan N. Tomić, Ten Years from the History of the Serbian People and Church under Ottoman rule (1683–1693), Belgrade, 1902. Title page, not a portrait.",
+    "portrait_kind": "document_facsimile",
+    "portrait_identity_source_url": "https://www.sanu.ac.rs/clan/tomic-jovan/",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/tomic-jovan/",
+    "biography_links": [
+      {
+        "url": "https://pseudonimi.unilib.rs/pregled-lat/auth-10164839",
+        "label_sr": "Dodatni izvor",
+        "label_en": "Additional source"
+      }
+    ],
+    "biography_sr": {
+      "text": "Историчар; Нова Варош, 9. 5. 1869 – Београд, 22. 7. 1932. Управник Народне библиотеке (Београд). СКА: дописник Академије друштвених наука од 30. 1. 1903; прави члан од 3. 2. 1906.",
+      "source_url": "https://www.sanu.ac.rs/clan/tomic-jovan/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "sr",
+      "excerpt": true,
+      "citation_only": true
+    },
+    "biography_en": {
+      "text": "Historian; born in Nova Varoš, 9 May 1869; died in Belgrade, 22 July 1932. Director of the National Library (Belgrade). Serbian Royal Academy: corresponding member of the Academy of Social Sciences from 30 January 1903; full member from 3 February 1906.",
+      "source_url": "https://www.sanu.ac.rs/clan/tomic-jovan/",
+      "source_label": "Српска академија наука и уметности",
+      "lang": "en",
+      "excerpt": true,
+      "citation_only": true,
+      "translation_credit": "ChatGPT",
+      "translation_type": "machine"
+    }
   }
 ]
