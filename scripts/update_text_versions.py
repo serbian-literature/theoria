@@ -37,3 +37,6 @@ for w in rows:
             out.append(dict(work_id=w["id"],lang=lang,path=path,commit=args.commit,sha256=sha,blob_sha=blob))
 file.write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n","utf-8")
 print(f"{len(out)} text-version records across {len(rows)} works")
+
+# Refresh reader statistics from exactly the same active local text witnesses.
+subprocess.run(['node', str(root.resolve() / 'scripts/build_corpus_stats.cjs'), str(root.resolve())], check=True)

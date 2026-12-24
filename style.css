@@ -639,3 +639,19 @@ button.project-feature:hover{background:#e9dcc8;color:#64291d}
 .project-tip-paragraph{display:block;margin-top:.8em}
 
 .grid.other-view{display:block}.other-catalogue-note{font:normal 1rem/1.65 var(--ui,Arial,sans-serif);max-width:85ch;color:var(--muted);padding:1rem 0 1.35rem}.external-author-works{margin:0 0 2rem}.external-author-works>h3{font-size:1.5rem;margin:0 0 .8rem}.work-view-toggle button[data-work-view="other"]{border-left:1px solid var(--line)}
+
+
+/* Collection figures use the same warm paper and ink as the reader. */
+.brand{font-family:var(--display);font-weight:400;letter-spacing:0;font-size:1.63rem}
+.footer-wordmark{font-family:var(--display);font-weight:400;letter-spacing:0}
+.corpus-summary{padding:32px 0 5px}
+.corpus-summary h2{font:600 clamp(1.5rem,2.5vw,2.1rem)/1.2 var(--serif);color:var(--deep);margin:0 0 17px}
+.corpus-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,2vw,22px)}
+.corpus-stat-card{display:flex;flex-direction:column;justify-content:center;min-height:108px;padding:18px 21px;border:1px solid var(--line);border-radius:7px;background:var(--sheet);color:var(--ink)}
+.corpus-stat-card strong{font:600 clamp(1.45rem,2.4vw,2.05rem)/1.15 var(--serif);font-variant-numeric:tabular-nums}
+.corpus-stat-card span{font-size:.94rem;line-height:1.4;color:var(--muted);margin-top:7px}
+.corpus-stat-note{margin:11px 0 0;color:var(--muted);font-size:.79rem;line-height:1.5}
+@media(max-width:1050px){.brand{font-size:1.4rem}.corpus-stat-card{padding:15px 16px}}
+@media(max-width:900px){.brand{font-size:1.25rem}}
+@media(max-width:760px){.corpus-summary{padding-top:24px}.corpus-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.corpus-stat-card{min-height:92px}}
+@media(max-width:360px){.brand{font-size:1.1rem}.corpus-stat-card{padding:12px 10px}.corpus-stat-card strong{font-size:1.23rem}.corpus-stat-card span{font-size:.82rem}}
