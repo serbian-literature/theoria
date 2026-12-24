@@ -2508,7 +2508,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 20
   },
   {
     "id": "T101",
@@ -3776,7 +3778,8 @@
     "edition_additional_urls": [],
     "type": "zbirka-eseja",
     "type_sr": "Zbirka eseja",
-    "type_en": "Collection of essays"
+    "type_en": "Collection of essays",
+    "parent_publication_id": "dositej-sobranije"
   },
   {
     "id": "T247",
@@ -3943,7 +3946,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 6
   },
   {
     "id": "T255",
@@ -4009,7 +4014,10 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 22,
+    "chapter_partial": true
   },
   {
     "id": "T251",
@@ -4116,7 +4124,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 16
   },
   {
     "id": "T254",
@@ -4263,7 +4273,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 21
   },
   {
     "id": "T252",
@@ -4374,7 +4386,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 18
   },
   {
     "id": "T245",
@@ -4465,7 +4479,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 4
   },
   {
     "id": "T249",
@@ -4556,7 +4572,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 11
   },
   {
     "id": "T250",
@@ -4731,6 +4749,38 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 14,
+    "notes_sr": [
+      {
+        "term": "Епонина",
+        "note": "Епонина (Епонила) била је жена Јулија Сабина; причу о њиховом дугом скривању преносе антички писци, међу њима Плутарх."
+      },
+      {
+        "term": "Корина",
+        "note": "Античка грчка лирска песникиња из Танагре у Беотији. Предање каже да је на песничким такмичењима побеђивала Пиндара; неки фрагменти њене поезије су сачувани."
+      },
+      {
+        "term": "Зиновија",
+        "note": "Зенобија, владарка Палмире у Сирији у III веку; поразио ју је римски цар Аурелијан. Хронолошки и родословни подаци код Доситеја потичу из старијих извора."
+      },
+      {
+        "term": "Лонгин",
+        "note": "Касије Лонгин, философ и учењак везан за Зенобијин двор."
+      },
+      {
+        "term": "Тиволи",
+        "note": "Град у близини Рима, познат по Хадријановој вили. Предање о Зенобијином боравку у Тиволију налази се у античким изворима, али није поуздано утврђено."
+      },
+      {
+        "term": "Јелисавета, краљица англијска",
+        "note": "Елизабета I (1533–1603), владала је од 1558. до 1603. године. Доситејев приказ потиче из просветитељске поучне традиције и није у свим појединостима историјски поуздан."
+      },
+      {
+        "term": "Сикста",
+        "note": "Сикст V, папа од 1585. до 1590. године. Овај дијалог има карактер традиционалне анегдоте."
+      }
     ]
   },
   {
@@ -4814,7 +4864,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 10
   },
   {
     "id": "T246",
@@ -4892,7 +4944,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 5
   },
   {
     "id": "T103",
@@ -5186,7 +5240,9 @@
     "type_en": "Essay",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 3
   },
   {
     "id": "T027",
@@ -5424,7 +5480,8 @@
     "type_en": "Preface",
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/756"
-    ]
+    ],
+    "parent_publication_id": "dositej-sobranije"
   },
   {
     "id": "T241",
@@ -25643,7 +25700,21 @@
     "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema čitalačkom tekstu; sačuvane originalne napomene i citati.",
     "title_en": "Three Comedies by J. S. Popović",
     "ocr_uncertain": false,
-    "chronology_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf"
+    "chronology_source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+    "notes_sr": [
+      {
+        "term": "Гаспаро Гоци",
+        "note": "Гаспаро Гоци (1713–1786), млетачки писац и новинар. Његова новела Le donne cambiate налази се под бројем 80 у збирци коју Павле Поповић наводи у петој фусноти."
+      },
+      {
+        "term": "Седена",
+        "note": "Мишел-Жан Седен (1719–1797), француски драмски писац и либретиста. Le diable à quatre ou la femme acariâtre је комична опера о замени жена."
+      },
+      {
+        "term": "фордиту",
+        "note": "Стар обућарски израз, чије су тачно значење и порекло и даље несигурни, према истраживању Надежде Д. Јовић (2022, doi:10.46630/ish.8.2022.6)."
+      }
+    ]
   },
   {
     "id": "T267",
@@ -37247,7 +37318,17 @@
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/2672"
     ],
-    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu."
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu.",
+    "notes_sr": [
+      {
+        "term": "Гундулићу, Палмотићу и Ђорђићу",
+        "note": "Иван Гундулић (1589–1638), Јуније Палмотић (1607–1657) и Игњат Ђурђевић (1675–1737) представници су дубровачке барокне књижевности."
+      },
+      {
+        "term": "Ветранићев, Држићев, Луцићев",
+        "note": "Мавро Ветрановић, дубровачки песник и драмски писац; породица Држић дала је песника Џора и драмског писца Марина; Ханибал Луцић био је песник и драмски писац са Хвара."
+      }
+    ]
   },
   {
     "id": "T289",
@@ -37429,7 +37510,13 @@
     "facsimile_urls": [
       "https://digital.bms.rs/ebiblioteka/publications/view/2672"
     ],
-    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu."
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, pregledan prema istorijskom tekstu.",
+    "notes_sr": [
+      {
+        "term": "Мушицкога",
+        "note": "Лукијан Мушицки (1777–1837), песник и православни владика, неговао је класичне метре и преводио старогрчку и латинску поезију."
+      }
+    ]
   },
   {
     "id": "T290",
@@ -37954,7 +38041,25 @@
     "reading_scope_sr": "Celovit predgovor, svih 14 uzastopnih strana (3–16) ručno prepisano sa prvog izdanja iz 1768. i provereno prema drugom primerku Narodne biblioteke Srbije. Sačuvan istorijski pravopis; pojedini sitni štamparski znaci i akcenti nisu u potpunosti preneti.",
     "ocr_uncertain": true,
     "ocr_severity": "moderate",
-    "chronology_source_url": "https://commons.wikimedia.org/wiki/File:Славено_сербский_магазин_01_1_1768.pdf"
+    "chronology_source_url": "https://commons.wikimedia.org/wiki/File:Славено_сербский_магазин_01_1_1768.pdf",
+    "notes_sr": [
+      {
+        "term": "Сербской Митрополїи",
+        "note": "Митрополија у Сремским Карловцима била је значајна духовна, школска и културна установа Срба у Хабзбуршкој монархији."
+      },
+      {
+        "term": "свободномъ Кралевскомъ Граду Новосадскомъ",
+        "note": "Марија Терезија доделила је Новом Саду статус слободног краљевског града 1748. године, чиме је град стекао ширу самоуправу."
+      },
+      {
+        "term": "Архїепископъ и Митрополитъ садашный",
+        "note": "Павле Ненадовић, карловачки митрополит од 1749. до смрти 1768. године, подржавао је школство и штампање књига. Орфелин је педесетих година XVIII века радио у његовој канцеларији."
+      },
+      {
+        "term": "unus nullus",
+        "note": "Латинска пословица: дословно „један је ниједан”. Орфелин истиче да покретање културног часописа захтева сарадњу више људи."
+      }
+    ]
   },
   {
     "id": "T294",
@@ -38063,7 +38168,17 @@
     "facsimile_urls": [
       "https://poincare.matf.bg.ac.rs/~ncd/Bogdan_Gavrilovic_VirtBibl/NaucniStrucniRadovi/03_RedoviJednogrFja.pdf"
     ],
-    "translation_attribution_sr": "Celovit mašinski prevod na engleski, upoređen sa istorijskim izvornikom."
+    "translation_attribution_sr": "Celovit mašinski prevod na engleski, upoređen sa istorijskim izvornikom.",
+    "notes_sr": [
+      {
+        "term": "jednograne funkcije",
+        "note": "У савременој комплексној анализи овај историјски израз одговара једнозначним аналитичким функцијама."
+      },
+      {
+        "term": "cijele funkcije",
+        "note": "Гавриловић овде означава холоморфну функцију у посматраној ограниченој области; савремени термин „цела функција” односи се на холоморфну функцију на читавој комплексној равни."
+      }
+    ]
   },
   {
     "id": "T295",
@@ -38411,5 +38526,493 @@
     "type": "autobiografija",
     "type_sr": "Autobiografija",
     "type_en": "Autobiography"
+  },
+  {
+    "id": "T296",
+    "author_sr": "Доситеј Обрадовић",
+    "author_latn": "Dositej Obradović",
+    "death": 1811,
+    "title_sr": "Чему се има надати за живота онај који што пише и на штампу издаје",
+    "title_latn": "Čemu se ima nadati za života onaj koji što piše i na štampu izdaje",
+    "title_en": "What One Who Writes and Publishes May Hope for in His Lifetime",
+    "date_or_collection": "1793",
+    "chronology_year": 1793,
+    "chronology_label_sr": "1793",
+    "chronology_label_en": "1793",
+    "chronology_basis": "first edition",
+    "tier": "Core theory",
+    "category": "Enlightenment and poetics",
+    "topic": "",
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay",
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 1,
+    "acquisition_status": "full_text",
+    "status": "Complete numbered chapter; all first-print source pages collated",
+    "status_sr": "Цела глава; све странице првог издања упоређене.",
+    "quality": "First-print source-collated normalized Cyrillic reading; historical vocabulary and rhetoric retained.",
+    "quality_sr": "Читалачки препис упоређен са првим издањем; осавремењено писмо, сачуване историјске речи и изрази.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "source_edition": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej v polzu i uveselenije, Vienna, Stefan Novaković, 1793, printed pp. 7–12. Full numbered chapter 1.",
+    "edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 7–12. Глава 1.",
+    "edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 7–12; Chapter 1.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "edition_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=756&m=2#page/15/mode/2up"
+    ],
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ],
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "raw_source_kind": "facsimile",
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete Chapter 1, first edition printed pp. 7–12 (BMS scan images 015–020). Independently checked against all source pages; digital University Library TEI pp. 10–12 used as comparison aid, modern editorial notes excluded. Modern Cyrillic letterforms, historical vocabulary, words and syntax retained; [х] or [и] mark bracketed normalization where relevant; catchwords, page numbers, signatures and modern editorial notes excluded. First-print errata inspected.",
+    "reading_scope_sr": "Цела глава 1, прво издање, стр. 7–12 (снимци 015–020 БМС). Провера свих страница првог издања; дигитални TEI упоредни извор, без савремених уредничких напомена. Нормализована ћирилица, задржане историјске речи и облици. Уклоњена техничка пагинација, кустоде и сигнатуре; проверене штампарске исправке. ",
+    "editorial_status": "source_collated_normalized_reading",
+    "editorial_note": "All chapter pages visually compared to the 1793 first printing. The language and content are historical; the Cyrillic letterforms and paragraph presentation are normalized.",
+    "editorial_note_sr": "Све странице главе визуелно упоређене са првим издањем из 1793. године. Писмо и приказ пасуса нормализовани; садржај и историјски језик задржани.",
+    "rights": "Original historical authorial text transcribed from cited first printing; modern editorial commentary excluded.",
+    "rights_sr": "Ауторски текст преписан из наведеног првог издања; савремени уреднички коментари нису преузети.",
+    "filename": "01 Full texts/Доситеј Обрадовић — Чему се има надати за живота онај који што пише и на штампу издаје.txt",
+    "sr_path": "corpus/sr/T296.txt",
+    "en_path": "corpus/en/T296.txt",
+    "words": 1223,
+    "chars": 7416,
+    "bytes": 13411,
+    "sha256": "71f726e74f1f5ae71750b778e0a5e1f81f4bb768dad54421134bf9a2073e3359",
+    "source_sha256": "71f726e74f1f5ae71750b778e0a5e1f81f4bb768dad54421134bf9a2073e3359",
+    "translation_sha256": "9d0b084ed2d0c2ac3fbb51a9dca0ed6b21cc224b3a5d2f89fb0cb4ec57080ca6",
+    "translation_source_sha256": "71f726e74f1f5ae71750b778e0a5e1f81f4bb768dad54421134bf9a2073e3359",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine-assisted English translation, reread against the entire source; explanatory annotations for English readers; awaiting scholarly review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески, упоређен са читалачким текстом; контекстуалне напомене за читаоце на енглеском језику.",
+    "notes_en": [
+      {
+        "term": "Longinus",
+        "note": "The Greek treatise On the Sublime (traditionally attributed to Longinus, now often called Pseudo-Longinus), §7, proposes the durable and widespread admiration of a work as a test of literary excellence. Dositej invokes this principle to distinguish contemporary prejudice from lasting judgment."
+      },
+      {
+        "term": "half a field-measure",
+        "note": "The Serbian expression po jutra refers to half a jutro, the traditional area of land ploughed in a morning (values varied regionally). The contrast with estates, horse studs and oxen evokes the landed wealth and status hierarchies of the Habsburg and Balkan worlds."
+      },
+      {
+        "term": "moral preacher",
+        "note": "Naravoučitelni propovednik denotes someone giving moral or ethical instruction, not necessarily a church office. Dositej’s discussion applies to the moral essayist’s relation to his public."
+      },
+      {
+        "term": "civic rank",
+        "note": "Građanska čest refers here to civil honour or public standing, in contrast to private property, rather than modern citizenship in a legal sense."
+      }
+    ],
+    "ocr_uncertain": false,
+    "edition_reference_reading_sha256": "71f726e74f1f5ae71750b778e0a5e1f81f4bb768dad54421134bf9a2073e3359",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 7–12. Глава 1.",
+    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 7–12; Chapter 1."
+  },
+  {
+    "id": "T297",
+    "author_sr": "Доситеј Обрадовић",
+    "author_latn": "Dositej Obradović",
+    "death": 1811,
+    "title_sr": "О љубови ко отечеству",
+    "title_latn": "O ljubovi ko otečestvu",
+    "title_en": "On the Love of One’s Homeland",
+    "date_or_collection": "1793",
+    "chronology_year": 1793,
+    "chronology_label_sr": "1793",
+    "chronology_label_en": "1793",
+    "chronology_basis": "first edition",
+    "tier": "Core theory",
+    "category": "Social and philosophical thought",
+    "topic": "",
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay",
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 12,
+    "acquisition_status": "full_text",
+    "status": "Complete numbered chapter; all first-print source pages collated",
+    "status_sr": "Цела глава; све странице првог издања упоређене.",
+    "quality": "First-print source-collated normalized Cyrillic reading; historical vocabulary and rhetoric retained.",
+    "quality_sr": "Читалачки препис упоређен са првим издањем; осавремењено писмо, сачуване историјске речи и изрази.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "source_edition": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej v polzu i uveselenije, Vienna, Stefan Novaković, 1793, printed pp. 98–108. Full numbered chapter 12.",
+    "edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 98–108. Глава 12.",
+    "edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 98–108; Chapter 12.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "edition_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=756&m=2#page/106/mode/2up"
+    ],
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ],
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "raw_source_kind": "facsimile",
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete Chapter 12, first edition printed pp. 98–108 (BMS scan images 106–116). Independently checked against all source pages; digital University Library TEI pp. 60–64 used as comparison aid, modern editorial notes excluded. Modern Cyrillic letterforms, historical vocabulary, words and syntax retained; [х] or [и] mark bracketed normalization where relevant; catchwords, page numbers, signatures and modern editorial notes excluded. First-print errata inspected.",
+    "reading_scope_sr": "Цела глава 12, прво издање, стр. 98–108 (снимци 106–116 БМС). Провера свих страница првог издања; дигитални TEI упоредни извор, без савремених уредничких напомена. Нормализована ћирилица, задржане историјске речи и облици. Уклоњена техничка пагинација, кустоде и сигнатуре; проверене штампарске исправке. ",
+    "editorial_status": "source_collated_normalized_reading",
+    "editorial_note": "All chapter pages visually compared to the 1793 first printing. The language and content are historical; the Cyrillic letterforms and paragraph presentation are normalized.",
+    "editorial_note_sr": "Све странице главе визуелно упоређене са првим издањем из 1793. године. Писмо и приказ пасуса нормализовани; садржај и историјски језик задржани.",
+    "rights": "Original historical authorial text transcribed from cited first printing; modern editorial commentary excluded.",
+    "rights_sr": "Ауторски текст преписан из наведеног првог издања; савремени уреднички коментари нису преузети.",
+    "filename": "01 Full texts/Доситеј Обрадовић — О љубови ко отечеству.txt",
+    "sr_path": "corpus/sr/T297.txt",
+    "en_path": "corpus/en/T297.txt",
+    "words": 2246,
+    "chars": 13615,
+    "bytes": 24539,
+    "sha256": "da703bd9d51be53e73f547541c9b1b8de8c0d3e67cc13054d7a8ea0c641b7592",
+    "source_sha256": "da703bd9d51be53e73f547541c9b1b8de8c0d3e67cc13054d7a8ea0c641b7592",
+    "translation_sha256": "4051f84e0f3d48ba0590e8d60438c8c87c58f58b7cfa7f1dbf6f93bce9367dfc",
+    "translation_source_sha256": "da703bd9d51be53e73f547541c9b1b8de8c0d3e67cc13054d7a8ea0c641b7592",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine-assisted English translation, reread against the entire source; explanatory annotations for English readers; awaiting scholarly review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески, упоређен са читалачким текстом; контекстуалне напомене за читаоце на енглеском језику.",
+    "notes_en": [
+      {
+        "term": "compatriots",
+        "note": "The original jedino­narodni (of the same people or nation) appears in a discussion distinguishing animal attachment to a familiar place from rational, morally cultivated civic or national loyalty; the text links patriotism with education and justice rather than mere birthplace."
+      },
+      {
+        "term": "Archileonis",
+        "note": "Archileonis or Argileonis, mother of the Spartan officer Brasidas. Compare Plutarch, Sayings of Spartan Women, 219C: her reply praises the worth of other Spartans rather than claiming her son's pre-eminence."
+      },
+      {
+        "term": "Agasicles",
+        "note": "Agasicles was a Spartan king of the Eurypontid line; Ariston succeeded him. The anecdote is a traditional example of civic pride, not a report of a specific recorded speech."
+      },
+      {
+        "term": "Bulis and Sperthias",
+        "note": "Herodotus, Histories 7.133–137, tells of the Spartans Sperthias (Sperthies) and Bulis who offered themselves to the Persian king in atonement for the earlier killing of Persian heralds."
+      },
+      {
+        "term": "Marcus Furius Camillus",
+        "note": "Roman commander traditionally associated with the siege of Falerii and rescue of Rome after the Gallic occupation; compare Livy, History of Rome 5.27 and 5.46–49. The narrative is part of Rome's moralising historical tradition. Dositej's date 365 BC is retained as printed."
+      },
+      {
+        "term": "censor",
+        "note": "The Roman censor registered citizens and assessed property, exercised oversight of public morals, and was traditionally elected from senior former magistrates. Dositej's parenthesis is his own explanation of the office."
+      },
+      {
+        "term": "Codrus",
+        "note": "The legendary last king of Athens. The story of his self-sacrifice for an oracle belongs to traditional accounts of Athenian origins; the date given here is the author's historical chronology."
+      },
+      {
+        "term": "Hegetorides",
+        "note": "A Thasian citizen in the traditional anecdote from Plutarch, Sayings of Kings and Commanders (Moralia 218A), who risked punishment by proposing surrender to save the besieged city."
+      },
+      {
+        "term": "Lycurgus",
+        "note": "The traditional lawgiver of Sparta. Ancient accounts of his date and even his historicity differed; the original date of 870 BC is retained, and the story exemplifies fidelity to laws."
+      },
+      {
+        "term": "Paedaretus",
+        "note": "Pedaretus (also Paedaretus), Spartan celebrated in ancient collections of apophthegms for rejoicing that the city had three hundred men judged better than him."
+      },
+      {
+        "term": "Phocion",
+        "note": "Athenian statesman and general, executed in 318 BC after political accusations. Plutarch, Life of Phocion 36, recounts his injunction that his son not bear a grudge against the Athenians."
+      },
+      {
+        "term": "Regulus",
+        "note": "Marcus Atilius Regulus, Roman consul captured during the First Punic War; his return from an embassy to captivity is a famous exemplary tradition in Cicero, On Duties 3.99–115. Its historical details remain disputed."
+      },
+      {
+        "term": "Rutilius",
+        "note": "Publius Rutilius Rufus, Roman politician and Stoic, exiled after a controversial conviction for extortion; the stories of refusing to violate justice for friendship belong to the Roman exemplary tradition."
+      },
+      {
+        "term": "Eurybiades",
+        "note": "Spartan commander of the allied Greek fleet in 480 BC. The challenge to hear advice despite a disagreement appears in the ancient tradition about Themistocles."
+      },
+      {
+        "term": "Thirty Tyrants",
+        "note": "The oligarchic regime imposed in Athens after defeat in the Peloponnesian War (404 BC). Thrasybulus helped restore democracy in 403 BC, associated with an amnesty for much of the defeated faction."
+      },
+      {
+        "term": "Bayard",
+        "note": "Pierre Terrail, seigneur de Bayard (c. 1476–1524), French commander celebrated as the knight without fear and beyond reproach. His encounter with Charles III, Duke of Bourbon, is part of the exemplary traditions concerning his death."
+      }
+    ],
+    "ocr_uncertain": false,
+    "edition_reference_reading_sha256": "da703bd9d51be53e73f547541c9b1b8de8c0d3e67cc13054d7a8ea0c641b7592",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 98–108. Глава 12.",
+    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 98–108; Chapter 12."
+  },
+  {
+    "id": "T298",
+    "author_sr": "Доситеј Обрадовић",
+    "author_latn": "Dositej Obradović",
+    "death": 1811,
+    "title_sr": "О љубови к наукама",
+    "title_latn": "O ljubovi k naukama",
+    "title_en": "On the Love of Learning",
+    "date_or_collection": "1793",
+    "chronology_year": 1793,
+    "chronology_label_sr": "1793",
+    "chronology_label_en": "1793",
+    "chronology_basis": "first edition",
+    "tier": "Core theory",
+    "category": "Social and educational thought",
+    "topic": "",
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay",
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 13,
+    "acquisition_status": "full_text",
+    "status": "Complete numbered chapter; all first-print source pages collated",
+    "status_sr": "Цела глава; све странице првог издања упоређене.",
+    "quality": "First-print source-collated normalized Cyrillic reading; historical vocabulary and rhetoric retained.",
+    "quality_sr": "Читалачки препис упоређен са првим издањем; осавремењено писмо, сачуване историјске речи и изрази.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "source_edition": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej v polzu i uveselenije, Vienna, Stefan Novaković, 1793, printed pp. 109–115. Full numbered chapter 13.",
+    "edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 109–115. Глава 13.",
+    "edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 109–115; Chapter 13.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "edition_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=756&m=2#page/117/mode/2up"
+    ],
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ],
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "raw_source_kind": "facsimile",
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete Chapter 13, first edition printed pp. 109–115 (BMS scan images 117–123). Independently checked against all source pages; digital University Library TEI pp. 65–68 used as comparison aid, modern editorial notes excluded. Modern Cyrillic letterforms, historical vocabulary, words and syntax retained; [х] or [и] mark bracketed normalization where relevant; catchwords, page numbers, signatures and modern editorial notes excluded. First-print errata inspected.",
+    "reading_scope_sr": "Цела глава 13, прво издање, стр. 109–115 (снимци 117–123 БМС). Провера свих страница првог издања; дигитални TEI упоредни извор, без савремених уредничких напомена. Нормализована ћирилица, задржане историјске речи и облици. Уклоњена техничка пагинација, кустоде и сигнатуре; проверене штампарске исправке. ",
+    "editorial_status": "source_collated_normalized_reading",
+    "editorial_note": "All chapter pages visually compared to the 1793 first printing. The language and content are historical; the Cyrillic letterforms and paragraph presentation are normalized.",
+    "editorial_note_sr": "Све странице главе визуелно упоређене са првим издањем из 1793. године. Писмо и приказ пасуса нормализовани; садржај и историјски језик задржани.",
+    "rights": "Original historical authorial text transcribed from cited first printing; modern editorial commentary excluded.",
+    "rights_sr": "Ауторски текст преписан из наведеног првог издања; савремени уреднички коментари нису преузети.",
+    "filename": "01 Full texts/Доситеј Обрадовић — О љубови к наукама.txt",
+    "sr_path": "corpus/sr/T298.txt",
+    "en_path": "corpus/en/T298.txt",
+    "words": 1434,
+    "chars": 8602,
+    "bytes": 15545,
+    "sha256": "b87f94e0c695738d25ac24162c8aa703ab755b5864d015c8be513ad8586c1479",
+    "source_sha256": "b87f94e0c695738d25ac24162c8aa703ab755b5864d015c8be513ad8586c1479",
+    "translation_sha256": "58a8e1bb3712ad61fbd36b836b1bd2bbba4208739033818df306cd889c27feaa",
+    "translation_source_sha256": "b87f94e0c695738d25ac24162c8aa703ab755b5864d015c8be513ad8586c1479",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine-assisted English translation, reread against the entire source; explanatory annotations for English readers; awaiting scholarly review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески, упоређен са читалачким текстом; контекстуалне напомене за читаоце на енглеском језику.",
+    "notes_en": [
+      {
+        "term": "rational speech",
+        "note": "Slovesnost, from slovo, denotes the rational and linguistic faculty distinguishing human beings from other animals in the inherited philosophical vocabulary; it does not mean literary writing in this passage."
+      },
+      {
+        "term": "Alexander the Great",
+        "note": "Alexander III of Macedon was traditionally said to have been tutored by Aristotle. The precious chest reserved for Homer appears in Plutarch's Life of Alexander, §26; Dositej uses such anecdotes as moral exempla."
+      },
+      {
+        "term": "Augustus Caesar",
+        "note": "The relationship between Augustus and Horace is discussed in Suetonius, Life of Horace, including the emperor's offer of a secretarial post and playful correspondence. Dositej's rendering is preserved as he gives it."
+      },
+      {
+        "term": "He read even during public spectacles and games",
+        "note": "The first printing, p.111, has the unusual form чућаше in this sentence, whereas the preceding sentence explicitly praises Caesar's love of reading. The English renders the sense inferred from its context rather than silently rewriting the Serbian witness."
+      },
+      {
+        "term": "Commentaries",
+        "note": "Caesar's narratives of the Gallic and Civil Wars are conventionally called Commentarii. Dositej praises the direct prose style and uses their composition as an example of learning amid public duties."
+      },
+      {
+        "term": "Democritus of Abdera",
+        "note": "The meeting of Democritus and Hippocrates is a literary tradition represented in the pseudepigraphic Hippocratic letters. Dositej uses it to distinguish learning from what the uninformed call madness."
+      },
+      {
+        "term": "Sextus the philosopher",
+        "note": "Sextus of Chaeronea, mentioned gratefully among Marcus Aurelius's teachers in Meditations 1.9."
+      },
+      {
+        "term": "Pliny",
+        "note": "Pliny the Elder (AD 23/24–79), author of the Natural History. His nephew describes his industrious habits, including having books read aloud during meals, in Epistles 3.5."
+      },
+      {
+        "term": "Aesculapius",
+        "note": "Latinised form of Asclepius, the Greek god of healing. Aristotle's father Nicomachus was traditionally said to belong to the Asclepiad medical family."
+      },
+      {
+        "term": "Nicomachus",
+        "note": "The title Nicomachean Ethics is traditionally connected with Aristotle's son Nicomachus, although the title's origin and editorial history are uncertain."
+      },
+      {
+        "term": "two years after Alexander's death",
+        "note": "Aristotle's death in 322 BC followed Alexander's in 323 BC. Dositej's 'two years' follows the author's chronology and is retained rather than silently corrected."
+      },
+      {
+        "term": "Virtue stands in the mean",
+        "note": "Compare Aristotle, Nicomachean Ethics II.6: moral virtue is a mean relative to us, determined by reason, rather than merely the arithmetic midpoint between extremes."
+      }
+    ],
+    "ocr_uncertain": false,
+    "edition_reference_reading_sha256": "b87f94e0c695738d25ac24162c8aa703ab755b5864d015c8be513ad8586c1479",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 109–115. Глава 13.",
+    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 109–115; Chapter 13."
+  },
+  {
+    "id": "T299",
+    "author_sr": "Доситеј Обрадовић",
+    "author_latn": "Dositej Obradović",
+    "death": 1811,
+    "title_sr": "О различним накратко историјама",
+    "title_latn": "O različnim nakratko istorijama",
+    "title_en": "Various Histories in Brief",
+    "date_or_collection": "1793",
+    "chronology_year": 1793,
+    "chronology_label_sr": "1793",
+    "chronology_label_en": "1793",
+    "chronology_basis": "first edition",
+    "tier": "Core theory",
+    "category": "Enlightenment, philosophy and aesthetics",
+    "topic": "",
+    "type": "esej",
+    "type_sr": "Esej",
+    "type_en": "Essay",
+    "parent_publication_id": "dositej-sobranije",
+    "chapter_number": 17,
+    "acquisition_status": "full_text",
+    "status": "Complete numbered chapter; all first-print source pages collated",
+    "status_sr": "Цела глава; све странице првог издања упоређене.",
+    "quality": "First-print source-collated normalized Cyrillic reading; historical vocabulary and rhetoric retained.",
+    "quality_sr": "Читалачки препис упоређен са првим издањем; осавремењено писмо, сачуване историјске речи и изрази.",
+    "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "source_edition": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej v polzu i uveselenije, Vienna, Stefan Novaković, 1793, printed pp. 154–166. Full numbered chapter 17.",
+    "edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 154–166. Глава 17.",
+    "edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 154–166; Chapter 17.",
+    "edition_reference_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "edition_additional_urls": [
+      "https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=756&m=2#page/162/mode/2up"
+    ],
+    "facsimile_urls": [
+      "https://digital.bms.rs/ebiblioteka/publications/view/756"
+    ],
+    "raw_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "raw_source_kind": "facsimile",
+    "raw_source_additional_urls": [],
+    "raw_source_incomplete": false,
+    "reading_scope": "Complete Chapter 17, first edition printed pp. 154–166 (BMS scan images 162–174). Independently checked against all source pages; digital University Library TEI pp. 88–94 used as comparison aid, modern editorial notes excluded. Modern Cyrillic letterforms, historical vocabulary, words and syntax retained; [х] or [и] mark bracketed normalization where relevant; catchwords, page numbers, signatures and modern editorial notes excluded. First-print errata inspected.",
+    "reading_scope_sr": "Цела глава 17, прво издање, стр. 154–166 (снимци 162–174 БМС). Провера свих страница првог издања; дигитални TEI упоредни извор, без савремених уредничких напомена. Нормализована ћирилица, задржане историјске речи и облици. Уклоњена техничка пагинација, кустоде и сигнатуре; проверене штампарске исправке. ",
+    "editorial_status": "source_collated_normalized_reading",
+    "editorial_note": "All chapter pages visually compared to the 1793 first printing. The language and content are historical; the Cyrillic letterforms and paragraph presentation are normalized.",
+    "editorial_note_sr": "Све странице главе визуелно упоређене са првим издањем из 1793. године. Писмо и приказ пасуса нормализовани; садржај и историјски језик задржани.",
+    "rights": "Original historical authorial text transcribed from cited first printing; modern editorial commentary excluded.",
+    "rights_sr": "Ауторски текст преписан из наведеног првог издања; савремени уреднички коментари нису преузети.",
+    "filename": "01 Full texts/Доситеј Обрадовић — О различним накратко историјама.txt",
+    "sr_path": "corpus/sr/T299.txt",
+    "en_path": "corpus/en/T299.txt",
+    "words": 2964,
+    "chars": 17165,
+    "bytes": 30881,
+    "sha256": "84e1dcf734a7303c833eec8d80888d7d6de7097f3d595ce984e054d48da4c759",
+    "source_sha256": "84e1dcf734a7303c833eec8d80888d7d6de7097f3d595ce984e054d48da4c759",
+    "translation_sha256": "3ff8b18b0e11496c8ef816c69d054d8595f94b74f9fafd3a41612b2c03a6fd6c",
+    "translation_source_sha256": "84e1dcf734a7303c833eec8d80888d7d6de7097f3d595ce984e054d48da4c759",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine-assisted English translation, reread against the entire source; explanatory annotations for English readers; awaiting scholarly review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески, упоређен са читалачким текстом; контекстуалне напомене за читаоце на енглеском језику.",
+    "notes_en": [
+      {
+        "term": "historical narrative",
+        "note": "Dositej is describing the exemplum, a short ethical or historical illustration used in education and moral rhetoric. The ensuing anecdotes function as examples for learning judgement and expression; their factual details should not be treated as independently verified history."
+      },
+      {
+        "term": "Artibarzanes",
+        "note": "The name is given as Artibarzan in the Serbian text. Dositej supplies no source or regnal number for Artaxerxes; several Achaemenid Persian kings bore that name."
+      },
+      {
+        "term": "thalers",
+        "note": "The talir (German Thaler) was a large silver coin widely used in European commerce. A kreuzer (Serbian krajcara) was a much smaller denomination in Central Europe."
+      },
+      {
+        "term": "Cosimo",
+        "note": "The text calls him Prince of Florence, probably a reference to a ruler of the Medici dynasty; the anecdote does not specify which Cosimo."
+      },
+      {
+        "term": "bread and salt",
+        "note": "Here sharing bread and salt constitutes a solemn pledge of hospitality. Dositej emphasizes the binding duty incurred by the host even in conflict with his own interests."
+      },
+      {
+        "term": "Timoleon of Corinth",
+        "note": "A Corinthian statesman and general who intervened in Sicilian affairs in the fourth century BCE. Plutarch’s Life of Timoleon likewise recounts his defence of the citizens’ right to accuse him freely."
+      },
+      {
+        "term": "Charles II",
+        "note": "King of England, Scotland and Ireland (reigned from the Restoration of 1660 until 1685). Restoration court culture was notorious for its sexual licence; Dositej uses that reputation as the background of the moral example."
+      },
+      {
+        "term": "second Africanus",
+        "note": "Scipio Aemilianus, also called Africanus the Younger, died in 129 BCE in circumstances that occasioned suspicion but no settled finding of murder. The anecdote attributes the accusation to Gaius Papirius Carbo; the killing is not established historical fact."
+      },
+      {
+        "term": "Kuku",
+        "note": "The Kingdom of Kuku (Koukou) was a Kabyle polity in the Djurdjura region of present-day Algeria, established in the early sixteenth century."
+      },
+      {
+        "term": "Apicius",
+        "note": "Marcus Gavius Apicius, associated with extravagant Roman gastronomy under Tiberius. The anecdote of his financial ruin belongs to the ancient moralizing tradition (compare Seneca, Consolation to Helvia, 10)."
+      },
+      {
+        "term": "florin",
+        "note": "The forint or florin was a Habsburg-era monetary unit familiar to Dositej’s readers; Dositej’s conversion is his own explanatory approximation rather than a Roman currency equivalence."
+      },
+      {
+        "term": "Apollonius",
+        "note": "Apollonius of Tyana was a first-century CE neo-Pythagorean philosopher whose life became the subject of a famous biography by Philostratus. Ancient and Christian interpretations of the miracle stories differed sharply."
+      },
+      {
+        "term": "Zeugma",
+        "note": "Ancient city and strategic crossing of the Euphrates, near modern Belkıs, Türkiye. Dositej’s usage of Assyria reflects a broad historical-geographical nomenclature."
+      },
+      {
+        "term": "feminine gender",
+        "note": "All seven philosophical qualities listed in the preceding Greek reply have feminine grammatical gender. The customs officer mistakes grammatical gender for the sex of human beings: this is the joke on which the anecdote depends."
+      },
+      {
+        "term": "Saperlotinajn",
+        "note": "The original gives the exclamation in Cyrillic as Сапрлотинајн, an apparent foreign oath; its exact etymology is uncertain. It conveys startled disbelief."
+      },
+      {
+        "term": "Marcus Porcius Cato",
+        "note": "Cato the Elder (234–149 BCE), famed for defending ancestral Roman moral discipline; he was elected censor alongside Lucius Valerius Flaccus in 184 BCE. The censor’s functions included oversight of the citizen rolls and public morals."
+      },
+      {
+        "term": "Cato of Utica",
+        "note": "Marcus Porcius Cato the Younger (95–46 BCE), great-grandson of Cato the Elder, later associated with Republican resistance to Caesar. The childhood episode appears in Plutarch’s Life of Cato the Younger."
+      },
+      {
+        "term": "Poppedius",
+        "note": "Quintus Poppaedius Silo, a Marsic leader active in the agitation for Roman citizenship preceding the Social War (91–88 BCE). Drusus was the tribune Marcus Livius Drusus, who supported citizenship reform."
+      },
+      {
+        "term": "Caliph Hejiaj",
+        "note": "The anecdote appears to refer to al-Ḥajjāj ibn Yūsuf (c. 661–714), the powerful and feared Umayyad governor of Iraq. Dositej calls him a caliph; historically he served the Umayyad caliphs."
+      },
+      {
+        "term": "Arlotto",
+        "note": "Arlotto Mainardi (1396–1484), a Florentine parish priest celebrated in Italian comic anecdote traditions, particularly the Motti e facezie del Piovano Arlotto."
+      },
+      {
+        "term": "Alfonso V",
+        "note": "Alfonso V of Aragon (1396–1458), known as the Magnanimous, also ruled Naples as Alfonso I from 1442. His patronage of humanists and learning formed part of his Renaissance reputation."
+      }
+    ],
+    "ocr_uncertain": false,
+    "edition_reference_reading_sha256": "84e1dcf734a7303c833eec8d80888d7d6de7097f3d595ce984e054d48da4c759",
+    "chronology_source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+    "raw_edition_reference_sr": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 154–166. Глава 17.",
+    "raw_edition_reference_en": "Dositej Obradović, Sobranije raznih naravoučitelnih veščej, Vienna, Stefan Novaković, 1793, pp. 154–166; Chapter 17."
   }
 ]

@@ -396,10 +396,10 @@ function parentRelations(w){
  const forced=w.parent_publication_id||(chapterNumbers[w.id]||w.id==='T243'?'dositej-sobranije':w.id==='T026'||w.id==='T103'?'dositej-zivot-prikljucenija':'');
  const list=publications.filter(p=>p.author===authorKey(w)&&p.sections?.some(sec=>sec.work_ids?.includes(w.id)));
  const groups=forced?list.filter(p=>p.id===forced):list;
- return groups.map(p=>({n:n&&(p.id===forced||groups.length===1)?n:undefined,kind:forced||n?'part':'collection',url:publicationHref(p),sr:p.title_sr,en:p.title_en}));
+ return groups.map(p=>({n:n&&(p.id===forced||groups.length===1)?n:undefined,partial:w.chapter_partial===true,kind:forced||n?'part':'collection',url:publicationHref(p),sr:p.title_sr,en:p.title_en}));
 }
 function parentRelationLabel(r,english){
- return r.n?(english?'Chapter '+r.n+' of':displaySr(r.n+'. poglavlje dela')):r.kind==='part'?(english?'From':displaySr('Iz dela')):(english?'In the publication':displaySr('U publikaciji'));
+ return r.n?(english?(r.partial?'From Chapter ':'Chapter ')+r.n+' of':displaySr((r.partial?'Iz ':'')+r.n+'. '+(r.partial?'poglavlja':'poglavlje')+' dela')):r.kind==='part'?(english?'From':displaySr('Iz dela')):(english?'In the publication':displaySr('U publikaciji'));
 }
 function chapterParent(w,linked=false){
  return parentRelations(w).filter(r=>!(route==='publikacija'&&r.url==='#publikacija/'+encodeURIComponent(key))).map(r=>{
@@ -597,13 +597,14 @@ function indexPage(){
   const local=(sr,e)=>english?e:displaySr(sr);
   const features={works:['#dela',local('dela srpske teorijske proze','works of Serbian theoretical prose')],concepts:['#pojmovi',local('Pojmovi','Concepts')],debates:['#polemike',local('Polemike','Debates')],categories:['#kategorije',local('kategorijama','category')],timeline:['#dela/chronology',local('hronološki prikaz dela','chronological view of the works')]};
   const demo=local('Ovako izgleda fusnota u tekstu. Pomeranjem miša sa reči, ona nestaje. Vraćanjem, ona se opet pojavljuje.','This is what a footnote looks like in the text. Move the pointer away from the word and it disappears. Move back and it reappears.');
+  const explanation=local('U slučaju da je fusnota iz originalnog teksta, stajaće „Napomena iz teksta”. U slučaju da je dodata naknadno, stajaće „Napomena prevodioca”. Svi prevodi su mašinski, osim ako nije drugačije navedeno.','If a footnote comes from the original text, it will be labelled “Note from the text”. If it was added later, it will be labelled “Translator’s note”. All translations are machine translations unless otherwise stated.');
   const label=local('fusnote','footnotes');
   return (english?projectCopyEn:projectCopySr).map(p=>'<p>'+p.split(/(\{[a-z]+\})/g).map(part=>{
    const k=part.match(/^\{([a-z]+)\}$/)?.[1],f=features[k];
    if(f)return '<a class="project-feature" href="'+f[0]+'">'+esc(f[1])+'</a>';
    if(k==='translations')return esc(local('prevodima','translations'));
    if(k==='parallel')return '<button type="button" class="project-feature project-split-trigger" data-project-split="true" aria-expanded="'+aboutSplit+'">'+esc(local('uporedno čitanje','side-by-side reading'))+'</button>';
-   if(k==='notes')return '<span class="word project-footnote" tabindex="0" aria-label="'+esc(label+': '+demo)+'">'+esc(label)+'<span class="project-tip" role="tooltip">'+esc(demo)+'</span></span>';
+   if(k==='notes')return '<span class="word project-footnote" tabindex="0" aria-label="'+esc(label+': '+demo+' '+explanation)+'">'+esc(label)+'<span class="project-tip" role="tooltip">'+esc(demo)+'<span class="project-tip-paragraph">'+esc(explanation)+'</span></span></span>';
    return esc(english?part:displaySr(part));
   }).join('')+'</p>').join('');
  };
@@ -678,9 +679,10 @@ function readerTranslationNotice(w,mode){
  return '<p class="reader-translation-notice">'+(translated==='en'?t('Mašinski prevod na engleski','Machine translation into English'):t('Mašinski prevod na srpski','Machine translation into Serbian'))+'</p>';
 }
 function readerAnnotations(w,lang){
- const notes=Array.isArray(w['notes_'+lang])?w['notes_'+lang]:[];
- if(lang!=='sr'||effectiveReaderScript(w)!=='Latn')return notes;
- return notes.map(n=>({...n,note:translateScript(n.note,'Latn'),aliases:[...new Set([...(Array.isArray(n.aliases)?n.aliases:[]),translateScript(n.term,'Latn'),...(Array.isArray(n.aliases)?n.aliases.map(a=>translateScript(a,'Latn')):[])])].filter(a=>a&&a!==n.term)}));
+ const notes=(Array.isArray(w['notes_'+lang])?w['notes_'+lang]:[]).map(n=>({...n,reader_note_label:lang==='en'?'Translator’s note':displaySr('Napomena prevodioca')}));
+ if(lang!=='sr')return notes;
+ const script=effectiveReaderScript(w),alias=x=>historicalScriptWork(w)&&script==='Cyrl'?historicalCyrillic(x):script==='Latn'?translateScript(x,'Latn'):x;
+ return notes.map(n=>({...n,note:displaySr(n.note),aliases:[...new Set([...(Array.isArray(n.aliases)?n.aliases:[]),alias(n.term),...(Array.isArray(n.aliases)?n.aliases.map(alias):[])])].filter(a=>a&&a!==n.term)}));
 }
 function renderAnnotatedText(target,txt,notes,prepared=null){
  target.replaceChildren();
@@ -690,11 +692,12 @@ function renderAnnotatedText(target,txt,notes,prepared=null){
  for(const m of txt.matchAll(pattern)){
   target.append(document.createTextNode(txt.slice(cursor,m.index)));
   const n=notesByTerm.get(m[0]),span=document.createElement('span');
-  span.className='word';span.tabIndex=0;span.textContent=m[0];span.title=n.note;
-  span.setAttribute('aria-label',m[0]+': '+n.note);
+  const noteLabel=n.reader_note_label||'Translator’s note';
+  span.className='word';span.tabIndex=0;span.textContent=m[0];span.title=noteLabel+': '+n.note;
+  span.setAttribute('aria-label',noteLabel+' · '+m[0]+': '+n.note);
   const hide=()=>dismissReaderTip();
   const show=()=>{hide();const tip=document.createElement('div');tip.id='tip';tip.setAttribute('role','tooltip');
-    const title=document.createElement('b');title.textContent=m[0];tip.append(title,document.createTextNode(n.note));document.body.append(tip);
+    const title=document.createElement('b');title.textContent=noteLabel;tip.append(title,document.createTextNode(n.note));document.body.append(tip);
     const r=span.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
     tip.style.left=Math.max(8,Math.min(r.left,window.innerWidth-w-8))+'px';
     tip.style.top=(r.bottom+h+16<=window.innerHeight?r.bottom+8:Math.max(8,r.top-h-8))+'px';};
@@ -949,7 +952,7 @@ function sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts){
  const context={w,lang,raw,rawPlan,plan,original,version,lineStarts,triggers:new Map(),notes:new Map(plan.notes.map(n=>[n.key,n]))};
  return context;
 }
-function sourceNoteTitle(context){const english=context.lang==='en';return english?'Source note':displaySr('Napomena iz teksta');}
+function sourceNoteTitle(context){const english=context.lang==='en';return english?'Note from the text':displaySr('Napomena iz teksta');}
 function sourceNoteContextualEntries(text,prepared){
  const result=new Map();
  if(prepared?.pattern)for(const m of text.matchAll(prepared.pattern)){const n=prepared.notesByTerm.get(m[0]);if(n)result.set(n.term,n);}
@@ -978,7 +981,7 @@ function openSourceFootnote(trigger,context,key,extra=[],focus=false,selectedPar
  const prepared=annotationPattern(readerAnnotations(context.w,context.lang));
  for(const n of [...extra,...sourceNoteContextualEntries(note.body,prepared)])noteByTerm.set(n.term,n);
  if(noteByTerm.size){
-  const section=document.createElement('div');section.className='source-footnote-context';const label=document.createElement('b');label.textContent=t('Napomene za čitaoca','Contextual notes');section.append(label);
+  const section=document.createElement('div');section.className='source-footnote-context';const label=document.createElement('b');label.textContent=context.lang==='en'?'Translator’s note':displaySr('Napomena prevodioca');section.append(label);
   for(const n of noteByTerm.values()){const p=document.createElement('p');p.textContent=n.term+': '+n.note;section.append(p);}
   tip.append(section);
  }

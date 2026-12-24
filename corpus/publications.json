@@ -320,28 +320,40 @@
     "author": "Dositej Obradović",
     "title_sr": "Sobranije raznih naravoučitelnih veščej",
     "title_en": "Collection of Various Moral and Instructive Pieces",
-    "edition": "1793",
+    "edition": "1793–1818",
     "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
     "sections": [
       {
-        "label_sr": "",
-        "label_en": "",
+        "label_sr": "Prvi deo · 1793",
+        "label_en": "Part I · 1793",
         "work_ids": [
           "T243",
+          "T296",
           "T244",
           "T245",
           "T246",
           "T247",
           "T248",
           "T249",
+          "T297",
+          "T298",
           "T250",
           "T251",
+          "T299",
           "T252",
           "T253",
           "T254",
           "T255"
         ],
         "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756"
+      },
+      {
+        "label_sr": "Drugi deo – Mezimac · 1818",
+        "label_en": "Part II – Mezimac · 1818",
+        "work_ids": [
+          "T242"
+        ],
+        "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4350"
       }
     ]
   },

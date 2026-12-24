@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('fs'),path=require('path')
 const corpus=fs.existsSync('corpus/catalogue.json')?'corpus':'../../current37/corpus';
 const app=fs.readFileSync('app.js','utf8').replace(/\nstart\(\);\s*$/,'\n');
 const rows=JSON.parse(fs.readFileSync(path.join(corpus,'catalogue.json')));
-const names=[...new Set(rows.map(w=>w.author_latn||w.author_sr))];
+const extPath=path.join(corpus,'external-works.json');const ext=fs.existsSync(extPath)?JSON.parse(fs.readFileSync(extPath)):[];const names=[...new Set([...rows.map(w=>w.author_latn||w.author_sr),...ext.map(w=>w.author_latn)])];
 const authorDataPath=process.env.THEORIA_AUTHOR_REGISTRY||path.join(corpus,'authors.json');
 const actual=fs.existsSync(authorDataPath);
 const registry=actual?JSON.parse(fs.readFileSync(authorDataPath)):[
@@ -11,9 +11,9 @@ const registry=actual?JSON.parse(fs.readFileSync(authorDataPath)):[
 ];
 const main={innerHTML:''},els=new Map(),el=s=>{if(!els.has(s))els.set(s,{innerHTML:'',textContent:'',value:''});return els.get(s)};
 const document={querySelector:s=>s==='main'?main:el(s),addEventListener(){},documentElement:{}};
-const c=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,registry});
+const c=vm.createContext({document,window:{addEventListener(){}},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,registry,ext});
 vm.runInContext(app,c);const run=expression=>vm.runInContext(expression,c);
-run('works=rows;authorProfiles=registry');
+run('works=rows;authorProfiles=registry;externalWorks=ext');
 for(const lang of ['sr','en']){
  run('en='+(lang==='en')+';route="pisci";query="";indexPage()');
  assert.equal((el('.list').innerHTML.match(/class="writer-card"/g)||[]).length,names.length);

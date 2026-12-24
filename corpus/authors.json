@@ -316,6 +316,58 @@
     }
   },
   {
+    "author": "Isidora Sekulić",
+    "birth": "1877",
+    "death": "1958",
+    "portrait_path": "",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Isidora_Sekulic.jpg",
+    "portrait_credit": "Isidora Sekulić, oko 1900, fotografija nepoznatog autora; Wikimedia Commons.",
+    "portrait_credit_sr": "Isidora Sekulić, oko 1900, fotografija nepoznatog autora; Wikimedia Commons.",
+    "portrait_credit_en": "Isidora Sekulić, c. 1900, photographer unknown; Wikimedia Commons.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/sekulic-isidora/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/sekulic-isidora/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://bgb.rs/sr/izlozbe/isidora-sekulic/",
+        "label_sr": "Biblioteka grada Beograda, izložba",
+        "label_en": "Belgrade City Library, exhibition"
+      },
+      {
+        "url": "https://arsfid.edu.rs/baza-arsfid/sekulic-isidora/",
+        "label_sr": "Baza ARSFID",
+        "label_en": "ARSFID database"
+      }
+    ],
+    "biography_sr": {
+      "text": "Исидора Секулић (Мошорин, 16. фебруар 1877 — Београд, 5. април 1958) била је српска књижевница, есејисткиња и академик. Била је прва чланица Српске академије наука и уметности.\n\nПисала је о Бранку Радичевићу, Ђури Јакшићу, Лази Костићу, Петру Кочићу, Милану Ракићу, Вељку Петровићу, Иви Андрићу, Момчилу Настасијевићу и другима. Писала је прозу, приповетке, романе, књижевну критику, есеје, расправе и белешке.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31116737",
+      "source_label": "Vikipedija, „Исидора Секулић“, saradnici članka (revizija 31116737)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%98%D1%81%D0%B8%D0%B4%D0%BE%D1%80%D0%B0_%D0%A1%D0%B5%D0%BA%D1%83%D0%BB%D0%B8%D1%9B&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani odlomci iz navedenog izvora, bez oznaka referenci i viki-formatiranja.",
+      "extract_note_en": "Selected excerpts from the cited source, without inline reference markers or wiki markup."
+    },
+    "biography_en": {
+      "text": "Isidora Sekulić (Serbian Cyrillic: Исидора Секулић, 16 February 1877 – 5 April 1958) was a Serbian writer, novelist, essayist, polyglot and art critic. She was the first woman academic in the history of Serbia, after she joined the Serbian Academy of Sciences and Arts in 1950.\n\nIsidora Sekulić also wrote critical writings in the areas of music, theatre, art, architecture and literature and philosophy. She wrote major studies of Yugoslav, Russian, English, German, French, Italian, Norwegian and other literatures.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1373633488",
+      "source_label": "Wikipedia, “Isidora Sekulić”, article contributors (revision 1373633488)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Isidora_Sekuli%C4%87&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani odlomci iz navedenog izvora, bez oznaka referenci i viki-formatiranja.",
+      "extract_note_en": "Selected excerpts from the cited source, without inline reference markers or wiki markup."
+    }
+  },
+  {
     "author": "Jovan Bošković",
     "birth": "1834",
     "death": "1892/1893",
@@ -955,6 +1007,53 @@
       "excerpt": true,
       "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
       "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
+    }
+  },
+  {
+    "author": "Slobodan Jovanović",
+    "birth": "1869",
+    "death": "1958",
+    "portrait_path": "art/authors/slobodan-jovanovic.jpg",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Slobodan_Jovanovi%C4%87_(Vreme,_1930).jpg",
+    "portrait_credit": "Nepotpisana fotografija, Vreme, 30. decembar 1930; Wikimedia Commons.",
+    "portrait_credit_sr": "Nepotpisana fotografija, Vreme, 30. decembar 1930; Wikimedia Commons.",
+    "portrait_credit_en": "Unattributed photograph, Vreme, 30 December 1930; Wikimedia Commons.",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/jovanovic-slobodan/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/jovanovic-slobodan/",
+        "label_sr": "Srpska akademija nauka i umetnosti",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://www.sanu.ac.rs/en/150th-anniversary-of-the-birth-of-slobodan-jovanovic/",
+        "label_sr": "SANU, 150 godina od rođenja Slobodana Jovanovića",
+        "label_en": "SASA, 150th anniversary of the birth of Slobodan Jovanović"
+      }
+    ],
+    "biography_sr": {
+      "text": "Слободан Јовановић (Нови Сад, 21. новембар/3. децембар 1869 — Лондон, 12. децембар 1958) био је српски правник, историчар, књижевник, универзитетски професор и политичар. Јовановић је био потпредседник Министарског савета Краљевине Југославије (27. март 1941 — 11. јануар 1942), председник Министарског савета Краљевине Југославије (11. јануар 1942 — 26. јун 1943) у Лондону, професор Београдског универзитета (1897–1940), председник Српске краљевске академије, ректор Београдског универзитета, професор јавног права и декан Правног факултета у Београду.\n\nГодине 1897. је изабран за ванредног професора на Правном факултету Велике школе у Београду. Исте године објављује своје приступно предавање „О суверености”. Године 1899. објављује дело под називом „О дводомном систему” у којем се залаже за дводомни систем као неодвојиви део парламентарног система присутан у свим земљама у којима је уведен парламентаризам осим у појединим земљама Латинске Америке и Балкана.",
+      "source_url": "https://sr.wikipedia.org/wiki/Special:PermanentLink/31993849",
+      "source_label": "Vikipedija, „Слободан Јовановић“, saradnici članka (revizija 31993849)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "sr",
+      "contributors_url": "https://sr.wikipedia.org/w/index.php?title=%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0%D0%BD_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani odlomci iz navedenog izvora, bez oznaka referenci i viki-formatiranja.",
+      "extract_note_en": "Selected excerpts from the cited source, without inline reference markers or wiki markup."
+    },
+    "biography_en": {
+      "text": "Slobodan Jovanović (Serbian Cyrillic: Слободан Јовановић; 3 December 1869 – 12 December 1958) was a Serbian and Yugoslav writer, historian, lawyer, philosopher, literary critic, diplomat, and politician, and one of the most prominent intellectuals of his time. He was the professor at the University of Belgrade Faculty of Law (1897–1940), Rector of the University of Belgrade (1913–14 and 1920–21), and the President of the Serbian Royal Academy (1928–1931). He took part at the Paris Peace Conference (1919) as an expert for the Yugoslav Government. Democracy was the central focus of his scholarly work.\n\nSlobodan Jovanović was a critic of Hans Kelsen's Pure Theory of Law. His primary remarks are on the relation of Kelsen's theory to other German theorists at the time.",
+      "source_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1390799410",
+      "source_label": "Wikipedia, “Slobodan Jovanović”, article contributors (revision 1390799410)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lang": "en",
+      "contributors_url": "https://en.wikipedia.org/w/index.php?title=Slobodan_Jovanovi%C4%87&action=history",
+      "excerpt": true,
+      "extract_note_sr": "Odabrani odlomci iz navedenog izvora, bez oznaka referenci i viki-formatiranja.",
+      "extract_note_en": "Selected excerpts from the cited source, without inline reference markers or wiki markup."
     }
   },
   {
