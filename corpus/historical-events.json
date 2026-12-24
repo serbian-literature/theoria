@@ -306,6 +306,24 @@
     "region": "World"
   },
   {
+    "year": 1860,
+    "scope": "sr",
+    "event_sr": "Друга владавина кнеза Михаила Обреновића",
+    "event_en": "Prince Mihailo Obrenović begins his second reign",
+    "source_url": "https://royalfamily.org/about-serbia/history-of-serbia-from-1815-to-1868/",
+    "source_label": "Royal Family of Serbia",
+    "region": "Serbia"
+  },
+  {
+    "year": 1860,
+    "scope": "world",
+    "event_sr": "Гарибалдијев поход Хиљаде",
+    "event_en": "Garibaldi’s Expedition of the Thousand",
+    "source_url": "https://www.comune.milano.it/en/web/civiche-raccolte-storiche/museo-del-risorgimento/sale-del-museo/sala-xi-xii",
+    "source_label": "Museo del Risorgimento, Milan",
+    "region": "World"
+  },
+  {
     "year": 1862,
     "scope": "sr",
     "event_sr": "Sukob kod Čukur-česme i bombardovanje Beograda",
@@ -558,6 +576,24 @@
     "region": "World"
   },
   {
+    "year": 1893,
+    "scope": "sr",
+    "event_sr": "Александар Обреновић проглашава се пунолетним и преузима власт",
+    "event_en": "Aleksandar Obrenović declares himself of age and takes power",
+    "source_url": "https://publikacije.stat.gov.rs/G2010/PdfE/G20102004.pdf",
+    "source_label": "Statistical Office of the Republic of Serbia",
+    "region": "Serbia"
+  },
+  {
+    "year": 1893,
+    "scope": "world",
+    "event_sr": "Жене на Новом Зеланду стичу право гласа",
+    "event_en": "Women gain the right to vote in New Zealand",
+    "source_url": "https://nzhistory.govt.nz/womens-suffrage-day",
+    "source_label": "New Zealand Ministry for Culture and Heritage",
+    "region": "World"
+  },
+  {
     "year": 1894,
     "scope": "sr",
     "event_sr": "Александар Обреновић враћа на снагу Устав из 1869. године",
@@ -591,6 +627,24 @@
     "event_en": "The Lumière brothers hold their first paid public film screening in Paris",
     "source_url": "https://visitmuseum.gencat.cat/en/museum/museu-del-cinema-col-leccio-tomas-mallol/tour/els-germans-lumiere",
     "source_label": "Museu del Cinema",
+    "region": "World"
+  },
+  {
+    "year": 1896,
+    "scope": "sr",
+    "event_sr": "Прва филмска пројекција у Београду",
+    "event_en": "First film screening in Belgrade",
+    "source_url": "https://www.sascine.rs/istorijat/?lang=en",
+    "source_label": "Serbian Association of Cinematographers",
+    "region": "Serbia"
+  },
+  {
+    "year": 1896,
+    "scope": "world",
+    "event_sr": "Прве модерне Олимпијске игре у Атини",
+    "event_en": "First modern Olympic Games in Athens",
+    "source_url": "https://www.olympics.com/ioc/history",
+    "source_label": "International Olympic Committee",
     "region": "World"
   },
   {

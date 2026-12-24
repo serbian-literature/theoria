@@ -1812,5 +1812,365 @@
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short excerpt from the cited source."
     }
+  },
+  {
+    "author": "Jelica Belović-Bernadžikovska",
+    "birth": "1870",
+    "death": "1946",
+    "lifespan_source_url": "https://hbl.lzmk.hr/clanak/belovic-bernadzikowska-jelica",
+    "biography_links": [
+      {
+        "url": "https://hbl.lzmk.hr/clanak/belovic-bernadzikowska-jelica",
+        "label_sr": "Hrvatski biografski leksikon",
+        "label_en": "Hrvatski biografski leksikon"
+      }
+    ],
+    "biography_sr": {
+      "text": "Етнолог, књижевница и новинарка (Осијек, 25. II 1870 — Нови Сад, 30. VI 1946). Писала је за децу, објављивала радове из етнографије, педагогије, дечје психологије и социологије.",
+      "source_url": "https://hbl.lzmk.hr/clanak/belovic-bernadzikowska-jelica",
+      "source_label": "Hrvatski biografski leksikon",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Kratak odlomak iz navedenog izvora, u srpskom jezičkom obliku.",
+      "extract_note_en": "Short extract from the cited source in Serbian."
+    },
+    "biography_en": {
+      "text": "Ethnologist, writer and journalist (Osijek, 25 February 1870 — Novi Sad, 30 June 1946). She wrote for children and published works on ethnography, pedagogy, child psychology and sociology.",
+      "source_url": "https://hbl.lzmk.hr/clanak/belovic-bernadzikowska-jelica",
+      "source_label": "Hrvatski biografski leksikon",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Engleski prevod kratkog odlomka iz navedenog izvora.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Jelica_Belovi%C4%87-Berna%C4%91ikovska.jpg",
+    "portrait_credit_sr": "Непознат аутор; Музеј Војводине, CC BY-SA 3.0 RS.",
+    "portrait_credit_en": "Unknown photographer; Museum of Vojvodina, CC BY-SA 3.0 RS.",
+    "portrait_credit": "Непознат аутор; Музеј Војводине, CC BY-SA 3.0 RS.",
+    "portrait_path": "art/authors/jelica-belovic-bernadzikovska.jpg",
+    "portrait_license": "CC BY-SA 3.0 RS",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/3.0/rs/"
+  },
+  {
+    "author": "Vojislav Bakić",
+    "birth": "1847",
+    "death": "1929",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/bakic-vojislav/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/bakic-vojislav/",
+        "label_sr": "САНУ / Serbian Academy of Sciences and Arts",
+        "label_en": "САНУ / Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Др педагогије. Професор и управник Учитељске школе (Крагујевац), професор Велике школе (Београд). СКА: почасни члан од 15. XI 1892.",
+      "source_url": "https://www.sanu.ac.rs/clan/bakic-vojislav/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Kratak odlomak iz navedenog izvora, u srpskom jezičkom obliku.",
+      "extract_note_en": "Short extract from the cited source in Serbian."
+    },
+    "biography_en": {
+      "text": "Doctor of pedagogy. Professor and director of the Teachers’ School (Kragujevac), professor at the Great School (Belgrade). Honorary member of the Serbian Royal Academy from 15 November 1892.",
+      "source_url": "https://www.sanu.ac.rs/clan/bakic-vojislav/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Engleski prevod kratkog odlomka iz navedenog izvora.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    },
+    "portrait_source_url": "https://www.sanu.ac.rs/clan/bakic-vojislav/",
+    "portrait_credit_sr": "Портрет у биографском запису САНУ.",
+    "portrait_credit_en": "Portrait in SANU’s biographical record.",
+    "portrait_credit": "Портрет у биографском запису САНУ."
+  },
+  {
+    "author": "Svetozar Miletić",
+    "birth": "1826",
+    "death": "1901",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/miletic-svetozar/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/miletic-svetozar/",
+        "label_sr": "САНУ / Serbian Academy of Sciences and Arts",
+        "label_en": "САНУ / Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Правник, новинар и политичар; др права, адвокат у Новом Саду и народни посланик. СКА: почасни члан од 15. 11. 1892.",
+      "source_url": "https://www.sanu.ac.rs/clan/miletic-svetozar/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Kratak odlomak iz navedenog izvora, u srpskom jezičkom obliku.",
+      "extract_note_en": "Short extract from the cited source in Serbian."
+    },
+    "biography_en": {
+      "text": "Lawyer, journalist and politician; Doctor of Law, practising lawyer in Novi Sad and a member of parliament. Honorary member of the Serbian Royal Academy from 15 November 1892.",
+      "source_url": "https://www.sanu.ac.rs/clan/miletic-svetozar/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Engleski prevod kratkog odlomka iz navedenog izvora.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Svetozar_Mileti%C4%87.jpg",
+    "portrait_credit_sr": "Стеван Јовановић, фотографија пре 1900, Народна библиотека Србије / Europeana.",
+    "portrait_credit_en": "Stevan Jovanović, photograph before 1900, National Library of Serbia / Europeana.",
+    "portrait_credit": "Стеван Јовановић, фотографија пре 1900, Народна библиотека Србије / Europeana.",
+    "portrait_path": "art/authors/svetozar-miletic.jpg"
+  },
+  {
+    "author": "Aleksej Jelačić",
+    "birth": "1892",
+    "death": "1941",
+    "lifespan_source_url": "https://hbl.lzmk.hr/Clanak/jelacic-aleksije?handler=ButtonSnimi",
+    "biography_links": [
+      {
+        "url": "https://hbl.lzmk.hr/Clanak/jelacic-aleksije?handler=ButtonSnimi",
+        "label_sr": "Hrvatski biografski leksikon",
+        "label_en": "Hrvatski biografski leksikon"
+      }
+    ],
+    "biography_sr": {
+      "text": "Историчар и публициста. Емигрирао те од 1920. у Скопљу био суплент, а од 1925. гимназијски професор […] и хонорарни професор на Филозофском факултету.",
+      "source_url": "https://hbl.lzmk.hr/Clanak/jelacic-aleksije?handler=ButtonSnimi",
+      "source_label": "Hrvatski biografski leksikon",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Kratak odlomak iz navedenog izvora, u srpskom jezičkom obliku.",
+      "extract_note_en": "Short extract from the cited source in Serbian."
+    },
+    "biography_en": {
+      "text": "Historian and publicist. He emigrated and from 1920 was an assistant teacher in Skopje, from 1925 a secondary-school professor […] and an adjunct professor at the Faculty of Philosophy.",
+      "source_url": "https://hbl.lzmk.hr/Clanak/jelacic-aleksije?handler=ButtonSnimi",
+      "source_label": "Hrvatski biografski leksikon",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Engleski prevod kratkog odlomka iz navedenog izvora.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    }
+  },
+  {
+    "author": "Simo Matavulj",
+    "birth": "1852",
+    "death": "1908",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/matavulj-simo/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/matavulj-simo/",
+        "label_sr": "САНУ / Serbian Academy of Sciences and Arts",
+        "label_en": "САНУ / Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Књижевник; професор гимназије (Београд) и чиновник пресбироа. СКА: прави члан Академије уметности од 30. 1. 1904.",
+      "source_url": "https://www.sanu.ac.rs/clan/matavulj-simo/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Kratak odlomak iz navedenog izvora, u srpskom jezičkom obliku.",
+      "extract_note_en": "Short extract from the cited source in Serbian."
+    },
+    "biography_en": {
+      "text": "Writer; secondary-school teacher (Belgrade) and press-bureau official. Full member of the Serbian Royal Academy’s Academy of Arts from 30 January 1904.",
+      "source_url": "https://www.sanu.ac.rs/clan/matavulj-simo/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Engleski prevod kratkog odlomka iz navedenog izvora.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Simo_Matavulj_1898_Th._Mayerhofer.png",
+    "portrait_credit_sr": "Теодор Мајерхофер, Ђуро Шурмин, Povjest književnosti hrvatske i srpske (1898), стр. 297.",
+    "portrait_credit_en": "Theodor Mayerhofer, Đuro Šurmin, Povjest književnosti hrvatske i srpske (1898), p. 297.",
+    "portrait_credit": "Теодор Мајерхофер, Ђуро Шурмин, Povjest književnosti hrvatske i srpske (1898), стр. 297.",
+    "portrait_path": "art/authors/simo-matavulj.png"
+  },
+  {
+    "author": "Aleksa Ivić",
+    "birth": "1881",
+    "death": "1948",
+    "lifespan_source_url": "https://www.enciklopedija.hr/clanak/ivic-aleksa",
+    "biography_links": [
+      {
+        "url": "https://www.enciklopedija.hr/clanak/ivic-aleksa",
+        "label_sr": "Hrvatska enciklopedija",
+        "label_en": "Hrvatska enciklopedija"
+      }
+    ],
+    "biography_sr": {
+      "text": "Српски историчар. Истраживао понајпре историју Срба у угарским земљама, српску историју прве половине XIX. века и српску сфрагистику, хералдику и генеалогију.",
+      "source_url": "https://www.enciklopedija.hr/clanak/ivic-aleksa",
+      "source_label": "Hrvatska enciklopedija",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Kratak odlomak iz navedenog izvora, u srpskom jezičkom obliku.",
+      "extract_note_en": "Short extract from the cited source in Serbian."
+    },
+    "biography_en": {
+      "text": "Serbian historian. He researched primarily the history of Serbs in Hungarian lands, Serbian history in the first half of the nineteenth century, and Serbian sigillography, heraldry and genealogy.",
+      "source_url": "https://www.enciklopedija.hr/clanak/ivic-aleksa",
+      "source_label": "Hrvatska enciklopedija",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Engleski prevod kratkog odlomka iz navedenog izvora.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    }
+  },
+  {
+    "author": "Jovan Erdeljanović",
+    "birth": "1874",
+    "death": "1944",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/erdeljanovic-jovan/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/erdeljanovic-jovan/",
+        "label_sr": "САНУ / Serbian Academy of Sciences and Arts",
+        "label_en": "САНУ / Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "portrait_source_url": "https://www.sanu.ac.rs/clan/erdeljanovic-jovan/",
+    "portrait_credit_sr": "САНУ, фотографија САНУ–Ф 213, 213/1–3г; извор је доступан путем везе.",
+    "portrait_credit_en": "SASA, photograph SASA–F 213, 213/1–3g; available via the source link.",
+    "portrait_credit": "САНУ, фотографија САНУ–Ф 213, 213/1–3г; извор је доступан путем везе.",
+    "portrait_path": null,
+    "portrait_license": null,
+    "biography_sr": {
+      "text": "Етнолог; др етнологије, професор универзитета (Београд). СКА: дописник Академије философских наука од 18. 2. 1922; прави члан Академије философских наука од 10. 2. 1933.",
+      "source_url": "https://www.sanu.ac.rs/clan/erdeljanovic-jovan/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "Ethnologist; doctor of ethnology, university professor (Belgrade). Serbian Royal Academy: corresponding member of the Academy of Philosophical Sciences from 18 February 1922; full member from 10 February 1933.",
+      "source_url": "https://www.sanu.ac.rs/clan/erdeljanovic-jovan/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Енглески превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    }
+  },
+  {
+    "author": "Sima Trojanović",
+    "birth": "1862",
+    "death": "1935",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/trojanovic-sima/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/trojanovic-sima/",
+        "label_sr": "САНУ / Serbian Academy of Sciences and Arts",
+        "label_en": "САНУ / Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "portrait_source_url": "https://www.sanu.ac.rs/clan/trojanovic-sima/",
+    "portrait_credit_sr": "САНУ, фотографија САНУ–Ф 414, 414/1; извор је доступан путем везе.",
+    "portrait_credit_en": "SASA, photograph SASA–F 414, 414/1; available via the source link.",
+    "portrait_credit": "САНУ, фотографија САНУ–Ф 414, 414/1; извор је доступан путем везе.",
+    "portrait_path": null,
+    "portrait_license": null,
+    "biography_sr": {
+      "text": "Етнолог и антрополог; др биологије и антропологије, професор универзитета и управник Етнографског музеја (Београд). СКА: дописник Академије философских наука од 19. 2. 1921.",
+      "source_url": "https://www.sanu.ac.rs/clan/trojanovic-sima/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "Ethnologist and anthropologist; doctor of biology and anthropology, university professor and director of the Ethnographic Museum (Belgrade). Corresponding member of the Academy of Philosophical Sciences of the Serbian Royal Academy from 19 February 1921.",
+      "source_url": "https://www.sanu.ac.rs/clan/trojanovic-sima/",
+      "source_label": "САНУ / Serbian Academy of Sciences and Arts",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Енглески превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    }
+  },
+  {
+    "author": "Nikola Zega",
+    "birth": "1863",
+    "death": "1940",
+    "lifespan_source_url": "https://etnografskimuzej.rs/direktori/",
+    "biography_links": [
+      {
+        "url": "https://etnografskimuzej.rs/direktori/",
+        "label_sr": "Етнографски музеј у Београду / Ethnographic Museum in Belgrade",
+        "label_en": "Етнографски музеј у Београду / Ethnographic Museum in Belgrade"
+      }
+    ],
+    "portrait_source_url": "https://etnografskimuzej.rs/direktori/",
+    "portrait_credit_sr": "Етнографски музеј у Београду, „Директори“.",
+    "portrait_credit_en": "Ethnographic Museum in Belgrade, “Directors”.",
+    "portrait_credit": "Етнографски музеј у Београду, „Директори“.",
+    "portrait_path": null,
+    "portrait_license": null,
+    "biography_sr": {
+      "text": "Никола Зега је започео сарадњу са овом установом прво као илустратор, да би касније почео да се бави и етнолошким проучавањима.",
+      "source_url": "https://etnografskimuzej.rs/direktori/",
+      "source_label": "Етнографски музеј у Београду / Ethnographic Museum in Belgrade",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "Nikola Zega began working with this institution first as an illustrator, later devoting himself to ethnological research.",
+      "source_url": "https://etnografskimuzej.rs/direktori/",
+      "source_label": "Етнографски музеј у Београду / Ethnographic Museum in Belgrade",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Енглески превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    }
+  },
+  {
+    "author": "Stanoje Mijatović",
+    "birth": "1868",
+    "death": "1946",
+    "lifespan_source_url": "https://www.bibliotekajefimija.rs/lang/lat/digital-library/biographical-lexicon/m.html",
+    "biography_links": [
+      {
+        "url": "https://www.bibliotekajefimija.rs/lang/lat/digital-library/biographical-lexicon/m.html",
+        "label_sr": "Народна библиотека „Јефимија“, Биографски лексикон / Jefimija Public Library, Biographical Lexicon",
+        "label_en": "Народна библиотека „Јефимија“, Биографски лексикон / Jefimija Public Library, Biographical Lexicon"
+      },
+      {
+        "url": "https://pseudonimi.unilib.rs/pregled/m-329",
+        "label_sr": "Универзитетска библиотека „Светозар Марковић“",
+        "label_en": "Svetozar Marković University Library"
+      }
+    ],
+    "portrait_source_url": "https://www.bibliotekajefimija.rs/lang/lat/digital-library/biographical-lexicon/m.html",
+    "portrait_credit_sr": "Народна библиотека „Јефимија“, Биографски лексикон, Станоје Мијатовић.",
+    "portrait_credit_en": "Jefimija Public Library, Biographical Lexicon, Stanoje Mijatović.",
+    "portrait_credit": "Народна библиотека „Јефимија“, Биографски лексикон, Станоје Мијатовић.",
+    "portrait_path": null,
+    "portrait_license": null,
+    "biography_sr": {
+      "text": "Био је један од највреднијих сарадника Етнографског одбора СКА по чијим упутствима је написао девет етнографских и антропогеографских монографија.",
+      "source_url": "https://www.bibliotekajefimija.rs/lang/lat/digital-library/biographical-lexicon/m.html",
+      "source_label": "Народна библиотека „Јефимија“, Биографски лексикон / Jefimija Public Library, Biographical Lexicon",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "He was one of the most diligent collaborators of the Ethnographic Committee of the Serbian Royal Academy, whose guidelines he followed in writing nine ethnographic and anthropogeographical monographs.",
+      "source_url": "https://www.bibliotekajefimija.rs/lang/lat/digital-library/biographical-lexicon/m.html",
+      "source_label": "Народна библиотека „Јефимија“, Биографски лексикон / Jefimija Public Library, Biographical Lexicon",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Енглески превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    }
   }
 ]

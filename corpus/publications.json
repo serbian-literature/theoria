@@ -533,5 +533,25 @@
         "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft"
       }
     ]
+  },
+  {
+    "id": "car-nacionalni-duh",
+    "author": "Marko Car",
+    "title_sr": "Nacionalni duh u literaturi i umjetnosti",
+    "title_en": "National Spirit in Literature and Art",
+    "edition": "1914",
+    "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
+    "sections": [
+      {
+        "label_sr": "Rijeka · 1914",
+        "label_en": "Rijeka · 1914",
+        "work_ids": [
+          "T385",
+          "T386",
+          "T387"
+        ],
+        "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1"
+      }
+    ]
   }
 ]
