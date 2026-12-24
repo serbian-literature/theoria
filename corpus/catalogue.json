@@ -15598,10 +15598,10 @@
     "category": "Literary theory and history",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete manually transcribed historical source, replacing severe OCR; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://pretraziva.rs/browse/unistenje-estetike-i-demokratizacija-umetnosti",
-    "source_edition": "Historical source edition 1903, PDF pages 7–40",
+    "source_edition": "1903 standalone edition, Belgrade, Štamparija Svetozara Nikolića, printed pp. 5–38 (physical 7–40); public lecture 4 May 1903.",
     "revision_urls": "",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — „Уништење естетике“ и демократизација уметности (OCR).txt",
@@ -15610,11 +15610,526 @@
     "bytes": 102926,
     "sha256": "f9e00c47c998f7912f2ca4158b0387910d93e176c4b8480a93bd0dfe5b4a0af1",
     "sr_path": "corpus/sr/T228.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T228.txt",
+    "translation_status": "complete",
     "source_sha256": "236b689f6115baaa7ec9346f2169a582d7692cea270e9a91b59825998a6ade41",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All 34 pages transcribed against original print; no speculative modernization. Apparent print anomalies retained, including the contradictory assertion of independent significance of art on p.15 and several grammatical/typographical irregularities.",
+    "sr_reading_path": "corpus/sr_reading/T228.txt",
+    "reading_sha256": "5194fe534a5c103ab936077845b76fad62341fd8f077cdcb49c153ed3b5b1f21",
+    "reading_words": 9257,
+    "reading_source_url": "https://pretraziva.rs/show/unistenje-estetike-i-demokratizacija-umetnosti.pdf",
+    "reading_scope": "Complete lecture, both sections, from 1903 first standalone edition, printed pp.5–38 (34 pages), manually transcribed page by page. All three original notes, quoted passages, poetry, and ending retained; print pagination and repeated signature title removed. Historical orthography and apparent print anomalies retained. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовито предавање, оба одељка, према издању из 1903, стр. 5–38 (свих 34 стране ручно преписане). Сачуване све три ауторске напомене, цитати, стихови и завршетак; уклоњени бројеви страна и поновљени наслов. Сачувани историјски правопис и спорна штампарска места. Независна стручна редактура предстоји.",
+    "title_en": "“The Destruction of Aesthetics” and the Democratisation of Art",
+    "translation_source_sha256": "5194fe534a5c103ab936077845b76fad62341fd8f077cdcb49c153ed3b5b1f21",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against manually transcribed original 1903 Serbian text. Explanatory annotations supplied for English readers; independent human scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "THE DESTRUCTION OF AESTHETICS",
+        "note": "Skerlić’s lecture, delivered 4 May 1903, takes its title from the Serbian radical literary polemic Uništenje estetike (1875) and from the Russian controversy preceding it. He rejects a literal abolition of art and argues for universal access to it."
+      },
+      {
+        "term": "Matica",
+        "note": "The literary journal published in Novi Sad in the 1860s, distinct from the older cultural institution Matica Srpska itself."
+      },
+      {
+        "term": "Mita Rakić",
+        "note": "Dimitrije (Mita) Rakić, Serbian translator and public intellectual; his translations transmitted European materialist ideas."
+      },
+      {
+        "term": "Büchner",
+        "note": "Ludwig Büchner (1824–1899), German physician and materialist philosopher, author of Kraft und Stoff (Force and Matter)."
+      },
+      {
+        "term": "Lyuben Karavelov",
+        "note": "Lyuben Karavelov (1834–1879), Bulgarian writer and revolutionary who spent part of his life in Serbia and was involved in the South Slavic circulation of Russian radical ideas."
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Serbian socialist publicist and literary critic (1846–1875). Skerlić treats his social criticism as a decisive reaction against Romantic nationalism; the stated age at death elsewhere in this lecture is imprecise."
+      },
+      {
+        "term": "Chernyshevsky",
+        "note": "Nikolai Chernyshevsky (1828–1889), Russian critic, philosopher and novelist; his aesthetic dissertation and social novel profoundly influenced Russian and Serbian radical intellectuals."
+      },
+      {
+        "term": "Dobrolyubov",
+        "note": "Nikolai Dobrolyubov (1836–1861), Russian critic associated with socially engaged criticism and the radical journal Sovremennik."
+      },
+      {
+        "term": "Pisarev",
+        "note": "Dmitry Pisarev (1840–1868), Russian critic and a central figure in the intellectual radicalism of the 1860s."
+      },
+      {
+        "term": "Is Fate to Blame?",
+        "note": "Je li kriva sudbina, the title cited by Skerlić for Karavelov's politically committed story."
+      },
+      {
+        "term": "the honoured cross and golden freedom",
+        "note": "Za krst časni i slobodu zlatnu, a familiar patriotic formula from Serbian heroic verse. Marković attacked its use as an empty declamation."
+      },
+      {
+        "term": "Dušan-style coats",
+        "note": "Dušanka, a ceremonial or national-style garment named after the medieval Serbian ruler Stefan Dušan, adopted by patriotic youth."
+      },
+      {
+        "term": "Bulgarian cloak",
+        "note": "Bugar-kabanica, a cloak invoked as part of the Romantic youth's ostentatious national dress."
+      },
+      {
+        "term": "shepherd's pipe",
+        "note": "Vrula, a traditional flute or pipe. Both dress and instrument are part of Skerlić's satirical portrait."
+      },
+      {
+        "term": "Dositej",
+        "note": "Dositej Obradović (c. 1739–1811), major Serbian Enlightenment writer who left monastic life; Skerlić compares Marković's rationalism to his."
+      },
+      {
+        "term": "Eastern society",
+        "note": "The critic's schematic opposition between Western rational progress and Eastern backwardness reflects a period hierarchy of cultures, not an objective account of human difference."
+      },
+      {
+        "term": "Singing and Thinking",
+        "note": "Pevanje i mišljenje, Marković's critical essay of 1868."
+      },
+      {
+        "term": "Reality in Poetry",
+        "note": "Realnost u poeziji, Marković's letter to Matica in 1870, a foundational statement of his realist criticism."
+      },
+      {
+        "term": "poëtae minores",
+        "note": "Latin, ‘minor poets’."
+      },
+      {
+        "term": "Komplimentierbuch",
+        "note": "German, a book of compliments or polite formulas; Marković uses it to dismiss conventional love poetry."
+      },
+      {
+        "term": "Jaša Tomić",
+        "note": "Jakov (Jaša) Tomić (1856–1922), Serbian political journalist, writer and socialist activist in his youth. His quoted poem is reproduced as part of Skerlić's historical argument."
+      },
+      {
+        "term": "tragic guilt",
+        "note": "A dramatic-critical conception according to which the tragic protagonist's downfall is connected with guilt or error."
+      },
+      {
+        "term": "daguerreotypic",
+        "note": "A metaphor for precision and documentary fidelity, from the early photographic process named after Louis Daguerre."
+      },
+      {
+        "term": "La Fontaine",
+        "note": "Jean de La Fontaine (1621–1695), French fabulist."
+      },
+      {
+        "term": "Eugène Sue",
+        "note": "French novelist (1804–1857) associated with popular social fiction such as Les Mystères de Paris."
+      },
+      {
+        "term": "Octave Feuillet",
+        "note": "French novelist and dramatist (1821–1890). Marković contrasts him with writers he regarded as socially useful."
+      },
+      {
+        "term": "Paul Féval",
+        "note": "French novelist (1816–1887), prolific author of popular adventure fiction."
+      },
+      {
+        "term": "Njegoš",
+        "note": "Petar II Petrović-Njegoš (1813–1851), Montenegrin ruler, bishop and foundational South Slavic poet, author of The Mountain Wreath."
+      },
+      {
+        "term": "Zmaj Jovan Jovanović",
+        "note": "Jovan Jovanović Zmaj (1833–1904), Serbian lyric and satirical poet."
+      },
+      {
+        "term": "Jakov Ignjatović",
+        "note": "Serbian realist novelist (1822–1889), whose novel Milan Nerandžić is cited here."
+      },
+      {
+        "term": "Vladan Đorđević",
+        "note": "Serbian physician, politician and writer (1844–1930). His drama Narod i velikaši is discussed further in author’s note [2]."
+      },
+      {
+        "term": "Aesthetic Essays on Art in Relation to Reality",
+        "note": "The Serbian source gives an irregular rendering of the Russian title, which is literally Aesthetic Relations of Art to Reality (1855). The cited Russian original is retained alongside Skerlić's wording."
+      },
+      {
+        "term": "Chronicle of Matica Srpska",
+        "note": "Letopis Matice srpske, the long-running Serbian literary and scholarly periodical."
+      },
+      {
+        "term": "Laza Kostić",
+        "note": "Serbian Romantic poet and dramatist (1841–1910); Skerlić's severe judgement here is part of his realist literary polemic."
+      },
+      {
+        "term": "Rad",
+        "note": "Literally ‘Work’, the Serbian radical journal whose 1875 essay advocated the ‘destruction of aesthetics’."
+      },
+      {
+        "term": "Taine",
+        "note": "Hippolyte Taine (1828–1893), French historian and critic. Skerlić notes that the earlier Serbian essay inaccurately names him Henry."
+      },
+      {
+        "term": "poetic aptovina",
+        "note": "The source prints the unusual word aptovina (аптовина); its precise intended reading is uncertain. It is left transliterated within the author’s disparaging catalogue rather than assigned a conjectural meaning."
+      },
+      {
+        "term": "Straža",
+        "note": "Literally ‘The Guard’, the Novi Sad periodical of Svetozar Marković's followers."
+      },
+      {
+        "term": "Petar Todorović",
+        "note": "Petar (Pera) Todorović (1852–1907), Serbian journalist and political activist, formerly associated with Marković's socialist movement."
+      },
+      {
+        "term": "Nedić",
+        "note": "Ljubomir Nedić (1858–1902), Serbian philosopher and critic, a vigorous opponent of utilitarian literary criticism."
+      },
+      {
+        "term": "Crimean War",
+        "note": "The war of 1853–1856 exposed weaknesses in the Russian Empire and helped create the context of the Great Reforms. Serf emancipation followed in 1861; the account of schools and civic freedom here is Skerlić's broad and optimistic characterisation, not a claim of universal access."
+      },
+      {
+        "term": "Art has an independent significance",
+        "note": "The Serbian print affirmatively states that art has an independent significance, although the following utilitarian argument appears to suggest the reverse. The printed assertion is retained; a negative may have dropped out."
+      },
+      {
+        "term": "Darwin",
+        "note": "Charles Darwin (1809–1882), naturalist; both his evolutionary theory and observations about animal behaviour appear in this lecture."
+      },
+      {
+        "term": "Helmholtz, Tyndall, Virchow",
+        "note": "Hermann von Helmholtz, John Tyndall and Rudolf Virchow were leading nineteenth-century investigators in physics, physiology and medicine."
+      },
+      {
+        "term": "Auguste Comte",
+        "note": "French philosopher (1798–1857) associated with positivism."
+      },
+      {
+        "term": "Buckle",
+        "note": "Henry Thomas Buckle (1821–1862), historian of civilisation, whose efforts to identify laws of historical development were influential."
+      },
+      {
+        "term": "Moleschott",
+        "note": "Jacob Moleschott (1822–1893), Dutch physiologist and materialist thinker."
+      },
+      {
+        "term": "Feuerbach",
+        "note": "Ludwig Feuerbach (1804–1872), German philosopher known for his materialist critique of religion."
+      },
+      {
+        "term": "Encyclopaedists",
+        "note": "The intellectual milieu of the eighteenth-century French Encyclopédie, edited by Denis Diderot and Jean le Rond d'Alembert."
+      },
+      {
+        "term": "honnête homme",
+        "note": "French, the ideal of a cultivated, honourable gentleman or person of good judgement."
+      },
+      {
+        "term": "intellectual proletarian",
+        "note": "A radical-era designation for educated persons who make their livelihood from intellectual labour rather than property or inherited status."
+      },
+      {
+        "term": "David's paintings",
+        "note": "Jacques-Louis David (1748–1825), painter associated with Neoclassicism and the French Revolution."
+      },
+      {
+        "term": "Marseillaise",
+        "note": "The revolutionary song of 1792, later the French national anthem."
+      },
+      {
+        "term": "Marie-Joseph Chénier",
+        "note": "French poet and playwright (1764–1811), active during the Revolution."
+      },
+      {
+        "term": "slavery abolished",
+        "note": "The Christian moral and historical claims in this paragraph are Skerlić's polemical generalisations. Slavery did not disappear upon Christianity's adoption; Christians and Christian states both practised slavery and, in other contexts, opposed it."
+      },
+      {
+        "term": "Julian the Apostate",
+        "note": "Roman emperor Julian (reigned 361–363), who sought to revive traditional cults and reverse some of the Christian imperial religious policies."
+      },
+      {
+        "term": "George, bishop of Egmont",
+        "note": "The unusual designation Egmont is printed in the Serbian source and retained; the exact reference is uncertain. The passage resembles accounts of late-antique polemic against pagan temples and images."
+      },
+      {
+        "term": "Tertullian",
+        "note": "Early Christian author (c. 155–c. 220), whose De Spectaculis criticises pagan public entertainments. Skerlić quotes his polemic in a broader argument about religious iconoclasm."
+      },
+      {
+        "term": "Sixty years after the baptism of Constantine",
+        "note": "A sweeping historical claim that should not be understood literally: pagan temples and practices survived in varied forms long after Constantine's late-life baptism in 337; Christianisation was gradual and uneven across the empire."
+      },
+      {
+        "term": "the Inquisition",
+        "note": "Skerlić compresses very different historical periods into a polemical narrative. Medieval institutional inquisitions arose many centuries after Constantine, and the Middle Ages also produced extensive artistic and intellectual traditions."
+      },
+      {
+        "term": "What Is Art?",
+        "note": "Leo Tolstoy’s aesthetic treatise of the late 1890s. Skerlić summarises its ethical-religious criteria of art; these are not necessarily identical to every formulation in Tolstoy’s text."
+      },
+      {
+        "term": "Vedic hymns",
+        "note": "Hymns from the ancient Indian Sanskrit religious collections known as the Vedas."
+      },
+      {
+        "term": "Fra Angelico",
+        "note": "Italian Dominican friar and early Renaissance painter (c. 1395–1455)."
+      },
+      {
+        "term": "Puvis de Chavannes",
+        "note": "Pierre Puvis de Chavannes (1824–1898), French painter associated with monumental mural art."
+      },
+      {
+        "term": "Böcklin",
+        "note": "Arnold Böcklin (1827–1901), Swiss symbolist painter."
+      },
+      {
+        "term": "Richard Strauss",
+        "note": "German composer (1864–1949); not to be confused with the earlier composer Johann Strauss."
+      },
+      {
+        "term": "Christian and mystical anarchism",
+        "note": "Skerlić's designation for Tolstoy’s anti-coercive Christian ethical thought, in which political violence and state institutions were rejected."
+      },
+      {
+        "term": "after 1848",
+        "note": "The failed or suppressed European revolutions of 1848 serve Skerlić as a period boundary between revolutionary Romantic optimism and scientific positivism."
+      },
+      {
+        "term": "ivory tower",
+        "note": "A metaphor for artistic or intellectual withdrawal from social life."
+      },
+      {
+        "term": "Théophile Gautier",
+        "note": "French poet, novelist and critic (1811–1872), strongly associated with art for art's sake. The English follows Skerlić's Serbian verse quotation."
+      },
+      {
+        "term": "Ruskin",
+        "note": "John Ruskin (1819–1900), British art critic and social thinker, whose aesthetic writing Skerlić reads together with his ethical criticism of industrial society. Quotations are translated from the Serbian witness."
+      },
+      {
+        "term": "Phidias",
+        "note": "Greek sculptor of the fifth century BCE, famous for monumental works associated with the age of Pericles."
+      },
+      {
+        "term": "Leonardo's women",
+        "note": "Female figures in the paintings of Leonardo da Vinci, invoked as examples of artistic beauty."
+      },
+      {
+        "term": "Heine",
+        "note": "Heinrich Heine (1797–1856), German poet and essayist; his preface to Lutetia (1855) expresses ambivalence about communism and the fate of poetry."
+      },
+      {
+        "term": "Book of Songs",
+        "note": "Buch der Lieder, Heine's celebrated collection of poetry. The image of a grocer making paper cones from its pages dramatises art's possible destruction."
+      },
+      {
+        "term": "fiat iustitia, pereat mundus",
+        "note": "Latin maxim, ‘Let justice be done, though the world perish’."
+      },
+      {
+        "term": "Guyau",
+        "note": "Jean-Marie Guyau (1854–1888), French philosopher whose ethics and aesthetics connected art, life and social feeling."
+      },
+      {
+        "term": "The Demolition of Aesthetics",
+        "note": "Pisarev's Razorenie estetiki (Разореніе естетики), the Russian polemic that gave inspiration and a title to the Serbian 1875 essay."
+      },
+      {
+        "term": "E. Solovyov",
+        "note": "Evgeny Solovyov-Andreyevich, Russian literary historian whose 1903 Sketches is identified in Skerlić's note [3]."
+      },
+      {
+        "term": "Volgin",
+        "note": "Literary pseudonym ascribed to Dobrolyubov by Skerlić; the quoted historical account is preserved without attempting to normalise the attribution."
+      },
+      {
+        "term": "Đura Jakšić",
+        "note": "Serbian poet and painter (1832–1878)."
+      },
+      {
+        "term": "Svetislav Vulović",
+        "note": "Serbian literary historian and critic (1847–1898), cited here as a political opponent who acknowledged Marković's positive critical influence."
+      },
+      {
+        "term": "Branko Radičević",
+        "note": "Serbian Romantic poet (1824–1853), associated with the literary affirmation of the vernacular."
+      },
+      {
+        "term": "Laza Lazarević",
+        "note": "Serbian physician and short-story writer (1851–1891), central to the development of Serbian realist prose."
+      },
+      {
+        "term": "What Is to Be Done?",
+        "note": "Chernyshevsky’s 1863 novel, written in prison, which became a formative text of Russian radical thought."
+      },
+      {
+        "term": "Habent sua fata libelli",
+        "note": "Latin, ‘Books have their own fates’, from the dictum attributed to Terentianus Maurus."
+      },
+      {
+        "term": "Magenfrage",
+        "note": "German, literally ‘a question of the stomach’, meaning an issue of material subsistence alone."
+      },
+      {
+        "term": "Stanley Jevons",
+        "note": "William Stanley Jevons (1835–1882), British economist. Money and the Mechanism of Exchange was published in 1875."
+      },
+      {
+        "term": "Mademoiselle Zélie",
+        "note": "The singer in Jevons's anecdote, which illustrates the problems of payments in kind; the cited quantities are those preserved in Skerlić."
+      },
+      {
+        "term": "Society Islands",
+        "note": "The Pacific archipelago including Tahiti, in modern French Polynesia."
+      },
+      {
+        "term": "Norma",
+        "note": "Opera by Vincenzo Bellini (1831), from which the singer in the anecdote performed an aria."
+      },
+      {
+        "term": "impoverished savages",
+        "note": "Dated colonial and evolutionary terminology reproduced as part of the historical text. It imposes a hierarchy of cultures that is not supported by modern anthropology."
+      },
+      {
+        "term": "Émile Vandervelde",
+        "note": "Belgian socialist politician and scholar (1866–1938), cited for support of artistic heritage despite anticlerical political convictions."
+      },
+      {
+        "term": "Sablon church",
+        "note": "Notre-Dame du Sablon in Brussels, a major Gothic church."
+      },
+      {
+        "term": "Abbey of Aulne",
+        "note": "Historic Cistercian abbey near Landelies, Belgium."
+      },
+      {
+        "term": "primitive a state",
+        "note": "Skerlić invokes a nineteenth-century unilinear theory of social development; living peoples are not earlier evolutionary stages of Europeans."
+      },
+      {
+        "term": "medlars",
+        "note": "Fruit traditionally softened by bletting, often after being laid on straw. Heine's comparison mocks the belated recognition of artists."
+      },
+      {
+        "term": "Millet",
+        "note": "Jean-François Millet (1814–1875), French painter particularly known for rural and peasant subjects; Skerlić gives period anecdotes of severe hardship."
+      },
+      {
+        "term": "Sensier",
+        "note": "Alfred Sensier (1815–1877), Millet's friend and biographer."
+      },
+      {
+        "term": "dinars",
+        "note": "Skerlić expresses foreign prices and economic anecdotes in dinars, the Serbian monetary unit; these are period figures, not modern equivalents."
+      },
+      {
+        "term": "Human Comedy",
+        "note": "La Comédie humaine, Honoré de Balzac's extensive interconnected cycle of fiction."
+      },
+      {
+        "term": "La Favorite",
+        "note": "Opera by Gaetano Donizetti (1840); Wagner's early Parisian years included arranging music for a living."
+      },
+      {
+        "term": "Courbet",
+        "note": "Gustave Courbet (1819–1877), French realist painter, who publicly refused the Legion of Honour in 1870, asserting artistic independence."
+      },
+      {
+        "term": "Anywhere, so long as it is outside reality!",
+        "note": "This echoes the title and refrain of Baudelaire's prose poem Anywhere out of the World (N'importe où hors du monde), adapted here as a polemic against withdrawn art."
+      },
+      {
+        "term": "Antaeus",
+        "note": "In Greek myth, a giant who regained strength from contact with his mother Earth; Hercules defeated him by lifting him off the ground."
+      },
+      {
+        "term": "Flanders",
+        "note": "The historic region of Flemish cities, whose communal and commercial development provides Skerlić with an analogy between social emancipation and flourishing art."
+      },
+      {
+        "term": "Politics",
+        "note": "Aristotle, Politics III.11, develops the argument that a multitude may collectively possess capacities beyond those of any individual, including judgment in music and poetry."
+      },
+      {
+        "term": "Palestrina",
+        "note": "Giovanni Pierluigi da Palestrina (c. 1525–1594), major composer of Renaissance polyphony."
+      },
+      {
+        "term": "Shakespeare wrote his plays for sailors",
+        "note": "Skerlić's claim is a rhetorical illustration of popular art, not an established account of Shakespeare's principal audience; his plays were chiefly associated with London theatres and court performances."
+      },
+      {
+        "term": "spiritual nourishment",
+        "note": "A likely typographical omission in the Serbian text, duhovna rana, is read as duhovna hrana (‘spiritual food’), the sense required by the context."
+      },
+      {
+        "term": "The Mountain Wreath",
+        "note": "Gorski vijenac (1847), the verse drama by Petar II Petrović-Njegoš. Skerlić emphasises its simultaneous scholarly prestige and popular reception."
+      },
+      {
+        "term": "Lukijan Mušicki",
+        "note": "Serbian poet and bishop (1777–1837), known for classicising odes."
+      },
+      {
+        "term": "Vojislav Ilić",
+        "note": "Serbian poet (1860–1894) whose classical imagery and formal discipline are contrasted here with folk-rooted poetry."
+      },
+      {
+        "term": "National Gallery",
+        "note": "London's public art gallery, used in Ruskin's satirical story as a source of historical models for a beggar's clothing."
+      },
+      {
+        "term": "their lips are even thick and their skin black",
+        "note": "Ruskin's racialised assumptions of beauty reflect the prejudices of nineteenth-century British aesthetics. They are quoted faithfully as part of Skerlić's economic argument; physical features associated with ancestry do not determine beauty or cultural capacity."
+      },
+      {
+        "term": "Botticelli",
+        "note": "Sandro Botticelli (c. 1445–1510), Florentine Renaissance painter."
+      },
+      {
+        "term": "Raphael and Leonardo",
+        "note": "Raphael (1483–1520) and Leonardo da Vinci (1452–1519), Italian Renaissance artists cited as examples of major commissions for shared spaces."
+      },
+      {
+        "term": "Lamartine",
+        "note": "Alphonse de Lamartine (1790–1869), French Romantic poet and political figure, especially associated with the revolution of 1848."
+      },
+      {
+        "term": "People's universities",
+        "note": "Popular education movements and institutions that offered lectures and cultural instruction outside conventional higher education to much broader audiences."
+      },
+      {
+        "term": "universal suffrage",
+        "note": "A contemporary democratic demand; in 1903 voting rights in European states including Serbia were not fully universal, particularly with respect to women."
+      },
+      {
+        "term": "what the human spirit has created",
+        "note": "The Serbian print has an apparent omission after ljudski (‘human’). The English supplies ‘spirit’ from context; the source reading has not been silently changed."
+      },
+      {
+        "term": "the religion of the future",
+        "note": "The critic invokes Richard Wagner's vision of art as a unifying spiritual and cultural ideal in a transformed society."
+      },
+      {
+        "term": "Great School",
+        "note": "Velika škola, Belgrade's institution of higher education and predecessor to the University of Belgrade."
+      },
+      {
+        "term": "Daničić Historical and Philological Society",
+        "note": "The society named for Đura Daničić (1825–1882), Serbian philologist, benefited from this public lecture, as indicated by the author's first note."
+      },
+      {
+        "term": "tendentious",
+        "note": "A period literary-critical term referring to deliberate ideological or didactic orientation in art, not merely misleading bias."
+      },
+      {
+        "term": "Skabichevsky",
+        "note": "Alexander Mikhailovich Skabichevsky (1838–1911), Russian literary critic and historian; Skerlić gives the fourth edition of his history as a source for his account of the 1860s."
+      }
+    ]
   },
   {
     "id": "T040",
@@ -21268,11 +21783,11 @@
     "category": "Philology and language reform",
     "topic": "Lexical authority",
     "acquisition_status": "ocr_draft",
-    "status": "Full scan OCR draft; requires collation",
-    "quality": "LOW: severe historical Cyrillic OCR errors; must collate with scan",
+    "status": "Complete manually transcribed reading edition; rare glyph and accent review pending.",
+    "quality": "Complete manual source reading; residual historical typography questions documented",
     "source_url": "https://archive.org/details/srpski-rjecnik",
-    "source_edition": "1818 original; OCR extracted from preface heading through date, stopping before subscribers list",
-    "revision_urls": "",
+    "source_edition": "1818 original: dictionary preface only; complete reading from 1894–1895 collected edition, vol. II, printed pp.3–26 (physical259–282). Selected passages independently compared with 1818 first print.",
+    "revision_urls": "https://archive.org/details/srpski-rjecnik",
     "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Вук Стефановић Караџић — Српски рјечник — Предговор (OCR).txt",
     "words": 9641,
@@ -21280,18 +21795,527 @@
     "bytes": 94706,
     "sha256": "6ba73c299cd43060bf72abad45ae6ab082e33aedbf170021ceb28621e7b75ca0",
     "sr_path": "corpus/sr/T002.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T002.txt",
+    "translation_status": "complete",
     "source_sha256": "d378859f051c5e60c932b0d0133ed26ae1e41e7e601323abfe2168354ae6bae8",
-    "editorial_status": "new_ocr_reading_draft",
-    "editorial_note": "Reconstructed the full preface from the 1894–1895 public-domain collected edition, vol. II, pp. 3–26, with Serbian best-model OCR; manually transcribed the two opening pages, the two dictionary-example pages, and closing page. Historical glyphs, accent marks, multilingual examples and other pages require line-by-line collation. The original 1818 scan/raw OCR remain available; no complete English translation yet.",
-    "ocr_review_priority": "severe",
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "All 24 pages manually transcribed; dictionary-entry accent marks and historic Church Slavonic glyphs checked with selected first-print pages. Rare typographical ambiguities remain marked and facsimiles linked. Severe OCR replaced.",
+    "ocr_review_priority": "specialist_typography",
     "reading_source_url": "https://archive.org/details/skupljenigramati01karauoft",
-    "reading_scope": "Reading draft of the entire 1818 preface from collected edition vol. II (1894–1895), printed pp. 3–26. Five pages checked visually; dictionary examples reorganized by entry. Historical spellings, accentuation, Slavonic/German quotations and residual OCR require further collation. Original 1818 facsimile remains linked separately.",
-    "reading_scope_sr": "Нови нацрт предговора из 1818. према Скупљеним граматичким и полемичким списима, књ. II (1894–1895), стр. 3–26. Пет страна прегледано је према снимку, укључујући речничке примере. Историјски облици, акценти, страни цитати и преостале OCR грешке захтевају даљу проверу. Изворни снимак из 1818. остаје доступан.",
+    "reading_scope": "Complete 1818 preface, all 24 pages of the public-domain 1894–1895 collected edition II, printed pp.3–26 manually transcribed; selected readings checked against the 1818 first print. All eight original notes, dictionary entries, historical Cyrillic passages, accents where legible and foreign equivalents retained. Rare historical glyphs and accentuation approximated in Unicode, unclear forms not guessed; consult facsimiles for precise typography. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовит предговор из 1818, ручно преписане све 24 стране Скупљених граматичких и полемичких списа II (1894–1895), стр. 3–26. Одабрана места упоређена с првотиском из 1818. Сачуване свих осам ауторских напомена, речнички примери, историјска ћирилица, читљиви акценти и страни еквиваленти. Ретки историјски знаци приближно пренети у Unicode; нејасна места нису нагађана. За тачан графички облик погледати факсимиле; независна стручна редактура предстоји.",
     "sr_reading_path": "corpus/sr_reading/T002.txt",
-    "reading_sha256": "c137bb4553c7379d9e364de2a8f4f13e93fe46335797cc3f560c973755dc60a9",
-    "reading_words": 9597
+    "reading_sha256": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
+    "reading_words": 9497,
+    "title_en": "Preface to the Serbian Dictionary (1818)",
+    "translation_source_sha256": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
+    "translation_attribution": "Complete AI-assisted English working translation; reread and reconciled against the complete manually transcribed Serbian source. All original notes and linguistic examples retained; explanatory English-reader annotations supplied. Independent specialist review pending.",
+    "notes_en": [
+      {
+        "term": "Serbs acquired letters and writing of their own",
+        "note": "Vuk Karadžić is referring broadly to the tradition of Slavic Christian literacy associated with Cyril and Methodius and their disciples. His chronological and linguistic assertions are those of an 1818 reformer, not a modern scholarly reconstruction."
+      },
+      {
+        "term": "Dušan's laws",
+        "note": "Dušanov zakonik, the legal code promulgated in 1349 and supplemented in 1354 under Emperor Stefan Dušan. The excerpts are preserved in the version cited by Karadžić, not silently corrected to a modern edition. Their historical penal provisions are not contemporary law."
+      },
+      {
+        "term": "Raić's history",
+        "note": "Jovan Raić (1726–1801), Serbian historian and theologian, author of Istorija raznih slovenskih narodov, najpače Bolgar, Horvatov i Serbov, published in Vienna in 1794–1795."
+      },
+      {
+        "term": "man of half-faith",
+        "note": "Poluverac, a historical religious and legal category in the cited medieval text; the wording is not a modern endorsement of religious discrimination."
+      },
+      {
+        "term": "Petar and Sava von Tekelija",
+        "note": "The Tekelija family of Habsburg Serbian notables. Sava Tekelija (1761–1842), a jurist, benefactor and supporter of Serbian education, is mentioned again in Karadžić's list of patrons."
+      },
+      {
+        "term": "present-day Slavonic",
+        "note": "Karadžić generally uses Slavenski here for the Church Slavonic literary or liturgical language of his own time, contrasted with Serbian vernacular speech; not the entire family of Slavic languages."
+      },
+      {
+        "term": "titla and the little yers",
+        "note": "Titlo is a supralinear sign for abbreviation in historical Cyrillic; yer is a historic reduced-vowel letter, e.g. ь, and its scribal use may complicate textual readings."
+      },
+      {
+        "term": "Prince Lazar's charter",
+        "note": "Lazar Hrebeljanović (c. 1329–1389), Serbian prince, founder of the Ravanica monastery; the charter extracts describe property boundaries. Specific archaic place names and readings remain provisional."
+      },
+      {
+        "term": "Saint Petka",
+        "note": "Sveta Petka, Saint Paraskeva, venerated in the Orthodox tradition. Panagyr means a religious festival or fair."
+      },
+      {
+        "term": "Đorđije II Branković",
+        "note": "Count Đorđe Branković (1645–1711), author of the Slavonic-Serbian Chronicles, presented by himself as heir to the Serbian despots. Vuk's designation ‘last Serbian despot’ reflects this historical dynastic claim, not settled genealogy."
+      },
+      {
+        "term": "Isaac Komnenos",
+        "note": "The cited chronicle's wording is retained; medieval chronology and the identification of Byzantine rulers in this narrative are not independently validated."
+      },
+      {
+        "term": "Grand Župan",
+        "note": "Veliki župan, a medieval title of supreme rulership, here used for Stefan Nemanja."
+      },
+      {
+        "term": "Engel",
+        "note": "Johann Christian von Engel (1770–1814), historian of Hungary and southeastern Europe. Karadžić disputes the linguistic inference Engel draws from Raić's writing."
+      },
+      {
+        "term": "Dositej Obradović",
+        "note": "Dositej Obradović (c. 1739–1811), Serbian Enlightenment author and reformer. His 1783 works called for literature intelligible to ordinary readers."
+      },
+      {
+        "term": "Archimandrite Kengelac",
+        "note": "Pavle Kengelac (1766–1834), Serbian Orthodox archimandrite and author, including a work on natural science. The quoted Slavonic sentence mocks arbitrary grammatical practice."
+      },
+      {
+        "term": "old woman Smiljana's rules",
+        "note": "The satirical phrase ‘according to the rules of old woman Smiljana’ refers to the absence of a systematic grammar among writers, not to an actual grammar book."
+      },
+      {
+        "term": "Mr Mrazović",
+        "note": "Avram Mrazović (1756–1826), educator and grammarian, author of a widely used Church Slavonic grammar."
+      },
+      {
+        "term": "character of a language",
+        "note": "Svojstvo jezika, the perceived distinctive idiom or character of a language. This argument concerns linguistic education and thought in contemporary reform debates."
+      },
+      {
+        "term": "Serbian gentry in Hungary",
+        "note": "The Serbian educated and affluent communities in the Kingdom of Hungary, within the Habsburg monarchy; the historical borders differed from modern Hungary's."
+      },
+      {
+        "term": "a literary language",
+        "note": "Karadžić's polemic is directed against deliberate blending of vernacular Serbian and Church Slavonic, commonly discussed as Slavonic-Serbian (Slavenoserbian). He advocates codifying rather than inventing a language."
+      },
+      {
+        "term": "Homer",
+        "note": "The reference to Homer's literacy reflects a traditional conjecture about oral composition. Karadžić draws an analogy with Serbian oral poetry, rather than making a demonstrable biographical claim."
+      },
+      {
+        "term": "Grammar of the Serbian Language",
+        "note": "Pismenica serbskoga jezika (1814), Karadžić's first published grammar, which preceded the dictionary and its revised grammar of 1818."
+      },
+      {
+        "term": "Serbian headwords",
+        "note": "These historical examples retain the source's original headwords and glosses; the preliminary Serbian reading draft has not yet had all accents verified. Uncertain older-letter readings are not modernization."
+      },
+      {
+        "term": "Ва̂рмеђа",
+        "note": "A historical word from Hungarian vármegye, a county; Karadžić records it in northern Serbian speech."
+      },
+      {
+        "term": "Golden Prague",
+        "note": "Zlatni prag, a play on the Czech capital's name and the Serbian word prag (threshold). The accompanying narrative is explicitly reported as folklore, not historical fact or a prediction."
+      },
+      {
+        "term": "Saint John",
+        "note": "A saintly figure in the folk legend Vuk records; the passage does not identify which Saint John."
+      },
+      {
+        "term": "Black George",
+        "note": "Crni Đorđe, or Karađorđe Petrović (1768–1817), leader of the First Serbian Uprising, known for his characteristic expression koje kude."
+      },
+      {
+        "term": "Demetrius, October",
+        "note": "Mitrovdan, the feast of Saint Demetrius, traditionally fell on 26 October in the Julian calendar. The dictionary records the customary month-name."
+      },
+      {
+        "term": "Thessaloniki",
+        "note": "Solun in Serbian. The anecdote's hundred loaves illustrate the cost of reaching a distant market, undercutting the apparent bargain."
+      },
+      {
+        "term": "Lavra of Studenica",
+        "note": "Studenica, the medieval Serbian Orthodox monastery associated with Stefan Nemanja. Lavra denotes a distinguished monastic establishment."
+      },
+      {
+        "term": "Mr Kopitar",
+        "note": "Jernej Kopitar (1780–1844), Slovene philologist and Viennese court librarian, collaborated with Vuk on the dictionary's German and Latin explanations."
+      },
+      {
+        "term": "women's and men's stories",
+        "note": "Vuk's historical folk-genre distinction connects humorous realistic tales and wonder tales to perceived gendered performance traditions; it is not a modern restriction on who tells or reads these stories."
+      },
+      {
+        "term": "Gessner's idylls",
+        "note": "Salomon Gessner (1730–1788), Swiss German-language poet and painter known for pastoral idylls."
+      },
+      {
+        "term": "Mr Sava Mrkalj",
+        "note": "Sava Mrkalj (1783–1833), Serbian philologist whose 1810 Salo debeloga jera libo azbukoprotres defended a radically simplified Cyrillic alphabet."
+      },
+      {
+        "term": "ђ",
+        "note": "Modern Serbian Cyrillic đerv, representing the voiced alveolo-palatal affricate /dʑ/; Vuk gives words such as смуђ (zander), риђ (reddish), међа (boundary). His orthographic argument distinguishes the phoneme from spelling with older combinations."
+      },
+      {
+        "term": "ћ",
+        "note": "The Serbian Cyrillic letter representing /tɕ/. The examples include ноћ (night), срећа (happiness), ножић (little knife)."
+      },
+      {
+        "term": "џ",
+        "note": "Cyrillic dž, representing /dʒ/; увјеџбати is a historical spelling of ‘to practise, train’."
+      },
+      {
+        "term": "ь",
+        "note": "The old Cyrillic small yer, used e.g. in Russian to mark palatalization. Here the discussion is of spelling and sound relationships, and the original orthographic examples remain essential to the argument."
+      },
+      {
+        "term": "combined sounds ја, је, ју",
+        "note": "The author discusses iotated vowels and their written representation. The characters in the preliminary Serbian draft should be compared with the facsimile for paleographic accuracy."
+      },
+      {
+        "term": "ѡ",
+        "note": "Cyrillic omega, a historic Church Slavonic letter. Vuk's claims about the equivalent pronunciations and the orthographies of neighbouring languages reflect his time and are not a modern phonological description."
+      },
+      {
+        "term": "Carniolans",
+        "note": "Kranjci, inhabitants of Carniola, a historical Habsburg land in what is now Slovenia; in this context the author means speakers of Slovene."
+      },
+      {
+        "term": "ы",
+        "note": "Cyrillic yery, a historical letter surviving in Russian. The Russian vowel convention is contrasted here with Serbian и."
+      },
+      {
+        "term": "have х in no word whatever",
+        "note": "This is Vuk's 1818 description of the vernacular he originally codified, which frequently lacked /x/. He admitted х into his reformed alphabet later, in 1836; modern standard Serbian uses it."
+      },
+      {
+        "term": "comparative degree",
+        "note": "The contrast concerns endings of Slavonic adjectives in the nominative plural and comparable Serbian comparative forms, not the lexical meanings of the examples alone."
+      },
+      {
+        "term": "петь",
+        "note": "Vuk's ambiguous printed example: the spelling could be read as пет ‘five’ or пећ ‘stove’ depending on intended Serbian pronunciation."
+      },
+      {
+        "term": "Bačka",
+        "note": "A region of the Pannonian plain between the Danube and Tisza rivers; the language encountered by Vuk there represents one of his vernacular points of comparison."
+      },
+      {
+        "term": "instrumental singular",
+        "note": "The grammatical case and number of the listed Serbian forms (e.g. земљом, ‘with earth’), used to illustrate spelling problems."
+      },
+      {
+        "term": "voivode Šipoder",
+        "note": "Vojvoda is a historical military and political title. The line occurs as an example of vowel elision in Vuk's quoted verse; the rare name is retained as read in the source draft."
+      },
+      {
+        "term": "Kosmaj",
+        "note": "A mountain near Belgrade, referred to metaphorically as a falcons' nest in the folk verse."
+      },
+      {
+        "term": "гр̏оце",
+        "note": "An example of syllabic r, as in умр̏о. The historical accent signs have been approximated using combining Unicode characters and require final philological checking against the first edition."
+      },
+      {
+        "term": "three new letters",
+        "note": "Vuk describes his adaptation and redesign of ђ, љ and њ, and his use of Latin ј. The reform ultimately established the modern Serbian Cyrillic inventory, although his 1818 version was not yet final."
+      },
+      {
+        "term": "ꙗ, ѥ, ю",
+        "note": "These are transliterations of the historical iotated letters as transcribed in the source draft; exact typographic forms in the 1818 text should be checked. Vuk's explanation of Cyril's intent is his historical interpretation."
+      },
+      {
+        "term": "izhe with the kratka",
+        "note": "Iže with a breve, corresponding to Cyrillic й. The historical term contrasts with the Latin-derived ј favored by Vuk."
+      },
+      {
+        "term": "Dobrovský",
+        "note": "Josef Dobrovský (1753–1829), Czech philologist and foundational scholar of Slavic languages."
+      },
+      {
+        "term": "Linde in Warsaw",
+        "note": "Samuel Bogumił Linde (1771–1847), lexicographer best known for his six-volume Polish dictionary."
+      },
+      {
+        "term": "district of Jadar",
+        "note": "The region around Loznica in western Serbia, where Vuk Karadžić was born in Tršić in 1787. His reviewer calls it ‘in Turkey’, exploiting the Ottoman political geography."
+      },
+      {
+        "term": "Skenderi",
+        "note": "A historical name generally referring to Skadar (Shkodër) and its environs. Vuk's use of ‘Turkey’ and ‘Germany’ denotes imperial domains rather than present state boundaries."
+      },
+      {
+        "term": "Nemanja I",
+        "note": "Stefan Nemanja (c. 1113–1199), medieval Serbian ruler and founder of Studenica."
+      },
+      {
+        "term": "Saint Sava Nemanjić",
+        "note": "Rastko Nemanjić, Saint Sava (c. 1174–1235/36), first archbishop of the autocephalous Serbian Church."
+      },
+      {
+        "term": "Arsenije III",
+        "note": "Patriarch Arsenije III Čarnojević (1633–1706), associated with migration of Orthodox populations into Habsburg territory in 1690. The quoted 27,000 families is Vuk's historical assertion, not an independently verified population total."
+      },
+      {
+        "term": "Arsenije IV",
+        "note": "Arsenije IV Jovanović Šakabenta (1698–1748), patriarch associated with a later migration into Habsburg territories. The ecclesiastical seat at Karlovci is cited by Vuk."
+      },
+      {
+        "term": "Germany",
+        "note": "In this passage broadly the Habsburg monarchy or territories under its authority. Hungary, Croatia and present-day Vojvodina were not parts of the modern German state."
+      },
+      {
+        "term": "Szentendre",
+        "note": "Sentandrija in Serbian, a town near Buda in Hungary noted for its historical Serbian community."
+      },
+      {
+        "term": "Bosnians and Herzegovinians",
+        "note": "Bošnjaci and Ercegovci in Vuk's historical geographical usage. His linguistic classifications do not determine modern Bosniak, Croat, Serb or other identities."
+      },
+      {
+        "term": "Orșova",
+        "note": "Ršava, on the Danube in present-day Romania, then a frontier settlement."
+      },
+      {
+        "term": "Jewish, Greek or Slavonic language",
+        "note": "The historical word Čivutski is a now often disparaging designation. Here it refers to the Hebrew or Jewish language in a theological argument that the truths of Christianity are independent of language."
+      },
+      {
+        "term": "Wallachian",
+        "note": "Vlaški, here Romanian as used in Orthodox ecclesiastical and biblical translation. Historical usage of this term varies by region and period."
+      },
+      {
+        "term": "Tsar Alexander",
+        "note": "Alexander I, Emperor of Russia (r. 1801–1825), during whose reign the Russian Bible Society promoted translation into vernacular Russian."
+      },
+      {
+        "term": "Pavle Solarić",
+        "note": "Pavle Solarić (1779–1821), Serbian Enlightenment scholar and philologist who called for systematic investigation of the language. His cited book is identified in the original author's note [4]."
+      },
+      {
+        "term": "one printing sheet",
+        "note": "Tabak, a printer's sheet and conventional unit of the extent of a printed book or pamphlet."
+      },
+      {
+        "term": "Adelung",
+        "note": "Johann Christoph Adelung (1732–1806), German philologist and author of a major German dictionary."
+      },
+      {
+        "term": "Scheller",
+        "note": "Immanuel Johann Gerhard Scheller (1735–1803), Latin lexicographer."
+      },
+      {
+        "term": "Johnson",
+        "note": "Samuel Johnson (1709–1784), author of A Dictionary of the English Language (1755)."
+      },
+      {
+        "term": "gentlemen subscribers",
+        "note": "Prenumeranti were advance purchasers and subscribers whose commitments helped finance printing. Vuk acknowledges both ordinary subscribers and special benefactors."
+      },
+      {
+        "term": "TEODOR DEMETER TIRKA",
+        "note": "A benefactor named here as the chief financial supporter of the 1818 dictionary. Vuk specifically acknowledges the participation of his wife Marija and her mother Anka."
+      },
+      {
+        "term": "five thousand florins",
+        "note": "A historical monetary amount in the Habsburg florin or forint denomination; the sum is given as Vuk states it, not converted into a modern amount."
+      },
+      {
+        "term": "SAVA VON TYUKYULI",
+        "note": "Sava Tekelija (1761–1842), with his historical Hungarian surname form as printed, a jurist and important benefactor of Serbian education."
+      },
+      {
+        "term": "Knight Grand Cross",
+        "note": "The corresponding grade of the Austrian Order of Leopold, founded in 1808."
+      },
+      {
+        "term": "STEVAN STRATIMIROVIĆ",
+        "note": "Stevan Stratimirović (1757–1836), Metropolitan of Karlovci and leading ecclesiastical figure in the Habsburg Serbian community."
+      },
+      {
+        "term": "Wallachian people",
+        "note": "Vlaški in this historical church title refers principally to Romanian Orthodox communities within Habsburg lands. The title describes ecclesiastical jurisdiction in the period, not modern nationality."
+      },
+      {
+        "term": "MOJSEJ MIOKOVIĆ",
+        "note": "Mojsej Mioković (1762–1823), Orthodox bishop of the Karlstadt or Upper Karlovac diocese; distinct from Sremski Karlovci."
+      },
+      {
+        "term": "VENEDIKT KRALJEVIĆ",
+        "note": "Venedikt Kraljević (1755–1862), bishop of Dalmatia and adjacent coastal regions, native of Thessaloniki."
+      },
+      {
+        "term": "KONSTANTIN EMANUIL ĐIKA",
+        "note": "The patron named in the preface. The neighboring historical title and place-form Deshanfalva are rendered from the collected edition; exact historical local spellings warrant further source research."
+      },
+      {
+        "term": "Szala County",
+        "note": "Historical Hungarian county, commonly written Zala today. Vuk's varmedja is the Hungarian county administrative unit, and tab. sud. refers to a county tribunal."
+      },
+      {
+        "term": "Macedono-Wallachian",
+        "note": "Vuk's historical designation for a person of a Vlach or Aromanian background associated with Macedonia. It should not be treated as a contemporary imposed identity."
+      },
+      {
+        "term": "DRAGO TEODOROVIĆ",
+        "note": "The Trieste benefactor whom Vuk credits with nearly four hundred florins in silver and subscriptions; these details are drawn from the author's own acknowledgement."
+      },
+      {
+        "term": "VILIP LUČIĆ",
+        "note": "The spelling Vilip is retained as it stands in the historical transcription; Vuk identifies him as a young native of Herzegovina."
+      },
+      {
+        "term": "Stojković, Dositej and Solarić",
+        "note": "Atanasije Stojković, Dositej Obradović and Pavle Solarić, writers associated with Serbian Enlightenment intellectual and publishing networks."
+      },
+      {
+        "term": "HERZEGOVINIAN",
+        "note": "Vuk's three-way 1818 dialect classification is principally based on reflexes of the historic Slavic vowel jat (ѣ); modern South Slavic dialectology uses more differentiated categories. His claims about the national identity of speakers are historical, not modern determinations of identity."
+      },
+      {
+        "term": "Greek and of the Turkish faith",
+        "note": "Historical shorthand for Orthodox Christian and Muslim faith respectively. The wording reflects Vuk's 1818 conception of national membership; it does not assign modern identities to Bosniaks or other communities."
+      },
+      {
+        "term": "Karanovac",
+        "note": "Historic name of Kraljevo in central Serbia."
+      },
+      {
+        "term": "nahija",
+        "note": "An Ottoman administrative district or subdivision."
+      },
+      {
+        "term": "Negotin Krajina",
+        "note": "A region of eastern Serbia near the lower Timok and Danube."
+      },
+      {
+        "term": "pronunciation of the letter ѣ",
+        "note": "The historic vowel jat. Vuk compares what he hears as je, ije, e and i reflexes, with other phonological and morphological differences. The accent glyphs in these examples are provisional Unicode readings and should be checked against the facsimile."
+      },
+      {
+        "term": "in the accusative plural too",
+        "note": "Vuk records consonant alternations and dialectal inflection rather than recommending a universal modern form."
+      },
+      {
+        "term": "peasant shoes",
+        "note": "Opanci, traditional leather footwear widely used in the Balkans."
+      },
+      {
+        "term": "adjectives of this sort",
+        "note": "The endings of the possessive adjectives in point 2 and their accentuation are central to Vuk's description; the accents are transcribed provisionally from historical type."
+      },
+      {
+        "term": "present tense of the indicative mood",
+        "note": "Karadžić contrasts using the infinitive versus a present-tense finite form as the dictionary lemma; the latter could combine several dialectal infinitives under one entry."
+      },
+      {
+        "term": "This се",
+        "note": "The Serbian reflexive clitic se. Its separation from the verb is itself the point under discussion; original joined spellings have deliberately been retained where Vuk used them."
+      },
+      {
+        "term": "Донијо, цијо, бијо",
+        "note": "Vuk's historical orthographic forms, maintained here as linguistic data, not silently modernized."
+      },
+      {
+        "term": "Ortscheit Schwänkel, österr. Drittel",
+        "note": "The historical German terms appear as Vuk records them; Ortscheit and related words designate components of a harness or draught arrangement. The exact spelling/punctuation requires source verification."
+      },
+      {
+        "term": "die Tasten",
+        "note": "German ‘keys’ or ‘buttons’, preserved with the source headword перде."
+      },
+      {
+        "term": "Linn.",
+        "note": "An abbreviation referring to the botanical nomenclature of Carl Linnaeus (1707–1778)."
+      },
+      {
+        "term": "Andrija Volni",
+        "note": "Andreas Wolny (1759–1827), botanist and former headmaster of the Karlovci Gymnasium, acknowledged here for plant names."
+      },
+      {
+        "term": "memorial register",
+        "note": "Pomenik, an Orthodox liturgical and commemorative record of names. The long quotation is reproduced in its historical Cyrillic forms as provisionally transcribed in the Serbian draft, not replaced with a modern edition."
+      },
+      {
+        "term": "Rača",
+        "note": "A medieval Serbian Orthodox monastery in western Serbia, associated with the manuscript-copying tradition of the Rača monks."
+      },
+      {
+        "term": "Beočin",
+        "note": "A monastery in the Fruška Gora mountain region of Srem. The register from Rača was located there when Vuk read it."
+      },
+      {
+        "term": "Octoechos",
+        "note": "An Orthodox liturgical book containing hymns arranged according to eight modes. In folio specifies the large book format."
+      },
+      {
+        "term": "myrrh-streamer Simeon",
+        "note": "Saint Simeon the Myrrh-streaming, the monastic name and ecclesiastical epithet of Stefan Nemanja."
+      },
+      {
+        "term": "the despotess Erina",
+        "note": "The passage commemorates medieval rulers and their family members under names and monastic names from the register; obscure titles, identifications and older glyphs are retained as uncertain or provisional where indicated."
+      },
+      {
+        "term": "Joachim, Srm",
+        "note": "The register's abbreviation ср̄м is followed by Vuk's own tentative interpretation ‘of Srem?’; the question marks in the source remain."
+      },
+      {
+        "term": "Menaion",
+        "note": "A liturgical book arranged by calendar dates, with services for the saints and feasts of each month; used here as a model of careful manuscript handwriting."
+      },
+      {
+        "term": "доицѣ",
+        "note": "An uncertain monastery/place-name reading in the historical memorial register; retained as provisionally transcribed pending exact paleographic collation."
+      },
+      {
+        "term": "равна рѣка",
+        "note": "The ensuing list of monastery names is historical manuscript evidence; rare names and unusual glyphs remain as read in the source draft, and their modern identifications are not assumed."
+      },
+      {
+        "term": "Turkish words",
+        "note": "Vuk's asterisk marks perceived Turkish loanwords, a broad historical category that can include words of Persian or Arabic origin transmitted through Ottoman Turkish. His etymological attributions and proposed purism should be read in historical context."
+      },
+      {
+        "term": "ртмаче",
+        "note": "An unusual historical tailoring term in the description of чакшире; its exact sense in context is provisional, pending checking against the original dictionary."
+      },
+      {
+        "term": "among unlettered men",
+        "note": "Vuk's argument privileges the spontaneous word-formation of vernacular speakers over arbitrary literary invention. Prostak is used in this context for a person without formal education."
+      },
+      {
+        "term": "Campe's preface",
+        "note": "Joachim Heinrich Campe (1746–1818), German educator and lexicographer, author of a dictionary explaining and Germanizing foreign expressions. The 1813 bibliographical citation is Vuk's own."
+      },
+      {
+        "term": "стајаћа",
+        "note": "A historical dictionary label (abbreviated ст.) for words occurring in verse rather than ordinary speech; the German gloss poetisch means poetic."
+      },
+      {
+        "term": "V. S.",
+        "note": "Vuk Stefanović, the abbreviated signature of Vuk Stefanović Karadžić."
+      },
+      {
+        "term": "the great я",
+        "note": "The collected edition identifies the great я in its bracketed editorial note as їа, an iotated a. Exact historical type forms in the author’s note are represented approximately with available Unicode characters, not reconstructed as modern Serbian letters."
+      },
+      {
+        "term": "Duži",
+        "note": "A Serbian Orthodox monastery near Trebinje in Herzegovina."
+      },
+      {
+        "term": "Šišatovac",
+        "note": "A Fruška Gora monastery in Srem, associated with Vuk's work and the learned archimandrite Lukijan Mušicki."
+      },
+      {
+        "term": "Serbian rule and dominion had lasted uninterruptedly",
+        "note": "Vuk records a historical belief about Montenegro linked to the memory of Prince Lazar. It is not an independently established chronology of state continuity."
+      },
+      {
+        "term": "And with the exchange",
+        "note": "The charter phrase и съ заменою is legible in both the 1818 and collected editions. The precise technical meaning in the property description is not established by the short excerpt."
+      },
+      {
+        "term": "(пѳ)",
+        "note": "Historical Cyrillic numeral for 89, consistent with the page number Karadžić gives."
+      }
+    ]
   },
   {
     "id": "T105",
