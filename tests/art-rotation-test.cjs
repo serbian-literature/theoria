@@ -28,7 +28,7 @@ for(const route of ['dela','pisci','kategorije','pojmovi','polemike','o','sacuva
  run('route='+JSON.stringify(route)+';key="";renderHeader()');
  const html=el('footer').innerHTML, matches=[...html.matchAll(/<img src="([^"]+)"/g)];
  assert.equal(matches.length,1);assert(!footers.has(matches[0][1]));footers.add(matches[0][1]);assert.notEqual(matches[0][1],run('chosenArt.path'));
- assert(html.includes('Нефикционална проза српске књижевности'));
+ assert(html.includes('Теоријска проза српске књижевности'));
 }
 console.log('Landscape hero, source caption, one distinct artwork on each main page verified.');
 // Three balanced independent columns; every artist heading appears only once.

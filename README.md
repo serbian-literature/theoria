@@ -1,6 +1,6 @@
 # Theoria
 
-Static Serbian-first reading room for nonfiction prose in the Serbian tradition, including theoretical and critical writings, essays, travel writing, memoirs, autobiographies, biographies and correspondence.
+Static Serbian-first reading room for theoretical prose in the Serbian tradition, including theoretical and critical writings and essays.
 
 - Serbian texts, with the current catalogue at `corpus/catalogue.json` and UTF-8 originals at `corpus/sr/<id>.txt`.
 - Find authors and works by title, subject or author name, with bibliographic provenance and OCR-draft warnings.

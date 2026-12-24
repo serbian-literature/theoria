@@ -19,7 +19,7 @@ e('renderHeader();home()');assert.equal(document.documentElement.lang,'sr-Cyrl')
 assert(el('header').innerHTML.includes('ЋИР</button>'));
 assert(el('header').innerHTML.includes('data-lang="sr-Cyrl"'));
 assert(el('header').innerHTML.includes('Дела</a>'));
-assert(el('main').innerHTML.includes('Откријте нефикционалну прозу српских писаца'));
+assert(el('main').innerHTML.includes('Откријте теоријску прозу српских писаца'));
 assert.equal(e("title(byId('T158'))"),'Магични смеј');
 assert.equal(e("authorLabel(byId('T158'))"),'Веселин Чајкановић');
 assert.equal(e("authorKey(byId('T158'))"),'Veselin Čajkanović');
