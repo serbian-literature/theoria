@@ -20,3 +20,5 @@ for(const h of ['Глава четрнаеста','Chapter Fourteen','IV. РЕА
 assert(e('isChapterHeading("On Illustrious Women","Chapter Fourteen")'));
 assert(!e('isChapterHeading("This is a sentence, not a heading.")'));
 assert(fs.readFileSync('style.css','utf8').includes('.passage.chapter-heading{font-weight:700'));
+c.profiles=JSON.parse(fs.readFileSync('corpus/authors.json'));e('authorProfiles=profiles;srScript="Cyrl";en=false');
+for(const p of c.profiles.filter(p=>/public domain/i.test(p.portrait_license)))assert(!e('authorImageCredit('+JSON.stringify(p)+')').includes('Јавно власништво'),p.author);

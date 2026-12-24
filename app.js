@@ -239,8 +239,8 @@ function portraitMarkup(name,p,cls=''){
 }
 function authorImageCredit(p){
  if(!portraitPath(p))return '';
- const credit=esc(bilingual(p,'portrait_credit')||p.portrait_credit||t('Autor portreta nije naveden','Portrait creator not stated')),licenseLabel=bilingual(p,'portrait_license')||p.portrait_license,license=link(p.portrait_license_url,licenseLabel)||esc(licenseLabel);
- return '<p class="portrait-credit">'+credit+' · '+license+' · '+link(p.portrait_source_url,t('Izvor portreta','Portrait source'))+(safeUrl(p.portrait_identity_source_url)?' · '+link(p.portrait_identity_source_url,t('Datirani snimak','Dated photograph')):'')+'</p>';
+ const credit=esc(bilingual(p,'portrait_credit')||p.portrait_credit||t('Autor portreta nije naveden','Portrait creator not stated')),licenseLabel=bilingual(p,'portrait_license')||p.portrait_license,isPublic=/public domain|javno vlasništvo|јавнo власништво|јавнo добро|CC0|PDM/i.test(String(p.portrait_license||'')+' '+String(licenseLabel||'')),license=isPublic?(/CC BY-SA 4\.0/i.test(String(p.portrait_license||''))?link('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0'):''):link(p.portrait_license_url,licenseLabel)||esc(licenseLabel);
+ return '<p class="portrait-credit">'+credit+(license?' · '+license:'')+' · '+link(p.portrait_source_url,t('Izvor portreta','Portrait source'))+(safeUrl(p.portrait_identity_source_url)?' · '+link(p.portrait_identity_source_url,t('Datirani snimak','Dated photograph')):'')+'</p>';
 }
 function writerCard(name){
  const arr=works.filter(w=>authorKey(w)===name),p=authorProfile(name);
@@ -530,7 +530,7 @@ function externalPartialReadings(w){
 function externalWorkListing(name=''){
  const list=externalWorks.filter(validExternalWork).filter(w=>!name||w.author_latn===name);
  const groups=new Map();for(const w of list){if(!groups.has(w.author_latn))groups.set(w.author_latn,[]);groups.get(w.author_latn).push(w)}
- return '<a href="#pisci">'+t('Svi pisci','All writers')+'</a><h1>'+esc(name?en?name:displaySr(list[0]?.author_sr||name):t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries'))+'</h1><p class="desc">'+t('Celoviti izvori dostupni su na navedenim digitalnim stranicama.','Complete sources are available through the listed digital collections.')+'</p>'+[...groups].map(([author,rows])=>(name?'':'<h2>'+esc(en?author:displaySr(rows[0].author_sr))+'</h2>')+'<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+'<p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>').join('');
+ return '<a href="#pisci">'+t('Svi pisci','All writers')+'</a><h1>'+esc(name?en?name:displaySr(list[0]?.author_sr||name):t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries'))+'</h1><p class="desc">'+t('Celoviti izvori dostupni su na navedenim digitalnim stranicama.','Complete sources are available through the listed digital collections.')+'</p>'+[...groups].map(([author,rows])=>(name?'':'<h2>'+esc(en?author:displaySr(rows[0].author_sr))+'</h2>')+'<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights').replace(/^(?:Izvorni tekst je u javnom vlasništvu\.|Изворни текст је у јавном власништву\.|The original text is in the public domain\.)\s*/i,''))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+'<p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>').join('');
 }
 function indexPage(){
  let content;
@@ -776,9 +776,9 @@ function conditionsOfUse(w){
   english='The authorial text and contributions to its digital transcription have distinct rights. '+(hasReadingEdition(w)?'The earlier Wikisource transcription':'The Wikisource transcription')+' is governed by CC BY-SA; the author, source and transcription revision are attributed.';
   links.push(link('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0'),link('https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use',t('Uslovi Vikimedije','Wikimedia Terms of Use')));
  }else if(rights.includes('NBS digital-object terms')){
-  sr='Bibliotečki zapis nosi oznaku javnog domena (PDM); digitalni objekat podložan je uslovima Narodne biblioteke Srbije, uključujući ograničenje komercijalne upotrebe. Navesti autora i izvor.';
-  english='The library record carries a Public Domain Mark (PDM); the digitized object is subject to National Library of Serbia terms, including a restriction on commercial use. Cite the author and source.';
-  links.push(link('https://creativecommons.org/publicdomain/mark/1.0/','Public Domain Mark'),link('https://digitalna.nb.rs/Terms.jsp',t('Uslovi Narodne biblioteke Srbije','National Library of Serbia terms')));
+  sr='Digitalni objekat podložan je uslovima Narodne biblioteke Srbije, uključujući ograničenje komercijalne upotrebe. Navesti autora i izvor.';
+  english='The digitized object is subject to National Library of Serbia terms, including a restriction on commercial use. Cite the author and source.';
+  links.push(link('https://digitalna.nb.rs/Terms.jsp',t('Uslovi Narodne biblioteke Srbije','National Library of Serbia terms')));
  }else if(rights.includes('public domain in Serbia')||rights.includes('first-edition public-domain text')){
   sr='Prikazan je izvorni autorski tekst. Prava na digitalne snimke i urednički materijal zasebnih izdanja određuju uslovi izvora.';
   english='The original authorial text is reproduced. Rights in digitized images and editorial material of separate editions are governed by the source’s terms.';
