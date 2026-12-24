@@ -412,3 +412,33 @@ body{--serif:"Lora",Georgia,"Times New Roman",serif;--display:"Lobster","Lora",G
 .hero p.hero-tagline{font-family:var(--serif);font-style:italic}
 @media(max-width:900px){.hero h1.theoria-wordmark{font-size:clamp(3.2rem,6.4vw,4.8rem)}}
 @media(max-width:610px){.hero h1.theoria-wordmark{font-size:clamp(3.6rem,12vw,5.25rem)}}
+
+/* Intellectual indexes share the archive's paper, pigment and restrained typography. */
+.intellectual-index .index-controls{margin:22px 0 25px}
+.intellectual-index .index-controls .field{margin:0}
+.concept-grid,.debate-grid{display:grid;gap:20px;margin:26px 0 34px}
+.concept-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.debate-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.intellectual-index .concept-card,.intellectual-index .debate-item{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-width:0;padding:24px 20px 20px;border:1px solid #cfc1aa;border-radius:3px;background:var(--sheet);box-shadow:0 2px 6px #3d30250a;overflow:hidden}
+.intellectual-index .concept-card{min-height:124px;gap:8px}
+.intellectual-index .concept-card::before,.intellectual-index .debate-item::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:#79523a url("art/design/resnik-pigment.jpg") center 56%/cover}
+.intellectual-index .concept-card:nth-child(3n+2)::before,.intellectual-index .debate-item:nth-child(2n)::before{background-image:url("art/design/babakaj-detail.jpg");background-position:center 45%}
+.intellectual-index a.item::after{display:none}
+.intellectual-index a.item:hover,.intellectual-index a.item:focus-visible{background:#fff8e8;border-color:#b5a284;box-shadow:0 6px 18px #3d302514}
+.intellectual-index .concept-card h3{font-size:1.6rem;line-height:1.26;margin:0 20px 10px 0;overflow-wrap:anywhere}
+.concept-attestations,.debate-attestations{font:.8rem/1.5 Arial,sans-serif;color:var(--muted)}
+.index-arrow{position:absolute;right:18px;top:20px;color:var(--copper);font:1.1rem/1 Arial,sans-serif}
+.intellectual-index .debate-item h3{font-size:1.45rem;line-height:1.35;margin:0 18px 15px 0}
+.debate-grid .claim-pair{gap:10px;margin:0 0 18px;align-items:stretch}
+.debate-grid .claim-card{border:1px solid #d9cbb1;background:#f4ecdc;padding:13px;min-width:0}
+.claim-card .claim-label{font:bold .69rem/1.4 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.debate-grid .claim-card p{background:transparent;border:0;padding:6px 0 0;margin:0;line-height:1.45;font:1.02rem/1.55 var(--serif);color:var(--ink);overflow-wrap:anywhere}
+.intellectual-index .evidence-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));align-items:stretch;gap:20px;margin-top:28px}
+.intellectual-index .evidence{position:relative;border:1px solid #cfc1aa;border-top:5px solid #9e7955;padding:28px 24px 20px;margin:0;min-width:0;display:flex;flex-direction:column;justify-content:space-between;background:var(--sheet)}
+.intellectual-index .evidence blockquote{font:1.18rem/1.75 var(--serif);margin:0;overflow-wrap:anywhere;color:var(--ink)}
+.intellectual-index .evidence cite{font-size:.82rem;border-top:1px solid var(--line);padding-top:13px;margin-top:20px}
+.intellectual-index .debate-side{background:#ebe1cd;border:1px solid #cfc1aa;border-top:5px solid #9e7955;padding:22px 18px}
+.intellectual-index .debate-side h2{font-size:1.47rem;line-height:1.35}
+.intellectual-index .debate-side .evidence{border-top:1px solid #cfc1aa;margin:16px 0 0;padding:20px 17px}
+@media(max-width:940px){.concept-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.debate-grid{grid-template-columns:1fr}}
+@media(max-width:660px){.concept-grid,.intellectual-index .evidence-list{grid-template-columns:1fr;gap:12px}.intellectual-index .concept-card{min-height:105px;padding:20px 16px}.intellectual-index .evidence{padding:21px 17px}.intellectual-index .evidence blockquote{font-size:1.07rem}.debate-grid .claim-pair{grid-template-columns:1fr}.intellectual-index .debate-item h3{font-size:1.27rem}}

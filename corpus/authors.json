@@ -550,14 +550,14 @@
     "birth": "1868",
     "death": "1943",
     "portrait_path": "art/authors/mihailo-petrovic-alas.jpg",
-    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Mihailo_Petrovi%C4%87_Alas,_portrait_by_Uro%C5%A1_Predi%C4%87.jpg",
-    "portrait_credit": "Uroš Predić, portret Mihaila Petrovića Alasa.",
-    "portrait_license": "Javno vlasništvo (Public Domain Mark 1.0; PD-old-70-expired)",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Mihailo_Petrovic.jpg",
+    "portrait_credit": "Istorijska fotografija iz 1905. godine; autor nije naveden.",
+    "portrait_license": "Public domain in the United States (Commons PD-US)",
     "lifespan_source_url": "https://www.sanu.ac.rs/izlozba-bsanu-mihailo-petrovic-alas/",
-    "portrait_credit_sr": "Uroš Predić, portret Mihaila Petrovića Alasa.",
-    "portrait_credit_en": "Uroš Predić, portrait of Mihailo Petrović Alas",
-    "portrait_license_sr": "Javno vlasništvo (Public Domain Mark 1.0; PD-old-70-expired)",
-    "portrait_license_en": "Public domain (Public Domain Mark 1.0; PD-old-70-expired)",
+    "portrait_credit_sr": "Istorijska fotografija iz 1905. godine; autor nije naveden.",
+    "portrait_credit_en": "Historical photograph from 1905; photographer not identified.",
+    "portrait_license_sr": "Javno vlasništvo u SAD (oznaka PD-US na Wikimedia Commons)",
+    "portrait_license_en": "Public domain in the United States (Wikimedia Commons PD-US mark)",
     "biography_links": [
       {
         "url": "https://www.sanu.ac.rs/izlozba-bsanu-mihailo-petrovic-alas/",
@@ -588,7 +588,8 @@
       "excerpt": true,
       "extract_note_sr": "Odabrani pasusi iz navedenog izvora, bez oznaka referenci i wiki-formatiranja.",
       "extract_note_en": "Selected paragraphs from the cited source, without inline reference markers or wiki markup."
-    }
+    },
+    "portrait_identity_source_url": "https://almagi.mg.edu.rs/uploads/files/publikacije/trideset_godina.pdf#page=91"
   },
   {
     "author": "Pavle Popović",

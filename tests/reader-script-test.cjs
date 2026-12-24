@@ -28,6 +28,7 @@ assert.equal(e("title(byId('T211'))"),'М. М. Ускоковић — Под ж�
 assert.equal(e("translateScript('Ljubomir, Njegoš, Džon, LJILJANA, NJEGOŠ, DŽON; injekcija, konjugacija, nadživeti, podžanr, odžak, odživeti.', 'Cyrl')"),'Љубомир, Његош, Џон, ЉИЉАНА, ЊЕГОШ, ЏОН; инјекција, конјугација, надживети, поджанр, оџак, одживети.');
 assert.equal(e("translateScript('Љубомир, Његош, Џон, ЉИЉАНА, ЊЕГОШ, ЏОН; дѣло, язык, Vitae fragmenta, PDF, https://example.org/latin.', 'Latn')"),'Ljubomir, Njegoš, Džon, LJILJANA, NJEGOŠ, DŽON; дѣло, язык, Vitae fragmenta, PDF, https://example.org/latin.');
 assert.equal(e("displaySr('Wikimedia Commons, Lobster, Lora, Public Domain Mark, PD-old-70-expired (1924), Knjiga IV, POJMOVI i knjige')"),'Wikimedia Commons, Lobster, Lora, Public Domain Mark, PD-old-70-expired (1924), Књига IV, ПОЈМОВИ и књиге');
+assert.equal(e("translateScript('Petar I Karađorđević; mitologije I, 1994.', 'Cyrl')"),'Петар I Карађорђевић; митологије I, 1994.');
 assert.equal(e("yearPunctuation('1909')"),'1909.');assert.equal(e("yearPunctuation('1905–1909 · raspon objava')"),'1905–1909. · raspon objava');
 assert(e("timelineMarkup([byId('T158')])").includes('<h3>1924.</h3>'));assert(e("timelineMarkup([byId('T158')])").includes('1924. · година издања'));
 assert(e("query='Чајкановић';workMatch(byId('T158'))"));assert(e("query='Cajkanovic';workMatch(byId('T158'))"));
