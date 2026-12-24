@@ -7,7 +7,7 @@ vm.runInContext(app,c);const e=x=>vm.runInContext(x,c);
 e('works=rows;publications=pubs;externalWorks=ext;srScript="Latn"');
 assert.equal(e('externalWorkCount()'),ext.length);assert.equal(new Set(ext.map(x=>x.id)).size,ext.length);
 assert(e('externalWorkListing("Isidora Sekulić")').includes('Beogradski stil'));
-assert(e('externalAuthorIndex()').includes('Slobodan Jovanović'));
+assert(e('externalAuthorIndex()').includes('#o/katalog'));assert(e('authors().includes("Slobodan Jovanović")'));assert(e('writerCard("Slobodan Jovanović")').includes('#pisac/Slobodan%20Jovanovi%C4%87'));
 for(const lang of [false,true]){e('en='+lang+';route="o";key="";indexPage()');const html=el('main').innerHTML;
 assert(html.includes((lang?'Works: ':'Dela: ')+(rows.length+ext.length)));assert(html.includes((lang?'Translations: ':'Prevodi: ')+rows.filter(w=>w.translation_status==='complete'&&w.en_path).length));
 const chapter=e('chapterParent(byId("T250"),true)');assert(chapter.includes(lang?'Chapter 14 of':'14. poglavlje dela'));assert(chapter.includes('#publikacija/dositej-sobranije'));assert(e('workCard(byId("T250"))').includes(lang?'Collection of Various Moral':'Sobranije raznih'));
@@ -22,3 +22,5 @@ assert(!e('isChapterHeading("This is a sentence, not a heading.")'));
 assert(fs.readFileSync('style.css','utf8').includes('.passage.chapter-heading{font-weight:700'));
 c.profiles=JSON.parse(fs.readFileSync('corpus/authors.json'));e('authorProfiles=profiles;srScript="Cyrl";en=false');
 for(const p of c.profiles.filter(p=>/^PD$|^CC0/i.test(p.portrait_license)))assert(!e('authorImageCredit('+JSON.stringify(p)+')').includes('Јавно власништво'),p.author);
+
+e('route="pisac";key="Isidora Sekulić";indexPage()');assert(el('main').innerHTML.includes('Beogradski stil')||el('main').innerHTML.includes('Београдски стил'));

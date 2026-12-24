@@ -170,7 +170,7 @@ const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24">'+icons[k]+'</svg>';
 const authorKey=w=>w.author_latn || w.author_sr;
 const title=w=>en?(w.title_en||w.title_latn||w.title_sr):srScript==='Cyrl'?(w.title_sr||displaySr(w.title_latn)):(w.title_latn||displaySr(w.title_sr));
 const authorLabel=w=>en?(w.author_latn||w.author_sr):srScript==='Cyrl'?(w.author_sr||displaySr(w.author_latn)):(w.author_latn||displaySr(w.author_sr));
-const authorLabelByName=name=>{const w=works.find(w=>authorKey(w)===name);return w?authorLabel(w):en?name:displaySr(name)};
+const authorLabelByName=name=>{const w=works.find(w=>authorKey(w)===name)||externalWorks.find(w=>w.author_latn===name);return w?authorLabel(w):en?name:displaySr(name)};
 const href=w=>'#delo/'+encodeURIComponent(w.id);
 const writerHref=a=>'#pisac/'+encodeURIComponent(a);
 const publicationHref=p=>'#publikacija/'+encodeURIComponent(p.id);
@@ -213,7 +213,7 @@ const isOCR=w=>w.acquisition_status==='ocr_draft';
 const rawPath=w=>'corpus/sr/'+encodeURIComponent(w.id)+'.txt';
 const hasReadingEdition=w=>w.sr_reading_path==='corpus/sr_reading/'+w.id+'.txt';
 const workPath=(w,lang)=>lang==='sr'&&hasReadingEdition(w)?'corpus/sr_reading/'+encodeURIComponent(w.id)+'.txt':'corpus/'+lang+'/'+encodeURIComponent(w.id)+'.txt';
-const authors=()=>[...new Set(works.map(authorKey))].sort((a,b)=>a.localeCompare(b,'sr',{sensitivity:'base'}));
+const authors=()=>[...new Set([...works.map(authorKey),...externalWorks.filter(validExternalWork).map(w=>w.author_latn)])].sort((a,b)=>a.localeCompare(b,'sr',{sensitivity:'base'}));
 // The independent author registry is curated from identifiable historical sources.
 // Catalogue author keys stay canonical, preserving all existing writer links.
 const authorProfile=name=>authorProfiles.find(p=>p.author===name)||null;
@@ -222,13 +222,13 @@ const yearLabel=value=>{
  return en?s.replace(/\boko\s+/gi,'c. ').replace(/\bili\b/gi,'or'):displaySr(s.replace(/\b(?:c\.|ca\.|circa)\s*/gi,'oko ').replace(/\bor\b/gi,'ili'));
 };
 function lifetime(name,arr=works.filter(w=>authorKey(w)===name)){
- const p=authorProfile(name),birth=yearLabel(bilingual(p||{},'birth')||p?.birth),death=yearLabel(bilingual(p||{},'death')||p?.death||arr[0]?.death);
+ const p=authorProfile(name),external=externalWorks.find(w=>w.author_latn===name),birth=yearLabel(bilingual(p||{},'birth')||p?.birth||external?.birth),death=yearLabel(bilingual(p||{},'death')||p?.death||arr[0]?.death||external?.death);
  if(birth&&death)return birth+'–'+death;
  if(birth||death)return (birth||'?')+'–'+(death||'?');
  return t('Godine života nisu utvrđene','Life dates not established');
 }
 function authorMatch(name){
- const w=works.find(x=>authorKey(x)===name);
+ const w=works.find(x=>authorKey(x)===name)||externalWorks.find(x=>x.author_latn===name);
  return match([name,w?.author_sr,lifetime(name)].join(' '));
 }
 const portraitPath=p=>{
@@ -248,9 +248,9 @@ function authorImageCredit(p){
  return '<p class="portrait-credit">'+credit+(license?' · '+license:'')+' · '+link(p.portrait_source_url,t('Izvor portreta','Portrait source'))+(safeUrl(p.portrait_identity_source_url)?' · '+link(p.portrait_identity_source_url,t('Datirani snimak','Dated photograph')):'')+'</p>';
 }
 function writerCard(name){
- const arr=works.filter(w=>authorKey(w)===name),p=authorProfile(name);
+ const arr=works.filter(w=>authorKey(w)===name),other=externalWorks.filter(w=>validExternalWork(w)&&w.author_latn===name),p=authorProfile(name);
  return '<div class="writer-card"><a class="writer-card-link" href="'+writerHref(name)+'">'+portraitMarkup(name,p)+
-   '<div class="writer-card-body"><h3>'+esc(authorLabelByName(name))+'</h3><p class="author-dates">'+esc(lifetime(name,arr))+'</p><p class="author-work-count">'+esc(workCount(arr.length))+'</p></div></a>'+authorImageCredit(p)+'</div>';
+   '<div class="writer-card-body"><h3>'+esc(authorLabelByName(name))+'</h3><p class="author-dates">'+esc(lifetime(name,arr))+'</p><p class="author-work-count">'+esc(workCount(arr.length+other.length))+'</p></div></a>'+authorImageCredit(p)+'</div>';
 }
 function biographyMarkup(p){
  const preferred=en?p?.biography_en:p?.biography_sr;
@@ -385,14 +385,25 @@ function publicationPage(p){
  return '<a class="publication-back" href="'+writerHref(p.author)+'">'+esc(authorLabelByName(p.author))+'</a><h1>'+esc(publicationName(p))+'</h1><p class="publication-byline">'+esc(publicationMeta(p))+' · '+esc(workCount(arr.length))+' '+t('u zbirci Theoria','in Theoria')+'</p><p class="publication-source">'+link(p.source_url,t('Podaci o izdanju','Edition record'))+'</p>'+blocks;
 }
 
-// A separately catalogued chapter must identify its original parent work.
+// Original chapter or collection links are based on verified publication membership.
 const chapterNumbers={T244:3,T245:4,T246:5,T247:6,T248:10,T249:11,T250:14,T251:16,T252:18,T253:20,T254:21,T255:22};
+const chapterNumber=w=>Number.isInteger(w.chapter_number)&&w.chapter_number>0?w.chapter_number:chapterNumbers[w.id];
+function parentRelations(w){
+ const n=chapterNumber(w),explicit=w.parent_work_id&&byId(w.parent_work_id);
+ if(explicit&&explicit.id!==w.id&&authorKey(explicit)===authorKey(w))return [{n,kind:'part',url:href(explicit),sr:explicit.title_sr||explicit.title_latn,en:explicit.title_en||explicit.title_latn}];
+ const forced=w.parent_publication_id||(chapterNumbers[w.id]||w.id==='T243'?'dositej-sobranije':w.id==='T026'||w.id==='T103'?'dositej-zivot-prikljucenija':'');
+ const list=publications.filter(p=>p.author===authorKey(w)&&p.sections?.some(sec=>sec.work_ids?.includes(w.id)));
+ const groups=forced?list.filter(p=>p.id===forced):list;
+ return groups.map(p=>({n:n&&(p.id===forced||groups.length===1)?n:undefined,kind:forced||n?'part':'collection',url:publicationHref(p),sr:p.title_sr,en:p.title_en}));
+}
+function parentRelationLabel(r,english){
+ return r.n?(english?'Chapter '+r.n+' of':displaySr(r.n+'. poglavlje dela')):r.kind==='part'?(english?'From':displaySr('Iz dela')):(english?'In the publication':displaySr('U publikaciji'));
+}
 function chapterParent(w,linked=false){
- const chapter=chapterNumbers[w.id];
- const p=chapter||w.id==='T243'?publications.find(x=>x.id==='dositej-sobranije'):w.id==='T103'?publications.find(x=>x.id==='dositej-zivot-prikljucenija'):null;
- if(!p)return '';
- const name=esc(publicationName(p)),parent=linked?'<a href="'+publicationHref(p)+'">'+name+'</a>':'<em>'+name+'</em>';
- return '<div class="work-parent">'+(chapter?esc(t(chapter+'. poglavlje dela','Chapter '+chapter+' of')):esc(t('Iz dela','From')))+' '+parent+'</div>';
+ return parentRelations(w).filter(r=>!(route==='publikacija'&&r.url==='#publikacija/'+encodeURIComponent(key))).map(r=>{
+ const name=esc(en?r.en:displaySr(r.sr)),parent=linked?'<a href="'+esc(r.url)+'">'+name+'</a>':'<em>'+name+'</em>';
+ return '<div class="work-parent">'+esc(parentRelationLabel(r,en))+' '+parent+'</div>';
+ }).join('');
 }
 function workCard(w){return '<div class="card"><a href="'+href(w)+'"><div class="inner"><div class="meta">'+esc(cat(w.category))+(workMeta(w)?'<i></i>'+esc(workMeta(w)):'')+'</div><h3>'+esc(title(w))+'</h3><p>'+esc(authorLabel(w))+'</p>'+chapterParent(w)+(workStatusTags(w)?'<div class="card-status">'+workStatusTags(w)+'</div>':'')+'</div></a>'+bookmark(w)+'</div>'}
 function workRow(w){return '<a class="item" href="'+href(w)+'"><span class="label">'+esc(cat(w.category))+(workMeta(w)?' · '+esc(workMeta(w)):'')+'</span><h3>'+esc(title(w))+'</h3><p>'+esc(authorLabel(w))+'</p>'+chapterParent(w)+(workStatusTags(w)?'<div class="card-status">'+workStatusTags(w)+'</div>':'')+'</a>'}
@@ -412,7 +423,7 @@ function chronologicalGroups(arr){
  const groups=[...dated].sort(([a],[b])=>a-b).map(([year,ws])=>({year,works:order(ws)}));
  if(unknown.length)groups.push({year:null,works:order(unknown)});return groups;
 }
-function timelineCard(w){return '<div class="timeline-card card"><a href="'+href(w)+'"><div class="inner"><div class="meta">'+esc(cat(w.category))+'</div><h3>'+esc(title(w))+'</h3><p>'+esc(authorLabel(w))+'</p><p class="chronology-basis" data-basis="'+esc(w.chronology_basis||'unknown')+'">'+esc(workMeta(w))+'</p>'+(workStatusTags(w)?'<div class="card-status">'+workStatusTags(w)+'</div>':'')+'</div></a>'+bookmark(w)+(safeUrl(w.chronology_source_url)?'<div class="chronology-source">'+link(w.chronology_source_url,t('Izvor datuma','Date source'))+'</div>':'')+'</div>'}
+function timelineCard(w){return '<div class="timeline-card card"><a href="'+href(w)+'"><div class="inner"><div class="meta">'+esc(cat(w.category))+'</div><h3>'+esc(title(w))+'</h3><p>'+esc(authorLabel(w))+'</p>'+chapterParent(w)+'<p class="chronology-basis" data-basis="'+esc(w.chronology_basis||'unknown')+'">'+esc(workMeta(w))+'</p>'+(workStatusTags(w)?'<div class="card-status">'+workStatusTags(w)+'</div>':'')+'</div></a>'+bookmark(w)+(safeUrl(w.chronology_source_url)?'<div class="chronology-source">'+link(w.chronology_source_url,t('Izvor datuma','Date source'))+'</div>':'')+'</div>'}
 const historicalEventFor=year=>historicalEvents.filter(e=>e.year===year);
 function historicalEventMarkup(year){
  return historicalEventFor(year).sort((a,b)=>(a.scope==='sr'?0:1)-(b.scope==='sr'?0:1)).map(ev=>{
@@ -524,18 +535,21 @@ function referencePage(target,source){
 function validExternalWork(w){return w&&typeof w.id==='string'&&/^[a-z0-9-]+$/.test(w.id)&&w.author_sr&&w.author_latn&&w.title_sr&&w.title_en&&Number.isInteger(w.year)&&safeUrl(w.source_url)&&Array.isArray(w.links)&&w.links.length>0&&w.links.every(l=>safeUrl(l.url)&&l.label_sr&&l.label_en);}
 const externalWorkCount=()=>externalWorks.filter(validExternalWork).length;
 function externalAuthorIndex(){
- const groups=new Map();for(const w of externalWorks.filter(validExternalWork)){if(!groups.has(w.author_latn))groups.set(w.author_latn,[]);groups.get(w.author_latn).push(w)}
- if(!groups.size)return '';
- return '<section class="external-author-index"><h2>'+t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries')+'</h2><p>'+t('Celoviti izvori dostupni na drugim digitalnim stranicama.','Complete sources available on other digital sites.')+'</p><div class="publication-grid">'+[...groups].sort(([a],[b])=>a.localeCompare(b,'sr-Latn')).map(([name,arr])=>'<a class="publication-card" href="#spoljna-dela/'+encodeURIComponent(name)+'"><h3>'+esc(en?name:displaySr(arr[0].author_sr))+'</h3><span class="publication-count">'+esc(workCount(arr.length))+'</span><span class="publication-arrow" aria-hidden="true">↗</span></a>').join('')+'</div></section>';
+ if(!externalWorkCount())return '';
+ return '<section class="external-author-index"><h2>'+t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries')+'</h2><p><a href="#spoljna-dela">'+t('Prikaži dela','View works')+'</a> · <a href="#o/katalog">'+t('Saznajte više','Learn more')+'</a></p></section>';
 }
 function externalPartialReadings(w){
  const items=(Array.isArray(w.partial_readings)?w.partial_readings:[]).filter(x=>/^corpus\/linked\/[a-z0-9-]+\.txt$/.test(x.path)&&x.label_sr&&x.label_en);
  return items.length?'<div class="external-reads">'+items.map(x=>'<a href="'+esc(x.path)+'" download>'+esc(bilingual(x,'label'))+'</a>').join(' · ')+'</div>':'';
 }
+function externalWorkCards(rows){
+ return '<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+'<p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>';
+}
 function externalWorkListing(name=''){
  const list=externalWorks.filter(validExternalWork).filter(w=>!name||w.author_latn===name);
+ if(name&&list.length)return '<a href="'+writerHref(name)+'">'+esc(authorLabelByName(name))+'</a><h1>'+t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries')+'</h1><p class="desc"><a href="#o/katalog">'+t('Saznajte više','Learn more')+'</a></p>'+externalWorkCards(list);
  const groups=new Map();for(const w of list){if(!groups.has(w.author_latn))groups.set(w.author_latn,[]);groups.get(w.author_latn).push(w)}
- return '<a href="#pisci">'+t('Svi pisci','All writers')+'</a><h1>'+esc(name?en?name:displaySr(list[0]?.author_sr||name):t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries'))+'</h1><p class="desc">'+t('Celoviti izvori dostupni su na navedenim digitalnim stranicama.','Complete sources are available through the listed digital collections.')+'</p>'+[...groups].map(([author,rows])=>(name?'':'<h2>'+esc(en?author:displaySr(rows[0].author_sr))+'</h2>')+'<div class="external-work-grid">'+rows.map(w=>'<article class="external-work-card"><span class="label">'+esc(yearPunctuation(String(w.year)))+'</span><h3>'+esc(bilingual(w,'title'))+'</h3><p class="external-institution">'+esc(bilingual(w,'institution'))+'</p><p class="external-rights">'+esc(bilingual(w,'rights'))+'</p><ul>'+w.links.map(l=>'<li>'+link(l.url,bilingual(l,'label'))+'</li>').join('')+'</ul>'+externalPartialReadings(w)+'<p class="external-license">'+link(w.rights_url,t('Autorska prava','Copyright'))+(w.terms_url?' · '+link(w.terms_url,t('Uslovi korišćenja','Terms of use')):'')+'</p></article>').join('')+'</div>').join('');
+ return '<a href="#pisci">'+t('Svi pisci','All writers')+'</a><h1>'+t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries')+'</h1><p class="desc"><a href="#o/katalog">'+t('Saznajte više','Learn more')+'</a></p>'+[...groups].map(([author,rows])=>'<h2><a href="'+writerHref(author)+'">'+esc(authorLabelByName(author))+'</a></h2>'+externalWorkCards(rows)).join('');
 }
 function indexPage(){
  let content;
@@ -546,9 +560,10 @@ function indexPage(){
  } else if(route==='spoljna-dela'){
  content=externalWorkListing(key);
  } else if(route==='pisac'){
- const arr=works.filter(w=>authorKey(w)===key);
- if(!arr.length)content='<h1>'+t('Pisac nije pronađen','Writer not found')+'</h1><a href="#pisci">'+t('Svi pisci','All writers')+'</a>';
- else content='<a href="#pisci">'+t('Svi pisci','All writers')+'</a>'+authorProfileHeader(key,arr)+authorReferenceGroups(key)+authorPublicationGroups(key)+'<section class="writer-works"><h2>'+t('Dela','Works')+' ('+arr.length+')</h2><div class="grid writer-work-grid">'+arr.map(workCard).join('')+'</div></section><h2>'+t('Pojmovi','Concepts')+'</h2>'+shortIndexLinks(relatedConcepts(arr),conceptName,conceptsHref)+'<h2>'+t('Polemike','Debates')+'</h2>'+shortIndexLinks(relatedDebates(arr),polemicName,polemicHref)+'<h2>'+t('Kategorije','Categories')+'</h2><div class="category-tree writer-categories">'+categoryGroups(arr).map(g=>categoryGroupHTML(g,arr)).join('')+'</div>';
+ const arr=works.filter(w=>authorKey(w)===key),other=externalWorks.filter(w=>validExternalWork(w)&&w.author_latn===key);
+ if(!arr.length&&!other.length)content='<h1>'+t('Pisac nije pronađen','Writer not found')+'</h1><a href="#pisci">'+t('Svi pisci','All writers')+'</a>';
+ else if(!arr.length)content='<a href="#pisci">'+t('Svi pisci','All writers')+'</a>'+authorProfileHeader(key,other)+'<section class="writer-works"><h2>'+t('Dela','Works')+' ('+other.length+')</h2><p><a href="#o/katalog">'+t('Saznajte više','Learn more')+'</a></p>'+externalWorkCards(other)+'</section>';
+ else content='<a href="#pisci">'+t('Svi pisci','All writers')+'</a>'+authorProfileHeader(key,arr)+authorReferenceGroups(key)+authorPublicationGroups(key)+'<section class="writer-works"><h2>'+t('Dela','Works')+' ('+arr.length+')</h2><div class="grid writer-work-grid">'+arr.map(workCard).join('')+'</div>'+(other.length?'<h3>'+t('Dela u drugim digitalnim bibliotekama','Works in other digital libraries')+'</h3>'+externalWorkCards(other):'')+'</section><h2>'+t('Pojmovi','Concepts')+'</h2>'+shortIndexLinks(relatedConcepts(arr),conceptName,conceptsHref)+'<h2>'+t('Polemike','Debates')+'</h2>'+shortIndexLinks(relatedDebates(arr),polemicName,polemicHref)+'<h2>'+t('Kategorije','Categories')+'</h2><div class="category-tree writer-categories">'+categoryGroups(arr).map(g=>categoryGroupHTML(g,arr)).join('')+'</div>';
  } else if(route==='pominjanja'){
  const [target,source]=key.split('/');content=referencePage(target,source);
  } else if(route==='publikacija'){
@@ -592,7 +607,7 @@ function indexPage(){
  };
  const normalButton='<button type="button" class="normal-view" data-project-split="false">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button>';
  const projectDescription=aboutSplit?'<div class="about-split-toolbar">'+normalButton+'</div><div class="project-description project-parallel"><section lang="'+srLang()+'"><h2>'+displaySr('Srpski')+'</h2>'+renderProjectCopy(false)+'</section><section lang="en"><h2>English</h2>'+renderProjectCopy(true)+'</section></div>':'<div class="project-intro"><div class="project-description">'+renderProjectCopy(en)+'</div>'+aboutArtwork()+'</div>';
- content='<h1>'+t('O projektu','About Theoria')+'</h1>'+projectDescription+'<div class="project-data"><h2>'+t('Katalog','Catalogue')+'</h2><p>'+esc(t('Dela: ','Works: ')+(works.length+externalWorkCount())+' · '+t('Prevodi: ','Translations: ')+translated)+'</p><p><a href="corpus/catalogue.json">'+t('Katalog (JSON)','Catalogue (JSON)')+'</a> · '+link('https://github.com/serbian-literature/theoria',t('Izvorni kod projekta','Project source code'))+' · <a href="#pretraga">'+t('Pretraživanje tekstova i bibliografski izvoz','Full-text search and bibliographic export')+'</a></p></div>'+collectionSourcesMarkup()+'<section class="project-design design-card" id="design"><h2>'+t('Dizajn','Design')+'</h2>'+designArtworkCredits()+'<div class="design-typography"><h3>'+t('Tipografija','Typography')+'</h3><p>'+link("https://github.com/google/fonts/tree/main/ofl/lobster","Lobster")+' (Impallari Type / Cyreal) '+t("je kaligrafski font za naslov i vizuelne akcente.","is a calligraphic display face used for the title and visual accents.")+'</p><p>'+link("https://github.com/google/fonts/tree/main/ofl/lora","Lora")+' (Cyreal) '+t("je serifni font namenjen čitanju dužih tekstova. Oba fonta podržavaju srpsku ćirilicu i latinicu i dostupna su pod otvorenom licencom","is a serif typeface suited to extended reading. Both fonts support Serbian Cyrillic and Latin and are available under the open license")+' '+link("https://openfontlicense.org/","SIL Open Font License 1.1")+'.</p><div class="type-sample"><span class="type-display">'+'Theoria'+'</span><p>'+t('Teorijska proza srpskih pisaca','Theoretical prose by Serbian writers')+'</p></div></div></section>';
+ content='<h1>'+t('O projektu','About Theoria')+'</h1>'+projectDescription+'<div class="project-data" id="catalogue"><h2>'+t('Katalog','Catalogue')+'</h2><p>'+esc(t('Dela: ','Works: ')+(works.length+externalWorkCount())+' · '+t('Prevodi: ','Translations: ')+translated)+'</p><p>'+t('Za pojedina dela nije utvrđeno pravo ponovnog objavljivanja. Zbog toga u katalogu navodimo podatke o tim delima i veze do celovitih tekstova u digitalnim bibliotekama. U broj dela ulaze i tako povezana dela, a u broj prevoda samo celoviti prevodi.','Republication permission has not been established for some works. The catalogue therefore includes their bibliographic details and links to the complete texts in digital libraries. Linked works are included in the work count; only complete translations are included in the translation count.')+'</p><p><a href="corpus/catalogue.json">'+t('Katalog (JSON)','Catalogue (JSON)')+'</a> · '+link('https://github.com/serbian-literature/theoria',t('Izvorni kod projekta','Project source code'))+' · <a href="#pretraga">'+t('Pretraživanje tekstova i bibliografski izvoz','Full-text search and bibliographic export')+'</a></p></div>'+collectionSourcesMarkup()+'<section class="project-design design-card" id="design"><h2>'+t('Dizajn','Design')+'</h2>'+designArtworkCredits()+'<div class="design-typography"><h3>'+t('Tipografija','Typography')+'</h3><p>'+link("https://github.com/google/fonts/tree/main/ofl/lobster","Lobster")+' (Impallari Type / Cyreal) '+t("je kaligrafski font za naslov i vizuelne akcente.","is a calligraphic display face used for the title and visual accents.")+'</p><p>'+link("https://github.com/google/fonts/tree/main/ofl/lora","Lora")+' (Cyreal) '+t("je serifni font namenjen čitanju dužih tekstova. Oba fonta podržavaju srpsku ćirilicu i latinicu i dostupna su pod otvorenom licencom","is a serif typeface suited to extended reading. Both fonts support Serbian Cyrillic and Latin and are available under the open license")+' '+link("https://openfontlicense.org/","SIL Open Font License 1.1")+'.</p><div class="type-sample"><span class="type-display">'+'Theoria'+'</span><p>'+t('Teorijska proza srpskih pisaca','Theoretical prose by Serbian writers')+'</p></div></div></section>';
  }
  main.innerHTML='<section class="wrap sub'+(['pojmovi','pojam','polemike','polemika'].includes(route)?' intellectual-index '+(route==='pojam'||route==='pojmovi'?'concept-index':'debate-index'):'')+'">'+content+'</section>';
  if(['pojmovi','polemike'].includes(route)&&$('#category'))$('#category').value=category;
@@ -646,10 +661,7 @@ function convertNarrative(text,script){
  });
 }
 function chapterPaneContext(w,lang){
- const n=chapterNumbers[w.id],p=n||w.id==='T243'?publications.find(x=>x.id==='dositej-sobranije'):w.id==='T103'?publications.find(x=>x.id==='dositej-zivot-prikljucenija'):null;
- if(!p)return '';
- const label=lang==='en'?(n?'Chapter '+n+' of':'From'):(n?displaySr(n+'. poglavlje dela'):displaySr('Iz dela'));
- return '<div class="pane-chapter-context">'+esc(label)+' <a href="'+publicationHref(p)+'">'+esc(lang==='en'?p.title_en:displaySr(p.title_sr))+'</a></div>';
+ return parentRelations(w).map(r=>'<div class="pane-chapter-context">'+esc(parentRelationLabel(r,lang==='en'))+' <a href="'+esc(r.url)+'">'+esc(lang==='en'?r.en:displaySr(r.sr))+'</a></div>').join('');
 }
 function pane(lang,w={}){const label=lang==='sr'?displaySr('Srpski'):'English';return '<article class="text-pane" lang="'+(lang==='sr'?'sr':'en')+'"><div class="label pane-language">'+label+'</div>'+chapterPaneContext(w,lang)+'<div class="pane-title-notes"></div><div class="reading-text" data-pane="'+lang+'" role="region" aria-label="'+esc(label)+'" tabindex="0" aria-busy="true">'+t('Učitavanje teksta…','Loading text…')+'</div></article>'}
 function readerTranslationNotice(w,mode){
@@ -1259,7 +1271,7 @@ function draw(){
  }
  document.title='Theoria — '+t('Teorijska proza srpske književnosti','Serbian theoretical prose');
  if(route==='pretraga'&&globalThis.TheoriaSearch){document.title=t('Pretraživanje','Search')+' · Theoria';return globalThis.TheoriaSearch.render(searchOptions());}
- if(['pisci','pisac','spoljna-dela','publikacija','kategorije','kategorija','pojmovi','pojam','polemike','polemika','pominjanja','o'].includes(route)){indexPage();if(route==='o'&&key==='design')requestAnimationFrame(()=>$('#design')?.scrollIntoView?.({block:'start',behavior:'auto'}));return;}
+ if(['pisci','pisac','spoljna-dela','publikacija','kategorije','kategorija','pojmovi','pojam','polemike','polemika','pominjanja','o'].includes(route)){indexPage();if(route==='o'&&['design','katalog'].includes(key))requestAnimationFrame(()=>$(key==='design'?'#design':'#catalogue')?.scrollIntoView?.({block:'start',behavior:'auto'}));return;}
  home();
 }
 document.addEventListener('input',e=>{if(e.target.id==='q'){query=e.target.value;listing()}});
@@ -1301,7 +1313,7 @@ async function start(){
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks]=await Promise.all([
     optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
     optional('corpus/polemics.json',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
-    optional('corpus/authors.json',p=>p&&typeof p.author==='string'&&authors().includes(p.author)),
+    optional('corpus/authors.json',p=>p&&typeof p.author==='string'),
     optional('corpus/historical-events.json',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json',validPublication),
     optional('art/design/gallery.json',validArt),
