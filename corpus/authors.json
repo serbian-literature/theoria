@@ -787,8 +787,7 @@
       "license": "Source attribution",
       "citation_only": true
     },
-    "author_sr": "Димитрије Митриновић",
-    "person_only": true
+    "author_sr": "Димитрије Митриновић"
   },
   {
     "author": "Dimitrije Radović",
@@ -1242,7 +1241,19 @@
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
     },
-    "portrait_source_url": "https://sr.wikipedia.org/wiki/Датотека:Глигорије_Гершић.jpg"
+    "portrait_source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_1890D04151DA9AE6920CE90A324B539F/1888/b001?fullscreen#page/29/mode/1up",
+    "portrait_path": "art/authors/gligorije-gersic.jpg",
+    "portrait_blob_sha": "cef79e71292b83b92480b0214ebe16d5cb3a4d67",
+    "portrait_sha256": "1556d585832a5c3e10e409273ec39e570c2a7c8d12e7976e4d0a05ddacd313a3",
+    "portrait_credit_sr": "Портрет Гиге (Глигорија) Гершића, Орао: велики илустровани календар за 1888. годину (Нови Сад, 1887), стубци 47–48. Народна библиотека Србије. Издвојен портрет са изворним потписом.",
+    "portrait_credit_en": "Portrait of Giga (Gligorije) Geršić, Orao: Grand Illustrated Calendar for 1888 (Novi Sad, 1887), columns 47–48. National Library of Serbia. Isolated portrait retaining its original caption.",
+    "portrait_license": "",
+    "portrait_license_url": "",
+    "portrait_rights_basis": "NBS exact original issue is explicitly PDM: https://www.digitalna.nb.rs/view/URN:NB:RS:SD_1890D04151DA9AE6920CE90A324B539F-1888-B001 . Original printed face verified in the reader, with caption „Српски књижевници: Гига Гершић, проф. вел. школе у Београду.” Portrait preserved incl caption/artist signatures; publication 1887 (calendar 1888), Serbian/US PD.",
+    "portrait_kind": "portrait",
+    "portrait_is_facsimile": false,
+    "document_facsimile": false,
+    "portrait_rights_verified": true
   },
   {
     "author": "Ilarion Ruvarac",
@@ -1989,8 +2000,7 @@
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
     },
-    "author_sr": "Јован Ристић",
-    "person_only": true
+    "author_sr": "Јован Ристић"
   },
   {
     "author": "Jovan Skerlić",
@@ -3508,8 +3518,7 @@
       "translation_type": "machine"
     },
     "portrait_rights_note": "Commons PDM; source-country status marked public domain, but no separate US tag; first publication not identified.",
-    "author_sr": "Растко Петровић",
-    "person_only": true
+    "author_sr": "Растко Петровић"
   },
   {
     "author": "Rista T. Nikolić",
@@ -3623,8 +3632,7 @@
       "translation_credit": "ChatGPT",
       "translation_type": "machine"
     },
-    "author_sr": "Сима Лозанић",
-    "person_only": true
+    "author_sr": "Сима Лозанић"
   },
   {
     "author": "Sima Trojanović",

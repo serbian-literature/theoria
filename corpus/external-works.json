@@ -4272,5 +4272,71 @@
         "label_en": "Digitised edition"
       }
     ]
+  },
+  {
+    "id": "ia-ristic-spoljasnji-1887",
+    "author_latn": "Jovan Ristić",
+    "author_sr": "Јован Ристић",
+    "birth": 1831,
+    "death": 1899,
+    "title_sr": "Спољашњи одношаји Србије новијега времена (1848–1868)",
+    "title_en": "Foreign Relations of Serbia in Modern Times (1848–1868)",
+    "year": 1887,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Political history",
+    "institution_sr": "Библиотека Универзитета у Торонту / Internet Archive",
+    "institution_en": "University of Toronto Library / Internet Archive",
+    "source_url": "https://archive.org/details/spoljanjiodnoaj1v2rist",
+    "rights_sr": "Историјско издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The historical edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete historical institutional digitisation verified",
+    "edition": "Београд, 1887; књ. I (1848–1860) и II (1860–1868). Посмртна књ. III из 1901. није у овом дигиталном примерку.",
+    "links": [
+      {
+        "url": "https://archive.org/details/spoljanjiodnoaj1v2rist",
+        "label_sr": "Прво издање: књ. I–II (1887)",
+        "label_en": "First edition: volumes I–II (1887)"
+      },
+      {
+        "url": "https://openlibrary.org/books/OL24366964M/Spolja%C5%A1nji_odno%C5%A1aji_Srbije_novijeta_vremena",
+        "label_sr": "Библиографски запис",
+        "label_en": "Bibliographic record"
+      }
+    ]
+  },
+  {
+    "id": "nbs-lozanic-hemija-1874",
+    "author_latn": "Sima Lozanić",
+    "author_sr": "Сима Лозанић",
+    "birth": 1847,
+    "death": 1935,
+    "title_sr": "Хемија са гледишта модерне теорије. Део I: Неорганска хемија",
+    "title_en": "Chemistry from the Standpoint of Modern Theory. Part I: Inorganic Chemistry",
+    "year": 1874,
+    "type": "monografija",
+    "type_sr": "Монографија",
+    "type_en": "Monograph",
+    "category": "Natural sciences",
+    "institution_sr": "Народна библиотека Србије",
+    "institution_en": "National Library of Serbia",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_ABBB21B0CB461B59288E17A0A690F050",
+    "rights_sr": "Историјско издање доступно у дигиталној библиотеци; целокупан препис је у припреми.",
+    "rights_en": "The historical edition is available in the digital library; a complete transcription is in preparation.",
+    "access_verified": "Complete historical institutional digitisation verified",
+    "edition": "Београд: Државна штампарија, 1874; друго издање 1880.",
+    "links": [
+      {
+        "url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_ABBB21B0CB461B59288E17A0A690F050",
+        "label_sr": "Издање 1874 (411 стр.)",
+        "label_en": "1874 edition (411 pp.)"
+      },
+      {
+        "url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_ECAD96285117C265FADA8E8460229C5C",
+        "label_sr": "Издање 1880 (695 стр.)",
+        "label_en": "1880 edition (695 pp.)"
+      }
+    ]
   }
 ]
