@@ -96,7 +96,7 @@ const cyMap=Object.fromEntries(srLatin.flatMap((l,i)=>[[l,srCyrillic[i]],[l.toUp
 const laMap=Object.fromEntries(srCyrillic.flatMap((c,i)=>[[c,srLatin[i]],[c.toUpperCase(),srLatin[i][0].toUpperCase()+srLatin[i].slice(1)]]));
 const modernCy=/^[абвгдђежзијклљмнњопрстћуфхцчџш]+$/iu;
 const modernLa=/^[abcdefghijlmnoprstuvzčćđžšk]+$/iu;
-const protectedLatin=new Set(['Theoria','THEORIA','Lora','Lobster','Cyreal','Impallari','Type','SIL','Wikimedia','Commons','OCR','TXT','JSON','CC','BY','SA','PDM','PD','URL','PDF','ISBN','HTML','UTF','JSTOR','DOI','ARP','ARSFID','COBISS','VRT','CC0','Source','Public','Domain','Mark','old','expired','Oleum','et','opera','Vitae','fragmenta','Google','Digitized','Stuart']);
+const protectedLatin=new Set(['Theoria','THEORIA','ChatGPT','OpenAI','GitHub','Wikisource','Lora','Lobster','Cyreal','Impallari','Type','SIL','Wikimedia','Commons','OCR','TXT','JSON','CC','BY','SA','PDM','PD','URL','PDF','ISBN','HTML','UTF','JSTOR','DOI','ARP','ARSFID','COBISS','VRT','CC0','Source','Public','Domain','Mark','old','expired','Oleum','et','opera','Vitae','fragmenta','Google','Digitized','Stuart']);
 function latinWordToCyrillic(word){
  if(!modernLa.test(word)||protectedLatin.has(word)||/^[IVXLCDM]{2,}$/.test(word))return word;
  // Orthographically separate consonants (in-j, kon-j, pod-ž, nad-ž, od-ž)
