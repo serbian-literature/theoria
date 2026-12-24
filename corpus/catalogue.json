@@ -7096,11 +7096,11 @@
     "category": "Applied literary criticism",
     "topic": "Dialect choice",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete manually transcribed reading edition replacing severe OCR; specialist review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
-    "source_edition": "Pisci i knjige 7 - Jovan Skerlic.pdf; source volume 1922, printed pages 7–46; page boundaries checked against table of contents/headings",
-    "revision_urls": "",
+    "source_edition": "1913 lecture (4 November), first print Srpski književni glasnik XXXI, 1 & 16 December, pp.756–770, 862–873. 1922 collected Pisci i knjige VII, pp.7–46.",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-07-01/779; https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-07-01/885",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — Источно или јужно наречје- (OCR).txt",
     "words": 9880,
@@ -7111,8 +7111,14 @@
     "en_path": null,
     "translation_status": "not_started",
     "source_sha256": "9004c2bef3d3414507721a7c95b4b979069738bf170ef394279fc349256a32e8",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_pending_second_collation",
+    "editorial_note": "Selected 1913 first-print comparisons confirm corrections and complete scope. Print irregularities remain in historical quotations where warranted; original accent/glyph typography warrants specialist review.",
+    "sr_reading_path": "corpus/sr_reading/T038.txt",
+    "reading_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
+    "reading_words": 9295,
+    "reading_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+    "reading_scope": "Complete lecture in three sections, all 40 pages of 1922 collected edition manually transcribed; selected passages collated against 1913 first print and final signature restored. All 19 printed notes, quotations, dialect examples, and verse retained; page and running-title artifacts removed. Historical typography approximated, print anomalies documented; independent specialist review pending.",
+    "reading_scope_sr": "Целовито предавање у три одељка, свих 40 страна издања из 1922. ручно преписано; одабрана места упоређена с првотиском из 1913. и враћен завршни потпис. Сачуване свих 19 штампаних напомена, цитати, дијалекатски примери и стихови; уклоњени бројеви страна и текући наслови. Историјска типографија приближно пренета, штампарске неправилности документоване; независна стручна редактура предстоји."
   },
   {
     "id": "T175",
@@ -8296,11 +8302,11 @@
     "category": "Applied literary criticism",
     "topic": "",
     "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
+    "status": "Complete source-compared manual reading edition; independent scholarly review pending.",
     "quality": "Complete OCR/text extraction of published work; verify against print",
     "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
-    "source_edition": "Pisci i knjige 7 - Jovan Skerlic.pdf; source volume 1922, printed pages 114–136; page boundaries checked against table of contents/headings",
-    "revision_urls": "",
+    "source_edition": "1914 first print, Srpski književni glasnik XXXII, no.8 (16 April), pp.596–611; 1922 collected Pisci i knjige VII, pp.114–136.",
+    "revision_urls": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1914-01-01/625",
     "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
     "filename": "02 OCR drafts/Јован Скерлић — М. М. Ускоковић (OCR).txt",
     "words": 5825,
@@ -8308,11 +8314,458 @@
     "bytes": 60479,
     "sha256": "88af58c38ead9bf64526b4382a7356a5bf97174a1a14d2c8d433e0c0285a099e",
     "sr_path": "corpus/sr/T180.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T180.txt",
+    "translation_status": "complete",
     "source_sha256": "1fb339845b1bf033e58580516304d293cffd06d4d62bf5a614aa902ca6402cb7",
-    "editorial_status": "contextual_ocr_correction_pass",
-    "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations."
+    "editorial_status": "manual_transcription_source_compared",
+    "editorial_note": "Compared with first print; corrected folded/illegible end and typographical errors; a minor variant in first-print text is identified in English annotations.",
+    "sr_reading_path": "corpus/sr_reading/T180.txt",
+    "reading_sha256": "97eb2b05d11a2746f9fd75656e9d51a694d0e11a00049ae5eef49529c801fa0f",
+    "reading_words": 5507,
+    "reading_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+    "reading_scope": "Complete 1914 review of Čedomir Ilić, manually transcribed from all 23 pages of 1922 collected edition and compared with all 16 pages of the 1914 first print. Four section separators, original note and collected editorial cross-reference preserved; original signature restored. Earlier 1909 reviews are separate works. Independent scholarly review pending.",
+    "reading_scope_sr": "Целовита критика романа Чедомир Илић из 1914, ручно преписане све 23 стране издања из 1922. и упоређене са свих 16 страна првотиска из 1914. Сачувана четири раздвајача, ауторска и уредничка напомена; враћен потпис. Раније критике из 1909. засебна су дела. Независна стручна редактура предстоји.",
+    "title_en": "M. M. Uskoković",
+    "translation_source_sha256": "97eb2b05d11a2746f9fd75656e9d51a694d0e11a00049ae5eef49529c801fa0f",
+    "translation_attribution": "Complete AI-assisted English working translation; reread against source-compared Serbian reading. Both printed notes retained, explanatory English-reader annotations provided; independent scholarly review pending.",
+    "notes_en": [
+      {
+        "term": "M. M. USKOKOVIĆ",
+        "note": "Milutin M. Uskoković (1884–1915), Serbian novelist, short-story writer and journalist. Skerlić is reviewing his second completed novel, published in 1914."
+      },
+      {
+        "term": "Geca Kon",
+        "note": "Geca Kon (1873–1941), Belgrade bookseller and publisher, whose press published numerous works of modern Serbian literature."
+      },
+      {
+        "term": "The Newcomers",
+        "note": "Došljaci, Uskoković’s 1910 novel, concerns provincial newcomers in Belgrade. Its protagonist is Miloš Kremić."
+      },
+      {
+        "term": "Čedomir Ilić",
+        "note": "Uskoković’s 1914 novel bears the name of its protagonist; an examination of the failures and compromises of an educated young man."
+      },
+      {
+        "term": "young intelligentsia",
+        "note": "The educated professional and student stratum of society, a recurrent social category in nineteenth-century Russian and early twentieth-century Serbian criticism."
+      },
+      {
+        "term": "Russian types of the forties",
+        "note": "The Russian literary archetype of the so-called superfluous man, often socially privileged or educated but ineffective in action; Turgenev explored it repeatedly. The national typology is Skerlić’s critical interpretation, not a modern generalization about Russians."
+      },
+      {
+        "term": "Valjevo",
+        "note": "A town in western Serbia, the provincial setting of Ilić’s childhood."
+      },
+      {
+        "term": "gymnasium",
+        "note": "A secondary school, not a sports facility."
+      },
+      {
+        "term": "Odyssey",
+        "note": "The ancient Greek epic traditionally attributed to Homer."
+      },
+      {
+        "term": "Pelagić",
+        "note": "Vasa Pelagić (1838–1899), Serbian socialist reformer, educator and author of popular practical and political books."
+      },
+      {
+        "term": "Great School",
+        "note": "Velika škola, Belgrade’s principal higher institution before the University of Belgrade was created in 1905. Skerlić associates it with the earlier school inaugurated in 1808 and with the Lyceum and Great School institutions of the nineteenth century."
+      },
+      {
+        "term": "troubled and unhappy period",
+        "note": "The date 1900 places Ilić’s arrival in the reign of King Aleksandar Obrenović, three years before the May Coup. The description is Skerlić’s political and generational judgment."
+      },
+      {
+        "term": "petty and middle bourgeoisie",
+        "note": "In Skerlić’s social criticism, small and middle urban property-owning or white-collar strata."
+      },
+      {
+        "term": "Vićentije",
+        "note": "The suitor of Ilić’s sister, whose dowry is treated by his family as the benchmark for Ilić’s own proposed advantageous marriage."
+      },
+      {
+        "term": "proletariat",
+        "note": "The wage-working class in socialist political theory, whose triumph the young Ilić professes to desire."
+      },
+      {
+        "term": "Radical politician",
+        "note": "The People’s Radical Party of Serbia, originally a mass political party rooted in democratic and agrarian reforms, became a major force in parliamentary Serbia."
+      },
+      {
+        "term": "plebeian",
+        "note": "Here a metaphor for a man of socially humble origins whose aspirations exceed his station."
+      },
+      {
+        "term": "Julien Sorel",
+        "note": "The ambitious provincial protagonist of Stendhal’s novel Le Rouge et le Noir (1830), The Red and the Black."
+      },
+      {
+        "term": "Epicureanism",
+        "note": "The popular usage of Epicureanism as love of pleasure, rather than a precise account of the ancient philosopher Epicurus’s ethics of moderation, friendship and freedom from disturbance."
+      },
+      {
+        "term": "Doctor Buridan",
+        "note": "Jean Buridan, a medieval philosopher and logician traditionally associated with the paradox of Buridan’s ass, which cannot choose between equally attractive alternatives. The story’s precise form is a later attribution."
+      },
+      {
+        "term": "earthly kingdom",
+        "note": "The phrase evokes the Serbian Kosovo epic tradition of choosing between an earthly kingdom and a heavenly one; here Ilić chooses worldly advantage."
+      },
+      {
+        "term": "Tzintzar innkeepers",
+        "note": "Cincari, a historical South Slavic term for Aromanians. The association with trade and the innkeeping ancestry ascribed to Bela’s mother belong to Skerlić’s period representation, not an intrinsic ethnic characteristic."
+      },
+      {
+        "term": "road to Constantinople",
+        "note": "The historical route connecting Belgrade and the interior of the Balkans to Constantinople, now Istanbul."
+      },
+      {
+        "term": "Émile Zola",
+        "note": "French novelist (1840–1902), whose Rougon-Macquart cycle traces family histories and different social strata under the Second Empire."
+      },
+      {
+        "term": "Nezhdanov in Virgin Soil",
+        "note": "Aleksei Nezhdanov, protagonist of Turgenev’s novel Nov’ (1877), generally translated as Virgin Soil; a disillusioned young revolutionary intellectual."
+      },
+      {
+        "term": "Ruskin",
+        "note": "John Ruskin (1819–1900), English critic and social thinker. Skerlić gives the quotation without identifying a work or passage; its exact source is not established here."
+      },
+      {
+        "term": "tragic flaw",
+        "note": "Skerlić’s phrase “tragična krivica,” literally tragic guilt, invokes the theory of tragedy and its relation to a protagonist’s own failings."
+      },
+      {
+        "term": "Ides of March",
+        "note": "The Roman calendar date on which Julius Caesar was assassinated; a literary metaphor for a dangerous turning point, familiar from Shakespeare’s Julius Caesar."
+      },
+      {
+        "term": "Robinson Crusoes",
+        "note": "A reference to the resourceful shipwreck survivor in Daniel Defoe’s Robinson Crusoe (1719)."
+      },
+      {
+        "term": "Russian souls",
+        "note": "A literary-national stereotype in Skerlić’s argument comparing fictional psychological types; it is not a supported characterization of Russians or western Serbians."
+      },
+      {
+        "term": "Werther, René and Obermann",
+        "note": "Solitary, introspective protagonists of Goethe’s The Sorrows of Young Werther (1774), Chateaubriand’s René (1802) and Senancour’s Obermann (1804), respectively."
+      },
+      {
+        "term": "Lyceum",
+        "note": "The Serbian Lyceum (Licej), established in Kragujevac in 1838, later transferred to Belgrade, and reorganized as the Great School in 1863."
+      },
+      {
+        "term": "Ottoman regular soldiers",
+        "note": "Nizami, soldiers of the Ottoman regular army. The recollection refers to a period when Ottoman authorities retained a military presence in Serbia."
+      },
+      {
+        "term": "Dositej Obradović",
+        "note": "Serbian Enlightenment writer and educational reformer (c. 1740–1811), who participated in establishing the original Great School in Belgrade in 1808."
+      },
+      {
+        "term": "École Normale",
+        "note": "The École Normale Supérieure, an influential French institution for higher education and teacher training."
+      },
+      {
+        "term": "Svetozar Marković",
+        "note": "Serbian socialist thinker and political writer (1846–1875), a formative figure in Serbian socialist and Radical thought."
+      },
+      {
+        "term": "29 May 1903",
+        "note": "The May Coup, dated 29 May under the Julian calendar then used in Serbia (11 June Gregorian), overthrew the Obrenović dynasty."
+      },
+      {
+        "term": "Laza K. Lazarević",
+        "note": "Laza K. Lazarević (1851–1891), Serbian physician and highly influential short-story writer."
+      },
+      {
+        "term": "The School Icon",
+        "note": "Školska ikona, a short story by Laza Lazarević, whose teacher figures in Skerlić’s genealogy of this social type."
+      },
+      {
+        "term": "Writers and Books, IV and V",
+        "note": "Pisci i knjige, volumes IV and V; the 1922 collected edition cross-references Skerlić’s earlier treatments of Uskoković rather than reprinting them within this review."
+      },
+      {
+        "term": "Stevan Sremac",
+        "note": "Serbian novelist and short-story writer (1855–1906). Skerlić refers here to his satire “Лимунација” на селу, a caricature of the young intellectual and of new political currents in rural society."
+      },
+      {
+        "term": "“Lemonade” in the Countryside",
+        "note": "“Лимунација” на селу (Limunacija na selu; title spelling retained in Serbian), a satirical title playing on illumination, a patriotic celebration with lights, and the sound of the word lemonade. The English title signals that comic play rather than an ordinary drink."
+      },
+      {
+        "term": "Slobodan Jovanović",
+        "note": "Serbian jurist, historian and political writer (1869–1958); Skerlić cites an essay in the 1911 Serbian Literary Herald, volume 27, pp. 126–129, in the original note [2]."
+      },
+      {
+        "term": "Bazarov",
+        "note": "Evgeny Bazarov, the self-declared nihilist in Ivan Turgenev’s Fathers and Sons (1862); Sremac and Uskoković’s intellectual types are situated here in the wider Russian literary tradition."
+      },
+      {
+        "term": "university student as politician",
+        "note": "Velikoškolac-političar: the political student-intellectual type presented by Uskoković. His portrait is expressly a generalization subjected to Skerlić’s criticism, not a statistical description of students."
+      },
+      {
+        "term": "positivist philosophy",
+        "note": "A nineteenth-century philosophical current emphasizing scientific inquiry and positive knowledge. The characterization of its supposed materialist ethics reflects the novel’s polemical argument."
+      },
+      {
+        "term": "social envy",
+        "note": "Socijalna surevnjivost: the social rivalry, resentment or jealousy attributed to a type by the novelist. Skerlić proceeds to qualify the portrait by emphasizing the idealism and self-sacrifice of earlier students."
+      },
+      {
+        "term": "Terazije",
+        "note": "A central Belgrade thoroughfare and square, historically associated with promenading and public life."
+      },
+      {
+        "term": "intov",
+        "note": "A regional term for a horse-drawn carriage, related to Hungarian hintó. The quotation specifies that the students call the fijaker an intov."
+      },
+      {
+        "term": "Palilula and Englezovac",
+        "note": "Belgrade districts. Englezovac was the former name of the area also known as Savinac; the juxtaposition situates the students in the urban geography of their day."
+      },
+      {
+        "term": "La Bruyère",
+        "note": "Jean de La Bruyère (1645–1696), French moralist whose Les Caractères (Characters, 1688) consists of portraits and observations on social types."
+      },
+      {
+        "term": "Vojislav Jovanović",
+        "note": "Serbian writer and dramatist, also known as Vojislav Jovanović Marambo (1884–1968), author of Naši sinovi (Our Sons)."
+      },
+      {
+        "term": "Our Sons",
+        "note": "Naši sinovi, a drama by Vojislav Jovanović used here as an example of the construction of a composite social family."
+      },
+      {
+        "term": "The Hero of Our Days",
+        "note": "Junak naših dana, a novel by Janko Veselinović, whose title Skerlić reuses ironically for the contemporary political careerist; it also echoes the familiar literary phrase “hero of our time.”"
+      },
+      {
+        "term": "Janko Veselinović",
+        "note": "Serbian novelist and short-story writer (1862–1905), whose depiction of an arriviste supplies an earlier example of this social type."
+      },
+      {
+        "term": "sevdah",
+        "note": "Sevdah, a word of Ottoman Turkish origin in South Slavic usage, can denote amorous longing or a sentimental mood and is associated with singing."
+      },
+      {
+        "term": "National Assembly",
+        "note": "Skupština, the Serbian parliamentary assembly. The printed source has Ступштини, evidently an error, retained in the Serbian reading and translated by intended sense."
+      },
+      {
+        "term": "establish dancing schools",
+        "note": "The printed italic word таншуле (tanšule), confirmed by comparison with the first printing, is a period borrowing of German Tanzschule, a dancing school."
+      },
+      {
+        "term": "grade, per diem and pension",
+        "note": "Klasa, dijurna, penzija: bureaucratic grade, daily allowance, and pension. These are the material concerns satirized by the author."
+      },
+      {
+        "term": "Cincar origin",
+        "note": "Cincar is a South Slavic historical ethnonym for Aromanians. The ethnic association in the satirical passage is Skerlić’s period stereotype of the mercantile bourgeoisie, not a factual generalization about Aromanians."
+      },
+      {
+        "term": "mortgage registrations",
+        "note": "Intabulacije: entries of charges or rights into an official land or mortgage register, one of the commercial terms the essay associates with the self-interested bourgeoisie."
+      },
+      {
+        "term": "cameral sciences",
+        "note": "Kameralija: a Central European course of studies in public administration, finance, and economics, associated with German-language universities."
+      },
+      {
+        "term": "handbooks and dictionaries",
+        "note": "The Serbian text uses the borrowing хандбуха, from German Handbuch, handbook. The Germanic term contributes to the satire of imported superficial erudition."
+      },
+      {
+        "term": "declines the pronoun I",
+        "note": "A grammatical joke: his love of “science” coexists with an excessive concern for himself."
+      },
+      {
+        "term": "cotillion dancer",
+        "note": "The cotillion was a formal social dance or dance game, often involving ornaments and favours; the comparison mocks the careerist’s collecting of official decorations."
+      },
+      {
+        "term": "estates of minors",
+        "note": "Pupilne mase, a historical legal term for property held for minors or wards under guardianship: potential sources of wealth relevant to the character’s marriage calculations."
+      },
+      {
+        "term": "Sic itur ad astra!",
+        "note": "Latin: “Thus one goes to the stars!” Virgil, Aeneid, IX.641. Skerlić deploys the heroic phrase ironically for the careerist’s political advancement."
+      },
+      {
+        "term": "novels with a thesis",
+        "note": "A roman à thèse embodies or argues for a particular social, moral or ideological thesis. Skerlić contrasts the novel’s declared moral lesson with its actual portrayal of social types."
+      },
+      {
+        "term": "weave your sheepfold as your father did before you",
+        "note": "A traditional rhymed saying in Serbian, “плети котац како ти и отац,” used to recommend following the inherited occupation or way of life."
+      },
+      {
+        "term": "small-scale work",
+        "note": "Sitan rad: modest practical work within one’s immediate sphere, contrasted with sweeping reformist aspirations."
+      },
+      {
+        "term": "cultivate one's garden",
+        "note": "An allusion to the closing maxim of Voltaire’s Candide (1759), “il faut cultiver notre jardin.”"
+      },
+      {
+        "term": "Crippled Ideals",
+        "note": "Hromi ideali, given by Skerlić as the initial title of the novel later published as Čedomir Ilić."
+      },
+      {
+        "term": "Laza Lazarević",
+        "note": "Serbian short-story writer and physician (1851–1891) whose fiction repeatedly dramatizes tensions between personal aspirations, modern ideas and inherited moral obligations."
+      },
+      {
+        "term": "bankruptcy of science",
+        "note": "A slogan of late nineteenth-century attacks on scientism, associated especially with French debates over positivism and traditionalism. Skerlić explicitly rejects it."
+      },
+      {
+        "term": "Henri Poincaré",
+        "note": "French mathematician, physicist and philosopher of science (1854–1912). Skerlić alleges that Uskoković cites him inaccurately but does not reproduce the original passage here."
+      },
+      {
+        "term": "Bergson",
+        "note": "Henri Bergson (1859–1941), French philosopher, whose emphasis on duration and intuition was influential in early twentieth-century philosophical and literary debate."
+      },
+      {
+        "term": "Voltaire's advice",
+        "note": "The remark is attributed to Voltaire by Skerlić. The essay does not identify the precise source, so the English follows his Serbian rendering rather than purporting to restore a French original."
+      },
+      {
+        "term": "raisonneur",
+        "note": "A French dramatic and narrative term for a character who voices the author’s reasoning, thesis or point of view."
+      },
+      {
+        "term": "with the race whose sons we are",
+        "note": "This is the historical vocabulary of Višnja’s speech as quoted by Skerlić; rasa here concerns collective descent and inherited national circumstances. It reflects the novel’s traditionalist argument, not a modern scientific classification or an endorsement by Skerlić."
+      },
+      {
+        "term": "Avala",
+        "note": "A mountain immediately south of Belgrade; the impossibility of growing oranges there serves as a metaphor for adapting aspirations to local circumstances."
+      },
+      {
+        "term": "Višnja's experience",
+        "note": "Višnja is the novel's fictional heroine; Skerlić treats her later practical activity as one of the book's answers to youthful idealism."
+      },
+      {
+        "term": "school of domestic science",
+        "note": "Domaćička škola: vocational instruction in household management and domestic skills, particularly for girls and women, in the early twentieth-century educational setting."
+      },
+      {
+        "term": "Radoje Ostojić",
+        "note": "The novel’s fictional counterfigure to Čedomir Ilić, committed to practical work. Skerlić draws attention to the symbolic name without specifying the intended wordplay."
+      },
+      {
+        "term": "Salomonov",
+        "note": "Skerlić's printed form is Саломонов; the character usually transliterated as Solomin in English editions of Ivan Turgenev's Virgin Soil. The comparison is to practical social activity contrasted with a troubled idealist."
+      },
+      {
+        "term": "Labour and Light",
+        "note": "Rad i Svetlost, the society that Radoje establishes in the novel; its title suggests both labour and electric illumination."
+      },
+      {
+        "term": "Čačak",
+        "note": "A town in western Serbia, on the West Morava river; one of the novel's provincial settings."
+      },
+      {
+        "term": "wars of 1912 and 1913",
+        "note": "The First Balkan War (1912–1913) and Second Balkan War (1913). Skerlić's praise for his generation is a contemporary Serbian judgment, not a neutral assessment of the conflicts."
+      },
+      {
+        "term": "Great Generation",
+        "note": "Veliki Naraštaj: the review reports that contemporary poets had begun applying this celebratory label to the generation that came of age around 1900."
+      },
+      {
+        "term": "national idealists of the sixties",
+        "note": "The reference is to the generation of Serbian national activism of the 1860s, associated among other developments with the United Serbian Youth movement founded in 1866."
+      },
+      {
+        "term": "new men",
+        "note": "Novi ljudi: Skerlić's term for innovative social thinkers of the 1870s, the period of Svetozar Marković and early Serbian socialism."
+      },
+      {
+        "term": "political reformers of the eighties",
+        "note": "The reformist politics of the 1880s in Serbia; among its major developments was the emergence of organised political parties, including the People's Radical Party in 1881."
+      },
+      {
+        "term": "preach in the wilderness",
+        "note": "A biblical image of the prophet or voice in the wilderness; here it characterises reformers who arrive too early to find a receptive public."
+      },
+      {
+        "term": "the great moralist",
+        "note": "An unnamed moralist in Skerlić's text. The reference is not confidently identifiable from this passage alone."
+      },
+      {
+        "term": "Fragmenta Vitae",
+        "note": "Latin for 'Fragments of Life'; the title of Uskoković's early literary work, contrasted here with his more mature realist manner."
+      },
+      {
+        "term": "key to the novel",
+        "note": "A key in the sense of a roman à clef: a guide to identifying historical persons and events represented under fictional names."
+      },
+      {
+        "term": "Matović",
+        "note": "A fictional professor and political figure in Čedomir Ilić. Skerlić suggests recognisable real-life models without naming them."
+      },
+      {
+        "term": "Zarija Ristić",
+        "note": "A fictional figure whom Skerlić describes as a writer of 'thunder-thoughts'; the review leaves his real-life model unnamed."
+      },
+      {
+        "term": "groš",
+        "note": "A historical currency term used here for the inexpensive price of a tavern portion."
+      },
+      {
+        "term": "little tavern",
+        "note": "The colloquial čokadžinica, a modest drinking establishment; Skerlić evokes its characteristic student and intellectual discussions."
+      },
+      {
+        "term": "Esnaflija",
+        "note": "The name of the bygone Belgrade café in the novel and review; esnaf denotes a craft or trade guild and esnaflija a tradesman or guild member."
+      },
+      {
+        "term": "Morava",
+        "note": "The West Morava, the river running by Čačak."
+      },
+      {
+        "term": "Užice",
+        "note": "A town in western Serbia and a setting in Uskoković's The Newcomers (Došljaci)."
+      },
+      {
+        "term": "provincial town",
+        "note": "Palanka, a small town away from the metropolitan centre; a recurring category of social observation in Serbian literature."
+      },
+      {
+        "term": "Byron, Hugo and Heine",
+        "note": "George Gordon Byron (1788–1824), Victor Hugo (1802–1885), and Heinrich Heine (1797–1856), writers associated with Romanticism, literary eloquence and lyricism. Skerlić's contrast is a judgement of stylistic tendencies."
+      },
+      {
+        "term": "Goethe, Stendhal, Mérimée and Anatole France",
+        "note": "Johann Wolfgang von Goethe (1749–1832), Stendhal (1783–1842), Prosper Mérimée (1803–1870), and Anatole France (1844–1924), invoked as models of the writer's mature restraint and precision rather than as a single literary school."
+      },
+      {
+        "term": "Simo Matavulj",
+        "note": "Serbian realist prose writer (1852–1908), known for his stories and novels depicting social life, including Beogradske priče (Belgrade Stories)."
+      },
+      {
+        "term": "a whole race",
+        "note": "Serbian rasa, retained rather than silently modernised; in this early twentieth-century passage Skerlić is describing a national or cultural collective and its generational transition, using period ethnonational vocabulary."
+      },
+      {
+        "term": "as she would have fallen in love with any other young man",
+        "note": "The 1914 periodical printing adds “кога би сваког дана виђала” (whom she saw every day) after “young man.” The 1922 edition used as the base omits that clause."
+      },
+      {
+        "term": "J. Skerlić.",
+        "note": "The first printing in Srpski književni glasnik, vol. XXXII, no. 8 (16 April 1914), pp.596–611, is signed J. Skerlić. The signature is restored from that witness. The 1922 collection’s heading and cross-reference have been retained."
+      }
+    ]
   },
   {
     "id": "T211",
