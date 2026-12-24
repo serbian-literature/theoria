@@ -27,5 +27,11 @@ e('route="pisac";key="Isidora Sekulić";indexPage()');assert(el('main').innerHTM
 e('en=false;srScript="Latn";route="dela";workView="other";query="";home()');
 assert(el('main').innerHTML.includes('data-work-view="other"'));assert(el('main').innerHTML.includes('Ostalo'));
 assert(el('.grid').innerHTML.includes('other-catalogue-note'));assert(el('.grid').innerHTML.includes('Slobodan Jovanović'));assert(el('.grid').innerHTML.includes('Za pojedina dela nije utvrđeno'));
+for(const [lang,script,phrase] of [[false,'Latn','dozvolu za njihovo objavljivanje'],[false,'Cyrl','дозволу за њихово објављивање'],[true,'Latn','permission to republish']]){
+ e('en='+lang+';srScript='+JSON.stringify(script)+';route="dela";workView="other";home()');
+ const note=el('.grid').innerHTML.match(/<p class="other-catalogue-note">([^<]+)<[/]p>/)[1];
+ assert(note.includes(phrase),note); assert(!/prevod|превод|translation/i.test(note),note);
+}
+e('en=false;srScript="Latn"');
 e('route="pisci";key="";indexPage()');assert(!el('main').innerHTML.includes('external-author-index'));
 e('route="o";key="";indexPage()');assert(el('main').innerHTML.includes('Napomena iz teksta'));assert(el('main').innerHTML.includes('Napomena prevodioca'));assert(el('main').innerHTML.includes('Svi prevodi su mašinski'));
