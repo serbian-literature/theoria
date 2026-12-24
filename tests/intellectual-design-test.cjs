@@ -13,6 +13,8 @@ for(const mode of ['Cyrl','Latn','en']) {
  assert(el('main').innerHTML.includes('intellectual-index debate-index'));
  assert.equal((el('.list').innerHTML.match(/class="item debate-item"/g)||[]).length,debateData.length);
  assert(el('.list').innerHTML.includes('debate-grid')&&el('.list').innerHTML.includes('claim-label'));
+ assert(!/class="claim-label">(?:Stav|Position|Став) [12]/.test(el('.list').innerHTML));
+ for(const item of debateData)for(const side of item.sides)assert(el('.list').innerHTML.includes(e('esc(sideAuthorNames('+JSON.stringify(side)+'))')));
  for(const item of conceptData){e('route="pojam";key='+JSON.stringify(item.id)+';indexPage()');assert(el('main').innerHTML.includes('intellectual-index concept-index'));assert.equal((el('main').innerHTML.match(/<blockquote /g)||[]).length,item.evidence.length);}
 }
 assert(css.includes('.concept-grid{grid-template-columns:repeat(3')&&css.includes('.debate-grid{grid-template-columns:repeat(2')&&css.includes('minmax(min(100%,460px),1fr)'));

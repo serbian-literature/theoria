@@ -10,7 +10,7 @@ for(const lang of ['sr','en']){
  e('works=rows;route="dela";en='+(lang==='en')+';renderHeader();home()');
  const h=el('main').innerHTML,foot=el('footer').innerHTML;
  assert(h.includes('art/design/zica.jpg'));assert(h.includes('class="hero-painting"'));
- assert(h.includes('width="1440" height="847"'));assert(h.includes(lang==='sr'?'Slikarstvo u dizajnu':'Art in the design'));
+ assert(h.includes('width="1440" height="847"'));assert(h.includes(lang==='sr'?'Saznajte više':'Learn more'));
  assert.equal((foot.match(/https:\/\/commons.wikimedia.org\/wiki\/File:/g)||[]).length,0);
  assert(e('designArtworkCredits()').includes('https://commons.wikimedia.org/wiki/File:'));
  assert.equal((el('.grid').innerHTML.match(/href="#delo\//g)||[]).length,200);

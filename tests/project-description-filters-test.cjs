@@ -17,6 +17,9 @@ for(const lang of ['sr','en']){
  assert(!html.includes(lang==='en'?'Theoria is a digital reading room':'Theoria je digitalna čitaonica'));
  for(const route of ['pojmovi','polemike']){
   e('route='+JSON.stringify(route)+';category="";indexPage()');assert(el('main').innerHTML.includes('id="category"'));
+  const available=JSON.parse(e('JSON.stringify(categoryGroups(indexEvidenceWorks()).flatMap(g=>[g.id,...g.children]))'));
+  const optionValues=[...el('main').innerHTML.matchAll(/<option value="([^"]+)"/g)].map(m=>m[1]);
+  assert.deepEqual([...new Set(optionValues)].sort(),[...new Set(available)].sort());
   const all=route==='pojmovi'?conceptData:debateData;
   const prefix=route==='pojmovi'?'#pojam/':'#polemika/';
   assert.equal((el('.list').innerHTML.match(new RegExp(prefix,'g'))||[]).length,all.length);

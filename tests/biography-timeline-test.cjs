@@ -8,11 +8,12 @@ const document={querySelector:el,addEventListener(){},documentElement:{}};
 const c=vm.createContext({document,window:{addEventListener(){}},location:{hash:'#dela'},localStorage:{getItem:k=>k==='theoria-language'?JSON.stringify('sr-Latn'):null},URL,fetch:async()=>({ok:true,text:async()=>''}),console,rows,profiles,events});vm.runInContext(app,c);const e=x=>vm.runInContext(x,c);
 e('works=rows;authorProfiles=profiles;historicalEvents=events;workView="timeline"');
 const years=new Set(rows.map(r=>r.chronology_year).filter(Number.isInteger));
-assert.equal(events.length,years.size);assert.deepEqual(new Set(events.map(r=>r.year)),years);
+assert.equal(events.length,2*years.size);assert.deepEqual(new Set(events.map(r=>r.year)),years);
+for(const year of years)assert.deepEqual(events.filter(e=>e.year===year).map(e=>e.scope).sort(),['sr','world']);
 for(const event of events){assert(event.event_sr&&event.event_en&&event.source_url);assert.equal(new URL(event.source_url).protocol,'https:')}
 for(const lang of ['sr','en']){
  e('en='+(lang==='en')+';route="dela";home()');
- const grid=el('.grid').innerHTML;assert.equal((grid.match(/class="timeline-history"/g)||[]).length,years.size);
+ const grid=el('.grid').innerHTML;assert.equal((grid.match(/class="timeline-history"/g)||[]).length,2*years.size);
  for(const event of events){assert(grid.includes(e('esc('+JSON.stringify(event['event_'+lang])+')')));assert(grid.includes(e('safeUrl('+JSON.stringify(event.source_url)+')')))}
  assert(!/<div class="timeline-marker"><h3>\d+<\/h3><span>/.test(grid));
  for(const p of profiles){
@@ -26,4 +27,4 @@ for(const lang of ['sr','en']){
 }
 assert(!app.includes('const biographies='));
 assert.equal(e('historicalEventMarkup(1234)'),'');
-console.log('Source-linked bios for all '+profiles.length+' writers, and bilingual history anchors for all '+events.length+' timeline years verified.');
+console.log('Source-linked bios for all '+profiles.length+' writers, and bilingual history anchors for all '+years.size+' timeline years verified.');

@@ -8,15 +8,15 @@ vm.runInContext(app,context);const e=x=>vm.runInContext(x,context);e('works=rows
 for(const [mode,script,lang]of [['cyr','Cyrl',false],['lat','Latn',false],['en','Latn',true]]){
  e('en='+lang+';srScript='+JSON.stringify(script)+';route="dela";home()');
  const h=el('main').innerHTML;
- assert(h.includes('class="theoria-wordmark">'+(mode==='cyr'?'Теорија':'Theoria')+'</h1>'));
+ assert(h.includes('class="theoria-wordmark">'+'Theoria'+'</h1>'));
  assert(h.includes('class="hero-tagline"'));assert(!h.includes('art/typography/'));
  e('route="o";indexPage()');
  const about=el('main').innerHTML;
  assert(about.includes('class="project-design design-card"'));
- assert(!about.includes('Font files')&&!about.includes('Lobster')&&!about.includes('Lora'));
+ assert(about.includes('Lobster')&&about.includes('Lora')&&about.includes('SIL Open Font License 1.1'));
  assert(about.includes(lang?'Design':script==='Cyrl'?'Дизајн':'Dizajn'));
 }
 for(const p of ['Lobster-Regular.ttf','Lora-Variable.ttf','Lora-Italic-Variable.ttf','lobster-OFL.txt','lora-OFL.txt'])assert(fs.statSync('fonts/'+p).size>1000);
 assert(css.includes('url("fonts/Lobster-Regular.ttf")')&&css.includes('url("fonts/Lora-Variable.ttf")')&&css.includes('url("fonts/Lora-Italic-Variable.ttf")'));
 assert(!/Lovely Sofia BG|Resavska BG|Tipometar|art\/typography\//i.test(app+css),'Old restricted typography still referenced');
-console.log('Open Lobster and Lora fonts, real TTF assets, SIL OFL, localized text and license files and no visible font credit verified.');
+console.log('Open Lobster and Lora fonts, real TTF assets, SIL OFL, localized text and license files and visible font credit verified.');

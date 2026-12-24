@@ -45,7 +45,7 @@ for(const lang of ['sr','en']){
   const html=el('main').innerHTML;
   const ids=p.sections.flatMap(v=>v.work_ids);
   assert(html.includes(e('esc('+JSON.stringify(p['title_'+lang])+')')));
-  assert(html.includes(lang==='en'?'in Theoria':'u Theoriji'));
+  assert(html.includes(lang==='en'?'in Theoria':'u zbirci Theoria'));
   assert(html.includes('#pisac/'+encodeURIComponent(p.author)));
   if(p.posthumous)assert(html.includes(lang==='en'?'Posthumous edition':'Posthumno izdanje'));
   const found=[...html.matchAll(/href="#delo\/(T\d+)"/g)].map(m=>m[1]);

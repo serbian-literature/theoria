@@ -378,5 +378,143 @@
     ],
     "description_sr": "Uporedno sučeljavanje; neposredna razmena između pisaca nije utvrđena.",
     "description_en": "Comparative contrast; no direct exchange between the writers has been established."
+  },
+  {
+    "id": "osnova-tragicnog",
+    "title_sr": "Da li se teorija tragičnog sukoba može odbraniti?",
+    "title_en": "Can the theory of tragic conflict be defended?",
+    "sides": [
+      {
+        "claim_sr": "Teorija tragičnog zasnovana na sukobu strasti, dužnosti i krivici junaka ne može se održati pred savremenom naukom.",
+        "claim_en": "The theory of the tragic based on the conflict of passions, duty and the hero’s guilt cannot withstand contemporary science.",
+        "evidence": [
+          {
+            "work_id": "T008",
+            "quote_sr": "Сувремена наука непризнаје да су извесне страсти урођене човеку још од колевке као што су му н. пр. урођене црне очи или велики нос; тако исто непризнаје „слободну вољу,“ независну од околности у којима човек живи и васпитава се; па с тога непризнаје и сву естетичарску теорију о „трагичном моменту,“ која је основана на „борби страсти“ у човеку или на борби „страсти и дужности“ и на „кривици“ трагичног јунака, као створења одареног „слободном вољом.“",
+            "quote_en": "Contemporary science does not acknowledge certain passions as innate in man from the cradle, in the way that, for example, dark eyes or a large nose are innate in him; nor does it acknowledge a “free will” independent of the circumstances in which a person lives and is brought up. Consequently, it does not acknowledge the whole aesthetic theory of the “tragic moment,” which is based on the “conflict of passions” in man, or on the conflict between “passion and duty,” and on the “guilt” of the tragic hero as a creature endowed with “free will.”",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Teorija tragičnog i tragične krivice nije oborena; moralni sukob Romea i Julije primer je tragičnog.",
+        "claim_en": "The theory of the tragic and tragic guilt has not been refuted; the moral conflict of Romeo and Juliet exemplifies the tragic.",
+        "evidence": [
+          {
+            "work_id": "T118",
+            "quote_sr": "Али и то је „усиљена и прека” дедукција из теорије о трагичноме и о трагичној кривици, што је ви критикујете. — Нико не каже, да је „сваки кривац, који погине,” јер онда би, не велим Дездемона, не велим Ромео и Ђулијета, већ н. пр. и Меркуције морао бити кривац; а то нити ко иште, нити може искати. Разговор је само о јунацима трагичним. Дездемона није јунак. Трагичност Ромеа и Ђулијете лежи у сукобу њихне превелике љубави са превеликом мржњом њихових породица, у њих је трагичност наравственога сукоба. — На послетку, ако се може казати, да овај или онај случај у животу не улази у коју естетичку дефиницију, тиме још није дефиниција оборена.",
+            "quote_en": "But that too is a “forced and precipitous” deduction from the theory of the tragic and of tragic guilt which you are criticising. Nobody says that “everyone who perishes is guilty,” for then not only Desdemona, not only Romeo and Juliet, but also Mercutio, for instance, would have to be guilty; and nobody demands or can demand that. The discussion concerns tragic heroes alone. Desdemona is not a hero. The tragic character of Romeo and Juliet lies in the clash of their excessive love with the excessive hatred of their families: theirs is the tragedy of moral conflict. Finally, if it can be said that this or that circumstance in life does not come within an aesthetic definition, the definition has not thereby been overthrown.",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ],
+    "description_sr": "Uporedno sučeljavanje u raspravi o estetici Černiševskog; neposredna razmena između Markovića i Kostića nije utvrđena.",
+    "description_en": "Comparative contrast in the debate over Chernyshevsky’s aesthetics; no direct exchange between Marković and Kostić has been established."
+  },
+  {
+    "id": "realnost-umetnickog-dela",
+    "title_sr": "Realnost umetničkog dela",
+    "title_en": "Reality in the work of art",
+    "sides": [
+      {
+        "claim_sr": "Realnost poezije jeste život naroda, koji čini njen sadržaj.",
+        "claim_en": "The reality of poetry is the life of the people, which constitutes its content.",
+        "evidence": [
+          {
+            "work_id": "T009",
+            "quote_sr": "Живот народни, то је садржина — реалност поезије[1]. Код наших песника нема садржине (бар не садржине која би вредела за народ), јер они не знају за живот народни.",
+            "quote_en": "The life of the people is the content, the reality of poetry.[1] Our poets have no content (at least none that would be of value to the people), because they know nothing of the life of the people.",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Realnost je stvaralačka umetnička kategorija; nije u stvarima, nego u njihovom dejstvu na nas.",
+        "claim_en": "Reality is a creative artistic category: it resides not in things but in their effect upon us.",
+        "evidence": [
+          {
+            "work_id": "T052",
+            "quote_sr": "Дакле, реалност се не постиже тиме што нас само опомену на нешто познато, реалност је креативна, реалност се постиже убеђивањем, нас убеде да је то реално. Дакле и реалност је једна уметничка категорија. Помоћу уметности нас убеде да је нешто реално а нешто није. Реалност није у стварима, већ је реалност у дејству ствари на нас.",
+            "quote_en": "Thus reality is not achieved merely by our being reminded of something familiar; reality is creative, reality is achieved by persuasion, we are persuaded that this is real. Therefore reality too is an artistic category. Through art we are persuaded that something is real and something is not. Reality is not in things; rather, reality is in the effect of things upon us.",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ],
+    "description_sr": "Uporedno sučeljavanje; neposredna razmena između pisaca nije utvrđena.",
+    "description_en": "Comparative contrast; no direct exchange between the writers has been established."
+  },
+  {
+    "id": "pesnik-izuzetno-bice",
+    "title_sr": "Pesnik kao izuzetno biće",
+    "title_en": "The poet as an exceptional being",
+    "sides": [
+      {
+        "claim_sr": "Predstava o pesniku kao višem biću naivna je zabluda.",
+        "claim_en": "The conception of the poet as a higher being is a naïve misconception.",
+        "evidence": [
+          {
+            "work_id": "T008",
+            "quote_sr": "Наши песници живећи у наивном уверењу, да је песник неко више створење, које је створено да љуби и страда и да своја страдања прича зори, ружи и славују или да их дави — у вину, начинише од наших 2—3 журнала неки бесмислени „комплиментирбух,“ а често и пошту за своје „либсбрифове.“",
+            "quote_en": "Our poets, living in the naïve conviction that a poet is a higher being created to love and suffer and to relate his sufferings to the dawn, the rose and the nightingale, or to drown them in wine, have turned our two or three journals into a senseless Komplimentierbuch, and often into a post office for their Liebesbriefe.",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Pesnik je po svojim sposobnostima drugačiji od drugih ljudi; poseduje posebno intuitivno čulo.",
+        "claim_en": "The poet differs from other people in his faculties, possessing an additional intuitive sense.",
+        "evidence": [
+          {
+            "work_id": "T121",
+            "quote_sr": "Песник мисли подсвесно; он је једини сасвим интуитиван; и није измислица да он има једно чуло више него други свет.",
+            "quote_en": "The poet thinks subconsciously; he alone is wholly intuitive; and it is no invention that he has one more sense than other people.",
+            "direct_author_claim": true
+          },
+          {
+            "work_id": "T121",
+            "quote_sr": "Зато је песник потпуно друкчији човек него други људи, и, извесно, није само његово дело једини доказ за ово тврђење.",
+            "quote_en": "The poet is therefore an altogether different man from other men, and his work is certainly not the sole evidence for this assertion.",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ],
+    "description_sr": "Uporedno sučeljavanje; neposredna razmena između pisaca nije utvrđena.",
+    "description_en": "Comparative contrast; no direct exchange between the writers has been established."
+  },
+  {
+    "id": "sjedinjenje-poezije-i-nauke",
+    "title_sr": "Može li se poezija sjediniti s naukom?",
+    "title_en": "Can poetry unite with science?",
+    "sides": [
+      {
+        "claim_sr": "Sjedinjenje s naukom najviši je stupanj prirodnog razvoja poezije.",
+        "claim_en": "Union with science is the highest stage of poetry’s natural development.",
+        "evidence": [
+          {
+            "work_id": "T009",
+            "quote_sr": "То није опадање песништва, то је његов природан развитак и то је његов највиши ступањ до којег се може оно подићи — да се слије с науком, као што се филозофија слила.",
+            "quote_en": "This is not the decline of poetry; it is its natural development, and the highest stage to which it can ascend: to merge with science, just as philosophy has merged with it.",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Poezija i nauka nikada se neće izmiriti.",
+        "claim_en": "Poetry and science will never be reconciled.",
+        "evidence": [
+          {
+            "work_id": "T121",
+            "quote_sr": "Због тога никад се наука и поезија неће измирити, као ни вода ни ватра.",
+            "quote_en": "Thus science and poetry will never be reconciled, any more than water and fire.",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ],
+    "description_sr": "Spor o mogućnosti budućeg sjedinjenja poezije i nauke, a ne o zajedničkim misaonim postupcima. Neposredna razmena između pisaca nije utvrđena.",
+    "description_en": "The dispute concerns the possibility of a future union of poetry and science, not shared mental operations. No direct exchange between the writers has been established."
   }
 ]

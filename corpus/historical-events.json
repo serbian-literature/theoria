@@ -5,15 +5,35 @@
     "event_en": "Dositej begins publishing his Enlightenment writings in Leipzig",
     "source_url": "https://muzej-jugoslavije.org/pismo-haralampiju-bibliofilska-retkost/",
     "source_label": "Muzej Jugoslavije",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1783,
+    "scope": "world",
+    "event_sr": "Pariskim mirom Velika Britanija priznaje nezavisnost Sjedinjenih Američkih Država",
+    "event_en": "The Treaty of Paris confirms Britain’s recognition of the independence of the United States",
+    "source_url": "https://www.archives.gov/milestone-documents/treaty-of-paris",
+    "source_label": "U.S. National Archives",
+    "region": "World"
+  },
+  {
+    "year": 1784,
+    "scope": "sr",
+    "event_sr": "Objavljeni Dositejevi „Sovjeti zdravago razuma“",
+    "event_en": "Dositej Obradović’s Counsels of Sound Reason is published",
+    "source_url": "https://www.enciklopedija.hr/clanak/obradovic-dositej",
+    "source_label": "Hrvatska enciklopedija",
     "region": "Serbia"
   },
   {
     "year": 1784,
-    "event_sr": "Ustanak rumunskih seljaka u Transilvaniji",
-    "event_en": "Romanian peasant uprising in Transylvania",
-    "source_url": "https://www.habsburger.net/en/chapter/french-revolution-horea-and-romanian-peasants-revolt-1784",
-    "source_label": "Schönbrunn Group, Die Welt der Habsburger",
-    "region": "Balkans"
+    "scope": "world",
+    "event_sr": "Prva američka trgovačka plovidba do Kine",
+    "event_en": "The first direct trading voyage from the United States to China",
+    "source_url": "https://history.state.gov/countries/china",
+    "source_label": "U.S. Office of the Historian",
+    "region": "World"
   },
   {
     "year": 1788,
@@ -21,7 +41,17 @@
     "event_en": "Beginning of Koča’s Frontier uprising",
     "source_url": "https://royalfamily.org/about-serbia/ottoman-serbia/",
     "source_label": "Istorija Srbije, Kraljevski dvor",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1788,
+    "scope": "world",
+    "event_sr": "U zalivu Sidnej osnovano prvo britansko naselje u Australiji",
+    "event_en": "The First Fleet establishes a British settlement at Sydney Cove, Australia",
+    "source_url": "https://aws-digital-classroom.nma.gov.au/defining-moments/first-fleet-arrives-sydney-cove",
+    "source_label": "National Museum of Australia",
+    "region": "World"
   },
   {
     "year": 1793,
@@ -29,15 +59,35 @@
     "event_en": "Sultan Selim III extends Serb privileges in the Belgrade Pashalik",
     "source_url": "https://royalfamily.org/about-serbia/ottoman-serbia/",
     "source_label": "Istorija Srbije, Kraljevski dvor",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1793,
+    "scope": "world",
+    "event_sr": "Luvr u Parizu otvoren za javnost kao muzej",
+    "event_en": "The Louvre in Paris opens to the public as a museum",
+    "source_url": "https://www.louvre.fr/en/explore/the-palace/italian-painting-in-perspective",
+    "source_label": "Musée du Louvre",
+    "region": "World"
+  },
+  {
+    "year": 1803,
+    "scope": "sr",
+    "event_sr": "Srpski knezovi pripremaju ustanak protiv dahija",
+    "event_en": "Serbian local leaders prepare an uprising against Janissary rulers",
+    "source_url": "https://leskovackizbornik.rs/index.php/zbornik/article/download/117/116#page=12",
+    "source_label": "Leskovački zbornik, 2022",
     "region": "Serbia"
   },
   {
     "year": 1803,
-    "event_sr": "Srpski knezovi pripremaju ustanak protiv dahija",
-    "event_en": "Serbian local leaders prepare an uprising against Janissary rulers",
-    "source_url": "https://www.serbianmedievalcoins.com/resources/Narodna%20Enciklopedija%201928.pdf#page=63",
-    "source_label": "Vladimir Ćorović, Narodna enciklopedija (1928), Nenadović Aleksa",
-    "region": "Serbia"
+    "scope": "world",
+    "event_sr": "Sjedinjene Američke Države kupuju teritoriju Luizijane od Francuske",
+    "event_en": "The United States purchases the Louisiana Territory from France",
+    "source_url": "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty",
+    "source_label": "U.S. National Archives",
+    "region": "World"
   },
   {
     "year": 1817,
@@ -45,7 +95,17 @@
     "event_en": "The assembly proclaims Miloš Obrenović prince",
     "source_url": "https://casopisi.junis.ni.ac.rs/index.php/FUVisArtMus/issue/viewFile/599/103#page=34",
     "source_label": "Facta Universitatis, Univerzitet u Nišu",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1817,
+    "scope": "world",
+    "event_sr": "Karl Drajs predstavlja preteču savremenog bicikla",
+    "event_en": "Karl Drais introduces a precursor of the modern bicycle",
+    "source_url": "https://www.si.edu/collections/snapshot/draisine",
+    "source_label": "Smithsonian Institution",
+    "region": "World"
   },
   {
     "year": 1818,
@@ -53,7 +113,17 @@
     "event_en": "First edition of Vuk’s Serbian Dictionary",
     "source_url": "https://www.loc.gov/item/41030526/",
     "source_label": "Library of Congress, prvo izdanje Srpskog rječnika",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1818,
+    "scope": "world",
+    "event_sr": "Objavljen roman „Frankenštajn“ Meri Šeli",
+    "event_en": "Mary Shelley’s novel Frankenstein is published",
+    "source_url": "https://www.nlm.nih.gov/exhibition/frankenstein/exhibition1.html",
+    "source_label": "U.S. National Library of Medicine",
+    "region": "World"
   },
   {
     "year": 1837,
@@ -61,7 +131,17 @@
     "event_en": "Britain appoints its first consul to Serbia",
     "source_url": "https://www.mfa.gov.rs/en/ministry/history",
     "source_label": "Ministarstvo spoljnih poslova Srbije",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1837,
+    "scope": "world",
+    "event_sr": "Kraljica Viktorija stupa na britanski presto",
+    "event_en": "Queen Victoria ascends the British throne",
+    "source_url": "https://www.royal.uk/encyclopedia/victoria-r-1837-1901",
+    "source_label": "The Royal Family",
+    "region": "World"
   },
   {
     "year": 1839,
@@ -69,7 +149,17 @@
     "event_en": "Prince Miloš Obrenović abdicates",
     "source_url": "https://sharinghistory.museumwnf.org/hcr_result.php?endPeriod=1890&nccountry=sb&startPeriod=1800&theme=none",
     "source_label": "Museum With No Frontiers, Sharing History",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1839,
+    "scope": "world",
+    "event_sr": "Dagerotipija predstavljena javnosti",
+    "event_en": "The daguerreotype is introduced to the public",
+    "source_url": "https://www.metmuseum.org/essays/daguerre-1787-1851-and-the-invention-of-photography",
+    "source_label": "Metropolitan Museum of Art",
+    "region": "World"
   },
   {
     "year": 1849,
@@ -77,23 +167,53 @@
     "event_en": "Establishment of the Voivodeship of Serbia and Banat of Temeswar",
     "source_url": "https://muzejvojvodine.org.rs/wp-content/uploads/2013/RMV51/20.pdf#page=8",
     "source_label": "Rad Muzeja Vojvodine, br. 51",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1849,
+    "scope": "world",
+    "event_sr": "Zlatna groznica dovodi talas doseljenika u Kaliforniju",
+    "event_en": "The Gold Rush brings a wave of migrants to California",
+    "source_url": "https://www.nps.gov/cali/learn/historyculture/california-gold-rush.htm",
+    "source_label": "U.S. National Park Service",
+    "region": "World"
+  },
+  {
+    "year": 1852,
+    "scope": "sr",
+    "event_sr": "U Beču objavljeno drugo izdanje Vukovog „Srpskog rječnika“",
+    "event_en": "The second edition of Vuk’s Serbian Dictionary is published in Vienna",
+    "source_url": "https://pretraziva.rs/durchsuchen/srpski-rjecnik-1852",
+    "source_label": "University Library / Digital National Library of Serbia",
     "region": "Serbia"
   },
   {
     "year": 1852,
-    "event_sr": "Knjaz Danilo odvaja svetovnu od crkvene vlasti u Crnoj Gori",
-    "event_en": "Prince Danilo separates secular and ecclesiastical authority in Montenegro",
-    "source_url": "https://narodnimuzej.me/wp-content/uploads/2020/09/Istorijski-muzej-ENG.pdf#page=10",
-    "source_label": "Narodni muzej Crne Gore, Istorijski muzej",
-    "region": "Balkans"
+    "scope": "world",
+    "event_sr": "Napoleon III proglašen carem Francuza",
+    "event_en": "Napoleon III is proclaimed Emperor of the French",
+    "source_url": "https://www.napoleon.org/en/young-historians/napodoc/napoleon-iii-emperor-of-the-french-1808-1873/",
+    "source_label": "Fondation Napoléon",
+    "region": "World"
   },
   {
     "year": 1853,
-    "event_sr": "Početak Krimskog rata; Srbija ostaje neutralna",
-    "event_en": "Outbreak of the Crimean War; Serbia remains neutral",
-    "source_url": "https://www.balkaninstitut.com/pdf/izdanja/posebno/Neutralnost.pdf#page=7",
+    "scope": "sr",
+    "event_sr": "Kneževina Srbija ostaje izvan Krimskog rata",
+    "event_en": "The Principality of Serbia remains outside the Crimean War",
+    "source_url": "https://www.balkaninstitut.com/pdf/izdanja/posebno/Neutralnost.pdf#page=11",
     "source_label": "Balkanološki institut SANU, Neutrality as Independence",
     "region": "Serbia"
+  },
+  {
+    "year": 1853,
+    "scope": "world",
+    "event_sr": "Američka ekspedicija Metjua Perija stiže u Japan",
+    "event_en": "The American expedition led by Matthew Perry reaches Japan",
+    "source_url": "https://history.state.gov//milestones/1830-1860/opening-to-japan",
+    "source_label": "U.S. Office of the Historian",
+    "region": "World"
   },
   {
     "year": 1868,
@@ -101,7 +221,17 @@
     "event_en": "Minting of modern Serbian coinage begins",
     "source_url": "https://www.nbs.rs/export/sites/NBS_site/documents-eng/publikacije/konferencije/seemhn_dctf/download/pdf/VII._SERBIA.pdf#page=1",
     "source_label": "Narodna banka Srbije",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1868,
+    "scope": "world",
+    "event_sr": "Meidžijevom restauracijom obnovljena carska vlast u Japanu",
+    "event_en": "The Meiji Restoration restores imperial rule in Japan",
+    "source_url": "https://origins.osu.edu/read/japans-meiji-restoration?language_content_entity=en",
+    "source_label": "Ohio State University",
+    "region": "World"
   },
   {
     "year": 1869,
@@ -109,7 +239,17 @@
     "event_en": "Adoption of the Regency Constitution",
     "source_url": "https://www.parlament.gov.rs/narodna-skup%C5%A1tina/istorijat/istorijat-1804---1918.937.html",
     "source_label": "Narodna skupština Republike Srbije",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1869,
+    "scope": "world",
+    "event_sr": "Otvoren Suecki kanal",
+    "event_en": "The Suez Canal opens",
+    "source_url": "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx",
+    "source_label": "Suez Canal Authority",
+    "region": "World"
   },
   {
     "year": 1870,
@@ -117,7 +257,17 @@
     "event_en": "First rules of procedure of the National Assembly adopted",
     "source_url": "https://www.parlament.gov.rs/narodna-skup%C5%A1tina/istorijat/istorijat-1804---1918.937.html",
     "source_label": "Narodna skupština Republike Srbije",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1870,
+    "scope": "world",
+    "event_sr": "Počinje Francusko-pruski rat",
+    "event_en": "The Franco-Prussian War begins",
+    "source_url": "https://academic.oup.com/reference/62399/reference-article-abstract/555381994",
+    "source_label": "Oxford Bibliographies",
+    "region": "World"
   },
   {
     "year": 1871,
@@ -125,7 +275,17 @@
     "event_en": "Svetozar Marković launches the socialist newspaper Radenik",
     "source_url": "https://enciklopedija.hr/clanak/markovic-svetozar",
     "source_label": "Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1871,
+    "scope": "world",
+    "event_sr": "U Versaju proglašeno Nemačko carstvo",
+    "event_en": "The German Empire is proclaimed at Versailles",
+    "source_url": "https://en.chateauversailles.fr/discover/history/key-dates/proclamation-german-empire-1871",
+    "source_label": "Château de Versailles",
+    "region": "World"
   },
   {
     "year": 1874,
@@ -133,7 +293,17 @@
     "event_en": "The National Assembly brings down a government for the first time",
     "source_url": "https://www.parlament.gov.rs/narodna-skup%C5%A1tina/istorijat/istorijat-1804---1918.937.html",
     "source_label": "Narodna skupština Republike Srbije",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1874,
+    "scope": "world",
+    "event_sr": "U Parizu održana prva impresionistička izložba",
+    "event_en": "The first Impressionist exhibition is held in Paris",
+    "source_url": "https://www.nga.gov/stories/articles/1874-birth-impressionism",
+    "source_label": "National Gallery of Art",
+    "region": "World"
   },
   {
     "year": 1897,
@@ -141,7 +311,17 @@
     "event_en": "Vuk Karadžić’s remains are transferred from Vienna to Belgrade",
     "source_url": "https://www.sanu.ac.rs/en/about-the-academy/history-of-the-academy/chronology/serbian-royal-academy-1896-1900/",
     "source_label": "SANU, hronologija 1896–1900",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1897,
+    "scope": "world",
+    "event_sr": "Džozef Džon Tomson otkriva elektron",
+    "event_en": "J. J. Thomson discovers the electron",
+    "source_url": "https://www.rigb.org/explore-science/explore/blog/subatomic-science-jj-thomsons-discovery-electron",
+    "source_label": "Royal Institution",
+    "region": "World"
   },
   {
     "year": 1898,
@@ -149,7 +329,17 @@
     "event_en": "Serbian Royal Academy establishes an ethnographic board",
     "source_url": "https://www.sanu.ac.rs/en/about-the-academy/history-of-the-academy/chronology/serbian-royal-academy-1896-1900/",
     "source_label": "SANU, hronologija 1896–1900",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1898,
+    "scope": "world",
+    "event_sr": "Špansko-američki rat okončava špansku kolonijalnu vlast na Kubi",
+    "event_en": "The Spanish-American War ends Spanish colonial rule in Cuba",
+    "source_url": "https://history.state.gov/milestones/1866-1898/spanish-american-war",
+    "source_label": "U.S. Office of the Historian",
+    "region": "World"
   },
   {
     "year": 1899,
@@ -157,7 +347,17 @@
     "event_en": "Serbia participates in the First Hague Peace Conference",
     "source_url": "https://ogc.osd.mil/Portals/99/proceedings_of_the_hague_peace_conferences_the_conference_of_1899%20%281%29.pdf#page=46",
     "source_label": "The Hague Peace Conferences, zvanični zapisnici",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1899,
+    "scope": "world",
+    "event_sr": "Osnovan Međunarodni savet medicinskih sestara",
+    "event_en": "The International Council of Nurses is founded",
+    "source_url": "https://www.icn.ch/news/icn-launches-new-history-organisation-1899-present-day",
+    "source_label": "International Council of Nurses",
+    "region": "World"
   },
   {
     "year": 1900,
@@ -165,7 +365,17 @@
     "event_en": "King Aleksandar Obrenović marries Draga Mašin",
     "source_url": "https://doi.org/10.1017/S0010417522000238",
     "source_label": "Comparative Studies in Society and History, Cambridge University Press",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1900,
+    "scope": "world",
+    "event_sr": "Maks Plank postavlja temelje kvantne teorije",
+    "event_en": "Max Planck lays the foundations of quantum theory",
+    "source_url": "https://www.mpg.de/19252749/what-did-max-planck-discover",
+    "source_label": "Max Planck Society",
+    "region": "World"
   },
   {
     "year": 1901,
@@ -173,7 +383,17 @@
     "event_en": "Adoption of the Octroyed Constitution of the Kingdom of Serbia",
     "source_url": "https://www.parlament.gov.rs/narodna-skup%C5%A1tina/istorijat/istorijat-1804---1918.937.html",
     "source_label": "Narodna skupština Republike Srbije",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1901,
+    "scope": "world",
+    "event_sr": "Prvi put dodeljene Nobelove nagrade",
+    "event_en": "The first Nobel Prizes are awarded",
+    "source_url": "https://www.nobelpeaceprize.org/nobel-peace-prize/history/",
+    "source_label": "Norwegian Nobel Committee",
+    "region": "World"
   },
   {
     "year": 1902,
@@ -181,7 +401,17 @@
     "event_en": "Formation of Dimitrije Cincar-Marković’s government",
     "source_url": "https://scindeks-clanci.ceon.rs/data/pdf/0350-8501/2024/0350-85012402163P.pdf#page=15",
     "source_label": "Marija Pešić, Zbornik radova Pravnog fakulteta u Nišu",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1902,
+    "scope": "world",
+    "event_sr": "Okončan Drugi burski rat",
+    "event_en": "The Second Boer War ends",
+    "source_url": "https://www.wmbr.org.za/introduction-to-war/",
+    "source_label": "Anglo-Boer War Museum",
+    "region": "World"
   },
   {
     "year": 1903,
@@ -189,7 +419,17 @@
     "event_en": "Dynastic change; Peter I Karađorđević takes the throne",
     "source_url": "https://www.arhiva.serbia.gov.rs/enc/history/modern.html",
     "source_label": "Vlada Republike Srbije, istorija moderne Srbije",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1903,
+    "scope": "world",
+    "event_sr": "Braća Rajt ostvaruju prvi uspešan let avionom na motorni pogon",
+    "event_en": "The Wright brothers achieve the first successful powered aeroplane flights",
+    "source_url": "https://airandspace.si.edu/collection-objects/wright-1903-flyer/nasm_A19610048000",
+    "source_label": "Smithsonian National Air and Space Museum",
+    "region": "World"
   },
   {
     "year": 1904,
@@ -197,7 +437,17 @@
     "event_en": "Coronation of King Peter I Karađorđević",
     "source_url": "https://www.npao.ni.ac.rs/files/1935/ZVN_III_2.7_Boric_c2dc5.pdf#page=28",
     "source_label": "Byzantine Heritage and Serbian Art III, hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1904,
+    "scope": "world",
+    "event_sr": "Velika Britanija i Francuska sklapaju Srdačni sporazum",
+    "event_en": "Britain and France conclude the Entente Cordiale",
+    "source_url": "https://history.blog.gov.uk/2017/08/31/anglo-russian-entente-1907/",
+    "source_label": "UK government history",
+    "region": "World"
   },
   {
     "year": 1905,
@@ -205,7 +455,17 @@
     "event_en": "The Great School becomes the University of Belgrade",
     "source_url": "https://www.bg.ac.rs/wp-content/uploads/2024/04/StatutUni_eng.pdf#page=4",
     "source_label": "Univerzitet u Beogradu, Statut",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1905,
+    "scope": "world",
+    "event_sr": "Albert Ajnštajn objavljuje specijalnu teoriju relativnosti",
+    "event_en": "Albert Einstein publishes the special theory of relativity",
+    "source_url": "https://drupal-timeline.web.cern.ch/albert-einstein-publishes-his-theory-special-relativity",
+    "source_label": "CERN",
+    "region": "World"
   },
   {
     "year": 1906,
@@ -213,23 +473,53 @@
     "event_en": "Beginning of the customs war with Austria-Hungary",
     "source_url": "https://www.mfa.gov.rs/en/ministry/history",
     "source_label": "Ministarstvo spoljnih poslova Srbije",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1906,
+    "scope": "world",
+    "event_sr": "Finska uvodi jednako pravo glasa i kandidovanja za žene i muškarce",
+    "event_en": "Finland introduces equal voting and candidacy rights for women and men",
+    "source_url": "https://www.eduskunta.fi/en/parliament-and-its-activities/brief-history-of-parliament",
+    "source_label": "Parliament of Finland",
+    "region": "World"
+  },
+  {
+    "year": 1907,
+    "scope": "sr",
+    "event_sr": "Srbija i Velika Britanija potpisuju ugovor o trgovini i plovidbi",
+    "event_en": "Serbia and Britain sign a treaty of commerce and navigation",
+    "source_url": "https://treaties.fcdo.gov.uk/data/Library2/pdf/1908-TS0013.pdf#page=1",
+    "source_label": "UK Foreign Office, Treaty Series No. 13 (1908)",
     "region": "Serbia"
   },
   {
     "year": 1907,
-    "event_sr": "Srbija i Velika Britanija sklapaju ugovor o trgovini i plovidbi",
-    "event_en": "Serbia and Britain conclude a trade and navigation treaty",
-    "source_url": "https://www.iib.ac.rs/assets/files/IC52%282005%29-A.Rastovic-SrbijaNaLondonskojIzlozbi1907Godine.pdf#page=1",
-    "source_label": "Istorijski institut Beograd, Istorijski časopis",
+    "scope": "world",
+    "event_sr": "Velika Britanija i Rusija potpisuju sporazum",
+    "event_en": "Britain and Russia sign the Anglo-Russian Convention",
+    "source_url": "https://history.blog.gov.uk/2017/08/31/anglo-russian-entente-1907/",
+    "source_label": "UK government history",
+    "region": "World"
+  },
+  {
+    "year": 1908,
+    "scope": "sr",
+    "event_sr": "Srbija odbija da prizna austrougarsku aneksiju Bosne i Hercegovine",
+    "event_en": "Serbia refuses to recognise the Austro-Hungarian annexation of Bosnia and Herzegovina",
+    "source_url": "https://enciklopedija.hr/clanak/aneksija-bosne-i-hercegovine",
+    "source_label": "Hrvatska enciklopedija",
     "region": "Serbia"
   },
   {
     "year": 1908,
-    "event_sr": "Austro-Ugarska anektira Bosnu i Hercegovinu",
-    "event_en": "Austria-Hungary annexes Bosnia and Herzegovina",
-    "source_url": "https://www.mfa.gov.rs/en/ministry/history",
-    "source_label": "Ministarstvo spoljnih poslova Srbije",
-    "region": "Balkans"
+    "scope": "world",
+    "event_sr": "Predstavljen Fordov automobil model T",
+    "event_en": "Ford introduces the Model T automobile",
+    "source_url": "https://corporate.ford.com//articles/history/the-model-t/",
+    "source_label": "Ford Motor Company",
+    "region": "World"
   },
   {
     "year": 1909,
@@ -237,15 +527,35 @@
     "event_en": "Serbia accepts the annexation of Bosnia and Herzegovina",
     "source_url": "https://tokovi.istorije.rs/eng/uploaded/Tokovi%20istorije%203%202021%2C%20CLANAK%2C%20JOHN%20ZAMETICA.pdf#page=9",
     "source_label": "Tokovi istorije, Institut za noviju istoriju Srbije",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1909,
+    "scope": "world",
+    "event_sr": "Selma Lagerlef postaje prva dobitnica Nobelove nagrade za književnost",
+    "event_en": "Selma Lagerlöf becomes the first woman to receive the Nobel Prize in Literature",
+    "source_url": "https://skbl.se/en/article/SelmaLagerlof",
+    "source_label": "Swedish Women’s Biographical Dictionary",
+    "region": "World"
+  },
+  {
+    "year": 1910,
+    "scope": "sr",
+    "event_sr": "U Beogradu osnovan Srpski olimpijski klub",
+    "event_en": "The Serbian Olympic Club is founded in Belgrade",
+    "source_url": "https://www.olimpijskimuzej.rs/pdf/istorijat-oks.pdf#page=4",
+    "source_label": "Olimpijski komitet Srbije",
     "region": "Serbia"
   },
   {
     "year": 1910,
-    "event_sr": "Crna Gora proglašena kraljevinom",
-    "event_en": "Montenegro proclaimed a kingdom",
-    "source_url": "https://narodnimuzej.me/wp-content/uploads/2020/09/Istorijski-muzej-ENG.pdf#page=6",
-    "source_label": "Narodni muzej Crne Gore, Istorijski muzej",
-    "region": "Balkans"
+    "scope": "world",
+    "event_sr": "Načinjene prve fotografije Halejeve komete pri njenom povratku",
+    "event_en": "The first photographs of Halley’s Comet are taken during its return",
+    "source_url": "https://www.nasa.gov/history/955-years-ago-halleys-comet-and-the-battle-of-hastings/",
+    "source_label": "NASA",
+    "region": "World"
   },
   {
     "year": 1911,
@@ -253,31 +563,71 @@
     "event_en": "End of the customs war with Austria-Hungary",
     "source_url": "https://www.mfa.gov.rs/en/ministry/history",
     "source_label": "Ministarstvo spoljnih poslova Srbije",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1911,
+    "scope": "world",
+    "event_sr": "Ekspedicija Roalda Amundsena prva stiže do Južnog pola",
+    "event_en": "Roald Amundsen’s expedition is the first to reach the South Pole",
+    "source_url": "https://www.unesco.org/en/memory-world/roald-amundsens-south-pole-expedition-1910-1912?hub=1081",
+    "source_label": "UNESCO",
+    "region": "World"
+  },
+  {
+    "year": 1912,
+    "scope": "sr",
+    "event_sr": "Srbija sa balkanskim saveznicima ulazi u Prvi balkanski rat",
+    "event_en": "Serbia and its Balkan allies enter the First Balkan War",
+    "source_url": "https://www.vs.rs/sr_lat/istorijat-vojske-srbije",
+    "source_label": "Vojska Srbije",
     "region": "Serbia"
   },
   {
     "year": 1912,
-    "event_sr": "Početak Prvog balkanskog rata",
-    "event_en": "Beginning of the First Balkan War",
-    "source_url": "https://www.npao.ni.ac.rs/files/1935/ZVN_III_2.7_Boric_c2dc5.pdf#page=28",
-    "source_label": "Byzantine Heritage and Serbian Art III, hronologija",
-    "region": "Balkans"
+    "scope": "world",
+    "event_sr": "Proglašena Republika Kina",
+    "event_en": "The Republic of China is proclaimed",
+    "source_url": "https://mainuat.chiculture.org.hk/en/photo-story/2156",
+    "source_label": "Academy of Chinese Studies",
+    "region": "World"
   },
   {
     "year": 1913,
-    "event_sr": "Drugi balkanski rat",
-    "event_en": "Second Balkan War",
-    "source_url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/1059484/pdf/1914-1918-Online-war_in_the_balkans-2018-04-04-V1.1.pdf#page=6",
-    "source_label": "International Encyclopedia of the First World War",
-    "region": "Balkans"
+    "scope": "sr",
+    "event_sr": "Srbija potpisuje Bukureštanski mir, kojim je okončan Drugi balkanski rat",
+    "event_en": "Serbia signs the Treaty of Bucharest, ending the Second Balkan War",
+    "source_url": "https://srpskaenciklopedija.rs/books/slovo-b/page/bukureski-mir-1913",
+    "source_label": "Srpska enciklopedija",
+    "region": "Serbia"
+  },
+  {
+    "year": 1913,
+    "scope": "world",
+    "event_sr": "Henri Ford uvodi pokretnu montažnu traku",
+    "event_en": "Henry Ford introduces the moving assembly line",
+    "source_url": "https://guides.loc.gov/this-month-in-business-history/October/Ford",
+    "source_label": "Library of Congress",
+    "region": "World"
   },
   {
     "year": 1914,
-    "event_sr": "Austro-Ugarska objavljuje rat Srbiji; počinje Prvi svetski rat",
-    "event_en": "Austria-Hungary declares war on Serbia; the First World War begins",
+    "event_sr": "Austro-Ugarska objavljuje rat Srbiji",
+    "event_en": "Austria-Hungary declares war on Serbia",
     "source_url": "https://www.arhiva.serbia.gov.rs/enc/history/modern.html",
     "source_label": "Vlada Republike Srbije, istorija moderne Srbije",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1914,
+    "scope": "world",
+    "event_sr": "Otvoren Panamski kanal",
+    "event_en": "The Panama Canal opens",
+    "source_url": "https://pancanal.com/en/end-of-the-construction/",
+    "source_label": "Panama Canal Authority",
+    "region": "World"
   },
   {
     "year": 1918,
@@ -285,7 +635,17 @@
     "event_en": "Proclamation of the Kingdom of Serbs, Croats and Slovenes",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1918,
+    "scope": "world",
+    "event_sr": "Primirjem okončane borbe na Zapadnom frontu Prvog svetskog rata",
+    "event_en": "An armistice ends the fighting on the Western Front of the First World War",
+    "source_url": "https://www.theworldwar.org/learn/about-wwi/armistice",
+    "source_label": "National WWI Museum and Memorial",
+    "region": "World"
   },
   {
     "year": 1919,
@@ -293,7 +653,17 @@
     "event_en": "The Provisional National Representation begins its work",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1919,
+    "scope": "world",
+    "event_sr": "Otvorena Pariska mirovna konferencija",
+    "event_en": "The Paris Peace Conference opens",
+    "source_url": "https://history.state.gov/milestones/1914-1920/paris-peace",
+    "source_label": "U.S. Office of the Historian",
+    "region": "World"
   },
   {
     "year": 1920,
@@ -301,7 +671,17 @@
     "event_en": "Constituent Assembly elections in the Kingdom of Serbs, Croats and Slovenes",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1920,
+    "scope": "world",
+    "event_sr": "Osnovano Društvo naroda",
+    "event_en": "The League of Nations is established",
+    "source_url": "https://www.ungeneva.org/en/about/league-of-nations/overview",
+    "source_label": "United Nations",
+    "region": "World"
   },
   {
     "year": 1921,
@@ -309,7 +689,17 @@
     "event_en": "Adoption of the Vidovdan Constitution",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1921,
+    "scope": "world",
+    "event_sr": "U Torontu otkriven insulin",
+    "event_en": "Insulin is discovered in Toronto",
+    "source_url": "https://parks.canada.ca/culture/designation/evenement-event/decouverte-insuline-insulin-discovery",
+    "source_label": "Parks Canada",
+    "region": "World"
   },
   {
     "year": 1922,
@@ -317,7 +707,17 @@
     "event_en": "King Alexander marries Romania’s Princess Maria",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1922,
+    "scope": "world",
+    "event_sr": "U Egiptu otkrivena Tutankamonova grobnica",
+    "event_en": "Tutankhamun’s tomb is discovered in Egypt",
+    "source_url": "https://www.griffith.ox.ac.uk/learning/learn/discovering-tutankhamun-education-resources.pdf#page=12",
+    "source_label": "Griffith Institute, University of Oxford",
+    "region": "World"
   },
   {
     "year": 1923,
@@ -325,15 +725,35 @@
     "event_en": "Parliamentary elections in the Kingdom of Serbs, Croats and Slovenes",
     "source_url": "https://www.arhivyu.rs/biblioteka-arhiva/stampa/spisak-narodnih-poslanika-izabranih-18-marta-1923-godine",
     "source_label": "Arhiv Jugoslavije, spisak izabranih poslanika 1923",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1923,
+    "scope": "world",
+    "event_sr": "Potpisan Lozanski mirovni ugovor",
+    "event_en": "The Treaty of Lausanne is signed",
+    "source_url": "https://searcharchives.bl.uk/catalog/040-002308614",
+    "source_label": "British Library",
+    "region": "World"
+  },
+  {
+    "year": 1924,
+    "scope": "sr",
+    "event_sr": "Kraljevina SHS i Italija potpisuju Rimski sporazum o Rijeci",
+    "event_en": "The Kingdom of Serbs, Croats and Slovenes and Italy sign the Rome Agreement concerning Rijeka (Fiume)",
+    "source_url": "https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2024/v24.pdf#page=37",
+    "source_label": "League of Nations Treaty Series, 1924",
     "region": "Serbia"
   },
   {
     "year": 1924,
-    "event_sr": "Rimski sporazum Kraljevine SHS i Italije",
-    "event_en": "Treaty of Rome between the Kingdom of Serbs, Croats and Slovenes and Italy",
-    "source_url": "https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2024/v24.pdf#page=33",
-    "source_label": "League of Nations Treaty Series, Rimski sporazum",
-    "region": "Serbia"
+    "scope": "world",
+    "event_sr": "U Šamoniju održane prve zimske olimpijske igre",
+    "event_en": "The first Winter Olympics are held in Chamonix",
+    "source_url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/when-were-the-first-olympic-winter-games-held",
+    "source_label": "International Olympic Committee",
+    "region": "World"
   },
   {
     "year": 1925,
@@ -341,7 +761,17 @@
     "event_en": "The Radicals and the Croatian Peasant Party form a coalition government",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1925,
+    "scope": "world",
+    "event_sr": "Potpisani Lokarnski sporazumi",
+    "event_en": "The Locarno Treaties are signed",
+    "source_url": "https://www.loc.gov/item/2021667899/",
+    "source_label": "Library of Congress",
+    "region": "World"
   },
   {
     "year": 1926,
@@ -349,7 +779,17 @@
     "event_en": "Death of Nikola Pašić",
     "source_url": "https://arhivyu.rs/leksikon-jugoslavije/licnosti",
     "source_label": "Arhiv Jugoslavije, ličnosti",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1926,
+    "scope": "world",
+    "event_sr": "Džon Logi Berd javno prikazuje rad televizije",
+    "event_en": "John Logie Baird publicly demonstrates working television",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co34789/experimental-television-receiver-used-by-jl-baird-in-demonstration-made-1925-1926-television-receiver",
+    "source_label": "Science Museum Group",
+    "region": "World"
   },
   {
     "year": 1927,
@@ -357,7 +797,17 @@
     "event_en": "International Congress of Byzantine Studies in Belgrade",
     "source_url": "https://biblioteca-digitala.ro/reviste/Etudes-byzantines/14-Etudes-byzantines-et-post-byzantines-XIV_2025.pdf#page=193",
     "source_label": "Études byzantines et post-byzantines, XIV",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1927,
+    "scope": "world",
+    "event_sr": "Čarls Lindberg ostvaruje prvi neprekidni samostalni let preko Atlantika",
+    "event_en": "Charles Lindbergh completes the first solo nonstop transatlantic flight",
+    "source_url": "https://www.si.edu/object/nasm_A19310028000",
+    "source_label": "Smithsonian Institution",
+    "region": "World"
   },
   {
     "year": 1928,
@@ -365,7 +815,17 @@
     "event_en": "Parliamentary crisis in the Kingdom of Serbs, Croats and Slovenes",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1928,
+    "scope": "world",
+    "event_sr": "Aleksandar Fleming otkriva penicilin",
+    "event_en": "Alexander Fleming discovers penicillin",
+    "source_url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+    "source_label": "Science History Institute",
+    "region": "World"
   },
   {
     "year": 1929,
@@ -373,23 +833,53 @@
     "event_en": "Royal dictatorship; the state is renamed the Kingdom of Yugoslavia",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1929,
+    "scope": "world",
+    "event_sr": "Počinje Velika depresija",
+    "event_en": "The Great Depression begins",
+    "source_url": "https://www.federalreservehistory.org/essays/great-depression",
+    "source_label": "Federal Reserve History",
+    "region": "World"
+  },
+  {
+    "year": 1930,
+    "scope": "sr",
+    "event_sr": "Jugoslavija učestvuje na Prvoj balkanskoj konferenciji u Atini",
+    "event_en": "Yugoslavia participates in the First Balkan Conference in Athens",
+    "source_url": "https://srpskaenciklopedija.rs/books/slovo-b/page/balkanske-konferencije",
+    "source_label": "Srpska enciklopedija",
     "region": "Serbia"
   },
   {
     "year": 1930,
-    "event_sr": "Prva balkanska konferencija u Atini",
-    "event_en": "First Balkan Conference in Athens",
-    "source_url": "https://doiserbia.nb.rs/img/doi/0350-7653/2020/0350-76532051143M.pdf#page=29",
-    "source_label": "Balcanica, Balkanološki institut SANU",
-    "region": "Balkans"
+    "scope": "world",
+    "event_sr": "Otkriven Pluton",
+    "event_en": "Pluto is discovered",
+    "source_url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "source_label": "NASA",
+    "region": "World"
   },
   {
     "year": 1932,
-    "event_sr": "Zagrebačke punktacije: zahtevi opozicije za preuređenje Jugoslavije",
-    "event_en": "Zagreb Points: opposition demands to restructure Yugoslavia",
-    "source_url": "https://enciklopedija.hr/clanak/zagrebacke-punktacije",
-    "source_label": "Hrvatska enciklopedija, Zagrebačke punktacije",
-    "region": "Balkans"
+    "scope": "sr",
+    "event_sr": "U Beogradu otvoren Kolarčev narodni univerzitet",
+    "event_en": "The Kolarac People’s University opens in Belgrade",
+    "source_url": "https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a110421/Na-danasnji-dan-otvoren-Kolarcev-narodni-univerzitet.html",
+    "source_label": "Grad Beograd",
+    "region": "Serbia"
+  },
+  {
+    "year": 1932,
+    "scope": "world",
+    "event_sr": "Džejms Čedvik otkriva neutron",
+    "event_en": "James Chadwick discovers the neutron",
+    "source_url": "https://www.aps.org/apsnews/2007/05/may-1932-chadwick-discovery-neutron",
+    "source_label": "American Physical Society",
+    "region": "World"
   },
   {
     "year": 1935,
@@ -397,7 +887,17 @@
     "event_en": "Milan Stojadinović forms a government",
     "source_url": "https://www.arhivyu.rs/biblioteka-arhiva/stampa/dosadanji-ministar-finansija-g-dr-milan-stojadinovic-obrazuje-novu-vladu",
     "source_label": "Arhiv Jugoslavije, Pravda, 1935",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1935,
+    "scope": "world",
+    "event_sr": "Britanski parlament usvaja Zakon o upravljanju Indijom",
+    "event_en": "The British Parliament passes the Government of India Act",
+    "source_url": "https://www.legislation.gov.uk/ukpga/Geo5and1Edw8/26/2/introduction/made",
+    "source_label": "UK legislation archive",
+    "region": "World"
   },
   {
     "year": 1938,
@@ -405,7 +905,17 @@
     "event_en": "Last parliamentary elections in the Kingdom of Yugoslavia",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
-    "region": "Serbia"
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1938,
+    "scope": "world",
+    "event_sr": "Potpisan Minhenski sporazum",
+    "event_en": "The Munich Agreement is signed",
+    "source_url": "https://www.annefrank.org/en/timeline/53/the-munich-agreement/",
+    "source_label": "Anne Frank House",
+    "region": "World"
   },
   {
     "year": 1941,
@@ -413,22 +923,52 @@
     "event_en": "Beginning of the occupation of Yugoslavia in the Second World War",
     "source_url": "https://muzej-jugoslavije.org/en/istrazi/",
     "source_label": "Muzej Jugoslavije, stalna istorijska hronologija",
+    "region": "Serbia",
+    "scope": "sr"
+  },
+  {
+    "year": 1941,
+    "scope": "world",
+    "event_sr": "Objavljena Atlantska povelja",
+    "event_en": "The Atlantic Charter is issued",
+    "source_url": "https://www.un.org/en/about-us/history-of-the-un/preparatory-years",
+    "source_label": "United Nations",
+    "region": "World"
+  },
+  {
+    "year": 1942,
+    "scope": "sr",
+    "event_sr": "U okupiranoj Srbiji osnovan Centralni zavod za čuvanje starina",
+    "event_en": "The Central Institute for the Preservation of Antiquities is founded in occupied Serbia",
+    "source_url": "https://www.eap-iea.org/index.php/eap/article/download/1132/1075#page=11",
+    "source_label": "Etnoantropološki problemi, 2022",
     "region": "Serbia"
   },
   {
     "year": 1942,
-    "event_sr": "Prvo zasedanje AVNOJ-a u Bihaću",
-    "event_en": "First session of Yugoslavia’s Anti-Fascist Council (AVNOJ) in Bihać",
-    "source_url": "https://www.arhivyu.rs/en/leksikon-jugoslavije/konstitutivni_akti_jugoslavije",
-    "source_label": "Arhiv Jugoslavije, konstitutivni akti",
-    "region": "Balkans"
+    "scope": "world",
+    "event_sr": "Objavljen Beveridžov izveštaj o reformi socijalne zaštite",
+    "event_en": "The Beveridge Report on social welfare reform is published",
+    "source_url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/coll-9-health1/coll-9-health/",
+    "source_label": "UK Parliament",
+    "region": "World"
   },
   {
     "year": 1967,
-    "event_sr": "Jezički spor u Jugoslaviji: „Deklaracija“ i „Predlog za razmišljanje“",
-    "event_en": "Language dispute in Yugoslavia: the Declaration and Proposal for Reflection",
+    "scope": "sr",
+    "event_sr": "Srpski pisci objavljuju „Predlog za razmišljanje“ povodom hrvatske jezičke deklaracije",
+    "event_en": "Serbian writers publish the Proposal for Reflection in response to the Croatian language declaration",
     "source_url": "https://istorija20veka.rs/josip-broz-tito-i-sporovi-oko-jezika-u-jugoslaviji-1967/",
     "source_label": "Istorija 20. veka, Institut za savremenu istoriju",
     "region": "Serbia"
+  },
+  {
+    "year": 1967,
+    "scope": "world",
+    "event_sr": "Osnovano Udruženje država jugoistočne Azije (ASEAN)",
+    "event_en": "The Association of Southeast Asian Nations (ASEAN) is founded",
+    "source_url": "https://asean.org/about-asean",
+    "source_label": "ASEAN",
+    "region": "World"
   }
 ]
