@@ -1,0 +1,62 @@
+Étant donnée l’équation algébrique la plus générale
+
+(1) a₀ + a₁x + a₂x² + … + aₙxⁿ = 0
+
+(les coefficients et les racines n’étant assujettis à aucune restriction), il est possible, en utilisant certains résultats aujourd’hui connus sur la série de Taylor et les équations (1), d’assigner dans le plan de l’inconnue x une couronne circulaire C contenant sûrement une racine de (1).
+
+Supposons a₀ ≠ 0, a₁ ≠ 0 (ce qui ne diminue nullement la généralité) et soit α la racine de (1) la plus rapprochée de l’origine (ou bien l’une de telles racines, s’il y en a plusieurs de même module). Si l’on forme la fonction
+
+(2) u(r) = (1/r²) ∑_(k=0)^n |aₖ|²r^(2k),
+
+on aura, d’après un théorème général sur la série de Taylor que j’ai démontré dans un Travail antérieur (1),
+
+(3) |α| ≥ |a₀|/√u(r),
+
+quelle que soit la valeur positive r.
+
+Lorsque r croît par valeurs réelles de 0 à ∞, la fonction réelle u(r) commence par décroître, atteint un minimum positif L après lequel elle croît constamment. Par suite, d’après (3), la racine α ne se trouve jamais à l’intérieur du cercle C₁ ayant l’origine comme centre et
+
+(4) R₁ = |a₀|/√L
+
+comme rayon.
+
+D’autre part, d’après un résultat démontré par M. Fejér (2), la racine de moindre module de (1) ne se trouve jamais à l’extérieur du cercle C₂ ayant l’origine comme centre et
+
+(5) R₂ = n|a₀/a₁|
+
+comme rayon.
+
+Les deux propositions se résument dans le théorème que nous avons en vue et qui est le suivant :
+
+THÉORÈME : l’équation algébrique (1) a au moins une racine dans la couronne circulaire C limitée par les deux cercles C₁ et C₂ (ou sur les bords mêmes de la couronne) et n’a aucune racine entourée par la couronne.
+
+Les bords, extérieur et intérieur, de la couronne C, représentés par les cercles C₁ et C₂, fournissent les limites les plus précises qu’il soit possible d’assigner à la couronne pour que le théorème soit valable dans le cas le plus général. En effet, le bord extérieur C₂ de la couronne C correspondant à l’équation
+
+(6) a₀(1 + a₁x/(na₀))ⁿ = a₀ + a₁x + [(n−1)/(2na₀)]a₁²x² + … = 0
+
+(cas signalé par M. Fejér) est effectivement atteint par les n racines égales de (6). D’autre part, l’équation
+
+(7) −1 + x + x² + … + xⁿ = 0
+
+admet pour le minimum L une valeur tendant vers 4 et une racine α tendant vers 1/2 lorsque son degré n augmente indéfiniment ; à la valeur limite L = 4 correspond la circonférence C₁ de rayon 1/2 de laquelle s’approche indéfiniment la racine α lorsque n augmente [le cas limite (−1+2x)/(1−x) = 0 de l’équation (7) a été signalé par M. Landau loc. cit.].
+
+L’épaisseur D de la couronne C est
+
+(8) D = R₂ − R₁ = |a₀|(n/|a₁| − 1/√L),
+
+et il est impossible de rétrécir la couronne dans un sens ou l’autre sans qu’elle cesse de contenir la racine α dans tous les cas possibles. Comme l’on a
+
+L ≥ |a₁|²,
+
+la valeur D ainsi déterminée est supérieure ou égale à
+
+(n−1)|a₀/a₁|.
+
+Dans le cas où la racine α est réelle, elle est comprise dans l’intervalle (−R₂, −R₁) ou bien (R₁, R₂) suivant qu’elle est négative ou positive (pouvant coïncider avec une limite de cet intervalle).
+
+On peut, manifestement, dans le théorème précédent, substituer à L une limite supérieure de cette valeur. Une telle limite serait, par exemple, la valeur que prend la fonction u(r) pour une valeur positive arbitraire r.
+
+Enfin, nous rappellerons l’existence d’un théorème en quelque sorte opposé au précédent : tandis que celui-ci concerne les racines de l’équation (1) compris dans une couronne circulaire n’entourant aucune racine de cette équation, le théorème que nous avons en vue concerne les racines entourées par une couronne mais ne contenant elle-même aucune racine. Le théorème, ne supposant que la réalité des coefficients de l’équation (1), fournit une règle pour déterminer exactement le nombre de racines entourées par une telle couronne, ce nombre étant fourni comme partie entière d’une certaine expression numérique qui s’exprime algébriquement à l’aide des coefficients aₖ, du rayon et de l’épaisseur de la couronne (1).
+
+(1) M. Petrovitch, Bull. de la Soc. math. de France, t. XXIX, 1901, p. 303–312. — E. Landau, Bull. de la Soc. math. de France, t. XXXIII, 1905, p. 251–261. Le signe d’égalité dans (3) est dû à M. Landau.
+(2) L. Fejér : C. R. de l’Acad. des Sc., 1907, t. II, p. 459–461.

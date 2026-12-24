@@ -1,0 +1,72 @@
+Let F(z) be an entire function of finite genus p. Denote by M(r) the maximum modulus of F(z) when the modulus of z is equal to r, where r is a positive real variable.
+
+It is known that, whatever the real positive number α, the product
+
+M(r)e^(-αr^(p+1))
+
+remains less than some finite number N as r varies from 0 to ∞.
+
+I propose to indicate how knowledge of:
+
+1. An upper bound on the number N corresponding to a given value of α;
+2. The value that F(z) takes when z = 0;
+3. The genus p of this function,
+
+enables one to calculate lower bounds for the moduli of the zeros of F(z) and, more generally, of the values of z for which F(z) takes a value C specified in advance.
+
+To begin with, the equality
+
+(1) M(r)e^(-αr^(p+1)) < N
+
+entails, as is known, the following relation: if we put
+
+(2) F(z) = a₀ + a₁z + a₂z² + …
+
+we shall have
+
+(3) |aₙ| < N βⁿ/n^(cn)
+
+where c and β are numerical constants whose values are
+
+(4) c = 1/(p+1), β = (αe/c)^c.
+
+On the other hand, according to a result I proved in an earlier work (Bulletin de la Société mathématique de France, vol. XXIX, 1901, pp. 303–312), if we denote by λ the least modulus of the zeros of series (2) and form the function
+
+(5) u(r) = (1/r²) ∑_(n=0)^∞ |aₙ|²r^(2n),
+
+we shall have
+
+(6) λ > |a₀|/√u(r)
+
+whatever the value of the positive real variable r.
+
+Inequality (6) clearly remains valid if we substitute for the coefficients a₁, a₂, a₃, … the quantities defined by the right-hand side of inequality (3), so we may take
+
+(7) u(r) = |a₀|²/r² + (N²/r²) ∑_(n=1)^∞ (βr)^(2n)/n^(2nc).
+
+The right-hand side of (6) will furnish a lower bound for λ, whatever the positive real value of r. In particular, letting r = 1/β leads to the following proposition:
+
+A lower bound for the moduli of the zeros of the function F(z) is given by the expression
+
+(8) 1/[aα^(1/(p+1)) √(1 + b(K/A)²)]
+
+where K denotes an upper bound for N; A the modulus of F(0); and a and b two numerical constants whose values are
+
+a = [(p+1)e]^(1/(p+1)), b = θ(2/(p+1)),
+
+θ(t) denoting the transcendental function
+
+θ(t) = ∑_(n=1)^∞ n^(-nt).
+
+The constants a and b remain the same for all functions F(z) of one and the same genus p and are easily calculated once and for all. Thus we shall find:
+
+For p = 0,
+a = e = 2.7183; b = θ(2) = 1.0639;
+
+For p = 1,
+a = √(2e) = 2.3316; b = θ(1) = 1.2913;
+
+For p = 2,
+a = ∛(3e) = 2.0128; b = θ(2/3) = 1.5383; …
+
+By substituting |F(0)−C| for A in (8), this expression furnishes a lower bound for the values of z for which F(z) takes the given value C.

@@ -1,0 +1,65 @@
+Given the most general algebraic equation
+
+(1) a₀ + a₁x + a₂x² + … + aₙxⁿ = 0
+
+(the coefficients and the roots being subject to no restriction), it is possible, by using certain results now known concerning the Taylor series and equations (1), to designate in the plane of the unknown x a circular annulus C that certainly contains a root of (1).
+
+Suppose a₀ ≠ 0, a₁ ≠ 0 (which in no way diminishes the generality), and let α be the root of (1) nearest the origin (or one of such roots, if there are several of the same modulus). If we form the function
+
+(2) u(r) = (1/r²) ∑_(k=0)^n |aₖ|²r^(2k),
+
+we shall have, according to a general theorem on the Taylor series that I proved in an earlier work [1],
+
+(3) |α| ≥ |a₀|/√u(r),
+
+whatever the positive value of r.
+
+As r increases through real values from 0 to ∞, the real function u(r) begins by decreasing, reaches a positive minimum L, and thereafter increases constantly. Consequently, according to (3), the root α is never inside the circle C₁ having the origin as its centre and
+
+(4) R₁ = |a₀|/√L
+
+as its radius.
+
+On the other hand, according to a result proved by Mr Fejér [2], the root of least modulus of (1) is never outside the circle C₂ having the origin as its centre and
+
+(5) R₂ = n|a₀/a₁|
+
+as its radius.
+
+The two propositions may be summed up in the theorem we have in view, which is the following:
+
+THEOREM: the algebraic equation (1) has at least one root in the circular annulus C bounded by the two circles C₁ and C₂ (or on the actual boundaries of the annulus) and has no root in the region enclosed by the annulus.
+
+The external and internal boundaries of the annulus C, represented by the circles C₁ and C₂, provide the most precise bounds that can be assigned to the annulus if the theorem is to hold in the most general case. Indeed, the external boundary C₂ of the annulus C corresponding to the equation
+
+(6) a₀(1 + a₁x/(na₀))ⁿ = a₀ + a₁x + [(n−1)/(2na₀)]a₁²x² + … = 0
+
+(the case noted by Mr Fejér) is actually attained by the n equal roots of (6). On the other hand, the equation
+
+(7) −1 + x + x² + … + xⁿ = 0
+
+admits a value of the minimum L tending towards 4 and a root α tending towards 1/2 as its degree n increases indefinitely; the limiting value L = 4 corresponds to the circle C₁ of radius 1/2, which the root α approaches indefinitely as n increases [the limiting case (−1+2x)/(1−x) = 0 of equation (7) was noted by Mr Landau, loc. cit.].
+
+The width D of the annulus C is
+
+(8) D = R₂ − R₁ = |a₀|(n/|a₁| − 1/√L),
+
+and it is impossible to narrow the annulus in either direction without its ceasing to contain the root α in all possible cases. Since we have
+
+L ≥ |a₁|²,
+
+the value of D thus determined is greater than or equal to
+
+(n−1)|a₀/a₁|.
+
+If the root α is real, it lies in the interval (−R₂, −R₁) or in (R₁, R₂) according as it is negative or positive (and may coincide with an endpoint of that interval).
+
+Manifestly, in the preceding theorem, an upper bound for the value L may be substituted for it. Such a bound would be, for example, the value that the function u(r) takes for any arbitrary positive value of r.
+
+Finally, we shall recall the existence of a theorem in a certain sense the opposite of the preceding one: whereas the latter concerns roots of equation (1) lying within a circular annulus that surrounds no root of that equation, the theorem we have in view concerns roots surrounded by an annulus which itself contains no root. The theorem, assuming only the reality of the coefficients of equation (1), furnishes a rule for determining exactly the number of roots surrounded by such an annulus, that number being given as the integer part of a certain numerical expression which is expressed algebraically by means of the coefficients aₖ, the radius and the width of the annulus (1).
+
+Author’s notes
+
+[1] M. Petrovitch, Bull. de la Soc. math. de France, vol. XXIX, 1901, pp. 303–312. — E. Landau, Bull. de la Soc. math. de France, vol. XXXIII, 1905, pp. 251–261. The equality sign in (3) is due to Mr Landau.
+
+[2] L. Fejér: C. R. de l’Acad. des Sc., 1907, vol. II, pp. 459–461.

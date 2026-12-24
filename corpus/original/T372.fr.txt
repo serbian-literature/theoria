@@ -1,0 +1,72 @@
+Soit F(z) une fonction entière d’un genre fini p. Désignons par M(r) le maximum du module de F(z) lorsque le module de z est égal à r, r étant une variable réelle positive.
+
+On sait que, quel que soit le nombre réel et positif α, le produit
+
+M(r)e^(-αr^(p+1))
+
+reste inférieur à un certain nombre fini N lorsque r varie de 0 à ∞.
+
+Je me propose d’indiquer comment la connaissance :
+
+1° D’une limite supérieure du nombre N correspondant à une valeur donnée de α ;
+2° De la valeur que prend F(z) pour z = 0 ;
+3° Du genre p de cette fonction,
+
+Permet de calculer des limites inférieures des modules des zéros de F(z) et, d’une manière plus générale, des valeurs de z pour lesquelles F(z) prend une valeur C donnée à l’avance.
+
+Tout d’abord l’égalité
+
+(1) M(r)e^(-αr^(p+1)) < N
+
+entraîne, comme l’on sait, la suivante : en posant
+
+(2) F(z) = a₀ + a₁z + a₂z² + …
+
+on aura
+
+(3) |aₙ| < N βⁿ/n^(cn)
+
+où c et β sont des constantes numériques ayant pour valeurs
+
+(4) c = 1/(p+1), β = (αe/c)^c.
+
+D’autre part, d’après un résultat que j’ai démontré dans un travail antérieur (Bulletin de la Société mathématique de France, t. XXIX, 1901, p. 303-312) : si l’on désigne par λ le plus petit module des zéros de la série (2) et si l’on forme la fonction
+
+(5) u(r) = (1/r²) ∑_(n=0)^∞ |aₙ|²r^(2n),
+
+on aura
+
+(6) λ > |a₀|/√u(r)
+
+quelle que soit la valeur de la variable réelle et positive r.
+
+L’inégalité (6) subsistera manifestement si l’on substitue aux coefficients a₁, a₂, a₃, … les quantités définies par le second membre de l’inégalité (3), de sorte qu’on peut prendre
+
+(7) u(r) = |a₀|²/r² + (N²/r²) ∑_(n=1)^∞ (βr)^(2n)/n^(2nc) ;
+
+le second membre de (6) fournira une limite inférieure de λ, quelle que soit la valeur réelle et positive r. Et en particulier en faisant r = 1/β on arrive à la proposition suivante :
+
+Une limite inférieure des modules des zéros de la fonction F(z) est donnée par l’expression
+
+(8) 1/[aα^(1/(p+1)) √(1 + b(K/A)²)]
+
+où K désigne une limite supérieure de N ; A le module de F(0) ; a et b deux constantes numériques ayant pour valeurs
+
+a = [(p+1)e]^(1/(p+1)), b = θ(2/(p+1)),
+
+θ(t) désignant la transcendante
+
+θ(t) = ∑_(n=1)^∞ n^(-nt).
+
+Les constantes a et b restent les mêmes pour toutes les fonctions F(z) d’un même genre p et sont faciles à calculer une fois pour toutes. On trouvera ainsi :
+
+Pour p = 0,
+a = e = 2,7183 ; b = θ(2) = 1,0639 ;
+
+Pour p = 1,
+a = √(2e) = 2,3316 ; b = θ(1) = 1,2913 ;
+
+Pour p = 2,
+a = ∛(3e) = 2,0128 ; b = θ(2/3) = 1,5383 ; …
+
+En remplaçant dans (8) A par |F(0)−C| cette expression fournit une limite inférieure des valeurs de z pour lesquelles F(z) prend la valeur donnée C.
