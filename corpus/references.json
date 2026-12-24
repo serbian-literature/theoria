@@ -1855,5 +1855,18 @@
     "source_sha256": "2b0b54e16fc4b6da70bdfae99c75f4a5c5de3f9aa7bdaf7839b3765b63efe0a2",
     "en_path": "corpus/en/T312.txt",
     "en_sha256": "f081002e77614b53f6e4767819badeca2dd820caec59080f0a4ce0d70faca2db"
+  },
+  {
+    "id": "ref-t463-dejanovic",
+    "source_author": "Svetozar Marković",
+    "target_author": "Draga Dimitrijević Dejanović",
+    "work_id": "T463",
+    "kind": "citation",
+    "quote_sr": "Д. Дејановића у последњим бројевима „Матице“ као жена с дубоким осећањем, описала је како је код нас јадно и чемерно стање сироте девојке у данашње „цивилизовано“ време, где се ваљаност жене мери количином мираза а сва друга својства споредна су ствар, па и сама лепота и младост нису неопходни услови, јер се такве ствари могу наћи и ван куће...",
+    "quote_en": "D. Dejanović, in the latest issues of Matica, as a woman of profound feeling, described how wretched and bitter is the condition among us of a poor girl in the present “civilised” age, when a woman's worth is measured by the quantity of her dowry and every other quality is secondary; even beauty and youth themselves are not indispensable conditions, for such things can be found outside the home as well...",
+    "source_path": "corpus/sr/T463.txt",
+    "source_sha256": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+    "en_path": "corpus/en/T463.txt",
+    "en_sha256": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429"
   }
 ]

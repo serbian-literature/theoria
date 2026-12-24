@@ -54452,5 +54452,166 @@
     "translation_credit_en": "English machine translation by ChatGPT (2026).",
     "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
     "page_range": "214–215"
+  },
+  {
+    "id": "T463",
+    "author_sr": "Светозар Марковић",
+    "author_latn": "Svetozar Marković",
+    "birth": 1846,
+    "death": 1875,
+    "title_sr": "Је ли жена способна да буде равноправна с човеком?",
+    "title_latn": "Je li žena sposobna da bude ravnopravna s čovekom?",
+    "title_en": "Is a Woman Capable of Being Equal in Rights to a Man?",
+    "date_or_collection": "1870",
+    "chronology_year": 1870,
+    "chronology_label_sr": "1870",
+    "chronology_label_en": "1870",
+    "chronology_basis": "first publication",
+    "chronology_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_5849377EC458C379EAF950CFD2074A6F-1870-04-B001?virtuelne=NBS/Periodika/drustvo",
+    "tier": "Core theory / philology",
+    "category": "Social and political theory",
+    "category_en": "Social and political theory",
+    "category_latn": "Društvena i politička teorija",
+    "category_sr": "Друштвена и политичка теорија",
+    "type": "esej",
+    "type_sr": "Есеј",
+    "type_en": "Essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work.",
+    "status_sr": "Целовит ауторски текст.",
+    "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/348_Markovic%20Svetozar%20Celokupna%20dela%20II%20Narodna%20Knjiga%201987.pdf#page=39",
+    "source_edition": "Млада Србадија, бр. 1 и 2, 15. април и 15. мај 1870; Целокупна дела II, Народна књига, 1987, стр. 63–71",
+    "edition_reference_sr": "Млада Србадија, бр. 1 и 2, 15. април и 15. мај 1870; Целокупна дела II, Народна књига, 1987, стр. 63–71",
+    "edition_reference_en": "Млада Србадија, бр. 1 и 2, 15. април и 15. мај 1870; Целокупна дела II, Народна књига, 1987, стр. 63–71",
+    "edition_reference_source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_5849377EC458C379EAF950CFD2074A6F-1870-04-B001?virtuelne=NBS/Periodika/drustvo",
+    "raw_source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/348_Markovic%20Svetozar%20Celokupna%20dela%20II%20Narodna%20Knjiga%201987.pdf#page=39",
+    "raw_source_kind": "historical_author_text_ocr",
+    "raw_source_additional_urls": [
+      "https://digitalna.nb.rs/view/URN:NB:RS:SD_5849377EC458C379EAF950CFD2074A6F-1870-04-B001?virtuelne=NBS/Periodika/drustvo",
+      "https://digitalna.nb.rs/view/URN:NB:RS:SD_5849377EC458C379EAF950CFD2074A6F-1870-05-B002?virtuelne=NBS/Periodika/drustvo"
+    ],
+    "raw_source_incomplete": false,
+    "reading_source_incomplete": false,
+    "editorial_status": "ocr_cleanup",
+    "rights": "Historical authorial text first published in 1870; author died 1875; modern editorial apparatus excluded.",
+    "rights_sr": "Ауторски текст из 1870. године; према наведеном издању.",
+    "reading_scope": "Complete authorial essay, both original instalments, later collected edition pp.63–71.",
+    "reading_scope_sr": "Целовит есеј објављен у два наставка; стр. 63–71 сабраних дела.",
+    "facsimile_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_5849377EC458C379EAF950CFD2074A6F-1870-04-B001?virtuelne=NBS/Periodika/drustvo",
+    "filename": "corpus/sr/T463.txt",
+    "sr_path": "corpus/sr/T463.txt",
+    "en_path": "corpus/en/T463.txt",
+    "words": 4667,
+    "chars": 27042,
+    "bytes": 48654,
+    "sha256": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+    "source_sha256": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Јелисавета Морган",
+        "note": "Френсис Елизабет Морган, касније Хоган (1843–1927), велшка лекарка; одбранила је докторску дисертацију у Цириху 12. марта 1870. године.",
+        "source": "https://www.ibme.uzh.ch/en/historyofmedicine/Archive/Archival-Collection-Forel/Sexuality.html"
+      },
+      {
+        "term": "госпођа Суслова",
+        "note": "Надежда Суслова 1867. стекла је докторат у Цириху, као прва жена у немачком говорном подручју.",
+        "source": "https://www.unizh.ch/en/explore/portrait/history.html"
+      },
+      {
+        "term": "државе Ума",
+        "note": "У издању стоји „Ума“; реч је о територији Јута, чије је законодавно тело женама признало право гласа фебруара 1870. године.",
+        "source": "https://archives.utah.gov/2020/02/14/150-years-of-utah-suffrage-stories-of-utah-women/"
+      },
+      {
+        "term": "била је избрана жена у конгрес",
+        "note": "Ако је реч о Конгресу САД, податак из наведеног говора није тачан: прва жена изабрана у Конгрес била је Џенет Ранкин, 1916. године.",
+        "source": "https://history.house.gov/HouseRecord/Detail/15032436181"
+      },
+      {
+        "term": "Доротеја Христијана Еркслебен",
+        "note": "Доротеја Кристијана Еркслебен (1715–1762), прва жена која је стекла докторат медицине у Немачкој, 1754. године. У говору се наводи 1755, година немачког издања њене дисертације.",
+        "source": "https://www.deutsche-biographie.de/sfz13693.html"
+      },
+      {
+        "term": "Д. Дејановића",
+        "note": "Драга Димитријевић Дејановић (1840–1871), педагошкиња и књижевница; у Матици је објавила есеје о еманципацији жена 1869–1870. Њени текстови су такође у овој збирци.",
+        "source": "https://novisad.travel/zenska-imena-ns/draga-dejanovic/"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Elizabeth Morgan",
+        "note": "Frances Elizabeth Morgan, later Hoggan (1843–1927), was Welsh; the University of Zurich records her medical doctorate and defence of her dissertation on 12 March 1870.",
+        "source": "https://www.ibme.uzh.ch/en/historyofmedicine/Archive/Archival-Collection-Forel/Sexuality.html"
+      },
+      {
+        "term": "Mrs Suslova",
+        "note": "Nadezhda Suslova received her doctorate at Zurich in 1867, the first woman in the German-speaking world to be awarded one.",
+        "source": "https://www.unizh.ch/en/explore/portrait/history.html"
+      },
+      {
+        "term": "Dr Rose",
+        "note": "Edmund Rose, professor of surgery at the University of Zurich, whose official address is quoted throughout the ensuing paragraphs.",
+        "source": "https://www.histvv.uzh.ch/dozierende/rose_e/"
+      },
+      {
+        "term": "American patriot Vassar",
+        "note": "Matthew Vassar founded Vassar College in New York, which opened in 1865 as an institution of higher education for women."
+      },
+      {
+        "term": "state of Uma [Utah]",
+        "note": "The source spells the name Uma; the reference is to the Utah Territory, whose legislature granted women the vote in February 1870.",
+        "source": "https://archives.utah.gov/2020/02/14/150-years-of-utah-suffrage-stories-of-utah-women/"
+      },
+      {
+        "term": "a woman was elected to Congress",
+        "note": "The speech's assertion cannot refer to the United States Congress: the first woman elected to that body was Jeannette Rankin of Montana in 1916. The precise Kansas event meant here is not established.",
+        "source": "https://history.house.gov/HouseRecord/Detail/15032436181"
+      },
+      {
+        "term": "Miss Nightingale",
+        "note": "Florence Nightingale (1820–1910), British nurse and reformer whose work in the Crimean War transformed perceptions of nursing and hospital organisation."
+      },
+      {
+        "term": "Gründliche Untersuchungen der Ursachen",
+        "note": "Erxleben's 1742 work actually bore the title Gründliche Untersuchung der Ursachen, die das weibliche Geschlecht vom Studiren abhalten. The spelling and wording quoted in Marković's text differ from the original title.",
+        "source": "https://www.deutsche-biographie.de/sfz13693.html"
+      },
+      {
+        "term": "12 January 1755",
+        "note": "The quoted address's date is inaccurate: Erxleben passed her doctoral examination at Halle in 1754; the German version of her dissertation appeared in 1755.",
+        "source": "https://www.deutsche-biographie.de/sfz13693.html"
+      },
+      {
+        "term": "second Youth Assembly",
+        "note": "The United Serbian Youth (Ujedinjena omladina srpska), a nineteenth-century patriotic cultural movement, was also a forum for social and educational debates."
+      },
+      {
+        "term": "The Subjection of Women",
+        "note": "John Stuart Mill's 1869 work argued for legal and social equality of the sexes and challenged the notion that existing sex roles reflected innate nature."
+      },
+      {
+        "term": "D. Dejanović",
+        "note": "Draga Dimitrijević Dejanović (1840–1871), Serbian educator and writer whose articles Dve, tri reči našim Srpkinjama and Emancipacija Srpkinja appeared in Matica in 1869–1870. Her work is also included in this collection.",
+        "source": "https://novisad.travel/zenska-imena-ns/draga-dejanovic/"
+      },
+      {
+        "term": "Matica",
+        "note": "Matica, a literary and cultural periodical published in Novi Sad from 1865 to 1870, associated with Matica Srpska.",
+        "source": "https://digital.bms.rs/ebiblioteka/publications/view/6131"
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "translation_source_sha256": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+    "translation_sha256": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429",
+    "translation_language": "en",
+    "sr_sha256": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+    "en_sha256": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429",
+    "translation_credit_en": "English machine translation by ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026).",
+    "page_range": "63–71"
   }
 ]
