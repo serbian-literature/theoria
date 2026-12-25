@@ -258,7 +258,11 @@ const workPath=(w,lang)=>lang==='sr'&&hasReadingEdition(w)?'corpus/sr_reading/'+
 const authors=()=>[...new Set([...works.map(authorKey),...externalWorks.filter(validExternalWork).map(w=>w.author_latn),...authorProfiles.filter(p=>typeof p.author==='string'&&p.author.trim()).map(p=>p.author)])].sort((a,b)=>a.localeCompare(b,'sr',{sensitivity:'base'}));
 // The independent author registry is curated from identifiable historical sources.
 // Catalogue author keys stay canonical, preserving all existing writer links.
-const authorProfile=name=>authorProfiles.find(p=>p.author===name)||null;
+function authorProfile(name){
+ const profile=authorProfiles.find(p=>p.author===name), portrait=window.archivePortraits?.[name];
+ if(!portrait)return profile||null;
+ return {...Object.fromEntries(Object.entries(profile||{}).filter(([key])=>!key.startsWith('portrait_'))),author:name,...portrait};
+}
 const yearLabel=value=>{
  const s=String(value??'').trim(); if(!s)return '';
  return en?s.replace(/\boko\s+/gi,'c. ').replace(/\bili\b/gi,'or'):displaySr(s.replace(/\b(?:c\.|ca\.|circa)\s*/gi,'oko ').replace(/\bor\b/gi,'ili'));
@@ -274,6 +278,7 @@ function authorMatch(name){
  return match([name,w?.author_sr,authorProfile(name)?.author_sr,authorLabelByName(name),displaySr(name),lifetime(name)].join(' '));
 }
 const portraitPath=p=>{
+ if(p?.portrait_remote?.startsWith('https://upload.wikimedia.org/wikipedia/commons/')&&safeUrl(p.portrait_source_url))return p.portrait_remote;
  const path=typeof p?.portrait_path==='string'?p.portrait_path:'';
  return /^art\/authors\/[a-zA-Z0-9_-]+\.(?:jpe?g|webp|png)$/i.test(path)&&p?.portrait_source_url&&safeUrl(p.portrait_source_url)?path:'';
 };
