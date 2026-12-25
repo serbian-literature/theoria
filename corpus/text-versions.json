@@ -1530,10 +1530,10 @@
   {
     "work_id": "T033",
     "lang": "sr",
-    "path": "corpus/sr/T033.txt",
-    "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5",
-    "sha256": "afc894b217978f9fd05b74c145552b0deef6832b6945779454c2422fb9c5ddcc",
-    "blob_sha": "4275ec2c2297746cc1468cfee2386e550e512a8f"
+    "path": "corpus/sr_reading/T033.txt",
+    "commit": "f3d2bd057566053d6361695015285696e5dab705",
+    "sha256": "62e60a91b4f17b4b10c91db4415c8f7164ae4a70e2da9776e5a209e64c3133d1",
+    "blob_sha": "e5e6d946e1cab76c4443fd5a7ca9ed471add8bdb"
   },
   {
     "work_id": "T216",

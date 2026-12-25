@@ -795,7 +795,7 @@ async function resolveReaderChapter(w,m,request){
   const quote=indexedQuote(w,request);
   if(quote){for(const chapter of chapters){if(!chapter[request.lang])continue;const part=await readChapterFile(w,chapter,request.lang);if(TheoriaPassages.findQuoteRanges(part.text,quote).length){chosen=chapter;break}}}
  }
- return chosen||byId(selectedChapterParam())||byId(chapterSelection.get(w.id))||chapters[0];
+ return chosen||byId(selectedChapterParam())||byId(chapterSelection.get(w.id))||byId(w.default_chapter)||chapters[0];
 }
 function renderChapterNavigation(w,m,chapter){
  const n=m.chapters.indexOf(chapter),sel=$('#reader-chapter-nav');if(!sel)return;
@@ -1543,7 +1543,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261225-0800',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261225-ocr1',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.map(w=>({...w,category:aliases[w.category]||w.category})).filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1557,7 +1557,7 @@ async function start(){
     optional('corpus/historical-events.json?v=20261225-0800',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json?v=20261225-0800',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261225-0800',validTextVersion),
+    optional('corpus/text-versions.json?v=20261225-ocr1',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
     optional('corpus/references.json?v=20261225-0800',validReference),
     optional('corpus/external-works.json?v=20261225-0800',validExternalWork),
