@@ -2993,7 +2993,19 @@
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short source extract; English translation where applicable."
     },
-    "portrait_source_url": "https://nhmbeo.rs/nedeljko-kosanin-1874-1934/?pismo=lat"
+    "portrait_source_url": "https://archive.org/details/acta-botanica-croatica_1934_9/page/n6/mode/1up",
+    "portrait_path": "art/authors/nedeljko-kosanin.jpg",
+    "portrait_blob_sha": "e8d5cc09e98d06707a26384c464653da88a14551",
+    "portrait_sha256": "0b7055485d2ca1c754911ba3eb75b7810a341c3fbe684d8f96269f065971447e",
+    "portrait_credit_sr": "Недељко Кошанин, фотографија уз некролог Валеа Воука, Acta Botanica Instituti Botanici Regalis Universitatis Zagrebensis, 1934, том IX, портретна табла.",
+    "portrait_credit_en": "Nedeljko Košanin, photograph accompanying Vale Vouk’s obituary, Acta Botanica Instituti Botanici Regalis Universitatis Zagrebensis, 1934, vol. IX, portrait plate.",
+    "portrait_license": "CC BY 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "portrait_changes_sr": "Кадрирано и умањено.",
+    "portrait_changes_en": "Cropped and resized.",
+    "portrait_kind": "portrait",
+    "portrait_rights_verified": "Publisher's archive reuse policy (CC BY 4.0); anonymous photographic plate, published 1934",
+    "portrait_identity_source_url": "https://nhmbeo.rs/nedeljko-kosanin-1874-1934/?pismo=lat"
   },
   {
     "author": "Nikodim Milaš",
