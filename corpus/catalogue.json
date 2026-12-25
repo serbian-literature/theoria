@@ -36550,8 +36550,8 @@
     "bytes": 27760,
     "sha256": "3e442edfae4e8b39458db1b8befba48f7b53af57bdfcecc5cd9983614b7cbfcd",
     "sr_path": "corpus/sr/T237.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T237.txt",
+    "translation_status": "complete",
     "source_sha256": "238de391e6a7a7ac971cecb8132af635311fd1b316f2c1908ca393c8c4b876cd",
     "editorial_status": "contextual_ocr_correction_pass",
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
@@ -36581,7 +36581,44 @@
     "type_en": "Study",
     "category_en": "Folklore, myth, religious theory",
     "category_latn": "Folklor, mit i teorija religije",
-    "category_sr": "Фолклор, мит и теорија религије"
+    "category_sr": "Фолклор, мит и теорија религије",
+    "title_en": "On Easter Customs",
+    "translation_attribution": "Machine translation by ChatGPT of the complete cited Serbian text.",
+    "translation_attribution_sr": "Mašinski prevod celovitog navedenog srpskog teksta izradio je ChatGPT.",
+    "notes_en": [
+      {
+        "term": "St George's Day",
+        "note": "Đurđevdan is celebrated on 6 May in the Serbian Orthodox calendar and marks an important traditional spring festival."
+      },
+      {
+        "term": "Vuk",
+        "note": "Vuk Stefanović Karadžić, whose Serbian Dictionary (Srpski rječnik) recorded vocabulary together with customs, folklore and ethnographic observations."
+      },
+      {
+        "term": "blessed bread",
+        "note": "The nafora or antidoron is blessed bread distributed at the end of the Orthodox liturgy; it is distinct from the consecrated Eucharist."
+      },
+      {
+        "term": "Forgiveness Sunday",
+        "note": "Proštene poklade, the Sunday before Great Lent in the Orthodox calendar, is associated with forgiveness, family and a farewell to foods excluded during the fast."
+      },
+      {
+        "term": "dodola",
+        "note": "A participant in the South Slavic spring or summer rain-making ritual, in which a girl adorned with greenery was sprinkled with water."
+      },
+      {
+        "term": "Martin Nilsson",
+        "note": "Martin P. Nilsson (1874–1967), a Swedish classical scholar known for his studies of ancient Greek religion."
+      },
+      {
+        "term": "Dabro-Bosnian Messenger",
+        "note": "Dabro-bosanski istočnik was a Serbian Orthodox ecclesiastical periodical published in Sarajevo."
+      },
+      {
+        "term": "Levač",
+        "note": "A historical region of central Serbia, south of the Kragujevac area."
+      }
+    ]
   },
   {
     "id": "T139",
