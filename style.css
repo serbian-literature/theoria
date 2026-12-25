@@ -714,3 +714,6 @@ header .brand::before{--initial:url("initial.svg?v=6");width:36px;height:42px;fl
 .start-paths a:hover,.start-paths a:focus-visible{background:#f3eee4}
 .start-paths strong{display:block;font-size:1.04rem;margin-bottom:.3rem}
 @media(max-width:740px){.start-paths{grid-template-columns:1fr;gap:.45rem}.start-paths a{padding:.65rem .9rem}}
+
+.corpus-stat-grid .corpus-stat-card{justify-content:flex-start}
+.corpus-stat-card small{display:block;color:#46604d;font-size:.81rem;line-height:1.35;margin-top:.4rem}
