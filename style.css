@@ -703,7 +703,7 @@ header .portal-return{padding-top:.42rem;padding-bottom:.12rem;line-height:1.2}h
 }
 
 /* Illuminated portal initial, tinted for this collection. */
-header .brand::before{--initial:url("initial.svg");width:36px;height:42px;flex:0 0 36px;border:0;border-radius:0;box-shadow:none;background:transparent var(--initial) center/contain no-repeat}
+header .brand::before{--initial:url("initial.svg?v=6");width:36px;height:42px;flex:0 0 36px;border:0;border-radius:0;box-shadow:none;background:transparent var(--initial) center/contain no-repeat}
 @media(max-width:760px){header .brand::before{width:29px;height:34px;flex-basis:29px}}
 .archive-context{font:400 .93rem/1.55 Lora,Georgia,serif;margin:1.2rem auto 1.6rem;max-width:1190px;color:inherit;overflow-wrap:anywhere}
 .archive-context p{margin:.6rem 0}

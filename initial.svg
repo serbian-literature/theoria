@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 362" width="310" height="362">
-<title>С — Српска књижевност</title>
+<title>T — Theoria</title>
 <desc>Е.Л., ornamental Cyrillic initial from N. Kutepov, vol. III, 1896–1911. Public domain. https://commons.wikimedia.org/wiki/File:Kutepov%27s_hunting_V3_-_letter_%D0%A1.jpg</desc>
 <defs>
  <filter id="lapis" color-interpolation-filters="sRGB">
@@ -10,5 +10,4 @@
 
  <rect x="15" y="11" width="280" height="340" rx="8" fill="none" stroke="#bc8738" stroke-width="7"/>
  <ellipse cx="155" cy="181" rx="114" ry="122" fill="#fff7df" stroke="#c09444" stroke-width="6"/>
- <path transform="translate(155 181) scale(1.30) translate(-159 -152)" fill="#2d4d35" d="M214 94V133H204C203 111 190 97 169 97C140 97 129 118 129 152C129 188 143 207 169 207C190 207 205 196 214 173L224 178C215 205 194 220 163 220C124 220 94 195 94 153C94 112 124 84 165 84C184 84 195 92 203 92L208 94H214Z"/>
- </svg>
+<!-- Playfair Display Bold, Claus Eggers Sørensen, SIL OFL --><path fill="#2d4d35" transform="translate(155 181) scale(0.2542372881355932 -0.2542372881355932) translate(-333.5 -354)" d="M642 708Q638 657 636.5 610Q635 563 635 538Q635 516 636 496Q637 476 638 462L615 462Q599 546 574.5 595Q550 644 516 664.5Q482 685 436 685L413 685L413 114Q413 74 421.5 54Q430 34 453 27.5Q476 21 520 20L520 0Q489 1 437.5 2Q386 3 330 3Q275 3 226 2Q177 1 147 0L147 20Q192 21 215 27.5Q238 34 246 54Q254 74 254 114L254 685L232 685Q186 685 152 664.5Q118 644 94 595.5Q70 547 52 462L29 462Q31 476 31.5 496Q32 516 32 538Q32 563 30.5 610Q29 657 25 708Q71 707 125.5 706Q180 705 235 705Q290 705 334 705Q379 705 433.5 705Q488 705 543 706Q598 707 642 708Z"/></svg>
