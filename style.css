@@ -701,3 +701,7 @@ header .portal-return{padding-top:.42rem;padding-bottom:.12rem;line-height:1.2}h
  .project-description.project-parallel section+section{border-left:1px solid var(--line);border-top:0}
  .work-view-bar{flex-wrap:wrap}
 }
+
+/* Illuminated portal initial, tinted for this collection. */
+header .brand::before{--initial:url("sl.svg?v=5");width:36px;height:42px;flex:0 0 36px;border:0;border-radius:0;box-shadow:none;background:transparent var(--initial) center/contain no-repeat}
+@media(max-width:760px){header .brand::before{width:29px;height:34px;flex-basis:29px}}
