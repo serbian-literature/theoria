@@ -1,0 +1,83 @@
+/* Theoria → shared philological dossier, v1.1. No text is rewritten. */
+(function(root){
+'use strict';
+const digest=x=>/^[a-f0-9]{64}$/i.test(String(x||''))?String(x).toLowerCase():'';
+const url=x=>{try{const u=new URL(x);return /^https?:$/.test(u.protocol)?u.href:''}catch{return ''}};
+const urls=(...a)=>[...new Set(a.flat(Infinity).map(url).filter(Boolean))];
+const matchingPins=(w,versions,path)=>versions.filter(v=>v.work_id===w.id&&v.path===path&&digest(v.sha256)&&/^[a-f0-9]{40}$/.test(v.commit||''));
+const pins=(w,versions,path)=>{const arr=matchingPins(w,versions,path),stated=path===w.sr_reading_path?w.reading_sha256:path===w.sr_path?w.sha256:path===w.en_path?(w.en_sha256||w.translation_sha256):path===w.original_path?w.original_sha256:'';return arr.find(v=>v.sha256===stated)||arr.at(-1)};
+const readingPath=w=>w.sr_reading_path||w.sr_path;
+const foreign=w=>/^(fr|de)$/.test(w.original_language||'');
+const translationAvailable=w=>Boolean(w.en_path&&['complete','reviewed','published','abridged'].includes(String(w.translation_status||'').toLowerCase()));
+const role=(w,l)=>l==='raw'?'original':l==='foreign'?'original':foreign(w)?'translation':w.original_language==='en'?(l==='sr'||w.historical_translation?'translation':'original'):(l==='en'?'translation':'original');
+const actualOrigPath=w=>foreign(w)?w.original_path:w.original_language==='en'&&!w.historical_translation?w.en_path:w.original_language==='en'&&w.historical_translation?null:readingPath(w);
+const hasScan=u=>{try{const v=new URL(u),p=decodeURIComponent(v.pathname);return (v.hostname==='digital.bms.rs'&&/^\/ebiblioteka\/publications\/view\//.test(p))||(v.hostname==='digitalna.nb.rs'&&/^\/view\//.test(p))||(v.hostname==='pretraziva.rs'&&/^\/(?:browse|show|pregled)\//.test(p))||(v.hostname==='archive.org'&&/^\/details\//.test(p))||(/(?:commons|upload)\.wikimedia\.org$/.test(v.hostname)&&/\.(?:pdf|djvu)$/i.test(p))}catch{return false}};
+const methodLabels={wikisource:['Prepis sa Vikizvornika','Wikisource transcription'],scan:['Digitalni snimak; način prepisa u napomenama','Digitized scan; transcription method in notes'],dositej:['Digitalni TEI prepis','Digital TEI transcription'],archive:['Prepis digitalizovanog izdanja','Digitized-edition transcription'],marxists:['Digitalni prepis','Digital transcription'],svetlostistine:['Prepis digitalnog izdanja','Digital-edition transcription'],historical_print:['Prepis istorijskog izdanja','Historical-edition transcription'],facsimile:['Prepis prema faksimilu','Facsimile-based transcription'],digital_transcription:['Digitalni prepis','Digital transcription'],historical_scan_OCR:['OCR istorijskog snimka','Historical scan OCR'],manual_transcription_from_historical_scan:['Ručni radni prepis prema istorijskom snimku','Working manual transcription from historical scan'],historical_transcription:['Istorijski digitalni prepis','Historical digital transcription'],historical_scan_transcription:['Prepis istorijskog snimka','Historical scan transcription'],historical_author_text_ocr:['OCR istorijskog autorskog teksta','OCR of historical author text'],historical_facsimile_manual_transcription:['Ručni radni prepis prema faksimilu','Working manual transcription from facsimile']};
+const directCollation=/^(?:manual_transcription_source_compared|source_edition_collated|full_manual_visual_collation_historical_orthography|source_collated_normalized_reading|source_collated_historical_reading|source_collated_reading|historical_scan_collation|manual_collation|historical_ocr_manual_collation|manual_transcription_review)$/;
+const makeLang=(options)=>options?.t||((s,e)=>options?.lang==='en'?e:s);
+function normRecord(w,versions=[],l='sr',options={}){
+ const tr=makeLang(options), raw=l==='raw', external=Boolean(!w.sr_path), old=raw||(!w.sr_reading_path&&l==='sr'), foreignOriginal=l==='foreign', isTx=!external&&role(w,l)==='translation';
+ const path=external?'':raw?w.sr_path:foreignOriginal?w.original_path:l==='sr'?readingPath(w):w.en_path;
+ const pin=pins(w,versions,path), stated=digest(raw?w.sha256:foreignOriginal?w.original_sha256:l==='sr'?(w.sr_reading_path?w.reading_sha256:w.sha256):(w.en_sha256||w.translation_sha256));
+ const conflict=Boolean(pin&&stated&&pin.sha256!==stated);
+ const hash=options.verifiedHash?digest(options.verifiedHash):conflict?'':digest(pin?.sha256||stated), runtimeMismatch=Boolean(options.verifiedHash&&pin&&options.verifiedHash!==pin.sha256);
+ const sourceURL=external?w.source_url:old?w.raw_source_url||w.source_url:w.reading_source_url||w.edition_reference_source_url||w.source_url;
+ const edition=external?w.edition_reference||'':old?tr(w.raw_edition_reference_sr||w.source_edition||'',w.raw_edition_reference_en||w.raw_edition_reference_sr||w.source_edition||''):tr(w.edition_reference_sr||w.source_edition||'',w.edition_reference_en||w.edition_reference_sr||w.source_edition||'');
+ const editionKnown=Boolean(edition&&!/printed edition not specified|^Digitized historical printed edition|^Internet Archive; digitized historical printed edition|^Marxists Internet Archive, Serbian|^Antologija srpske književnosti; Serbian Wikisource transcription/i.test(edition));
+ const facet=external?urls(w.facsimile_url,w.links?.map(x=>x.url)||[],w.source_url).find(hasScan):(raw?urls(sourceURL,w.raw_source_additional_urls||[]).find(hasScan):url(w.facsimile_url)||urls(w.facsimile_urls||[],sourceURL,w.edition_additional_urls||[]).find(hasScan));
+ const ref=!external?(old?w.raw_source_revisions||w.revision_urls:w.revision_urls||w.raw_source_revisions):'';
+ const status=external?(sourceURL?'external':'bibliographic'):'local';
+ const sourceLang=w.original_language&&/^[a-z]{2}$/.test(w.original_language)?w.original_language:'';
+ const language=foreignOriginal?sourceLang:l==='en'?'en':'sr';
+ const notes=external?'':tr(w.editorial_note_sr||w.reading_scope_sr||w.status_sr||'',w.editorial_note||w.reading_scope||w.status||'');
+ const scope=external?'':raw?tr(w.raw_source_incomplete?'Raniji prepis je nepotpun.':'',w.raw_source_incomplete?'Earlier transcription is incomplete.':''):tr(w.reading_scope_sr||w.status_sr||'',w.reading_scope||w.status||'');
+ const origin=w.historical_translation&&l==='sr'?w.en_path:actualOrigPath(w), originPin=origin&&pins(w,versions,origin);
+ const expectedOrigin=w.historical_translation&&l==='en'?'':digest(w.translation_source_sha256);
+ // A recorded SHA that disagrees with the current source does not establish a version binding.
+ const actualOriginHash=originPin?.sha256||((origin===w.original_path)?digest(w.original_sha256):'');
+ const originMismatch=Boolean(isTx&&expectedOrigin&&actualOriginHash&&expectedOrigin!==actualOriginHash);
+ const historicalEnglish=w.historical_translation&&l==='en';
+ const txCredit=historicalEnglish?tr('Anonimni istorijski engleski prevod; navedeno u bibliografiji izdanja.','Anonymous historical English translation; documented in the edition bibliography.'):tr(w.translation_credit_sr||w.translation_attribution_sr||'',w.translation_credit_en||w.translation_attribution||'');
+ const txOrigin=!isTx?'none':historicalEnglish?'human':/machine|ChatGPT|AI-assisted|машинск|mašinsk|veštačk|вештачк/i.test([w.translation_attribution,w.translation_attribution_sr,w.translation_credit_sr,w.translation_credit_en].join(' '))?'machine':/translation by Ljubomir Stojanović/i.test(w.translation_attribution||'')?'human':'unknown';
+ const declaredComplete=!raw&&!isTx&&!external&&directCollation.test(w.editorial_status||'')&&/\b(?:complete|entire|all (?:\d+|printed|consecutive|pages|author))\b/i.test([w.reading_scope,w.status].join(' '))&&/\b(?:scan|facsimile|page|column|manually|collat|print|edition|transcrib|historical)/i.test([w.reading_scope,w.status].join(' '));
+ const incomplete=raw?w.raw_source_incomplete:(w.editorial_status==='incomplete_source'||w.editorial_status==='incomplete_source_witness'||(!w.sr_reading_path&&w.raw_source_incomplete));
+ const completeness=external?'unchecked':incomplete?(w.editorial_status==='incomplete_source'?'fragment':'incomplete'):(w.acquisition_status==='abridged_text'||w.editorial_status==='abridged_edition'||(isTx&&w.translation_status==='abridged'))?'incomplete':declaredComplete?'complete':'unchecked';
+ const serious=!external&&!isTx&&(options.severeOCR?.(w)||w.ocr_severity==='severe'||w.ocr_review_priority==='severe');
+ const method=external?'':isTx?txCredit:old?(methodLabels[w.raw_source_kind]?tr(...methodLabels[w.raw_source_kind]):w.raw_source_kind||w.quality_sr||w.quality||''):tr(w.editorial_note_sr||w.reading_scope_sr||w.status_sr||'',w.editorial_note||w.reading_scope||w.status||'');
+ const level=status==='local'&&hash&&sourceURL&&method&&!serious&&!conflict&&!runtimeMismatch?'I':'unknown';
+ const historicalOrth=!external&&!isTx&&/historical orthography|original orthography|pre-reform orthography|historical spelling|old orthography|original spelling/i.test([w.reading_scope,w.editorial_note,w.status].join(' '));
+ const modernized=!external&&!isTx&&/moderniz(?:ed|ation) (?:orthography|spelling)|modern spelling/i.test([w.reading_scope,w.editorial_note,w.status].join(' '));
+ const orthography=historicalOrth?'original':modernized?'modernized':'unknown';
+ const vurl=pin&&hash===pin.sha256?'https://github.com/serbian-literature/theoria/blob/'+pin.commit+'/'+pin.path:path?'https://serbian-literature.github.io/theoria/'+path:'';
+ const variant=raw?'raw':foreignOriginal?'foreign':l;
+ const baseId='theoria:'+w.id;
+ const recordId=baseId+':'+variant;
+ const link='https://serbian-literature.github.io/theoria/#delo/'+encodeURIComponent(w.id)+(raw?'/sr?edition=raw':foreignOriginal?'/original':external?'':'/'+l);
+ const labels={
+  note:tr('Podaci su preneti iz kataloga i registra tekstualnih verzija. Nezavisan stručni pregled nije dokumentovan.','Metadata imported from the catalogue and version register. Independent scholarly review is not documented.'),
+  conflict:tr('Kataloški otisak ne odgovara registru verzija; veza s potvrdom nije utvrđena. Potrebna provera.','Catalogue hash and version register disagree; verification binding is not established. Review required.'),
+  mismatch:tr('Zabeležena verzija izvora prevoda nije ista kao trenutno izdanje. Potrebna provera prevoda.','Recorded translation-source hash differs from the current source. Translation requires review.'),
+  sourceUnknown:tr('Veza s tačnom verzijom izvornika nije dokumentovana.','Exact source-version binding is not documented.')
+ };
+ return {section:'Theoria',recordId,workId:baseId,sourceId:edition&&sourceURL?baseId+':source:'+(old&&w.sr_reading_path?'raw':'reading'):'',textId:path?baseId+':text:'+variant:'',versionId:hash?'sha256:'+hash:'',sha256:hash,title:tr(w.title_sr||w.title_latn,w.title_en||w.title_latn||w.title_sr),author:tr(w.author_sr,w.author_latn||w.author_sr),sourceTitle:editionKnown?edition:'',editionTitle:editionKnown?edition:'',sourceType:external?tr('Spoljna bibliografska građa','External bibliographic material'):raw?w.raw_source_kind||'':w.reading_source_url?tr('Radna čitalačka verzija','Working reading version'):w.raw_source_kind||'',sourceCollation:!external&&declaredComplete?tr('Kataloški opis beleži poređenje celog deklarisanog obuhvata; stručna potvrda nije dokumentovana.','Catalogue records comparison of the entire declared scope; expert approval not documented.'):!external&&old&&/wikisource/i.test(w.raw_source_kind||'')?tr('Nezavisno poređenje štampanog izvora nije dokumentovano.','Independent comparison with the printed witness is not documented.'):null,sourceURL,facsimileURL:facet||'',sourceRevision:ref,sourcePage:!raw?(w.page_range||w.printed_pages?.join(', ')||''):'',editionYear:w.edition_year||'',originatingDate:w.date_created||'',firstPublicationDate:w.first_publication_year||(String(w.chronology_basis||'').toLowerCase().startsWith('first publication')?w.chronology_year:''),sourceInstitution:external?tr(w.institution_sr,w.institution_en||w.institution_sr):String(sourceURL).includes('digitalna.nb.rs/')?tr('Narodna biblioteka Srbije','National Library of Serbia'):String(sourceURL).includes('digital.bms.rs/')?tr('Biblioteka Matice srpske','Matica Srpska Library'):'',signature:'',sourceRights:tr(w.rights_sr||'',w.rights_en||w.rights||''),status,completeness,level,method,language,script:w.original_script||'unknown',orthography,editor:'',permalink:link,textURL:path?'https://serbian-literature.github.io/theoria/'+path:'',downloadURL:path?'https://serbian-literature.github.io/theoria/'+path:'',coverage:scope,treatment:notes,needsRecheck:originMismatch||conflict||runtimeMismatch,sourceData:{[tr('Referenca iz kataloga','Catalogue source reference')]:edition,[tr('Datovanje iz kataloga','Catalogue date (basis not assumed)')]:tr(w.chronology_label_sr||w.date_or_collection||'',w.chronology_label_en||w.date_or_collection||''),[tr('Izvorna napomena','Edition scope')]:scope,[tr('Urednička napomena','Editorial note')]:notes,[tr('Poreklo prepisa','Transcription provenance')]:old?w.raw_source_kind||'':w.reading_source_url?tr('Čitalačka verzija prema navedenom izvoru','Reading version from cited source'):w.raw_source_kind||''},verification:[{kind:'catalogue-bibliographic',scope:scope||labels.note,note:labels.note,url:'https://serbian-literature.github.io/theoria/corpus/text-versions.json'},...(pin&&!runtimeMismatch?[{kind:'version-identity',versionId:'sha256:'+pin.sha256,scope:tr('Identitet datoteke, ne filološka potvrda','File identity, not philological approval'),date:'2026-12-26',note:tr(raw||foreignOriginal?'SHA-256 izračunat iz tačnih arhiviranih bajtova; identitet trenutne Git datoteke potvrđen.':'Identitet trenutne Git datoteke potvrđen prema registru verzija.','Current Git blob identity verified against pinned file registry.'),evidence:'https://serbian-literature.github.io/theoria/corpus/philology-coverage.json'}]:[]),...(conflict||runtimeMismatch?[{kind:'conflict',scope:labels.conflict,note:labels.conflict}]:[]),...(isTx&&originMismatch?[{kind:'translation-source',scope:labels.mismatch,note:labels.mismatch}]:isTx&&!expectedOrigin?[{kind:'translation-source',scope:labels.sourceUnknown,note:labels.sourceUnknown}]:[])],versions:path?[{id:hash?'sha256:'+hash:'',versionId:hash?'sha256:'+hash:'',label:raw?tr('Raniji prepis','Earlier transcription'):tr('Evidentirani digitalni tekst','Recorded digital text'),url:vurl,sha256:hash},...matchingPins(w,versions,path).filter(v=>v.sha256!==hash).map(v=>({id:'sha256:'+v.sha256,versionId:'sha256:'+v.sha256,label:tr('Ranija verzija u arhivu','Earlier archived version'),url:'https://github.com/serbian-literature/theoria/blob/'+v.commit+'/'+v.path,sha256:v.sha256}))]:[],translations:[],origin:txOrigin,translationOrigin:txOrigin,translationReview:'unknown',reviewStatus:'unknown',translator:isTx?txCredit:'',sourceLanguage:isTx?(historicalEnglish?'fr':sourceLang||(l==='en'?'sr':'')):'',targetLanguage:isTx?language:'',sourceVersionId:isTx&&expectedOrigin?'sha256:'+expectedOrigin:'',originalVersion:isTx&&expectedOrigin?'sha256:'+expectedOrigin:'',sourceVersionMismatch:originMismatch,sourceBindingVerified:Boolean(isTx&&expectedOrigin&&actualOriginHash&&expectedOrigin===actualOriginHash),conflict,raw,languagePath:path};
+}
+function versionsFor(w,versions=[],options={}){
+ if(!w.sr_path)return [normRecord(w,versions,'sr',options)];
+ const list=[normRecord(w,versions,'sr',options)];
+ if(translationAvailable(w))list.push(normRecord(w,versions,'en',options));
+ if(w.original_path&&foreign(w))list.push(normRecord(w,versions,'foreign',options));
+ if(w.sr_reading_path)list.push(normRecord(w,versions,'raw',options));
+ return list;
+}
+function record(w,versions=[],l='sr',options={}){
+ const all=versionsFor(w,versions,options),result=all.find(x=>x.recordId==='theoria:'+w.id+':'+l)||all[0];
+ if(result){result.translations=all.filter(x=>x.translationOrigin!=='none'&&x.recordId!==result.recordId).map(x=>({...x,translations:[]}));result.versions=[...result.versions,...all.filter(x=>x.recordId!==result.recordId&&x.translationOrigin==='none').flatMap(x=>x.versions)]}
+ return result;
+}
+function filterStatus(w,versions,options){
+ const all=versionsFor(w,versions,options),basis=all.find(x=>x.translationOrigin==='none'&&!x.raw)||all[0];
+ const txs=all.filter(x=>x.translationOrigin!=='none');
+ return {level:basis?.status==='local'?basis.level:basis?.status||'unknown',completeness:basis?.completeness||'unchecked',facsimile:basis?.facsimileURL?'yes':'unknown',orthography:basis?.orthography||'unknown',translationOrigin:txs.length?[...new Set(txs.map(x=>x.translationOrigin))]:['none'],availability:basis?.status||'unknown'};
+}
+root.TheoriaPhilology={record,versionsFor,filterStatus,role};
+})(globalThis);

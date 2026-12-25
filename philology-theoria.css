@@ -1,0 +1,21 @@
+/* Shared dossier integration: Theoria */
+.theoria-phil-filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem;margin:.7rem 0 1.1rem;align-items:end}
+.theoria-phil-filters label.filter{display:flex;flex-direction:column;gap:.3rem;align-items:stretch;min-width:0;padding:.5rem .65rem;background:var(--paper,#fcfaf4);border:1px solid #d6cec0;border-radius:.3rem}
+.theoria-phil-filters .phil-filter-label{font-size:.75rem;color:#635d50;line-height:1.25}
+.theoria-phil-filters select{max-width:100%;min-width:0;width:100%;padding:.2rem .1rem;border:0;background:transparent;color:inherit;font:inherit;font-size:.85rem}
+.theoria-phil-filters select:focus-visible,.phil-edition-chooser a:focus-visible,.phil-status-tag:focus-visible{outline:2px solid #586d4c;outline-offset:2px}
+.phil-status-tag{display:inline-block;white-space:normal;font-size:.75rem;line-height:1.35;padding:.2rem .45rem;border:1px solid #a6b19c;color:#4a6043;border-radius:.15rem;margin:.12rem .2rem .12rem 0}
+.phil-complete-tag{color:#636050;border-color:#ccc4b3}
+.phil-reader-slots{display:grid;grid-template-columns:1fr;gap:.65rem;margin:.9rem 0}
+.phil-reader-split{grid-template-columns:repeat(2,minmax(0,1fr))}
+.phil-dossier-slot{min-width:0}
+.phil-edition-chooser{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.65rem 0;font-size:.88rem}
+.phil-edition-chooser a{padding:.3rem .6rem;border:1px solid #c1c7b9;border-radius:.2rem;text-decoration:none}
+.phil-edition-chooser a[aria-current=page]{background:#e4eadc;color:#3c5737;font-weight:600}
+.phil-original-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.7;word-break:normal;padding:1rem 0}
+.phil-evidence-version{font-size:.75rem;color:#526848;white-space:normal;display:inline-block;margin-top:.4rem}
+.phil-external-link{font-size:.85rem}
+.theoria-search .theoria-phil-filters{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.65rem}
+@media(max-width:920px){.theoria-phil-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.theoria-phil-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.phil-reader-split{grid-template-columns:1fr}.theoria-search .theoria-phil-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:350px){.theoria-phil-filters,.theoria-search .theoria-phil-filters{grid-template-columns:1fr}}
