@@ -549,8 +549,9 @@ function listing(){
   groups.sort((a,b)=>categoryOrder*(size(b.id)-size(a.id)));
   for(const g of groups)g.children=[...g.children].sort((a,b)=>categoryOrder*(size(b)-size(a)));
  }
- const orderLabel=categoryOrder===1?t('Najveće prvo','Largest first'):categoryOrder===-1?t('Najmanje prvo','Smallest first'):t('Po broju dela','By work count');
- $('.list').innerHTML='<button type="button" class="category-order" aria-pressed="'+!!categoryOrder+'">'+(categoryOrder===1?'↓':categoryOrder===-1?'↑':'⇅')+' '+orderLabel+'</button><div class="category-tree">'+(groups.map(g=>categoryGroupHTML(g)).join('')||none())+'</div>';
+ const orderOptions=[[0,t('Podrazumevani redosled','Default order')],[1,t('Najveće prvo','Largest first')],[-1,t('Najmanje prvo','Smallest first')]];
+ const orderLabel=orderOptions.find(([id])=>id===categoryOrder)[1], orderTitle=t('Sortiranje kategorija','Sort categories');
+ $('.list').innerHTML='<details class="work-sort category-sort"><summary aria-label="'+esc(orderTitle+': '+orderLabel)+'" title="'+esc(orderTitle)+'"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h15M3 10h12M3 15h8M3 20h5M20 11v8m-3-3 3 3 3-3"/></svg><span>'+esc(orderLabel)+'</span><span class="category-sort-chevron" aria-hidden="true">▾</span></summary><div class="work-sort-menu" role="group" aria-label="'+esc(orderTitle)+'">'+orderOptions.map(([id,label])=>'<button type="button" data-category-order="'+id+'" aria-pressed="'+(categoryOrder===id)+'" class="'+(categoryOrder===id?'selected':'')+'">'+esc(label)+'</button>').join('')+'</div></details><div class="category-tree">'+(groups.map(g=>categoryGroupHTML(g)).join('')||none())+'</div>';
  $('.count').textContent='('+groups.length+')';return;
  }
  if(route==='pojmovi'){
@@ -1526,7 +1527,7 @@ document.addEventListener('click',e=>{
  if(button?.dataset.projectSplit){aboutSplit=button.dataset.projectSplit==='true';draw();$('.project-description')?.scrollIntoView?.({block:'start',behavior:'smooth'});return}
  if(['sr-Cyrl','sr-Latn','en','sr'].includes(button?.dataset.lang)){const next=button.dataset.lang;en=next==='en';if(!en)srScript=next==='sr-Latn'?'Latn':'Cyrl';readerScript='auto';store('theoria-language',uiLang());draw()}
  if(button?.matches('.reverse-works')){reversedWorks=!reversedWorks;button.setAttribute('aria-pressed',reversedWorks);listing();return}
- if(button?.matches('.category-order')){categoryOrder=categoryOrder===0?1:categoryOrder===1?-1:0;listing();$('.category-order').focus({preventScroll:true});return}
+ if(button?.dataset.categoryOrder!==undefined&&['0','1','-1'].includes(button.dataset.categoryOrder)){categoryOrder=Number(button.dataset.categoryOrder);listing();$('.category-sort summary')?.focus({preventScroll:true});return}
  if(button?.dataset.workView&&['grid','timeline','other'].includes(button.dataset.workView)){workView=button.dataset.workView;draw();return}
  if(button?.dataset.workSort&&workSortOptions().some(x=>x[0]===button.dataset.workSort)){reversedWorks=false;workSort=button.dataset.workSort;draw();document.querySelector('.work-sort summary')?.focus();return}
  if(!e.target.closest('.work-sort'))document.querySelectorAll('.work-sort[open]').forEach(d=>d.open=false);

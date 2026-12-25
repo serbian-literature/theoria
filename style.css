@@ -729,3 +729,6 @@ header .brand::before{--initial:url("initial.svg?v=6");width:36px;height:42px;fl
  .reader .parallel .passage-tools{margin-inline-start:.04rem;gap:0}
  .reader .parallel .passage-tools>.paragraph-sign,.reader .parallel .passage-tools>button{width:1.25rem;height:1.25rem}
 }
+
+/* Category order opens an explicit choice menu, consistent with work sorting. */
+.category-sort{display:inline-block;margin:15px 0;max-width:100%}.category-sort summary{justify-content:flex-start;min-height:44px}.category-sort .work-sort-menu{left:0;right:auto;max-width:calc(100vw - 40px)}.category-sort .category-sort-chevron{display:inline;margin-left:4px;font-size:.8rem;color:#41654b}.category-sort summary:focus-visible,.work-sort-menu button:focus-visible{outline:2px solid #41654b;outline-offset:2px}.category-sort[open] .category-sort-chevron{transform:rotate(180deg)}@media(max-width:650px){.category-sort summary span{display:inline}.category-sort summary{padding:9px 12px}}
