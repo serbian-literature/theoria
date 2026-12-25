@@ -2051,9 +2051,9 @@
     "work_id": "T046",
     "lang": "sr",
     "path": "corpus/sr_reading/T046.txt",
-    "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5",
-    "sha256": "3a4bf8c4d5e1a3b85248ef4fc7d89f736ce57ab41444a0487672f31aafdcd784",
-    "blob_sha": "83a71321adc8955c8291a235bcdd2a8310ba3169"
+    "commit": "061de9a817b1b41b18db7216ea0571b6632c6ab9",
+    "sha256": "c5b993df926bab1614e48025b6256818f81997140075f117d35d2291c547adbd",
+    "blob_sha": "4aedaacc3137f815dcb500a5e22a9ee8960da923"
   },
   {
     "work_id": "T264",
