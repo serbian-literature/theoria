@@ -52436,14 +52436,96 @@
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1944. Original publication only; no contemporary editorial material.",
     "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
     "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
-    "notes_sr": [],
-    "notes_en": [],
+    "notes_sr": [
+      {
+        "term": "Летопис Матице Српске",
+        "note": "Летопис Матице српске, започет 1824. у Новом Саду, у XIX веку излазио је и у Будиму, тадашњем средишту српске културе у Хабзбуршкој монархији."
+      },
+      {
+        "term": "Друштво Српске Словесности",
+        "note": "Друштво српске словесности (1841–1864), претеча Српског ученог друштва и Српске краљевске академије, организовало је истраживања језика, историје и културе и издавало Гласник."
+      },
+      {
+        "term": "Ргаулг об/сајг и 5/одела",
+        "note": "Назив на латиници лоше је рашчитан у OCR препису. Проверено према штампаном извору (Гласник Етнографског музеја, 1926, стр. 46): Pravni običaji u Slovena; Naputak za opisivanje pravnih običaja koji živu u narodu; Zbornik sadašnjih pravnih običaja Južnih Slovena."
+      },
+      {
+        "term": "на задругу и општину",
+        "note": "Задруга је традиционално породично домаћинство више сродничких грана са заједничким радом и имовином; општина је локална управна и друштвена заједница."
+      },
+      {
+        "term": "Велике Школе",
+        "note": "Велика школа у Београду (1863–1905) била је непосредна претеча Универзитета у Београду."
+      },
+      {
+        "term": "Земаљска Влада за Босну и Херцеговину",
+        "note": "Земаљска влада је била управни орган Босне и Херцеговине под аустроугарском управом, која је успостављена 1878. године."
+      },
+      {
+        "term": "Мођи га забитапје ртабе гбор ззтетанке пагоатћ рјезата о КтаЏеугси Магки",
+        "note": "Наслов је обновљен према латиничном штампаном изворнику, стр. 49. Станислав Цишевски (Stanisław Ciszewski) био је пољски етнолог који је истраживао јужнословенски фолклор."
+      },
+      {
+        "term": "Сшарој Србији",
+        "note": "Историјски назив Старa Србија у српској научној и политичкој употреби крајем XIX и почетком XX века обично се односио на османске области Косова, Метохије и делове суседних области. Није савремена административна ознака."
+      },
+      {
+        "term": "Ђевђелијске Казе",
+        "note": "Каза је османска управна и судска јединица. Овде се назив односи на област око Ђевђелије, данас Гевгелије у Северној Македонији."
+      },
+      {
+        "term": "хрватског и словеначког дела нашега народа",
+        "note": "Текст из 1926. користи тадашњи југословенски концепт „нашега народа“, који обухвата Србе, Хрвате и Словенце у оквиру Краљевине Срба, Хрвата и Словенаца."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Letopis Matice srpske",
+        "note": "The chronicle of Matica srpska, founded in 1824 at Novi Sad, was also published in Buda in the nineteenth century, then an important centre of Serbian culture in the Habsburg monarchy."
+      },
+      {
+        "term": "Society of Serbian Letters",
+        "note": "The Society of Serbian Letters (1841–1864), a predecessor of the Serbian Learned Society and Serbian Royal Academy, organised research on language, history and culture and published the Glasnik."
+      },
+      {
+        "term": "Pravni običaji u Slovena",
+        "note": "The Latin-script bibliographical titles are corrupted in the OCR transcription. Checked against the printed source (Bulletin of the Ethnographic Museum, 1926, p. 46): Pravni običaji u Slovena; Naputak za opisivanje pravnih običaja koji živu u narodu; Zbornik sadašnjih pravnih običaja Južnih Slovena."
+      },
+      {
+        "term": "the zadruga and the municipality",
+        "note": "A zadruga was a traditional extended-family household of several related branches sharing labour and property; opština was a local administrative and social community."
+      },
+      {
+        "term": "Great School",
+        "note": "The Great School in Belgrade (1863–1905) was the immediate predecessor of the University of Belgrade."
+      },
+      {
+        "term": "Provincial Government of Bosnia and Herzegovina",
+        "note": "The Provincial Government was the administrative organ of Bosnia and Herzegovina under Austro-Hungarian rule, established in 1878."
+      },
+      {
+        "term": "Molba za sabiranje građe zbog sistematike narodnih pjesama o Kraljeviću Marku",
+        "note": "The title is restored from the Latin-script printed original, p. 49. Stanisław Ciszewski was a Polish ethnologist who studied South Slav folklore."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "The historical term Old Serbia in Serbian scholarly and political usage of the late nineteenth and early twentieth centuries usually referred to Ottoman areas of Kosovo, Metohija and parts of neighbouring regions. It is not a present-day administrative designation."
+      },
+      {
+        "term": "Gevgelija Kaza",
+        "note": "A kaza was an Ottoman administrative and judicial district. Here it denotes the region surrounding Gevgelija, now in North Macedonia."
+      },
+      {
+        "term": "the Croatian and Slovene parts of our people",
+        "note": "The 1926 text uses the contemporary Yugoslav concept of 'our people', encompassing Serbs, Croats and Slovenes in the Kingdom of Serbs, Croats and Slovenes."
+      }
+    ],
     "id": "T388",
-    "en_path": null,
+    "en_path": "corpus/en/T388.txt",
     "filename": "01 Full texts/Тихомир Ђорђевић — Кратки преглед колективнога рада на етнографском проучавању нашега народа.txt",
     "tier": "Core theory",
     "status": "Complete authorial text in the cited historical edition.",
@@ -52454,7 +52536,15 @@
     "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=48",
     "category_en": "Ethnology and folklore",
     "category_latn": "Etnologija i folklor",
-    "category_sr": "Етнологија и фолклор"
+    "category_sr": "Етнологија и фолклор",
+    "translation_language": "en",
+    "translation_source_sha256": "7156401a982f95a4ecf152b2af7e0429d5cc8ef61f32c90f22394c971e10f79b",
+    "translation_sha256": "6fd5acf9936eee69e4e2f3f5156e3ba7b0fcf7d0b6080e00d6fcd5cdd54c8773",
+    "en_sha256": "6fd5acf9936eee69e4e2f3f5156e3ba7b0fcf7d0b6080e00d6fcd5cdd54c8773",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "slug": "erdeljanovic-muzej",
@@ -52635,36 +52725,144 @@
     ],
     "facsimile_sha256": "cca95614e40c8d0c15840c16883b3e8682302c71ef7c861925980cc95aa4d221",
     "sr_path": "corpus/sr/T391.txt",
-    "source_sha256": "ee15f09b05b13a1bcc3c1f949f0d8ccc4bc905f7039b3737e0f292d297a4fcd2",
-    "sha256": "ee15f09b05b13a1bcc3c1f949f0d8ccc4bc905f7039b3737e0f292d297a4fcd2",
-    "words": 2500,
-    "chars": 14460,
-    "bytes": 26002,
+    "source_sha256": "99a9ec8b21d5acb18c657ed20498ca1a29b8b365cea46e88349c49741104a921",
+    "sha256": "99a9ec8b21d5acb18c657ed20498ca1a29b8b365cea46e88349c49741104a921",
+    "words": 2483,
+    "chars": 14502,
+    "bytes": 25957,
     "acquisition_status": "full_text",
-    "raw_source_kind": "historical_scan_OCR",
+    "raw_source_kind": "Manual collation of historical print facsimile",
     "raw_source_incomplete": false,
     "ocr_uncertain": true,
     "historical_script": false,
-    "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "editorial_status": "historical_scan_collation",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1940. Original publication only; no contemporary editorial material.",
-    "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
-    "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
-    "notes_sr": [],
-    "notes_en": [],
+    "reading_scope_sr": "Целовит ручни препис свих осам страна (68–75), пет легенди и обе изворне фусноте; задржани су историјски језик и локални називи делова ношње.",
+    "reading_scope": "Complete manual collation of all eight printed pages 68–75, five captions and both original author's notes; historical dialect and local dress terminology preserved.",
+    "notes_sr": [
+      {
+        "term": "фистаном и либадетом",
+        "note": "Фистан је дуга женска хаљина, а либаде кратак, богато украшен горњи одевни предмет, често у грађанској ношњи Србије XIX века."
+      },
+      {
+        "term": "наији",
+        "note": "Нахија: управна област у доба османске управе и ране Кнежевине Србије."
+      },
+      {
+        "term": "цванцик",
+        "note": "Цванцик је у домаћем говору назив за сребрни новац вредности двадесет крајцара, а аспра ситан сребрни новац османског порекла."
+      },
+      {
+        "term": "зубун",
+        "note": "Зубун је дуг, обично безрукавни, горњи одевни предмет традиционалне ношње."
+      },
+      {
+        "term": "аршина",
+        "note": "Аршин је историјска мера дужине, различите величине према месту и намени, приближно између 68 и 76 центиметара."
+      },
+      {
+        "term": "у Јадру и у Рађевини",
+        "note": "Јадар и Рађевина су суседне области западне Србије, око Лознице и Крупња."
+      },
+      {
+        "term": "кокошнику",
+        "note": "Кокошник је традиционална руска женска свечана капа, са више регионалних облика."
+      },
+      {
+        "term": "Ћиро Трухелка",
+        "note": "Ћиро Трухелка (1865–1942), археолог и етнограф, дугогодишњи сарадник Земаљског музеја у Сарајеву."
+      },
+      {
+        "term": "камилавка",
+        "note": "Камилавка је висока цилиндрична капа православног свештенства и монаштва."
+      },
+      {
+        "term": "књегињи Љубици",
+        "note": "Кнегиња Љубица Вукомановић (1788–1843), супруга кнеза Милоша Обреновића."
+      },
+      {
+        "term": "Кмет је",
+        "note": "Кмет у Кнежевини Србији био је сеоски старешина или локални представник управе, а не феудални кмет у западноевропском смислу."
+      },
+      {
+        "term": "смиљем",
+        "note": "Смиље је мирисна биљка са дуготрајним цветовима, важна у свадбеној симболици и народној ношњи."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "fistan and libade",
+        "note": "The fistan is a long woman's dress, and the libade is a short richly decorated jacket, characteristic of nineteenth-century Serbian urban dress."
+      },
+      {
+        "term": "nahija",
+        "note": "A nahija was an administrative district under Ottoman administration and in the early Principality of Serbia."
+      },
+      {
+        "term": "twenty-kreuzer coin",
+        "note": "The cvanjcik was a silver coin worth twenty kreuzers; the asprica was a small silver coin of Ottoman origin. Both were used in traditional jewellery."
+      },
+      {
+        "term": "zubun",
+        "note": "A zubun is a long, usually sleeveless outer garment in traditional Balkan costume."
+      },
+      {
+        "term": "arshin",
+        "note": "The arshin was a historical unit of length, varying by location and purpose, approximately 68–76 cm."
+      },
+      {
+        "term": "Jadar and Rađevina",
+        "note": "Jadar and Rađevina are neighbouring districts in western Serbia, around Loznica and Krupanj."
+      },
+      {
+        "term": "kokoshnik",
+        "note": "The kokoshnik is a traditional Russian women's ceremonial headdress with several regional forms."
+      },
+      {
+        "term": "Ćiro Truhelka",
+        "note": "Ćiro Truhelka (1865–1942) was an archaeologist and ethnographer long associated with the National Museum in Sarajevo."
+      },
+      {
+        "term": "kamilavka",
+        "note": "A kamilavka is a tall cylindrical hat worn by Orthodox clergy and monastics."
+      },
+      {
+        "term": "Princess Ljubica",
+        "note": "Princess Ljubica Vukomanović (1788–1843) was the wife of Prince Miloš Obrenović."
+      },
+      {
+        "term": "A kmet",
+        "note": "In the Principality of Serbia a kmet was a village elder or local administrative representative, not a feudal serf."
+      },
+      {
+        "term": "everlasting flowers",
+        "note": "Smilje (everlasting flower, traditionally Helichrysum) retains its flowers when dried and is important in bridal ornament and wedding symbolism."
+      }
+    ],
     "id": "T391",
-    "en_path": null,
+    "en_path": "corpus/en/T391.txt",
     "filename": "01 Full texts/Никола Зега — Изобичајене младине капе у Србији.txt",
     "tier": "Core theory",
-    "status": "Complete authorial text in the cited historical edition.",
-    "status_sr": "Целовит ауторски текст према наведеном издању.",
+    "status": "Complete manual collation of all eight printed pages 68–75, five captions and both original author's notes; historical dialect and local dress terminology preserved.",
+    "status_sr": "Целовит ручни препис свих осам страна (68–75), пет легенди и обе изворне фусноте; задржани су историјски језик и локални називи делова ношње.",
     "chronology_label_sr": "1926",
     "chronology_label_en": "1926",
     "chronology_basis": "first edition",
     "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=72",
     "category_en": "Ethnology and folklore",
     "category_latn": "Etnologija i folklor",
-    "category_sr": "Етнологија и фолклор"
+    "category_sr": "Етнологија и фолклор",
+    "source_witness_sha256": "ee15f09b05b13a1bcc3c1f949f0d8ccc4bc905f7039b3737e0f292d297a4fcd2",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "99a9ec8b21d5acb18c657ed20498ca1a29b8b365cea46e88349c49741104a921",
+    "translation_sha256": "3035b7ef18f7a6ae1ebd77cec2e80f6856cfe32c5ab672ad6b4b1c44746ed4b4",
+    "en_sha256": "3035b7ef18f7a6ae1ebd77cec2e80f6856cfe32c5ab672ad6b4b1c44746ed4b4",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "slug": "trojanovic-mijacko",
@@ -52934,36 +53132,108 @@
     ],
     "facsimile_sha256": "a0734bc85d2013680949efb9726bd00c9a7bab16135800a3a5268c92af55326f",
     "sr_path": "corpus/sr/T394.txt",
-    "source_sha256": "711f14c185050f76d6a3e92e07f9738c315a36e727e45b20f8924ba7e994773c",
-    "sha256": "711f14c185050f76d6a3e92e07f9738c315a36e727e45b20f8924ba7e994773c",
-    "words": 4697,
-    "chars": 27411,
+    "source_sha256": "704a5b4ab2b554405674c25b3b81b03610194125e6643f0e304c7f81e9af0d4a",
+    "sha256": "704a5b4ab2b554405674c25b3b81b03610194125e6643f0e304c7f81e9af0d4a",
+    "words": 4684,
+    "chars": 27408,
     "bytes": 48759,
     "acquisition_status": "full_text",
-    "raw_source_kind": "historical_scan_OCR",
+    "raw_source_kind": "Manual collation of historical print facsimile",
     "raw_source_incomplete": false,
     "ocr_uncertain": true,
     "historical_script": false,
-    "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "editorial_status": "historical_scan_collation",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1935. Original publication only; no contemporary editorial material.",
-    "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
-    "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
-    "notes_sr": [],
-    "notes_en": [],
+    "reading_scope_sr": "Целовит препис свих дванаест страна (43–54), три легенде фотографија, ауторског француског резимеа и све три изворне фусноте. Историјски ставови задржани су и контекстуализовани.",
+    "reading_scope": "Complete collation of all 12 original pages 43–54, three photo captions, complete French authorial abstract and all three original author's notes; historical claims preserved and contextualised.",
+    "notes_sr": [
+      {
+        "term": "долихокефале",
+        "note": "Овакво разврставање народа према облику лобање припада историји физичке антропологије. Савремена биолошка антропологија одбацује поделу човечанства на биолошки одвојене расе и расну хијерархију.",
+        "source": "https://bioanth.org/about/aaba-statement-on-race-racism/"
+      },
+      {
+        "term": "Душевно заостале расе",
+        "note": "Тврдња о наводно интелектуалној хијерархији раса изведеној из мерења лобање и мозга одражава предрасуде у науци тог раздобља; није прихваћен научни закључак.",
+        "source": "https://bioanth.org/about/aaba-statement-on-race-racism/"
+      },
+      {
+        "term": "Хипокрит",
+        "note": "Антички текст О ваздуху, водама и местима, поглавље о макрокефалима, износи претпоставку да се наводно наслеђује вештачки измењен облик главе. Та историјска претпоставка није савремено генетичко објашњење.",
+        "source": "https://classics.mit.edu/Hippocrates/airwatpl.14.14.html"
+      },
+      {
+        "term": "монголску мрљу",
+        "note": "Данашњи медицински назив је урођена дермална меланоцитоза. Ради се о уобичајеној пигментацији коже, а не о показатељу степена наводне 'расне примесе'.",
+        "source": "https://www.skinhealthinfo.org.uk/condition/congenital-dermal-melanocytosis/"
+      },
+      {
+        "term": "Мушкобане",
+        "note": "Овде се преносе историјски и стигматизујући називи и представе о женама које не одговарају тадашњим друштвеним нормама. Такви стереотипи нису медицинска или психолошка дијагноза."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "dolichocephalic",
+        "note": "This grouping of peoples by skull shape belongs to the history of physical anthropology. Contemporary biological anthropology rejects biologically discrete human races and racial hierarchies.",
+        "source": "https://bioanth.org/about/aaba-statement-on-race-racism/"
+      },
+      {
+        "term": "Races described as mentally backward",
+        "note": "The purported racial hierarchy of intelligence inferred from cranial or brain measurements reflects prejudices of the period and is not an accepted scientific conclusion.",
+        "source": "https://bioanth.org/about/aaba-statement-on-race-racism/"
+      },
+      {
+        "term": "Hippocrates",
+        "note": "The cited ancient treatise, On Airs, Waters, and Places, discusses the Macrocephali and supposes that an artificially modified head shape can become hereditary. This historical supposition is not a contemporary genetic explanation.",
+        "source": "https://classics.mit.edu/Hippocrates/airwatpl.14.14.html"
+      },
+      {
+        "term": "Mongolian spot",
+        "note": "The current medical term is congenital dermal melanocytosis, a common form of skin pigmentation. It is not a test of the degree of supposed racial admixture.",
+        "source": "https://www.skinhealthinfo.org.uk/condition/congenital-dermal-melanocytosis/"
+      },
+      {
+        "term": "Old Serbia",
+        "note": "Stara Srbija was a historical Serbian geographical expression for parts of the former Ottoman Balkans, particularly Kosovo, Metohija and neighbouring areas; here the specific example is Prizren."
+      },
+      {
+        "term": "Mannish women (muškobane)",
+        "note": "The original uses historical stigmatizing labels and stereotypes about women who departed from the social expectations of the period. These descriptions are not valid medical or psychological diagnoses."
+      },
+      {
+        "term": "seka Persa",
+        "note": "Seka Persa (literally, Sister Persa) and ženski Petko (literally, female Petko) are pejorative Serbian folk expressions for men perceived as insufficiently masculine; the personal names have no specific referents here."
+      },
+      {
+        "term": "1,524 cubic centimetres",
+        "note": "The printed source shows a square symbol before 'cm', although it explicitly discusses volume. Cubic centimetres are the contextually intended unit."
+      }
+    ],
     "id": "T394",
-    "en_path": null,
+    "en_path": "corpus/en/T394.txt",
     "filename": "01 Full texts/Сима Тројановић — Неки проблеми о српском народу.txt",
     "tier": "Core theory",
-    "status": "Complete authorial text in the cited historical edition.",
-    "status_sr": "Целовит ауторски текст према наведеном издању.",
+    "status": "Complete collation of all 12 original pages 43–54, three photo captions, complete French authorial abstract and all three original author's notes; historical claims preserved and contextualised.",
+    "status_sr": "Целовит препис свих дванаест страна (43–54), три легенде фотографија, ауторског француског резимеа и све три изворне фусноте. Историјски ставови задржани су и контекстуализовани.",
     "chronology_label_sr": "1927",
     "chronology_label_en": "1927",
     "chronology_basis": "first edition",
     "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=45",
     "category_en": "Ethnology and folklore",
     "category_latn": "Etnologija i folklor",
-    "category_sr": "Етнологија и фолклор"
+    "category_sr": "Етнологија и фолклор",
+    "source_witness_sha256": "711f14c185050f76d6a3e92e07f9738c315a36e727e45b20f8924ba7e994773c",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "704a5b4ab2b554405674c25b3b81b03610194125e6643f0e304c7f81e9af0d4a",
+    "translation_sha256": "c6fd3b643c5c02049c8d8dcbb4faf1d5de7e82d54c7c11d3ef2488f8405c0317",
+    "en_sha256": "c6fd3b643c5c02049c8d8dcbb4faf1d5de7e82d54c7c11d3ef2488f8405c0317",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "slug": "djordjevic-getingen",
@@ -56271,20 +56541,102 @@
     "pdf_physical_pages": "12,14–24",
     "filename": "corpus/sr/T427.txt",
     "sr_path": "corpus/sr/T427.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T427.txt",
     "words": 3684,
     "chars": 23336,
     "bytes": 42293,
     "sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
     "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
-    "notes_sr": [],
-    "notes_en": [],
+    "notes_sr": [
+      {
+        "term": "Даламберовим једначинама",
+        "note": "Даламберов принцип повезује динамику са формалним условима равнотеже увођењем инерцијалних чланова. Стојановић га овде схвата као пример јединства статике и динамике."
+      },
+      {
+        "term": "маса, нашло се сад да је променљива количина",
+        "note": "Ова формулација припада раном добу релативистичке физике, када је „релативистичка маса“ зависна од брзине била уобичајена. Савремена физика обично користи непроменљиву масу и енергију и импулс зависне од брзине."
+      },
+      {
+        "term": "антренирање етерског флуида",
+        "note": "Хипотеза светлоносног етра и његовог повлачења кретањем материје била је предмет расправе крајем XIX и почетком XX века; у релативистичкој физици није неопходна."
+      },
+      {
+        "term": "хе лијум из радијума",
+        "note": "Рани експерименти радиоактивности повезали су алфа-честице са језгрима хелијума, која носе позитиван набој. Ауторово излагање о негативним шаржама одражава тадашње и делом неусаглашене атомске моделе."
+      },
+      {
+        "term": "Мариот-Гејлисаков гакон",
+        "note": "Историјски назив повезује Бојл–Мариотов закон и температурне гасне законе Геј-Лисака; у идеализованом облику описују односе притиска, запремине и температуре."
+      },
+      {
+        "term": "Карнотов став",
+        "note": "Карноови резултати о топлотним машинама довели су до термодинамичке дефиниције ентропије. Овде аутор излаже сопствену рану статистичку интерпретацију, а не савремено утврђено тврђење да је ентропија нула."
+      },
+      {
+        "term": "Простор и време нису појмови априорни (Кант)",
+        "note": "Стојановић се супротставља Кантовом учењу о простору и времену као априорним формама чулног опажања."
+      },
+      {
+        "term": "закона енергетике",
+        "note": "Енергетика је била широка научно-филозофска оријентација око 1900, нарочито повезана с Вилхелмом Оствалдом, која је настојала да у опису физичких, биолошких и друштвених појава нагласи енергију."
+      },
+      {
+        "term": "промене равнотежних питања",
+        "note": "Препис садржи израз „равнотежних питања“, који је вероватно OCR омашка за „равнотежних стања“. Превод је контекстуалан, а тачно читање остаје за проверу према снимку."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "d'Alembert's equations",
+        "note": "D'Alembert's principle connects dynamics with formal equilibrium conditions by introducing inertial terms. Stojanović uses it as an example of the unity of statics and dynamics."
+      },
+      {
+        "term": "mass, has now been found to be a variable quantity",
+        "note": "This wording belongs to early relativistic physics, when velocity-dependent 'relativistic mass' was common. Contemporary physics usually uses invariant mass and velocity-dependent energy and momentum."
+      },
+      {
+        "term": "entrainment of the ether fluid",
+        "note": "The hypothesis of a luminiferous ether and its entrainment by moving matter was debated in late nineteenth- and early twentieth-century physics; relativistic physics does not require it."
+      },
+      {
+        "term": "helium from radium",
+        "note": "Early experiments on radioactivity identified alpha particles with positively charged helium nuclei. The author's discussion of negative charges reflects early, partly inconsistent atomic models."
+      },
+      {
+        "term": "Mariotte–Gay-Lussac law",
+        "note": "The historical designation associates the Boyle–Mariotte law with Gay-Lussac's temperature-dependent gas laws; in idealised form these govern relations between pressure, volume and temperature."
+      },
+      {
+        "term": "Carnot's proposition",
+        "note": "Carnot's results on heat engines led to the thermodynamic definition of entropy. Here the author develops his own early statistical interpretation, rather than a modern result that entropy is zero."
+      },
+      {
+        "term": "Space and time are not a priori concepts (Kant)",
+        "note": "Stojanović opposes Kant's account of space and time as a priori forms of sensible intuition."
+      },
+      {
+        "term": "laws of energetics",
+        "note": "Energetics was a broad scientific-philosophical orientation around 1900, particularly associated with Wilhelm Ostwald, emphasising energy in accounts of physical, biological and social phenomena."
+      },
+      {
+        "term": "disturbances of equilibrium [reading uncertain]",
+        "note": "The transcription reads 'equilibrium questions', probably an OCR error for 'equilibrium states'. The translation is contextual and the exact reading remains to be checked against the scan."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "category_en": "Philosophy of science and aesthetics",
     "category_latn": "Filozofija nauke i estetika",
-    "category_sr": "Филозофија науке и естетика"
+    "category_sr": "Филозофија науке и естетика",
+    "translation_language": "en",
+    "translation_source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+    "translation_sha256": "cda3e4936b15723815e8a14a4506eb0a0b84aa6628ee90b8bc2e677106b165d5",
+    "en_sha256": "cda3e4936b15723815e8a14a4506eb0a0b84aa6628ee90b8bc2e677106b165d5",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "id": "T428",
@@ -59176,18 +59528,76 @@
     "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/07.pdf",
     "filename": "corpus/sr/T460.txt",
     "sr_path": "corpus/sr/T460.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T460.txt",
     "words": 3755,
     "chars": 25173,
     "bytes": 43035,
     "sha256": "67356510d6ee32b67714e19ae5a6a5bda57dc14d850077ab7106169737b65758",
     "source_sha256": "67356510d6ee32b67714e19ae5a6a5bda57dc14d850077ab7106169737b65758",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "југословенска Академија Наука",
+        "note": "Југославенска академија знаности и умјетности у Загребу (ЈАЗУ) основана је 1866, а „наша Академија“ у тексту означава Српску краљевску академију. Реч „југословенска“ овде не означава државу која још није постојала."
+      },
+      {
+        "term": "припада бар подједнако и Србима и Хрватима",
+        "note": "Ово је Петронијевићево становиште из 1910. о културној и националној припадности Бошковића, рођеног у Дубровачкој републици, а не савремена коначна класификација."
+      },
+      {
+        "term": "називам и реалним тачкама",
+        "note": "У OCR препису стоји „и реалним“, али следећи одломак и контраст са реалним тачкама недвосмислено показују да је смисао „иреалним“. Петронијевић је користио тај термин за недељиви просторни интервал."
+      },
+      {
+        "term": "инконзекутивно-континуираног",
+        "note": "Термини конзекутиван и инконзекутиван припадају Петронијевићевој типологији простора: у првом непосредно суседне тачке немају трећу реалну тачку између себе, у другом између сваке две постоји још једна."
+      },
+      {
+        "term": "Бошковићсвој из Стаја",
+        "note": "Бенедикт Стај (Benedict Stay), дубровачки песник и свештеник, излагао је модерну природну филозофију у латинском дидактичком спеву, са Бошковићевим коментарима."
+      },
+      {
+        "term": "стр. 61—174",
+        "note": "Овај распон у OCR препису вероватно треба читати 61–74, јер следећи одељак почиње на стр. 75. Тачан број треба проверити према штампаном извору."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Yugoslav Academy of Sciences",
+        "note": "The Yugoslav Academy of Sciences and Arts in Zagreb (JAZU) was founded in 1866; 'our Academy' denotes the Serbian Royal Academy. 'Yugoslav' here does not refer to a state, which did not yet exist."
+      },
+      {
+        "term": "belongs at least equally to the Serbs and the Croats",
+        "note": "This is Petronijević's 1910 position on the cultural and national affiliations of Bošković, born in the Republic of Ragusa, rather than a definitive modern classification."
+      },
+      {
+        "term": "I call them irreal points",
+        "note": "The OCR transcription reads 'and real points', but the following paragraph and the contrast with real points clearly indicate 'irreal points'. Petronijević uses the term for an indivisible spatial interval."
+      },
+      {
+        "term": "inconsecutive continuous space",
+        "note": "Consecutive and inconsecutive belong to Petronijević's typology of space. In the former, immediate neighbouring points have no third real point between them; in the latter, there is always another point between any two."
+      },
+      {
+        "term": "Bošković's note in Stay",
+        "note": "Benedict Stay, a Ragusan poet and priest, set out modern natural philosophy in a Latin didactic poem with Bošković's commentaries."
+      },
+      {
+        "term": "pp. 61–174 [page range as transcribed]",
+        "note": "The OCR range probably should read 61–74, because the following section begins on p. 75. The exact number remains to be checked against the print."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
-    "original_language": "sr"
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "67356510d6ee32b67714e19ae5a6a5bda57dc14d850077ab7106169737b65758",
+    "translation_sha256": "874b63725c45aa5e4b7614fa6367d23f92fbaf0e23661993560b596da9b203ba",
+    "en_sha256": "874b63725c45aa5e4b7614fa6367d23f92fbaf0e23661993560b596da9b203ba",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026).",
+    "translation_attribution_sr": "Целовит машински превод на енглески (ChatGPT, 2026).",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "id": "T461",
