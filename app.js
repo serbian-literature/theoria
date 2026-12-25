@@ -2,6 +2,41 @@
 
 const $ = s => document.querySelector(s);
 const main = $('main');
+
+// Record links open independently of the catalogue/search view. Native links preserve
+// keyboard activation and browser modifier/context-menu behaviour.
+function recordRoute(hash){
+ return String(hash||'').match(/^#(delo|pisac|publikacija|pojam|polemika|kategorija|pominjanja|spoljna-dela)\/([^/?#]+)/);
+}
+function shouldOpenRecordLink(a, currentHash=location.hash){
+ if(!a||a.hasAttribute('download')||a.hasAttribute('target')||a.matches('.publication-back,[data-stay-in-tab]'))return false;
+ const target=recordRoute(a.getAttribute('href'));
+ if(!target)return false;
+ const current=recordRoute(currentHash);
+ // Keep same-work reader destinations (e.g. inline passage links) in the current reader.
+ if(target[1]==='delo'&&current?.[1]==='delo'&&target[2]===current[2])return false;
+ return true;
+}
+function prepareRecordLink(a){
+ if(!a||!main.contains(a)||!shouldOpenRecordLink(a))return;
+ a.target='_blank';
+ a.relList.add('noopener');
+}
+function prepareRecordLinks(node){
+ if(node?.nodeType!==1)return;
+ if(node.matches('a[href]'))prepareRecordLink(node);
+ node.querySelectorAll('a[href]').forEach(prepareRecordLink);
+}
+new MutationObserver(records=>{
+ for(const mutation of records){
+  if(mutation.type==='attributes')prepareRecordLink(mutation.target);
+  else mutation.addedNodes.forEach(prepareRecordLinks);
+ }
+}).observe(main,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
+// Also prepare a link before default activation, including author/quote card proxies.
+main.addEventListener('click',e=>prepareRecordLink(e.target.closest('a[href]')),true);
+main.addEventListener('auxclick',e=>prepareRecordLink(e.target.closest('a[href]')),true);
+
 const readStored = (k,fallback) => {try{return JSON.parse(localStorage.getItem(k))??fallback}catch{return fallback}};
 const store = (k,v) => {try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const storedLanguage=readStored('theoria-language','sr-Cyrl');
@@ -1518,7 +1553,7 @@ document.addEventListener('click',e=>{
   const selection=window.getSelection?.();
   if(!selection||selection.isCollapsed){
    const target=passageCard.querySelector('.reference-passage,.passage-click-target');
-   if(target){if(e.ctrlKey||e.metaKey)window.open(target.href,'_blank','noopener');else target.click();return}
+   if(target){prepareRecordLink(target);if(e.ctrlKey||e.metaKey||e.shiftKey)window.open(target.href,'_blank','noopener');else target.click();return}
   }
  }
  const button=e.target.closest('button');
