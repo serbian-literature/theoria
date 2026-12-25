@@ -32820,7 +32820,12 @@
         "term": "p. 205",
         "note": "The reading '205)' in the source transcription may instead represent page 20 followed by the lost reference to note 5. The unplaced note has been retained."
       }
-    ]
+    ],
+    "translation_sha256": "570e71f877378f23b0f80fbbc2642d898f65c2d84f068b56955d9e9af9e71ee1",
+    "en_sha256": "570e71f877378f23b0f80fbbc2642d898f65c2d84f068b56955d9e9af9e71ee1",
+    "translation_source_sha256": "ed5a4a0f68f8b561050d5326e6aa569f595905ef4ca709181916c7676e65089d",
+    "en_words": 4010,
+    "notes_en_count": 9
   },
   {
     "id": "T162",
@@ -36659,7 +36664,12 @@
         "term": "Levač",
         "note": "A historical region of central Serbia, south of the Kragujevac area."
       }
-    ]
+    ],
+    "translation_sha256": "cb08a5b65feb675a51e1848a6c3bf3cd0bdd70f25e24f667d48ddd8bb33d53c4",
+    "en_sha256": "cb08a5b65feb675a51e1848a6c3bf3cd0bdd70f25e24f667d48ddd8bb33d53c4",
+    "translation_source_sha256": "3e442edfae4e8b39458db1b8befba48f7b53af57bdfcecc5cd9983614b7cbfcd",
+    "en_words": 3088,
+    "notes_en_count": 8
   },
   {
     "id": "T139",
