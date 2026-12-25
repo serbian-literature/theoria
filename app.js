@@ -49,6 +49,7 @@ const srLang=()=> 'sr-'+srScript;
 let marks = new Set(readStored('theoria-bookmarks',[]));
 let works=[], externalWorks=[], concepts=[], polemics=[], authorProfiles=[], historicalEvents=[], publications=[], route='dela', key='', query='', category='', renderVersion=0, readerMode='sr';
 let reversedWorks=false, categoryOrder=0;
+let translationFilter='',ocrFilter='';
 let workView='grid',workSort='importance';
 let lastDrawHash=null;
 let aboutSplit=false,corpusStatistics=[];
@@ -202,7 +203,8 @@ const legacyTaxonomy=[
  {id:'@istorija',sr:'Istorija',en:'History',children:['History','Archaeology','Intellectual history','Literary history','Literary history and methodology','History of science and technology']},
  {id:'@prosveta',sr:'Prosvetiteljstvo, obrazovanje i istorija ideja',en:'Enlightenment, education and intellectual history',children:['Education','Enlightenment, philosophy and aesthetics','Enlightenment and poetics','Social and educational thought','Social thought and education','Intellectual history']},
 ];
-const machineWork=w=>/\bAI\b|machine|ChatGPT|машинск|mašinsk/i.test([w.translation_attribution,w.translation_attribution_sr,w.translation_credit_en,w.translation_credit_sr].join(' '));
+const machineWork=w=>/\bAI\b|machine|ChatGPT|машинск|mašinsk|veštačk\p{L}*\s+inteligenc|вештачк\p{L}*\s+интелигенц/iu.test([w.translation_attribution,w.translation_attribution_sr,w.translation_credit_en,w.translation_credit_sr].join(' '));
+const humanTranslationWork=w=>w.historical_translation===true;
 const reviewDocumented=w=>w.translation_status==='reviewed'||w.translation?.status==='reviewed'||w.human_reviewed===true;
 const archiveNumber=n=>new Intl.NumberFormat(en?'en-US':srLang()).format(n);
 const archiveShare=(n,d)=>new Intl.NumberFormat(en?'en-US':srLang(),{style:'percent',maximumFractionDigits:1}).format(d?n/d:0);
@@ -433,7 +435,32 @@ const severeOCR=w=>w.ocr_uncertain!==false&&(w.ocr_severity==='severe'||(w.id===
 const isCurrentDraft=w=>isOCR(w)||isIncomplete(w)||ocrUncertain(w)||severeOCR(w);
 const ocrLabel=w=>severeOCR(w)?t('OCR - teško čitljiv','OCR - difficult to read'):t('OCR - moguće greške','OCR - possible errors');
 const uncertaintyTag=w=>ocrUncertain(w)||severeOCR(w)?'<span class="badge ocr'+(severeOCR(w)?' severe':'')+'">'+esc(ocrLabel(w))+'</span>':'';
-const translationTag=w=>hasAbridgedEdition(w)?'<span class="badge abridged-edition">'+esc(w.translation_scope==='localized_condensation'?t('Prevod sa sažetim odlomcima','Translation with condensed passages'):t('Skraćeno izdanje','Abridged edition'))+'</span>':hasTranslation(w)?'<span class="badge">'+(reviewDocumented(w)?t('Pregledan prevod','Reviewed translation'):machineWork(w)?t('Mašinski prevod','Machine translation'):t('Poreklo prevoda nije navedeno','Translation origin unspecified'))+'</span>':'<span class="badge translation-pending">'+esc(t('Engleski prevod nije dostupan','English translation unavailable'))+'</span>';
+const translationTag=w=>hasAbridgedEdition(w)?'<span class="badge abridged-edition">'+esc(w.translation_scope==='localized_condensation'?t('Prevod sa sažetim odlomcima','Translation with condensed passages'):t('Skraćeno izdanje','Abridged edition'))+'</span>':hasTranslation(w)?'<span class="badge">'+esc(humanTranslationWork(w)&&machineWork(w)?t('Istorijski engleski i mašinski srpski prevod','Historical English and machine Serbian translations'):humanTranslationWork(w)?t('Ljudski prevod','Human translation'):machineWork(w)?(reviewDocumented(w)?t('Mašinski prevod, ljudski pregledan','Human-reviewed machine translation'):t('Mašinski prevod','Machine translation')):reviewDocumented(w)?t('Pregledan prevod, poreklo nije navedeno','Reviewed translation, origin unspecified'):t('Poreklo prevoda nije navedeno','Translation origin unspecified'))+'</span>':'<span class="badge translation-pending">'+esc(t('Engleski prevod nije dostupan','English translation unavailable'))+'</span>';
+function translationMatches(w,filter=translationFilter){
+ const available=hasReaderLanguages(w);
+ if(!filter)return true;
+ if(filter==='none')return !available;
+ if(!available)return false;
+ if(filter==='machine')return machineWork(w);
+ if(filter==='human')return humanTranslationWork(w);
+ if(filter==='unknown')return !machineWork(w)&&!humanTranslationWork(w);
+ if(filter==='abridged')return hasAbridgedEdition(w);
+ if(filter==='reviewed')return reviewDocumented(w);
+ return true;
+}
+function ocrQuality(w){
+ return severeOCR(w)?'severe':ocrUncertain(w)?'possible':'clear';
+}
+const ocrMatches=(w,filter=ocrFilter)=>!filter||ocrQuality(w)===filter;
+function catalogueFilterOptions(kind){
+ if(kind==='translation')return [['',t('Svi statusi prevoda','All translation statuses')],['machine',t('Mašinski prevod','Machine translation')],['human',t('Ljudski prevod','Human translation')],['none',t('Bez prevoda','No translation')],['abridged',t('Skraćeni prevod','Abridged translation')],['unknown',t('Nepoznato poreklo prevoda','Translation origin unknown')],...(works.some(w=>hasReaderLanguages(w)&&reviewDocumented(w))?[['reviewed',t('Ljudski pregledan prevod','Human-reviewed translation')]]:[])];
+ return [['',t('Sve OCR oznake','All OCR statuses')],['clear',t('Bez OCR upozorenja','No OCR warning')],['possible',t('OCR - moguće greške','OCR - possible errors')],['severe',t('OCR - teško čitljiv','OCR - difficult to read')]];
+}
+function catalogueQualityFilter(kind){
+ const disabled=workView==='other',isTranslation=kind==='translation',label=isTranslation?t('Status prevoda','Translation status'):t('OCR oznaka','OCR status'),hint=disabled?t('Filter se odnosi na dela objavljena na sajtu.','This filter applies only to works hosted on the site.'):isTranslation?t('Ljudski prevod znači potvrđen ljudski, npr. istorijski prevod. Delo sa različitim prevodima može pripadati i mašinskoj i ljudskoj grupi.','Human translation means a documented human translation, e.g. a historical one. Works with distinct translations can belong to both machine and human groups.'):t('Bez OCR upozorenja ne znači da je tekst ručno lektorisan.','No OCR warning does not mean that the text was manually proofread.');
+ const selected=disabled?'':isTranslation?translationFilter:ocrFilter;
+ return '<label class="filter quality-filter" title="'+esc(hint)+'">'+icon('filter')+'<select id="'+kind+'-filter" aria-label="'+esc(label)+'"'+(disabled?' disabled':'')+'>'+catalogueFilterOptions(kind).map(([id,name])=>'<option value="'+id+'"'+(selected===id?' selected':'')+'>'+esc(name)+'</option>').join('')+'</select></label>';
+}
 const workStatusTags=w=>uncertaintyTag(w)+translationTag(w);
 const editorialComment=w=>{
  if(hasReadingEdition(w))return t(w.reading_scope_sr||w.editorial_note_sr||'Čitalačko izdanje; opis i izvor dostupni su u podacima o delu.',w.reading_scope||w.editorial_note||'');
@@ -553,12 +580,16 @@ function orderedWorks(arr,mode=workSort){
  const length=(x,y)=>(workOriginalLength(y,stats)??-1)-(workOriginalLength(x,stats)??-1)||name(x,y);
  return [...arr].sort(mode==='author'?name:mode==='title'?tit:mode==='length'?length:(x,y)=>rank(x)-rank(y)||name(x,y));
 }
+function workDirectionOptions(){
+ if(workSort==='length')return [['default',t('Najduža prvo','Longest first')],['reverse',t('Najkraća prvo','Shortest first')]];
+ if(workSort==='importance')return [['default',t('Važnija prvo','More important first')],['reverse',t('Manje važna prvo','Less important first')]];
+ return [['default',en?'A–Z':srScript==='Cyrl'?'А–Ш':'A–Ž'],['reverse',en?'Z–A':srScript==='Cyrl'?'Ш–А':'Ž–A']];
+}
 function workSortControls(){
  const options=workSortOptions();
  if(workView!=='grid')return '';
- const cur=options.find(x=>x[0]===workSort)[1];
- const label=t('Obrni redosled dela','Reverse work order');
- return '<button class="reverse-works" type="button" title="'+label+'" aria-label="'+label+'" aria-pressed="'+reversedWorks+'"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 20V4L2 8m4-4 4 4m8-4v16l-4-4m4 4 4-4"/></svg></button><details class="work-sort"><summary aria-label="'+esc(t('Sortiranje dela','Sort works')+': '+cur)+'" title="'+esc(t('Sortiranje dela','Sort works'))+'"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h15M3 10h12M3 15h8M3 20h5M20 11v8m-3-3 3 3 3-3"/></svg><span>'+esc(cur)+'</span></summary><div class="work-sort-menu" role="group" aria-label="'+t('Sortiranje dela','Sort works')+'">'+options.map(([id,label])=>'<button type="button" data-work-sort="'+id+'" aria-pressed="'+(workSort===id)+'" class="'+(workSort===id?'selected':'')+'">'+esc(label)+'</button>').join('')+'</div></details>';
+ const cur=options.find(x=>x[0]===workSort)[1],dirs=workDirectionOptions(),dir=dirs[reversedWorks?1:0][1],sortTitle=t('Sortiranje dela','Sort works'),directionTitle=t('Redosled','Direction');
+ return '<details class="work-sort work-order-dropdown"><summary aria-label="'+esc(sortTitle+': '+cur+', '+dir)+'" title="'+esc(sortTitle+': '+dir)+'"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h15M3 10h12M3 15h8M3 20h5M20 11v8m-3-3 3 3 3-3"/></svg><span>'+esc(cur)+'</span><span class="sort-direction-indicator" aria-hidden="true">'+(reversedWorks?'↑':'↓')+'</span></summary><div class="work-sort-menu" role="group" aria-label="'+esc(sortTitle)+'"><div role="group" aria-label="'+esc(t('Kriterijum','Criterion'))+'"><div class="sort-group-label">'+t('Kriterijum','Criterion')+'</div>'+options.map(([id,label])=>'<button type="button" data-work-sort="'+id+'" aria-pressed="'+(workSort===id)+'" class="'+(workSort===id?'selected':'')+'">'+esc(label)+'</button>').join('')+'</div><div class="sort-direction-group" role="group" aria-label="'+esc(directionTitle)+'"><div class="sort-group-label">'+directionTitle+'</div>'+dirs.map(([id,label])=>'<button type="button" data-work-direction="'+id+'" aria-pressed="'+((id==='reverse')===reversedWorks)+'" class="'+((id==='reverse')===reversedWorks?'selected':'')+'">'+esc(label)+'</button>').join('')+'</div></div></details>';
 }
 function lengthCardMeta(w){
  if(workSort!=='length'||workView!=='grid')return '';
@@ -606,8 +637,8 @@ function listing(){
   $('.count').textContent='('+ext.length+')';
   const g=$('.grid');g.className='grid other-view';g.innerHTML='<p class="other-catalogue-note">'+esc(otherCatalogueNote())+'</p>'+([...groups].sort(([a],[b])=>a.localeCompare(b,'sr-Latn')).map(([name,rows])=>'<section class="external-author-works"><h3><a href="'+writerHref(name)+'">'+esc(authorLabelByName(name))+'</a></h3>'+externalWorkCards(rows)+'</section>').join('')||none());return;
  }
- const arr=orderedWorks(categoryWorks(category).filter(w=>(route!=='sacuvano'||marks.has(w.id))&&workMatch(w)));
- if(reversedWorks&&workView==='grid') arr.reverse();
+ const arr=orderedWorks(categoryWorks(category).filter(w=>(route!=='sacuvano'||marks.has(w.id))&&workMatch(w)&&translationMatches(w)&&ocrMatches(w)));
+ if(reversedWorks&&workView==='grid'){arr.reverse();if(workSort==='length'){const stats=new Map(corpusStatistics.filter(validCorpusStat).map(x=>[x.id,x]));arr.sort((a,b)=>Number(workOriginalLength(a,stats)===null)-Number(workOriginalLength(b,stats)===null));}}
  $('.count').textContent='('+arr.length+')';
  const grid=$('.grid');grid.className='grid'+(workView==='timeline'?' timeline-view':'');
  grid.innerHTML=(arr.length?(workView==='timeline'?timelineMarkup(arr):arr.map(workCard).join('')):'')||(route==='sacuvano'&&!marks.size?'<p>'+t('Obeležite delo da biste ga ovde sačuvali.','Bookmark a work to save it here.')+'</p>':none());
@@ -629,8 +660,8 @@ function collectionSummary(){
 }
 function home(){
  let saved=route==='sacuvano';if(saved&&workView==='other')workView='grid';
- main.innerHTML=(saved?'':'<section class="hero"><div class="hero-inner wrap"><div class="hero-text"><span class="hero-kicker">'+t('Digitalna čitaonica','Digital reading room')+'</span><h1 class="theoria-wordmark">'+'Theoria'+'</h1><p class="hero-tagline">'+t('Otkrijte teorijsku, kritičku i naučnu prozu','Explore theoretical, critical and scientific prose')+'</p></div>'+homepageArtwork()+'</div></section>'+collectionSummary())+'<section class="wrap section"><div class="line"><h2>'+(saved?t('Sačuvana dela','Saved works'):t('Zbirka dela','Collection'))+'<span class="count"></span></h2><div class="controls">'+searchBox(t('Pretraži dela i pisce...','Search works and writers...'))+'<label class="filter">'+icon('filter')+'<select id="category"'+(workView==='other'?' disabled':'')+' aria-label="'+t('Oblast','Subject')+'"><option value="">'+t('Sve oblasti','All subjects')+'</option>'+categoryFilterOptions()+'</select></label></div></div><div class="work-view-bar">'+worksViewControls()+workSortControls()+'</div><div class="grid"></div>'+'</section>';
- $('#category').value=category;listing();
+ main.innerHTML=(saved?'':'<section class="hero"><div class="hero-inner wrap"><div class="hero-text"><span class="hero-kicker">'+t('Digitalna čitaonica','Digital reading room')+'</span><h1 class="theoria-wordmark">'+'Theoria'+'</h1><p class="hero-tagline">'+t('Otkrijte teorijsku, kritičku i naučnu prozu','Explore theoretical, critical and scientific prose')+'</p></div>'+homepageArtwork()+'</div></section>'+collectionSummary())+'<section class="wrap section"><div class="line collection-line"><h2>'+(saved?t('Sačuvana dela','Saved works'):t('Zbirka dela','Collection'))+'<span class="count"></span></h2><div class="controls">'+searchBox(t('Pretraži dela i pisce...','Search works and writers...'))+'<label class="filter">'+icon('filter')+'<select id="category"'+(workView==='other'?' disabled':'')+' aria-label="'+t('Oblast','Subject')+'"><option value="">'+t('Sve oblasti','All subjects')+'</option>'+categoryFilterOptions()+'</select></label>'+catalogueQualityFilter('translation')+catalogueQualityFilter('ocr')+'</div></div><div class="work-view-bar">'+worksViewControls()+workSortControls()+'</div><div class="grid"></div>'+'</section>';
+ $('#category').value=workView==='other'?'':category;listing();
 }
 // Each excerpt has an explicit source-language marker and links to the complete work.
 function evidenceCard(e){
@@ -1536,7 +1567,7 @@ function draw(){
  home();
 }
 document.addEventListener('input',e=>{if(e.target.id==='q'){query=e.target.value;listing()}});
-document.addEventListener('change',e=>{if(e.target.id==='category'){category=e.target.value;listing()}else if(e.target.id==='reader-chapter-select'&&route==='delo'){const w=byId(key);if(w)goReaderChapter(w,e.target.value)}});
+document.addEventListener('change',e=>{if(e.target.id==='category'){category=e.target.value;listing()}else if(e.target.id==='translation-filter'){translationFilter=e.target.value;listing()}else if(e.target.id==='ocr-filter'){ocrFilter=e.target.value;listing()}else if(e.target.id==='reader-chapter-select'&&route==='delo'){const w=byId(key);if(w)goReaderChapter(w,e.target.value)}});
 document.addEventListener('click',e=>{
  const passageCard=e.target.closest('[data-passage-card]');
  if(passageCard&&!e.target.closest('a,button,input,select,textarea')&&!e.defaultPrevented){
@@ -1551,7 +1582,7 @@ document.addEventListener('click',e=>{
  if(button?.dataset.cite){copyPassageCitation(button);return}
  if(button?.dataset.projectSplit){aboutSplit=button.dataset.projectSplit==='true';draw();$('.project-description')?.scrollIntoView?.({block:'start',behavior:'smooth'});return}
  if(['sr-Cyrl','sr-Latn','en','sr'].includes(button?.dataset.lang)){const next=button.dataset.lang;en=next==='en';if(!en)srScript=next==='sr-Latn'?'Latn':'Cyrl';readerScript='auto';store('theoria-language',uiLang());draw()}
- if(button?.matches('.reverse-works')){reversedWorks=!reversedWorks;button.setAttribute('aria-pressed',reversedWorks);listing();return}
+ if(button?.dataset.workDirection&&['default','reverse'].includes(button.dataset.workDirection)){reversedWorks=button.dataset.workDirection==='reverse';draw();$('.work-order-dropdown summary')?.focus({preventScroll:true});return}
  if(button?.dataset.categoryOrder!==undefined&&['0','1','-1'].includes(button.dataset.categoryOrder)){categoryOrder=Number(button.dataset.categoryOrder);listing();$('.category-sort summary')?.focus({preventScroll:true});return}
  if(button?.dataset.workView&&['grid','timeline','other'].includes(button.dataset.workView)){workView=button.dataset.workView;draw();return}
  if(button?.dataset.workSort&&workSortOptions().some(x=>x[0]===button.dataset.workSort)){reversedWorks=false;workSort=button.dataset.workSort;draw();document.querySelector('.work-sort summary')?.focus();return}
@@ -1564,7 +1595,7 @@ document.addEventListener('click',e=>{
  if(!e.target.closest('.word,#tip'))dismissReaderTip();
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const open=document.querySelector('.work-sort[open]');if(open){open.open=false;open.querySelector('summary')?.focus();return}}if(e.key==='Escape'){$('nav')?.classList.remove('open');$('.mobile')?.setAttribute('aria-expanded','false')}});
-window.addEventListener('hashchange',()=>{query=category='';readerMode='sr';readerScript='auto';aboutSplit=false;draw();scrollTo(0,0)});
+window.addEventListener('hashchange',()=>{query=category=translationFilter=ocrFilter='';readerMode='sr';readerScript='auto';aboutSplit=false;draw();scrollTo(0,0)});
 async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
