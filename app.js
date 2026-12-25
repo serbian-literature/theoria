@@ -640,7 +640,7 @@ function evidenceCard(e){
  const sourceQuote=translated?e.quote_en:e.quote_sr;
  // Omission markers are presentation metadata: the stored quote is an exact source substring.
  const quote=(e['omitted_before_'+language]?'... ':'')+sourceQuote+(e['omitted_after_'+language]?' ...':'');
- return '<article class="evidence passage-card" data-passage-card><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite class="passage-citation"><span class="passage-source"><a class="citation-author" href="'+esc(writerHref(authorKey(w)))+'"><span class="citation-field">'+t('Autor','Author')+': </span>'+esc(authorLabel(w))+'</a><a class="citation-work" href="'+esc(href(w))+'"><span class="citation-field">'+t('Delo','Work')+': </span><i>'+esc(title(w))+'</i></a></span><a class="passage-click-target" href="'+esc(evidencePassageHref(w,language,sourceQuote))+'">'+t('Otvori odlomak','Open passage')+' →</a></cite></article>';
+ return '<article class="evidence passage-card" data-passage-card><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite class="passage-citation"><span class="passage-source"><a class="citation-author" href="'+esc(writerHref(authorKey(w)))+'"><span class="citation-field">'+t('Autor','Author')+': </span>'+esc(authorLabel(w))+'</a><a class="citation-work" href="'+esc(href(w))+'"><span class="citation-field">'+t('Delo','Work')+': </span><i>'+esc(title(w))+'</i></a></span><a class="passage-click-target" href="'+esc(evidencePassageHref(w,language,sourceQuote,e['paragraph_id_'+language]||''))+'">'+t('Otvori odlomak','Open passage')+' →</a></cite></article>';
 }
 function collectionSourcesMarkup(){
  const sourceRows=(collectionSources||[]).map(s=>'<li><div>'+link(s.url,bilingual(s,'name'))+'</div><p>'+esc(bilingual(s,'description'))+'</p></li>').join('');
@@ -1577,8 +1577,8 @@ async function start(){
     try{const response=await fetch(path,{cache:"no-cache"});if(!response.ok)return [];const d=await response.json();return Array.isArray(d)?d.filter(validator):[]}catch{return []}
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics]=await Promise.all([
-    optional('corpus/concepts.json',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261225-0800',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/concepts.json?v=20261225-evidence1',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
+    optional('corpus/polemics.json?v=20261225-evidence1',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
     optional('corpus/authors.json?v=20261225-2112',p=>p&&typeof p.author==='string'),
     optional('corpus/historical-events.json?v=20261225-0800',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json?v=20261225-0800',validPublication),

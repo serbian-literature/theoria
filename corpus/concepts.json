@@ -34,6 +34,24 @@
         "omitted_before_sr": true,
         "omitted_before_en": true,
         "omitted_after_en": true
+      },
+      {
+        "work_id": "T309",
+        "quote_sr": "Једна крв и једна земља! Један народ и једно име! Једна судбина и једна формула за живот! Једна отаџбина и један патриотизам!",
+        "quote_en": "One blood and one land! One people and one name! One destiny and one formula for life! One homeland and one patriotism!",
+        "paragraph_id_sr": "p-1abb2d068a0bd521-1",
+        "source_sha256_sr": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
+        "paragraph_id_en": "p-2a8d39006ea91754-1",
+        "source_sha256_en": "c8b6524d8e5a9f5ba68a031e5e76fa69e94aefb383168000b1d4e6785d1ebf59"
+      },
+      {
+        "work_id": "T380",
+        "quote_sr": "Међутим Срби и Хрвати говоре истим језиком те се на овом темељу не може извршити подела нашег народа у Србе и Хрвате.",
+        "quote_en": "Yet Serbs and Croats speak the same language, and on this basis our people cannot be divided into Serbs and Croats.",
+        "paragraph_id_sr": "p-d66ea4621a859eb7-1",
+        "source_sha256_sr": "e6a6173bd2074b7c3078a04a2d328403b4a56f2aa26495f64a351ad9cd49caf3",
+        "paragraph_id_en": "p-f06a413b3f547301-1",
+        "source_sha256_en": "7b1e3a95bed2060204d9bc35d2a6742aecb1ba2a741b41f7a2a8ad8337e899c6"
       }
     ]
   },
@@ -97,6 +115,26 @@
         "quote_sr": "Како кои зареже перо да пише, онъ већъ одма почне мыслити како ће езыкъ поправляти, а не како ће га учити",
         "quote_en": "As soon as anyone cuts himself a pen with which to write, he starts thinking about how he is going to improve the language, not how he is going to learn it.",
         "omitted_after_sr": true
+      },
+      {
+        "work_id": "T002",
+        "quote_sr": "Али људи који су што учили, и знаду да језик има некаква правила, они већ не могу писати без граматике (већ ако да је који сам граматик): зашто би (као учени људи) све ради да пишу боље него што се говори, па зато језик по својој памети поправљају, а управо кваре и грде",
+        "quote_en": "But men who have undertaken some study and know that language has certain rules can no longer write without a grammar (unless one of them is himself a grammarian), because (as learned men) they all wish to write better than people speak, and accordingly correct the language according to their own judgment, whereas in truth they spoil and disgrace it.",
+        "omitted_after_sr": true,
+        "paragraph_id_sr": "p-ab36b932ed706738-1",
+        "source_sha256_sr": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
+        "paragraph_id_en": "p-d1ae641bfc0a5b79-1",
+        "source_sha256_en": "f4dd2575b63299bd381d37a8029757ac3d51db8f5c106fb3cd4b527015946ce2"
+      },
+      {
+        "work_id": "T037",
+        "quote_sr": "док ми мислимо да језик стварају они\nкоји њиме пишу, књижевници, који имају нове\nпојмове, идеје, преливе и суптилност мисли и\nосећања, и имају да нађу и налазе нове изразе.",
+        "quote_en": "We, on the other hand, think that language is created by those who write in it, men of letters, who have new concepts, ideas, shadings and subtleties of thought and feeling, and who have to find, and do find, new expressions.",
+        "omitted_before_sr": true,
+        "paragraph_id_sr": "p-d167a026fa45638a-1",
+        "source_sha256_sr": "0690a5f12f3ae69876b6d5267793bcae473f01e39becdefb5c504d250dc27724",
+        "paragraph_id_en": "p-fb3d1636cd62ef62-1",
+        "source_sha256_en": "e55729bb36e7a69dde02928a37e688d257ac988c08bed1e5ffec534190a7e8bd"
       }
     ]
   },
@@ -179,6 +217,15 @@
         "quote_en": "scarcely anywhere are there so many and so favourable conditions for a confederation of peoples as in the Balkans.",
         "omitted_before_sr": true,
         "omitted_before_en": true
+      },
+      {
+        "work_id": "T376",
+        "quote_sr": "Угарска само федеративно — са политичком супремацијом мађарског народа постојати може; сваки је други пут наличан на Бахов систем, ма и калајом немачко-мађарске слободе помазан био.",
+        "quote_en": "Hungary can exist only as a federation, with the political supremacy of the Magyar nation; any other course resembles Bach's system, even if coated with the tin plating of German-Magyar liberty.",
+        "paragraph_id_sr": "p-25fc6afc2b2e663c-1",
+        "source_sha256_sr": "8e4e4b3fb4ccf25f174bd0042f28ed5feff09e73f518041c1387df73535d6b77",
+        "paragraph_id_en": "p-6883b9aae8748128-1",
+        "source_sha256_en": "251a3a4c641d6d458daf9fc62ea56283ffbc7d502e3f340795309b0f7e3f381e"
       }
     ]
   },
@@ -253,6 +300,15 @@
         "work_id": "T463",
         "quote_sr": "Чим женскиње буде економски независна личност, она мора бити и правно независна, јер је једно без другог бесмислица.",
         "quote_en": "As soon as woman is economically independent, she must also be legally independent, for the one without the other is absurd."
+      },
+      {
+        "work_id": "T374",
+        "quote_sr": "Модерна је жена самосталан индивидуалитет, коме не треба тек туђи дах, да га дозове и пробуди у живот и свијест, па оне за то и не увехну, када им отмеш тај дах, што им га је случај удахнуо…",
+        "quote_en": "The modern woman is an independent individuality that does not need another's breath to summon and awaken it to life and consciousness; these women therefore do not wither when you take away that breath that chance has breathed into them…",
+        "paragraph_id_sr": "p-5093fb99f970c2d4-1",
+        "source_sha256_sr": "6620c619153dabecd73a14788d8a4008fb31c3750434bfcd016663e65c0337e4",
+        "paragraph_id_en": "p-3fe667e344426db9-1",
+        "source_sha256_en": "14e61b13661556aa6588ab7166d7e98650e0e9aa7c9ad624b3a26e4188273d28"
       }
     ]
   },
@@ -265,6 +321,15 @@
         "work_id": "T256",
         "quote_sr": "Sloboda mišljenja i govora (dakle sloboda štampe i javnih zborova) i sloboda rada i udruživanja — to su prvi i neophodni uslovi za razvitak lične preduzimljivosti građana.",
         "quote_en": "Freedom of thought and speech (hence freedom of the press and of public meetings), and freedom of labour and association—these are the first and indispensable conditions for the development of personal enterprise among the citizens."
+      },
+      {
+        "work_id": "T206",
+        "quote_sr": "Али и данас, кад је радницима признато право удруживања, врше политичке власти над њима и њиховим организацијама различне шиканације, које се противе сваком правном схватању о слободи састајања, удруживања и штампе.",
+        "quote_en": "But even today, when the workers' right to associate is recognized, the political authorities subject them and their organizations to various kinds of harassment contrary to every legal conception of freedom of assembly, association, and the press.",
+        "paragraph_id_sr": "p-02884576b3cb8c66-1",
+        "source_sha256_sr": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
+        "paragraph_id_en": "p-35a0b2af5b6e8fca-1",
+        "source_sha256_en": "ee8bbaf9276acf44e4b0f93747ece615ef40986030e2b28aa7f18e2c18fa0945"
       }
     ]
   },
@@ -277,6 +342,24 @@
         "work_id": "T089",
         "quote_sr": "Оно пак што человјечески ум к совершенству води, то је знање, наука и добродјетељ.",
         "quote_en": "What leads the human mind towards perfection is knowledge, learning and virtue."
+      },
+      {
+        "work_id": "T298",
+        "quote_sr": "Навластито кад је наука с добродетелним животом саједињена, онда се човек може нарећи, колико је могуће, у својем совершенству.",
+        "quote_en": "Especially when learning is united with a virtuous life, a man may then be said to have attained his perfection as far as possible.",
+        "paragraph_id_sr": "p-f126ee428334e613-1",
+        "source_sha256_sr": "b87f94e0c695738d25ac24162c8aa703ab755b5864d015c8be513ad8586c1479",
+        "paragraph_id_en": "p-75365526846056ba-1",
+        "source_sha256_en": "58a8e1bb3712ad61fbd36b836b1bd2bbba4208739033818df306cd889c27feaa"
+      },
+      {
+        "work_id": "T242",
+        "quote_sr": "Умни чловек има природно дар и способност разума, мудрости, свободне воље и добродетељи.",
+        "quote_en": "The rational man has naturally the gift and capacity of reason, wisdom, free will and virtue.",
+        "paragraph_id_sr": "p-bf55843af6686789-1",
+        "source_sha256_sr": "2a0a40ffd4bc0d77d2665434ec5445f7e2d60db984756a90ebf477932ee77bf2",
+        "paragraph_id_en": "p-2a7ce85df4b375a0-1",
+        "source_sha256_en": "3bad079a0cc1c8c3f5134d1dac0b52707dcf759eabf2f3bb5c31bc756650d0e7"
       }
     ]
   },
@@ -295,6 +378,24 @@
         "work_id": "T014",
         "quote_sr": "Укус је резултат личних искустава; јасно је да се лична искуства свих људи не могу потпуно поклапати.",
         "quote_en": "Taste is the result of personal experiences; it is clear that the personal experiences of all people cannot coincide completely."
+      },
+      {
+        "work_id": "T014",
+        "quote_sr": "„Мерила“ по којима су песме одабиране, то су ова три: — песма мора имати емоције, — мора бити јасна, — и мора бити цела лепа.",
+        "quote_en": "The “criteria” by which the poems were selected are these three: a poem must have emotion, must be clear, and must be beautiful in its entirety.",
+        "paragraph_id_sr": "p-fc9dbccbcd00ee44-1",
+        "source_sha256_sr": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+        "paragraph_id_en": "p-592225dda163b1f5-1",
+        "source_sha256_en": "bd2420b148eadcca1ca1e531293da907daa9a17ab86c98bebc64db642cea8092"
+      },
+      {
+        "work_id": "T034",
+        "quote_sr": "У ствари, књижевна критика стоји на среди између уметности и науке, она се у исти мах ослања и на разум и на осећање, због тога је и питање чињенице и питање укуса.",
+        "quote_en": "In reality, literary criticism stands midway between art and science. It rests at once upon reason and upon feeling, and is consequently a question both of fact and of taste.",
+        "paragraph_id_sr": "p-924c954a96b0deb6-1",
+        "source_sha256_sr": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "paragraph_id_en": "p-3eeaa52a89fb4490-1",
+        "source_sha256_en": "7cdd92c9ad6187f8927064626a7c461eda8b4161303eb0a8e2df2d28ec02734d"
       }
     ]
   },
@@ -351,6 +452,24 @@
         "quote_en": "artistic beauty carries more weight than natural beauty in the scientific consideration of aesthetics.",
         "omitted_before_sr": true,
         "omitted_before_en": true
+      },
+      {
+        "work_id": "T386",
+        "quote_sr": "Svi znamo da je istina i ljepota u svijetu svuda jedna te ista, ali znamo i to, da tu istinu i tu ljepotu razni narodi na zemnom krugu različito shvataju i različito izražavaju.",
+        "quote_en": "We all know that truth and beauty are everywhere one and the same, but we also know that various nations around the globe understand and express that truth and beauty differently.",
+        "paragraph_id_sr": "p-08bdecb364839f3e-1",
+        "source_sha256_sr": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
+        "paragraph_id_en": "p-17b56dab60b32a78-1",
+        "source_sha256_en": "b52614fed0e80ddb3470b5ac6d1f981ad9aec901c6fcc551fe94bcb98c53c2dc"
+      },
+      {
+        "work_id": "T034",
+        "quote_sr": "Потпуна и одређена теорија лепог и не постоји, и ко зна да ли ће икада и постојати. Строго узев, ми тачно и не знамо шта је то лепо, из простог разлога што је лепо, као и све наше идеје, у непрестаном мењању, што живи том променом, што је „уметност вечито стварање.“",
+        "quote_en": "There is no complete and determinate theory of the beautiful, and who knows whether one will ever exist. Strictly speaking, we do not even know exactly what beauty is, for the simple reason that beauty, like all our ideas, is in constant flux, lives through that change, and “art is perpetual creation.”",
+        "paragraph_id_sr": "p-6ef7a3cc6d020bda-1",
+        "source_sha256_sr": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "paragraph_id_en": "p-baf4452be1bd845f-1",
+        "source_sha256_en": "7cdd92c9ad6187f8927064626a7c461eda8b4161303eb0a8e2df2d28ec02734d"
       }
     ]
   },
@@ -491,6 +610,462 @@
         "quote_en": "not Old and New Testament but Old and New Covenant.",
         "omitted_before_sr": true,
         "omitted_before_en": true
+      }
+    ]
+  },
+  {
+    "id": "womens-education",
+    "label_sr": "Obrazovanje žena",
+    "label_en": "Women's education",
+    "evidence": [
+      {
+        "work_id": "T375",
+        "quote_sr": "Тежња женскиња за вишим, научним образовањем свакојако је оправдана; али природа је одредила границу, до које оно може ићи, а то тако, да је круг умнога рада, особито научнога, за женскиње мањи, него за мушкиње.",
+        "quote_en": "Women's aspiration towards higher, scholarly education is assuredly justified; but nature has determined its limit, so that the sphere of intellectual labour, especially scholarly labour, is smaller for women than for men.",
+        "paragraph_id_sr": "p-120ad43ef3cf0ef2-1",
+        "source_sha256_sr": "11a2bf20f85f208beec6ac7a03d1dd2ec96ffe3cb896472580d144ffdb30d23f",
+        "paragraph_id_en": "p-c53339110ade2858-1",
+        "source_sha256_en": "893d83734351e4bd8f4416ab787378837813bc429fe074d0faf5580104b93274"
+      },
+      {
+        "work_id": "T463",
+        "quote_sr": "Кад жена добије образовање као и човек, људска снага удвојиће се.",
+        "quote_en": "When woman receives the same education as man, human productive power will be doubled.",
+        "paragraph_id_sr": "p-d7c00d0d9389d8c5-1",
+        "source_sha256_sr": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+        "paragraph_id_en": "p-cf22f6fe2cc85c87-1",
+        "source_sha256_en": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429"
+      },
+      {
+        "work_id": "T374",
+        "quote_sr": "Таква жена способна је за науку, за озбиљан живот и борбу…",
+        "quote_en": "Such a woman is capable of scholarship, of a serious life and struggle…",
+        "paragraph_id_sr": "p-597a86e8c4d18e4c-1",
+        "source_sha256_sr": "6620c619153dabecd73a14788d8a4008fb31c3750434bfcd016663e65c0337e4",
+        "paragraph_id_en": "p-cb293739f6db9fef-1",
+        "source_sha256_en": "14e61b13661556aa6588ab7166d7e98650e0e9aa7c9ad624b3a26e4188273d28"
+      }
+    ]
+  },
+  {
+    "id": "equal-rights",
+    "label_sr": "Ravnopravnost žena",
+    "label_en": "Women's equality",
+    "evidence": [
+      {
+        "work_id": "T463",
+        "quote_sr": "А кад жена буде образована, независна личност као и човек, онда логично сљедује да она има пуно право — и то зактева истински интерес друштва — да она учествује при уређивању свију одношаја у друштву, јер се сви одношаји тичу и ње тако исто као и човека, она мора имати равна права при издавању свију закона земаљски.",
+        "quote_en": "And once woman is an educated, independent person just as man is, it follows logically that she has the full right, and the true interests of society demand it, to take part in regulating all relations in society. For all those relations concern her exactly as they concern man; she must have equal rights in the making of all the laws of the land.",
+        "paragraph_id_sr": "p-930539a780c08d9e-1",
+        "source_sha256_sr": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+        "paragraph_id_en": "p-fa1cf346ad39bfed-1",
+        "source_sha256_en": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429"
+      }
+    ]
+  },
+  {
+    "id": "independent-personality",
+    "label_sr": "Samostalnost ličnosti",
+    "label_en": "Personal independence",
+    "evidence": [
+      {
+        "work_id": "T374",
+        "quote_sr": "Модерна је жена самосталан индивидуалитет, коме не треба тек туђи дах, да га дозове и пробуди у живот и свијест, па оне за то и не увехну, када им отмеш тај дах, што им га је случај удахнуо…",
+        "quote_en": "The modern woman is an independent individuality that does not need another's breath to summon and awaken it to life and consciousness; these women therefore do not wither when you take away that breath that chance has breathed into them…",
+        "paragraph_id_sr": "p-5093fb99f970c2d4-1",
+        "source_sha256_sr": "6620c619153dabecd73a14788d8a4008fb31c3750434bfcd016663e65c0337e4",
+        "paragraph_id_en": "p-3fe667e344426db9-1",
+        "source_sha256_en": "14e61b13661556aa6588ab7166d7e98650e0e9aa7c9ad624b3a26e4188273d28"
+      },
+      {
+        "work_id": "T463",
+        "quote_sr": "Чим женскиње буде економски независна личност, она мора бити и правно независна, јер је једно без другог бесмислица.",
+        "quote_en": "As soon as woman is economically independent, she must also be legally independent, for the one without the other is absurd.",
+        "paragraph_id_sr": "p-930539a780c08d9e-1",
+        "source_sha256_sr": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+        "paragraph_id_en": "p-fa1cf346ad39bfed-1",
+        "source_sha256_en": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429"
+      }
+    ]
+  },
+  {
+    "id": "literary-language-unity",
+    "label_sr": "Jedinstvo književnog jezika",
+    "label_en": "Unity of literary language",
+    "evidence": [
+      {
+        "work_id": "T109",
+        "quote_sr": "Ми, пре свега, не мислимо да се јединству нашега књижевнога језика служи када се овоме дају два имена.",
+        "quote_en": "In the first place, we do not think that the unity of our literary language is served by giving it two names.",
+        "paragraph_id_sr": "p-e0be18740dd3e75f-1",
+        "source_sha256_sr": "7e584c97c5ac87a1a739d6a3924d56429b979d1d2b432e5d071ae015f53c10c3",
+        "paragraph_id_en": "p-43ffd321ceccb7d7-1",
+        "source_sha256_en": "9afd9a917b7aaf6abaf0642f025cd4a7cae74a2a1e04525f795ab9fb75e13330"
+      },
+      {
+        "work_id": "T038",
+        "quote_sr": "Нарочито је било од значаја што су Срби и Хрвати дошли до једног књижевног језика.",
+        "quote_en": "Of particular significance was the fact that Serbs and Croats arrived at a single literary language.",
+        "paragraph_id_sr": "p-ecb8611fb542fad8-1",
+        "source_sha256_sr": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
+        "paragraph_id_en": "p-154d718fda6921b3-1",
+        "source_sha256_en": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+      },
+      {
+        "work_id": "T309",
+        "quote_sr": "Ми не говоримо ни српски ни хрватски него нашки како су то увек називали свој језик умни Дубровчани.",
+        "quote_en": "We speak neither Serbian nor Croatian, but our own tongue, naški, as the wise people of Dubrovnik always called their language.",
+        "paragraph_id_sr": "p-0e21ff0fc6976e38-1",
+        "source_sha256_sr": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
+        "paragraph_id_en": "p-ca2094211ec6732f-1",
+        "source_sha256_en": "c8b6524d8e5a9f5ba68a031e5e76fa69e94aefb383168000b1d4e6785d1ebf59"
+      },
+      {
+        "work_id": "T380",
+        "quote_sr": "Међутим Срби и Хрвати говоре истим језиком те се на овом темељу не може извршити подела нашег народа у Србе и Хрвате.",
+        "quote_en": "Yet Serbs and Croats speak the same language, and on this basis our people cannot be divided into Serbs and Croats.",
+        "paragraph_id_sr": "p-d66ea4621a859eb7-1",
+        "source_sha256_sr": "e6a6173bd2074b7c3078a04a2d328403b4a56f2aa26495f64a351ad9cd49caf3",
+        "paragraph_id_en": "p-f06a413b3f547301-1",
+        "source_sha256_en": "7b1e3a95bed2060204d9bc35d2a6742aecb1ba2a741b41f7a2a8ad8337e899c6"
+      }
+    ]
+  },
+  {
+    "id": "dialect",
+    "label_sr": "Narečje",
+    "label_en": "Dialect",
+    "evidence": [
+      {
+        "work_id": "T002",
+        "quote_sr": "Мени се ни једно ово нарјечије не чини љепше ни милије од другога, него су ми сва три једнака",
+        "quote_en": "None of these dialects seems to me more beautiful or dearer than another; all three are equal to me.",
+        "omitted_after_sr": true,
+        "paragraph_id_sr": "p-a5d5efb1f3b7643d-1",
+        "source_sha256_sr": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
+        "paragraph_id_en": "p-7f66b2ea55a4315c-1",
+        "source_sha256_en": "f4dd2575b63299bd381d37a8029757ac3d51db8f5c106fb3cd4b527015946ce2"
+      },
+      {
+        "work_id": "T038",
+        "quote_sr": "Два најстарија наречја српско-хрватска јесу екавско и икавско, источно и западно. Источним наречјем писани су споменици старе српске књижевности, западним наречјем писане су старе приморске књижевности, и то је био језик народне хрватске цркве. Јужно наречје, јекавско, најмлађе је.",
+        "quote_en": "The two oldest Serbo-Croatian dialects are Ekavian and Ikavian, the Eastern and the Western. The monuments of early Serbian literature were written in the Eastern dialect, the old coastal literatures in the Western dialect, which was also the language of the Croatian national Church. The Southern dialect, Jekavian, is the youngest.",
+        "paragraph_id_sr": "p-91ba72fe316d03f7-1",
+        "source_sha256_sr": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
+        "paragraph_id_en": "p-0768ef8b4dcdba6a-1",
+        "source_sha256_en": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+      }
+    ]
+  },
+  {
+    "id": "truth",
+    "label_sr": "Istina",
+    "label_en": "Truth",
+    "evidence": [
+      {
+        "work_id": "T386",
+        "quote_sr": "Svi znamo da je istina i ljepota u svijetu svuda jedna te ista, ali znamo i to, da tu istinu i tu ljepotu razni narodi na zemnom krugu različito shvataju i različito izražavaju.",
+        "quote_en": "We all know that truth and beauty are everywhere one and the same, but we also know that various nations around the globe understand and express that truth and beauty differently.",
+        "paragraph_id_sr": "p-08bdecb364839f3e-1",
+        "source_sha256_sr": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
+        "paragraph_id_en": "p-17b56dab60b32a78-1",
+        "source_sha256_en": "b52614fed0e80ddb3470b5ac6d1f981ad9aec901c6fcc551fe94bcb98c53c2dc"
+      },
+      {
+        "work_id": "T034",
+        "quote_sr": "Најзад, апсолутна истина и не постоји, она је само конструкција нашега духа, један висок идеал коме ваља тежити и управљати све напоре и борбе поколења̂. Постоје само пролазне, релативне, делимичне, човечанске истине.",
+        "quote_en": "Finally, absolute truth does not exist at all: it is merely a construction of our mind, a lofty ideal toward which all the efforts and struggles of generations should be directed. There are only transient, relative, partial, human truths.",
+        "paragraph_id_sr": "p-1a20180261c9c430-1",
+        "source_sha256_sr": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "paragraph_id_en": "p-28f61d41c385d146-1",
+        "source_sha256_en": "7cdd92c9ad6187f8927064626a7c461eda8b4161303eb0a8e2df2d28ec02734d"
+      },
+      {
+        "work_id": "T473",
+        "quote_sr": "Из интереса се рађају идеје, као и добро из зла, истина из заблуде, слобода из ропства, правда из неправде, закони из безакоња и насиља, — као што је корен свему лепом и добром дубоко у блату и мраку, као што је свима фамилијарним и социјалним светињама основ у животињској природи, у животињским потребама човековим.",
+        "quote_en": "Ideas are born of interests, as good is born of evil, truth of error, freedom of slavery, justice of injustice, laws of lawlessness and violence—just as the root of everything beautiful and good is deep in mud and darkness, just as all family and social sanctities have their foundation in animal nature, in man's animal needs.",
+        "paragraph_id_sr": "p-61f711039ddc3944-1",
+        "source_sha256_sr": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "paragraph_id_en": "p-7dd3c2d5a3f88b77-1",
+        "source_sha256_en": "686379acb169c982df59a1b2192adec983ec4c9496ee0f4e2df619cd94bcc688"
+      }
+    ]
+  },
+  {
+    "id": "modernity",
+    "label_sr": "Modernost",
+    "label_en": "Modernity",
+    "evidence": [
+      {
+        "work_id": "T471",
+        "quote_sr": "Јер ставови: „Бити модеран“ и „Бити савремен“ значе једно те исто.",
+        "quote_en": "For the propositions “To be modern” and “To be contemporary” mean one and the same thing.",
+        "paragraph_id_sr": "p-d294cfccf2567885-1",
+        "source_sha256_sr": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
+        "paragraph_id_en": "p-8f494eb13d5476f0-1",
+        "source_sha256_en": "19b5eccfba7d276157d2b3bedfa5c12cc594ba7d9f5ea31f51d8f3dfb34226a7"
+      }
+    ]
+  },
+  {
+    "id": "individualism",
+    "label_sr": "Individualizam",
+    "label_en": "Individualism",
+    "evidence": [
+      {
+        "work_id": "T471",
+        "quote_sr": "Наше доба карактерише се цртом свога индивидуализма и либерализма, оно је вијек жудње за јачином и пуноћом сопственог, појединачког живота, наша умјетност у основи је умјетност себе, личности, субјективности.",
+        "quote_en": "Our age is characterised by individualism and liberalism. It is an age of yearning for strength and fullness in one's own individual life; our art is fundamentally the art of the self, the personality, subjectivity.",
+        "paragraph_id_sr": "p-a2d178c299fd164a-1",
+        "source_sha256_sr": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
+        "paragraph_id_en": "p-dc337c3bab2acaf0-1",
+        "source_sha256_en": "19b5eccfba7d276157d2b3bedfa5c12cc594ba7d9f5ea31f51d8f3dfb34226a7"
+      }
+    ]
+  },
+  {
+    "id": "decentralisation",
+    "label_sr": "Decentralizacija",
+    "label_en": "Decentralisation",
+    "evidence": [
+      {
+        "work_id": "T415",
+        "quote_sr": "Међутим, децентрализација и парламентаризам механички једно друго допуњују и исправљају.",
+        "quote_en": "Decentralisation and parliamentarism, however, mechanically complement and correct each other.",
+        "paragraph_id_sr": "p-d44953fdae630a84-1",
+        "source_sha256_sr": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
+        "paragraph_id_en": "p-87d8709f163338fc-1",
+        "source_sha256_en": "5e49ba395bff3efbf63abd19d7f50f1393e93aa0bfd032d7d6f8ce3012698464"
+      }
+    ]
+  },
+  {
+    "id": "parliamentarism",
+    "label_sr": "Parlamentarizam",
+    "label_en": "Parliamentarism",
+    "evidence": [
+      {
+        "work_id": "T415",
+        "quote_sr": "Очевидно је да парламентаризам није последња реч демократије. Као што је идеал личне моралне дисциплине владање самим собом, идеал демократске државе је исто тако владање народа самим собом. Он се остварује што непосреднијим учешћем народа у државној управи.",
+        "quote_en": "It is evident that parliamentarism is not the last word in democracy. Just as the ideal of personal moral discipline is self-government, so the ideal of the democratic state is the self-government of the people. It is realised by the most direct participation possible of the people in the administration of the state.",
+        "paragraph_id_sr": "p-18293106b449369e-1",
+        "source_sha256_sr": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
+        "paragraph_id_en": "p-629bbaf7f6e3e65c-1",
+        "source_sha256_en": "5e49ba395bff3efbf63abd19d7f50f1393e93aa0bfd032d7d6f8ce3012698464"
+      }
+    ]
+  },
+  {
+    "id": "limitation-period",
+    "label_sr": "Zastarelost",
+    "label_en": "Limitation period",
+    "evidence": [
+      {
+        "work_id": "T405",
+        "quote_sr": "У свјетовном казненом праву између начина, на које може да престане истрага за један извршени пријеступ или злочин, исто и право на кажњење, признаје се застарјелост, praescriptio temporis, или просто praescriptio, тако да кад прође одређено, законом прописано вријеме, кривица се већ судом не истражује, нити се кривац подвргава казни, те и сама кривица остаје без правних посљедица.",
+        "quote_en": "In secular penal law, among the ways in which the investigation of a committed offence or crime, and likewise the right to punish it, can come to an end, the passage of the limitation period is recognised: praescriptio temporis, or simply praescriptio. Once the specific period of time prescribed by law has elapsed, the offence is no longer investigated by a court, nor is the offender subjected to punishment, so that the offence itself remains without legal consequences.",
+        "paragraph_id_sr": "p-2139eb530fbe3b9c-1",
+        "source_sha256_sr": "f13cd367b3f7bcd4c534d70df2293eb49490d395ff95d3cce8e7a9fc3cf77da9",
+        "paragraph_id_en": "p-4167a40dc72c62cc-1",
+        "source_sha256_en": "decf92bd94c050688eacb49b7c1bb7218cda625d81ad92a8f284ce011aaf528e"
+      }
+    ]
+  },
+  {
+    "id": "judicial-procedure",
+    "label_sr": "Sudski postupak",
+    "label_en": "Judicial procedure",
+    "evidence": [
+      {
+        "work_id": "T406",
+        "quote_sr": "У канонима се осуђује, кад неко без формалнога црквенога суда буде подвргнут некој црквеној казни, и спомињу се изрично епископи, који самолично, и обишавши прописани казнени судски поступак, наложе какву казну, било то свештеницима или свјетовњацима.",
+        "quote_en": "The canons condemn the subjection of anyone to an ecclesiastical penalty without a formal ecclesiastical tribunal, and mention expressly those bishops who personally, bypassing the prescribed criminal judicial procedure, impose some penalty, whether upon priests or laypeople.",
+        "paragraph_id_sr": "p-88f9d91e4a0b6427-1",
+        "source_sha256_sr": "f12394e28bbefa282a19f1b382e4e09bf83a6f16177151e8d8945680f2f6327c",
+        "paragraph_id_en": "p-baad93c2a7dabb3d-1",
+        "source_sha256_en": "61886b5e0a5bda6f6b7a7d3525593f3d143d7d64d1c076cdd82ab0508655e3fc"
+      }
+    ]
+  },
+  {
+    "id": "multi-dimensional-space",
+    "label_sr": "Višedimenzionalni prostor",
+    "label_en": "Multidimensional space",
+    "evidence": [
+      {
+        "work_id": "T436",
+        "quote_sr": "Овом исправком, додуше, начелно није ништа добијено, јер је начелно исправна само тврдња која је спроведена у књизи, а наиме да протежни простор не може премашити известан број димензија.",
+        "quote_en": "Nothing indeed has been gained in principle by this correction, for in principle only the assertion which is carried out in the book is correct, namely that extended space can not exceed a definite number of dimensions.",
+        "paragraph_id_sr": "p-eaa95e70d9d0a94a-1",
+        "source_sha256_sr": "f01a6c47e13e03f542fbd6ed64f1b753f5bd7df85856824b27ffe15c7bd46d49",
+        "paragraph_id_en": "p-6906b251147bddc9-1",
+        "source_sha256_en": "610da279f2ecff4985f912e82fdad64373db9f938ce6c8d5c499cafc6d327007"
+      }
+    ]
+  },
+  {
+    "id": "mathematical-induction",
+    "label_sr": "Matematička indukcija",
+    "label_en": "Mathematical induction",
+    "evidence": [
+      {
+        "work_id": "T439",
+        "quote_sr": "Бесконачан низ појединачних ставова a+1=1+a; a+2=2+a; a+3=3+a; …; a+n=n+a; … представља дакле низ у коме важење сваког следећег става зависи од важења претходног.",
+        "quote_en": "The infinite sequence of individual propositions a+1=1+a; a+2=2+a; a+3=3+a; …; a+n=n+a; … thus represents a series in which the validity of every following proposition depends on the validity of the preceding one.",
+        "paragraph_id_sr": "p-3776fd84c07eaad3-1",
+        "source_sha256_sr": "d30290341de918fd754f54b72fa5440c22cd6c3c05242d14cebfe8ce12498437",
+        "paragraph_id_en": "p-2c28a9278023e944-1",
+        "source_sha256_en": "a6eed05af3b0c3258cb573faceffeb3e357dca3976cf9feffc4a125ad91ed504"
+      }
+    ]
+  },
+  {
+    "id": "karst-underground-courses",
+    "label_sr": "Podzemni tokovi u karstu",
+    "label_en": "Underground courses in karst",
+    "evidence": [
+      {
+        "work_id": "T431",
+        "quote_sr": "Постепено су се развијали све дубљи канали у кречњачкој маси и због тога се постепено на ниже померао или спуштао извор Моравице.",
+        "quote_en": "Increasingly deep channels gradually developed in the limestone mass, and the source of the Moravica accordingly shifted or descended gradually.",
+        "paragraph_id_sr": "p-feb785fa1227e2f6-1",
+        "source_sha256_sr": "6e155ecd277fe7f352c5bea286feba090c089a06da8c749d5c9acd43197cc903",
+        "paragraph_id_en": "p-78adf6c73383335f-1",
+        "source_sha256_en": "cc63005da118f72e490e76b63e1bade778ee1528a65fc30bd7cc9cecb1fa0308"
+      },
+      {
+        "work_id": "T445",
+        "quote_sr": "Питање о поријеклу воде у карсним ријекама и о њиховим подземним токовима моћи ће се рјешити поред осталих и методом испитивања утицаја локалних киша на водена стања у појединим ријекама.",
+        "quote_en": "The question of the origin of the water in karst rivers and their underground courses may be resolved, among other means, by investigating the influence of local rainfall on water levels in individual rivers.",
+        "paragraph_id_sr": "p-755b4454ab94d7d1-1",
+        "source_sha256_sr": "6cd9a8e2a1ea08a6eb48be7cf15888272ad712c44dbd785369da556b15af6657",
+        "paragraph_id_en": "p-ad2fa8cdaf9ab770-1",
+        "source_sha256_en": "98d6635e11dbd311d419f8fa5b6fb39b905b639b6930c92b8561e23a4f179b50"
+      }
+    ]
+  },
+  {
+    "id": "school-church-propaganda",
+    "label_sr": "Školska i crkvena propaganda",
+    "label_en": "School and church propaganda",
+    "evidence": [
+      {
+        "work_id": "T285",
+        "quote_sr": "А осим тога у балканској као и у свакој другој политици не ради само школска и црквена пропаганда. Има ту и других сила, које не само што могу знатно утицати на пропаганду школску и црквену, него јој још могу и правац давати.",
+        "quote_en": "Moreover, in Balkan politics, as in every other kind of politics, school and church propaganda is not the sole operative force. There are other forces there which may not merely influence school and church propaganda considerably, but may even direct its course.",
+        "paragraph_id_sr": "p-e476de2fc072a60b-1",
+        "source_sha256_sr": "8bf7ef8264b974bfc76fdb5131c111aba9680fbfa8711ee0c46904e926477a8f",
+        "paragraph_id_en": "p-bc563b3fe5e573a2-1",
+        "source_sha256_en": "2ba43603781f31b2bb180c4f6b3cbc48d45562a691e16684c6dee4e235fb9d27"
+      }
+    ]
+  },
+  {
+    "id": "workers-insurance",
+    "label_sr": "Zaštita i osiguranje radnika",
+    "label_en": "Workers' protection and insurance",
+    "evidence": [
+      {
+        "work_id": "T191",
+        "quote_sr": "Заслуга је организоване борбе радничке класе што је у стару љуску унесен читав низ најбитнијих одредаба о заштити и осигурању радника, тако да се и ми за судбину Закона о радњама морамо интересовати у најпунијој мери.",
+        "quote_en": "It is thanks to the organized struggle of the working class that a whole series of the most essential provisions for workers' protection and insurance has been inserted into the old shell, so that we too must take the fullest interest in the fate of the Law on Trades.",
+        "paragraph_id_sr": "p-16aa68b6a1b58cc9-1",
+        "source_sha256_sr": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
+        "paragraph_id_en": "p-4e573f24f0b2d8d8-1",
+        "source_sha256_en": "7389543ada058a0719f37da5cf3092ff4c166e6754427c624e55a1fddeddab5d"
+      }
+    ]
+  },
+  {
+    "id": "freedom-of-association",
+    "label_sr": "Sloboda udruživanja",
+    "label_en": "Freedom of association",
+    "evidence": [
+      {
+        "work_id": "T206",
+        "quote_sr": "Али и данас, кад је радницима признато право удруживања, врше политичке власти над њима и њиховим организацијама различне шиканације, које се противе сваком правном схватању о слободи састајања, удруживања и штампе.",
+        "quote_en": "But even today, when the workers' right to associate is recognized, the political authorities subject them and their organizations to various kinds of harassment contrary to every legal conception of freedom of assembly, association, and the press.",
+        "paragraph_id_sr": "p-02884576b3cb8c66-1",
+        "source_sha256_sr": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
+        "paragraph_id_en": "p-35a0b2af5b6e8fca-1",
+        "source_sha256_en": "ee8bbaf9276acf44e4b0f93747ece615ef40986030e2b28aa7f18e2c18fa0945"
+      }
+    ]
+  },
+  {
+    "id": "free-will",
+    "label_sr": "Slobodna volja",
+    "label_en": "Free will",
+    "evidence": [
+      {
+        "work_id": "T242",
+        "quote_sr": "Умни чловек има природно дар и способност разума, мудрости, свободне воље и добродетељи.",
+        "quote_en": "The rational man has naturally the gift and capacity of reason, wisdom, free will and virtue.",
+        "paragraph_id_sr": "p-bf55843af6686789-1",
+        "source_sha256_sr": "2a0a40ffd4bc0d77d2665434ec5445f7e2d60db984756a90ebf477932ee77bf2",
+        "paragraph_id_en": "p-2a7ce85df4b375a0-1",
+        "source_sha256_en": "3bad079a0cc1c8c3f5134d1dac0b52707dcf759eabf2f3bb5c31bc756650d0e7"
+      },
+      {
+        "work_id": "T472",
+        "quote_sr": "13. В. Оу чемусе тай образъ Божій состоитъ?\nО. Оу святыни, правды и премудрости, и свободной воли, оу коима есть созданъ человѣкъ.",
+        "quote_en": "13. Q. In what does that image of God consist?\nA. In holiness, righteousness, wisdom and free will, in which man was created.",
+        "paragraph_id_sr": "p-3c2d1535dc3d179e-1",
+        "source_sha256_sr": "b75928ed3162895400393bf0df88239004ad7e195ea0ec77edcbf57540fd4896",
+        "paragraph_id_en": "p-a0493e20de4a85be-1",
+        "source_sha256_en": "9898ff4d1d0c6cba31d1417beea0a3ce1ff5abd3508c05b88f86d3f02dea5dd6"
+      },
+      {
+        "work_id": "T427",
+        "quote_sr": "Постојање пак воље, као појаве не искључује детерминизам и не треба бркати слободну вољу као нарочиту форму вољних аката за конвенционални морал, са принципом по коме је иста слободна воља условљена нечим што није у нашој власти.",
+        "quote_en": "But the existence of will as a phenomenon does not exclude determinism; free will as a special form of voluntary acts in conventional morality should not be confused with the principle according to which that same free will is conditioned by something that is not in our power.",
+        "paragraph_id_sr": "p-3cb590bf91c7679c-1",
+        "source_sha256_sr": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "paragraph_id_en": "p-a2a4d641cb33a57b-1",
+        "source_sha256_en": "cda3e4936b15723815e8a14a4506eb0a0b84aa6628ee90b8bc2e677106b165d5"
+      }
+    ]
+  },
+  {
+    "id": "physicochemical-life",
+    "label_sr": "Fizičko-hemijsko tumačenje života",
+    "label_en": "Physico-chemical explanation of life",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "Животне (биолошке) појаве су системи тако исто физички, као и свака друга физичка средина.",
+        "quote_en": "Vital (biological) phenomena are physical systems just as much as any other physical medium.",
+        "paragraph_id_sr": "p-c4be67b2ed93912e-1",
+        "source_sha256_sr": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "paragraph_id_en": "p-e9a1661510ea94bc-1",
+        "source_sha256_en": "cda3e4936b15723815e8a14a4506eb0a0b84aa6628ee90b8bc2e677106b165d5"
+      },
+      {
+        "work_id": "T414",
+        "quote_sr": "О животу y овоме смислу знамо поуздано само толико, колико смо y стању да његове манифестације сведемо на физичко-хемијске процесе и на законе, који владају y неорганској природи.",
+        "quote_en": "We know reliably about life in this sense only as much as we are able to reduce its manifestations to physico-chemical processes and to the laws governing inorganic nature.",
+        "paragraph_id_sr": "p-04b91c4bd42a1cad-1",
+        "source_sha256_sr": "e61cd7a51edd66403cf76e6b9c9e482ada0532f4cacdb8181ddd4b57989ceedb",
+        "paragraph_id_en": "p-18fe0d7116f4de29-1",
+        "source_sha256_en": "96180088f7f710be990003ccbf63cae1f42036d8d9cc549a77c172d5c0778431"
+      }
+    ]
+  },
+  {
+    "id": "world-peace",
+    "label_sr": "Svetski mir",
+    "label_en": "World peace",
+    "evidence": [
+      {
+        "work_id": "T188",
+        "quote_sr": "И баш због тога што се грозимо рата који уништава све културне тековине човечанства и што интернационални пролетаријат има интереса у светскоме миру више но ма ко други, јер је тек мир претходни услов за његово корачање ка социјалистичкоме идеалу, српска социјална демократија подиже протест против овог акта анексије",
+        "quote_en": "And precisely because we abhor war, which destroys all the cultural achievements of humanity, and because the international proletariat has a greater interest in world peace than anyone else, since peace is the precondition of its advance towards the socialist ideal, Serbian Social Democracy raises its protest against this act of annexation",
+        "omitted_after_sr": true,
+        "omitted_after_en": true,
+        "paragraph_id_sr": "p-0f5666600493e309-1",
+        "source_sha256_sr": "bbe252583bbb6c65fcab9ae8dd7e4d377822f144a1965ef1caa65ff12379b26f",
+        "paragraph_id_en": "p-051fab04be536d65-1",
+        "source_sha256_en": "1a46b38a1c69ee48f140148e0f8057444e5a7594cc06c6f8a1f4a58741671b5f"
       }
     ]
   }

@@ -615,5 +615,358 @@
         ]
       }
     ]
+  },
+  {
+    "id": "women-scientific-capacity",
+    "title_sr": "Da li su žene jednako sposobne za naučni rad?",
+    "title_en": "Are women equally capable of scholarly work?",
+    "sides": [
+      {
+        "claim_sr": "Prirodne razlike ograničavaju domet naučnog rada žena.",
+        "claim_en": "Natural differences limit the extent of women's scholarly work.",
+        "evidence": [
+          {
+            "work_id": "T375",
+            "quote_sr": "Тежња женскиња за вишим, научним образовањем свакојако је оправдана; али природа је одредила границу, до које оно може ићи, а то тако, да је круг умнога рада, особито научнога, за женскиње мањи, него за мушкиње.",
+            "quote_en": "Women's aspiration towards higher, scholarly education is assuredly justified; but nature has determined its limit, so that the sphere of intellectual labour, especially scholarly labour, is smaller for women than for men.",
+            "paragraph_id_sr": "p-120ad43ef3cf0ef2-1",
+            "source_sha256_sr": "11a2bf20f85f208beec6ac7a03d1dd2ec96ffe3cb896472580d144ffdb30d23f",
+            "paragraph_id_en": "p-c53339110ade2858-1",
+            "source_sha256_en": "893d83734351e4bd8f4416ab787378837813bc429fe074d0faf5580104b93274",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Iskustvo potvrđuje da su žene sposobne za naučni rad.",
+        "claim_en": "Experience confirms that women are capable of scholarly work.",
+        "evidence": [
+          {
+            "work_id": "T463",
+            "quote_sr": "Рекао сам, да је прошло време празног препирања: да ли је жена способна или не као и човек — то је решио опит.",
+            "quote_en": "I said that the time for empty wrangling over whether woman is or is not as capable as man has passed: experiment has settled that.",
+            "paragraph_id_sr": "p-7caf1123196197d7-1",
+            "source_sha256_sr": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+            "paragraph_id_en": "p-114c200a93a46844-1",
+            "source_sha256_en": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429",
+            "direct_author_claim": true
+          },
+          {
+            "work_id": "T374",
+            "quote_sr": "Таква жена способна је за науку, за озбиљан живот и борбу…",
+            "quote_en": "Such a woman is capable of scholarship, of a serious life and struggle…",
+            "paragraph_id_sr": "p-597a86e8c4d18e4c-1",
+            "source_sha256_sr": "6620c619153dabecd73a14788d8a4008fb31c3750434bfcd016663e65c0337e4",
+            "paragraph_id_en": "p-cb293739f6db9fef-1",
+            "source_sha256_en": "14e61b13661556aa6588ab7166d7e98650e0e9aa7c9ad624b3a26e4188273d28",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "women-equal-schooling",
+    "title_sr": "Treba li žene i muškarci da imaju jednako obrazovanje?",
+    "title_en": "Should women and men receive equal education?",
+    "sides": [
+      {
+        "claim_sr": "Devojke po pravilu ne treba da nastave školovanje posle šesnaeste godine.",
+        "claim_en": "As a rule, girls should not continue schooling after age sixteen.",
+        "evidence": [
+          {
+            "work_id": "T375",
+            "quote_sr": "По правилу не би требало да девојка учи школу после своје навршене 16. године.",
+            "quote_en": "As a rule a young woman should not attend school after reaching her sixteenth year.",
+            "paragraph_id_sr": "p-2c24f45d65419974-1",
+            "source_sha256_sr": "11a2bf20f85f208beec6ac7a03d1dd2ec96ffe3cb896472580d144ffdb30d23f",
+            "paragraph_id_en": "p-aca0daef1c174b72-1",
+            "source_sha256_en": "893d83734351e4bd8f4416ab787378837813bc429fe074d0faf5580104b93274",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Jednako obrazovanje povećava društvenu produktivnost; isti školski program priprema žene za univerzitet.",
+        "claim_en": "Equal education increases society's productive power; the same secondary curriculum prepares women for university.",
+        "evidence": [
+          {
+            "work_id": "T463",
+            "quote_sr": "Кад жена добије образовање као и човек, људска снага удвојиће се.",
+            "quote_en": "When woman receives the same education as man, human productive power will be doubled.",
+            "paragraph_id_sr": "p-d7c00d0d9389d8c5-1",
+            "source_sha256_sr": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+            "paragraph_id_en": "p-cf22f6fe2cc85c87-1",
+            "source_sha256_en": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429",
+            "direct_author_claim": true
+          },
+          {
+            "work_id": "T463",
+            "quote_sr": "У Русији постоје женске гимназије с таким истим програмом као и мушке, па с тога Рускиње долазе спремније на универзитет од други народа.",
+            "quote_en": "In Russia there are secondary schools for girls with precisely the same curriculum as those for boys, and for that reason Russian women come to the university better prepared than women of other peoples.",
+            "paragraph_id_sr": "p-c210829a83f09b58-1",
+            "source_sha256_sr": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+            "paragraph_id_en": "p-f183f6a62c0a5a9c-1",
+            "source_sha256_en": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "motherhood-education",
+    "title_sr": "Da li porodične dužnosti sprečavaju ravnopravnost u učenju?",
+    "title_en": "Do family duties preclude equality in education?",
+    "sides": [
+      {
+        "claim_sr": "Dužnosti posle udaje onemogućavaju dovoljan naučni rad.",
+        "claim_en": "Duties after marriage preclude adequate scholarly work.",
+        "evidence": [
+          {
+            "work_id": "T375",
+            "quote_sr": "Најпосле, за рад на научном пољу захтева се много спреме, и та спрема траје тако дуго, да је девојка не може добити у редовним приликама па и ако је изузетно добије, она се не може бавити наукама у довољној мери поред других важнијих дужности, које настају после удадбе, не узимљући у рачун и друге сметње у животу.",
+            "quote_en": "Finally, work in scholarship demands much preparation, and such preparation lasts so long that under ordinary circumstances a young woman cannot obtain it; even if exceptionally she does, she cannot engage sufficiently in scholarship alongside the other, more important duties that arise after marriage, leaving aside the other impediments in life.",
+            "paragraph_id_sr": "p-0feaeb0a68ec1b97-1",
+            "source_sha256_sr": "11a2bf20f85f208beec6ac7a03d1dd2ec96ffe3cb896472580d144ffdb30d23f",
+            "paragraph_id_en": "p-8da5c54750e08b72-1",
+            "source_sha256_en": "893d83734351e4bd8f4416ab787378837813bc429fe074d0faf5580104b93274",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dužnosti majke nisu prepreka izjednačavanju prava žena.",
+        "claim_en": "Maternal duties are no obstacle to women's equal rights.",
+        "evidence": [
+          {
+            "work_id": "T463",
+            "quote_sr": "Сви видимо да обвезаности матере нечине препреку да се изједначе права жена.",
+            "quote_en": "We all see that the duties of a mother do not constitute an obstacle to the equalisation of women's rights.",
+            "paragraph_id_sr": "p-6f0d95ebb8759367-1",
+            "source_sha256_sr": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+            "paragraph_id_en": "p-5daff5559c6b63fc-1",
+            "source_sha256_en": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shared-literary-language",
+    "title_sr": "Da li Srbi i Hrvati imaju zajednički književni jezik?",
+    "title_en": "Do Serbs and Croats have a common literary language?",
+    "sides": [
+      {
+        "claim_sr": "Posebne hrvatske reči pripadaju novom, zasebnom jeziku.",
+        "claim_en": "Specifically Croatian words belong to a new, separate language.",
+        "evidence": [
+          {
+            "work_id": "T109",
+            "quote_sr": "Јер хрватске речи, мислимо оне праве, згољне, хрватске речи, то су стране речи; то нису више речи онога језика што га је Даничић обележавао као хрватски или српски. То су нове речи новог језика, хрватског.",
+            "quote_en": "For Croatian words, by which we mean genuinely and purely Croatian words, are foreign words; they are no longer words belonging to the language that Daničić designated as Croatian or Serbian. They are new words of a new language, Croatian.",
+            "paragraph_id_sr": "p-a1de726dd5637ed2-1",
+            "source_sha256_sr": "7e584c97c5ac87a1a739d6a3924d56429b979d1d2b432e5d071ae015f53c10c3",
+            "paragraph_id_en": "p-0bad4181bb189630-1",
+            "source_sha256_en": "9afd9a917b7aaf6abaf0642f025cd4a7cae74a2a1e04525f795ab9fb75e13330",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Srbi i Hrvati imaju zajednički jezik, bez obzira na njegov naziv.",
+        "claim_en": "Serbs and Croats have a common language, regardless of its name.",
+        "evidence": [
+          {
+            "work_id": "T038",
+            "quote_sr": "Нарочито је било од значаја што су Срби и Хрвати дошли до једног књижевног језика.",
+            "quote_en": "Of particular significance was the fact that Serbs and Croats arrived at a single literary language.",
+            "paragraph_id_sr": "p-ecb8611fb542fad8-1",
+            "source_sha256_sr": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
+            "paragraph_id_en": "p-154d718fda6921b3-1",
+            "source_sha256_en": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692",
+            "direct_author_claim": true
+          },
+          {
+            "work_id": "T380",
+            "quote_sr": "Међутим Срби и Хрвати говоре истим језиком те се на овом темељу не може извршити подела нашег народа у Србе и Хрвате.",
+            "quote_en": "Yet Serbs and Croats speak the same language, and on this basis our people cannot be divided into Serbs and Croats.",
+            "paragraph_id_sr": "p-d66ea4621a859eb7-1",
+            "source_sha256_sr": "e6a6173bd2074b7c3078a04a2d328403b4a56f2aa26495f64a351ad9cd49caf3",
+            "paragraph_id_en": "p-f06a413b3f547301-1",
+            "source_sha256_en": "7b1e3a95bed2060204d9bc35d2a6742aecb1ba2a741b41f7a2a8ad8337e899c6",
+            "direct_author_claim": true
+          },
+          {
+            "work_id": "T309",
+            "quote_sr": "Ми не говоримо ни српски ни хрватски него нашки како су то увек називали свој језик умни Дубровчани.",
+            "quote_en": "We speak neither Serbian nor Croatian, but our own tongue, naški, as the wise people of Dubrovnik always called their language.",
+            "paragraph_id_sr": "p-0e21ff0fc6976e38-1",
+            "source_sha256_sr": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
+            "paragraph_id_en": "p-ca2094211ec6732f-1",
+            "source_sha256_en": "c8b6524d8e5a9f5ba68a031e5e76fa69e94aefb383168000b1d4e6785d1ebf59",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "literary-language-creation",
+    "title_sr": "Da li književni jezik stvara narodni govor ili književnici?",
+    "title_en": "Does vernacular speech or the work of writers shape literary language?",
+    "sides": [
+      {
+        "claim_sr": "Učeni pisci kvare jezik kada ga samovoljno popravljaju mimo govora.",
+        "claim_en": "Learned writers spoil language when they arbitrarily correct it against spoken usage.",
+        "evidence": [
+          {
+            "work_id": "T002",
+            "quote_sr": "Али људи који су што учили, и знаду да језик има некаква правила, они већ не могу писати без граматике (већ ако да је који сам граматик): зашто би (као учени људи) све ради да пишу боље него што се говори, па зато језик по својој памети поправљају, а управо кваре и грде",
+            "quote_en": "But men who have undertaken some study and know that language has certain rules can no longer write without a grammar (unless one of them is himself a grammarian), because (as learned men) they all wish to write better than people speak, and accordingly correct the language according to their own judgment, whereas in truth they spoil and disgrace it.",
+            "omitted_after_sr": true,
+            "paragraph_id_sr": "p-ab36b932ed706738-1",
+            "source_sha256_sr": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
+            "paragraph_id_en": "p-d1ae641bfc0a5b79-1",
+            "source_sha256_en": "f4dd2575b63299bd381d37a8029757ac3d51db8f5c106fb3cd4b527015946ce2",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Književnici stvaraju jezik razvijanjem novih izraza prema novim mislima i osećanjima.",
+        "claim_en": "Writers create language by developing new expressions for new thoughts and feelings.",
+        "evidence": [
+          {
+            "work_id": "T037",
+            "quote_sr": "док ми мислимо да језик стварају они\nкоји њиме пишу, књижевници, који имају нове\nпојмове, идеје, преливе и суптилност мисли и\nосећања, и имају да нађу и налазе нове изразе.",
+            "quote_en": "We, on the other hand, think that language is created by those who write in it, men of letters, who have new concepts, ideas, shadings and subtleties of thought and feeling, and who have to find, and do find, new expressions.",
+            "omitted_before_sr": true,
+            "paragraph_id_sr": "p-d167a026fa45638a-1",
+            "source_sha256_sr": "0690a5f12f3ae69876b6d5267793bcae473f01e39becdefb5c504d250dc27724",
+            "paragraph_id_en": "p-fb3d1636cd62ef62-1",
+            "source_sha256_en": "e55729bb36e7a69dde02928a37e688d257ac988c08bed1e5ffec534190a7e8bd",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beauty-universal-relative",
+    "title_sr": "Da li je lepota univerzalna ili istorijski promenljiva?",
+    "title_en": "Is beauty universal or historically changing?",
+    "sides": [
+      {
+        "claim_sr": "Lepota je svuda ista, ali je narodi različito shvataju i izražavaju.",
+        "claim_en": "Beauty is everywhere the same, but peoples understand and express it differently.",
+        "evidence": [
+          {
+            "work_id": "T386",
+            "quote_sr": "Svi znamo da je istina i ljepota u svijetu svuda jedna te ista, ali znamo i to, da tu istinu i tu ljepotu razni narodi na zemnom krugu različito shvataju i različito izražavaju.",
+            "quote_en": "We all know that truth and beauty are everywhere one and the same, but we also know that various nations around the globe understand and express that truth and beauty differently.",
+            "paragraph_id_sr": "p-08bdecb364839f3e-1",
+            "source_sha256_sr": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
+            "paragraph_id_en": "p-17b56dab60b32a78-1",
+            "source_sha256_en": "b52614fed0e80ddb3470b5ac6d1f981ad9aec901c6fcc551fe94bcb98c53c2dc",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Lepo se stalno menja, pa ne postoji potpuna i određena teorija lepote.",
+        "claim_en": "Beauty is in constant flux, so there is no complete and determinate theory of it.",
+        "evidence": [
+          {
+            "work_id": "T034",
+            "quote_sr": "Потпуна и одређена теорија лепог и не постоји, и ко зна да ли ће икада и постојати. Строго узев, ми тачно и не знамо шта је то лепо, из простог разлога што је лепо, као и све наше идеје, у непрестаном мењању, што живи том променом, што је „уметност вечито стварање.“",
+            "quote_en": "There is no complete and determinate theory of the beautiful, and who knows whether one will ever exist. Strictly speaking, we do not even know exactly what beauty is, for the simple reason that beauty, like all our ideas, is in constant flux, lives through that change, and “art is perpetual creation.”",
+            "paragraph_id_sr": "p-6ef7a3cc6d020bda-1",
+            "source_sha256_sr": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+            "paragraph_id_en": "p-baf4452be1bd845f-1",
+            "source_sha256_en": "7cdd92c9ad6187f8927064626a7c461eda8b4161303eb0a8e2df2d28ec02734d",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "truth-universal-relative",
+    "title_sr": "Postoji li apsolutna istina?",
+    "title_en": "Does absolute truth exist?",
+    "sides": [
+      {
+        "claim_sr": "Istina je svuda jedna te ista; njeno shvatanje i izražavanje se razlikuju.",
+        "claim_en": "Truth is everywhere one and the same; its understanding and expression differ.",
+        "evidence": [
+          {
+            "work_id": "T386",
+            "quote_sr": "Svi znamo da je istina i ljepota u svijetu svuda jedna te ista, ali znamo i to, da tu istinu i tu ljepotu razni narodi na zemnom krugu različito shvataju i različito izražavaju.",
+            "quote_en": "We all know that truth and beauty are everywhere one and the same, but we also know that various nations around the globe understand and express that truth and beauty differently.",
+            "paragraph_id_sr": "p-08bdecb364839f3e-1",
+            "source_sha256_sr": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
+            "paragraph_id_en": "p-17b56dab60b32a78-1",
+            "source_sha256_en": "b52614fed0e80ddb3470b5ac6d1f981ad9aec901c6fcc551fe94bcb98c53c2dc",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Apsolutna istina ne postoji; postoje samo relativne, ljudske istine.",
+        "claim_en": "Absolute truth does not exist; there are only relative human truths.",
+        "evidence": [
+          {
+            "work_id": "T034",
+            "quote_sr": "Најзад, апсолутна истина и не постоји, она је само конструкција нашега духа, један висок идеал коме ваља тежити и управљати све напоре и борбе поколења̂. Постоје само пролазне, релативне, делимичне, човечанске истине.",
+            "quote_en": "Finally, absolute truth does not exist at all: it is merely a construction of our mind, a lofty ideal toward which all the efforts and struggles of generations should be directed. There are only transient, relative, partial, human truths.",
+            "paragraph_id_sr": "p-1a20180261c9c430-1",
+            "source_sha256_sr": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+            "paragraph_id_en": "p-28f61d41c385d146-1",
+            "source_sha256_en": "7cdd92c9ad6187f8927064626a7c461eda8b4161303eb0a8e2df2d28ec02734d",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "annexation-1908-response",
+    "title_sr": "Odgovor na aneksiju Bosne i Hercegovine 1908. godine: sila ili međunarodni protest?",
+    "title_en": "Responding to the 1908 annexation of Bosnia and Herzegovina: force or international protest?",
+    "sides": [
+      {
+        "claim_sr": "Srpsko pitanje mora se rešiti silom.",
+        "claim_en": "The Serbian question must be resolved by force.",
+        "evidence": [
+          {
+            "work_id": "T345",
+            "quote_sr": "Српски се проблем мора решити силом.",
+            "paragraph_id_sr": "p-6804c52152e212e3-1",
+            "source_sha256_sr": "22202eab63c40ada86ddfd0d459ce7acb9a4bc97bec205ecac27c0dbfc9e0ed9",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Protiv aneksije treba protestovati u interesu međunarodnog mira.",
+        "claim_en": "Annexation should be opposed by protest in the interest of international peace.",
+        "evidence": [
+          {
+            "work_id": "T188",
+            "quote_sr": "И баш због тога што се грозимо рата који уништава све културне тековине човечанства и што интернационални пролетаријат има интереса у светскоме миру више но ма ко други, јер је тек мир претходни услов за његово корачање ка социјалистичкоме идеалу, српска социјална демократија подиже протест против овог акта анексије",
+            "quote_en": "And precisely because we abhor war, which destroys all the cultural achievements of humanity, and because the international proletariat has a greater interest in world peace than anyone else, since peace is the precondition of its advance towards the socialist ideal, Serbian Social Democracy raises its protest against this act of annexation",
+            "omitted_after_sr": true,
+            "omitted_after_en": true,
+            "paragraph_id_sr": "p-0f5666600493e309-1",
+            "source_sha256_sr": "bbe252583bbb6c65fcab9ae8dd7e4d377822f144a1965ef1caa65ff12379b26f",
+            "paragraph_id_en": "p-051fab04be536d65-1",
+            "source_sha256_en": "1a46b38a1c69ee48f140148e0f8057444e5a7594cc06c6f8a1f4a58741671b5f",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]
