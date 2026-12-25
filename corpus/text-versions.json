@@ -1531,9 +1531,9 @@
     "work_id": "T033",
     "lang": "sr",
     "path": "corpus/sr_reading/T033.txt",
-    "commit": "f3d2bd057566053d6361695015285696e5dab705",
-    "sha256": "62e60a91b4f17b4b10c91db4415c8f7164ae4a70e2da9776e5a209e64c3133d1",
-    "blob_sha": "e5e6d946e1cab76c4443fd5a7ca9ed471add8bdb"
+    "commit": "7eceb89c22d3254705a27687f30634490adee675",
+    "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+    "blob_sha": "3f54b6727ec45b485e738db25a378673ee4bc9ca"
   },
   {
     "work_id": "T216",

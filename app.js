@@ -781,7 +781,7 @@ async function readChapterFile(w,chapter,lang){
  }).catch(e=>{chapterFiles.delete(k);throw e}));
  return chapterFiles.get(k);
 }
-function chapterLabel(chapter){if(en)return chapter.title_en;const x=chapter.title_sr,m=x.match(/^([IVXLCDM]{1,8}\.?(?:\s+))(.*)$/s);return m?m[1]+displaySr(m[2]):displaySr(x);}
+function chapterLabel(chapter){if(en)return chapter.title_en;const x=chapter.title_sr,roman=x.match(/^((?:Глава|Књига)\s+)([IVXLCDM]{1,8})(.*)$/s);if(roman)return displaySr(roman[1])+roman[2]+displaySr(roman[3]);const m=x.match(/^([IVXLCDM]{1,8}\.?(?:\s+))(.*)$/s);return m?m[1]+displaySr(m[2]):displaySr(x);}
 function selectedChapterParam(){return new URLSearchParams((location.hash.split('?')[1]||'')).get('chapter');}
 function goReaderChapter(w,id){
  if(!/^c[0-9]+$/.test(id))return;
@@ -1543,7 +1543,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261225-ocr1',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261225-ocr2',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.map(w=>({...w,category:aliases[w.category]||w.category})).filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
