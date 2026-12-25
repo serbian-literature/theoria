@@ -32742,8 +32742,8 @@
     "bytes": 31275,
     "sha256": "ed5a4a0f68f8b561050d5326e6aa569f595905ef4ca709181916c7676e65089d",
     "sr_path": "corpus/sr/T152.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T152.txt",
+    "translation_status": "complete",
     "source_sha256": "7db389d1fc3c906a9818ea62c259399d285ce039c5da20fa3055effc3b85c4b3",
     "editorial_status": "contextual_ocr_correction_pass",
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
@@ -32779,7 +32779,48 @@
     "source_colophon_display_en": "Prilozi za književnost, jezik, istoriju i folklor, III, 1923, pp. 123–132.",
     "category_en": "Folklore, myth, religious theory",
     "category_latn": "Folklor, mit i teorija religije",
-    "category_sr": "Фолклор, мит и теорија религије"
+    "category_sr": "Фолклор, мит и теорија религије",
+    "title_en": "Christmas Straw",
+    "translation_attribution": "Machine translation by ChatGPT of the complete cited Serbian text, including the author's notes.",
+    "translation_attribution_sr": "Mašinski prevod celovitog navedenog srpskog teksta i autorovih napomena izradio je ChatGPT.",
+    "notes_en": [
+      {
+        "term": "The Mountain Wreath",
+        "note": "Petar II Petrović Njegoš's verse drama Gorski vijenac (1847), a central work of Serbian and Montenegrin literature."
+      },
+      {
+        "term": "SEZ",
+        "note": "Srpski etnografski zbornik, the Serbian Ethnographic Collection published by the Serbian Royal Academy."
+      },
+      {
+        "term": "GNČ",
+        "note": "Godišnjica Nikole Čupića, an important Serbian scholarly periodical (1877–1941)."
+      },
+      {
+        "term": "slava",
+        "note": "A family's annual patron-saint feast, a distinctive Serbian Orthodox tradition. Čajkanović interprets it here in connection with the ancestral cult."
+      },
+      {
+        "term": "družičalo",
+        "note": "A spring commemoration of the dead, also known in parts of Serbia as Pobusani ponedeljak, generally observed on the Monday after Thomas Sunday."
+      },
+      {
+        "term": "Kumovska Slama",
+        "note": "A traditional Serbian name for the Milky Way, literally 'the godfather's straw'."
+      },
+      {
+        "term": "theoxenia",
+        "note": "A ritual meal offered to divine guests, known from ancient Greek religion."
+      },
+      {
+        "term": "forty-day memorial",
+        "note": "The Orthodox practice of commemorating the dead forty days after death."
+      },
+      {
+        "term": "p. 205",
+        "note": "The reading '205)' in the source transcription may instead represent page 20 followed by the lost reference to note 5. The unplaced note has been retained."
+      }
+    ]
   },
   {
     "id": "T162",
