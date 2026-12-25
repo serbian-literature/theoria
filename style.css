@@ -705,3 +705,12 @@ header .portal-return{padding-top:.42rem;padding-bottom:.12rem;line-height:1.2}h
 /* Illuminated portal initial, tinted for this collection. */
 header .brand::before{--initial:url("initial.svg");width:36px;height:42px;flex:0 0 36px;border:0;border-radius:0;box-shadow:none;background:transparent var(--initial) center/contain no-repeat}
 @media(max-width:760px){header .brand::before{width:29px;height:34px;flex-basis:29px}}
+.archive-context{font:400 .93rem/1.55 Lora,Georgia,serif;margin:1.2rem auto 1.6rem;max-width:1190px;color:inherit;overflow-wrap:anywhere}
+.archive-context p{margin:.6rem 0}
+.archive-context summary{cursor:pointer;font-weight:600}
+.archive-context details{border-block:1px solid var(--line,#d8cbbb);padding:.75rem 0;margin-top:.8rem}
+.start-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem;margin:1rem 0}
+.start-paths a{padding:1rem 1.1rem;color:inherit;text-decoration:none;border:1px solid var(--line,#d8cbbb);border-top:3px solid var(--accent,#41654b);background:#fffdf8;font-size:.9rem;line-height:1.5}
+.start-paths a:hover,.start-paths a:focus-visible{background:#f3eee4}
+.start-paths strong{display:block;font-size:1.04rem;margin-bottom:.3rem}
+@media(max-width:740px){.start-paths{grid-template-columns:1fr;gap:.45rem}.start-paths a{padding:.65rem .9rem}}
