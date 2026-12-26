@@ -4,7 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Theoria — дигитална читаоница теоријске, критичке и научне прозе српских писаца.">
-  <title>Theoria — Теоријска, критичка и научна проза</title>
+  <style id="sl-screen">
+html.sl-wait,html.sl-wait body{background:#41654b!important}
+html.sl-wait body>*:not(#sl-loader){visibility:hidden!important}
+#sl-loader{display:none}
+.sl-wait #sl-loader{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:1.3rem;background:#41654b;z-index:2147483647;isolation:isolate;color:#fff;text-align:center;font:16px/1.5 Georgia,serif}
+#sl-loader img{display:block;width:clamp(78px,17vmin,140px);height:auto;aspect-ratio:1;object-fit:fill;scale:1.16775 1;animation:sl-leap 1.75s cubic-bezier(.4,0,.3,1) infinite;box-shadow:0 6px 18px #0003}
+#sl-loader .sl-status{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#sl-loader button{font:inherit;background:transparent;color:inherit;border:1px solid;padding:.5em 1em;cursor:pointer}
+#sl-loader [hidden]{display:none!important}
+@keyframes sl-leap{0%{transform:translateY(0) rotate(0)}12%{transform:translateY(5%) scale(1.04,.96)}44%{transform:translateY(-36%) rotate(185deg)}73%{transform:translateY(0) rotate(360deg) scale(1.05,.95)}86%{transform:translateY(-7%) rotate(360deg)}100%{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#sl-loader img{animation:none}}
+</style>
+<link rel="preload" as="image" href="/sl-theoria.svg">
+<script>document.documentElement.classList.add('sl-wait')</script>
+<title>Theoria — Теоријска, критичка и научна проза</title>
 <link rel="icon" type="image/svg+xml" href="initial.svg?v=6">
   <link rel="stylesheet" href="style.css?v=20261226-dual-reader1">
   <link rel="stylesheet" href="search.css?v=20261225-0155">
@@ -25,5 +39,50 @@
   <header></header>
   <main><noscript>За читаоницу је потребан JavaScript. / The reading room requires JavaScript. <a href="corpus/catalogue.json">Каталог / Catalogue</a>.</noscript></main>
   <footer></footer>
+<div id="sl-loader" role="status"><img src="/sl-theoria.svg" alt=""><span class="sl-status">Учитавање… / Loading…</span><button hidden type="button">Понови учитавање / Retry</button></div>
+<script>
+(()=>{
+const html=document.documentElement,root=document.querySelector('main'),screen=document.getElementById('sl-loader'),retry=screen.querySelector('button');
+let serial=0,timer,waiting=true,changed=false,frame=0;
+retry.onclick=()=>location.reload();
+function begin(){
+ waiting=true;changed=false;serial++;clearTimeout(timer);
+ html.classList.add('sl-wait');document.body.setAttribute('aria-busy','true');retry.hidden=true;
+ timer=setTimeout(()=>{retry.hidden=false},25000);
+}
+const busyText=/^(?:учитава(?:ње|м)|učitava(?:nje|m)|loading)(?:\s|…|\.|$)/i;
+function busy(){
+ if(root.querySelector('[aria-busy="true"]:not([hidden])'))return true;
+ for(const el of root.querySelectorAll('.loading,[role="status"],#text-body,#v2-text-body,.hero p,main > p')){
+  if(!el.closest('[hidden]')&&busyText.test(el.textContent.trim().slice(0,80)))return true;
+ }
+ return !root.firstElementChild&&!root.textContent.trim();
+}
+function check(){
+ frame=0;
+ if(!waiting||!changed||busy())return;
+ const token=serial;
+ requestAnimationFrame(()=>{
+  if(!waiting||token!==serial||busy())return;
+  waiting=false;clearTimeout(timer);document.body.removeAttribute('aria-busy');html.classList.remove('sl-wait');
+ });
+}
+function inspect(){
+ if(!waiting&&busy())begin();
+ if(!waiting)return;
+ changed=true;
+ if(!frame)frame=requestAnimationFrame(check);
+}
+new MutationObserver(inspect).observe(root,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','aria-busy']});
+addEventListener('hashchange',()=>{
+ if(location.hash.includes('/p-')||location.hash==='#main')return;
+ begin();
+ // A change of anchor within an already rendered reader needs no new data.
+ if(!/^#prilog\//.test(location.hash))requestAnimationFrame(()=>{if(waiting&&!changed&&!busy())inspect()});
+},true);
+addEventListener('pageshow',e=>{if(e.persisted)inspect()});
+begin();
+})();
+</script>
 </body>
 </html>
