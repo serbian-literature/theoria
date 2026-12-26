@@ -1,0 +1,129 @@
+{
+  "source_id": "T457",
+  "raw_source_sha256": "3b555845e42dd6d0636bcdeb7bf33a1d96d6dbc61175d9073c9bb7867208c491",
+  "corrected_reading_sha256": "af6564bdcecc8d9358798926dff3fef352a03cef6cd2967f2dc0d3a8f93a7273",
+  "facsimile_sha256": "1160b3ab835a5ad40466ca9b7954a836c12fd8de53985e4ee7976d74b03a8a92",
+  "source_original_blocks": 59,
+  "source_reading_blocks": 20,
+  "changes": [
+    {
+      "type": "join_page_blocks",
+      "source_blocks": [
+        2,
+        3
+      ],
+      "verification": "source paragraph continuity and scan"
+    },
+    {
+      "type": "join_page_blocks",
+      "source_blocks": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "verification": "source paragraph continuity and scan"
+    },
+    {
+      "type": "repair_page_split",
+      "old": "твр- ( ђењу",
+      "new": "тврђењу",
+      "printed_pages": [
+        46,
+        47
+      ]
+    },
+    {
+      "type": "join_page_blocks",
+      "source_blocks": [
+        24,
+        25
+      ],
+      "verification": "source paragraph continuity and scan"
+    },
+    {
+      "type": "join_page_blocks",
+      "source_blocks": [
+        27,
+        28
+      ],
+      "verification": "source paragraph continuity and scan"
+    },
+    {
+      "type": "join_page_blocks",
+      "source_blocks": [
+        30,
+        32
+      ],
+      "verification": "source paragraph continuity and scan"
+    },
+    {
+      "type": "join_page_blocks",
+      "source_blocks": [
+        34,
+        35
+      ],
+      "verification": "source paragraph continuity and scan"
+    },
+    {
+      "type": "remove_library_stamp",
+      "source_block": 36,
+      "exact_raw": "ДАР ИН ЕРИ НАНЕТИ ГРАДСКА 5 ЊРАДСЈЕ и ПЕСНОВАЦ ] ",
+      "printed_page": 61
+    },
+    {
+      "type": "join_page_blocks",
+      "source_blocks": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "verification": "source paragraph continuity and scan"
+    },
+    {
+      "type": "repair_page_split",
+      "old": "при- рода",
+      "new": "природа",
+      "printed_page": 64
+    },
+    {
+      "type": "remove_nonauthorial_OCR_row",
+      "source_block": 31,
+      "exact_raw": "> 77 70 А АНА АИНУ НННП ЈА АИНУ",
+      "printed_pages": [
+        53,
+        54
+      ],
+      "verification": "p54 begins астронома, continuing prior sentence; row is not part of authorial body"
+    }
+  ],
+  "scope": "Format and exact source scan-checked page continuity; no general word-level proofreading claim. Original OCR remains available unchanged; still requires OCR caution."
+}

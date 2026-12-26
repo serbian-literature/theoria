@@ -39345,8 +39345,8 @@
     "bytes": 66335,
     "sha256": "0b4c4532e3f0aef3acaca6d3e8f1590d23d3fc0177524295992f1770ba792fe5",
     "sr_path": "corpus/sr/T155.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T155.txt",
+    "translation_status": "complete",
     "source_sha256": "80aa83e1ddfc7aeb43c6cc9f123989dca2bc822897114b888e1a6ae256e0fbfc",
     "editorial_status": "contextual_ocr_correction_pass",
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
@@ -39382,7 +39382,57 @@
     "source_colophon_display_en": "Srpski književni glasnik, new series IX, 1923, pp. 268–284.",
     "category_en": "Folklore, myth, religious theory",
     "category_latn": "Folklor, mit i teorija religije",
-    "category_sr": "Фолклор, мит и теорија религије"
+    "category_sr": "Фолклор, мит и теорија религије",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "0b4c4532e3f0aef3acaca6d3e8f1590d23d3fc0177524295992f1770ba792fe5",
+    "translation_source_raw_sha256": "0b4c4532e3f0aef3acaca6d3e8f1590d23d3fc0177524295992f1770ba792fe5",
+    "translation_sha256": "fe3e082df4c6b51aa71575d4456acda6c3e5f7da983a097822467a7892c047ed",
+    "en_sha256": "fe3e082df4c6b51aa71575d4456acda6c3e5f7da983a097822467a7892c047ed",
+    "translation_word_count": 7414,
+    "translation_paragraph_count": 65,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including all original authorial notes; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући све изворне ауторове напомене; без независне људске редактуре.",
+    "translation_quality_note": "Complete direct AI translation of 1923 authorial study, source page fragmentation rejoined; all five author footnote anchors/definitions retained, including verbatim historical references and separately identified belief/ritual description. No independent human review.",
+    "ocr_uncertain": true,
+    "title_en": "The Killing of Vampires",
+    "notes_en": [
+      {
+        "term": "vukodlak",
+        "note": "In Vuk Karadžić's Dictionary the South Slav term vukodlak includes the revenant usually called a vampire, not simply the modern English werewolf."
+      },
+      {
+        "term": "Tupanari",
+        "note": "A village in the Vlasenica area of eastern Bosnia. The 1923 newspaper account reports a grave desecration motivated by local supernatural beliefs; the quotation is historical testimony, not factual evidence of vampires."
+      },
+      {
+        "term": "Decius Mundus",
+        "note": "The episode is told in Josephus's Jewish Antiquities, Book XVIII. It concerns sexual deception and abuse of religious trust; the nineteenth- and early-twentieth-century retellings sometimes describe it in euphemistic terms."
+      },
+      {
+        "term": "Dušan's Code",
+        "note": "The medieval Serbian legal code promulgated by Emperor Stefan Dušan in 1349, with additions in 1354. Article 20 prohibits the exhuming and burning of bodies by villagers for magical purposes."
+      },
+      {
+        "term": "očajnik",
+        "note": "Modern Serbian očajnik means a desperate or despairing person. Čajkanović draws on the older sense in Vuk Karadžić's dictionary in developing his historical argument."
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "Тупанарима",
+        "note": "Догађај из 1923. године изложен је према новинском извештају о скрнављењу гроба под утицајем народних веровања."
+      },
+      {
+        "term": "Децијем Мундусом",
+        "note": "Ова епизода описана је у XVIII књизи Јудејских старина Јосифа Флавија."
+      }
+    ]
   },
   {
     "id": "T167",
@@ -50806,7 +50856,7 @@
     "death": 1893,
     "title_sr": "Оцена Београчева речника",
     "title_latn": "Ocena Beogračeva rečnika",
-    "title_en": "Review of Beograc’s Dictionary",
+    "title_en": "Review of Beogradac’s Dictionary",
     "date_or_collection": "1866",
     "chronology_year": 1866,
     "chronology_label_sr": "1866",
@@ -50837,21 +50887,48 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Јован Бошковић — Оцена Београчева речника.txt",
     "sr_path": "corpus/sr/T364.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T364.txt",
     "words": 5490,
     "chars": 34269,
     "bytes": 60057,
     "sha256": "a8a3b39a4f031fd88eac540d44431484d528c6cfff93621f99707e3ad6645e6d",
     "source_sha256": "a8a3b39a4f031fd88eac540d44431484d528c6cfff93621f99707e3ad6645e6d",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "Beogradac",
+        "note": "The dictionary compiler was Jovan Beogradac, whose surname appears in the genitive in the historical Serbian title."
+      },
+      {
+        "term": "Vuk's Dictionary",
+        "note": "Vuk Stefanović Karadžić's Serbian Dictionary (1818; expanded 1852), foundational to the codification of the Serbian vernacular."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
     "category_en": "Philology",
     "category_latn": "Filologija",
-    "category_sr": "Филологија"
+    "category_sr": "Филологија",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "a8a3b39a4f031fd88eac540d44431484d528c6cfff93621f99707e3ad6645e6d",
+    "translation_source_raw_sha256": "a8a3b39a4f031fd88eac540d44431484d528c6cfff93621f99707e3ad6645e6d",
+    "translation_sha256": "1f00b5e652c581d25333f559fd453d1673b0dea34488a8a357da9ddf3aaebf39",
+    "en_sha256": "1f00b5e652c581d25333f559fd453d1673b0dea34488a8a357da9ddf3aaebf39",
+    "translation_word_count": 6299,
+    "translation_paragraph_count": 104,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete machine English translation, ChatGPT (2026), of the Serbian Wikisource transcription (contributors, CC BY-SA 4.0). English translation also CC BY-SA 4.0. Quoted historic forms retained; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод ChatGPT-а (2026), према препису сарадника Викизворника (CC BY-SA 4.0). Исти услови лиценце важе за превод. Историјски језички облици задржани су у цитатима.",
+    "translation_quality_note": "Complete direct translation of the current exact UTF-8 Serbian digital edition. All 104 source blocks preserved, including the sole original footnote. Large lexical inventories retained character-for-character, translating explanatory glosses in brackets. Original obsolete script examples and multilingual terms retained; uncertain historical source spellings not silently modernised. Translation machine-generated, not independently human reviewed.",
+    "translation_license": "CC BY-SA 4.0",
+    "translation_audit_path": "corpus/editorial/T364-translation-audit.json"
   },
   {
     "id": "T365",
@@ -59493,26 +59570,89 @@
     "raw_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/11.pdf",
     "raw_source_kind": "historical_transcription",
     "raw_source_incomplete": false,
-    "editorial_status": "historical_scan_collation",
+    "editorial_status": "localized_facsimile_collation_pending_full_review",
     "rights": "Historical publication 1914; author deceased 1954.",
     "rights_sr": "Историјско издање из 1914. године; дигитализовано према наведеном извору.",
-    "reading_scope": "Complete 15-page scientific paper, all six parts and nineteen original anchored notes; equations and historical spelling preserved, uncertain readings noted.",
-    "reading_scope_sr": "Целовит самостални текст; изворне напомене су задржане.",
+    "reading_scope": "Nine mathematically material OCR substitutions verified directly against the 1914 facsimile; original raw source retained. Other OCR may remain; no complete collation claimed.",
+    "reading_scope_sr": "Девет математички значајних грешака у OCR препису исправљено је према факсимилу из 1914. године; ранији препис је сачуван. Могуће су друге грешке.",
     "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/11.pdf",
     "filename": "corpus/sr/T452.txt",
     "sr_path": "corpus/sr/T452.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T452.txt",
     "words": 4962,
     "chars": 31699,
     "bytes": 52746,
     "sha256": "281baaceecdada7a8c460cb012c70a40ae036f4a1112d954ae8c371276db2354",
     "source_sha256": "281baaceecdada7a8c460cb012c70a40ae036f4a1112d954ae8c371276db2354",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "гранична линија",
+        "note": "У савременој терминологији хиперболичке геометрије: орицикл, гранични облик кружнице чије се средиште удаљава у бесконачност."
+      },
+      {
+        "term": "гранична површина",
+        "note": "Орисфера; унутрашња геометрија ове површине је еуклидска."
+      },
+      {
+        "term": "2R",
+        "note": "Ознака за два права угла, односно 180 степени. У овом историјском тексту R није полупречник."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "limiting line",
+        "note": "The author’s “granična linija” refers to the horocycle of hyperbolic geometry, the limiting form of a circle as its centre recedes to infinity."
+      },
+      {
+        "term": "limiting surface",
+        "note": "The corresponding horosphere in hyperbolic space, whose intrinsic geometry is Euclidean."
+      },
+      {
+        "term": "angle of parallelism",
+        "note": "In hyperbolic geometry, the angle formed by a limiting parallel from a point and the perpendicular segment from that point to the reference line."
+      },
+      {
+        "term": "2R",
+        "note": "The sum of two right angles (180 degrees). The printed symbol R here denotes a right angle, not a radius."
+      },
+      {
+        "term": "Napierian logarithms",
+        "note": "Here the natural logarithms, with base e; the historical terminology is maintained."
+      },
+      {
+        "term": "Yugoslav Academy",
+        "note": "The 1914 Yugoslav Academy of Sciences and Arts at Zagreb (Jugoslavenska akademija znanosti i umjetnosti). This is not a post-1918 institutional name."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
-    "original_language": "sr"
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "153f88d3c54ecd3ad6e086a83022dd055d0f1a1d51a063e0082c2ed24876292c",
+    "translation_source_raw_sha256": "281baaceecdada7a8c460cb012c70a40ae036f4a1112d954ae8c371276db2354",
+    "translation_sha256": "dca04e61b035b8ff9d701e68bbd72d2c9eb117a860c34bb25f4d222a598670e8",
+    "en_sha256": "dca04e61b035b8ff9d701e68bbd72d2c9eb117a860c34bb25f4d222a598670e8",
+    "translation_word_count": 5805,
+    "translation_paragraph_count": 76,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including all original authorial notes; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући све изворне ауторове напомене; без независне људске редактуре.",
+    "translation_quality_note": "Complete direct English AI translation, all 6 sections including introductory paragraphs, all 19 source notes and markers, quoted historical German passages translated into English, exact author's equation notation compared with public institutional 1914 facsimile pages 140–147 (PDF pages 6–13; including printed 2R, √−1 and s¹/s). Plain-text formulae preserve exponents and ratios; cot and tan use English mathematical convention for cotg and tg. Printed publication/submission metadata separate from reading text. No independent human scholarly review; original source remains unchanged; nine exact scan-confirmed corrections staged separately in the Serbian reading text.",
+    "reading_words": 5225,
+    "reading_bytes": 52739,
+    "reading_chars": 31695,
+    "sr_reading_path": "corpus/sr_reading/T452.txt",
+    "reading_sha256": "153f88d3c54ecd3ad6e086a83022dd055d0f1a1d51a063e0082c2ed24876292c",
+    "reading_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/11.pdf",
+    "edition_reference_reading_sha256": "153f88d3c54ecd3ad6e086a83022dd055d0f1a1d51a063e0082c2ed24876292c",
+    "reading_audit_path": "corpus/editorial/T452-reading-audit.json",
+    "source_submission_sr": "Примљено у сједници филозофичко-јуридичкога разреда Југославенске академије знаности и умјетности дне 5. јула 1914.",
+    "source_submission_en": "Received at the session of the Philosophical-Juridical Division of the Yugoslav Academy of Sciences and Arts on 5 July 1914."
   },
   {
     "id": "T453",
@@ -59931,26 +60071,83 @@
     "raw_source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=44",
     "raw_source_kind": "historical_scan_transcription",
     "raw_source_incomplete": false,
-    "editorial_status": "historical_scan_collation",
+    "editorial_status": "layout_cleanup_pending_full_review",
     "rights": "Historical publication 1913; author deceased 1954.",
     "rights_sr": "Историјско издање из 1913. године; дигитализовано према наведеном извору.",
-    "reading_scope": "Свих 28 страница оригиналног издања, нови OCR и исправке најчешћих грешака, изворне фусноте издвојене. Историјско становиште, а не савремени научни консензус: марсовски канали нису доказ живота.",
-    "reading_scope_sr": "Целовит самостални текст; изворне напомене су задржане.",
+    "reading_scope": "Removed nonauthorial scan stamps and reunited fragmented page continuations, verified against selected pages of the 1913 scan. Raw source retained; possible OCR errors remain.",
+    "reading_scope_sr": "Уклоњени су туђи печати са снимка и спојени делови реченица преломљених на границама страница, према провереним страницама издања из 1913. године. Ранији препис је сачуван; могуће су OCR грешке.",
     "facsimile_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=44",
     "filename": "corpus/sr/T457.txt",
     "sr_path": "corpus/sr/T457.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T457.txt",
     "words": 5449,
     "chars": 32659,
     "bytes": 58666,
     "sha256": "3b555845e42dd6d0636bcdeb7bf33a1d96d6dbc61175d9073c9bb7867208c491",
     "source_sha256": "3b555845e42dd6d0636bcdeb7bf33a1d96d6dbc61175d9073c9bb7867208c491",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "око земље",
+        "note": "Тако стоји у штампаном издању из 1913. године; Галилејево посматрање Венериних мена било је важно сведочанство да се Венера креће око Сунца, а не Земље."
+      },
+      {
+        "term": "канали",
+        "note": "Хипотезе о вештачким каналима и насељима на Марсу припадају историји астрономије; каснија истраживања нису потврдила постојање такве мреже."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Kant–Laplace theory",
+        "note": "The historical nebular hypothesis associated with Immanuel Kant and Pierre-Simon Laplace, here used to speculate about the relative ages and conditions of planets. Its nineteenth-century formulation is not the current theory of planetary formation."
+      },
+      {
+        "term": "revolving around the earth",
+        "note": "The 1913 printed Serbian text gives “oko zemlje”; Galileo’s observations of Venus’s phases were important evidence that Venus revolves about the Sun, rather than the Earth in the Ptolemaic model."
+      },
+      {
+        "term": "canals of Mars",
+        "note": "Historical theory arising from telescopic observations of the Martian surface. No artificial network of canals or inhabited Martian cities was subsequently found. The author presents an early twentieth-century interpretation, not a current finding."
+      },
+      {
+        "term": "elder Herschel",
+        "note": "William Herschel (1738–1822), astronomer and telescope maker, whose historical hypothesis of an inhabited sun was once advanced but is not accepted now."
+      },
+      {
+        "term": "Fechner",
+        "note": "Gustav Theodor Fechner (1801–1887), German physicist and psychologist who also developed metaphysical and panpsychistic theories."
+      },
+      {
+        "term": "Schiaparelli",
+        "note": "Giovanni Virginio Schiaparelli (1835–1910), Italian astronomer who described features he termed canali (channels) on Mars. Their subsequent interpretation as artificial canals was disputed."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
-    "original_language": "sr"
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "af6564bdcecc8d9358798926dff3fef352a03cef6cd2967f2dc0d3a8f93a7273",
+    "translation_source_raw_sha256": "3b555845e42dd6d0636bcdeb7bf33a1d96d6dbc61175d9073c9bb7867208c491",
+    "translation_sha256": "9f024ab5826274ed0616935d4c2a42c9310461bd40e7094e2a4b7dd69f0eb457",
+    "en_sha256": "9f024ab5826274ed0616935d4c2a42c9310461bd40e7094e2a4b7dd69f0eb457",
+    "translation_word_count": 6191,
+    "translation_paragraph_count": 26,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including all original authorial notes; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући све изворне ауторове напомене; без независне људске редактуре.",
+    "translation_quality_note": "Complete direct English AI translation, all authorial prose including appended notes 1–4. The confusing OCR page-fragment paragraphs were rejoined into natural readable prose, and two spurious library/scan stamp blocks were excluded from the English body. Cited original 1913 scan retrieved, selected duplicate/fragment pages inspected. Historical astronomical assertions are translated as stated, not treated as established modern science. No independent human review; original source unchanged and separate cleaned reading created, with no general word-level proofreading claim.",
+    "reading_words": 5489,
+    "reading_bytes": 58484,
+    "reading_chars": 32532,
+    "sr_reading_path": "corpus/sr_reading/T457.txt",
+    "reading_sha256": "af6564bdcecc8d9358798926dff3fef352a03cef6cd2967f2dc0d3a8f93a7273",
+    "reading_source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=44",
+    "edition_reference_reading_sha256": "af6564bdcecc8d9358798926dff3fef352a03cef6cd2967f2dc0d3a8f93a7273",
+    "reading_audit_path": "corpus/editorial/T457-reading-audit.json"
   },
   {
     "id": "T458",

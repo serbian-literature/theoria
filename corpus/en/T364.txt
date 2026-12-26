@@ -1,0 +1,207 @@
+After Daničić had examined the words beginning with the letter п in Mr J. Beogradac's dictionary, at the wish of the literary committee he handed the manuscript, comprising sixty-five half-sheets, to me as well for examination. On my first reading I saw that the work, as it had been executed, was not fit for approval. I wished, however, to demonstrate in my review, among other things, exactly how many words Mr Beogradac had omitted from Vuk's dictionary in writing his own, and how many new ones he had collected and what kind they were. Since this year I unexpectedly found myself overburdened with my official duties, not only on working days but also on Sundays and holidays, I had to postpone writing this discussion until I could find time, as I can now, for instance, during the school holidays. Apart from that, every man of letters knows what a laborious task it is to pass judgment on a work that has no preface in which the principles are set out that
+
+guided its author, and from which a literary reviewer could quickly ascertain the scope of the work and the method employed, but instead leaves him (the critic) to discover all this from the work itself. I therefore hope that the literary committee will not hold it against me that I have been a little late with this review.
+
+First of all, I must mention that throughout I have compared this dictionary with Vuk's of 1852, following the principle that no book deserves a place in literature unless it brings something new and good, or improves upon what is already there. Now let me proceed to the matter itself. 1. A dictionary, as is well known, may be a dictionary of the present living speech of the people, or of the literary language alone, or of both, or a historical dictionary. Mr Beogradac's dictionary is none of these.
+
+It is not the first, that is, a dictionary solely of present-day 'popular' speech (like Vuk's, for example), since it contains not only Serbian literary words but also Russo-Slavonic ones (such as печал, посведневно, пришелац, поварња, etc.), and indeed newly coined ones (for example пиштац = крофна [doughnut], пѣнушика =
+
+der musirende[1] Wein [sparkling wine], etc.). Besides, had the author intended to collect only 'popular' words, he ought perhaps not to have written a new dictionary at all, but merely to have supplemented Vuk, who rightly says in the preface to his dictionary: 'I do not think, nor should anyone else think, that this book contains every word of our people and every meaning of the words printed in it; rather, I think that in a living language all the popular words cannot even be collected, since some new ones are continually coming into being, and sometimes new meanings are attached to words already known.'
+
+But this is not a dictionary of literary words alone either, or of literary and popular words together. There are, it is true, some literary words in it (for many it is not said what they mean, for example поредак, порота, etc.); but even the most ordinary literary expressions are missing, such as пажња (when it means позор), повод (Veranlassung), полутак (half a cvancika), прилика (Gelegenheit), падеж (in grammar), пречњак (not only in baking but also in mathematics), etc., etc. Especially for the sake of technical vocabulary, the author ought to have critically studied all schoolbooks and other scientific
+
+books, as well as all our newspapers of the past sixteen years or so.
+
+Finally, this dictionary knows only the present state of the language, not its historical development. And even here, as we have seen, the author of this dictionary has not collected even the more recent additions to his language, that is, all those literary words that have arisen in more recent times according to the laws of the Serbian language. For him, the older Serbian literature is not yet an auxiliary source for the living speech of the present generation. When a word is pronounced in two ways, he does not compare the newer forms with the old to discover which is more correct. Thus, for example, the word рђа, which the people rightly pronounce without х (рђо једна, рђо и чађо! — corresponding to the old ръжда), he writes as 'хрђа' (похрђати); 'похргати' is equally wrong. He writes 'применути' instead of применити (мѣнити); 'пришелац' (under the word 'придошлица') is in Serbian дошљак, while, on the evidence of the old пришьлъ, the form would perhaps be пришалац. If this dictionary were historically grounded, it would say, for example, under the word прћија, that in Old Serbian we find прићиꙗ and прьћиꙗ, and that it is the Greek προίχιον, in Turkish мираз and in Serbian жени̑нство, опрема. Similarly, it would say
+
+of the old word поклисар (посланик [envoy]) that it is the Greek ἀποχρισιάριος. In general, in the case of foreign words, the language from which they come is nowhere stated; for example, under the borrowed words пенџер, пеш, пештемаљ, etc., it is not said that they are Turkish. And when things are done in this way, how many readers will know, for example, that the following are Hungarian words: ланац (láncz), in Serbian вериге [chains], јутро земље [a morning's measure of land]; ашов (ásó, ás, копати [to dig]); фарка (fark, реп [tail]; farkas, вук [wolf], properly 'one with a tail'), among us only the tail of a fish: фарка пред Марка; биров (судија [judge]); латов (позорник [watchman], from lát, гледати [to look]); кењача (коломаз [axle grease])?, etc.; or that ма = али [but] is the Italian ma (French mais)?, etc., etc. Vuk says that he heard the word 'пангалоз' (скитач [wanderer]) in Belgrade, and Mr Beogradac does not show us that it is the Greek πάγχαλος = прекрасни, лепи [beautiful], in Church Slavonic 'благообразный', which Serbian townspeople use only ironically; the word probably remained among them from the Greek priests and merchants of former times.
+
+But etymology in general appears not to be the author's strong point. He writes, for instance, 'преврхнути вѣром', 'преврхнуло се вино', instead of преврнути, which is said instead of превр(т)нути (compare превртати). Under the word пар ('у овај пар')
+
+stands 'rad. пор', but 'пор' is not a root; it is the same word in Russian. Of the Russo-Serbian word пећи = sorgen, he says it comes from 'печал'; surely the noun 'печал' was formed from the stem пек with the old suffix ѣль! For him 'пошта' is one word with two meanings, whereas пошта = Post is a foreign word, and пошта (почьта, поштовање [respect]) is Serbian. He writes 'поразшта' instead of порадшта.
+
+Furthermore, the author confuses the prefixes пре and при; he writes 'прикидати' instead of пре-, and 'прелећи, препека, препѣтити, препуст, предобити', etc., in place of при-.
+
+He writes ы where it does not belong, as in 'пырь' (пнрь), 'препысник' (писати, пьсати), but does not write it where he should, as in посипати and подасипати, пропитати, при- and приу-, покиселити (кꙑселъ), покипети, прихитати, придобити (yet he writes придобывати), прогристи and подгристи, погибао, приказивати, повикивати, презивати, etc.
+
+He writes ѣ where it does not belong, namely:
+
+• a) where е (old ѧ) should be written, for example попрѣгнути, притрѣснути, претрѣсање, пресвѣнути, помѣкан.
+
+• b) where plain е should be written (which in the old language is also є): порѣкнути and порѣћи, претѣка, претѣћи, претѣч.
+
+• c) where је ought to be written, e.g. 'преѣњати', because the verb прионути (Russian прильнуть, прилипать, and Czech přilnauti, from the root льп, Polish przylgnać from the same root льп) is pronounced not only прионути but also 'пријенути' (see Vuk's dictionary), thus је in place of јо; and from that surely comes пријењати too.
+
+On the contrary, he does not write ѣ where he ought to (and where he himself lays down the rule that it should be used), but in place of that letter he has:
+
+• a) е: погорелац, подгревање, подгреяти, подлевати, поболевање, прелезги, позадремати, позлеђивати (old ꙁлѣ = зло, in Montenegro even today жље, just as old добрѣ = добро), полевати, понеговати, претерати; further, in verbs in ети, in the old language ѣти (such as погорети, поблѣдети, подаждети, подадрети, подлетети, повѣдети, пренети, по-, под-, прохтети, преврети, пожелети, поживети, покипети, поплавети, попрети), in words compounded with the preposition пре (прѣ), and in many with преко (прѣко).
+
+• b) и, as in повидати, побѣснити, пресиати, подримунак (compare 'дремовац' and дрѣӏлати).
+
+• c) є or ье (је) instead of ѣ, as in прелетєти and прилећети, посироћети, поскупљети, покољеник, проєдрити and преєдрити (from прѣ and ꙗдро).
+
+2. But on another point, too, the author has not made up his mind what sort of dictionary he is writing: whether a large one, which must be as complete as possible, in which words are not selected, or one merely for a particular purpose, for example for schools; and as a result he wavers over which words to keep and which to omit.
+
+Thus, for example, he omits the names of Serbian regions, places, rivers, mountains, etc., and all male and female given names. Of all such names he retained only these: Пољак, Посавље, Пролог, Подунавље, Прекодринац, Прекоморац, Пирлизина (Gegend)?, Петка and Петров дан; besides these he has the following words derived from such names: покаурити, посрбити, пошијачити се, пошокчити се, потурица and потурченик. But where is a person who needs it to discover, if not in a dictionary, for example that the peninsula of Sabioncello is called in Serbian Пѐљешац, that from the name Пѐраст are derived the
+
+words Пераштанин, Перашкиња, перашки, from Пљевље (feminine plural) пљеваљски, etc.; or that the female names corresponding to Павле are Павлија and Пава? Where, if not in a dictionary, are we to find so many popular (as distinct from calendar) given names? Perhaps a list of such names will appear at the end of this dictionary; but usually only a few of the principal ones are included there, rather than as many as possible.
+
+For whom is this dictionary intended, when the author omits words such as пиш, etc., but retains помижати, помочати (which mean the same, i.e. помокрити се [to urinate]), прпорење, прцање, пуздра, покилавити, прокурвати се? The following are absent: попрд (unnütze Dinge), попрдица (a little lump in spun thread), in which words people have forgotten their derivation, just as in прдаљка (у гадљама), краставац (from краста), etc., or the French reculer (уступити, устукнути [to withdraw, retreat]) from cul (стражњица [buttocks]). He finds погузијаш (gourmand) objectionable, yet has 'подводница'!
+
+The author of this dictionary omits certain foreign words, such as пајташ, палисад, пантљика, пара (новац [money]), парада, паор, персона, etc., yet includes:
+
+пан, плундре, потревљен (treffen), предикатор (проповедник [preacher]), порција (пореза [tax]), etc.
+
+Mr Beogradac has in his dictionary писаров and писарски, yet he omits such formations in the case of other words, for example пекаров, пекарски, пашински, etc. But how many people will know that пекаров means des Bäckers, and пекарски means eines Bäckers, der Bäckers and Bäcker-? If some of our pretended scholars in the towns knew the Serbian adjectives агински, пашински, гостински, etc., they would surely not create the monstrosity 'агаиш'!
+
+This dictionary includes преоноћ and преосред, but not прео (преко) and преодан. Just as нео and но arose from него, so прео and про arose from преко; the formation прео is therefore important for showing the transition.
+
+In general, the author omits certain formations for no reason. He has 'палѣтак', yet refuses to recognise палетковати. He omits diminutives and augmentatives, e.g. пасина, пасић, пачица, пушче, пљуцкати, etc.; and is it not significant that we have augmentation and diminution not only in nouns but also in verbs, e.g. људина and the contemptuous људескара, човечић and човечуљак; великачак, оволички — величак, пуначак,
+
+мајушан; — дрекењати се, вуцињати се, чамуњати, — гипкати, говоркати, сецкати, туцкати, возакати, мољакати, звиждукати, живуцати, светлуцати се, пујуцкати, врцкати, стрицкати, труцкати, etc. Diminution even arises by means of prefixes alone: на-кисео, о-маслен, по-велик, су-луд. He omits the formation 'поученије', forgetting that there are a dozen or so words which from time immemorial passed from Serbo-Slavonic church books into popular usage, such as богојављеније, васкрсеније, вазнесеније, ваведеније, јеванђелије, поученије, спасеније, etc., alongside the Serbian popular formation with the suffix је instead of иѥ, as in богојављење, јеванђеље, спасење, поучење, or formed in another manner, e.g. Ускрс, Спасов дан, Благовест, etc. Finally, Mr Beogradac accepts some words only in the feminine gender and not also in the masculine, e.g. 'претека', 'пресека', but not претек, пресек, etc.; yet there are words used in both genders, and some in all three, such as завес (превес) and завеса, основ and основа, осек (одсек) and осека (the ebb of the sea), јава and појав, нада, на̑д and надање, etc. Why then should a dictionary conceal this from the person who wishes to know?
+
+Here now are those words individually (420 under the letter п alone, apart from the geographical and given names mentioned above) that are found in Vuk and that Mr Beogradac thought fit to omit:
+
+Паветина, пазарија, -зарлија, паја, пајанта, паједница, пајташ, -шица, паклењача, паламида, паланга, палетковати, палиђак, палијер, палипушка, палисад, паличњак, палуцање, паљ, памрак, памуклија, пандара, пандуров, -рски, -овати, пантљика, паор (са свима изведенима, на пр. паорија [with all its derivatives, e.g. паорија]), папоњак, папош, папратник, папрац, папра́ца, папрењача, паприка, паприца, пара (новац [money]), парагун, парада, паракнути, парасити, парати (без значења ritzen [without the meaning ritzen, to scratch or score]), параџик, па̑ри, парија, парта, парцоз, пасина, пасић, пасмарковац, пастрмица, пата, паткин, патков, патргање, патријаров, -ев, рски, патрола, -ити, -ица, -љење, пауков, паунов, пафтица, пацити, пачек, пачићи, пачица, пачји, пашајлија, -шалија, пашин, -нски, пашчиње, пеана, певачев, пе́вачица (кукавица [cuckoo]), певушење, -ити; педевсија, пекаров, -ски, пеленак, пеливански, пембе, перајница, пергаторија, пе̑рда (вео [veil]), перде, перишани, персона, перушиница, перчинић, першун (дивљи [wild]), пе̏те, петеро
+
+петиња, петлов, петлова, прести, петљање (бунцање [rambling, delirious speech]), петњак, петопрсница (кокош [hen]), петорица, -ронаест (у Ц. Г. [in Montenegro]), петрусин, пећарица, пећиница, печак, пешкирина, -рић, пи! пиварев, -рски, пијанчовање, -ати, пијаца, -чар, -ски, певница, пијукање, пикнути, пила, пилац, пилићи, пиноког, пињав, пипавица, пиплићи, -плица, пир (жито [grain]), пиштољски, пјандура, пјаница, плавити се, плавка (грожђе [grapes]), плаир, плајвас, плакати се, пламеник (Rothlauf), пладањ (тањир [plate]), плацарина, плачињати, -ање, плашњача, племеник, плетикотарица, плетикрошња, плењење, плованија, пловчји, плочаџија, пљувача, пљу́скати, пљуцнути, поарнаутити (се), похарчити, побавучке, побашити (се), побегнути, побискати се, побити (побудем), побљувати, побожићна част, побоја, побоке, побугарити (се), повлашити (се), повраћати се, поврћи се, поганити се, погановић, поглаварица, -варов, -вички, поглати, поглејати, погленути, погњурице, погорелица, погрубети, погузијаш, подагонити, пода́ћи, подаштрати, -ање, подбијати се, подбрективање, подбријавати, подјажје, подјазница, поткривање, -ати, подложњаци, подлупити се, -лупљивање, подрепина, -репљивање,
+
+подробак, подотавити се, подригнути се, подрумски, подстрешје, потпрдица, пожбунити, пожедњати, пожњакиња, пожунац, (меров, оканица), појединце, појечати, појти покајање, поклизнути се, поклоњање, покривац, полагачице, похлапан, полатинити (се), полевка, полеваћи (убрус [towel]), полевачина, помаџарити (се), помести се, пометно гумно, помицати (се), -ање, помишљање, помештање, -ати, поморац, -ски, помосковити, понедеоничар, понемчити, понукати, -ивати, -ање, поњаветина, -вица, -вски, (брдо [hill]), -вчина, попадијин, попасковати, -ање, попасно доба, попјанити, попрд, -ица, попрштити, поранити, порат, поребарац, поребрити се, поребруша, поредовнички, похришћанити, порон, -нути, посан, посвадиште, поседлица, посиначки, посинко, посећи се, поседник, поседовати се (с ким [with someone]), посеклица, поскурни, послед, посни, -ник, -ница, посребрнити, постојање, постоловина, посупљати, потапсати, потијати, потиљак, потрапити, потремак, потрпети, поукивати, поунијатити (се), поученије, пофермати, похајдучити, поциганити, -ганчити се, поцркати, почасница, почетвороноже, поштански, праведнички, празник (светац [saint]), празнословљење, пратња, праћакнути
+
+се, працеп, прачевина, прачић, прдавац (птица [bird]), прдељуска (ћушка [slap]), -љуснути, прдоња (грах [bean]), прдосија (духан, барут [tobacco, gunpowder]), прдлати, -ање, преборски, превесити, превожење, прегињање, прегљача, -љица, преграчић, прегребати, -ње, пређурина, през, презданка (кокош [hen]), прекаја, прелевати, ање, прелетнути, прѐлетити (лето [summer]), прѐлећи (прећи [to cross]), премалеће, преноћити, прео (преко [across]), преобући, пресалдумити, преседнути, пресецање, престо претек, претерати, -ивати, -ње, преткутњица, претљи, преходњак, прецеђивање, прешити (-шим), пржница, приват, привенчати, приздрети (се), прија, пријатељашити се, -ење, -љев, прекладник, преклет, пријенути, пресадница, пресед, пресек, преснац, пријин, прикумица, принцип, -ов, -овина, припијати, -ње, припунити, присвијеђети, прислинкивати, -ње, пристајати, -ње, притеривање, причесни, приштић, прњаворац, -рка, -рски, -чад, -че, прдњадовит (пањ [stump]), про, провати, провизур, -ов, -овица, провунта, проглати, продо (-ли), проз, проигумнов, прокаскивати, -ње, проклетњак, пролетњи, промисао, промишљавати и т. д., промрмљати, промумљати, пророчки, просјаков, проскура, просуљица,
+
+против, протопопа, -пин, проћеретати, проћетати, процаптети, процвасти, прочка, прошетивати се, -ње, прћијаш, прћије, пршљењак, псовачев, птрше! пулчаз, пупчити, пустопашице, пуће, пуцарати (се), -ров, -ев, пушка̀рица, пу̀штати, пушче.
+
+It should be borne in mind that in places it is not the words themselves that have been omitted, but only particular meanings, and that in the case of verbs he frequently omits the pronoun се. Yet not all verbs to which the pronoun се is added are reflexive; there are reciprocal ones too, such as љубити се (један другога [to love one another]), свађати се (један с другим [to quarrel with one another]), поседовати се (с ким [to associate with someone]), etc. Secondly, some are used in two ways: постити and постити се (in the old language only постити сѧ); and finally, what is reflexive with us need not be so in another language, and conversely, as in играти се: spielen, звати се: heissen; захвалити (коме на чем [to thank someone for something]): sich bedanken (that is, sich mit Dank umgeben).
+
+Finally, there are sixty-seven words in this dictionary whose meanings are not given, whereas in Vuk they appear together with their meanings; here they are: пасмењача, паструга, патуца, пенџе, пероњика, перцера, писаљка, -љица, пискор, плаветник, плетњица,
+
+плећаш, пљускавица, побурити, повратич, повраћај, подложара, потквасница, поткечак, поткрпљање, подносити, покоњ, покопица, попина капица, попленити, попригати, попевати, -ње, поредак, поривање, потребач, пошав, пошити, -ивати, -ивач, поштити, празити, -жење, праскоч, пратљача, прекретати се, прекретња, преписник, преходница, придруга, придевак, преход, припаша, пробирање, пробирач, пробити, проводити, прокап, прометати се, просеч, просторија, прохуља, прпоруша, прпошка, прстенак, пртилица, пулија, пусат, путити, пучанин, -нка, -нски, -нство.
+
+Note. When I say that something occurs in Vuk's dictionary, I intend thereby to include both the 'words added anew' at the beginning and the words written only in the southern dialect.
+
+3. And even what is included in this dictionary is not as conveniently presented as in Vuk's.
+
+The author nowhere gives the genitive, although of the fourteen forms of every noun (seven cases in the singular and the same number in the plural), often eleven or twelve have the genitive stem. We know that вла́далац has in the second case
+
+владаоца, while палац has палца; accordingly, who is to guess what подмукалац, посалак, etc., have? Погибао has погибли, and accordingly помисао has помисли; but промисао (divine providence) has промисла, and расо has расола, while со has соли, etc. What are the genitives of преконож and 'позаймац', добит and клет and 'пят'?
+
+Moreover, seven to nine forms normally have the accent of the genitive, and only one or two have that of the nominative, the first and fourth cases, or the first and fifth; for the seventh case of the singular (and sometimes the fifth) and the second of the plural often have their own distinctive accents.
+
+Likewise, in the case of verbs he does not indicate the present tense, although out of thirty or more verbal forms, often sixteen have the present-tense stem, as, for example, in the verbs клети: кун-ем, донијети: донес-ем, мрије-ти: мр-ем, виде-ти: види-м, мле-ти: мељ-ем, бра-ти: бер-ем, зва-ти: зов-ем, клати: кољ-ем, држа-ти: држи-м, писа-ти: пиш-ем, мета-ти: мећ-ем, вика-ти: вич-ем, капа-ти: капљ-ем, кова-ти: ку-ј-ем, купова-ти: купу-ј-ем; then уме-ти has уме-м, while живети has живи-м, чува-ти has чува-м, маха-ти has маш-ем, држа-ти has држи-м, and каја-ти has ка-ј-ем (сеја-ти: се-ј-ем), дава-ти: да-ј-ем; further, вез-и-в-а-ти
+
+has везу-ј-ем, доказива-ти: доказу-ј-ем, whereas закива-ти: закива-м, оснива-ти: оснива-м; similarly заднивати, умивати, покривати, снивати, etc. Besides this, гнати has гнам and женен, ткати has ткам and (т)чем, купати has купам and купљем, зидати has зидам and зиђем, јести has једем and јем, etc. Finally, хтети has хоћу, whereas захтети has захтем, бити has будем, while добити has доби-ј-ем (of which the older form is добудем).
+
+Here again, for example, how are similar verbs with the same accent in the infinitive, such as подвѐсти: подвѐде̑м, подвѐсти: подвѐзе̑м (подве́сти: подве́зе̑м), по̀пити: по̀пи-ј-ем, по̀п-и-ти: по̀п-и̑м, etc., to be distinguished in the dictionary except by means of their present tenses and their accents?
+
+Let the author not refer us to grammar for that purpose. If the whole grammar had been worked out according to the new system, in the second part we would find all the words (stems) with their meanings, in the third part all the nominal and verbal forms (words), and in the fourth sentences (phrases). But (a) this has not yet been done for the Serbian language, and (b) a dictionary, even if it stands outside the scientific system, will always be needed as a practical book in which one may quickly and easily find everything that we
+
+need to know about any particular word; in particular, dictionaries that explain words well by means of foreign words and sentences shed much light on the mother tongue.
+
+The author does not distinguish пожутети, gelb werden [to turn yellow], from пожутити, gelb färben [to colour yellow] (the suffix ити means machen [to make]), but writes only пожутити.
+
+Nor do verbal forms fare any better with him. From the sentence 'парбиш се чим сване' he made the infinitive 'парбисати се'; but the present tense of 'парбисати се' would be парбишем се, whereas the verb 'парбим се' has the infinitive парбити се (from парба, парница). Vuk has the word памћење, and the author of this dictionary supposedly wishes to correct it by inserting 'памтење'; but all verbs in ити have the suffix ј-ен, not ен, in their participle, for example мутити: мућен (мути-ен, мутј-ен), претити: прећен, крстити: крштен, пустити: пуштен; родити: рођен; молити: мољен, хранити: храњен, мислити: мишљен, испразнити: испражњен; возити: вожен, просити: прошен, бацити: бачен; likewise љубљен, купљен, слављен, ломљен, etc. — and from that verbal adjective a noun arises with the suffix је, hence памћен, памћење too.
+
+In the same way he mistakenly made from the genitive stem паоц-а the nominative 'паоц' instead of па̏лац (genitive па̑лца in human beings, but па̏оца in a wheel).
+
+He writes several words as one, for example прѣкошир, прибогу, преоноћ, по-сем-сега.
+
+For him 'поноћи' is an adverbium. If подне (по дне, по дана) is an adverbium, then so is поноћи. A further great inconvenience is that the author has chosen the dictionary itself as the vehicle in which to convey into literature his own particular orthography and his in some respects different accents. He does not wait for his proposal to be accepted in literature, or at least to gain a party of supporters, and then introduce it into the dictionary, but proceeds anticipando — he enjoys the benefits in advance. Yet the dictionary is precisely a book that proceeds very cautiously; it designates everything that is not popular, or generally accepted, or that the lexicographer (as a specialist) himself proposes, as new words (vox nova), and thus in orthography and in everything else does not race ahead of literature, but follows it, or proceeds alongside it: so as not to cause confusion, but so that the dictionary may truly be a genuinely practical book.
+
+But let us see what sort of orthography this is.
+
+The author has discarded ъ and ь from his alphabet, taken љ and њ from Vuk's, and after the letter ш has added the following signs: ы, ѣ, я, є, and ю.
+
+That orthography is not based on the phonetic (sound-based) principle, since for the two sounds in ја, је, ју it has one sign each: я, е, ю, and retains the signs ы and ѣ for sounds unknown to Serbs. In addition, it cannot represent ји, but writes и or ии.
+
+Yet this orthography is not historical either. It is not historically Serbian, or Old Slavonic, for then he would have to write Срьбиꙗ, -биѥ, лꙗ, иꙗ, лѥ, иѥ, л҄и, н҄и — лє, нє, ли, ни. Nor is it historically Russian, for then these words would be written as follows: Србія (-бїѧ), -біе, ля, ня, (лѧ, нѧ) ле, не, ли, ни (ље, ње, љи, њи) — лэ, нэ, (ле, не), ли, ни (ли, ни).... Instead, according to Mr Beogradac's orthography, they are written as follows: Србия, -биє, ля, ня, ље, ње, љи, њи — ле, не, ли, ни.
+
+Furthermore, how does the author intend his ѣ to be pronounced? In the Old Slavonic monuments (those known to this day) it was pronounced as (ꙗ or) е́; the old Serbs pronounced it as е, the Great Russians still pronounce it as е (э), and the Little Russians as и; but in the second half of the last century, the 'Slaveno-Serbian'
+
+men of letters began pronouncing ѣ, writing it rightly and wrongly alike (видѣ, читанѣ), as је, which corresponds to the southern Serbian pronunciation. Now, how does the author intend ѣ to be read: everywhere as је, or as each person chooses, according to his dialect, that is, as ије, је, е, и?
+
+If everywhere as је, he forces the southern Serbs not to say, for example, дијете, дјетета, љепше, њедра, времена, видио, при̏ђе, сијати, nor the eastern Serbs to say дете, детета, лепше, недра, времена, видео, пређе, сејати, but all together to pronounce these words thus: дјете, дјетета, лјепше, нједра, врјемена, видјео, прјеђе, сјејати — as no one speaks; and so he teaches the whole people that it must change its language to please his fancy.
+
+But if he wants ѣ to be pronounced according to dialect, every schoolchild would first have to learn Old Slavonic in order to know where ѣ should be written; and that this is no easy matter is already apparent from the fact that even Mr Beogradac himself, who is writing a dictionary, does not know in each instance where it belongs, as we have seen above.
+
+Why does the author of this dictionary write ы, when Serbs have no sound that would be pronounced like the old ꙑ (that is,
+
+ъ+i=уи=ӥ)? Is it for the sake of preserving the roots, that is, to show that the Serbian sound и corresponds not only to the old и but also to the old ꙑ? But then that principle ought to be carried further, or abandoned even for these two sounds.
+
+If that principle were carried further, we would see, for example:
+
+• a) that our а corresponds not only to the old а but also to ъ and ь, as in баба, да́нак — сан, бах — тама, дан, ноћа-с, (баба, дань — сънъ, въхъ — тьма, дьнь, ношть-сь);
+
+• b) that our е stands not only in the place of the old є but also in the place of ѧ and the Greek α, for example јелен, — пет, блед, тресем, свет — кестен, кревет, (ѥлень — пѧть, блѧдъ, трѧсѫ, свѧтъ, — χάστανον, χράβατος);
+
+• c) that our о represents not only the old о but also лъ, and even an unaccented foreign а, for example кост, — котао (кость, котлъ), — коризма, сотона, коледа.
+
+• d) that our у corresponds to the old оу, въ, ѫ, лъ and the foreign о, as in румен, — у, унук, уторник, удовица, уз, — рука, угао, трус, блуд, пут, (рѫка, ѫглъ, трѫсъ, блѫдъ, пѫть) — пун,
+
+суза (плънъ, слъꙁа) — ружица, рузмарин, уље, дужд, копун, лимун.
+
+What are we to do here for the sake of preserving the roots? Are we to write not only врѣме, рыба, but also сън, дьн — пѧт — кӓстӓн — кысел — ка̊лѧда — вънук, рѫка, слза, ро̑смарин, лимо̑н, etc.?
+
+The greatest merit of phonetic orthography is precisely that anyone who knows how to write the thirty written signs of the Serbian language knows how to write and read Serbian, whereas Mr Beogradac, with his orthography, makes it necessary for Serbs first to learn the Old Slavonic language in order to know how their own words ought to be written. Or, in other words, Vuk's school wishes as many members of the Serbian people as possible to know how to read and write, while Mr Beogradac's orthography aims to confer the monopoly by patent only on the upper ranks of the population, that is, only on those for whom the Old Slavonic language is accessible. But what, then, would become of the education of as large a portion of the Serbian people as possible, and of national consciousness? Of the six million Serbs, nine-tenths are peasants, while all the other classes together make up one-tenth (that is, 600,000). What a splendid national literature it would be, if it drew its writers and readers from only half a million people! Do not act in this manner. It would be best,
+
+then, to take the Old Slavonic language as our literary language, for then we would be closer to the Old Indian, that is, the Sanskrit language, that veritable mine of roots!
+
+The author favours preserving the roots, yet writes phonetically: полошке, пожњака-воћка, пусник, etc. (instead of -лож —, поздњ —, пустн —), not by virtue of an express exception, but by chance.
+
+Just as in the participle one says пле(т)ла and кра(д)ла, without т and д, one similarly says расла, and consequently пораслица, not 'порастлица'.
+
+By a certain law of our language, when the sound д comes between two vowels it disappears; thus one says, for instance, два(д)ест, три(д)ест, четр(д)ест and двана(д)ест, петна(д)ест, etc. Some wish to eliminate the hiatus between two vowels here as well by inserting the sound ј, and therefore write and say двајест, тријест, петнајест. But how is the author of this dictionary to justify his formation 'петнайст', which needlessly piles up consonants at the end? It would be equally good, if someone were to say двајст, тријст, четрјст, дванајст, etc.
+
+Confusion arises further because the author does not always arrange the words in alphabetical order, for example премалетни, про-лѣће, про-лѣтни, пре-мамити, etc.
+
+Just as in orthography the author rejects the generally recognised better and more correct practice merely in order to have something of his own to boast about (the pet child of his imagination, which perhaps he thinks he ought to foster and cherish for the very reason that no one denies that he is its father), so in the matter of accents too he has found that he must make a mess. Vuk, who was the first to show how many accents the Serbian language has, began marking the short and sharp accents in this way: ̀ ̏, and the long and drawn-out ones in this way: ̑ ́. Mr Beogradac has retained Vuk's two signs for the short accents, but wishes the two long ones to be marked in this manner: ́ ̄ (the first is long for him, and the second very long). But what does it mean, to be constantly on the lookout for a new way to proceed, obviously no better, shorter or surer? Is it for the sake of empty glory, so that we may have been the first to go that way? The author of this dictionary seems intent on declaring unsuitable all the material that others have brought before him, so that the glory of erecting the great building may be his alone. But Mr Beogradac is mistaken if he thinks that a new epoch in Serbian literature can still be inaugurated today by sundry trifles, for example by any alterations whatsoever to Vuk's dictionary, orthography and accentuation. The meritorious labours
+
+of Vuk established the principles of language, orthography and accentuation among Serbian writers; and where that has not yet happened, it never will happen as long as conceit prevails over every other view of things!
+
+Furthermore, the author confuses accents; he writes па̀бирак instead of па̏бирак, па̄рац instead of па̀рац, па̀с instead of пас (па̑с, појас [belt]); he does not distinguish between па̏па (отац [father]) and па́па (хлеб, код мале деце [bread, in the speech of small children]), etc. I could cite more such examples, but it would be difficult to find one's way among them on account of the altered accentuation.
+
+4. Let us now proceed to what is not to be found in Vuk's dictionary, and which accordingly is Mr Beogradac's addition.
+
+He has diminished and augmented a number of adjectives and adverbs, the first by means of the prefix по, and the second by means of the prefix пре: повише, поготову, подалеко, поблизу, побрже, повећи, помекан, понайпотље, понайпрви, понашире, поправ, постариє, потихо, почесто, пошир, пояк, поизвишен, позелен, полош, помален, покучаст, (потекар); — премален, премлад, пренеяк, препоштен, пресвет, превремен.
+
+He has treated the passive participle of certain verbs as a separate word: претрвен, подрт, позатворан, продрт, etc.
+
+To certain Serbian nouns he has added the Greek preposition пара, for example парадѣд, парарай, параклис, парачудо.
+
+He has incorporated the following 190 words with their meanings into his dictionary: паврзма, пагати (pagare?), падала, падеж, (la baisse), пайсати, палежати, паметити, папаз-яния, патарица, патка, (дењак), пепел, пендушити се, бела печеница и црна, печити се, пик (la pique?), пипав, пирличевина, пискати, писме, писмен, питач, пичити, пишкорња, пиштац, пияда, пияћи, плана, пласав, — аст, пласт сена, пластняча, платница, — ичара, плаћеник, плахаш, плећњаци, плик, поайле, поборник, побудити, побѣг, поваљати, поварня, повирати се, повѣрење, повѣстница, погода (времена [of the weather]), погуба, подавати, подал, подаплити, подарак, подивљити се, подкласти, подкрасти се, подлост, подмесит, подметче, подмуће, поднадути, подобити се, подоље, подржати, подручак, — ручковати, подсмѣхуша, — смѣшиво, подстаћи, подстрек, подсеѣати, — ње, подједнако, пожгадити се, позаймац, поизмаћи, поконабити,
+
+покушай, поливачина, положито, пољаска (у Ц. Г. [in Montenegro]), пома, помазаник, помет, помѣстни, понездравити се, понеразити се, понос (пренос [transfer]), пообѣхнути се, поодлютити се, поодютрити се, поособ, поопрати се, попибиров, попикати, поплѣнити, покренути се, попутбина, порабоћење, посиграти се, поспас, пострѣш, посувратити, посѣдство, потипати се, потмурност, потолито, поточити, поћулити, похотљив, похрђати, појак (воде [of water]), појачки, прамити, праћеник, прауставка, првотни, пребирати се, преводни, превоје, превршити, преговарати, прегревица, прегрнути, предак, предводити, предићи, предсрѣтати, предуставити, предузети, преживити се, презорити (турско зор, зорт=сила [Turkish зор, зорт=force]), прекалити, прекамукати, прекотешљив, прекривати, прекрупа, прекужник, прелав, премирати, премлавити, пренаглити, пренебрегнути, пренебывати се, пренеразити се, препирка, препитак, препѣвати, прерицати се, прескочица, престранити, преташити, претворан, претупити, прешан, прибавка, прибытак, привидно, придолица, придрнути се, призрак, прилагодити, примирје, примладити се, примлавити, примлачити, пристасати, приудружити, причетник, пришутати се, провести се, продор, пролаз,
+
+(у Вука: продер, пролазак [in Vuk: продер, пролазак]), пролок, пролука, промућуран, -ћурла, пропытати, пропити се, проплеме, пропрцати, прохтѣти се, прошић, псогоня, пушан, пѣвун, пят.
+
+Besides these there are some other new words for which no meaning is given, such as: плат, пиритлика, подстидан, -дност, подузглавље, подчинити, послак, посланство, послатак, поснопица, пособити, постарити, потркла, потѣка, почивка, починство, пошаст, празарица, пребанати, преглавица, преговор, презѣвати, препоручити, пренемагати се, пресиље, пресѣда, пресукати се, прет, претежан, претран, прејутрити, прибиш, прибрехати, прилицати, принимити, припежити, приређење, приставка, присѣлица, притешњати, причинити (се), пришушнути се, проредити се, просахнути, просвѣтка, пустомашан, путен.
+
+The author, however, has added new sentences only under the following words:
+
+• a) under the nouns памет and правда;
+
+• b) under the following verbs: пасти, повратити, подићи, понети, поћи, преметати, примити, проћи (пролазити), and пустити;
+
+• c) under the following particles: по, под, преко, према, при, пред; (па) пак, по што.
+
+But I must observe that here too the sentences are simply heaped together without any arrangement, especially under the prepositions. At least as concerns prepositions, Daničić showed (in 1858), in his syntax, not only what their primary meanings are, but also how the others develop out of them, and that by hundreds of reliable examples.
+
+In general the author is distinguished by his unreliability. Nowhere does he say whence he has obtained the words and sentences: whether he heard them himself, and where; or from whom he obtained them; or whether he found them in works of oral tradition; or in some literary writer, and where exactly. Even in the case of words for which Vuk gives their provenance, he very often omits the province, so that he seldom adds 'in the coastal region, Dalmatia, Montenegro, Srem', and only once 'Хорватской' (surely Хорватској?) under the word 'панос'.
+
+Vuk explains Serbian words by means of German and Latin words; thus, for example, under the word 'особито', besonders, he distinguishes two meanings in Latin: praesertim and seorsum. The author of this dictionary gives explanations only in German. But under the word 'похрана' (остава) there is no German word,
+
+only the Latin custodia, and that word may also mean стража [a guard].
+
+But it must be acknowledged that the author has added new meanings to certain words, for example превести преко воде [to take across water] and превести књигу [to translate a book], and that in a few cases he has expressed the meaning more precisely in German, as in пабирак, das Nachgelesene (not die Nachlese, for that is пабирчење); but in other cases he has made things worse, for example under the word парастос (παράστασις, предстање, посредништво, задушница [commemoration of the departed]), Vuk says Art Gottesdienstes für Verstorbene, while Mr Beogradac translates it Regien, presumably requiem, from the Latin requies, покој [rest], hence: счужба за покој душе [a service for the repose of the soul], задушница.
+
+Let everyone now judge whether it was worth spoiling Vuk's dictionary for the sake of two hundred or so words and a few sentences. Why, even if those words had appeared on their own, the critic would have some work to do before separating the popular words from the literary words, the Russian (or Russo-Slavonic, the present-day ecclesiastical words), and the coined words.
+
+For one who wishes to write a dictionary, it is not enough merely to gather a multitude of words of every sort; lexicographical knowledge is necessary for the task as well. And the author
+
+of this dictionary has not shown by this work that he possesses it sufficiently.
+
+Judging by everything, Mr Beogradac's dictionary, executed in this manner — and without the requisite preparatory knowledge it could not have been otherwise — deserves no place in literature, let alone to replace Vuk's dictionary and to be approved by the literary committee of Matica Srpska.
+
+Author's footnotes
+
+[1] Surely 'musiren' comes from the French mousser?

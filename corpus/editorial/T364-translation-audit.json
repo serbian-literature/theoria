@@ -1,0 +1,763 @@
+{
+  "id": "T364",
+  "title_en": "Review of Beogradac’s Dictionary",
+  "translator": "ChatGPT",
+  "origin": "machine",
+  "source_sha256": "a8a3b39a4f031fd88eac540d44431484d528c6cfff93621f99707e3ad6645e6d",
+  "translation_sha256": "1f00b5e652c581d25333f559fd453d1673b0dea34488a8a357da9ddf3aaebf39",
+  "source_blocks": 104,
+  "english_blocks": 104,
+  "source_body_blocks": 102,
+  "english_body_blocks": 102,
+  "translated_source_notes": 1,
+  "source_note_marker": "[1]",
+  "original_note_block": 104,
+  "unmodified_lexical_list_blocks": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    40,
+    86,
+    87,
+    88,
+    89
+  ],
+  "source_list_character_preservation_verified": true,
+  "english_word_count": 6299,
+  "word_count_source": 5490,
+  "method": "Complete direct translation of the current exact UTF-8 Serbian digital edition. All 104 source blocks preserved, including the sole original footnote. Large lexical inventories retained character-for-character, translating explanatory glosses in brackets. Original obsolete script examples and multilingual terms retained; uncertain historical source spellings not silently modernised. Translation machine-generated, not independently human reviewed.",
+  "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49511",
+  "edition": "Letopis 111 (1866); O srpskom jeziku, vol. II (1888), pp. 41–74",
+  "blocks": [
+    {
+      "block": 1,
+      "source_sha256": "896150853ebea9a41e2f34060a8637bc3273df3e47af24872d2e4fac5526ea92",
+      "english_sha256": "38c1242204f812018796a4130dcc4c84722eab421441712b3e55793c7c50124e",
+      "source_words": 140,
+      "english_words": 171
+    },
+    {
+      "block": 2,
+      "source_sha256": "832784b03d7db159a640d350c8cf7aae2a932c52889352b20e5b9f5d27593f02",
+      "english_sha256": "1361ab16b2003f3db67fe3093eb1bdd1f431d4fd3f8841804975f84a63523890",
+      "source_words": 50,
+      "english_words": 58
+    },
+    {
+      "block": 3,
+      "source_sha256": "7af970f56df590a48f18503fcb01f9685b8387b7d3b8652f78d0048bced947ec",
+      "english_sha256": "bcfa705b3986412f942fa3d4256f7957df4e78d7c1831b4b477e9ae6083f31b9",
+      "source_words": 83,
+      "english_words": 89
+    },
+    {
+      "block": 4,
+      "source_sha256": "b66a1d119a972adf3c0be0873eed8c7519cd77dd45f00ef0fe3046bac7e7f9ea",
+      "english_sha256": "8fd83275b0cb2a88f3af12ae2012c23c3771daf93687200dd29f0ab5473ec668",
+      "source_words": 43,
+      "english_words": 50
+    },
+    {
+      "block": 5,
+      "source_sha256": "6adb1aa1128ea669714882278b98c7019f0e2e89689084aecab14227b847d34c",
+      "english_sha256": "de6e361c41146b098f4c011970948fd0adba5caaa7f73873fd74b778bbb8804a",
+      "source_words": 90,
+      "english_words": 105
+    },
+    {
+      "block": 6,
+      "source_sha256": "e2928af4be578a6a1ef3d4c2efd9b8938d67cd84f18fc04286a8919cd9247de0",
+      "english_sha256": "1d401a1215e5e326c548698aed9be9f22ca1983beb4bc449a4fcf88e2b7e6d0f",
+      "source_words": 87,
+      "english_words": 99
+    },
+    {
+      "block": 7,
+      "source_sha256": "c71e5b9eaf5319c9fdb38bc7ffef56cb5a3068d86263e16306db02c9ac7180d1",
+      "english_sha256": "ae32f738754b5bbd078ac76183ace6a3bb785429b0f4e769c33ee2ebf676756a",
+      "source_words": 11,
+      "english_words": 14
+    },
+    {
+      "block": 8,
+      "source_sha256": "4d4dd0c57544d72e65904bbadf205cc2ef3317f9e60fb880c15ff1233d04e662",
+      "english_sha256": "0239a94cdbee800418dc440b85efccadcdcb898f40b4d70a857c6a0f19d64f8a",
+      "source_words": 172,
+      "english_words": 209
+    },
+    {
+      "block": 9,
+      "source_sha256": "5f3e942292726a767bc39ae325f51769b544fae61c9c9c12793b44b2a9fea313",
+      "english_sha256": "03fc17b741177821ba8438b2f867429a742d75972b65a7b3c1ddd6f162a0be4b",
+      "source_words": 162,
+      "english_words": 195
+    },
+    {
+      "block": 10,
+      "source_sha256": "87953004d4ce668ba888cb6b8870f0780bfb0b764744d5a77e4556f391932675",
+      "english_sha256": "f63830c99d21d39cc6c4ee84b86098d448d3a5ee2a0f8c2533ae18d06058b150",
+      "source_words": 34,
+      "english_words": 39
+    },
+    {
+      "block": 11,
+      "source_sha256": "341ba8809490309cb000854251977230290f05fa88d5540f661ce6328067b758",
+      "english_sha256": "a9f248acd8ff2f4ce11eb82a26646f8052927c31f62baea72e0b7a6d6b96d30f",
+      "source_words": 62,
+      "english_words": 74
+    },
+    {
+      "block": 12,
+      "source_sha256": "b20c5c5b4130c4f24e1789747143c97142079af3c3a446750e6fcd8e6f185888",
+      "english_sha256": "9b9a4057a8135fac4bd33b1ea197d7a47ddec90ab0b76a61302b6f9443fb1d51",
+      "source_words": 22,
+      "english_words": 26
+    },
+    {
+      "block": 13,
+      "source_sha256": "b925e4e2e98469f414be5095c0c4e75855331833ce6dac2b327dcc50eb857f5c",
+      "english_sha256": "c55e0dc650221837a8a78a4d93f9306cb0b0f561137a844e9fc418f73fd93b30",
+      "source_words": 46,
+      "english_words": 49
+    },
+    {
+      "block": 14,
+      "source_sha256": "bccb7ccca073579bcdce6ff02c247847165039c162e273aa2c491563459b5f28",
+      "english_sha256": "a000826b87e59d04a893c2bb2b36f77a4891d226948f3ce516ab1f614db94c9c",
+      "source_words": 8,
+      "english_words": 9
+    },
+    {
+      "block": 15,
+      "source_sha256": "10e4abbb5b9cb829e0a50386c35b3d9e7fc055afd39e9a40b954038722826cda",
+      "english_sha256": "cd9dcc245977aaf9c4ef0dcad05a0de8f486a272fcfbdeff7878d84f3e1634b2",
+      "source_words": 15,
+      "english_words": 16
+    },
+    {
+      "block": 16,
+      "source_sha256": "1676d470311d8136caae9d25fc9ca27cfac58bfcd8d8cef87fa44d02c0f645b9",
+      "english_sha256": "bf2d2b296d5fb75d3d2dbe60e4542fa6bbbe672833383f13108aa35445d4c411",
+      "source_words": 19,
+      "english_words": 22
+    },
+    {
+      "block": 17,
+      "source_sha256": "2593c0b3dd1e64a90415ac046e99005111c1ef42161a92baeaf5089bc9d3e45e",
+      "english_sha256": "5402d7bb1bf96ac44573a75c436b1d749d36774d7305ab48bfdc4c471be92a4c",
+      "source_words": 49,
+      "english_words": 55
+    },
+    {
+      "block": 18,
+      "source_sha256": "ee434848f69e13e966511d34b7e7d40840e29ffa627d8ccfc212835974868660",
+      "english_sha256": "70253751c7962e4b814d623fc0763215586dce917cfd30d386ce4ebf7a2079e1",
+      "source_words": 19,
+      "english_words": 33
+    },
+    {
+      "block": 19,
+      "source_sha256": "4dfa605080429394c030a88b62b71782371411f242f0a7eddb09cacdf4bf3949",
+      "english_sha256": "7e029b2d25ceb8afcdff34036b54af7f6ab801bdcdf722e3d3ac909a033aa3cf",
+      "source_words": 69,
+      "english_words": 71
+    },
+    {
+      "block": 20,
+      "source_sha256": "6ea3013d5975bff2f1dd3c3f8f3552fc0aaf7e48ef26be402f72779942ced2aa",
+      "english_sha256": "58f068157d9c3e84b35c494313826bdf7cc4131b4a20081af69a24a9fa8f93cb",
+      "source_words": 12,
+      "english_words": 13
+    },
+    {
+      "block": 21,
+      "source_sha256": "45a174ad1a474005075795c655e3599bf332fed7b67af5ce46c0ef1fda01f855",
+      "english_sha256": "a7bccfef4f7c875c9a840bf194cd9f16f78fe8fab173a11bebe0bfc8f37f4fd7",
+      "source_words": 22,
+      "english_words": 24
+    },
+    {
+      "block": 22,
+      "source_sha256": "030ac712efb1c5c0fa5e0d7037c15283b0145abe6e093ffe4dfe91f5595fc8da",
+      "english_sha256": "adcd96980a520d05d6edf7624e50844eee7b55639993f119e17dd11c8dad8dd4",
+      "source_words": 53,
+      "english_words": 64
+    },
+    {
+      "block": 23,
+      "source_sha256": "be9f4e92c634f45cdcb8019af04795bbe2ded71d775230f55e122fee96b97cc0",
+      "english_sha256": "05490a50820d1e81305043dea13bb016788998ede91e80158670fae3d37cbe93",
+      "source_words": 84,
+      "english_words": 96
+    },
+    {
+      "block": 24,
+      "source_sha256": "61c660d25b2e92dadcc55d24e83439c98f8b2b0fc7e5a6cbf06fa1ec41a4b0c9",
+      "english_sha256": "e8e151c009f06284d448657f0fd711b70b5dbbd5e6a397d36ca364253e566681",
+      "source_words": 62,
+      "english_words": 73
+    },
+    {
+      "block": 25,
+      "source_sha256": "f6582669efa3d7e091987792d9660f7916d0640fe2a627f7f7a486046427e0e7",
+      "english_sha256": "a5030657d9962aa5689d489694926c8ca40f832055ce955f47c2e1efb4866ac0",
+      "source_words": 79,
+      "english_words": 87
+    },
+    {
+      "block": 26,
+      "source_sha256": "6c478473da54013577c00f3da1a67f6030b9c25b1d933dcd00d9993a6225fffa",
+      "english_sha256": "08fb535b1d69572fa8d02343c94e2c2c7e5daa4f1a18c6893828a35cf684aa91",
+      "source_words": 21,
+      "english_words": 23
+    },
+    {
+      "block": 27,
+      "source_sha256": "00dc0d94cd725c83a09b6c6509ba249c47b74ca7616418c0822b54e843bf2bdb",
+      "english_sha256": "ec539a8e8f4c187e580b4d6e02826830b8d5fb975e2a219929ef7777eb1051ea",
+      "source_words": 11,
+      "english_words": 11
+    },
+    {
+      "block": 28,
+      "source_sha256": "98fca97a78b5829b4aa6a3115ce4c5d32660f5b3f3bfe78882f6d5d8982c79f3",
+      "english_sha256": "d20d3bebcd14536f37044aa4d4f7b1cb14d51be511609efdd1437f0200c7ff24",
+      "source_words": 64,
+      "english_words": 71
+    },
+    {
+      "block": 29,
+      "source_sha256": "4d8e19e60c9245630860fd5041cd5cda7d2d99817333027fc52811132284c6bd",
+      "english_sha256": "1928b4e084f6a3a6ec84c4b38465f5351d8f58a1f6bb5ba7b865a366a70c240b",
+      "source_words": 40,
+      "english_words": 37
+    },
+    {
+      "block": 30,
+      "source_sha256": "7d8fb3d72831cfeac41f1ba1d7521fe1a883b5da0a24d557d9c69ba717b6b26b",
+      "english_sha256": "bb7af0e9147ca13b366774db61de34c2f6bf74390d75370c05958931f6debdff",
+      "source_words": 64,
+      "english_words": 63
+    },
+    {
+      "block": 31,
+      "source_sha256": "29feb34ddcbb3ddabe23fd6494ef431fef455c088f9c831e243da344fd48eba0",
+      "english_sha256": "d7baff47e927685534c4a53a164a2e6ac860c40450f91b53f4b463c26f043fa0",
+      "source_words": 170,
+      "english_words": 178
+    },
+    {
+      "block": 32,
+      "source_sha256": "bb5a5daefe37037adbb78cf8dc91972db2a06df2c826f68feb4a1799359a992c",
+      "english_sha256": "115a84fbe6e1ff772d2cd33a2d212f33dd663cdca8449cd09ab2b54fe05b4fcb",
+      "source_words": 33,
+      "english_words": 34
+    },
+    {
+      "block": 33,
+      "source_sha256": "09c8ec1f19398f157bb005e2ed0b5d75f99fe07954a0559b49b46e33eca889f8",
+      "english_sha256": "44232917e95e42dbd6256d78b8c67dddf9fa8b9ec10b0657494f124d27c956a5",
+      "source_words": 109,
+      "english_words": 127
+    },
+    {
+      "block": 34,
+      "source_sha256": "9cd5d9b8742c81fc2206e9bfe81549c72bdcedf05e9b0c376d1b1ea4b8e8aff6",
+      "english_sha256": "635bc6414f59d924155110fc69c1f849cb1d61a4ec32281d76236722739f63c0",
+      "source_words": 125,
+      "english_words": 134
+    },
+    {
+      "block": 35,
+      "source_sha256": "bf8f91ae9b8c693a4c61f55522f56e0813e6f3441318c6ced012d96e5835b171",
+      "english_sha256": "d3d657d1f8b1983389620481b5e6fcc5983f4b057ca18a7f1f8d2f8ba28669f0",
+      "source_words": 121,
+      "english_words": 126
+    },
+    {
+      "block": 36,
+      "source_sha256": "ed6993fdf9229c72e95f0872b6aef6be401f4758a8ec956e1224c55b18292423",
+      "english_sha256": "67e97eece26c9ea42d778a7e853869445cff21091d0aa5b4ee737aa94e167feb",
+      "source_words": 122,
+      "english_words": 133
+    },
+    {
+      "block": 37,
+      "source_sha256": "3f8316d948d3908184bc3539bf68a7b7cdb805628a9aa2c646bb435e3d190d49",
+      "english_sha256": "3f8316d948d3908184bc3539bf68a7b7cdb805628a9aa2c646bb435e3d190d49",
+      "source_words": 27,
+      "english_words": 27
+    },
+    {
+      "block": 38,
+      "source_sha256": "7da88aa970740432b3cfbda28d26da204f5fd9d0e3e1ae23aad561a6ddddf055",
+      "english_sha256": "6e6b4aca03b1e78ad18cf4e88c29053955a2d8fb1f38dc124c0f45221cb0686e",
+      "source_words": 105,
+      "english_words": 142
+    },
+    {
+      "block": 39,
+      "source_sha256": "c420c45bbae8f89e7bdc801488db425dd863d461d38bfe599c7c2edd253a994b",
+      "english_sha256": "4f5f695d4dc3f903a4ebf170f9cd2da21bfc4aaa2ca88ad8b76635373413d003",
+      "source_words": 34,
+      "english_words": 36
+    },
+    {
+      "block": 40,
+      "source_sha256": "02a1e169e76fa35795c7082a2f763bd8fca1c44f3a6a7acb7796ce66365bd7be",
+      "english_sha256": "02a1e169e76fa35795c7082a2f763bd8fca1c44f3a6a7acb7796ce66365bd7be",
+      "source_words": 60,
+      "english_words": 60
+    },
+    {
+      "block": 41,
+      "source_sha256": "43b6f4dcbece1e95e45b33082f84175a08d2e02ec922c072d3ab1c6f1f722fa8",
+      "english_sha256": "cf617edbdb296978b57de6e04aa2abdae1256dc67e7f603fe32c0af9ac114ae9",
+      "source_words": 26,
+      "english_words": 32
+    },
+    {
+      "block": 42,
+      "source_sha256": "b17620c4bc9089314038359e1b411b297b9dc805f68326bda9ebf6f56dea44f1",
+      "english_sha256": "d30bd129e8a064f071eaf2a99d22bbfb50d9800c2148f869a8501a324335e588",
+      "source_words": 15,
+      "english_words": 17
+    },
+    {
+      "block": 43,
+      "source_sha256": "13701b6e40ac201e1132dd784cdf95a12a9f87b25c58612a1a0e4bebb37c0987",
+      "english_sha256": "e1a9cd7082adf1c79c17a8c6b45b9df625a68e0cd196932d10217bba893bf21c",
+      "source_words": 33,
+      "english_words": 43
+    },
+    {
+      "block": 44,
+      "source_sha256": "2f1fbc4b8a8156f33e2bc748137420dc425ca488d01e3f933f74fff4817ca485",
+      "english_sha256": "de0e6d518d0ba1d365551692a322b6a97c15b03e6098666f7b8aea5dfccff356",
+      "source_words": 49,
+      "english_words": 51
+    },
+    {
+      "block": 45,
+      "source_sha256": "8dd9040644b1da36e3a816554c1e8b298732ac17f3e98d316d35350dfe8e6430",
+      "english_sha256": "18a5ffcc920cc9e63f5834afae8c71675213aef0bb318f2c31a36a206cd688de",
+      "source_words": 40,
+      "english_words": 55
+    },
+    {
+      "block": 46,
+      "source_sha256": "dcedd5d622f929dcee35c1727e35335f6ad18a6a5c2098a86668dababe07283e",
+      "english_sha256": "5194ca3b288745765d192a42d69801dce7dbb9e7d994b41e7ff8919dd5cdeca4",
+      "source_words": 81,
+      "english_words": 90
+    },
+    {
+      "block": 47,
+      "source_sha256": "952e9ce51d2816d23e51551d85f5d374d40ce4f2059094466c439be4a1ab8841",
+      "english_sha256": "a938836ba5d2ec80c1dd0f7a57160874f1da90883531fc5960d4fda5e1424566",
+      "source_words": 66,
+      "english_words": 65
+    },
+    {
+      "block": 48,
+      "source_sha256": "5f3d62b73938126aa5c5848693521b07558c04fdad00fb54e2cc72fd193b8bc3",
+      "english_sha256": "56407c650e8f2d002c38bdd0208f86b94a9c6c8a680425df64d2a35be8223dd3",
+      "source_words": 42,
+      "english_words": 44
+    },
+    {
+      "block": 49,
+      "source_sha256": "29dc5db06021a8b89bf6977b80998e2e5af36a61ce58452046f5da519171334d",
+      "english_sha256": "912203c67e890dfa72986567f6d79c6140b2562fa4157a2cbde57351c73fa24b",
+      "source_words": 81,
+      "english_words": 98
+    },
+    {
+      "block": 50,
+      "source_sha256": "20f3e53ebe8d760fd2f7018ee988f5286aa9a9302131b3acb2c1d022776092db",
+      "english_sha256": "9ac8d3a406493fc831aac7ca891bafb1e0f3a259311d4d7290d5c8e4386975d6",
+      "source_words": 18,
+      "english_words": 28
+    },
+    {
+      "block": 51,
+      "source_sha256": "a2eaa24d11a72bbc0f6ea243a1207780175dcbd7ae410f3c5e74b2be3a62eace",
+      "english_sha256": "6f9c1e50f960a77727ff50ea43dd07f515077def7b381a0afb17599642597dc6",
+      "source_words": 18,
+      "english_words": 29
+    },
+    {
+      "block": 52,
+      "source_sha256": "510e56755902344677aec84e9fcb434ef922e4d5b31ec335f557ed51a88dd900",
+      "english_sha256": "cc21ef6c58f56ca1fd9b5bf9fd64224bd9602f72481aa3f8d5fdc986869dbf62",
+      "source_words": 120,
+      "english_words": 130
+    },
+    {
+      "block": 53,
+      "source_sha256": "6c5ea30cbf00141dba0bd40d80be419d7735ce51b95bbce84c8815c4d5e30484",
+      "english_sha256": "f17ee0a8eb991106ba2b4a35327a8e291528eada444a6365cbef0671ed1e779c",
+      "source_words": 22,
+      "english_words": 28
+    },
+    {
+      "block": 54,
+      "source_sha256": "7d30711267b9ada9815957697537439f15b8ef0d2ec6fdeb271924f62a24e878",
+      "english_sha256": "be7dadc0e0e3d98fedb884945f25c4f74d4eb397902f9a5c8ac6f553121c8a13",
+      "source_words": 12,
+      "english_words": 12
+    },
+    {
+      "block": 55,
+      "source_sha256": "c71908e0c5a486c87bc27cba56dfe39641e378f73f318d26e4946f0aed792e67",
+      "english_sha256": "a4cfae0430037a65060f64f1c5aa0bbff68550efe4066545ba57c631bd2848bc",
+      "source_words": 142,
+      "english_words": 164
+    },
+    {
+      "block": 56,
+      "source_sha256": "9a243ca6ff7580439ea01fb6c6fb84bc280b32cdf6b1b50b1c79501fd543b15b",
+      "english_sha256": "52ea61fe0fe1ade40ff5a98153c0560b3277ffac1a87b68dc921edc4e541877d",
+      "source_words": 7,
+      "english_words": 10
+    },
+    {
+      "block": 57,
+      "source_sha256": "3a7b73e32396c996d38b937ce801ac86d6e434be57eceaca62b4ff979037b726",
+      "english_sha256": "8a541abe3d9abf103c3d616a694d38075b82c93c486885700abdfc7d42d7cb6f",
+      "source_words": 31,
+      "english_words": 32
+    },
+    {
+      "block": 58,
+      "source_sha256": "0cddd9376719f0cfa3dc95d1d4e101c7d52cfd94ea7d0c9ced9e33238af22da9",
+      "english_sha256": "41f9d6f97c0cec3c0e3a332de0759cb9362450f7436063c11aad6f985d38d1ff",
+      "source_words": 46,
+      "english_words": 50
+    },
+    {
+      "block": 59,
+      "source_sha256": "4a3b46319db3dd2306e109047e52326b938f8694bd4e1ec070373391e69d4115",
+      "english_sha256": "8ffe2d65dabca31b02accc06f42ce1f7f5567a8324f20b4f36fd6644a81e047c",
+      "source_words": 87,
+      "english_words": 97
+    },
+    {
+      "block": 60,
+      "source_sha256": "2cdefd5019ad59bc92686d121c465d9606bd50676b139c0af57d73de3b7dc28f",
+      "english_sha256": "fc54247ad258660f6680c83ba6845e2ff6ce594c6bbf351d3997d47f99687332",
+      "source_words": 50,
+      "english_words": 61
+    },
+    {
+      "block": 61,
+      "source_sha256": "3e1ead0a3e8907bb2ee95574eb28aab43408cd1dde3b2a823a7d43a7fd7e39a6",
+      "english_sha256": "dfc465953b1ba57662ce6bc29fae490ffe1055c559e4d81cf032dce62e23f78b",
+      "source_words": 50,
+      "english_words": 52
+    },
+    {
+      "block": 62,
+      "source_sha256": "44b8ae50bd024a9d968e096d05c20c1d8854ea460fe1c2d0594af85de5549aae",
+      "english_sha256": "4d98d1516a02b854206e12afef9c7e23476e33dbc4be293139d12544fbacf405",
+      "source_words": 73,
+      "english_words": 74
+    },
+    {
+      "block": 63,
+      "source_sha256": "896f8e59703f0709b09e29baddbaece760510636a1b8a0e4ed6f4702ebe97192",
+      "english_sha256": "5b0b296a8433673a967ccb6d491eccd611e030fb3b81877be3b0b92358e5e1d5",
+      "source_words": 57,
+      "english_words": 66
+    },
+    {
+      "block": 64,
+      "source_sha256": "df49511cb087d8023a7f26c9422c7db2ff0e016e945fe3a8b02425ea8f2af5cb",
+      "english_sha256": "1ffe9d781e36b28f009cd31a93408682e24d087749e072a94de50bf5fed32133",
+      "source_words": 18,
+      "english_words": 24
+    },
+    {
+      "block": 65,
+      "source_sha256": "77d0f1c35cfeed45ad078be07a8b8cf5c4e11924d05973830f4d4c867f976ffe",
+      "english_sha256": "ba9b5348c39878a701482d9f884ef77023f8ec47d0c12dbc408ba9c23df43416",
+      "source_words": 41,
+      "english_words": 48
+    },
+    {
+      "block": 66,
+      "source_sha256": "2bf2d389239c407a10148c117c1c9b63d8ad9eae7e1f151714b9683bf984ca46",
+      "english_sha256": "604a507abf039789c45a5caba9708a20a0d3f3c7e1ff9c2f4994bfcc7c513a2d",
+      "source_words": 13,
+      "english_words": 11
+    },
+    {
+      "block": 67,
+      "source_sha256": "297cdd7458e9bcdd8d1d3fe6c6ec9037eae3a31d2993137537d9e04e8746e5b1",
+      "english_sha256": "d9d2a1be469ee754627ce16ea9af209ee8b52143972906581601279836ec5a37",
+      "source_words": 34,
+      "english_words": 38
+    },
+    {
+      "block": 68,
+      "source_sha256": "803446dc6f2accedeca9e11200bfcb9305bdb1d0007c3ece82213bd99dd53b4f",
+      "english_sha256": "efe8bb8c9a2aa624af335b6e90ec333410cc4f42893685778afdde360f095872",
+      "source_words": 38,
+      "english_words": 46
+    },
+    {
+      "block": 69,
+      "source_sha256": "93ff7cef9912012d2ed9f9dbb29bd3e3d592a69fe2008e1fc5aa5030b3ab4966",
+      "english_sha256": "1cb00e2830d0666ab683fcb014ea5cf624ddf40c3924c8726f80587e08c2770a",
+      "source_words": 30,
+      "english_words": 31
+    },
+    {
+      "block": 70,
+      "source_sha256": "337eb221fec3b55e4a093d6e6c01265d3284c91f3b21c5ff0d5668fa62baf6db",
+      "english_sha256": "02dc8a12e4d09eb637286f879447e64ebb130d9e6c6169ba6b84301169414d48",
+      "source_words": 35,
+      "english_words": 39
+    },
+    {
+      "block": 71,
+      "source_sha256": "8928d8882cc62eb4d3a1218f0f97314cd444569b2b75bc904157cf426a098d96",
+      "english_sha256": "8928d8882cc62eb4d3a1218f0f97314cd444569b2b75bc904157cf426a098d96",
+      "source_words": 10,
+      "english_words": 10
+    },
+    {
+      "block": 72,
+      "source_sha256": "32fd686e4fd37a9e6a043aaf945234d72ee745c772d9b109a62cf8db16d51bb0",
+      "english_sha256": "b780513a1e5d4355cc818e901b8e04347882eeadbda038c6336d74b6507a4ec7",
+      "source_words": 38,
+      "english_words": 40
+    },
+    {
+      "block": 73,
+      "source_sha256": "e1cdf230440efa3bda999429fe75bf3aaef08038a27ff591292663f66ef36b79",
+      "english_sha256": "6d6e1b2bc6b6713ed9053bce4f46be2d703f11d7a7c06446b913d108dac68a65",
+      "source_words": 142,
+      "english_words": 189
+    },
+    {
+      "block": 74,
+      "source_sha256": "4b4919aacca8b248b589d8bc6e385a9161512b73791a2322fa2e691b6d3771a0",
+      "english_sha256": "22eab7eb2150a05ee2cc3aa98d4a9087bbdcb8a2c1f8342bceee66c7cc2f34f4",
+      "source_words": 26,
+      "english_words": 31
+    },
+    {
+      "block": 75,
+      "source_sha256": "d36a644f7748ce7830ee9b1297e89a5b11c86dc82c2a0f310cabfe674b1f5e58",
+      "english_sha256": "4b4e59091212371e6bc09df02dd30b23c060a58dae3e1d953d674b9d83eba947",
+      "source_words": 28,
+      "english_words": 31
+    },
+    {
+      "block": 76,
+      "source_sha256": "e2cd0592e586ca9068582df2647d90794f2b719b354d146c85e1c2c7e004704d",
+      "english_sha256": "55455fa77e3ba6f3ee78c064980dbec9eaac4c0cef4e5b986d0f28b3271978df",
+      "source_words": 25,
+      "english_words": 23
+    },
+    {
+      "block": 77,
+      "source_sha256": "3771e6e703c1cc696518fe11464ade32444a143cb798093e2cb3777657276ea7",
+      "english_sha256": "53f21678c4b8e63bac5d4654a6ad0aa9e5e55c44644d7c2d67d779367156f383",
+      "source_words": 84,
+      "english_words": 90
+    },
+    {
+      "block": 78,
+      "source_sha256": "48944130f58da47af4d56bd3ad5c55fa177611a189ce3ac2e3dbc6cff8747914",
+      "english_sha256": "b6b1eba1e39e3778fa75927a84da0d4149e90d342537b10a72d820961ca891f1",
+      "source_words": 22,
+      "english_words": 22
+    },
+    {
+      "block": 79,
+      "source_sha256": "dfdd7da10c8c0feda09df1685b4691cb3b680acb15d1a46f303663dfb85261ff",
+      "english_sha256": "520fac102de2e062855105cef91321ce60b49f784b2a4d2d093d92f1af6de2e4",
+      "source_words": 203,
+      "english_words": 258
+    },
+    {
+      "block": 80,
+      "source_sha256": "95f84221220ec291ac3383b3a6eea8b1815245d04a70b411dbea9da31b1c3dd0",
+      "english_sha256": "de360f2779e8f40f49f92345d772dfaac56c24a3977cc8d2e6fd48d80cfa4ca2",
+      "source_words": 36,
+      "english_words": 35
+    },
+    {
+      "block": 81,
+      "source_sha256": "6fc9cc06b8200f4b1a20ded3296e21c4b596b6e6ef465b2afc92fbb02368f7b9",
+      "english_sha256": "3a9518dff14c62c198d06bd461f5fcce905a818462df78431cc0348a0bb3bbdb",
+      "source_words": 46,
+      "english_words": 67
+    },
+    {
+      "block": 82,
+      "source_sha256": "41cf21ee641cbff33199a12befff2fe1d39cd2749124ddf76560b499c97628c1",
+      "english_sha256": "ac8aefc220eb4c5e5045f18a647ad3ecc61a24c7835c4bd8232342398c4c9654",
+      "source_words": 17,
+      "english_words": 22
+    },
+    {
+      "block": 83,
+      "source_sha256": "47bab70cffc15f914a89ad7e1eaa6ea7b7b82efc1ca9ac2d44dab5bac5b12e8d",
+      "english_sha256": "3793cdd66284bc12f7501b5f7fd9191999c14604efe649a4bd7f7e7da67c8287",
+      "source_words": 45,
+      "english_words": 57
+    },
+    {
+      "block": 84,
+      "source_sha256": "d4823b3c98a68909194d88181abd6022cb83c4a5614d321b08bb16b6a0b694af",
+      "english_sha256": "f1dd1c6f73a77b99411c2f0e6214d545996cc98810c6da7039fd4c734d702793",
+      "source_words": 17,
+      "english_words": 18
+    },
+    {
+      "block": 85,
+      "source_sha256": "cda24000d108f39d83f0c858c088140c3a5ad2c5cd67e17bb869d9115c97a10f",
+      "english_sha256": "f235b73dc56edf950f5898a7c1b907bc615104109a121ec50b1ea47ae2d5ecdc",
+      "source_words": 13,
+      "english_words": 17
+    },
+    {
+      "block": 86,
+      "source_sha256": "c8d80143431022da1c1d93c4654cb3c27233ad290ec5a53375e13e210a42876b",
+      "english_sha256": "392376b7df445534c267fa6a5ca41461c3e098bc45a907132fc9a663d2f685a9",
+      "source_words": 110,
+      "english_words": 115
+    },
+    {
+      "block": 87,
+      "source_sha256": "02d34fe7af59a2698960c28ff84b75ed658defa423bd79a6b2154f6d3d0d9145",
+      "english_sha256": "a53943e61a35e97715487d41340324beb361dcbb47e80ef91d4f5f47001a84f3",
+      "source_words": 122,
+      "english_words": 130
+    },
+    {
+      "block": 88,
+      "source_sha256": "20b74f8e8226c35a4abf9378ba1aecf2da5cf8a879b886bbf312e7ceed971a71",
+      "english_sha256": "cc29dae6a290c6a4c0deeed8d0e418beea36341a78175ff13cd76d9d99e6cf3d",
+      "source_words": 20,
+      "english_words": 24
+    },
+    {
+      "block": 89,
+      "source_sha256": "614921bf2b128c0d782b8aa3c35dcbae0f75a090b0da35d1a489ccf394b074c3",
+      "english_sha256": "d5f1a328eceac5df7f7e97b935ae9a50d0e8db9d57b81c7ed51fa7cadfb1696b",
+      "source_words": 66,
+      "english_words": 68
+    },
+    {
+      "block": 90,
+      "source_sha256": "dcb381e1cd5418199682f1c627222c2c4ef3eb7219a584c1709a221b10707d7c",
+      "english_sha256": "8e75c8ac71f3aea638a03d34fb627038162a2bdb57b8ab6705cc4b99e510aef7",
+      "source_words": 10,
+      "english_words": 12
+    },
+    {
+      "block": 91,
+      "source_sha256": "5126f846f8e2189b188b7c96a1e72f2f8c90a6aefa2b3f05bf3596a02fd777ab",
+      "english_sha256": "1bf61fc498d94844f0819d1b1c1b7acb6cf67edc3d294f21b09a36ab25d09206",
+      "source_words": 7,
+      "english_words": 8
+    },
+    {
+      "block": 92,
+      "source_sha256": "18f14ac9cd0fbb36617a9a227126c9cf1f57276888a9e71ad16e5ea2e0b758b5",
+      "english_sha256": "17520c424b20a1a82447047a8717bfe8cece87935de88ff42321aea8b91684a1",
+      "source_words": 16,
+      "english_words": 17
+    },
+    {
+      "block": 93,
+      "source_sha256": "358866b607c865732f46136b145d2d48a062b8b5a39e09df0c2521169e6543ff",
+      "english_sha256": "a396c971060ce3554a91728a545cb8e6cdde37532284cc36dc8344cc7fcf4868",
+      "source_words": 15,
+      "english_words": 16
+    },
+    {
+      "block": 94,
+      "source_sha256": "4eb9545fd3e579298d3b883a72de37bdd8d15d6a69d3a3816523489146f6a42f",
+      "english_sha256": "3281be82b77f11a03346244c8faeb634bff4f29f892f3f2c6b40e80486d5c90b",
+      "source_words": 48,
+      "english_words": 55
+    },
+    {
+      "block": 95,
+      "source_sha256": "937258e0aec6e5099ca44c43ecff0225bf69bb123bc5632d617a4adca0b53aea",
+      "english_sha256": "2afa31f25dd910e7144d467d7848dd086d04b335b987afe52f26602dea87135c",
+      "source_words": 87,
+      "english_words": 92
+    },
+    {
+      "block": 96,
+      "source_sha256": "8213f8674bcb7837d814e176af3dc6bebe76a505408908c44263e990155a9d5a",
+      "english_sha256": "410b68c7831c5a9ab7a931e53469a1570b4d9a4ccaf9d78775f35c2c6acfb9f7",
+      "source_words": 39,
+      "english_words": 49
+    },
+    {
+      "block": 97,
+      "source_sha256": "5ac7c2d8f520091c677b09c2967a4104e2883a61195ea9be3de8eec1760e7a84",
+      "english_sha256": "2eea0dba9dc98a8fedeb003ca43273414e523a4f31ef2887278c082ff43b4d16",
+      "source_words": 11,
+      "english_words": 13
+    },
+    {
+      "block": 98,
+      "source_sha256": "2672c06d9e425e02b8f1d278f5c16586ccee4ca74c9d81cf87992265a151beef",
+      "english_sha256": "8dd2cf347a7a635ef458d9c48681af9630265a3faf6675eb93be3871deb36db7",
+      "source_words": 80,
+      "english_words": 115
+    },
+    {
+      "block": 99,
+      "source_sha256": "e4df14141c31d878dcf0df8e65630797ed73e7ff29c2fdbce22b55b56602fc86",
+      "english_sha256": "080109f5d70e35e7447b00a285911962c21a084bf29c528148c5f03456e14e9c",
+      "source_words": 49,
+      "english_words": 63
+    },
+    {
+      "block": 100,
+      "source_sha256": "f3936082b3b1cb8487c14f409615fa0dc0985ffcc887652b2a8ad2e394152963",
+      "english_sha256": "69ab912f67263daa9d73bd41ba6c2bd305b3e1ec4899b08143b16296893e8feb",
+      "source_words": 23,
+      "english_words": 34
+    },
+    {
+      "block": 101,
+      "source_sha256": "c5b72a1fe42c2b1b3799694eb15c2b8be4a5e1d587d29e0bd5e34b1f0b9cf6ce",
+      "english_sha256": "c702a608aef053cf2d71a34e85649b70b3fccb4cd6840c02da93c51f1544ac0a",
+      "source_words": 11,
+      "english_words": 14
+    },
+    {
+      "block": 102,
+      "source_sha256": "fd2d693a302c69ab683c5105cd091a7b0a44042507acd9d6f8a183aff57c3817",
+      "english_sha256": "6640c1956a97e9b2c4285e2441f5c225fd1e40c4ed22dae8f3ee86dd98daf36b",
+      "source_words": 42,
+      "english_words": 46
+    },
+    {
+      "block": 103,
+      "source_sha256": "4ac6d0914ee5c4c83f7f577d205d0be495d26924e22c5c7afd0c31de6cbcdeea",
+      "english_sha256": "c7f1c0108e12f6fe4c8cf3dc26ef9d23a40360b52d7ea21b89d28fb60840c019",
+      "source_words": 2,
+      "english_words": 2
+    },
+    {
+      "block": 104,
+      "source_sha256": "e1dcf205e9fea6f9aa8ec5a6e0d211fc1efc8b434ee2433bef80982f1439b689",
+      "english_sha256": "29b9a50c6a469997440f082f33d232f17ba5a47bddf471850249d4f7286f1853",
+      "source_words": 6,
+      "english_words": 8
+    }
+  ]
+}

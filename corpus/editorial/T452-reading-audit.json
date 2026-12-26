@@ -1,0 +1,73 @@
+{
+  "source_id": "T452",
+  "raw_source_sha256": "281baaceecdada7a8c460cb012c70a40ae036f4a1112d954ae8c371276db2354",
+  "corrected_reading_sha256": "153f88d3c54ecd3ad6e086a83022dd055d0f1a1d51a063e0082c2ed24876292c",
+  "facsimile_sha256": "98ca8c1bc2e74a3bdbc5c630d83f0133b6d6f3a75f5db6ab301cdf6fa63f8262",
+  "file": "sr-reading.txt",
+  "changes": [
+    {
+      "old": "У § 2? доказује",
+      "new": "У § 27 доказује",
+      "printed_page": 140,
+      "pdf_page": 6,
+      "verification": "visual original scan"
+    },
+    {
+      "old": "константан u — 1 : sin ζ. ако се ca ζ",
+      "new": "константан и = 1 : sin z, ако се са z",
+      "printed_page": 140,
+      "pdf_page": 6,
+      "verification": "visual original scan"
+    },
+    {
+      "old": "а ζ комплементни",
+      "new": "а z комплементни",
+      "printed_page": 141,
+      "pdf_page": 7,
+      "verification": "visual original scan"
+    },
+    {
+      "old": "збир углова = 2В и др.",
+      "new": "збир углова = 2R и др.",
+      "printed_page": 147,
+      "pdf_page": 13,
+      "verification": "visual original scan"
+    },
+    {
+      "old": "помноже са \\ — \\, примећује",
+      "new": "помноже са √−1, примећује",
+      "printed_page": 146,
+      "pdf_page": 12,
+      "verification": "visual original scan"
+    },
+    {
+      "old": "углова у троуглу од 211 за троугле",
+      "new": "углова у троуглу од 2R за троугле",
+      "printed_page": 146,
+      "pdf_page": 12,
+      "verification": "visual original scan"
+    },
+    {
+      "old": "раздаљина ,/· за јединицу",
+      "new": "раздаљина x за јединицу",
+      "printed_page": 145,
+      "pdf_page": 11,
+      "verification": "visual original scan"
+    },
+    {
+      "old": "(система 8),",
+      "new": "(система S),",
+      "printed_page": 145,
+      "pdf_page": 11,
+      "verification": "visual original scan"
+    },
+    {
+      "old": "однос Хдвају граничних",
+      "new": "однос X двају граничних",
+      "printed_page": 140,
+      "pdf_page": 6,
+      "verification": "visual original scan"
+    }
+  ],
+  "scope": "9 exact source-verified substitutions only; original source unchanged, no complete OCR collation claimed. Exact published formulas and source authorial wording elsewhere retained. English translation corresponds to these corrected readings."
+}
