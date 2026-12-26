@@ -39,7 +39,8 @@ main.addEventListener('auxclick',e=>prepareRecordLink(e.target.closest('a[href]'
 
 const readStored = (k,fallback) => {try{return JSON.parse(localStorage.getItem(k))??fallback}catch{return fallback}};
 const store = (k,v) => {try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-const storedLanguage=readStored('theoria-language','sr-Cyrl');
+const requestedLanguage=new URLSearchParams(location.search).get('lang');
+const storedLanguage=['sr-Cyrl','sr-Latn','en'].includes(requestedLanguage)?requestedLanguage:readStored('theoria-language','sr-Cyrl');
 // The former "sr" preference had no script setting: migrate it to the new default.
 let en=storedLanguage==='en';
 let srScript=storedLanguage==='sr-Latn'?'Latn':'Cyrl';
