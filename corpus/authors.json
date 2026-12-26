@@ -997,6 +997,87 @@
     }
   },
   {
+    "author": "Dragoljub M. Pavlović",
+    "birth": "1866/1867",
+    "death": "1920",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/pavlovic-dragoljub-draza/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/pavlovic-dragoljub-draza/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      },
+      {
+        "url": "https://pseudonimi.unilib.rs/pregled/p-064",
+        "label_sr": "Универзитетска библиотека — 1866.",
+        "label_en": "University Library — 1866"
+      }
+    ],
+    "biography_sr": {
+      "text": "Историчар и политичар; др филозофије, професор универзитета (Велика школа, Универзитет, Београд).",
+      "source_url": "https://www.sanu.ac.rs/clan/pavlovic-dragoljub-draza/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "Historian and politician; doctor of philosophy, university professor (Higher School, University of Belgrade).",
+      "source_url": "https://www.sanu.ac.rs/clan/pavlovic-dragoljub-draza/",
+      "source_label": "САНУ",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    },
+    "birth_note": "САНУ наводи 1867, а Универзитетска библиотека 1866.",
+    "portrait_path": "art/authors/dragoljub-pavlovic.jpg",
+    "portrait_blob_sha": "0182723ed7d73972b21e3cb4943b0553e6664c6e",
+    "portrait_sha256": "bdd48fbf6ea52c8d2bd7392893888cdd5150d3395973d9ce1ea30c590436442f",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Dragoljub_Pavlovi%C4%87.jpg",
+    "portrait_credit_sr": "САНУ — исечак групне фотографије, 1905.",
+    "portrait_credit_en": "SASA — crop of a group photograph, 1905.",
+    "portrait_license": "CC BY-SA 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "portrait_changes_sr": "Изворни исечак, без нових измена.",
+    "portrait_changes_en": "Original crop, no new changes.",
+    "portrait_rights_verified": "CC BY-SA 4.0",
+    "portrait_kind": "portrait",
+    "portrait_reference_url": "https://commons.wikimedia.org/wiki/File:Dragoljub_Pavlovi%C4%87.jpg"
+  },
+  {
+    "author": "Dragomir M. Janković",
+    "birth": "1867",
+    "death": "1942",
+    "lifespan_source_url": "https://www.ceeol.com/search/article-detail?id=758852",
+    "biography_links": [
+      {
+        "url": "https://www.ceeol.com/search/article-detail?id=758852",
+        "label_sr": "Зоран Т. Јовановић, Заборављени позориштник Драгомир М. Јанковић",
+        "label_en": "Зоран Т. Јовановић, Заборављени позориштник Драгомир М. Јанковић"
+      }
+    ],
+    "biography_sr": {
+      "text": "Угледни дипломата, „дворски човек“ династије Карађорђевића, цењени позоришни критичар еминентних књижевних часописа пре Првог светског рата, преводилац са енглеског, драматург и управник Народног позоришта у Београду.",
+      "source_url": "https://www.ceeol.com/search/article-detail?id=758852",
+      "source_label": "Зоран Т. Јовановић, Заборављени позориштник Драгомир М. Јанковић",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "Distinguished diplomat, court official of the Karađorđević dynasty, respected theatre critic of literary journals before the First World War, translator from English, dramaturg and director of the National Theatre in Belgrade.",
+      "source_url": "https://www.ceeol.com/search/article-detail?id=758852",
+      "source_label": "Зоран Т. Јовановић, Заборављени позориштник Драгомир М. Јанковић",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    }
+  },
+  {
     "author": "Đorđe Pavlović",
     "birth": "1838",
     "death": "1921",
@@ -2453,6 +2534,51 @@
     }
   },
   {
+    "author": "Ljubomir Jovanović",
+    "birth": "1865",
+    "death": "1928",
+    "lifespan_source_url": "https://www.sanu.ac.rs/en/member/jovanovic-ljubomir/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/en/member/jovanovic-ljubomir/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Историчар и политичар; министар унутрашњих дела, министар просвете, члан Државног савета и професор Велике школе у Београду.",
+      "source_url": "https://www.sanu.ac.rs/en/member/jovanovic-ljubomir/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "Historian and politician; minister of the Interior, minister of education, member of the State Council and university professor at Belgrade Higher School.",
+      "source_url": "https://www.sanu.ac.rs/en/member/jovanovic-ljubomir/",
+      "source_label": "САНУ",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    },
+    "portrait_path": "art/authors/ljubomir-jovanovic.jpg",
+    "portrait_blob_sha": "959463583269043a74e30be195143a31b72033b2",
+    "portrait_sha256": "2e992688e22ad1662da97d10a0363b9875c48c08d5c3e5a6103fa068cb78f43f",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Prvi_profesori_Beogradskog_univerziteta,_1905.jpg",
+    "portrait_credit_sr": "САНУ, први професори Београдског универзитета (1905).",
+    "portrait_credit_en": "SASA, first professors of the University of Belgrade (1905).",
+    "portrait_license": "CC BY-SA 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "portrait_changes_sr": "Исечак групне фотографије.",
+    "portrait_changes_en": "Crop of group photograph.",
+    "portrait_rights_verified": "CC BY-SA 4.0",
+    "portrait_kind": "portrait",
+    "portrait_reference_url": "https://commons.wikimedia.org/wiki/File:Prvi_profesori_Beogradskog_univerziteta,_1905.jpg",
+    "portrait_identity_source_url": "https://www.mi.sanu.ac.rs/~gvm/radovi/GVM-MIKA%20ALAS.pdf#page=4"
+  },
+  {
     "author": "Ljubomir Nedić",
     "birth": "1858",
     "death": "1902",
@@ -2962,6 +3088,50 @@
       "extract_note_sr": "Кратак одломак из наведеног извора.",
       "extract_note_en": "Short excerpt from the cited source."
     }
+  },
+  {
+    "author": "Momčilo Ninčić",
+    "birth": "1876",
+    "death": "1949",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/nincic-momcilo/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/nincic-momcilo/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Политичар, правник, историчар; професор Велике школе (Београд), министар иностраних дела, финансија, правде и трговине.",
+      "source_url": "https://www.sanu.ac.rs/clan/nincic-momcilo/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "Politician, jurist, historian; Belgrade Higher School professor, minister of foreign affairs, finances, justice and trade.",
+      "source_url": "https://www.sanu.ac.rs/clan/nincic-momcilo/",
+      "source_label": "САНУ",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    },
+    "portrait_path": "art/authors/momcilo-nincic.jpg",
+    "portrait_blob_sha": "71b8ffa1311f1cf9b7047bfbd21f1015f4135e8c",
+    "portrait_sha256": "5cf8ca98ded980f68ff5f2f32505cbe8aa0163019cb87282d4911ef7fc9412cf",
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Mom%C4%8Dilo_Nin%C4%8Di%C4%87_Portrait.jpg",
+    "portrait_credit_sr": "Народна радикална странка, објављено 1925; Универзитетска библиотека.",
+    "portrait_credit_en": "People’s Radical Party, published 1925; University Library.",
+    "portrait_license": "",
+    "portrait_license_url": "",
+    "portrait_changes_sr": "Без измена.",
+    "portrait_changes_en": "Unaltered.",
+    "portrait_rights_verified": "Original 1925 publication (Serbian historical photograph, US pre-1931)",
+    "portrait_kind": "portrait",
+    "portrait_reference_url": "https://commons.wikimedia.org/wiki/File:Mom%C4%8Dilo_Nin%C4%8Di%C4%87_Portrait.jpg"
   },
   {
     "author": "Nedeljko Košanin",
@@ -4073,6 +4243,38 @@
       "translation_type": "machine"
     },
     "author_sr": "Светислав Вуловић"
+  },
+  {
+    "author": "Svetolik Radovanović",
+    "birth": "1863",
+    "death": "1928",
+    "lifespan_source_url": "https://www.sanu.ac.rs/clan/radovanovic-svetolik/",
+    "biography_links": [
+      {
+        "url": "https://www.sanu.ac.rs/clan/radovanovic-svetolik/",
+        "label_sr": "САНУ",
+        "label_en": "Serbian Academy of Sciences and Arts"
+      }
+    ],
+    "biography_sr": {
+      "text": "Геолог; др геологије, професор универзитета (Велика школа, Универзитет у Београду).",
+      "source_url": "https://www.sanu.ac.rs/clan/radovanovic-svetolik/",
+      "source_label": "САНУ",
+      "lang": "sr",
+      "excerpt": true,
+      "extract_note_sr": "Кратак одломак из наведеног извора.",
+      "extract_note_en": "Short extract from the cited source."
+    },
+    "biography_en": {
+      "text": "Geologist; doctor of geology and university professor (Higher School, University of Belgrade).",
+      "source_url": "https://www.sanu.ac.rs/clan/radovanovic-svetolik/",
+      "source_label": "САНУ",
+      "lang": "en",
+      "excerpt": true,
+      "extract_note_sr": "Превод кратког одломка из наведеног извора.",
+      "extract_note_en": "English translation of a short extract from the cited source."
+    },
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Svetolik_Radovanovi%C4%87.jpg"
   },
   {
     "author": "Svetozar Marković",
