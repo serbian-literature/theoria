@@ -50321,20 +50321,65 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Стојан Новаковић — Леђан град и Пољаци у српској народној поезији.txt",
     "sr_path": "corpus/sr/T360.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T360.txt",
     "words": 5010,
     "chars": 29441,
     "bytes": 51630,
     "sha256": "058187b77b920e8d923093d87780324d6acab5ce71b1ea20a937f8b5078ec858",
     "source_sha256": "058187b77b920e8d923093d87780324d6acab5ce71b1ea20a937f8b5078ec858",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "краља Владислава Леђанина",
+        "note": "Владислав III Варненац, пољски и угарски краљ, погинуо је код Варне 1444. године, а не на Косову. На мешање историјских догађаја у песми указује и сам Новаковић."
+      },
+      {
+        "term": "Михаило Константиновић",
+        "note": "Писац Јаничаревих успомена данас је најпознатији под именом Константин Михаиловић из Островице. Задржано је име које употребљава Новаковић."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Janko of Sibinj",
+        "note": "Janko (Sibinjanin Janko) is the Serbian epic name for John Hunyadi, the fifteenth-century Hungarian military and political leader."
+      },
+      {
+        "term": "King Vladislav",
+        "note": "Władysław III of Poland (also King of Hungary as Ulászló I) died at Varna in 1444, not at Kosovo. Novaković explicitly observes that the folk poem conflates historical events."
+      },
+      {
+        "term": "Stojni Biograd",
+        "note": "An epic place-name whose identification is debated in this study; the Hungarian Stuhlweissenburg is modern Székesfehérvár, distinct from Belgrade in Serbia."
+      },
+      {
+        "term": "gusle players",
+        "note": "The gusle is a bowed, traditionally single-string instrument accompanying South Slav oral epic performance; the singer and instrumentalist were commonly the same person."
+      },
+      {
+        "term": "Mihailo Konstantinović",
+        "note": "The memoirist is generally known today as Konstantin Mihailović of Ostrovica, author of the Memoirs of a Janissary. The historical naming used by Novaković is retained."
+      }
+    ],
     "ocr_uncertain": false,
     "historical_script": false,
     "category_en": "Folklore and society",
     "category_latn": "Folklor i društvo",
-    "category_sr": "Фолклор и друштво"
+    "category_sr": "Фолклор и друштво",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "058187b77b920e8d923093d87780324d6acab5ce71b1ea20a937f8b5078ec858",
+    "translation_sha256": "1000eec7357ee97fa6c4121518c5447118550ff434d3ebac6d5b0aa2edb32ad7",
+    "en_sha256": "1000eec7357ee97fa6c4121518c5447118550ff434d3ebac6d5b0aa2edb32ad7",
+    "translation_word_count": 5910,
+    "translation_paragraph_count": 64,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including all six author footnotes, quoted prose and folk verses; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући свих шест ауторових напомена и цитате; без независне људске редактуре.",
+    "translation_quality_note": "64 source-aligned paragraphs; 12 original footnote markers; all quoted verse-line counts match. Original historic spellings retained in philological forms. No human review claimed."
   },
   {
     "id": "T361",
