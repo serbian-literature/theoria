@@ -1,0 +1,331 @@
+The literary men of Belgrade will know that for some time efforts have been made finally to improve the existing organisation of our School Commission. Under the proposed change, specialists outside the Commission will also be able to be called upon, whenever necessary, to assist by examining and evaluating manuscripts intended to become schoolbooks. Accordingly, although I am not a member of that Commission, in December last year (1866) Mr A. Vasiljević's Little Serbian Grammar for elementary schools was sent to me for my opinion.
+
+I knew that the author of the grammar, judging by his work thus far, could be ranked among the encyclopaedists rather than the specialists, for hitherto he had written almost nothing but reviews, counter-reviews
+
+and reports: on Serbian history (shorter and longer), Serbian grammar, logic, general geography, rhetoric, a manual of the Russian language, a brief survey of Hegel's philosophy, the primer and its method, drama, the history of philosophy and philosophy itself, and so forth. But I supposed that he, who until now had chiefly demolished things,[1] would also be willing to build something good himself; that, having finally undertaken to build, he would, if nothing else, know and be willing to use all the more advanced work of that branch of Serbian literature. And so I rejoiced in advance that a poor book would be replaced by a better one in the elementary schools.
+
+Unfortunately, my hopes were disappointed. The first page convinced me that I had expected too much, and I began to pencil my observations for the School Commission in the manuscript itself (on the blank half-pages of the sheets folded in two). I should not have done so in another man's manuscript, but there was much that called for comment, and
+
+the School Commission had to be given an account quickly. My observations grew to nearly half the length of the little work itself, and on the third day (amid many tasks of my own) I returned the manuscript to the Commission with my observations. But a report was requested from me as well, and I wrote it briefly, referring to the evidence in the manuscript itself.
+
+The School Commission received two reports on that grammar, one from one of its members and one from me. Such reports are never sent to the authors of schoolbooks. But this time, by “a dispatch error” of the Ministry of Education, my report alone was sent in the original to Požarevac. And the author of the little grammar, instead of making use of it and of my observations, thought fit to reply to me in Danica, but in such a manner that in quoting words from my report he omitted everything which did not please him or did not suit his argument. For that reason I shall print the whole report here, setting in ordinary type what Mr Vasiljević quotes and in italic type what he has omitted.
+
+Here is the review which truly is “worthy of being made public as an important characteristic of our
+
+learned men[2] of the present age”, as the “apology” says; but not mutilated, rather complete as follows:
+
+“REVIEW OF MR A. VASILJEVIĆ'S LITTLE SERBIAN GRAMMAR BY JOVAN BOŠKOVIĆ.
+
+“Defects:
+
+• “1. Some definitions do not correspond to the things defined.
+
+• “2. The terminology is in places unsuitable.
+
+• “3. Here and there certain important matters are absent, such as the division of vowels into soft and hard, and of consonants into clear, dental, labial, guttural, palatal and sibilant, a division important for sound alternations (јунак, јуначе, јунаци; рекох, рече, реци; смишљен, кажњен, љубљен, сломљен);
+
+— there is no mention of accents or dialects; no examples for some nominal forms; — not all the adjectives are covered; — no endings for the comparative; — the numerals are not fully covered; — it is not shown that the pronouns of the 3rd unknown person may be personal, interrogative and relative; — not all the pronouns are covered; — the 7th case is nowhere given for nouns; — it is not shown that се with verbs may be reflexive, reciprocal and passive (мијем се; мрзимо се; да се казни = да буде кажњен; родио се = би рођен); — there is no true conditional form (радио бих); — no examples for very many verbal forms; and in the treatment of neither nouns nor verbs is there hardly anywhere discussion of sound alternations.
+
+• “4. There are certain superfluous matters, namely: two definitions for every part of speech, a narrow and broad one; — it is superfluous to have the formation only of adverbs and prepositions, and not of nominals (nouns, adjectives, pronouns, numerals), verbs, conjunctions and interjections; — superfluous also is the use of cases and tenses and of certain phrases, which properly belongs to syntax.
+
+• “5. It is not apparent[3] that the author is acquainted with the historical direction in scholarship and comparative Slavonic linguistics. He does not divide nominals into masculine, neuter and feminine genders, all three with or without an ending in the 1st case of the singular, and thus in an altogether simple and natural manner; nor verbs according to a scheme (σχήμα, schema) derived and constructed from the nature of these 10 Slavonic languages, according to which there are six verbal classes, with the endings ти, нути, ѣти, ити, ати, овати, and twelve subdivisions. Only the 1st, 3rd and 5th classes have subdivisions. The first class is divided according to the ending of its root and sound alternations into seven subdivisions. The third class has two subdivisions and the fifth three subdivisions. These subdivisions arose because some verbs have the same stem for all forms, whereas others have one stem for certain forms (the infinitive and others) and for the remainder (the present tense
+
+and others) a different stem. There are then only three irregular forms: дам, јем and јесам, and the verbs are indeed fully covered.
+
+• “6. He confuses true verbal forms with phrases. True forms, for example, are: рећи, речем, рекох, (говорах), реци, рекао, речен, рекући, рекавши, whereas phrases are: рекао сам, био сам рекао, рећи ћу, рекао бих, бићу рекао, ако будем рекао, био рећи, etc., all of which properly belong to syntax. But if anyone really wishes to call them ‘compound forms’, it is sufficient to say at the end of the verbal forms, once and for all, the following: all compound forms, without exception, arise when to the active participle (рекао) or the infinitive (рећи) one adds any of the forms сам, био сам, бих, бићу, ако будем, or ћу and био.
+
+• “7. It is unfortunate in this book that the division of adverbs and conjunctions by their meaning presupposes in very small children more logical concepts than they can possess, or than their age can comprehend and grasp without great difficulty. And the division of adverbs and prepositions according to their constitution is either incorrect or insufficient.
+
+“The evidence for all of this may be found pencilled in the work itself.
+
+“The merits of this little work are:
+
+• “1. An intelligible mode of exposition.
+
+• “2. Pure Serbian language (disregarding occasional errors).
+
+• “3. Organic orthography.”
+
+Readers can now judge what those words in the apology are worth: “I do not think there is no error whatever in that work of mine, and if somebody were to point out those errors to me seriously, in the desire that they should be corrected, I should (ја би(-х)) gladly accept it.”
+
+The author did not give his offspring a name, but the editor of Danica christened it an “apology”, whose meaning here is yet to be guessed; for the Greek word “apology” has several meanings, such as defence, justification, vindication, praise. I merely refuse to allow that the article be called a defence, for to defend oneself against someone or something presupposes an attack. And who nowadays calls a review supported by arguments an attack?
+
+For truth's sake and before my esteemed readers, I shall first show “what I intended” with that review of mine, and then reply to the “apology” itself.
+
+We in Serbia have always been backward in books on language. When the better literary men were learning the laws of Serbian from “the creations of the people” and from Vuk's grammar preceding his dictionary of 1818, the “славеносербскій” (Slaveno-Serbian) language was in its fullest sway in Serbia; — in 1850 Daničić's Little Serbian Grammar appeared, but in Serbia Stejić's orthography prevailed, along with Vujić's grammar and Isailović's dictionary, all three official, for it was then held, on account of confused concepts of language and state law, that in all other sciences scholarly disputes ought to be decided by scholarship itself, but that in philology every question under dispute ought to be terminated by the state authority through established state laws rather than left to the representatives of scholarship to deduce the rules from the language itself; — in 1858 Daničić's scholarly Serbian Syntax appeared, but in Sretenović's syntax of 1861 and 1865 it cannot be seen that there exists anywhere Daničić's syntax, “which corresponds so entirely to scholarship”; — in 1863 Daničić published his Forms, but in our secondary schools even today teaching is conducted from Vujić's grammar (a new edition in the new orthography),
+
+which in its arrangement of the forms is an unsuccessful imitation of the familiar, better classification and more advanced knowledge.
+
+With that review of mine, therefore, I “intended” to draw the attention of the School Commission, and through it of the Ministry of Education, of which it is the consultative committee, to the fact that all our school grammars of Serbian have lagged more or less behind the progress of scholarship. Work of this kind is not new to me. I have risen and continue to rise, with reasons, against everything which does not correspond to the present state of linguistic scholarship, no matter what name it bears.
+
+The time has come to ask why a Serbian grammarian in the year 1866 refuses to acknowledge Daničić's excellent work on the Serbian language.
+
+Is it because he wrote in 1861 that Daničić “understands little” of the classification of verbs; that in the latter's syntax “the author's labour is more apparent than his intelligence”; and further, how far Daničić's reasons “correspond to the present state of scholarship”, how “skilful” Daničić is, what kind of “expert” he is, how in his little grammar Daničić “copied Hanka's classification of verbs” (as though Hanka had any special classification of verbs!), and so forth?
+
+(See Trg. Nov. for 1861, nos. 27, 28, 29.) But against our encyclopaedist stand specialists of the first rank, philologists of all the Slavonic languages, the Russian Academy of Sciences and individuals acknowledged throughout Europe as leaders in scholarship! For example:
+
+1. Concerning Daničić's scientific syntax, “one of the most difficult parts of grammar”, F. Miklosich wrote as early as 1858 (Srb. Nov., no. 97), among other things, the following:
+
+That work “not only eminently corresponds to the aforementioned requirement (that the examples be drawn from literature, and not only the literature of its own age, but the older and oldest literature), but is also very well distinguished by its suitable classification, precision and completeness. In it not only is there no unattested rule, but the examples are drawn from the literature; furthermore, not a single period of Serbian literature is omitted, but its monuments from the twelfth century to our own day have been investigated with a diligence truly deserving admiration and drawn upon for the syntax… But nobody can thank him more for his altogether excellent work than the author of these lines (i.e. Miklosich), who, to the two volumes of his comparative grammar,
+
+containing the scholarship of sounds and forms, wishes soon to add another on syntax, and who in this work of Daničić's finds at his disposal everything he needs from the important field of Serbian syntax, and in addition will draw from it many acute observations of general value. The undersigned thinks he has the right to say that no Slavonic language can exhibit so excellent a work on its syntax as Serbian does in this book. In view of all this one must wish that the conclusion of the work should appear as soon as possible.”
+
+August Schleicher, the same “only philologist whom the Russian Academy knows” capable of writing a book on comparative Slavonic linguistics, in the quarterly which he and Kuhn edit, Beiträge zur vergleichenden Sprachforschung, to which philologists from Berlin and the rest of Germany, Geneva, Zurich, Prague, Vienna, Hungary, Copenhagen, Christiania, London, Oxford, Dublin and North America contribute, says of Daničić's syntax as follows:
+
+“An excellent book written with great diligence and immense learning in a modest form!… Admittedly it does not concern the readers of our Beiträge so much, but it is of great value for the Slavs of all
+
+tribes, being the first work of its kind, so far as we know, since until recent times Slavonic syntax had customarily received only stepmotherly treatment.” (Vol. II, 1861, p. 217.)[4]
+
+The Czech Slovník naučný of F. L. Rieger, to which about 150 of the best Czech literary men contribute, writes the following about Daničić:
+
+“But his greatest works are the Serbian Syntax, which is a pearl of the entire South Slavonic scholarly literature, and the Dictionary of Serbian Literary Antiquities, which is currently appearing. Daničić is the greatest linguist among Croats and Serbs, and this is the best expression of his worth.” (Part IV, p. 367, Prague, 1865.)[5]
+
+2. When Daničić's Dictionary began to appear, Miklosich, appreciating the author “who has earned high merit for the Serbian language and now also for the antiquities of his people”, wrote (in Vid. Dan, 1862, no. 38) as follows:
+
+“… It is apparent that there are no few native sources for knowledge of ancient Serbian life in every aspect, and one must hope that when research one day embraces this precious material, which of course must also be set together with foreign sources, the life of the Serbian people will be able to be presented in a way which at this moment one would not imagine possible.
+
+“A great step towards this has been taken through the undertaking of Mr Daničić. The aforementioned monuments are written in a language understood today only by those concerned with language, and even they do not understand it everywhere fully. For present-day Serbian does not know many of its old words, and the meaning of those words must still be sought by comparing the passages in which each occurs, and often enlisting the help of related languages, especially the Slavonic ones, and not infrequently the languages of neighbouring peoples: Greek, Italian, Hungarian, Albanian, and for the later period Turkish as well.
+
+“The intention of Daničić's work is to remove such difficulties as lie in the language, and it must be admitted that he has accomplished it altogether excellently. In this he is assisted by his thorough knowledge of the Slavonic languages and his everywhere sufficient acquaintance with the languages from which the Serbs received words. Such a page … attests the care and philological accuracy of the author.
+
+“But one would greatly err in thinking that this book has value only for language, for the author has included also the names of persons and places and has recorded, with an accuracy that must truly be admired, all the passages where any name is found. The result is that the historian and the geographer simply cannot be without this book… Let us look at the personal names … and at the place names … and we shall readily convince ourselves that we have to do with a work reasonably conceived, executed with great accuracy and thorough knowledge, such that nobody who concerns himself with the antiquity of the Serbian people can be without it, a work which for the first time gives true value to the hitherto known sources of the Serbian people's history by making them usefully accessible, and which will be a lasting monument to the scholarly earnestness of its author.
+
+“I too formerly intended to elucidate in the manner employed here the Serbian documents which I published, and years ago my work had already advanced far when other tasks intervened and I could not continue it. And now, having examined the first instalment of Daničić's work, I can with perfect tranquillity lay my fragment aside.”
+
+Otechestvennye zapiski (May 1864, p. 370) delivered the following judgement:
+
+“Young Serbian literature can justly pride itself on the dictionaries of Vuk and Daničić, such as even other Slavonic literatures, older and richer than Serbian, do not yet possess.”[6]
+
+The Russian Academy of Sciences, recognising Daničić's philological merits, elected (1864) the author of the Serbian Syntax, Dictionary and Forms to its membership. Thus Daničić is the second Serb, after Vuk, who has deserved to become a Russian academician.
+
+In 1865 a society was formed in Moscow which, following the example of Daničić's dictionary, was to write a dictionary of Russian literary antiquities.
+
+The meritorious Russian and comparative Slavonic philologist, the academician I. I. Sreznevsky, writing about the dictionary of the Slavonic languages (in the Proceedings of the Russian Academy, 1866), and reviewing on that occasion the lexicographical activity among the separate Slavonic peoples up to that time, says of Daničić's dictionary as follows:
+
+“That dictionary cannot be called complete, but it cannot fail to be called a rich collection of words, compiled with Vostokov's conscientiousness. It is the best dictionary of all those published thus far concerning the old Slavonic dialects.”[7]
+
+3. Concerning the Forms.
+
+Since the classification of the various Slavonic verbs has always been attended by the greatest difficulties, we shall
+
+first briefly review the history of verbal classification.
+
+Since Slavonic philology has existed in the present sense, only three distinct classifications of verbs have properly been known, those of Dobrovský, Miklosich and Schleicher.
+
+First. Josef Dobrovský (or by his proper name “Dubravský”), the father of Slavonic linguistics, classified the Slavonic verbs in two ways, namely:
+
+a) First, in the first part of his Institutiones linguae slavicae dialecti veteris (Vienna, 1822), where he speaks of the verbal “forms” (formae verborum, p. 346 ff.), according to their “form” into six classes, with no further consequences, as follows:
+
+I. 1. да, бн, пѣ, мꙑ, чоу — 2. нєс, раст+тн. II. помѧ-нѫ+тн. III. раꙁоум-ѣ+тн — вид-ѣ+ти и сто-ꙗ+ти место: сто-ј-ѣ+ти, IV. ꙗв-и+ти V. игр-а+ти — ор-а+ти. VI. коуп-ока+ти (єка).
+
+b) But when he afterwards comes to the inflection of verbal forms, he abandons his first classification and arranges all the verbs according to the “infinitive and aorist” into three conjugations and six subdivisions
+
+(part II, de vocum flexione, p. 520 ff.) as follows:
+
+• conjugation: A. би-ти: ви-хъ, биѥши; B. глагол-ати: гол-ахъ, голѥши;
+
+• conjugation: C. нєс-ти: нес-охъ, нєсєши; D. ми-нѫти: нѫхъ, мниєши;
+
+• conjugation: E. ꙁр-ѣти: ꙁр-ѣхъ, ꙁриши; F. твор-ити: р-ихъ, риши.
+
+Kopitar also adhered to this classification in his Glagolita (Vienna, 1836, p. 60 ff.):
+
+• A. бити: биѥши; B. глаголати: лѥши, маꙁати: мажєши;
+
+• C. нєсти: нєсєши; D. винжти: кинєши;
+
+• E. ꙁрѣ-ти: ꙁриши, лєжати: лєжиши; F. волити: волиши.
+
+Hanka does the same in his minute booklet Czech Orthography (Prague, 1844, sixth edition, and 1849, ninth edition), though with a somewhat altered order:
+
+• A. = II. píti: piješ; B. = VI. volati: volaš (písati: píšeš, refers to II.);
+
+• C. = I. vézti: vezeš; D. = III. hnouti: hneš
+
+• E. = VI. hledêti: hledíš (hledí, hleď); — (VII.) shánêti: sháníš: (shánêjí, shánêj); F. = V. honiti: honíš.
+
+— It is clear, therefore, that neither Kopitar nor Hanka has any distinct classification of verbs.
+
+Second. F. Miklosich, adhering to the principle that the classification of verbs for the purpose of inflecting their forms should aim at bringing together all those verbs which are inflected in substantially the same manner, divides the Slavonic verbs according to the structure of their stems, which determine how the verbal forms will be inflected. Verbal stems in the Slavonic languages are of two kinds: those “for the infinitive” and the forms originating from its stem, and those “for the present tense”, with the forms derived from that second stem. For that reason Miklosich (in 1850) rejected the classification of verbs “into 3 conjugations and 6 subdivisions” and took as his foundation Dobrovský's first arrangement “into 6 classes”; but at the same time he classified the 1st, 3rd and 5th classes “according to the infinitive and present tense stems” into 12 (13) subdivisions, obtaining 7 for the first, 2 for the third, and 3 (4) subdivisions for the fifth. Thus he grouped them more naturally and indeed fully covered all the Old Slavonic
+
+verbs, bearing in mind in the second, revised edition the remaining 9 Slavonic languages also (see Lehre von der Conjugation im Alt-Slovenischen, Vienna, 1850, and immediately thereafter Formenlehre der Alt-Slovenischen Sprache, 1850, second edition 1854, and Vergleichende Grammatik der Slavischen Sprachen, part III, Formenlehre, 1856). Here is Miklosich's arrangement of verbs into 6 classes and 12 (13) subdivisions:
+
+• 1. плєт, прѧд, 2. нєс, грꙑꙁ, 3. грєб, чрън, жив, 4. пєк, стриг, връх, 5. пьн, жьм, (дъм), 6. ꙁна, бн, коу, крꙑ, дѣ, 7. мр, вл, — +ти.
+
+• двиг-нѫ+ти.
+
+• 1. жєл ѣ+ти: желѣ-ѥши — 2. гор-ѣ+ти: гори-ши (место: гори-иши, које опет по асилимацији самогласних стоји место: гори-єши) и: лєж-а+ти (место: лєг-ѣ+ти): лєжи-ши. [место = instead of; the first alternation is ascribed to vowel assimilation.]
+
+• хвал-и +ти: хвали-ши (место: хвали-иши = хвали-єши).
+
+• 1. дѣл-а+ти: дѣла-ѥши — 2. пис-а +ти: пиш-єши (место: писи-єши) — 3. бр-а +ти: бєр-єши — (4.) ча-ꙗ+ти: ча ѥши.
+
+• коуп-ова + ти: коупоу-ѥши (воѥвати).
+
+There follows an appendix of four verbs which in the present tense have no infix between the stem and the personal ending.
+
+Third. Schleicher's classification differs in principle from Miklosich's. He divides the Slavonic verbs “according to the present tense stem”, first distinguishing three conjugations: with an infix, without an infix, and a separate one. He then arranges the verbs with infixes into two groups: primary and derived, and into eight classes. Among the primary verbs belong class I with 2 divisions and 7 subdivisions, class II with 2 divisions, and class III. Among the derived verbs belong those in classes IV, V, VI, VII and VIII (see Die Formenlehre der (alt-)kirchenslavischen Sprache, erklärend und vergleichend dargestellt, Bonn, 1852).
+
+Daničić adopted Miklosich's classification at once in 1850 in his Little Grammar. And when afterwards Miklosich wrote the historical and comparative Grammar of the Slavonic Languages (part I, 1852: sounds; part III, 1856: forms; in part II,
+
+when it appears, there will be the formation of stems;[8] and in part IV, sentences or syntax), and when consequently the author of innumerable works of supreme importance for the philology and antiquities of all the Slavs became for the Slavonic languages what Grimm was for the Germanic, Raynouard and Diez for the Romance, and Bopp and others for the Indo-European languages, then all the better grammarians of the individual Slavonic peoples followed the historical and comparative path. The chief representatives of that direction among the other Slavs are: among Croats, Jagić, Rački and others; among Slovenes besides Miklosich, Janežič and others; among Czechs, Čelakovský, Hattala, Květ, Zikmund and others; among Poles, Małecki, Suchecki, Traskowski and others; among Little Russians, Osadca and others; among Great Russians, T. Buslaev,
+
+Khovansky, Afanasyev, Kotlyarevsky and others; among the Lusatian Serbs, Pfuhl.[9]
+
+And so, regarding the classification of forms, the “present state of scholarship” on the Slavonic languages is Miklosich's arrangement, which is suitable for the practical study of the inflection of verbal forms. All the better Slavonic grammarians abandoned Dobrovský's classification as insufficient and incomplete, and did not adopt Schleicher's, which may indeed be suited to linguistic investigation, but is complex (complicated) and requires considerable preliminary knowledge.
+
+Let us look now at Daničić's Forms of the Serbian Language (Belgrade, 1863). The author took Miklosich's common classification of verbs for all the Slavonic languages, arranging the peculiarities of Serbian in accordance with their form and the development of our particular language. As regards the classification of nominals, the matter is somewhat different. Here Miklosich divides all nominal forms into three: nominal declensions (with simple adjectives), pronominal ones, and compound ones (definite adjectives). Then
+
+1. In the nominal declensions he distinguishes five classes: раб-ъ, дѣл-о, рꙑб-а, пѫт-ь, камен- without an ending and hence, in the first case, камꙑ.[10] Personal pronouns without gender are added to the nouns: аꙁъ and тꙑ. 2. The pronominal declensions show us different forms of the personal, demonstrative, relative, possessive and interrogative pronouns. — 3. The compound declensions again show us how, for instance, instead of довръ+и (which stands for ј+ъ, so that sounds that cannot stand
+
+together should not meet), довра+ѥго, довроу+ѥмоу, доврѣ+ѥмь and so forth, there are said according to the law of vowel assimilation: добрꙑй, добрааго, добрѹѹмѹ, добрѣѣмь and so forth; and later through contraction: добрꙑй, добраго, добрѹмѹ и добромѹ, добрѣмь (the still later Serbian forms are: добри, доброг-а, доброму или добром или добром-е, добрим — ꙑмь, ꙑимь — и добријем — ѣмъ, ѣѣмь —). Numerals belong either to the nominal or to the pronominal declension.
+
+Daničić adopted this classification in the main. He orders the declensions of nominal forms as follows: nouns, pronouns, adjectives, numerals. But subsequently, according to the peculiarities of Serbian, he divides the nouns differently, independently, yet very simply and naturally: nouns of the masculine gender, 1. without an ending: јелен-(ъ), 2. with an ending: Живк-о, Благој-е; of the neuter gender, 1. with an ending: сел-о, пољ-е, 2. without an ending: племен-, танет-, небес-; of the feminine gender, 1. with an ending: жен-а, 2. without an ending: ствар-(ь). Pronouns he divides into 1. those without gender: ја, ти; 2. those with gender: all the others.
+
+Among Serbs and Croats, therefore, the “present state of the science of language” is best represented by Daničić's works of this kind, for what Bopp,
+
+Pott, Grimm, Raynouard, Diez, Max Müller, Miklosich, Schleicher and the other foremost scholars in the science of language or comparative philology have arrived at, Daničić independently applied to elucidating the structure of Serbian and Croatian. Thus in his works the historical and comparative direction of modern philology generally is clearly reflected. Not to adhere to it in Serbo-Croatian literature means to lag behind in general and particular philological scholarship; and stubbornly resisting literary work of that direction would display genuine reactionary backwardness in the matter.
+
+Now let us proceed to the Serbian grammar for secondary schools in the Principality of Serbia. It appeared indeed in 1863, but before Daničić's scholarly work entitled Forms of the Serbian Language. Its author adheres in the main to Daničić's classification of 1850, but in the verbs particularly with these alterations: first, Daničić's first class is the sixth with him; second, he does not divide the verbs according to the two stems, for the infinitive and for the present tense, and thus in verbs in ти and ети there are insufficient subdivisions, and the verbal forms are consequently not properly grouped together.
+
+I pass over the first, as it is not so important. Far more important is the second, for it is contrary to the very principle of Miklosich's classification; and such caprice could only have arisen from ignorance of the historical and comparative direction.
+
+To Miklosich's third class belong only those verbs whose stem arises through the ending ѣ, for instance жел-ѣ+ти: желѣ+ѥши; вид-ѣ+ти: види=’ши. The verbs of the first subdivision therefore do not change their stem, while those in the second have two stems: for the infinitive вид+ѣ, and for the present вид+и. Thus, according to the first subdivision of the third class, for instance, in Serbian one inflects: ум-е+ти, уме-м, уме-ју, уме-х, уме-јах, уме-ј, уме-јући, уме-вши, уме-о, ла (јужно: умјети, умијем, умију, умјех, умијах, умиј, умијући, умјевши, умио, умјела) [southern forms]. Other verbs do not belong here. But the gymnasium grammar forces into this subdivision:
+
+• a) Verbs of the kind exemplified by мр-е+ти (мрѣ-ти, мр-єши, мръ-хъ, мрѣ-хъ и мро-хъ, мр-и, мръ-лъ), whose stem is мр, and which today in the infinitive and aorist is extended to мр-ије+ти, мр-ије+х, while its other forms are: мр-ем, мр-у, мр-и, мра-х, мр-ући, мр-вши, мр-ьо, -ла;
+
+• b) verbs ending in an ети which corresponds to the old ѧти (енти) and not to ѣти, such as попе-ти: попн-ем, кле-ти: кун-ем, же-ти (цедити): жм-ем (пьн-єши: нѧ+ти, клън-єши: клѧ+ти, жьм-єши: жѧ-ти — жѧ-хъ, жьм-ѣахъ, жа-лъ, жѧ-тъ);
+
+• c) and such verbs as смје+ти (смије-м, смје-д-ох, смјед-ијах, смјед-авши) and дје+ти (дје-н-ем и дје-д-ем, дје-х и дје-д-ох, дје-вши, ди-о дје-ла): where ѣ is in the root, and is not an ending by which the stem is formed;
+
+• d) Nor does млети belong here (мељ-ем, мле-х, мељ-ах, мељ-и, мељ-ући, мле-вши, мле-о, ла, мле-в-ен);
+
+• e) the verb пре̏ти has the forms пр-ем, пр-ах, пр-ући, like мри-је-ти; the forms пре-х, пре-вши, like видје-х, видје-вши (only the ј drops after р), but the forms пре-о, пре-т in a peculiar manner (compare застр-ьо, стр-т, види-о, виђ-ен). That verb, therefore, should in no way be taken as the example of some subdivision, as the schoolbook takes it.
+
+The gymnasium grammar does the same in the sixth conjugation, where it has only 3 subdivisions instead of 7.
+
+But is there, then, any awareness of Miklosich's principle that the only verbs which should be placed in one group are those
+
+which are inflected in the same way?!
+
+It is apparent, therefore, that although the gymnasium grammar has six classes it does not have twelve subdivisions, and that, in its arrangement of forms generally, it sins against Miklosich's principle.
+
+Mr Vasiljević has in his little grammar adhered chiefly to the gymnasium grammar, as he himself admits; its defects therefore apply for the most part to his grammar too. But in his grammar there are also new errors, for example:
+
+The gymnasium grammar sets up three examples for verbs in ати: певати: певам, орати: орем and држати: држим (although држати, according to historical grammar, belongs among verbs such as видјети: видим), whereas Vasiljević's has only one example: орати: орем. Against this it must be observed: first, that певати has the forms певам, певају, певајући, певај; орати: орем, ору, орући, ори; and држати: држим, држе, држећи, држи; secondly, when орем is taken for the example (which stands for орј-ем — ору+ем), it is not evident why, for instance, глодати has глођ-ем, метати: мећем — легати: лежем, викати: вичем, јахати: јашем — зобати:
+
+зобљем, капати: капљем, храмати: храмљем, — везати: вежем, тесати: тешем, ницати: ничем and so forth; thirdly, where are we to put, for instance: брати: берем, гнати: женем и гнам, ткати: (т)чем и ткам, звати: зовем, кајати: ка-јем, грејати: гре-јем, кљув-ати: кљујем, снов-ати: снујем, etc., etc.?
+
+Moreover, I draw attention to the fact that in Vasiljević's grammar the classes occur in the very same order as in the gymnasium grammar, and that in both the “class infixes” are discussed as in Daničić's Little Grammar of 1850. This has already disappeared in the Forms; there the discussion is “of the stems” and of the endings by which stems arise.
+
+In reproaching the little grammar for having “no examples for many, many verbal forms”, I have certainly not said that a grammar for elementary schools should have gone into subtleties. Rather, I am asking that it contain an example, a representative, for each particular inflection of verbal forms, instead of directing hundreds of diverse verbs to one single example, and thereby leading the children to incorrect inflection of verbal forms
+
+or confirming them in it. But the apologist says: “What is missing would be a defect of some larger grammar, but in this little one it is not only no defect, it is actually a perfection. Why should the book contain that which small children cannot understand and which will only confuse them? They will learn it when they come to the gymnasium and the Higher School. It is for this reason that Serbian is studied among us at the gymnasium and the Higher School, since the entire science of language cannot be exhausted in a little grammar for elementary schools.” According to this argument of our critic's all three of our school grammars of Serbian might remain as they are; even if the 22,000 male and female pupils of elementary and secondary schools in Serbia learn incorrectly, let merely the 30 students of the Faculty of Philosophy of the Higher School afterwards learn correctly!
+
+At the same time it is now apparent why I require that the author of the little grammar be acquainted with the historical direction and comparative Slavonic linguistics. Evidently not that comparative Slavonic philology should be reflected in a booklet for elementary schools, but that the author of such a grammar should be able to arrange the forms better. Let there be in both the little and the great schools
+
+one skeleton. Or would anybody reproach a professor in the Faculty of Medicine who demanded that, for example, a part of the anatomy of the human body, the science of bones (osteology), should be taught even in smaller schools upon a human skeleton, rather than upon that of some animal resembling man? For although two such skeletons resemble each other, they differ greatly from one another. So that in a higher school (where instruction is given not only in the skeleton, but in its coverings and in how the ligaments join the bones to their coverings, in the muscles, the bearers of strength, internal organs and the brain; where physiology, organic functions, is also taught; where the organism of one race is compared with others, and so forth) it should not first be necessary to correct the erroneous teaching of the lower schools (and let it not be forgotten that “learning is one hardship, unlearning two”), we shall do best to introduce a single skeleton into all schools, or in this case the same arrangement of nominal and verbal forms.
+
+Moreover, it has long been a recognised truth among philologists that grammars for small children should be written only by experts in language. Nor will
+
+the apologist himself deny this to me, he who as early as 1861 asserted: “Many think it a very easy task to write a booklet for children, whereas it is a very difficult task, far more difficult than writing something for mature readers.” (Trg. Nov., no. 58.)
+
+As regards the science of the Slavonic languages, Mr Vasiljević says: “We tell Mr Jovan Bošković publicly that such a science does not yet exist, but there have been only a few, and very insignificant, attempts in the matter. Last year the Russian Academy of Sciences announced a great prize for the man who would produce that ‘comparative Slavonic linguistics’ scientifically, but at the same time it says that it knows only one philologist capable of producing it.” This is as though somebody said there was no history of Serbian literature because nobody had yet printed a single comprehensive book on the subject; or as though Western Europeans said there were no Serbs or South Slavs at all, since in our literature there is no geographical, ethnographical and historical account of them in one book. And why would the Russian Academy announce a prize for a book about something which does not exist in the world? But we
+
+have seen that the science does exist, and that the very parts most needed by the author of the little grammar, namely sounds and forms, have been thoroughly treated among the Slavs everywhere. And just as no educated man will say that the science of nature did not exist before Humboldt's Kosmos, nor the science of the Indo-European languages before Schleicher's Compendium on the subject, so it has occurred to no literary man to decide so presumptuously that there is no science of the Slavonic languages until Schleicher writes on the subject some “compendium” or book “On the Slavonic Languages”, like Die deutsche Sprache. Finally I believe that the individual works[11] on comparative grammar of the Slavonic languages were not known to Mr Vasiljević, but it does not follow that they do not exist in the world!
+
+In my report to the School Commission I said that “some definitions do not correspond to the things
+
+defined”, noting in pencil in the manuscript which ones and why. Nevertheless, the apologist thinks he is entitled to ask: “Which definitions these are and why they do not correspond to the things defined need not be proved by so eminent a philologist as Mr Jovan Bošković; everybody will believe whatever he says, even if he does not prove it.” Here by way of example are several such erroneous definitions:
+
+1. Grammar is, according to Mr Vasiljević, the book from which one learns to speak and write well. But one may learn Serbian “well” from any book properly and purely written in Serbian, and yet nobody calls, for example, Serbian Folk Tales or the New Testament a grammar. Rather, from grammar one learns the laws according to which something occurs in language; one learns what is regular and irregular, and which irregularities are valid (exceptions) and which are not (errors). — 2. Of adjectives he says that they show what a thing is like. But at least in the broader definition (since he already has a narrower and a broader definition) he could have observed that Serbian adjectives show four things: a) what a thing is like, for example бело [white]; b) whose it is, for example попово, Митино, or српско, трговачко, божје, пилеће [the priest's, Mita's, Serbian, mercantile, divine, belonging to a chicken]; c) place, for example овдашњи,
+
+предњи, горњи [local, front, upper]; d) time, for example синоћни, негдашњи [last night's, former]. — 3. He says that the second case is used when we want to say whose a thing is. But the second case does not indicate only belonging, but the more remote object as well; for instance Зидање Раванице (the more immediate object would be Зидам Раваницу); quality: Човек добре руке; material: На долами токе суха злата; time (but not the whole period): Те ноћи дођоше хајдуци (the whole period would be Ту ноћ проведосмо у винограду); and a part (genivitus partitivus): Много људи. Биће кише. Јер зло добра донијети не ће. [The genitive examples include the building of Ravanica, a man of good hand, clasps of pure gold, the hajduks' arrival that night, many people, rain, and evil bringing no good.] — 4. For the third case he says that it indicates belonging. But are “belonging” and “whose a thing is” in the second case not one and the same thing? Instead this case indicates entry into a relation with something (direction); and that may occur a) in various ways, by walking, giving, speaking, various acts, being; b) without a manner, for example Ево ти сина! (and only such a third case may stand in place of the genitive for possession); c) where there is no real entry into a relation: Господ ми те даривао! Њу ми пита громовник Илија. Тешко си мени без тебе! — 5. Similarly, the fourth case does not indicate only the object, but also quantity:
+
+Оста мртвих хиљаду Турака. Тежи једну оку; and time: Ону ноћ; and place: С ону страну, alongside the genitive С оне стране. — 6. In his grammar the aorist (“recent past”, past I) indicates the time recently, not long ago, since some action occurred and was completed.[12] But in the Bible stands: „У почетку створи Бог небо и земљу“ [“In the beginning God created heaven and earth”], and that was not “recently”, but ages ago! Furthermore, of the imperfect (“half-past”, past II) he says that it shows an action which occurred but as unfinished, or which still continues in relation to another action. But the folk poem speaks of the Kosovo hero „Што веома сјецијаше Турке“ [“who cut down the Turks in great measure”], and that was 478 years ago! Rather past I is the tense for recounting events which occurred and were completed in the past; and past II is for describing an action or occurrence which continued in the past. (Past II might also be called durative or imperfect, but only relatively, that is, continuing or unfinished in some period; hence it is spoken of also with repeated actions in the
+
+past, to express through them a state or a habit.) The past itself, however, may be earlier or later, for instance: Бог створи свет. Он ми то рече мало час. — Онај Турке сјецијаше на Косову. Сада си оно, што ти ја желијах. [God created the world. He told me that a moment ago. — That man was cutting down Turks at Kosovo. Now you are what I wished you to be.]
+
+But what is finest is that the instruction concerning the use of cases and tenses could have been omitted altogether from the little grammar, for this belongs to syntax, not to the science of sounds and forms.
+
+Furthermore, I said that the “terminology is in places unsuitable”, and the apologist replies: “Although I (i.e. A. V.) took the very same terminology as is in the grammar taught at the gymnasiums (по гимназија-(х)), it is still unsuitable. And this is proved by the very man who employs the following terminology: ‘comparative, participle, active, passive, infinitive, phrase, etc.’ (итп. — Does that mean и тим подобна, ‘and such things’?) Surely his terminology is more suitable!”
+
+First, it is not true that the author everywhere adhered to the terminology used in the gymnasium book, for there, for instance, the terms are самогласно, сугласно, предлог, усклик [vowel, consonant, preposition, interjection], etc., while in the little grammar the things are called јасник, муклац, приречица,
+
+узвик, and so forth. But linguists distinguish clear sounds also among vowels (и, е, а, о, у, р), obscure ones (for example Montenegrin ь instead of а in the words дьн, петьк, мьгла, отьц, узьк, љубьзьн, седьм and so forth; or Bulgarian and Slovenian ъ), dull ones (ö, ü — ꙑ — ä), nasal ones (ж, ѧ), and so on. And the division of consonants into liquids and mutes, liquidae and mutae, is universally known. Second, “приречица” may mean an adverb, preposition or postposition, or in Serbian прилог, предлог and полог; and we Serbs, although settled in the East, do not possess postpositions such as, for instance, the Turks and Hungarians have. Sound Serbian grammar should therefore reveal that this is a пред-лог [pre-position], not a “приречица”, wherever it might stand. Third, that the term “half-past” and quarter-past … I mean “recent past”, is unsatisfactory, we have seen above. Fourth, both the gymnasium and the little grammar call the adverb “наречица”. But when verbum is not rendered реч [word] but “глагол” [verb], I think adverbium (literally “наглаголица” or “наглагоље”, something actually found in an old Russian grammar) should not be called “наречица” either. And why shun the word прилог? Presumably because прилог is supposed to
+
+mean predicate? But in our scholarly syntax that is called прирок; and as early as the 11th century (in the Supraśl manuscript) it stands written of a holy father: ѥмѹжє прирокъ (predicate) схоластикъ (in the Life of Father John, Abbot of the Holy Mountain of Sinai, 30 March, who later acquired one more epithet: “Климак” or “Лествичник” [Climacus, the Ladder]). Is Daničić, who was capable of writing such a syntax, then not at liberty to revive so excellent an ancient term?! Moreover, all words according to their syntactic use may be divided into three groups: 1. nouns, which are self-standing; with them stand adjectives, numerals, pronouns, prepositions and sometimes interjections, normally spoken by themselves; 2. verbs, to which adverbs are attached; 3. conjunctions, which link two words or two sentences.
+
+Moreover, I have on several occasions had cause to show what my terminology is; but in writing to the School Commission I employed the general European terminology because I did not assume that all members would be acquainted with the various new and partly still unsettled technical words. Hence, if I
+
+wished my “Review” to have an effect, first and foremost we had to understand one another.
+
+Finally, both the gymnasium and the little grammar divide the science of language into “etymology” and “syntax”. But modern scholarship divides grammar into four parts: phonology, etymology, morphology and syntax, or in Serbian, the study of sounds, stems (word formation), word forms and sentences. For that reason I noted in pencil in the manuscript that small children should be told, in place of “etymology”, “Book I, of sounds and words”, because “etymology” is the study of “etyma”, that is, roots, stems and the origin of words, and is not merely concerned with sounds and the changes in nominal and verbal forms.
+
+The apologist says further that compound forms are phrases which find a place “only in syntax; that, I do not believe anyone will approve”. Indeed! It is only necessary to know what the true, simple forms of one and the same word are (a true word form is the condition into which it enters to show the connection between it and some other thing which we conceive), and also that in such a case a stem either does not change at all or is altered only slightly, for instance трес-ти, ем, ох, ах, и, ући,
+
+авши, ао, ла, ен. Two or three words expressing a thought, however, are a sentence, for example: хоћу доћи, или доћи ћу, био сам дошао (тресао), биће рекао, ако буде рекао, радио бих, нека дође, био доћи, and so forth; and sentences, needless to say, go into the science of sentences, or syntax. — “But let us suppose,” my opponent entangles the matter, “that the past tense of the verb рећи, рекао сам, is a ‘phrase’ (рекао сам are indeed two words, since сам is not a form of the verb рећи, but of the stem јес in јесам, infinitive бити); how then can another verb in that very same tense be a ‘true form’? Mr Jovan Bošković says immediately afterwards that био сам is a true form! Is there any difference between био сам and рекао сам, such that one is a form and the other a phrase?! Or perhaps Mr J. Bošković's philology brooks no logic!” But there above is my Review, in which under number 6, where I spoke first of the simple, true forms, and then of sentences (phrases) taken for “compound forms” (just as in the syntax of complex sentences whole clauses are sometimes taken as subject), I concluded thus: “But anyone who really wishes to
+
+call them ‘compound forms’ need only say at the end of the verbal forms, once and for all: all compound forms without exception arise when to the active participle (рекао) or the infinitive (рећи) one adds any of these forms: сам, био сам, бих, бићу, ако будем, or ћу and био.” Therefore, “these forms”, whether they are true or compound ones!
+
+In the same place in the Review I cited the following forms by way of example: „рећи, речем, рекох, (говорах), реци, рекао, речен, рекући, рекавши.“ And the counter-critic reproaches me: “but that there is no form ‘рекући’ of the verb рећи, everybody will admit.” My opponent is mistaken here too!
+
+First, what business has the apologist to quibble where I intended to demonstrate two things: 1. that perfective verbs can never have a durative or relatively imperfect past tense (for this reason I put говорах in parentheses); 2. that perfective verbs do not regularly have a present, neither the present tense nor the present participial adverb, but that both may nevertheless exist as exceptions. And although in answer to the question What are you doing? one cannot answer ја речем or рекнем, nor is рекући said today
+
+by itself, the study of forms nevertheless preserves even such forms, and syntax teaches us when each is used, for example: a) one says ако речем, да речем, кад речем; само учини што речем (Nar. prip. 60); ће речемо, да се састанемо (Nar. pjes. I 454); (чьто рєкѹть доушєвьници, ꙁападьнѣй странѣ, рєкѹ же Альвании и Поморию, онай, комѹ рекѹ); b) there is the so-called “narrative or historical present”, when in fiery and vivid narration we speak in the present tense instead of the past so as to bring the past vividly before the listener's eyes. Accordingly, for example, a folk tale is narrated in the present tense as follows: „После тога Стојша оправи све три сестре, и крене све благо, а змају остави дворе и сву државу, па се дигне са својим сестрама у своје царство, и срећно дођу к матери, па му мати преда царство, те је царовао до свога века“ [After that Stojša prepares all three sisters, takes all the treasure, leaves the dragon his palaces and whole realm, and sets out with his sisters to his own kingdom; they come safely to their mother, who hands him the kingdom, and he reigns to the end of his days] in place of the past tense: оправи, крену, остави, диже, дођоше, предаде. Such is also the case in „А ја брже отрчим кући те донесем мотику те се откопам па однесем водицу“ [And I quickly run home, fetch a hoe, dig my way out and take away the water]. Thus instead of the usual тако рекавши in certain parts of our people one also says „тако рекући“.
+
+And in older Serbian there existed not only рєкѹштє (да видѣвьше бога прославимь, рєкѹштє: дивьнь богь. Doment. 1860. 91), but also досєгѹштє (нє бо ꙗако нє досєгѹштє кь вась пачє простираѥмь сєбє = јер се ми далеко не простиремо, као да не досежемо до вас. Apost. Šiš. 108), and so forth.
+
+Secondly, it should be borne in mind that regarding the duration of an action some verbs are used in two ways, perfectively and imperfectively: for example да видим (веднем), once, and видим, duratively (imperfectively); similarly чути and others. And regarding transitivity of action, some verbs are likewise used in two ways, intransitively and transitively, for example Несам слеп: видим, and видим кућу; плакати, and плаче своје грехе; лазити, and на-лазити људе у здрављу. Thus the same verbs would at one time have certain forms and at another not have them. But in all such cases, where it is logic rather than grammar which decides, the science of language has at its disposal or constructs, as soon as need arises, even such somewhat unusual forms, according to the other company of such words. Thus, for example, although the rule stands that intransitive verbs cannot have a passive participle, which
+
+is transitive, the study of stem formation nevertheless demands its due and says: nomina deverbativa are formed from the passive verbal adjective by the suffix је, for example писан+је = писање. Hence even with intransitive verbs one must first form such an adjective, for example спава-н, раст-ен, уме-н, хоћ-ен, би-т, свану-т, умр-т, (као застр-т), and then the nouns with the suffix је: спавање, растење, умење (рус. умѣніе, чеш. umêní, пољ. umienie, rozumienie), хоћење (хотѣниѥ, т. ј. воља), биће, свануће, умрће, and so forth. — Thus the verb моћи (which in the old language meant both ‘to be able’ and ‘to wish’) has no imperative мози, but has помози and немој, instead of не мози. Nor has the verb хтети an imperative today, but it once had хошти (i.e. хоћи) and the Dubrovnik form не хтиј. — Thus some adjectives, by their very meaning, cannot be compared, for example последњи, туђ, вечан, свет [last, foreign, eternal, holy]; yet when the people need it, they say нај последњи („Нај острагу Крла капетане“), више (или мање) туђ, пре-вечан, три пута свет (трисвѧтъ). When they cannot form a comparative directly from дрвен, they first make дрвенаст (like wood), and then there may be
+
+дрвенастији. In this way the comparative србастији has been formed in the most recent times.
+
+What I shall now quote might appear to someone the most important defence of Mr Vasiljević, namely his words: “Last autumn it was recommended to me that I write a Serbian grammar for elementary schools, but adapt it to the one taught at the gymnasiums (по гимназија(-х)), so that the terminology and orthography would be identical.” But first, a mere (simple, einfach) “recommendation” ought not to be sufficient reason for men of learning and character to change their convictions. And secondly, to “adapt” the little grammar “to” the gymnasium grammar does not mean to abridge the gymnasium grammar (which its author could also do), but only not to depart far from it. Mr Vasiljević also understood it in some measure thus, for not only has he not everywhere retained the terms and definitions of the gymnasium grammar (sometimes altering them for the worse), as we have seen above, but he has also improved the meaning of two forms, showing, for example, that творећи and творивши in the present state of the language are not verbal adjectives, as the gymnasium book arbitrarily
+
+teaches, but adverbs (ablativus gerundii), “petrified participles”.
+
+From this reply of mine it is apparent that in the name of progress I demand of every grammarian of our people that he be acquainted with modern philology, general and Slavonic, and not merely be what the French call a maître de langue or the Germans a Sprachmeister. But at the same time it is apparent that Mr Vasiljević in this matter is not “a specialist”, and has therefore not written a better grammar, nor been able to profit by the observations of mine to which I have referred, except perhaps that he remains silent concerning my observations on sound alternation, narrower and broader definitions, the division of adverbs, prepositions and conjunctions, etc. (see above, the italic passages in the Review), all of which therefore may remain as I have stated them.
+
+Before I conclude, I declare that I have written this reply caring more for the matter than the persons, and that, if need arises, I shall write another reply, but only if my opponent in future adheres more closely to the substance. It is time that we abandoned personal criticism and turned to substantive criticism. Let us purify and elucidate the material,
+
+in accordance with the progress and on the foundation of comparative philology, so that in this way we may advance scholarship and be of benefit to our readers. Finally, in discussing such things, let us not wish always to have the last word, relying in this perhaps less on specialists and men of letters than on ignorant readers and non-readers, who have no judgement of their own concerning the matter but waver this way and that, thinking that whoever has the last word must always be right.
+
+In conclusion I request my esteemed readers to excuse me for having occupied somewhat more space in Vila with this article. My intention was not merely to reply to the “Apology”, but also to write a Contribution to Knowledge of the “Present State” of Serbian Grammar.
+
+Author's footnotes
+
+[1] Demolition is necessary, but only in so far as an old building obstructs the erection of a new, better one; otherwise building is superior to demolition.
+
+[2] The apologist, as a man of scholarship concerning Serbian, ought to know that the word муж among the Serbs means a married man. The Greeks indeed distinguish ἄνθρωπος and ἀνήρ, the Romans homo and vir, the Germans Mensch and Mann, the old Slavs члокѣкь and мѫжь; but the Serbs say човек for both, as the French say un homme, for example то је човек! (а не: муж); учени људи (а не: мужеви), etc. Moreover, a wife will say of her husband мој човек (место: мој муж). [The contrasts concern the ordinary term for a human being or man versus the term for a husband.]
+
+[3] Here the apologist inserts “in that work” and afterwards quotes me thus: “therefore, according to the opinion of Mr Jovan Bošković, even in a little grammar for elementary schools ‘comparative Slavonic linguistics’ must be reflected!” And he mocks me in the words: “I do not believe that he really thinks so, but that he wished to boast how far in knowledge he surpasses the author of the little grammar.” (But of this later.)
+
+[4] Ein mit grossem fleisse und umfassender gelehrsamkeit in anspruchsloser form verfasstes vortreffliches buch!.... Dem leserkreise unserer „Beiträge“ liegt das werk zwar ferner, für die Slawen aller stamme ist es aber von grosser bedeutung, da es unseres wissens das erste derartige werk ist, wie denn die slawische syntax bis auf die neuere zeit nur stiefmütterlich behandelt zu werden pflegte. [The original German of Schleicher's judgement, translated in the body above.]
+
+[5] Nejvêtší jeho práce jsou však Srpska sintaksa, která. jest perlou veškeré vêdecké literatury jihoslovanské, a prave vycházející Rječnik iz književnih starina srpskih. Daničić jest nejvêtší linguista u Chrvátu a Srbu, a tím nejlépe jest cena jeho vyslovena. [The original Czech of Rieger's entry, translated in the body above.]
+
+[6] Юная сербская словесность справедливо можеть гордить ся словарями Вука и Даничича, подобныхъ которыхъ не им имѣють еще ни другія славянснія литературы болѣе старыя и богатія. [The original Russian of the judgement quoted in the body above.]
+
+[7] Нельзя его назвать словаремъ полнымъ, но нельзя не назвать богатымъ сборникомъ словъ, сдѣланнымъ съ Востоковскою добросовѣстностью. Изъ всѣхъ доселѣ изданныхъ словарей по древнимъ нарѣчіямъ Славянскимъ это лучшій. [The original Russian of Sreznevsky's judgement, translated in the body above.]
+
+[8] For that part of the comparative grammar Miklosich himself prepared important material: Radices linguae palaeo-slovenicae (Leipzig, 1845), second edition: Die wurzeln im alt-slovenischen (Vienna, 1857); Die bildung der nomina im alt-slovenischen; über die bildung der personennamen in den slavischen sprachen; über die nominale zusammensetzung im serbischen; Die slavischen ortsnamen aus person-namen; Verba intensiva im alt-slov.; Suffix ъ, ь im alt-slov.; Suffix лъ: Die wurzel cru im slavischen. (Lexicon palaeo-slovenicum 1850, second edition 1862 to 65.)
+
+[9] By way of example I shall cite here some of their works, namely:
+
+Čelakovský: Čtení o slovnavací mluvnici slovanske (lectures on the comparative grammar of the Slavonic languages), 1853. — Hattala: Zvukoslovi jazyka staro- i novo-českého a slovenského (Slovak), 1854; Skladba (syntax) jazyka českého, 1855; Srovnavací mluvnice jazyka českého a slovenského, 1857; Počátky mluvnice slovenske s vykladem jejich pro učitele. — F. Květ: Staročeská mluvnice, 1860 and 64. — Věceslav Zikmund: Grammatika jazyka českého pro nižší gymnasia, 1. zvukoslovi a tvarosloví (sounds and forms), 2. vêtosloví (stem formation); Skladba jazyka českého.
+
+Ant. Małecki: Gramatyka jçzyka polskiego (Lviv, 1863). — Traskowski: Nauka o pierwiastkach i žrzodľosľowach (on roots and stems), jçzyka polskiego ze stanowiska (standpoint, point of view) porównawczej gramatyky; — Stanowisko fiľoľogij sľowianskiej w dziedzinie badan’ jçzykowych w ogóle (in the field of linguistic enquiry in general), — 1866.
+
+Osadca: Граматика (мало-)руского языка. Lviv, 1862.
+
+A. Lavrovsky: O uspêchu slavistiky v Rusku (Journal of the Czech Museum, 1860, issue 2); — T. Buslaev: Опытъ исторической грамматики русскаго языка, Moscow, 1858; — Hattala's review of that Essay (Czech Journal, 1862, issues 1, 2, 4); — Khovansky's journal филологическія записки, in Voronezh since 1860, published Miklosich's grammar in translation and Schleicher's Compendium der vergleichenden grammatik der indo-europ. sprachen, Weimar, 1861. (Besides the older Russian and Little Russian Slavists and philologists, such as Kalaidovich, Vostokov, Grigorovich, Sreznevsky, M. Maksimovich, Maykov and others.)
+
+Pfuhl: Laut- und Formenlehre der oberlausitzischserbischen Sprache mit besonderer Rücksicht auf das Altslavische. 1866.
+
+[10] Here are examples of those five (now six) classes [the historical forms and their labels are reproduced exactly; пр. придеви = simple adjectives; гл. придеви = verbal adjectives]: I. рабъ, кон̑ь, край (место: коњ-ъ, крај-ъ', будући да последњи гласови не могу стајати заједно); прости придеви: 1 добръ, ра, 2 добль, лꙗ; глаголски придеви: хвалѧ, лѧшта, хваливъ, ливъша, хвал̑ь, хвал̑ьша; компаративи: бол̑нй, бол̑ьша, добрѣй, брѣйша, 3. велий, диꙗ. — II. дѣло, полѥ, посъланиѥ; пр. придеви: 1. добро, к, 2. доблѥ, ꙗ; гл. придеви хвалѧ, хваливъ, хвал̑ь; компаративи: болѥ, л̑ьша, добрѣѥ, ѣйша, 3. велиѥ, лиꙗ. — III. рꙑба, волꙗ, ꙁмиꙗ; пр. придеви: 1. добра, ры, 2, доблꙗ, лѭ; гл. придеви; хвалѧшти, лѧштѧ, хваливъши, шѧ, хвал̑ьши, шѧ; компаративи: бол̑ьши, шѧ, добрѣйши, шѧ, 3. велиꙗ, лиѭ. — IV. 1. пѫть, ти, (пѫтемь, пѫтиѥ; тако и множина: триѥ, чєтꙑриѥ), 2. кость, сти (костиѭ, кости). — V. 1. камєн-є: камꙑ, 2. имєн-є: имѧ, 3. матєр-є: мати, 4. цръкъв-є: цръкꙑ, 5. тѣлєс-є: тѣло, 6. жрѣбѧт-є: жрѣбѧ. — And here are examples of the compound declension: доблꙗаго, хвалѧштааго, хваливъшааго, хвал̑ьшааго, бол̑ьшааго добрѣйшааго, келиꙗаго, and so forth.
+
+[11] Besides the works previously mentioned, see also in Književnik 1865 Jagić's fragment: “Slovensko jezikoslovlje, kratak istoričko-filologički nacrt” [Slavonic Linguistics: A Brief Historical-Philological Sketch] and his “Primedbe k našoj (srpsko-hrvatskoj) sintaksi s gledišta sravnjujuće gramatike” [Remarks on Our (Serbo-Croatian) Syntax from the Standpoint of Comparative Grammar].
+
+[12] These are actually the rules of the gymnasium grammar, but they are the same in Vasiljević's.

@@ -51091,21 +51091,75 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Јован Бошковић — О „садашњем стању“ српске граматике.txt",
     "sr_path": "corpus/sr/T365.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T365.txt",
     "words": 8781,
     "chars": 52657,
     "bytes": 91518,
     "sha256": "5086b4bbe0d1379974a6084b5535ca39a750baf437169694d26253664743dfc9",
     "source_sha256": "5086b4bbe0d1379974a6084b5535ca39a750baf437169694d26253664743dfc9",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Лужичких Срба",
+        "note": "Лужички Срби (Сорби) су западнословенски народ у Лужици; њихови језици разликују се од српског језика."
+      },
+      {
+        "term": "Супрас. рукоп.",
+        "note": "Супрасаљски рукопис (Codex Suprasliensis), старословенски ћирилични рукопис из XI века."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Mr A. Vasiljević",
+        "note": "Alimpije Vasiljević (1831–1911), Serbian professor, philosopher and education official. Bošković's essay responds to his school grammar and subsequent defence."
+      },
+      {
+        "term": "School Commission",
+        "note": "The nineteenth-century Serbian state commission charged with reviewing school textbooks; the essay discusses its procedures and the scholarly standards of school grammar."
+      },
+      {
+        "term": "Slaveno-Serbian",
+        "note": "A historical mixed literary register used in Serbian writing, combining vernacular Serbian, Church Slavonic and Russian elements, before the ascendancy of Vuk's vernacular reform."
+      },
+      {
+        "term": "Daničić",
+        "note": "Đuro Daničić (1825–1882), Serbian philologist and lexicographer; his Serbian Syntax (1858) and Forms (1863) are central to Bošković's argument for comparative philology."
+      },
+      {
+        "term": "Higher School",
+        "note": "Velika škola, the nineteenth-century Belgrade institution of higher education, forerunner of the University of Belgrade."
+      },
+      {
+        "term": "Lusatian Serbs",
+        "note": "The Sorbs of Lusatia, a West Slavonic people whose Upper and Lower Sorbian languages are distinct from Serbian; Bošković uses the contemporary terminology."
+      },
+      {
+        "term": "Supraśl manuscript",
+        "note": "The Codex Suprasliensis is an early Cyrillic Old Church Slavonic manuscript, dated to the eleventh century and important for historical Slavonic philology."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
     "category_en": "Philology",
     "category_latn": "Filologija",
-    "category_sr": "Филологија"
+    "category_sr": "Филологија",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "5086b4bbe0d1379974a6084b5535ca39a750baf437169694d26253664743dfc9",
+    "translation_sha256": "c434f4d689a339de1bf7b537f681ea1203effeaea832bd0e1786c0fce43fa609",
+    "en_sha256": "c434f4d689a339de1bf7b537f681ea1203effeaea832bd0e1786c0fce43fa609",
+    "translation_word_count": 10111,
+    "translation_paragraph_count": 166,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_license": "CC BY-SA 4.0",
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026) of the Serbian Wikisource transcription (contributors, CC BY-SA 4.0); English translation likewise CC BY-SA 4.0. All 12 original author notes, original linguistic examples and quotations retained. No independent human review.",
+    "translation_attribution_sr": "Целовит машински превод ChatGPT-а (2026), према препису сарадника Викизворника (CC BY-SA 4.0); исти услови лиценце важе за превод. Задржано је свих дванаест ауторових напомена и изворни језички примери. Без независне људске редактуре.",
+    "translation_quality_note": "166 exact source-ordered paragraph blocks; all 24 note-anchor and definition markers verified. Original multilingual lexical forms intentionally kept in their historical alphabets and transcription, including unusual source spellings. No independent human review."
   },
   {
     "id": "T366",
