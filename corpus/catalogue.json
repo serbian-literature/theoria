@@ -48923,25 +48923,63 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Дигитални извор: Пројекат Растко.",
     "filename": "01 Full texts/Јован Цвијић — Анексија Босне и Херцеговине и српско питање.txt",
     "sr_path": "corpus/sr/T345.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T345.txt",
     "words": 8788,
     "chars": 56659,
     "bytes": 102690,
     "sha256": "22202eab63c40ada86ddfd0d459ce7acb9a4bc97bec205ecac27c0dbfc9e0ed9",
     "source_sha256": "22202eab63c40ada86ddfd0d459ce7acb9a4bc97bec205ecac27c0dbfc9e0ed9",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "notes_sr": [
       {
         "term": "принцип народности",
         "note": "Историјска терминологија и национално-политички ставови аутора из времена анексионе кризе; не представљају савремене етничке или демографске класификације."
+      },
+      {
+        "term": "12322 км.",
+        "note": "Дигитални извор наводи 12322; за утврђивање тачног броја потребно је поређење са штампаним издањем. Навод „1453 м.“ о нормалном колосеку у енглеском преводу протумачен је као 1,453 м.",
+        "source_url": "https://rastko.rs/antropologija/cvijic/govori-clanci/jcvijic-aneksija_c.html"
       }
     ],
-    "notes_en": [],
+    "notes_en": [
+      {
+        "term": "principle of nationality",
+        "note": "Cvijić writes during the 1908 annexation crisis. His national classifications and political claims reflect the author's historical standpoint, not contemporary ethnic or demographic classifications."
+      },
+      {
+        "term": "Congress of Berlin",
+        "note": "The 1878 Treaty of Berlin authorised Austria-Hungary to occupy and administer Bosnia and Herzegovina while nominal Ottoman sovereignty continued until the 1908 annexation."
+      },
+      {
+        "term": "12,322 kilometres",
+        "note": "The digital source reads 12322; the exact figure requires collation with the printed edition. The nearby standard-gauge measurement '1453 m.' has been interpreted as 1.453 metres.",
+        "source_url": "https://rastko.rs/antropologija/cvijic/govori-clanci/jcvijic-aneksija_c.html"
+      },
+      {
+        "term": "customs war",
+        "note": "The Austro-Serbian tariff dispute (1906–1911), often called the Pig War, restricted Serbia’s livestock exports and prompted it to seek alternative markets."
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "category_en": "Social and political theory",
     "category_latn": "Društvena i politička teorija",
-    "category_sr": "Друштвена и политичка теорија"
+    "category_sr": "Друштвена и политичка теорија",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "22202eab63c40ada86ddfd0d459ce7acb9a4bc97bec205ecac27c0dbfc9e0ed9",
+    "translation_sha256": "7fb608bbf1c7f5e0c0531e0c9471ced2e1a7387831d0958ce692c37a95b0beed",
+    "en_sha256": "7fb608bbf1c7f5e0c0531e0c9471ced2e1a7387831d0958ce692c37a95b0beed",
+    "translation_word_count": 10614,
+    "translation_paragraph_count": 88,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including all three original author notes; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући све три ауторове напомене; без независне људске редактуре.",
+    "translation_quality_note": "88 source-aligned paragraphs; six author-note markers retained; exact bilingual hashes. Two ambiguous railway figures discussed in translator notes; no changes to Serbian source."
   },
   {
     "id": "T346",
