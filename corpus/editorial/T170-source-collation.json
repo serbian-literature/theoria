@@ -1,0 +1,658 @@
+{
+  "work_id": "T170",
+  "title": "Ђура Јакшић као приповедач",
+  "author": "Јован Скерлић",
+  "edition": "Писци и књиге, Београд, 1907, стр. 1–38",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+  "facsimile_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+  "scan_sha256": "62d8674bcbaed76ad6ba9b36a983e90360f8172b71ba97b89815aff2225730d0",
+  "source_pages": [
+    1,
+    38
+  ],
+  "pdf_pages": [
+    7,
+    44
+  ],
+  "verified_page_count": 38,
+  "complete": true,
+  "source_boundaries": "Printed pp.1–38 confirmed by title and terminal ornament, following PDF p45 begins distinct study Милица Стојадиновић-Србкиња.",
+  "old_reading_sha256": "1d5bdbe29776f55ce8242e7d93b80e4afcd0abb6b63a4e0b87f60185111ba03f",
+  "body_sha256": "4e5593dc8035877e0299c716949bd602f495496b6b6f256ce5109ac1cf5e5302",
+  "reading_sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+  "word_count_body": 7273,
+  "word_count_with_notes": 7371,
+  "paragraph_blocks": 70,
+  "source_footnotes": 4,
+  "source_printed_note_number": "Each page restarts at 1; globally unique rendering anchors [1]–[4] map to original printed 1 each, and source note exact text preserved separately.",
+  "section_headings": [
+    "I.",
+    "II.",
+    "III.",
+    "IV."
+  ],
+  "word_edits_including_layout": 1480,
+  "method": "All 38 scan images visually checked against OCR and text transcribed/edited page by page. Headers, page numbers and printer signatures separated; handwritten marginalia on pp.16,18,19 excluded (not author print). Page-end broken words recombined, paragraphs, poetry quotation line breaks, historical spelling and printed unusual forms retained. Plain TXT cannot encode typographic italics. No human or expert review. Retain yellow OCR possible errors until independent review.",
+  "uncertain_or_historic_readings": [
+    "p5 лободима printed (not normalize)",
+    "p17 церића printed",
+    "p21 printed unmatched opening quotation „Теорин and author punctuation preserved",
+    "p24 printed unmatched closing quotation after живота",
+    "p29 испуњеним and напустао printed",
+    "p8,36 accent да̂, p8 Ромеа̂ и Јулија̂ preserved; exact typographic accents may need further specialist checking.",
+    "p15,19,20,21 printed notes all collated; abbreviations and citations retained; margin handwriting not transcribed."
+  ],
+  "page_ledger": [
+    {
+      "printed_page": 1,
+      "pdf_page": 7,
+      "image_sha256": "e9bea6d3d45e7803a8e0a699b95b3be84776d1a2e26a6d68a957c358c069dfcb",
+      "raw_ocr_sha256": "1b60f3cb9d14b5ae48e9c12453085d3c05b2fa1aca0bf59cb28f44e59191757a",
+      "page_transcription_sha256": "6f1aa38da3ec100ffc0b8ef5a532b95fd158bbbd4aa019b2a241d4e69f0297ac",
+      "body_start": 0,
+      "body_end": 976,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 21
+      }
+    },
+    {
+      "printed_page": 2,
+      "pdf_page": 8,
+      "image_sha256": "2069eeb4a76a81a60db8e54ecc5729c131570914e4b0b7489a85cfed87511184",
+      "raw_ocr_sha256": "d8de08e966a20ceb5a9fd03a507b7c1aafe0d23f75aadcb740c5b9c6b3a9c27e",
+      "page_transcription_sha256": "435b8fd5d83af5a14938030e8f5972192e056cebddafa9778445304ea18c64c1",
+      "body_start": 976,
+      "body_end": 2204,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 7,
+        "replace": 38
+      }
+    },
+    {
+      "printed_page": 3,
+      "pdf_page": 9,
+      "image_sha256": "5c56835a922e030b83d07d8eb6065abd3169115cd04e01ef60260fb2da93a8ba",
+      "raw_ocr_sha256": "78295c494b33e88af5cf82745db716c541f20dbe6f3a93b3a525fc6543bdc892",
+      "page_transcription_sha256": "c50e340d1a0f7df5f56290603bbba5d064ef20d5bfd64511768357a448c8a08a",
+      "body_start": 2206,
+      "body_end": 3343,
+      "join_before": "\n\n",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "replace": 42,
+        "delete": 1
+      }
+    },
+    {
+      "printed_page": 4,
+      "pdf_page": 10,
+      "image_sha256": "4611285b6a62402fc63ceb2bd2d07eb8669089e9d451637b13dd9064af439a4d",
+      "raw_ocr_sha256": "cc8cc5b2c867b2f24abb183e113d7010ff414478296f0a9fbbb1c8f3e2ea2462",
+      "page_transcription_sha256": "15a2cf1176b57d7802bcc6133d1a35be53d8bf2d413290ffbd08550e68fc9482",
+      "body_start": 3344,
+      "body_end": 4572,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 4,
+        "replace": 35
+      }
+    },
+    {
+      "printed_page": 5,
+      "pdf_page": 11,
+      "image_sha256": "e411f9fe9c87a86030d8f1da3b2615c70c69315c9bff23dc9ded6a042583ad6e",
+      "raw_ocr_sha256": "cceec6be3389714fcbc297a10738f27de6d5fe213b70f68b11e64238fbdc34d4",
+      "page_transcription_sha256": "f8024dd569f47530f2bfa0ab228cee63b2c76d370496a9f76ca70213d390f0a1",
+      "body_start": 4573,
+      "body_end": 5765,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 21
+      }
+    },
+    {
+      "printed_page": 6,
+      "pdf_page": 12,
+      "image_sha256": "c03b84aa577ff8c9fbd2c99954e8f820d5841539f5936d027cc266872cf87afa",
+      "raw_ocr_sha256": "1064c387b83037f7ca4a836b7aacdcddb9ab0eb20b45da3615062fb93b2b9ef4",
+      "page_transcription_sha256": "b72f84080c94bf0a8bfc3004157ccd92ee9e1c6063f748043a19aabc5e39d62d",
+      "body_start": 5765,
+      "body_end": 7010,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 4,
+        "replace": 21
+      }
+    },
+    {
+      "printed_page": 7,
+      "pdf_page": 13,
+      "image_sha256": "01772dbc545a86601d197a7a12fa8c327d40db1d7b6415aa1b6cf28cad29151f",
+      "raw_ocr_sha256": "0d7b66de4fc35f8c98b3daffb8d62b6c3d45ec8eee1f97f702e2482af35cef75",
+      "page_transcription_sha256": "569df1a6634ccc689c52f48efa00f28f867d93dc687cf7cd4640e8223cf2b59e",
+      "body_start": 7011,
+      "body_end": 8222,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 21
+      }
+    },
+    {
+      "printed_page": 8,
+      "pdf_page": 14,
+      "image_sha256": "15ea71732efbc97a62dee85cef17fb3326927ae4a824faea00c723703a217649",
+      "raw_ocr_sha256": "1ad994030a7c9dd0b1cf170b0f19a0f4f9222269d8237adcd47953986d6f4326",
+      "page_transcription_sha256": "ca94b65c8878b70749cb08aae9cf83148aefea980f5e5a2280bbbac59ebc2667",
+      "body_start": 8223,
+      "body_end": 9488,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 26
+      }
+    },
+    {
+      "printed_page": 9,
+      "pdf_page": 15,
+      "image_sha256": "df15b11bb0c091e41cae230701e8af43fa47057c22ddbe55e70fe6226c98b823",
+      "raw_ocr_sha256": "e593cae646b84928630c58a231ce24f4c9a86c2b67f65171b255091d26579940",
+      "page_transcription_sha256": "9ce8cacd39f8dddfb32d5a52acd7fa44852a0a45924001a91fe1e57be2e41a8f",
+      "body_start": 9489,
+      "body_end": 10739,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 27
+      }
+    },
+    {
+      "printed_page": 10,
+      "pdf_page": 16,
+      "image_sha256": "fd6c546febd23d7e29bd38f59783ad7b23e84c1add10a330fa0ae18b44f547a8",
+      "raw_ocr_sha256": "35368690b5d7d94ae0a83d31b1c0bae105c11c65c6c8102e238887752fe65247",
+      "page_transcription_sha256": "4440b092b3f99acb3783eaa9873cb3219e72659b5d13334b44181feacf61e8e5",
+      "body_start": 10740,
+      "body_end": 11974,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 4,
+        "replace": 30,
+        "insert": 1
+      }
+    },
+    {
+      "printed_page": 11,
+      "pdf_page": 17,
+      "image_sha256": "c4107746b6a7fc059b1790567ce902a30f58528b76a63ad408463ccf9e3c8227",
+      "raw_ocr_sha256": "b92bb27c15c4a6b0d7da3a5fe585e70816dd5c4c90386c2e439627957bc1c465",
+      "page_transcription_sha256": "33e8fb330aedbdc0569a79d447a4203e660dd3c80703a3c987bb1f2e2d70fb4c",
+      "body_start": 11975,
+      "body_end": 13110,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 25
+      }
+    },
+    {
+      "printed_page": 12,
+      "pdf_page": 18,
+      "image_sha256": "7a26d2dec15f182f78076cf8ee669cff91b9a4b07a0f650e3086586fca2f0db7",
+      "raw_ocr_sha256": "59cf75c82eb44317a844a087436b2fbaf24dd40ce543ac53b13b4b30f900b94a",
+      "page_transcription_sha256": "371a23863c7a6f174933884b9bf8d0997127796a7c8b3279ec56a4f1c11251b6",
+      "body_start": 13112,
+      "body_end": 14205,
+      "join_before": "\n\n",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 4,
+        "replace": 22
+      }
+    },
+    {
+      "printed_page": 13,
+      "pdf_page": 19,
+      "image_sha256": "14e229e51cf9ec6bf26511dd0f8a79c594904d122845dce18bcd639953bae68a",
+      "raw_ocr_sha256": "a48f658e75f93324de0037c2a5880e05ad16d996233cec888e4eba9b231d0101",
+      "page_transcription_sha256": "1a1ea0ea2b93d16c6c6cca1f6bd6b2020cf7b734ee130dca09ec446476ede3a9",
+      "body_start": 14207,
+      "body_end": 15391,
+      "join_before": "\n\n",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 28
+      }
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 20,
+      "image_sha256": "ee3c7c8c93897a4a96d916c86c7e679f3188d254f0552c9d4f0ddda6cc9af1ff",
+      "raw_ocr_sha256": "3c8b54273cca7c1a27bff7302b1bb1080b92958d5e6be3ed76d3bdd99d7a93c2",
+      "page_transcription_sha256": "511da0f6759e019b40aa65592ac6930d30a804ca5b31dc3d214175171ba8bc81",
+      "body_start": 15392,
+      "body_end": 16641,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 10,
+        "replace": 40,
+        "insert": 2
+      }
+    },
+    {
+      "printed_page": 15,
+      "pdf_page": 21,
+      "image_sha256": "75c0717e802799d2d2f1b9fba3c4b6e34af5c801ec5a0f9d519e6b8082200cf5",
+      "raw_ocr_sha256": "1557fc76a9160a6dd64d1d47f0e8414bd2299fddbbf602e9e84a2203322ee8ff",
+      "page_transcription_sha256": "91c2844efcfca71c650d086dae1283ef683a43c88f5c3db1349152393e548435",
+      "body_start": 16641,
+      "body_end": 17829,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "replace": 32,
+        "delete": 15
+      }
+    },
+    {
+      "printed_page": 16,
+      "pdf_page": 22,
+      "image_sha256": "c471f51c2843b8f07b86a0794bf1127498988232a78cb3eda7a3abb3ae183db6",
+      "raw_ocr_sha256": "ba917d9de4bebd70fd4649a105b58573b61992c26b3321427950ed7fa0cf7edd",
+      "page_transcription_sha256": "93b8f251d4700583348a13e32772ab1bc23c3926d95ade9bcc63e5ef5c93edce",
+      "body_start": 17830,
+      "body_end": 18984,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 24,
+        "replace": 81
+      }
+    },
+    {
+      "printed_page": 17,
+      "pdf_page": 23,
+      "image_sha256": "17319fd4990b45321a941003eb9a0069ba1071e3a21757fa37f1864acfa45a68",
+      "raw_ocr_sha256": "043b243b5f9744aac35cb888f09add8a145e5f87af4e369551e759729bdb4a95",
+      "page_transcription_sha256": "2d2fa59b12a8b0950bf20c13824950aff8d720cfc196c92b685d2eed2f32d0a2",
+      "body_start": 18985,
+      "body_end": 20263,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 9,
+        "replace": 18
+      }
+    },
+    {
+      "printed_page": 18,
+      "pdf_page": 24,
+      "image_sha256": "5f2b62f95b62f1a707b2f51b4a405282fb32363f2dee4cba07f0f6251dde8ea2",
+      "raw_ocr_sha256": "d1bc6c79a426ef520126f8be79ab3132a721a54bc8fc9d9f54aacb7da11b0bc4",
+      "page_transcription_sha256": "eee5eac7912a124bad1003268da82e996b8115dbdb6b07ccb8de8ad5e24fd97d",
+      "body_start": 20264,
+      "body_end": 21471,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 42,
+        "replace": 90
+      }
+    },
+    {
+      "printed_page": 19,
+      "pdf_page": 25,
+      "image_sha256": "0b082e0474f0410718a75ce0db4f2f5e9ff36565f3342a3c1554e091b13b25e1",
+      "raw_ocr_sha256": "007e3e544d60646a68a325c8de3250536a23766f64a9d7710f8a0acf24503018",
+      "page_transcription_sha256": "063f15fd3022b2449b790a359faedb78a83e708f501ef2fd9486dd4ea63a8ffd",
+      "body_start": 21472,
+      "body_end": 22650,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 15,
+        "replace": 127
+      }
+    },
+    {
+      "printed_page": 20,
+      "pdf_page": 26,
+      "image_sha256": "93414c353a45188e19e180a1052006a8b93dd9563a7604f42b12eb4e9f83c196",
+      "raw_ocr_sha256": "a46321e05adfa2dc57edab408fac6e256b61f3bd9b3076594abdcba4d9db85fb",
+      "page_transcription_sha256": "65c6c8671e66e4a5773350870610b2b4bca952a093d9b9e010b8e5237ec0bec2",
+      "body_start": 22650,
+      "body_end": 23790,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 22,
+        "replace": 26,
+        "insert": 1
+      }
+    },
+    {
+      "printed_page": 21,
+      "pdf_page": 27,
+      "image_sha256": "051caac071aceb380beb0775f90cdd3c7d46f727a33c8e0823761ef584eb1ed6",
+      "raw_ocr_sha256": "ee18b2a8f16f241890de303cf3eea4c9c7fdabb1bb80bb91a0ef999ad696c962",
+      "page_transcription_sha256": "35d3404667da41dc8052e6893d57e8d0ced5c0087babe1d5bd6250c09bcfd870",
+      "body_start": 23791,
+      "body_end": 24932,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 16,
+        "replace": 23
+      }
+    },
+    {
+      "printed_page": 22,
+      "pdf_page": 28,
+      "image_sha256": "681c53f5af0fb7984cff41ccfae1349285fc9c3fd02385d984ae4dbf75b1b12c",
+      "raw_ocr_sha256": "84db2e9960ef20914583d5bec7f05361c9812c1293f493775335bcb2f26d26ba",
+      "page_transcription_sha256": "62b80bcc767d4a17432b5e2f3d4c9467322d684fca9788767011411fa9fd4de2",
+      "body_start": 24932,
+      "body_end": 26174,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "replace": 31,
+        "delete": 1
+      }
+    },
+    {
+      "printed_page": 23,
+      "pdf_page": 29,
+      "image_sha256": "3cba44efb8974b7d06cb447fe9f86db306cb61667ab60993fd149e9dc5768a64",
+      "raw_ocr_sha256": "615095009194f3a224eb2573cb7e2418d013fdbececd07693ae322609b8c2df2",
+      "page_transcription_sha256": "725b010a3a8ea545d5251722010b74d1f0b25bbbd299a83ee92feb5ca1fee1ad",
+      "body_start": 26176,
+      "body_end": 27388,
+      "join_before": "\n\n",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 21
+      }
+    },
+    {
+      "printed_page": 24,
+      "pdf_page": 30,
+      "image_sha256": "f6098df3d7b6867dd20c37e5f10212b6fef0ee603e149ca9e93929cb82343a1f",
+      "raw_ocr_sha256": "57353382c48f0ed223207e57d6b9a7cf05eeee215b10181724c688a4fbd0e949",
+      "page_transcription_sha256": "141e965a77a3a46e8119cdeb9cf7cff7c709ceddf5406cb9c98c74f5f452ab0f",
+      "body_start": 27389,
+      "body_end": 28583,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 30
+      }
+    },
+    {
+      "printed_page": 25,
+      "pdf_page": 31,
+      "image_sha256": "fe7600226b79c960fcb17d058a604927ba81a7d59dc901b47a2d9f1a270ea3ac",
+      "raw_ocr_sha256": "4b3b7854ac176cec9e8231ce761bc2762934a5246325ebb2b1a091629407d9a8",
+      "page_transcription_sha256": "01930b4c5af6aa5c2dd62ec979ca3e988c32ba2c4bea869eb912e8b9adb7c5a8",
+      "body_start": 28583,
+      "body_end": 29778,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 6,
+        "replace": 16
+      }
+    },
+    {
+      "printed_page": 26,
+      "pdf_page": 32,
+      "image_sha256": "8c20aa4a4c46d8f9282f4e2cea2890aed6b5bbdc60f86ae32ab61c390d3490f8",
+      "raw_ocr_sha256": "1c25076edd907988484127bf66fb97d99fb3cf98734e4c70d83e2acf1cc6f15f",
+      "page_transcription_sha256": "0eafc3ecdbfaef1078e32edb771d47337567b1c8e6ef20f61a76f9e4c536eb5e",
+      "body_start": 29779,
+      "body_end": 30897,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 7,
+        "replace": 22
+      }
+    },
+    {
+      "printed_page": 27,
+      "pdf_page": 33,
+      "image_sha256": "f772ea22ac2564d6fefc8dda817b1396286375f4829295b644e492d419549dec",
+      "raw_ocr_sha256": "04b1c1183c1f56d6b1e6df434758d4ebbfe77dc96a60815edac297e1e6cfc602",
+      "page_transcription_sha256": "9e6517ee60341a0bec9cbb11c5ac34a9142658bdf68a75a5898f61c59a54daa1",
+      "body_start": 30897,
+      "body_end": 32114,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 22
+      }
+    },
+    {
+      "printed_page": 28,
+      "pdf_page": 34,
+      "image_sha256": "4e7a83c184216782358bcd2a25014626bd42b265a4637d4b4f197e6ede2a02bd",
+      "raw_ocr_sha256": "cc6df8e0175ee3cf7997b518a04493bd666d5c104d225ab39d9cd2a217d5ac7b",
+      "page_transcription_sha256": "2da9149744763f61dab0929a4d797f1e829f2dfd9a26447ea555e1640cbdaa3e",
+      "body_start": 32115,
+      "body_end": 33321,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 4,
+        "replace": 29
+      }
+    },
+    {
+      "printed_page": 29,
+      "pdf_page": 35,
+      "image_sha256": "10ca1f5d311ea4be60fb87cb5048c9031be41ec0e7867463433b19c172ef5ada",
+      "raw_ocr_sha256": "b5bd69166b169f019b50050a94d03a1a654e136b00eeddcf48556d1ad0fdc9b5",
+      "page_transcription_sha256": "9dafb280cf0172774372033fe6a3980f95531c3e7afa221abe0195f5cd4ce7ca",
+      "body_start": 33322,
+      "body_end": 34528,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 21
+      }
+    },
+    {
+      "printed_page": 30,
+      "pdf_page": 36,
+      "image_sha256": "b0c8a88bfdb6ffbcfe6c19c33af08fe1aaf7f802c9438b2aba17ff21567c93b5",
+      "raw_ocr_sha256": "6d96560b62f9ace071b15bcc2286a755508c2a84bed071224d2498594ff721de",
+      "page_transcription_sha256": "39c5aa6629cdc84f0a6a1e42abd6668746f5aac0b03ed3ae53afecf201899085",
+      "body_start": 34529,
+      "body_end": 35742,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 6,
+        "replace": 37
+      }
+    },
+    {
+      "printed_page": 31,
+      "pdf_page": 37,
+      "image_sha256": "4f158ce9f99c9ffb52c2a8c1a1972575cc505d0f0c5ff31214bd5d98b800bac2",
+      "raw_ocr_sha256": "a25ef874f50fbccea14e25474eab36d22d53802cf0a1b0d235828573dc820fcc",
+      "page_transcription_sha256": "d940f485b24b75321c00094f015b9657bb00ae0d125a93f56f82081afbcd3085",
+      "body_start": 35743,
+      "body_end": 36848,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 16
+      }
+    },
+    {
+      "printed_page": 32,
+      "pdf_page": 38,
+      "image_sha256": "28f3cf1a22037860e06dac82406e3bc9a2cff0c0509ddab7983582f015cb04cc",
+      "raw_ocr_sha256": "81d9585f338600a5c331be782e978f470e2e752b72a5c942a6d214e042e3f412",
+      "page_transcription_sha256": "1338f6c361b4915885514cde55c9fe9d61fcd1ab546f3f7fcd335d94522303a5",
+      "body_start": 36849,
+      "body_end": 38118,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 21
+      }
+    },
+    {
+      "printed_page": 33,
+      "pdf_page": 39,
+      "image_sha256": "f4dbd36cc359c65465969cb18413c22e616210a534e31e47d40c46a1f6baf4ea",
+      "raw_ocr_sha256": "cf91d7121864ad93b9160ffde3e85183ed36525b4b5e3416daae8b47f485c78b",
+      "page_transcription_sha256": "849da7f68f8f5ed04b02f862cb582c8ed086cdfe12ae759124821ecb878e6c60",
+      "body_start": 38119,
+      "body_end": 39364,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 6,
+        "replace": 24
+      }
+    },
+    {
+      "printed_page": 34,
+      "pdf_page": 40,
+      "image_sha256": "c4f07d516f0596072c0347d3a38b6b3b02e983a2b6b03c1b6648e19452f8ee44",
+      "raw_ocr_sha256": "93f0093d6c8b584c2c2e8456c8df2224807f204764536cbcdfb4d4501a0f4aac",
+      "page_transcription_sha256": "ca0ee9c49b5946153ffcef6be6b32216c362a4ffd04b791cf8b7c529836af100",
+      "body_start": 39364,
+      "body_end": 40625,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 4,
+        "replace": 26
+      }
+    },
+    {
+      "printed_page": 35,
+      "pdf_page": 41,
+      "image_sha256": "65a367554393e49d387a4cf9b06c4f265bacd902ba2a71c6ea1a7fc1fd1035a4",
+      "raw_ocr_sha256": "9bbc873552ec1b476781888a2bc568a1bec75f6db2880ddff23beb7af639f5c4",
+      "page_transcription_sha256": "0dddc1638fdf3998655e20cf962b4464686e2a3c9bd671673c71e71a78da3f5c",
+      "body_start": 40625,
+      "body_end": 41816,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 6,
+        "replace": 16
+      }
+    },
+    {
+      "printed_page": 36,
+      "pdf_page": 42,
+      "image_sha256": "d49c2674baea5741abd6db94cb7b7f30b5eef09c2742d672599a031c28521592",
+      "raw_ocr_sha256": "e5ab192f7ceb0d8a0cd32350185db935b20ae7d1475f8d7c6c9ca04577ea9d40",
+      "page_transcription_sha256": "3212b30d151165f7c253b5b183597747a8277c33c2a8723da9add1de14900568",
+      "body_start": 41817,
+      "body_end": 43044,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 4,
+        "replace": 24
+      }
+    },
+    {
+      "printed_page": 37,
+      "pdf_page": 43,
+      "image_sha256": "df7ae11aa06ea6f8e56abecaf68e8fd99364531f6d07fdb51e85d9d0c96f43e5",
+      "raw_ocr_sha256": "ed12e4f04c24dee62e97bce1dc14c9f9c8b189a95d2c2b316e2adf65b9bb7a94",
+      "page_transcription_sha256": "e9134b6b0c49715518a29f822c4f552b785bde67ecd9308ee6236a861243544d",
+      "body_start": 43045,
+      "body_end": 44284,
+      "join_before": " ",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 5,
+        "replace": 20
+      }
+    },
+    {
+      "printed_page": 38,
+      "pdf_page": 44,
+      "image_sha256": "23665e57565a50195ff1efc8c3ddae8871bd21cbc8c089c3f9843a8ea0bee42a",
+      "raw_ocr_sha256": "a28046b890c553f1d5e4ff06e8aae6bffbe31491f1d930b361ac2cdce65fbd99",
+      "page_transcription_sha256": "ff8e566bebe0e6f7d83fa8cc212dc324504151420fdf73bc41edd14b84b95db1",
+      "body_start": 44284,
+      "body_end": 45039,
+      "join_before": "",
+      "review_method": "Read the actual source page image and compared OCR. AI-assisted, not human/editor certified.",
+      "word_edit_operations_including_layout": {
+        "delete": 4,
+        "replace": 11
+      }
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "printed_page": 15,
+      "marker": "[1]",
+      "text": "Ђура Јакшић пред Преким Судом, прибележио Ж... Аћ... Дело, 1903, књ. XXIII, стр. 151.",
+      "origin": "printed source",
+      "printed_marker": 1,
+      "body_offset": 17654
+    },
+    {
+      "id": 2,
+      "printed_page": 19,
+      "marker": "[2]",
+      "text": "Србија, за 1870, бр. 68.",
+      "origin": "printed source",
+      "printed_marker": 1,
+      "body_offset": 21495
+    },
+    {
+      "id": 3,
+      "printed_page": 20,
+      "marker": "[3]",
+      "text": "Ј. Скерлић: Ђура Јакшић у години 1870 и 1871. Српски Књижевни Гласник, књ XIV, стр. 839—841.",
+      "origin": "printed source",
+      "printed_marker": 1,
+      "body_offset": 22863
+    },
+    {
+      "id": 4,
+      "printed_page": 21,
+      "marker": "[4]",
+      "text": "Ј. Скерлић: Ђура Јакшић као сарадник Враголана, Одјек, 1906, бр. 79.",
+      "origin": "printed source",
+      "printed_marker": 1,
+      "body_offset": 24207
+    }
+  ]
+}

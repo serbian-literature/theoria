@@ -25511,28 +25511,28 @@
     "tier": "Applied criticism",
     "category": "Applied literary criticism",
     "topic": "",
-    "acquisition_status": "ocr_draft",
-    "status": "Whole work, source text acquired; not independently collated",
-    "quality": "Complete OCR/text extraction of published work; verify against print",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial text; all 38 printed pages visually collated against the 1907 edition.",
+    "quality": "Visually collated historical text; AI-assisted, possible residual transcription errors.",
     "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
     "source_edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
     "revision_urls": "",
-    "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+    "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation.",
     "filename": "02 OCR drafts/Јован Скерлић — Ђура Јакшић као приповедач (OCR).txt",
     "words": 8189,
     "chars": 48397,
     "bytes": 85754,
     "sha256": "1d5bdbe29776f55ce8242e7d93b80e4afcd0abb6b63a4e0b87f60185111ba03f",
     "sr_path": "corpus/sr/T170.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T170.txt",
+    "translation_status": "complete",
     "source_sha256": "f51e4a82bf32094a585f273588f20da4c5de2c72a7ed23f65999e9c25397c684",
-    "editorial_status": "contextual_ocr_correction_pass",
+    "editorial_status": "source_edition_collated",
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
-    "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
+    "status_sr": "Целовит ауторски текст; свих 38 штампаних страница визуелно је упоређено са издањем из 1907. године.",
     "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
-    "quality_sr": "Celovit OCR ili tekst izdvojen iz objavljenog dela; proveriti prema štampanom izdanju.",
-    "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
+    "quality_sr": "Историјски текст упоређен са факсимилом уз помоћ вештачке интелигенције; могуће преостале грешке у препису.",
+    "rights_sr": "Ауторски текст објављен 1907. године; Јован Скерлић је умро 1914. године. Наведени историјски снимак и читање упоређено са њим.",
     "chronology_year": 1907,
     "chronology_label_sr": "1907 · godina izdanja",
     "chronology_label_en": "1907 · edition year",
@@ -25547,15 +25547,136 @@
     "raw_source_incomplete": false,
     "edition_reference_sr": "Pisci i knjige I, 1907, str. 1–38.",
     "edition_reference_en": "Pisci i knjige I, 1907, pp. 1–38.",
-    "edition_reference_reading_sha256": "",
-    "edition_reference_source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+    "edition_reference_reading_sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+    "edition_reference_source_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Pisci_i_knjige_1_-_Jovan_Skerlic.pdf#page=7",
     "edition_additional_urls": [],
     "type": "studija",
     "type_sr": "Studija",
     "type_en": "Study",
     "category_en": "Applied literary criticism",
     "category_latn": "Primenjena književna kritika",
-    "category_sr": "Примењена књижевна критика"
+    "category_sr": "Примењена књижевна критика",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+    "translation_sha256": "8e1c32fac643200051c400125ab36f4074eef16605b39696cf5b0c1000731ba3",
+    "en_sha256": "8e1c32fac643200051c400125ab36f4074eef16605b39696cf5b0c1000731ba3",
+    "translation_word_count": 8757,
+    "translation_paragraph_count": 70,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including original notes where present; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући изворне напомене где постоје; без независне људске редактуре.",
+    "translation_quality_note": "Full direct English translation of the new visually collated 1907 Serbian reading, not the superseded OCR. Every source body block mapped one-to-one; source sections, verse quotation line breaks and all four printed original note references and translations retained. Names and original Serbian periodical titles retained for bibliography. Machine translation, not human-reviewed.",
+    "translation_source_raw_sha256": "f51e4a82bf32094a585f273588f20da4c5de2c72a7ed23f65999e9c25397c684",
+    "title_en": "Đura Jakšić as a Short-Story Writer",
+    "ocr_uncertain": true,
+    "ocr_review_priority": "normal",
+    "sr_reading_path": "corpus/sr_reading/T170.txt",
+    "reading_sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+    "reading_words": 7371,
+    "reading_bytes": 82148,
+    "reading_source_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Pisci_i_knjige_1_-_Jovan_Skerlic.pdf#page=7",
+    "reading_scope": "Complete 1907 printed pp.1–38, page-by-page visual collation; original four notes retained and globally anchored. Earlier OCR retained unaltered. No independent human review.",
+    "reading_scope_sr": "Целовит текст штампаних стр. 1–38 из 1907. године, визуелно упоређен страницу по страницу; све четири изворне напомене задржане су и повезане. Ранији OCR је сачуван. Без независне људске редактуре.",
+    "facsimile_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Pisci_i_knjige_1_-_Jovan_Skerlic.pdf#page=7",
+    "facsimile_urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/1/17/Pisci_i_knjige_1_-_Jovan_Skerlic.pdf#page=7"
+    ],
+    "reading_audit_path": "corpus/editorial/T170-source-collation.json",
+    "translation_audit_path": "corpus/editorial/T170-translation-audit.json",
+    "notes_en": [
+      {
+        "term": "Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904) is the poet meant here. His lyrical and satirical work provides Skerlić’s immediate contrast to Jakšić.",
+        "source_url": "https://digitalizacija.ns.rs/lat/node/1929/tab-os-biografija"
+      },
+      {
+        "term": "Serbian wars against the Turks",
+        "note": "The Eastern Crisis of 1875–1878 began with an uprising against Ottoman rule in Bosnia and Herzegovina; Serbia and Montenegro fought the Ottoman Empire and obtained internationally recognised independence at the Congress of Berlin in 1878. The historical context explains the expectation of national liberation which dominates these stories.",
+        "source_url": "https://sharinghistory.museumwnf.org/hcr_result.php?endPeriod=1910&nccountry=sb&startPeriod=Before+1800&theme=none"
+      },
+      {
+        "term": "members of the Youth movement",
+        "note": "Omladina refers here to the political and cultural circles that formed the United Serbian Youth in Novi Sad in 1866, not simply to young people in general. Its programme linked literature and education with the strengthening of national consciousness.",
+        "source_url": "https://www.maticasrpska.org.rs/austrougarska-gradja-o-ujedinjenoj-omladini-srpskoj/"
+      },
+      {
+        "term": "Serbs of Vojvodina",
+        "note": "At Jakšić’s birth, the Banat and other regions of present-day Vojvodina belonged to the Habsburg monarchy. “Crossing into Serbia” meant moving to a different political jurisdiction, the Principality of Serbia, not merely changing provinces within the modern Serbian state.",
+        "source_url": "https://www.muzejvojvodine.org.rs/wp-content/uploads/2021/04/Guide-Museum-of-Vojvodina-Permanent-Exhibitions.pdf"
+      },
+      {
+        "term": "the District",
+        "note": "The privileged District of Velika Kikinda existed from 1774 to 1876 within the Habsburg monarchy. Its settlements enjoyed special administrative and economic rights. The conflict over land and privileges helps explain why Skerlić distinguishes national and social aims in the 1848 uprising.",
+        "source_url": "https://doi.ub.kg.ac.rs/2024/10-46793-arheon7-337j/?pismo=lat"
+      },
+      {
+        "term": "Suffer, O my heart, swollen with hatred, hungry for justice...",
+        "note": "Skerlić quotes André Chénier in French: “Souffre, ô mon cœur gros de haine, affamé de justice...” The English above is a translation of that quotation.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf"
+      },
+      {
+        "term": "okas",
+        "note": "The oka (Ottoman okka) was a unit of weight in use in Serbia in the nineteenth century, roughly 1.282 kilograms. “A few okas” of maize therefore means a few kilograms.",
+        "source_url": "https://www.belleten.gov.tr/tam-metin/1444/eng"
+      },
+      {
+        "term": "national socialism",
+        "note": "In this 1907 edition Skerlić uses the expression descriptively for the fusion of patriotic national liberation and social emancipation he sees in nineteenth-century writers such as Jakšić and Botev. It does not refer to the later twentieth-century Nazi movement.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf"
+      },
+      {
+        "term": "by the printed sheet",
+        "note": "A writer paid “by the sheet” was remunerated according to the quantity of text, rather than simply a fixed fee for the work; Skerlić links that economic pressure to the length and haste of some of Jakšić’s stories. The expression here refers to publishing practice, not to the literal sheets of paper used by the writer.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf"
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "Змаја",
+        "note": "Јован Јовановић Змај (1833–1904); Скерлић овде пореди два водећа песника српског романтизма.",
+        "source_url": "https://digitalizacija.ns.rs/lat/node/1929/tab-os-biografija"
+      },
+      {
+        "term": "српских ратовања са Турцима",
+        "note": "Источна криза 1875–1878. започела је устанком против османске власти у Босни и Херцеговини. Србија и Црна Гора ратовале су против Османског царства, а независност им је међународно призната на Берлинском конгресу 1878.",
+        "source_url": "https://sharinghistory.museumwnf.org/hcr_result.php?endPeriod=1910&nccountry=sb&startPeriod=Before+1800&theme=none"
+      },
+      {
+        "term": "омладинцима",
+        "note": "Омладина означава кругове који су 1866. у Новом Саду основали Уједињену омладину српску. Покрет је књижевни и просветни рад повезивао са јачањем националне свести.",
+        "source_url": "https://www.maticasrpska.org.rs/austrougarska-gradja-o-ujedinjenoj-omladini-srpskoj/"
+      },
+      {
+        "term": "војвођанских Срба",
+        "note": "У време Јакшићевог рођења Банат и друге области данашње Војводине били су у Хабзбуршкој монархији. Прелазак у Србију означавао је прелаз у другу политичку целину, Кнежевину Србију.",
+        "source_url": "https://www.muzejvojvodine.org.rs/wp-content/uploads/2021/04/Guide-Museum-of-Vojvodina-Permanent-Exhibitions.pdf"
+      },
+      {
+        "term": "Диштрикту",
+        "note": "Великокикиндски привилеговани диштрикт постојао је од 1774. до 1876. године у Хабзбуршкој монархији. Његова насеља уживала су посебна управна и привредна права; то је важно за разумевање друштвеног аспекта Буне 1848.",
+        "source_url": "https://doi.ub.kg.ac.rs/2024/10-46793-arheon7-337j/?pismo=lat"
+      },
+      {
+        "term": "ока",
+        "note": "Ока је стара мера за масу, у Србији приближно 1,282 килограма.",
+        "source_url": "https://www.belleten.gov.tr/tam-metin/1444/eng"
+      },
+      {
+        "term": "националан социјализам",
+        "note": "У издању из 1907. израз је употребљен као опис споја националног ослобођења и друштвене еманципације у контексту XIX века; не означава каснији нацистички покрет.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf"
+      },
+      {
+        "term": "по табаку",
+        "note": "Писање „по табаку“ упућује на плаћање према обиму штампаног текста. Скерлић овим објашњава развученост и журбу неких приповедака.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf"
+      }
+    ]
   },
   {
     "id": "T113",
@@ -34246,8 +34367,8 @@
     "bytes": 49346,
     "sha256": "6ad1c6a7b26b1f7e74eab12ca1b8781a885eaa2896d0fd031a65ed5d8642d783",
     "sr_path": "corpus/sr/T144.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T144.txt",
+    "translation_status": "complete",
     "source_sha256": "d94469e8275b90b18348210c3fc2e3ee37445856f5ccee93d13acd1981bd39c4",
     "editorial_status": "contextual_ocr_correction_pass",
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
@@ -34283,7 +34404,49 @@
     "source_colophon_display_en": "The Corfu Zabavnik, 15 September 1918, pp. 19–22.",
     "category_en": "Folklore, myth, religious theory",
     "category_latn": "Folklor, mit i teorija religije",
-    "category_sr": "Фолклор, мит и теорија религије"
+    "category_sr": "Фолклор, мит и теорија религије",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "6ad1c6a7b26b1f7e74eab12ca1b8781a885eaa2896d0fd031a65ed5d8642d783",
+    "translation_sha256": "06b7e04af0fd7f1e4c206e80a9ef61ca08aced8a006bf52ff1127c0d60078100",
+    "en_sha256": "06b7e04af0fd7f1e4c206e80a9ef61ca08aced8a006bf52ff1127c0d60078100",
+    "translation_word_count": 5913,
+    "translation_paragraph_count": 61,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including original notes where present; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући изворне напомене где постоје; без независне људске редактуре.",
+    "translation_quality_note": "Complete direct AI translation, source page-break paragraphs restored, all ten numbered author note anchors and definitions, Latin quotations and verse lines retained with independent English glosses. Original text unchanged. No independent human review.",
+    "translation_source_raw_sha256": "d94469e8275b90b18348210c3fc2e3ee37445856f5ccee93d13acd1981bd39c4",
+    "title_en": "From Serbian Religion and Mythology: The Mother of the Jugović Brothers",
+    "ocr_uncertain": true,
+    "notes_en": [
+      {
+        "term": "vila",
+        "note": "In South Slav folklore a vila is a supernatural female being associated with mountains, forests, waters and the fate of heroes. Čajkanović's interpretation of the epic mother as a vila is his scholarly hypothesis."
+      },
+      {
+        "term": "Manes",
+        "note": "The Roman term for spirits of the dead; Čajkanović uses it comparatively to describe the recipients of funerary offerings in Serbian oral poetry."
+      },
+      {
+        "term": "Bizerte",
+        "note": "The Tunisian port accommodated Serbian soldiers and refugees during the First World War; the author's books published there reflect wartime Serbian cultural activity."
+      },
+      {
+        "term": "Corfu Zabavnik",
+        "note": "The essay originally appeared in Zabavnik, the literary supplement of the Serbian exile press on Corfu, in September 1918."
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "вила",
+        "note": "Чајкановићево тумачење мајке Југовића као митолошког бића јесте ауторова научна хипотеза о постанку песме."
+      }
+    ]
   },
   {
     "id": "T238",
@@ -51912,21 +52075,67 @@
     "bytes": 90172,
     "sha256": "15537f6ffb64fb2ca02dccfe6ff48495d49135114189876baed11cac803151ef",
     "source_sha256": "15537f6ffb64fb2ca02dccfe6ff48495d49135114189876baed11cac803151ef",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "бугарштице",
+        "note": "Народне приповедне песме дугога стиха, сачуване нарочито у раним записима с јадранског приморја; Валтазар Богишић објавио је њихову збирку 1878. године."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Ljubiša",
+        "note": "Stjepan Mitrov Ljubiša (1822–1878), writer and public figure from Budva, known for prose rooted in the oral traditions and dialects of the eastern Adriatic."
+      },
+      {
+        "term": "Bishop Rade",
+        "note": "Petar II Petrović-Njegoš (1813–1851), prince-bishop of Montenegro and author of The Mountain Wreath; Rade was his familiar name."
+      },
+      {
+        "term": "bugarštice",
+        "note": "South Slav narrative poems characterised by a long verse line, preserved particularly in early Adriatic and coastal records. Valtazar Bogišić published a collection in 1878."
+      },
+      {
+        "term": "Vuk Karadžić",
+        "note": "Vuk Stefanović Karadžić (1787–1864), reformer of the Serbian literary language and collector of folk poetry and customs."
+      },
+      {
+        "term": "St Tryphon",
+        "note": "Kotor's Romanesque Cathedral of Saint Tryphon was consecrated in 1166. Matavulj's dating and other historical claims reflect his nineteenth-century sources."
+      },
+      {
+        "term": "Austrian rule",
+        "note": "When this work was published in 1893, the Bay of Kotor formed part of the Kingdom of Dalmatia within the Austrian half of Austria-Hungary. Its present-day political boundaries differ."
+      }
+    ],
     "ocr_uncertain": false,
     "historical_script": false,
     "facsimile_url": "https://www.ucg.ac.me/skladiste/blog_21715/objava_50137/fajlovi/boka%20i%20bokelji%20simo%20matavulj%201893.pdf",
     "id": "T379",
-    "en_path": null,
+    "en_path": "corpus/en/T379.txt",
     "filename": "01 Full texts/Симо Матавуљ — Бока и Бокељи.txt",
     "status": "Complete authorial text in the cited historical edition.",
     "status_sr": "Целовит ауторски текст према наведеном издању.",
     "type_sr": "Monografija",
     "category_en": "Folklore and society",
     "category_latn": "Folklor i društvo",
-    "category_sr": "Фолклор и друштво"
+    "category_sr": "Фолклор и друштво",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "15537f6ffb64fb2ca02dccfe6ff48495d49135114189876baed11cac803151ef",
+    "translation_sha256": "f2ffa64e1249b58ba47fa8d09492973ff64997f8b79d2165c9d812b21484012a",
+    "en_sha256": "f2ffa64e1249b58ba47fa8d09492973ff64997f8b79d2165c9d812b21484012a",
+    "translation_word_count": 10385,
+    "translation_paragraph_count": 159,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026), from the Serbian Wikisource transcription (contributors, CC BY-SA 4.0); the translation is likewise licensed CC BY-SA 4.0. Original author notes retained.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), према препису сарадника Викизворника (CC BY-SA 4.0); исти услови лиценце важе за превод.",
+    "translation_quality_note": "Complete text, all 159 source blocks aligned and both original author footnotes retained.",
+    "translation_license": "CC BY-SA 4.0"
   },
   {
     "author_sr": "Алекса Ивић",
@@ -52927,7 +53136,7 @@
     "author_source_url": "https://etnografskimuzej.rs/en/directors/",
     "title_sr": "Главна обележја српског народа",
     "title_latn": "Glavna obeležja srpskog naroda",
-    "title_en": "Principal distinguishing marks of the Serbian people",
+    "title_en": "Principal Distinguishing Signs among the Serbian People",
     "chronology_year": 1926,
     "date_or_collection": "1926",
     "category": "Ethnology and folklore",
@@ -52959,14 +53168,52 @@
     "ocr_uncertain": true,
     "historical_script": false,
     "editorial_status": "fresh_ocr_light_cleanup",
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "rights": "Original historical publication (pre-1931) and author died in 1935. Original publication only; no contemporary editorial material.",
     "reading_scope_sr": "Целокупан текст прилога према изворном издању; илустрације су доступне у повезаном факсимилу.",
     "reading_scope": "Complete article text from original publication; illustrations in linked facsimile.",
-    "notes_sr": [],
-    "notes_en": [],
+    "notes_sr": [
+      {
+        "term": "Госпосветско Поље",
+        "note": "Историјско поље код данашњег Клагенфурта у Корушкој, повезано са обредом устоличавања корушких војвода."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Vuk, Vučić",
+        "note": "Names formed from Serbian vuk, “wolf.” The wolf’s dangerous character was invoked in protective names to avert supernatural harm to children."
+      },
+      {
+        "term": "Mladenci",
+        "note": "The Serbian observance of the Forty Martyrs of Sebaste, associated with newly married couples and numerous seasonal customs."
+      },
+      {
+        "term": "kum",
+        "note": "A term for a person holding an established ritual relationship, especially godparent or wedding witness. The essay distinguishes baptismal, marriage and first-haircut forms of ritual kinship."
+      },
+      {
+        "term": "Spasovdan",
+        "note": "Ascension Day, a movable Christian feast celebrated on a Thursday forty days after Easter."
+      },
+      {
+        "term": "kolo",
+        "note": "A traditional communal circle dance of the South Slavs."
+      },
+      {
+        "term": "Levač",
+        "note": "A historical region of central Serbia, around the upper Županjevačka River; Temnić is the neighbouring region."
+      },
+      {
+        "term": "Gosposvetsko Polje",
+        "note": "The historic Carinthian field (German Zollfeld) near Klagenfurt, associated with the medieval installation ceremonies of the dukes of Carinthia."
+      },
+      {
+        "term": "primitive",
+        "note": "Historical ethnological terminology employed by the author in 1926. It does not represent the terminology or classification adopted by this edition."
+      }
+    ],
     "id": "T390",
-    "en_path": null,
+    "en_path": "corpus/en/T390.txt",
     "filename": "01 Full texts/Сима Тројановић — Главна обележја српског народа.txt",
     "tier": "Core theory",
     "status": "Complete authorial text in the cited historical edition.",
@@ -52977,7 +53224,22 @@
     "chronology_source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=60",
     "category_en": "Ethnology and folklore",
     "category_latn": "Etnologija i folklor",
-    "category_sr": "Етнологија и фолклор"
+    "category_sr": "Етнологија и фолклор",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "54b5c51c6d2314ca761abf11afcc04465ff65add9f5e8f13e3906c0f9a449263",
+    "translation_sha256": "64f71a6e7f90bd1e3ee34c59552ed8fa06a60f2b29346ec107e49e457339247a",
+    "en_sha256": "64f71a6e7f90bd1e3ee34c59552ed8fa06a60f2b29346ec107e49e457339247a",
+    "translation_word_count": 6084,
+    "translation_paragraph_count": 39,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including original notes where present; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући изворне напомене где постоје; без независне људске редактуре.",
+    "translation_quality_note": "Complete direct AI translation of all 34 source blocks, with three source typographic section breaks preserved, 5 inline figure captions separated from body prose, all readable parenthetical citations preserved and corrupt references explicitly marked. Historical ethnographic terms and claims reflect the 1926 author; no independent human scholarly review. The Serbian source is unchanged."
   },
   {
     "slug": "zega-kape",
@@ -54061,11 +54323,11 @@
     "source_sha256": "c7fdf2f4d70bbaea6416c1941d06a1a08c8bb8895f908cc459f655baa1a8e0be",
     "sha256": "c7fdf2f4d70bbaea6416c1941d06a1a08c8bb8895f908cc459f655baa1a8e0be",
     "sr_path": "corpus/sr/T400.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T400.txt",
     "source_language": "sr",
     "original_script": "Latn",
     "historical_script": false,
-    "translation_status": "not_started",
+    "translation_status": "complete",
     "raw_source_incomplete": false,
     "ocr_uncertain": true,
     "editorial_status": "fresh_ocr_light_cleanup",
@@ -54077,11 +54339,68 @@
     "words": 4923,
     "chars": 29127,
     "bytes": 30350,
-    "notes_sr": [],
-    "notes_en": [],
+    "notes_sr": [
+      {
+        "term": "Морлак",
+        "note": "Историјски назив за различите групе становништва у залеђу источног Јадрана, често повезан са сточарством."
+      },
+      {
+        "term": "хајдучки",
+        "note": "Хајдуци су у овом контексту јунаци народне песме; њихове друштвене улоге мењале су се у различитим историјским периодима."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "lock",
+        "note": "The recurring term perčin is a long lock or queue of hair at the back of the head, often plaited; the text describes several styles rather than a single fixed form."
+      },
+      {
+        "term": "deli",
+        "note": "Ottoman military horsemen known by this name, appearing in South Slav oral poetry with certain distinctive garments and hairstyles."
+      },
+      {
+        "term": "Koča’s Frontier",
+        "note": "Kočina krajina: the 1788–1791 Serbian struggle in conjunction with the Habsburg–Ottoman War, named for the insurgent captain Koča Anđelković."
+      },
+      {
+        "term": "Old Serbia",
+        "note": "A historical-geographical term used at the time of writing for territories formerly associated with the medieval Serbian state; it is not a current administrative designation."
+      },
+      {
+        "term": "Morlach",
+        "note": "Historical designation, applied in various senses to pastoral populations of the eastern Adriatic hinterland."
+      },
+      {
+        "term": "Military Frontier",
+        "note": "The Habsburg Monarchy’s militarily administered frontier districts bordering the Ottoman Empire, in existence under various forms until the late nineteenth century."
+      },
+      {
+        "term": "hatt-i sharif",
+        "note": "An Ottoman imperial decree. The decree read in Belgrade in 1830 confirmed Serbian internal autonomy."
+      },
+      {
+        "term": "Assembly of the Presentation of the Lord",
+        "note": "Sretenjska skupština, the assembly at Kragujevac in February 1835 associated with the first constitution of the Principality of Serbia."
+      }
+    ],
     "category_en": "Ethnology and folklore",
     "category_latn": "Etnologija i folklor",
-    "category_sr": "Етнологија и фолклор"
+    "category_sr": "Етнологија и фолклор",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "c7fdf2f4d70bbaea6416c1941d06a1a08c8bb8895f908cc459f655baa1a8e0be",
+    "translation_sha256": "434f6adc069ebcbdc76f58ff0de1f9ebc1033001e9cee8f0f6105771fb91e629",
+    "en_sha256": "434f6adc069ebcbdc76f58ff0de1f9ebc1033001e9cee8f0f6105771fb91e629",
+    "translation_word_count": 5524,
+    "translation_paragraph_count": 144,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including original notes where present; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући изворне напомене где постоје; без независне људске редактуре.",
+    "translation_quality_note": "Complete direct AI translation of all three chapters, all 22 figure captions, all 65 source note definitions and all corresponding in-text note markers from the cited 1926 reading text, with poetry passages kept on separate lines. Certain obvious typographic OCR mistakes corrected in English only; specific unresolved lexical/citation readings are expressly indicated rather than guessed. Translation independently human-reviewed: no. Source text unchanged; no illustrations reconstructed or copied."
   },
   {
     "id": "T401",
