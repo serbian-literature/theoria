@@ -1,0 +1,48 @@
+{
+  "work_id": "T177",
+  "source": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+  "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf&oldid=1259424798",
+  "source_institution": "University Library Svetozar Marković, Belgrade",
+  "source_license": "CC0 1.0",
+  "source_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_original_publication_year": 1922,
+  "source_author_death": 1914,
+  "source_pdf_sha1_from_commons": "742ceb63a395dc01950632de65e030fae80e9aa6",
+  "edition_reference_sr": "Јован Скерлић, Писци и књиге VII, Издавачка књижарница Геце Кона, Београд, 1922, стр. 66–70.",
+  "edition_reference_en": "Jovan Skerlić, Writers and Books VII, Geca Kon, Belgrade, 1922, pp. 66–70.",
+  "title_page_scan_sha256": "efe0ff1963f7dce50cb4dce1b1d16eefd0645394c6a60a482048e506d76cd1e3",
+  "source_pages": [
+    {
+      "printed_page": 66,
+      "scan_page": 68,
+      "sha256": "f59723154f0516c90aa1f0bc7c31e6ae8b908d486ca1a8b286fbe2d61d5c5403"
+    },
+    {
+      "printed_page": 67,
+      "scan_page": 69,
+      "sha256": "cd427c9504d54769beabffc35279c2d610d0cbbfd0f0fceb961acca3764ed9b9"
+    },
+    {
+      "printed_page": 68,
+      "scan_page": 70,
+      "sha256": "b72307779555ff06afc85b337a3a132b1214dd7316c107f59c1ed124d7dd5813"
+    },
+    {
+      "printed_page": 69,
+      "scan_page": 71,
+      "sha256": "95c084114324cecac052d3b5b8f7bf553d7d3329ab377e2d2bb73548f4f0dd2a"
+    },
+    {
+      "printed_page": 70,
+      "scan_page": 72,
+      "sha256": "bd6b967ffc91bad25f391a4f091d5095c697cac421f821fca77e74fed54ea1f6"
+    }
+  ],
+  "scope": "Complete text of the contribution in the collected 1922 edition; every printed page 66–70 manually compared with scan images; historic spelling, quotations, punctuation and original paragraph breaks retained. Repeated running heads, page numbers, printer’s signatures and manuscript markings omitted. No original footnotes are printed; first publication not independently established.",
+  "editorial_level": "No independent human scholarly review; do not assign II/III/IV merely by this processing",
+  "original_reading_sha256": "738394274e62ffcc29ee2dd6aa4639a78a330c4ddeda0fc3771e1babe32027e6",
+  "translation_sha256": "0b1dead596efd024f5aab0feb66dfe1bf01d7e38dbcd3f24a449ad0a768f9cdb",
+  "translation_source_sha256": "738394274e62ffcc29ee2dd6aa4639a78a330c4ddeda0fc3771e1babe32027e6",
+  "translation_blocks": 14,
+  "reading_blocks": 14
+}
