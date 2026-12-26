@@ -34071,8 +34071,8 @@
     "bytes": 47636,
     "sha256": "86667a0195769ce5e3034dfa3009435f960a41f69c718b1d63ec2250ca3b719b",
     "sr_path": "corpus/sr/T151.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T151.txt",
+    "translation_status": "complete",
     "source_sha256": "ea93d09e29fedcc5ee58d0b5b204bffce92964d5ff943033ed9781c61ff573fa",
     "editorial_status": "initial_formatting_pass",
     "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
@@ -34108,7 +34108,53 @@
     "source_colophon_display_en": "Godišnjica Nikole Čupića, XXXV, 1923, pp. 152–163.",
     "category_en": "Folklore, myth, religious theory",
     "category_latn": "Folklor, mit i teorija religije",
-    "category_sr": "Фолклор, мит и теорија религије"
+    "category_sr": "Фолклор, мит и теорија религије",
+    "title_en": "Names Against the Evil Eye",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "86667a0195769ce5e3034dfa3009435f960a41f69c718b1d63ec2250ca3b719b",
+    "translation_source_raw_sha256": "ea93d09e29fedcc5ee58d0b5b204bffce92964d5ff943033ed9781c61ff573fa",
+    "translation_sha256": "9dd5d8d2d4530cf1cca1946795a2c64139451bcabe3556d82a43fd548ae6718a",
+    "en_sha256": "9dd5d8d2d4530cf1cca1946795a2c64139451bcabe3556d82a43fd548ae6718a",
+    "translation_word_count": 5560,
+    "translation_paragraph_count": 44,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete 1923 authorial study translated directly by ChatGPT (2026), including original quotations and publication colophon. The ancient Latin Isis quotation is independently rendered in English, rather than translating the later editorial Serbian version credited to Albin Vilhar.",
+    "translation_attribution_sr": "Целовит ауторски текст из 1923. године у машинском преводу ChatGPT-а (2026), са изворним цитатима и подацима о издању. Антички латински цитат о Изиди преведен је непосредно на енглески, а не преко накнадног српског превода Албина Вилхара.",
+    "translation_quality_note": "Source page fragments joined and prose reflowed; historical quotations and notes retained, with independent glosses of quoted ancient-language text. A truncated German-proverb note is marked. Hebrew vowel-point discussion has been translated according to its linguistic context; source reads 'consonants'. No independent human review.",
+    "ocr_uncertain": true,
+    "notes_en": [
+      {
+        "term": "nadimak",
+        "note": "The Serbian word denotes a nickname. Čajkanović distinguishes a protective household name from publicly given mocking nicknames, rather than treating all nicknames as affectionate diminutives."
+      },
+      {
+        "term": "Živko",
+        "note": "A Serbian given name associated with živ, 'alive'. In the cited naming practice it expresses the wish that the child live, regardless of its actual name."
+      },
+      {
+        "term": "the feminine principle",
+        "note": "The essay records and interprets gendered ritual beliefs through the comparative anthropology of 1923. Its generalisations concerning women reflect that historical approach, not factual claims about women's capacities."
+      },
+      {
+        "term": "the tetragrammaton Jhvh",
+        "note": "The divine name is commonly represented as YHWH. The supplied transcription says 'consonants' written below the tetragrammaton; the linguistic explanation concerns vowel points derived from the reading Adonai."
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "консонанти из adonaj",
+        "note": "У овом контексту реч је о вокалским знацима (масоретским тачкама), не о консонантима. У енглеском преводу употребљен је одговарајући лингвистички термин."
+      },
+      {
+        "term": "Женски принцип",
+        "note": "Овај део расправе представља историјски приказ и тумачење родно обележених народних веровања из угла компаративне етнологије 1923. године."
+      }
+    ]
   },
   {
     "id": "T146",
