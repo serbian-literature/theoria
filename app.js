@@ -309,7 +309,7 @@ const englishDraft=w=>String(w.translation_status||w.translation?.status||'').to
 const isOCR=w=>w.acquisition_status==='ocr_draft';
 const rawPath=w=>'corpus/sr/'+encodeURIComponent(w.id)+'.txt';
 const hasReadingEdition=w=>w.sr_reading_path==='corpus/sr_reading/'+w.id+'.txt';
-const workPath=(w,lang)=>lang==='sr'&&hasReadingEdition(w)?'corpus/sr_reading/'+encodeURIComponent(w.id)+'.txt':'corpus/'+lang+'/'+encodeURIComponent(w.id)+'.txt';
+const workPath=(w,lang)=>['de','fr'].includes(lang)&&lang===w.original_language&&w.original_path?w.original_path:lang==='sr'&&hasReadingEdition(w)?'corpus/sr_reading/'+encodeURIComponent(w.id)+'.txt':'corpus/'+lang+'/'+encodeURIComponent(w.id)+'.txt';
 const authors=()=>[...new Set([...works.map(authorKey),...externalWorks.filter(validExternalWork).map(w=>w.author_latn),...authorProfiles.filter(p=>typeof p.author==='string'&&p.author.trim()).map(p=>p.author)])].sort((a,b)=>a.localeCompare(b,'sr',{sensitivity:'base'}));
 // The independent author registry is curated from identifiable historical sources.
 // Catalogue author keys stay canonical, preserving all existing writer links.
@@ -1235,7 +1235,7 @@ function sourceFootnoteContext(w,lang,raw,display,original,version,lineStarts,se
  const context={w,lang,raw,rawPlan,plan,original,version,lineStarts,triggers:new Map(),notes:new Map(plan.notes.map(n=>[n.key,n]))};
  return context;
 }
-function sourceNoteTitle(context){const english=context.lang==='en',head=(context.rawPlan?.hidden||[]).map(h=>context.raw.slice(h.start,h.start+100) .split(/\r?\n/)[0]).join(' ');if(/(?:napomen[ea]|beleške|fusnote) autora|(?:напомен[еа]|белешке|фусноте) аутора|author[’']s (?:notes?|footnotes?)/iu.test(head))return english?'Author’s note':displaySr('Napomena autora');if(/(?:uredničk[ae]|priređivačk[ae]) napomen|(?:уредничк[ае]|приређивачк[ае]) напомен|editor[’']s note/iu.test(head))return english?'Edition editor’s note':displaySr('Napomena priređivača');return english?'Note from the text':displaySr('Napomena iz teksta');}
+function sourceNoteTitle(context){const english=context.lang==='en'||(context.lang==='fr'&&en),head=(context.rawPlan?.hidden||[]).map(h=>context.raw.slice(h.start,h.start+100) .split(/\r?\n/)[0]).join(' ');if(/(?:napomen[ea]|beleške|fusnote) autora|(?:напомен[еа]|белешке|фусноте) аутора|author[’']s (?:notes?|footnotes?)|notes de l[’']auteur/iu.test(head))return english?'Author’s note':displaySr('Napomena autora');if(/(?:uredničk[ae]|priređivačk[ae]) napomen|(?:уредничк[ае]|приређивачк[ае]) напомен|editor[’']s note/iu.test(head))return english?'Edition editor’s note':displaySr('Napomena priređivača');return english?'Note from the text':displaySr('Napomena iz teksta');}
 function sourceNoteContextualEntries(text,prepared){
  const result=new Map();
  if(prepared?.pattern)for(const m of text.matchAll(prepared.pattern)){const n=prepared.notesByTerm.get(m[0]);if(n)result.set(n.term,n);}
@@ -1652,7 +1652,7 @@ async function start(){
  renderHeader();
  main.innerHTML='<section class="wrap sub"><p role="status">'+t('Učitavanje kataloga…','Loading catalogue…')+'</p></section>';
  try {
-  const r=await fetch('corpus/catalogue.json?v=20261225-ocr2',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('corpus/catalogue.json?v=20261226-t506',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   const data=await r.json();if(!Array.isArray(data))throw Error('invalid catalogue');
   works=data.map(w=>({...w,category:aliases[w.category]||w.category})).filter(w=>/^T\d+$/.test(w.id)&&w.filename&&w.title_sr&&w.author_sr);
   if(!works.length)throw Error('empty catalogue');
@@ -1666,10 +1666,10 @@ async function start(){
     optional('corpus/historical-events.json?v=20261225-0800',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json?v=20261225-0800',validPublication),
     optional('art/design/gallery.json',validArt),
-    optional('corpus/text-versions.json?v=20261226-philology',validTextVersion),
+    optional('corpus/text-versions.json?v=20261226-t506',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
     optional('corpus/references.json?v=20261225-0800',validReference),
-    optional('corpus/external-works.json?v=20261225-0800',validExternalWork),
+    optional('corpus/external-works.json?v=20261226-t506',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat),
     optional('corpus/intra-author-conflicts.json?v=1',validIntraConflict)
   ]);
@@ -1725,7 +1725,7 @@ async function philForeignReader(w,version){
  const english=t('Vratite se na delo','Return to work');
  main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="'+href(w)+'">'+english+'</a></div><h1>'+esc(title(w))+'</h1><p><a href="'+writerHref(authorKey(w))+'">'+esc(authorLabel(w))+'</a></p>'+philDossierSlots(['foreign'])+'<p class="muted">'+t('Izvornik: ','Original: ')+esc(w.original_language==='fr'?t('francuski','French'):t('nemački','German'))+'</p><div class="spread single"><article class="text-pane"><pre class="phil-original-text" id="phil-original-text" aria-busy="true"></pre></article></div><p><a href="'+esc(w.original_path)+'" download>'+t('Preuzmi izvornik (TXT)','Download original (TXT)')+'</a></p></section>';
  philMount(w,'foreign',$('#phil-dossier-foreign'));
- try{const r=await fetch(w.original_path,{cache:'no-cache'});if(!r.ok)throw Error(r.status);const txt=await r.text();if(version!==renderVersion)return;const target=$('#phil-original-text');target.textContent=txt;target.setAttribute('aria-busy','false');if(globalThis.crypto?.subtle){const sha=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt)))].map(x=>x.toString(16).padStart(2,'0')).join('');if(version===renderVersion)philMount(w,'foreign',$('#phil-dossier-foreign'),{verifiedHash:sha,text:txt})}}catch(e){if(version===renderVersion){const target=$('#phil-original-text');target.textContent=t('Tekst nije moguće učitati.','Text could not be loaded.');target.setAttribute('aria-busy','false')}}
+ try{const r=await fetch(w.original_path,{cache:'no-cache'});if(!r.ok)throw Error(r.status);const txt=await r.text();if(version!==renderVersion)return;const target=$('#phil-original-text');if(w.id==='T506'&&globalThis.TheoriaFootnotes?.parse(txt,w.id,w.original_language)?.notes?.length===22){const pinned=await verifiedTextVersion(w,w.original_language,txt);if(version!==renderVersion)return;renderReaderPassages(target,w,w.original_language,txt,pinned);}else target.textContent=txt;target.setAttribute('aria-busy','false');if(globalThis.crypto?.subtle){const sha=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt)))].map(x=>x.toString(16).padStart(2,'0')).join('');if(version===renderVersion)philMount(w,'foreign',$('#phil-dossier-foreign'),{verifiedHash:sha,text:txt})}}catch(e){if(version===renderVersion){const target=$('#phil-original-text');target.textContent=t('Tekst nije moguće učitati.','Text could not be loaded.');target.setAttribute('aria-busy','false')}}
 }
 function philExternalReader(w){
  main.innerHTML='<section class="wrap sub reader"><div class="line"><a href="#dela/ostalo">'+t('Ostala dela','Other works')+'</a></div><h1>'+esc(bilingual(w,'title'))+'</h1><p>'+esc(authorLabel(w))+'</p>'+philDossierSlots(['sr'])+'<p class="desc">'+t('Dostupan je spoljni bibliografski izvor, bez lokalnog prepisa.','An external bibliographic source is available; no local transcription is hosted.')+'</p>'+externalWorkCards([w])+'</section>';

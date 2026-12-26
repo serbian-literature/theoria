@@ -13,7 +13,7 @@ function fingerprint(text){
  for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,16777619);b=Math.imul(b^c,2246822519);b^=b>>>13;}
  return (a>>>0).toString(16).padStart(8,'0')+(b>>>0).toString(16).padStart(8,'0')+'-'+s.length;
 }
-const headingPattern=/^[ \t]*(?:фуснот[еа](?:[ \t]+аутора)?|напомен[еа](?:[ \t]+аутора)?|белешке(?:[ \t]+аутора)?|fusnot[ea](?:[ \t]+autora)?|napomen[ea](?:[ \t]+autora)?|beleške(?:[ \t]+autora)?|footnotes?|author[’']s[ \t]+(?:footnotes?|notes?)|notes(?:[ \t]+to[ \t]+the[ \t]+text)?|source[ \t]+notes|endnotes)[ \t]*:?[ \t]*\r?$/gimu;
+const headingPattern=/^[ \t]*(?:фуснот[еа](?:[ \t]+аутора)?|напомен[еа](?:[ \t]+аутора)?|белешке(?:[ \t]+аутора)?|fusnot[ea](?:[ \t]+autora)?|napomen[ea](?:[ \t]+autora)?|beleške(?:[ \t]+autora)?|footnotes?|author[’']s[ \t]+(?:footnotes?|notes?)|notes(?:[ \t]+to[ \t]+the[ \t]+text)?|source[ \t]+notes|notes[ \t]+de[ \t]+l[’']auteur|endnotes)[ \t]*:?[ \t]*\r?$/gimu;
 function headings(s){return [...s.matchAll(headingPattern)].map(m=>({start:m.index,end:m.index+m[0].length}));}
 const bracketDef=/^[ \t]*\[(\d{1,3}|[a-z])\][ \t]+(?=\S)/gimu;
 const plainDef=/^[ \t]*(\d{1,3})[.)][ \t]+(?=\S)/gmu;
