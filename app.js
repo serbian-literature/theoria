@@ -159,6 +159,7 @@ function translateScript(value,script){
 }
 const displaySr=value=>translateScript(value,srScript);
 const t=(sr,english)=>en?english:displaySr(sr);
+const translationGuide=(language=en?'en':srScript==='Latn'?'sr-Latn':'sr-Cyrl')=>'<a class="translation-guide" href="https://serbian-literature.github.io/?lang='+language+'#o-prevodjenju" target="_blank" rel="noopener">'+(language==='en'?'About translation':language==='sr-Latn'?'O prevođenju':'О превођењу')+'</a>';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=url=>{try {const u=new URL(url);return /^https?:$/.test(u.protocol)?esc(u.href):''} catch{return ''}};
 const categorySr={'Philosophy':'Filozofija','Theology':'Teologija','Political philosophy':'Politička filozofija',
@@ -656,7 +657,7 @@ function collectionSummary(){
  const noun=(value,sr,english)=>en?english[value===1?0:1]:displaySr(sr[value==null?2:countForm(value)]);
  const cards=[{value:n,note:t('Na sajtu: ','On the site: ')+format(works.length)+' · '+t('U drugim bibliotekama: ','External: ')+format(externalWorkCount()),label:noun(n,['delo','dela','dela'],['work','works'])},{value:a,label:noun(a,['pisac','pisca','pisaca'],['writer','writers'])},
   {value:totals?.words,label:noun(totals?.words,['reč','reči','reči'],['word','words']),note:t('Tekstovi na sajtu','Texts on the site')},{value:totals?.paragraphs,label:noun(totals?.paragraphs,['pasus','pasusa','pasusa'],['paragraph','paragraphs']),note:t('Tekstovi na sajtu','Texts on the site')},{value:q.available,label:noun(q.available,['prevod','prevoda','prevoda'],['translation','translations']),note:t('Mašinski: ','Machine: ')+format(q.m)+' ('+archiveShare(q.m,q.available)+')'}];
- return '<section class="wrap corpus-summary" aria-labelledby="corpus-summary-title"><h2 id="corpus-summary-title">'+t('Zbirka u brojkama','Collection at a glance')+'</h2><div class="corpus-stat-grid">'+cards.map(c=>'<div class="corpus-stat-card"><strong>'+esc(format(c.value))+'</strong><span>'+esc(c.label)+'</span>'+(c.note?'<small>'+esc(c.note)+'</small>':'')+'</div>').join('')+'</div></section>';
+ return '<section class="wrap corpus-summary" aria-labelledby="corpus-summary-title"><h2 id="corpus-summary-title">'+t('Zbirka u brojkama','Collection at a glance')+'</h2><div class="corpus-stat-grid">'+cards.map(c=>'<div class="corpus-stat-card"><strong>'+esc(format(c.value))+'</strong><span>'+esc(c.label)+'</span>'+(c.note?'<small>'+esc(c.note)+(c===cards[cards.length-1]?' · '+translationGuide():'')+'</small>':'')+'</div>').join('')+'</div></section>';
 }
 function home(){
  let saved=route==='sacuvano';if(saved&&workView==='other')workView='grid';
@@ -799,7 +800,7 @@ function indexPage(){
    if(k==='parallel')return '<button type="button" class="project-feature project-split-trigger" data-project-split="true" aria-expanded="'+aboutSplit+'">'+esc(local('uporedno čitanje','side-by-side reading'))+'</button>';
    if(k==='notes')return '<span class="word project-footnote" tabindex="0" aria-label="'+esc(label+': '+demo+' '+explanation)+'">'+esc(label)+'<span class="project-tip" role="tooltip">'+esc(demo)+'<span class="project-tip-paragraph">'+explanationMarkup+'</span></span></span>';
    return esc(english?part:displaySr(part));
-  }).join('')+'</p>').join('');
+  }).join('')+'</p>').join('')+'<p>'+translationGuide(english?'en':srScript==='Latn'?'sr-Latn':'sr-Cyrl')+'</p>';
  };
  const normalButton='<button type="button" class="normal-view" data-project-split="false">'+t('Vrati se na normalni prikaz','Return to normal view')+'</button>';
  const projectDescription=aboutSplit?'<div class="about-split-toolbar">'+normalButton+'</div><div class="project-description project-parallel"><section lang="'+srLang()+'"><h2>'+displaySr('Srpski')+'</h2>'+renderProjectCopy(false)+'</section><section lang="en"><h2>English</h2>'+renderProjectCopy(true)+'</section></div>':'<div class="project-intro"><div class="project-description">'+renderProjectCopy(en)+'</div>'+aboutArtwork()+'</div>';
@@ -922,12 +923,12 @@ function readerAbridgedNotice(w){
 }
 function readerTranslationNotice(w,mode){
  if(hasTranslation(w)&&!machineWork(w)&&!w.historical_translation)return '<p class="reader-translation-notice">'+t('Način prevođenja nije naveden.','Translation method unspecified.')+'</p>';
- if(w.historical_translation)return '<p class="reader-translation-notice">'+esc(en?w.translation_credit_en:displaySr(w.translation_credit_sr))+'</p>';
+ if(w.historical_translation)return '<p class="reader-translation-notice">'+esc(en?w.translation_credit_en:displaySr(w.translation_credit_sr))+(machineWork(w)?' · '+translationGuide():'')+'</p>';
 
  if(!hasReaderLanguages(w))return '';
  const original=w.original_language||'sr',translated=original==='en'?'sr':'en';
  if(!w.original_path||!['de','fr'].includes(original)){if(mode!==translated&&mode!=='split')return ''}
- return '<p class="reader-translation-notice">'+t('Mašinski prevod','Machine translation')+'</p>';
+ return '<p class="reader-translation-notice">'+t('Mašinski prevod','Machine translation')+(machineWork(w)?' · '+translationGuide():'')+'</p>';
 }
 function readerAnnotations(w,lang){
  const notes=(Array.isArray(w['notes_'+lang])?w['notes_'+lang]:[]).map(n=>({...n,reader_note_label:lang==='en'?(TheoriaPhilology.role(w,lang)==='translation'?'Translator’s note':'Portal note'):displaySr(TheoriaPhilology.role(w,lang)==='translation'?'Napomena prevodioca':'Napomena portala')}));
