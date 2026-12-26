@@ -6878,5 +6878,21 @@
     "sha256": "f10d3e8cffec7fc93aed361d32b784b722dc6abdb73792b74c953f45463fea47",
     "blob_sha": "b3e53bab6bf8ec44b0436198dd0feebdfcbb797c",
     "commit": "7c46b5f3e84af3cc8b2d0f985fc344397d13ad81"
+  },
+  {
+    "work_id": "T494",
+    "lang": "sr",
+    "path": "corpus/sr/T494.txt",
+    "sha256": "9b44fa2840511d8d84a500f977b478d85b920edcf1dcf66353987e7ec4df826f",
+    "blob_sha": "07a6cd923d749fe7665c3dc0b4f4a021ea8bf4ac",
+    "commit": "1877443be98c232a5ba1736f1f77c40517589675"
+  },
+  {
+    "work_id": "T494",
+    "lang": "en",
+    "path": "corpus/en/T494.txt",
+    "sha256": "c9005372182b2e4e45f979e18ae18f6b60a10c5a1d9713a5cfbcca02cc3f0497",
+    "blob_sha": "bb8bf28cbc69f7e174f0070893f4194fbb730791",
+    "commit": "1877443be98c232a5ba1736f1f77c40517589675"
   }
 ]
