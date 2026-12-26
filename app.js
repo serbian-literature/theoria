@@ -1020,25 +1020,38 @@ function scrollRange(pane){return Math.max(0,pane.scrollHeight-pane.clientHeight
 function scrollFraction(pane){const range=scrollRange(pane);return range?Math.min(1,Math.max(0,pane.scrollTop/range)):0}
 function synchronizeReaderPanes(left,right){
  if(!left||!right)return;
- const expected=new WeakMap();
- const sync=(from,to)=>{
-   const pending=expected.get(from);
-   if(pending!==undefined){
-     expected.delete(from);
-     // A scroll produced by synchronization itself must not echo back. Real user
-     // input at a different position is never suppressed.
-     if(Math.abs(from.scrollTop-pending)<=1.5)return;
-   }
-   if(from.getAttribute('aria-busy')!=='false'||to.getAttribute('aria-busy')!=='false'||
-      from.classList.contains('load-error')||to.classList.contains('load-error')||!scrollRange(from))return;
-   dismissReaderTip();
+ // Preserve the most recently scrolled pane as the leader even when the other
+ // text is still downloading, and re-align when fonts/images change layout.
+ const expected=new WeakMap();let active=left,frame=0,resize,mutations;
+ const ready=p=>p.getAttribute('aria-busy')==='false'&&!p.classList.contains('load-error');
+ const linked=()=>ready(left)&&ready(right);
+ const map=(from,to)=>{
+   if(!linked()||!scrollRange(from))return;
    const mapped=scrollFraction(from)*scrollRange(to);
    if(Math.abs(to.scrollTop-mapped)<=1)return;
-   to.scrollTop=mapped;
-   expected.set(to,to.scrollTop);
+   to.scrollTop=mapped;expected.set(to,to.scrollTop);
+ };
+ const disconnect=()=>{cancelAnimationFrame(frame);resize?.disconnect();mutations?.disconnect();};
+ const reschedule=()=>{
+   if(frame)return;
+   frame=requestAnimationFrame(()=>{frame=0;if(!left.isConnected||!right.isConnected){disconnect();return;}map(active,active===left?right:left);});
+ };
+ const sync=(from,to)=>{
+   const pending=expected.get(from);
+   if(pending!==undefined){expected.delete(from);if(Math.abs(from.scrollTop-pending)<=1.5)return;}
+   active=from;
+   if(!linked())return;
+   dismissReaderTip();map(from,to);
  };
  left.addEventListener('scroll',()=>sync(left,right),{passive:true});
  right.addEventListener('scroll',()=>sync(right,left),{passive:true});
+ // These observers do not infer paragraph identity: they preserve fraction of
+ // the actual currently scrollable text and work for unequal-length editions.
+ if(typeof ResizeObserver==='function'){resize=new ResizeObserver(reschedule);resize.observe(left);resize.observe(right);}
+ if(typeof MutationObserver==='function'){mutations=new MutationObserver(reschedule);for(const pane of [left,right])mutations.observe(pane,{attributes:true,attributeFilter:['aria-busy'],childList:true,subtree:true});}
+ for(const pane of [left,right])pane.addEventListener('load',reschedule,true);
+ document.fonts?.ready?.then(reschedule);
+ reschedule();
 }
 const sourceUrl=w=>hasReadingEdition(w)?(w.reading_source_url||w.source_url):w.source_url;
 // Display citations are keyed to the source and text witness they describe. New editorial

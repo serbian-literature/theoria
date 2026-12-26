@@ -751,3 +751,10 @@ header .brand::before{--initial:url("initial.svg?v=6");width:36px;height:42px;fl
 @media(max-width:720px){.collection-line .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.collection-line .controls .quality-filter:last-child{grid-column:1/-1}.work-order-dropdown .work-sort-menu{min-width:220px;max-width:calc(100vw - 30px)}}
 @media(max-width:650px){.work-view-bar{flex-wrap:wrap}.work-view-bar .work-view-toggle{flex:0 1 auto}.work-sort-group{margin-left:auto}.work-sort-group .work-order-dropdown summary{min-width:42px;padding:7px 9px}.work-sort-quick{min-width:40px}}
 @media(max-width:450px){.collection-line .controls{grid-template-columns:minmax(0,1fr)}.collection-line .field,.collection-line .controls .quality-filter:last-child{grid-column:auto}.collection-line .filter select{font-size:.9rem}}
+
+/* Parallel reader: preserve two independently scrollable, aligned panes at every width. */
+.reader .parallel {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;}
+.reader .parallel .text-pane{min-width:0;overflow:hidden;}
+.reader .parallel .reading-text{min-width:0;overflow-x:auto;overflow-y:auto;overscroll-behavior-y:contain;touch-action:pan-x pan-y pinch-zoom;overflow-wrap:anywhere;}
+.reader .parallel .pane-language{white-space:nowrap;}
+@media(max-width:800px){.reader .parallel .text-pane+.text-pane{border-top:0;border-left:1px solid var(--line);}.reader .parallel .reading-text{height:clamp(210px,52dvh,480px);}}
