@@ -29,11 +29,15 @@
       },
       {
         "work_id": "T176",
-        "quote_sr": "идеје верске сно-\nшљивости и истављања народности изнад ре-\nлигије.",
+        "quote_sr": "идеје верске сношљивости и истављања народности изнад религије.",
         "quote_en": "the ideas of religious tolerance and of placing nationality above religion",
         "omitted_before_sr": true,
         "omitted_before_en": true,
-        "omitted_after_en": true
+        "omitted_after_en": true,
+        "paragraph_id_sr": "p-5fec348a7241907b-1",
+        "source_sha256_sr": "cd4ff0b9a2a393bdb6c0e7b13fd557d0f510c9bfbab55446ab11dae4e574d7ab",
+        "paragraph_id_en": "p-c62c876810ce17d1-1",
+        "source_sha256_en": "4f4b15d44481adf591ae942a04b86b89cdebddde3a98c8e2c7bebd990ac4403c"
       },
       {
         "work_id": "T309",
@@ -67,10 +71,14 @@
       },
       {
         "work_id": "T176",
-        "quote_sr": "данас се прелази\nпреко верске поделе и иде у народно јединство.",
+        "quote_sr": "данас се прелази преко верске поделе и иде у народно јединство.",
         "quote_en": "today religious divisions are being transcended and national unity is being approached.",
         "omitted_before_sr": true,
-        "omitted_before_en": true
+        "omitted_before_en": true,
+        "paragraph_id_sr": "p-5fec348a7241907b-1",
+        "source_sha256_sr": "cd4ff0b9a2a393bdb6c0e7b13fd557d0f510c9bfbab55446ab11dae4e574d7ab",
+        "paragraph_id_en": "p-c62c876810ce17d1-1",
+        "source_sha256_en": "4f4b15d44481adf591ae942a04b86b89cdebddde3a98c8e2c7bebd990ac4403c"
       }
     ]
   },
