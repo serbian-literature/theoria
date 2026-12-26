@@ -6894,5 +6894,61 @@
     "sha256": "c9005372182b2e4e45f979e18ae18f6b60a10c5a1d9713a5cfbcca02cc3f0497",
     "blob_sha": "bb8bf28cbc69f7e174f0070893f4194fbb730791",
     "commit": "1877443be98c232a5ba1736f1f77c40517589675"
+  },
+  {
+    "work_id": "T495",
+    "lang": "sr",
+    "path": "corpus/sr/T495.txt",
+    "sha256": "978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2",
+    "blob_sha": "d7876295118bc009890b1b33359f7ef2097c5968",
+    "commit": "6c2575a68adfaed04284e7a3f7d32a74549d520b"
+  },
+  {
+    "work_id": "T495",
+    "lang": "en",
+    "path": "corpus/en/T495.txt",
+    "sha256": "d506974bafea688704c5af816139ef9041da0122bb66b15ff809596dbe6ad9cf",
+    "blob_sha": "d9326570a4884df1a484df96ac92bc61ca40b81e",
+    "commit": "6c2575a68adfaed04284e7a3f7d32a74549d520b"
+  },
+  {
+    "work_id": "T496",
+    "lang": "sr",
+    "path": "corpus/sr/T496.txt",
+    "sha256": "3f27592c5abb12336e152de8e4b70c383f2f2bf3f7a93260530ae367e57cf259",
+    "blob_sha": "372bc0f24eebb970c1d78fea43415fb088c746c0",
+    "commit": "6c2575a68adfaed04284e7a3f7d32a74549d520b"
+  },
+  {
+    "work_id": "T496",
+    "lang": "en",
+    "path": "corpus/en/T496.txt",
+    "sha256": "774418b731e95146cb01a81bb43d6ca0d9efaa02b18288a0a5c0012555edef2e",
+    "blob_sha": "438ef1ff06bbb2501ddd3292042fb59d123e9d3e",
+    "commit": "6c2575a68adfaed04284e7a3f7d32a74549d520b"
+  },
+  {
+    "work_id": "T497",
+    "lang": "sr",
+    "path": "corpus/sr/T497.txt",
+    "sha256": "1b7eeed2e61341a5d314f08be8ec60c69d9ebf2249fac38318f21ce7b238d7cd",
+    "blob_sha": "fce9a00234bbfb4dd05b5c181e9a57ffd7e0d4be",
+    "commit": "6c2575a68adfaed04284e7a3f7d32a74549d520b"
+  },
+  {
+    "work_id": "T497",
+    "lang": "en",
+    "path": "corpus/en/T497.txt",
+    "sha256": "555b22a62b6c11e267002da106d9fc58faa4888a2097478cd2087c62c1ff64e7",
+    "blob_sha": "05b42813357ec6d76881a22494c62eca817a06d3",
+    "commit": "6c2575a68adfaed04284e7a3f7d32a74549d520b"
+  },
+  {
+    "work_id": "T367",
+    "lang": "en",
+    "path": "corpus/en/T367.txt",
+    "sha256": "79d24fe87b2c8332fcf8c208e41a4c06881cfc8a2f0cb67f7574d0df5c2d7367",
+    "blob_sha": "326e2df8d704ecfbd95341772c3c1d89b54bee86",
+    "commit": "6c2575a68adfaed04284e7a3f7d32a74549d520b"
   }
 ]
