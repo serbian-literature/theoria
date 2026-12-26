@@ -58920,18 +58920,54 @@
     "facsimile_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
     "filename": "corpus/sr/T451.txt",
     "sr_path": "corpus/sr/T451.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T451.txt",
     "words": 5374,
     "chars": 32558,
     "bytes": 58757,
     "sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
     "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "етар",
+        "note": "Овај рад је објављен 1904. Етар је тада био историјска физичка хипотеза о средини простирања светлости; Ајнштајнова специјална теорија релативности из 1905. напустила је ту претпоставку.",
+        "source_url": "https://www.aps.org/apsnews/2007/11/november-1887-michelson-uminiferous-ether"
+      },
+      {
+        "term": "наша видљива васпона",
+        "note": "Овај закључак претходи Хабловом мерењу из 1923. које је показало да је Андромеда изван Млечног пута. Реч је о историјском астрономском гледишту, не о савременом научном ставу.",
+        "source_url": "https://science.nasa.gov/mission/webb/galaxies-over-time/"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "the ether",
+        "note": "The essay appeared in 1904. The light-bearing ether was then a historical physical hypothesis; Einstein’s 1905 special relativity dispensed with it.",
+        "source_url": "https://www.aps.org/apsnews/2007/11/november-1887-michelson-uminiferous-ether"
+      },
+      {
+        "term": "our visible universe",
+        "note": "This conclusion predates Edwin Hubble’s 1923 distance evidence that Andromeda lies beyond the Milky Way. It is a historical astronomical argument, not present-day consensus.",
+        "source_url": "https://science.nasa.gov/mission/webb/galaxies-over-time/"
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
-    "original_language": "sr"
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+    "translation_sha256": "012766bcd656bb59782026a540501e68dbd352a28761e9fcb33cd4bd93913524",
+    "en_sha256": "012766bcd656bb59782026a540501e68dbd352a28761e9fcb33cd4bd93913524",
+    "translation_word_count": 6301,
+    "translation_paragraph_count": 28,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct English machine translation by ChatGPT (2026), including all three original author notes; no independently human-reviewed edition.",
+    "translation_attribution_sr": "Целовит машински превод на енглески: ChatGPT (2026), укључујући све три ауторове напомене; без независне људске редактуре.",
+    "translation_quality_note": "Exact source and translation SHA-256; 28 matching paragraphs; six author-note markers retained. Obvious source OCR artifacts interpreted in context; historical scientific claims retained. No human review claimed."
   },
   {
     "id": "T452",
