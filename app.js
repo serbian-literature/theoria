@@ -923,7 +923,7 @@ function readerAbridgedNotice(w){
  return '<p class="reader-abridged-notice">'+esc(omitted)+'</p>';
 }
 function readerTranslationNotice(w,mode){
- if(hasTranslation(w)&&!machineWork(w)&&!w.historical_translation)return '<p class="reader-translation-notice">'+t('Način prevođenja nije naveden.','Translation method unspecified.')+'</p>';
+ if(hasReaderLanguages(w)&&!machineWork(w)&&!w.historical_translation)return '<p class="reader-translation-notice">'+t('Način prevođenja nije naveden.','Translation method unspecified.')+'</p>';
  if(w.historical_translation)return '<p class="reader-translation-notice">'+esc(en?w.translation_credit_en:displaySr(w.translation_credit_sr))+(machineWork(w)?' · '+translationGuide():'')+'</p>';
 
  if(!hasReaderLanguages(w))return '';
@@ -1586,7 +1586,7 @@ document.addEventListener('click',e=>{
  if(button?.dataset.readerChapter&&!button.disabled&&route==='delo'){const w=byId(key);if(w)goReaderChapter(w,button.dataset.readerChapter);return}
  if(button?.dataset.cite){copyPassageCitation(button);return}
  if(button?.dataset.projectSplit){aboutSplit=button.dataset.projectSplit==='true';draw();$('.project-description')?.scrollIntoView?.({block:'start',behavior:'smooth'});return}
- if(['sr-Cyrl','sr-Latn','en','sr'].includes(button?.dataset.lang)){const next=button.dataset.lang;en=next==='en';if(!en)srScript=next==='sr-Latn'?'Latn':'Cyrl';readerScript='auto';store('theoria-language',uiLang());draw()}
+ if(['sr-Cyrl','sr-Latn','en','sr'].includes(button?.dataset.lang)){const next=button.dataset.lang;en=next==='en';if(!en)srScript=next==='sr-Latn'?'Latn':'Cyrl';readerScript='auto';store('theoria-language',uiLang());if(new URLSearchParams(location.search).has('lang')){const u=new URL(location.href);u.searchParams.set('lang',uiLang());history.replaceState(null,'',u.href)}draw()}
  if(button?.dataset.workReverse==='true'){reversedWorks=!reversedWorks;draw();$('.work-sort-quick')?.focus({preventScroll:true});return}
  if(button?.dataset.workDirection&&['default','reverse'].includes(button.dataset.workDirection)){reversedWorks=button.dataset.workDirection==='reverse';draw();$('.work-order-dropdown summary')?.focus({preventScroll:true});return}
  if(button?.dataset.categoryOrder!==undefined&&['0','1','-1'].includes(button.dataset.categoryOrder)){categoryOrder=Number(button.dataset.categoryOrder);listing();$('.category-sort summary')?.focus({preventScroll:true});return}
