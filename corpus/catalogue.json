@@ -50883,21 +50883,100 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Јован Бошковић — Оцена Нинковићеве граматике.txt",
     "sr_path": "corpus/sr/T363.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T363.txt",
     "words": 7193,
     "chars": 41027,
     "bytes": 70617,
     "sha256": "2e71cb1e8d593b17f2259bf14a8e5265bce32476e715dd7210a18bef9824ed9f",
     "source_sha256": "2e71cb1e8d593b17f2259bf14a8e5265bce32476e715dd7210a18bef9824ed9f",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Петра Нинковића",
+        "note": "Нинковићева школска граматика из 1856. припада раздобљу сучељавања традиционалног књижевног језика и народног стандарда који су заступали Караџић и Даничић. Бошковић приказује друго издање.",
+        "source_url": "https://digitalna.ff.uns.ac.rs/sites/default/files/db/books/978-86-6065-364-4_0.pdf#page=68"
+      },
+      {
+        "term": "науку о облицима",
+        "note": "Реч је о Малој српској граматици Ђуре Даничића из 1850, значајном опису морфологије у оквиру Вукове реформе. Проширена верзија објављена је као Облици српског језика 1863.",
+        "source_url": "https://www.sanu.ac.rs/en/the-year-of-academician-djura-danicic/"
+      },
+      {
+        "term": "Србуљама",
+        "note": "Србуље су рукописне или старе штампане православне књиге на српскословенском језику, важни извори за историју језика пре савременог правописа.",
+        "source_url": "https://blogs.loc.gov/international-collections/2020/06/rare-srbulja-from-venice-in-the-library-of-congress/"
+      },
+      {
+        "term": "Душ. закон.",
+        "note": "Душанов законик донет је 1349. и допуњен 1354, а сачуван је у каснијим преписима. Бошковић се овде позива на његове језичке облике.",
+        "source_url": "https://adrinetbook.movio.it/en/25/cultural-itineraries/show/11/4749"
+      },
+      {
+        "term": "Миклошићу",
+        "note": "Франц Миклошич (1813–1891), словеначки филолог у Бечу, развио је упоредноисторијско проучавање словенских језика. Бошковић се ослања на његову упоредну граматику и науку о гласовима.",
+        "source_url": "https://www.cambridge.org/core/books/vergleichende-grammatik-der-slavischen-sprachen/978A7A339C20370F32D068F65D3E71A8"
+      },
+      {
+        "term": "Војводству",
+        "note": "Године 1857. овај назив односио се на хабзбуршку покрајину Војводство Србија и Тамишки Банат (1849–1860), чије границе нису истоветне данашњој Војводини.",
+        "source_url": "https://bgazrt.hu/wp-content/uploads/NPKI_konyvek/autonomies_in_europe/Karoly%20Kocsis.pdf#page=9"
+      },
+      {
+        "term": "дифтонгъ",
+        "note": "Расправа се односи на класификацију гласова и слова у раздобљу реформе. Изворни облици задржани су ради разликовања ауторових примера од савременог правописа.",
+        "source_url": "https://digitalna.ff.uns.ac.rs/sites/default/files/db/books/978-86-6065-364-4_0.pdf#page=68"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Petar Ninković",
+        "note": "Ninković’s 1856 school grammar belongs to the competition between traditional literary Serbian and the vernacular standard promoted by Karadžić and Daničić. Bošković reviews the second edition, not a modern grammar.",
+        "source_url": "https://digitalna.ff.uns.ac.rs/sites/default/files/db/books/978-86-6065-364-4_0.pdf#page=68"
+      },
+      {
+        "term": "study of forms",
+        "note": "The 1850 work is Đura Daničić’s Mala srpska gramatika, an influential description of morphology associated with Vuk’s language reform. Daničić published an enlarged version under the title Oblici srpskog jezika in 1863.",
+        "source_url": "https://www.sanu.ac.rs/en/the-year-of-academician-djura-danicic/"
+      },
+      {
+        "term": "Serbulje",
+        "note": "Srbulje are manuscripts or early printed Orthodox religious books written in the Serbian recension of Church Slavonic. They preserve linguistic evidence predating modern Serbian orthography.",
+        "source_url": "https://blogs.loc.gov/international-collections/2020/06/rare-srbulja-from-venice-in-the-library-of-congress/"
+      },
+      {
+        "term": "Dušan's Code",
+        "note": "The law code promulgated in 1349 and supplemented in 1354 survives in later manuscripts. Bošković cites its historical linguistic forms, not its legal rules.",
+        "source_url": "https://adrinetbook.movio.it/en/25/cultural-itineraries/show/11/4749"
+      },
+      {
+        "term": "Miklosich",
+        "note": "Franz Miklosich (1813–1891), Slovenian philologist at Vienna, established comparative historical analysis across the Slavic languages. Bošković draws on his comparative grammar and phonology.",
+        "source_url": "https://www.cambridge.org/core/books/vergleichende-grammatik-der-slavischen-sprachen/978A7A339C20370F32D068F65D3E71A8"
+      },
+      {
+        "term": "Voivodeship",
+        "note": "In 1857 this name referred to the Habsburg province of the Voivodeship of Serbia and Banat of Temesvár, established in 1849 and abolished in 1860, rather than exactly the boundaries of today’s Vojvodina.",
+        "source_url": "https://bgazrt.hu/wp-content/uploads/NPKI_konyvek/autonomies_in_europe/Karoly%20Kocsis.pdf#page=9"
+      },
+      {
+        "term": "diphthong",
+        "note": "The argument concerns nineteenth-century classification of sounds and letters during reform. The source’s spellings are retained so readers can distinguish the author’s evidence from modern Serbian orthography.",
+        "source_url": "https://digitalna.ff.uns.ac.rs/sites/default/files/db/books/978-86-6065-364-4_0.pdf#page=68"
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
     "category_en": "Philology",
     "category_latn": "Filologija",
-    "category_sr": "Филологија"
+    "category_sr": "Филологија",
+    "translation_source_sha256": "2e71cb1e8d593b17f2259bf14a8e5265bce32476e715dd7210a18bef9824ed9f",
+    "translation_sha256": "f10d3e8cffec7fc93aed361d32b784b722dc6abdb73792b74c953f45463fea47",
+    "en_sha256": "f10d3e8cffec7fc93aed361d32b784b722dc6abdb73792b74c953f45463fea47",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026), all 156 source blocks and 17 original notes; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод: ChatGPT (2026), свих 156 блокова и 17 изворних напомена; без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "id": "T364",

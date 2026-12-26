@@ -1,0 +1,311 @@
+SERBIAN GRAMMAR for the lower classes of grammar schools, by Petar Ninković, Professor at the Novi Sad Grammar School. Second corrected and enlarged edition. Novi Sad. At the expense of Ignjat Fuchs, bookbinder and bookseller. Printed at the press of I. K. Sopron in Zemun, 1856. Octavo, VIII, 106 pp.
+
+Linguistic and philological studies have for some time been developing among us too. Some of our philologists, in explaining various phenomena of the Serbian language, turn to the past — the beginning of historical investigation, whose task in general is to explain what came later by what preceded it; and in the case of the Slavic languages in particular, to interpret the later form by the older one in the individual language and in
+
+Old Slavonic. The publication of old monuments of our ecclesiastical and secular literature has shed new light upon the history of our vernacular. In the face of such progress, how has the particular theory of our own linguistic characteristics come to a standstill? And how is it that, despite readers' curiosity and sympathy for the lively and heated controversies over our language, so many of them remain indifferent to grammar and expect little from a theory of our vernacular?
+
+This is, if I may say so, the fault of the so-called “Serbian grammars,” those elementary treatises on language, ill-conceived and ill-executed translations from foreign works, or copies of some older domestic surveys. There is no investigation or use of what linguists have discovered, nor any use of the written monuments that so powerfully helped dispel the darkness which had enveloped Serbian literature from the decline of Serbo-Slavonic literature to our own day; nor do they draw what they need from “folk literature” and the works of our distinguished writers who wrote in the vernacular.
+
+Nor do they attend to the questions under dispute, collect the results of literary debates, or simply give their own reasoned judgments, which might lead the poor reader out of perplexity. Empty generalities are no longer tolerable even among us.
+
+Our writers, too, strive today for a clear and precise knowledge of the language in which they write; but when, writing in the vernacular, which has only recently been cultivated and fostered, they encounter a difficulty in syntax or word formation, where are they to turn for help? The unfortunate disparity between the cultivation of our language and certain foreign languages is well known, as is the disparity in the development of certain sciences, on the other hand, which for centuries developed in foreign languages during times unfortunate for us, when little or nothing was written in our language. We must therefore work very hard on language as the means of communicating and receiving every branch of literature, and diligently cultivate it. The new system of linguistic science can remedy the unfortunate situation mentioned above better than any other; it must therefore be thoroughly drawn upon, and the various phenomena of our language described, explained and arranged according to it. On the other hand, we ought to approach
+
+the history of Serbian grammar, that is, the development of the grammar that could be derived from writings of different periods of Serbian literature (the old Ragusan and Serbo-Slavonic literature), and determine its position in relation both to that grammar and to Old Slavonic grammar, the central point of Slavic philology. Then the study of Serbian would also become more attractive and more useful.
+
+We already have two parts of Serbian grammar written in this new manner, both naturally addressed to men of letters: Part III, the study of forms[1] — 1850, into which something had then to be incorporated that properly belongs in Part I; and Part I, the study of sounds[2] — 1853. Part IV, as is well known, is now being printed in Belgrade.
+
+In 1856 Professor Ninković's “Serbian Grammar” appeared in a second corrected edition — judging by its title, “for the lower grammar-school classes”; but on p. III the author, explaining
+
+what led him to communicate to “our pupils” what he had “himself thus far learned by experience about the grammatical correctness and purity of our mother tongue,”[3] adds “and to lovers of the Serbian language,” that is, to a wider public as well. On p. VI, moreover, this grammar is presented to “our literary public”; and, wishing that criticisms and defects found in it should be communicated to him in some literary journal or directly, the author concludes his preface in these words: “Only.... through criticism can the sciences attain greater and greater perfection.”
+
+I am not aware that any review of this book has appeared; and it must no longer be passed over in silence, unless we are willing to be reproached for indifference to defects in scholarly books and schoolbooks. Yet I must also remark that in this review everything can be discussed only briefly, for the space allotted to philological articles in this journal is measured out almost to the thread.
+
+This grammar is divided into “Part I. On speech sounds and letters, Part II. On words; 9 parts of speech.” After this, as an appendix,
+
+(pp. 91–106) comes the study “of orthography.” There is no syntax in it at all. I shall try somewhere below to say a few words about the method of this grammar. As to the order of this article, it is best for me to follow the author, while nevertheless dealing together with things that belong together.
+
+On Part I. — In this grammar too the letters я, є, ю, (ꙗ, ѥ, ю) are reckoned among the vowels (p. 2), although on p. 8 (in remarks 1 and 3 and the remarks on pp. 101 and 102) — where it is taught that я is “formed, compounded of і and а” — it is said that і is a consonant; and similarly on p. 71: “the consonant і (from я).”
+
+If “р” (and л) in words such as трънъ, ткръдо, чръкь, etc., can be called vocalic in Old Slavonic,[4] why should р not also be called a vowel in the Serbian words тврд, чврст, врх, etc.? Is it because it does not answer to the definition of vowels?
+
+On p. 2 there is mention of some semivowel letter. I know that there are no semivowels (semivocales)
+
+in Serbian, but there are in (proper) Old Slavonic; they are ъ and ь there.
+
+On p. 3 it is not explained on what grounds р and ц “stand midway between the hard and soft letters.”
+
+On pp. V, VII, VIII the author professes that there are three varieties of speech in Serbian, yet on pp. 3 and 101 he teaches that the letter yat (ѣ) “has the same force as йе or іе.”[5] This, I think, is not called “bringing together” the varieties of speech, but creating a new “dialect” for the Serbs, or rather approaching Church Slavonic insofar as the characteristics of Serbian do not “permit” it; for neither Herzegovinians, Bosnians, Montenegrins, Dalmatians, Croats, Slavonians nor others say љепо, њесам, врјеме, умјем, прје (лѣпо, нѣсамь, врѣме), etc.
+
+Умрети (p. VII), корен (5), голен (13), кукурикати (75), доле (84), најпре, после (85;
+
+by contrast, on p. 89 послѣ), улетити, пролеће (88), etc., are surely “instances of euphony”; but as for the errors рѣђаю (IV), сѣдло, сѣдлима (24), поднѣбію (27), корѣти (pp. 52 and 77; Serbo-Slavonic корити, see the “Serbian Dictionary,” compare покорити), and so forth, I cannot decide whose they are, the proofreader's or the author's.
+
+On Part II. — “So that the root and the gradual formation of words down to their actual formative syllable might be seen,” some words in simple and compound forms are “briefly set forth derivationally” on pp. 5, 6, 7, 8, 9, 10 and 11. I shall not discuss whether this ought to have been included in this grammar at all, or, if it should have been, whether so many examples ought to have been given for that purpose. I will merely remark that, under the new system, such matters would belong to a separate (second) part of grammar, with this difference: there the emphasis would fall upon the meaning of words; for example, the suffix ач, added to a stem (theme), forms (1) a nomen agentis, as ковач, слагач, etc.; (2) an object, an instrument, as ногачи, стругач, etc. I shall now pass to the errors made in this “exposition,” and
+
+elsewhere, against Serbian suffixes and against the Serbian language in general.
+
+Concerning the suffix ство I have this to remark:
+
+Corresponding to the Old Slavonic suffix ьство (аство, ество), there are in Serbian literature not only ство but also the varieties аство, анство, ьтво[6]; in the Serbulje, for instance, ѥст-аство (ѥсть-ство) сѹшт-аство (сѫштьство), отач-аство (отьчьство), веднч-аство[7], etc. — Сведочанство (свѣдочьство), бож-анство (“књига од божанства,” a well-known title), отач-анство (“Serbian Dictionary”), etc. — брат-ство (братьство), војвод-ство (воѥводьство), etc. — друж-тво (-гь-) (дрѹжьство), множ-тво (мъножьство), књиж-тво, etc. Surely
+
+the author himself will not hesitate, on this evidence, to acknowledge that човеч-анство and човеш-тво (corresponding to чловѣчьство) are precisely the same in meaning (see the remark on p. 92). For the transformation of the cluster “чт” into “шт,” compare што (что), поштен (почтенъ), маштанија in Montenegro (мьчьтаниѥ), etc. (The Russians, by contrast, say почта — пошта); ч (= тш) also drops т in срдашце (old Ragusan срдачце), сунашце, etc.
+
+It follows that бож-ество, књиж-ество, јест-ество, суштество (p. 7), кач-ество (как-), колич-ество (колик- p. 84), etc., are not Serbian. Concerning the last two words I have the further remark that Serbian words need not always have the same suffixes as “Church Slavonic” words, for example, Serbian наслед-ство, Slavonic наслед-ије (the author's form on p. 15); Serbian пећ-ина (пєшт-), Church Slavonic пещ-ера; Serbian општ-ина, Church Slavonic общ-ество (Russian община); отач-бина, Church Slavonic отеч-ество; рођ-ен-је, Church Slavonic рожд-ество (родьство); човеч-ји (человѣч-ескъ; in the “Рус. Вѣстник” for 1856 I found человѣчьи, etc.), and so forth.
+
+From the Serbian word мноштво the author forms the adjective множественый (see p. 14, rule 8; also pp. 16, 17, 23, 25, 26, 29, 30, 31, 34, 35, etc. — множственый on p. 14, rule 7, and on p. 22 are presumably printing errors). Karadžić wrote мноштвени број in 1814, and Ninković writes множественый in 1856!
+
+P. 8. — I prefer to believe Miklosich,[8] that пландовати arose from п(о)ла-дн-овати by transposition of consonant sounds, rather than the author, who says that “план-д-иште has its origin in пламен and дан [flame and day].”
+
+Concerning the suffix ски (p. 10).
+
+From инди-ꙗ the Old Slavonic adjective is инди-ьскъ = инднйскъ; today we say индијски or индијански. I would therefore not say that “Австрійскій” is written instead of “Австрійинскій,” etc. (The sound “ј” is one of those sounds by which hiatus is eliminated in the Slavic languages.)
+
+Something about the suffix је (кѥ).
+
+The words пєриѥ, орѫжиѥ, гроꙁдиѥ, etc., in the oldest Slavonic monuments appear
+
+in certain later ones as перьѥ, орѹжѥ, гроꙁдьѥ (in modern Russian orthography: перье, оружье); today we say перје, оружје, грожђе (гроздје), весеље, etc. Exceptions are those words that passed, as fixed forms, from Serbo-Slavonic into vernacular speech: Богојављен-ије, Ваведен-ије, Васкрсен-ије, спасен-ије (alongside спасење), чатан-ије, etc.
+
+In this grammar we find: чишћен-ѣ (4), налич-є (48), причеш-ће (40, 51, 81, repeatedly, and as a heading: “on the derivation of причешћа,” 82 repeatedly, 83, 85, etc.), прибреж-ю (101), пер-я, обруч-я, оруж-я (102), ораш-ѣ, etc. — By contrast: Друго издан-іє, Опредѣлен-іє, раздѣлен-іє (1, 2), склонен-іє (5, 16), наслѣд-іє (15), склонѣн-іє (15, 34, 35, 36, 37, etc.), гласоударен-іє (20, 28), оруж-іє (24), наклонѣн-іє (50, 53, 54, 55, 60), причаст-іє (54, 56, 61, 68, 72, etc.), and so forth.
+
+In the definition (p. 1) “the history of vernacular speech” — or language — is also given as one source of Serbian grammar. How much attention the author paid to history is already fairly apparent from the quotations thus far; it may be seen even more clearly from those that follow.
+
+The author writes љубовь, preface III, (любьвь). — Часть (1, 4, corresponding to Serbo-Slavonic честь, Old Slavonic чѧсть); from the preposition ваз (вьꙁь) his compounds are возпитава (14 repeatedly, 15), превозходный (39 repeatedly, 41); добити, p. 22 (old Ragusan добыти добѹдемь), добіяю (27; compare добывати, or — ыꙗти). — Частица (41); but in Bačka, and perhaps elsewhere, priests, amid sacred Slavonic services, call the small portion of prosphora честица. (See also Archimandrite Grujić's review of the “New Testament.”) Had the author attended to history, he certainly would not have said (p. 41) that ли, ле are dropped from ве(ли)к and ма(ле)н and then већ-и, мањ-и are formed according to the rule (that is, ве-к-ји, ма-н-ји). The old forms вѧштє, малꙑн, мьн̑ьша; in Dušan's Code мьнии, stand in opposition to this explanation; from the preposition ва (вь), вопросно (44, 49); участный (51; although учестный in the introduction p. VII and on p. 52); брояти (52; Old Ragusan броити; “Serbian Dictionary” бројити). The suffix ати in verbs ати им stands for ѣти.[9] Accordingly бро-ј-ѣти = бројати would mean to be a number,
+
+to become a number (zahl werden), not to make a number (zahl machen, zählen); — быяхъ (54, бѣахъ). On p. 77 it is remarked under * “буднемъ is also heard among the people, and this would be more correct.” Presumably in accordance with воудоу, воудеть (or old бѫдѫ, read бондон, бѫдетъ — Polish bçdzie, Czech бенђе)? On p. 82 it is said that the verb хтети has “through euphony хотећи (instead of хоћећи).” This likewise is untenable; Old Serbian хоштоу, хоштєши has in the third person plural хотеть (Old Slavonic хотѧтъ); thus они: хоте(-ћи) = хотећи; p. 93 разуму (раꙁѹмѣють — раꙁѹмѣѭтъ). On p. 95 in parentheses stand лагх, мегх, мегхан (льгькь, мєкькь, мѧк —; the Poles write lekko), while on p. 84 лагко is written. In Zagreb orthography one writes лахко, which is not assimilation but excessive softening of the consonant. (For причастіє, see above.)
+
+It is known that in our language the sound “ј” softens preceding consonants. When this sound follows б, в, п, м (and the foreign sound ф), л is inserted between them. In accordance with this phonetic rule the author has, on p. 82, љуб(љ)ен,
+
+став(љ)ен, куп(љ)ењ — 77, љуб(љ)ах, 70, лом(љ)ах, слав(љ)ах — 41, деб(љ)и, туп(љ)и — 30, крв(љ)у, зоб(љ)у — 23, коп(љ)е. But on p. IV he writes сачинѣна; pp. 15, 25, 26, 29, 32, etc., склонѣніє; pp. 50, 53, etc., наклонѣніє. By contrast, p. IV словосачиненіє; p. 1 опредѣленіє and раздѣленіє; pp. 33, 53, -лѣнъ; p. 16 склоненіє, which is not Serbian.
+
+According to the same rule of phonetics, even in our present church books it is wrong to read преселеније (прѣсєлѥниѥ, that is прѣсєлй-єнъ), моленије (молѥниѥ), хваленије (хвалѥниѥ); поклоненије (поклонѥниѥ), гоненије (гонѥниѥ); мишленије (мꙑсли-енъ = мꙑшлѥн-нѥ); јавленије (ꙗв(л)ѥниѥ), etc.[10] The Russians in the civil script have “лэ,” “нэ,” which are equivalent to our ле and не; but in both ecclesiastical and secular literature they read “ле” as ље and “ли” as љи; similarly ње, њи. We, however, ever since we began praying
+
+to God from books written in Russo-Slavonic, being ignorant of Russian orthography, began to read ле ли не ни according to Serbian orthography, even where ље љи ње њи are required, contrary to the structure of the Slavic languages — Old Slavonic, Serbo-Slavonic and Russo-Slavonic — contrary to Russian and Serbian vernacular speech, and contrary to word formation, to which, incidentally, our linguists very often appeal.[11]
+
+Serbian has no suffix тельнъ.
+
+Can it not fairly be said of most of the errors cited so far that they are the fruit of “unfounded adherence to Church Slavonic,” or in some respects, more accurately, the “Slaveno-Serbian” language?
+
+Why in this book is the apostrophe ’ — a sign indicating that something has been omitted — used in the second case plural, when in the possessive case птица’, река’, земаља’ (пьтнць,
+
+рѣкь, ꙁемл̑ь) not only has nothing disappeared, but а is in fact an addition?
+
+On p. 26 this grammar mentions “raised ( ́ ) accentuation”; similarly on p. 27 “sharp” (without a sign), and on p. 28, line 5, “rounded” ( ̑ ). Again, on the same page, line 28, certain words are said to occur “whatever accentuation they may have”; yet nowhere in it is it explained in how many ways a syllable of ours may be pronounced with regard to accentuation, or how these accents are written; and failing to mark accents in a Serbian grammar (and dictionary) is a great defect. After Lithuanian, Serbian has the greatest number of accents of all European languages, namely two short and two long accents, and the short unaccented syllable. The necessity of marking accents in grammar can be seen, if need be, from the two or three examples that follow. They distinguish the third case from the seventh: for example о̏бла̑ку, обла́ку; ства̑ри, ства́ри, etc. (The seventh case is therefore distinct from the third by accent, not something that “must be retained on account of the prepositions that require that case alone”); and pronunciation: (дрво) др̏вета, pl. дрвѐта, дрве́та̑. On p. 75 I do not know whether to read та́јати
+
+or та̏јати. How can ура́дити, у̀ра̑ди̑м; ура́дих, у̏ра̑ди; imperative ура́ди, or вр̏ћи and вр́ћи, or вѐсти (ведем), вѐсти вѐзе̑м and ве́сти ве́зе̑м, etc., be distinguished except by accent? Without accents, пу̏н and ра̑н on p. 40 are both pronounced equally “sharp.” Daničić in his grammar accents др̀жах, др̏жа̑, др̏жа̑, — пи́сах, пи́са, пи́са, — and чу́вах, чу́ва, чу́ва; while J. S. Popović remarks in no. 23 (actually 24) of Sedmica for 1854: “Messrs Vuk Karadžić and Daničić say that а and я in verbs are long everywhere (!), perhaps according to southern pronunciation. Among us they are mostly pronounced short.” Had the author used accents in his grammar, perhaps he would have shown us how that а is pronounced “among us,” that is, in the Voivodeship.
+
+P. 18. — “Влахъ is an exception, having влаху in the vocative.” But “по што, Влаше, кикош” [how much, Vlach, are the hens?] is a proverb known to everyone. Nor has the author himself really excepted “влаху”; for on p. 103 he explicitly says that “влах” has влаше in the “vocative singular.”
+
+Отац grammatically has the fifth case оче in every instance. But the Russians say “любезный отецъ! любезный другъ!” etc.
+
+Синко! has a first case, namely синак; see the “Serbian Dictionary” (1852).
+
+On p. 20 the second case plural is given as ујаци (instead of ујака), курјаци (instead of курјака). Пет “курјаци,” etc., can never, to the end of time, be correct; compare (on p. 16) јунаци, јунака; бадњаци, бадњака; кораци, корака, etc.
+
+What is the plural of властелин?
+
+P. 22. “. . . . . these may also receive ов in the plural, as зецови and зецеви, кецови and кецеви.” It is not “зецеви” but зечеви, etc.; and how кец is declined in the plural I do not care to see in a “school grammar.”
+
+P. 24. — Is it true that words ending in иште and ство have ама in the third case plural? Why does the author, who on the evidence of vernacular literature quite rightly admits only копљима, седлима, крилима, веслима, селима, etc., and tacitly approves гвожђима, перима, пуцима, etc., not give even one example from vernacular literature of ишт-ама and ств-ама?! Particularly when there are quite a number of writers who here too write има (in Sedmica and the Belgrade Srpske Novine one can
+
+almost every time find пристаништима, средствима, etc.).
+
+P. 25. — “Благо, добро and зло (as nouns) have ама, as благама, добро, добрама, etc. (to distinguish them from adjectives).” Does this distinction really exist in Serbian, or is the author himself now establishing that rule?
+
+The author did not say what the plurals of небо, чудо, тело are. Likewise he did not say what дете has in the plural.
+
+The author, triumphing over those who want guttural sounds invariably and without exception to be changed into sibilants in the third case singular, exposes himself to ridicule by the examples “розга, розги (not розци), мазга, мазги (not мазци), дизга, дизги (not дизци), etc.”; for nobody until he himself now did so ever said that г changes to ц (instead of з). (Examples are given similarly on p. 71: “снуждити, снужденъ [not снуђенъ], смождити, сможденъ [not смођенъ].”)
+
+On p. 27 the author says that “uniformity had already begun to be approached in those times” (which times?); further maintains “that today the same uniformity has been introduced into the language to an even greater extent”; and then deduces that “one might reasonably conclude that it is better to write such words (i.e. those ending in ца) in the vocative singular with о than with е: thus другарицо, дѣвойчицо, єдиницо, сестрицо, etc.” In the grammar of 1850 (on p. 11) nearly sixty words in ца which have це in the fifth case are cited from folk songs alone; and this grammar would sacrifice all that to “uniformity.” (It is, by God, precisely like the so-called “philosophical grammar” of the preceding century, whose aim was to establish rules without exceptions.) Here, where one of our grammarians is ready to proclaim the use of the fifth case in це an abuse, I cannot refrain from quoting the words of an eminent European linguist: “The grammarian's task is none other than to arrange the phenomena of language scientifically, not to deny what mocks his theory.”[12]
+
+On the same page it is said that words which have “sharp accentuation on the first syllable receive” an inserted а “in the genitive plural”; and accordingly, alongside па̏тка, па̏та̑ка̑, смо̏ква,
+
+смо̏ка̑ва̑, вишња, вишања, etc., the examples зѐмља, зема́ља̑, да̀ска, даса́ка̑ are also cited, as though these were accented alike. Further it is said (p. 23) that those having “rounded accentuation ( ̑ ) on the first syllable receive ій at the end, as сламка, сламкій....” But who does not know what the words ба̑нка, би̑рка, до̑јка, жи̑рка, ћу̑рка, etc., have in the second case plural? Anyone who examines the accents in the grammar of 1850 (pp. 11, 12) can, moreover, convince himself that in this affair “rounded accentuation” is entirely innocent.
+
+What does ро̏тква have in the second case plural?
+
+On p. 30 there is an error in the sixth case, мисилю — surely a printing error.
+
+If по-дан is correct, then по-ноћ (instead of по-ноћи) is grammatically correct as well. And surely no one needs to be persuaded that поноћи is not “neuter” (p. 38). It would then be поноїђе, поноће.
+
+“Д,” when standing between two vowels, can be dropped, for instance два(д)ест, три(д)ест, четр(д)ест; likewise двана(д)ест (два-на-десѧтє), трина(д)ест, etc. This is how the considerably greater part of the Serbian people speak; this is how many of our
+
+writers write; this is how these words are written in the Belgrade primer of 1850, etc. The author writes једанајст, дванајст, etc. (see p. 41).
+
+Are the forms “двогубъ, трогубъ, четворогубъ, петорогубъ” on p. 44 and elsewhere preferred to двострук, трострук, etc., or to двојак, тројак, because that is the “most beautiful, most usual and most fitting” expression? (In the “Serbian Dictionary” there are so far only двогуб and петорогуб, and nothing more.)
+
+P. 52. — The first past tense (aorist, narratif) is not correctly defined in the words “The simple past shows that something happened a little while ago”; for we also say, for example, Тада створи Бог човека [Then God created man], etc., and that did not “happen a little while ago,” but, according to the reckoning of the Orthodox Church, 7,000 years ago. Rather, it is a historical tense; it is used to narrate (definitely) any fact (factum). The German kaumvergangene does not correspond to it.
+
+Likewise the definition of the second past tense (déscriptif) is wrong: “The passing [Преходеће] (sic) shows that something is accomplished in the course of an action; for example: Докле они говораху, я свршихъ посао [While they were talking, I finished the work].” But when, in the folk songs,
+
+something is described, for example: | Жедно момче гором јездијаше [A thirsty lad rode through the forest], | Жедно воде, а жељно ђевојке [Thirsting for water, longing for a maiden], | Од јада се на мач наслоњаше [In sorrow he leaned upon his sword], | А од сунца пером заклоњаше [And shielded himself from the sun with his plume] — (I 416), what here “is accomplished in the course of an action”?
+
+For the second future tense see Novi Bukvar. Review by Đ. Daničić, p. 29.
+
+In the grammar of 1850 referred to above, p. 38, it is correctly remarked of the part. praet. act.: “This is mostly used to form past tenses, but is also spoken by itself when wishing someone something, or when swearing, for example жив био! Бог ти добро дао! тако не ходио за туђим очима!” [May you live! May God grant you good! May you not depend on another's eyes!] But since we have no special form for the optative, its author pursues the matter no further, leaving the rest to syntax. And the author of this grammar hastily manufactures for us an “optative mood” as well (p. 53). Could not Serbian then have still more moods, for example ја бих: дошао; био доћи; биће дошао?
+
+Of the verb јесам the form “сушти, а, е” is cited on p. 54 as the “present participle”; and immediately on p. 56, where the same verb is still being discussed, stands: “Participle. a) Present tense. Будућій, — ћа, — ће.” In this way we would have two “participles” in the present tense, which is not true. Сушти is simply an adjective among us and means (исти, чити), ipsissimus, for example сушти отац, not a present verbal adjective (participle).
+
+On p. 56 it is also said that the verb јесам has no “adverb” (gérondif) of the present tense; but I say that it has, namely буду́ћи (French en étant, when referring to the subject, otherwise étant), for example in the “New Testament” (Acts II, 30): “Пророк дакле будући, и знајући да му се Бог клетвом кле” [Therefore being a prophet, and knowing that God had sworn an oath to him] — etc.
+
+In our eastern variety of speech one says летење (from летети); трпен спасен (from трпети), etc. Accordingly we should investigate in future whether виђен (instead of видѣнъ) is the form for all three Serbian varieties of speech.
+
+I know that we have a participium praeteriti passivae; I am also aware that, for instance, плаћа се, плаћало се, etc., are used passively. But the new Serbian grammar, even in its corrected edition, maintains by its example on p. 73 for the “conjugation of a passive verb: плаћамъ се” — by whom? etc. — and by its remark on
+
+p. 74 (“this is cited only as an example”), that among us there is “conjugation of passive verbs.”
+
+To show how the form of the present tense is constructed, no fewer than a hundred and ten examples are given on pp. 74 and 75 (not in alphabetical order), followed by “etc.” Among them are these: “зоблѣмъ, глођемъ, гмижемъ, ржемъ, ричемъ, маучемъ, лочемъ, кукуричемъ, торочемъ, урличемъ, оддишемъ, будалишемъ, липшемъ, свићемъ, блебећемъ, банећемъ (really so?), гракћемъ, дакћемъ, лаємъ, таєъ” (by contrast, in the third person: кликоће се, уплеће, трепће) — examples exceedingly appropriate to a “school grammar” and to the first person in general.
+
+On p. 74 stands the infinitive греб-а-ти!
+
+From сте́ћи (стег-ну-ти) the present is стегнем; and from стезати it is стежем (p. 75).
+
+The author is mistaken when he says (76) that we have the suffix “ювати.” In пљу-в-ати and кљу-в-ати hiatus is eliminated by “в” approximately as in да-в-ати. He is equally mistaken in thinking that the verbs пи-ти (пи-јем), ши-ти, ври-ти, ми-ти, etc., end in “-ити.”
+
+After the examples погибох and погинух, откидох and откинух, стискох and стиснух, etc., the conclusion is drawn: “Although such words are spoken in two ways, the first is nevertheless more correct than the second.” If the author knew that in old and the oldest monuments of the Slavonic language these and other similar words occur in both forms, he certainly would not judge so summarily.
+
+The author says (81) that рећи has “рекни also” in the imperative. Perhaps in Baranja (see p. 28).
+
+On the same page I read: “даємъ да-и (to distinguish it from дай?), таимъ та-и (to distinguish it from тай?) with their compounds.” One need only write this in the new orthography (даји, таји), and it will immediately become apparent that it is not so.
+
+A “clear conception” of the correctness of language must surely also include knowledge of what forms a language has and what it has not. Yet the author maintains that we have verbal adjectives of the present and past tense in the active form, the first in ћій, the second in шій[13]; although, for instance, from folk creations,
+
+from the “New Testament,” the Letters on Divine Service, and many other books, precisely the contrary must be deduced. May a “Serbian” grammarian refrain from mentioning this phenomenon? By what does the author, who himself appeals to vernacular literature (on pp. 18, 19, 20, 24, 27, 29, 43), intend to defend those “participles” of his? It is more than half a century since writing began in the vernacular among us, yet even to this day there are people (including men of letters) who do not acknowledge the independence of Serbian, but demand some sort of suzerainty (or whatever it might be) over it on the part of “Slavonic” grammar. If borrowing any form whatsoever were proper, then the Russians, for example, ought at once to take two tenses from Old Slavonic or Serbian: the aorist (for history) and the imperfect (for description). But their men of letters know very well that no Indo-European language has all forms, but only what “God and fortune have given” each (among the Greeks, for example, the verb is finely developed; among the Romans the verb is no longer so, but the nouns are; certain newer languages have no declensions, etc.); and each must be content with what it has. Finally, why do even those who write, for instance, идућій човек, пловећа лађа, etc., laugh when they see in some
+
+Serbian composition любимый, движимый, прилагаємъ, почитаємъ, etc., when both are “leaves of the same forest”?[14]
+
+P. 84. “The adverb is the same thing as the participle, except that it is not declined and is used in answer to the question how?” Is it always? For example: “Ходајући по шеталишту, сретох тога и тога” [Walking along the promenade, I met so-and-so]; is it here too “in answer to the question how,” as in “идемъ пѣваюћи” [I go singing]?
+
+Here, at the conclusion of the study of forms, I shall pass to the structure of this grammar.
+
+The author does not divide the declensions into masculine, neuter and feminine genders (compare pp. 15, 16). Twelve examples for the masculine gender (see 16, 17, 21) are rather excessive.
+
+“There are three conjugations in the Serbian language and they are recognized by the first person of the present tense: I ends in ам, II in ем, III in им. Thus in every verb we must know the present tense in order to know which conjugation it follows.” (pp. 52, 54).
+
+From the classification in the grammar of 1850, we should accordingly have to pile up those examples in this fashion:
+
+{| ! II.!!III |- |Пред-ем (inf. прес-ти)||Држ-им (inf. држ-ати) |- |греб-ем ( » греб-с-ти)||нос-им ( » нос- ити) |- |печ-ем ( » пек-ти, пећи)||вид-им (» вид-ети) |- |куп-ем ( » кде-ти)||I. |- |чу-ј-ем ( » чу-ти)||Чит-ам (inf. чит-ати) |- |то-н-ем ( » то-нути)||да-м ( » да-ти) |- |мр-ем ( » мр-ијети)|colspan="3"|(The division into perfective and imperfective verbs has not been properly incorporated.) |- |пиш-ем ( » пис-ати) |- |куп-у-ј-ем( » куп-овати) |}
+
+But who would put all these, and especially such dissimilar verbs “in ем,” into a single conjugation?
+
+Yet according to the author's theory this is so (see nine examples for the “second conjugation,” pp. 61–68).
+
+Our verbs are best divided into those having in the infinitive: (1) the suffix —ти, (2) —нути, (3) —ѣти, (4) —ити, (5) —ати, (6) —овати —ив—[15]. Under this division one need only be acquainted with phonetics (for sound changes), and examples such as плес-ти; — мог-ти (= мошти, моћи), пек-ти (= пешти, пећи), etc., are nothing more than two divisions of one type of conjugation. The verb дигнути, for example, belongs to the second class; and when ну drops out, it then has the infinitive диг-ти = дићи. Historical grammar, however, is also obliged to show us how, for example, почети has in the present tense поч-нем, узети уз-мем, клети ку-нем[16]
+
+and so forth. Only in this way can one determine, when some grammatical feature is heard in two or three forms in “ordinary vernacular speech,” which is grammatically correct in the given case.
+
+This grammar does not tell us the infinitives of берем, перем, кољем, зовем, женем. Likewise one cannot learn from it how to conjugate донети (донијети), жети, расти (wachsen).
+
+Many people make errors against the last verb, so I shall dwell upon it a little. The stem раси-ти = расс-ти; but расти is written with a single с even in Old Slavonic and, if I am not mistaken, in “Church Slavonic” too, as among us. In the present tense it has раст-ем (like плет-ем), in the past раст-а-о (пле[т]л), but in the feminine and neuter расла, о, etc. (like пле[т]ла). The transitive verb растити (= wachsen machen), however, has раст-им, раст-ио, рашћен, etc. From нарасти the imperfective verb is нарастати (see the Dictionary, preface p. 2); while нарашћивати
+
+would be from нарастити. The author has “нарашћую” on pp. 19, 24.
+
+From вез-ти, whence that с in “везсти” on p. 78?
+
+The forms дат (alongside данъ, p. 61), наидем (alongside наиђемъ 78), бит (alongside бієнъ 83), вит (вієнъ 83), and others are missing from this grammar.
+
+The author knows that in Serbian there is the preposition развѣ and likewise кромѣ (instead of окром, in the Voivodeship, Russian окромѣ), p. 86.
+
+On p. 89 stands “махъ како да се трудишъ,” etc., and likewise on p. 106 махъ (by contrast ма on 28). The х is out of place there.
+
+On p. 90 “О, несрећна мене!” will hardly be Serbian, any more than the exclamation “уви!”
+
+The author has his own technical terms, yet again does not use them, but writes прилагателна (p. 43, instead of прилози), начинъ (80, 104, instead of наклонѣніє), мѣстоименіє (5, 86, instead of заиме), множина (100, instead of множественый брой); and how many self-taught learners will realize that, for example, начинъ and наклонѣніє mean the same thing here?
+
+The letter “і” is cited on p. 2 as a vowel; on pp. 3, 39, 71 it serves as a consonant; and on pp. 41, 97, 106 it is called a semivowel.
+
+— The consonant “й” (ј) is not listed among the consonants under 4 on p. 2. On pp. 2 and 97 it is said that ай, etc., is a diphthong. If the other palatal sounds (ж, ш, ч, џ, ћ, ђ), when standing at the end after vowels, form diphthongs, then the palatal sound “й” (ј), combined with a preceding vowel, forms a “diphthong” too.
+
+From pp. 91 to 106 the doctrine of orthography is expounded. With some eight (some kinds, some subdivisions) or more orthographies of our own still existing today, one cannot in such cases discuss orthography among us otherwise than from the standpoint of the person who establishes the laws of orthography. I will therefore show here only what disagrees with the principles laid down in this book and what is absolutely wrong.
+
+The author writes нема (of which нејма and не има are also spoken), yet does not permit прима to be written, even though not a single Serb says пријма (or приима) — p. 92.
+
+On p. 95 and elsewhere, in certain foreign words he does not read “s” between two vowels as
+
+our з, but writes Асія, гимнасія, etc.; yet on p. 10 he writes филозофски (twice).
+
+P. 96. — “Some use ‘і’ instead of ‘и’ in foreign words .... (стіхъ, ікона); but that is called making orthography difficult without sufficient cause.” Yet on p. I is written Ігнята (instead of Иг —).
+
+Can what stands on p. 97 be called a rule: “They (that is з, с, ж, ш) should as far as possible be written according to the root”?
+
+Concerning the letter т on p. 98, I need only remark that Russians write свадъба.
+
+Just as Сентянинъ, Банатянинъ are not written on p. 105, nor does it occur to anyone for the sake of the root to write листје, честји, густји, гвоздјаръ, etc., so it is also wrong to write Христянинъ (98, Хришћанин), contrary to the structure of Serbian.
+
+Can I endorse under “гледат’ћу, дат’ћу, сѣдит’ћешъ, везст’ћемо, зебст’ћете” (52, 60, 81) what is said on p. 91 (in the introduction)?
+
+The author, who on p. 91 prefers pronunciation to derivation, writes, for example, on pp. 6, 7, 25, 32, 105: соо, сокоо, поодне, пооноћь, etc.; —
+
+but are those words pronounced as, for example, поочим, поодавно, etc.? One might admit rather the incorrectness по̑, до̑, сто̑, etc.
+
+“Возпитава” on p. 14 is written twice with з, and on p. 15 with с. — “Превозход —” on p. 39 (twice) and 104 with з; but on p. 39 (lines 5 and 15) and 41 with с. On p. 52 stands “збыло,” while on p. 79 “сбыти, сбѣћи се.”
+
+P. 106. — “A letter which may happen [махъ (!)] to be faintly heard in the pronunciation of a word, provided it belongs to the word by its root (or derivation), should be written.” Accordingly the author writes Данійло. But how shall those Serbs write who say not Дани́ло but Да̀нило? Or when a sound is not heard at all, as in Га̀врило (not Гавријло)? We all say разви́так, not развијтак (see p. III); the latter is incorrect even according to derivation (compare добит-ак, завитак, напитак, почетак, etc.).
+
+The author wants us to retain doubled letters in foreign words (105). Some nations, according to their orthographies, read “s” between two vowels as we read our “з”; and when they require the sound с they write “ss,” for example vaso, vassalo (French vassal);
+
+others double a consonant when they wish the preceding vowel to be short, for example begreifen, begriff instead of begrif (historically also — off instead of ов in Russian names); the English, when they write Gibbon, read Ги̏бон, but when they write Gibson, read Џибсон, etc. — how are we now to conduct ourselves here? (Doubled vowels are recommended to us in German aa [= our а́], ee [= е́]; in English — for example, in geography — ee [= и], oo [= у], etc.) The author writes классе on p. I, and somewhat lower down on the same page професора.
+
+How is it that “Апрійлъ” is written on p. 13 with iй — according to “pronunciation, roots — derivation, deduction — or according to customary spelling”?
+
+The author writes (according to pronunciation), for example божиіомъ божиіой; by contrast божія, божіи, — ійско — according to customary spelling. In a historical orthography derived from Serbian monuments (or from Old Slavonic), one would write, for example, божиꙗ, -жиѥ, -жии (instead of иӏи), соудийско, житийско, etc. And now let every rational reader judge whether a step backwards, in this case, would not be a step forwards.[17]
+
+When the author asserts on p. VI that “our writers are mostly of the opinion that the Serbian literary language.... should in everything, insofar as its characteristics and spirit permit, approach the old Slavonic language,” what exactly does he understand by “old Slavonic” language?
+
+Complaints that our writers (les hommes des lettres) do not know this, that our writers do not know that — or, as stated in this book (III), as one of the reasons why this grammar was written, that “our writers mostly have no clear conception of the grammatical correctness of their language” — should cease. For who are “writers”?
+
+The author's striving for unity is commendable.
+
+Where in eastern speech one hears now х, now в, ј, к, or none of those sounds, but in writing an apostrophe sometimes indicates that х has been dropped — in a word, everywhere the letter х belongs — the author writes it. The principal gain from such spelling is that the two Serbian varieties of speech in which people write today (there are otherwise three) differ in writing only in the sound ѣ (=е, ије, и).
+
+On p. 20 the grammatically correct ending лац is given. Its correctness can also be demonstrated by the fact that the suffix ац (ьць), when added to the verbal adjective, for example владао(-ал)+ац, makes владал-ац; just as, when added to a root, for instance от+ац, it makes отац; to a stem, тргов’+ац =трговац, etc. The same applies, for example, to засел-ак, засеока, etc.
+
+The author is right in refusing to approve (on p. 74) the spelling “онъ є се —”. There is no doubt that this “је” is not pronounced; this is apparent from the very confusion of writers, who now write, for example, он је се родио, and now он се је родио (“Родило се сунце” [The sun was born], says the song). Let us remember, in addition, that even in Latin there are cases in which “est” is omitted.
+
+The section on particles (adverbs, prepositions, conjunctions) is better worked out than usual.
+
+The introduction to the study of orthography deserves praise.
+
+On p. 94 the author pays homage to the principle according to which “every letter” should “perform only one function.”
+
+On p. 106 it is rightly remarked: “Church Slavonic orthography gave occasion to the aforementioned erroneous manner of writing.”
+
+The author does not use ь to distinguish gender (compare 29, 99, etc.). The remark on pp. 99 and 100 is worth reading.
+
+Let me conclude. What the author has “himself learned by experience” about the forms of our language is less than what is contained in the “Little Serbian Grammar” of 1850, which, in addition, has none of the deficiencies, defects and errors mentioned above. I leave it to the competent (qualified) reader to pronounce judgment on this “Serbian grammar.”
+
+Author's footnotes
+
+[1] Under the title Mala srpska gramatika [Little Serbian Grammar], written by Đ. Daničić, large octavo, II, 79.
+
+[2] In Mr Miklosich's larger work: Vergleichende autlehre der slavischen sprachen.
+
+[3] Even if that cannot be credited to him as a merit.
+
+[4] See, for example, Miklosich: Lautlehre der altslovenischen sprache. Vienna, 1850. Second ed., 1854.
+
+[5] From ancient times the letter yat (ѣ) has been, and still is, pronounced differently in different Slavonic regions. In the written monuments of Old Slavonic it should, according to Miklosich (see Lautlehre), be read everywhere as е́; thus it should also be read in Serbo-Slavonic (see V. S. K., Primjeri srpsko-slovenskog jezika [Examples of the Serbo-Slavonic Language]); ѣ in Great Russian speech too equals our е; the Little Russians read it as и, etc.
+
+[6] That с is not an essential part of the suffix ьство is evident already from the fact that in related languages there is no sound с in that suffix, for instance German — tum. Secondly, corresponding also to the suffix ьскъ (Latin icus, French — ique, English — ic, and German — isch), besides the forms (ьск-и), ск-и, we have also к-и, ьк-и, for instance брат-ски; — рус-ки, енглез-ки, француз-ки, — витеж-ки (-зь-), приж-ки (-гь-), лич-ки (-кь-), карловач-ки (-ць-), without с. That с is not heard in the last examples is testified by the author himself on p. 93.
+
+[7] Also in Bishop P. P. Njegoš, in Šćepan Mali (Trieste, 1851), on p. 31: “Вашем царском величаству поклон” [Homage to your imperial majesty], and elsewhere.
+
+[8] Vergleichende lautlehre etc. Serbische sprache.
+
+[9] See Lautlehre etc.
+
+[10] The same rule applies also to ѹткръжд-єнъ (instead of ѹтвръдй-єнъ), ꙁапрѣштєнъ (ꙁапрѣтй-єнъ), вож-енъ (instead of воꙁй-енъ), крашєнъ (instead of красй-єнъ), etc. Some of our priests wrongly read in church смерћ, јесћ, пућ, etc., for “ть,” when softened in Slavonic, passes into “щ” (шт), not into the Serbian sound “ћ.”
+
+[11] Thus in our church, from ꙁємлꙗ, ꙁємлю, people now read and chant ꙁємлє (instead of ꙁємлѥ), ꙁємлн (instead of ꙁємл̑н), господнє (instead of господнѥ); отъ него (instead of отъ нѥго, н-ѥго); къ немѹ (къ н-ѥмѹ), and so forth. By contrast дењ. (дьнь, дне), not дня, and so forth.
+
+[12] Miklosich: Über den reflexiven gebrauch des pronomens ov und der damit zusammhängenden formen für alle personen, p. 5.
+
+[13] Who among us would say “тамо стоєћа жена,” “тај радившій човек,” etc.?
+
+[14] Here are a few examples of such kinship: I. As regards sounds, for instance благочестив (instead of — частив), закошњавати (instead of закашњавати — касно), недостаточан ( — так — ), четвороуголан (instead of — угалан — from угао; see also the New Testament), љубезни (instead of љубазни), књаз (instead of кнез), совет (instead of савет), предострожан (compare стража, Russian сто́рожа), etc. — II. From the study of word formation: for example отечески (instead of отачки, see the Dictionary); beyond our own formation царовање (“Дјевовање моје царовање, Цар ти бијах док дјевојком бијах” [My maidenhood was my reign, an emperor I was while I was a maiden]), some demand царствовање. (In Russian too, according to vernacular speech, it will be цар-ованьe; see “Рус. Вѣцтникъ” and “Рус. Бесѣду” for 1856.) Russians write посредникъ, while some among us cannot part with посред-стве-ника, etc. — III. Regarding forms compare what was said above about verbal adjectives. — IV. From syntax I cannot cite anything this time. — But what do the Russians, linguistics and our vernacular concern those people of ours who write in that fashion, when they have Milovan Vidaković and Aćim Vujić on their side!
+
+[15] Compare Mala srpska gramatika and Vergleichende formenlehre der slavischen sprachen. This classification of verbs must ultimately be suitable even for “practical needs,” since A. T. Brlić also followed it in his grammar for Germans, imperial and royal officials in the south of the Austrian state (Grammatik der illyrischen Sprache, wie solche im Munde und Schrift der Serben und Koraten gebräuchlich ist, Vienna, 1854, see pp. 78, 79).
+
+[16] In Old Slavonic, that is, ьн and ьм in почьнѫ, въꙁьмѫ, клънѫ, etc., are strengthened in the infinitive and pass into the nasal ѧ (=єн), почѧти, въꙁѧти, клѧти — (дъмѫ — дѫти, Czech донти — дути), etc. In кунем (instead of клнем) л between two consonants passes into у, as is otherwise likewise the rule in Serbian.
+
+[17] I said a step, because that orthography too has its objections. The old language, not knowing the syllable јо, has no special sign for it, as for ꙗ, ѥ, etc. — ю, however, equals ју; it further has two signs for the sound “ј,” namely the sign “ӏ ” initially, and “й” at the end of a syllable; and others. In Serbo-Slavonic, for example, people wrote гдѣ (old къдє), вьскрьсениѥ (вьꙁь), срьпскыи alongside срьбьскыи; correspondingly the assimilation of consonants (for instance б to п, etc.) is not identical with the new orthography; and among our writers who write in the new orthography some assimilate these sound-signs and others do not.
