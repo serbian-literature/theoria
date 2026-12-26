@@ -63748,5 +63748,154 @@
     ],
     "source_printed_date": "1901-07-01",
     "source_date_basis": "printed date; not calendar-converted"
+  },
+  {
+    "id": "T492",
+    "author_sr": "Светолик Радовановић",
+    "author_latn": "Svetolik Radovanović",
+    "birth": 1863,
+    "death": 1928,
+    "title_sr": "Егзактне природне науке у XIX веку",
+    "title_latn": "Egzaktne prirodne nauke u XIX veku",
+    "title_en": "The Exact Natural Sciences in the Nineteenth Century",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original periodical publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
+    "tier": "Natural sciences",
+    "category": "Natural sciences",
+    "category_en": "Natural sciences",
+    "category_latn": "Prirodne nauke",
+    "category_sr": "Природне науке",
+    "type": "studija",
+    "type_sr": "Студија",
+    "type_en": "Study",
+    "acquisition_status": "full_text",
+    "status": "Complete original periodical work.",
+    "status_sr": "Целовито изворно дело објављено у периодици.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. I, св. 1 (1. фебруар 1901), стр. 57–61; св. 2 (16. фебруар 1901), стр. 150–154.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. I, св. 1 (1. фебруар 1901), стр. 57–61; св. 2 (16. фебруар 1901), стр. 150–154.",
+    "edition_reference_en": "Serbian Literary Herald, vol. I, no. 1 (1 February 1901), pp. 57–61; no. 2 (16 February 1901), pp. 150–154 (printed dates).",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
+    "raw_source_kind": "Direct transcription of historical printed source",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original published 1901; author died 1928. Historical work transcribed from cited original witness; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original work",
+    "reading_scope_sr": "Целовито изворно дело",
+    "filename": "corpus/sr/T492.txt",
+    "sr_path": "corpus/sr/T492.txt",
+    "en_path": "corpus/en/T492.txt",
+    "words": 2573,
+    "chars": 16362,
+    "bytes": 29673,
+    "sha256": "23ecdf9c0de895b0b57ff4277e74f7c9c13daae8e5a4ae63d1d90179d0c9bcac",
+    "source_sha256": "23ecdf9c0de895b0b57ff4277e74f7c9c13daae8e5a4ae63d1d90179d0c9bcac",
+    "translation_source_sha256": "23ecdf9c0de895b0b57ff4277e74f7c9c13daae8e5a4ae63d1d90179d0c9bcac",
+    "translation_sha256": "06215bc854478519fc96db6ec97f22652071d3f8dc59f2d62a272129f905de76",
+    "en_sha256": "06215bc854478519fc96db6ec97f22652071d3f8dc59f2d62a272129f905de76",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete English machine translation: ChatGPT (2026), not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод: ChatGPT (2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "тзв. етра",
+        "note": "Историјски преглед из 1901. описује етар као претпостављену средину простирања светлости. Специјална теорија релативности (1905) учинила је такав светлоносни етар непотребним."
+      },
+      {
+        "term": "400 билиона",
+        "note": "Билион је у тадашњој српској дугој скали 10¹²; број од 400 билиона у секунди одговара приближно 400 THz."
+      },
+      {
+        "term": "закон периода",
+        "note": "Опис из 1901. полази од атомских тежина; савремено периодно уређење елемената заснива се на атомском броју."
+      },
+      {
+        "term": "Ле-Бон",
+        "note": "У извору је одштампано „Ле-Бон”; према контексту реч је о Жозефу Ашилу Ле Белу (Joseph Achille Le Bel, 1847–1930), који је 1874. независно од Ван т Хофа предложио просторну структуру молекула."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "so-called ether",
+        "note": "This historical survey of 1901 describes ether as the hypothesised medium of light propagation. Special relativity (1905) removed the need for such a luminiferous ether."
+      },
+      {
+        "term": "400 trillion",
+        "note": "Bilion here uses the long scale, 10¹²; 400 trillion per second is approximately 400 THz."
+      },
+      {
+        "term": "periodic law",
+        "note": "The 1901 account uses atomic weights; modern periodic ordering of the elements is based on atomic number."
+      },
+      {
+        "term": "Le Bel",
+        "note": "The source prints “Le-Bon”; in context this is Joseph Achille Le Bel (1847–1930), who independently of Van ’t Hoff proposed a spatial molecular structure in 1874."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "acta_id": "skg-1901-01-01-007",
+    "acta_ids": [
+      "skg-1901-01-01-007",
+      "skg-1901-01-02-019"
+    ],
+    "canonical_candidate_id": "acta:serial:egzaktne-nauke",
+    "serial_witnesses": [
+      {
+        "acta_id": "skg-1901-01-01-007",
+        "serial_part": "I",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
+        "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-01-01-007",
+        "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-01-01-007",
+        "actual_pages": [
+          57,
+          58,
+          59,
+          60,
+          61
+        ],
+        "source_sha256": "0359b8ed17ad0f67323606b93c05d8f888ab697e9c6f151ce6998320045462bf",
+        "translation_sha256": "abe5ccd6b2065220ac9a9e7f9a52eb5e614ece8e6bbd7c6ba43a45c193bcda83"
+      },
+      {
+        "acta_id": "skg-1901-01-02-019",
+        "serial_part": "II",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n157/mode/1up",
+        "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-01-02-019",
+        "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-01-02-019",
+        "actual_pages": [
+          150,
+          151,
+          152,
+          153,
+          154
+        ],
+        "source_sha256": "3e3df1f31861c6dca7d7273b0b24649aa52780588429774c2f274e2473e587b4",
+        "translation_sha256": "7de53afa5f6616a654b8f7c8d0b42da1cdb494bd4b850f4dcac01a1de85df0a0"
+      }
+    ],
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-01-01-007",
+        "label_sr": "Acta — I. део",
+        "label_en": "Acta — Part I"
+      },
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-01-02-019",
+        "label_sr": "Acta — II. део",
+        "label_en": "Acta — Part II"
+      }
+    ]
   }
 ]
