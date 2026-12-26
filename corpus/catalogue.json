@@ -32825,8 +32825,8 @@
     "bytes": 64819,
     "sha256": "25ffa2fc9675b285bc1788da7f6b909b49ab48b157c186788b7c88a3f02f81d5",
     "sr_path": "corpus/sr/T156.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T156.txt",
+    "translation_status": "complete",
     "source_sha256": "db383d614b5fc51c88b591435addc930785265000ac68d062ba3408b47911824",
     "editorial_status": "contextual_ocr_correction_pass",
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
@@ -32862,7 +32862,57 @@
     "source_colophon_display_en": "Srpski književni glasnik, new series XI, 1924, pp. 40–49, 124–132.",
     "category_en": "Folklore, myth, religious theory",
     "category_latn": "Folklor, mit i teorija religije",
-    "category_sr": "Фолклор, мит и теорија религије"
+    "category_sr": "Фолклор, мит и теорија религије",
+    "title_en": "Christmas Eve and Christmas",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "25ffa2fc9675b285bc1788da7f6b909b49ab48b157c186788b7c88a3f02f81d5",
+    "translation_source_raw_sha256": "db383d614b5fc51c88b591435addc930785265000ac68d062ba3408b47911824",
+    "translation_sha256": "03621e6777f5593308ab118b1ad66b0d7c8f1e958ee3511ae11081cd1ef9c5ac",
+    "en_sha256": "03621e6777f5593308ab118b1ad66b0d7c8f1e958ee3511ae11081cd1ef9c5ac",
+    "translation_word_count": 7570,
+    "translation_paragraph_count": 68,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026) of the 1924 authorial essay, all original source lines and both author notes included. No independent human review.",
+    "translation_attribution_sr": "Целовит машински превод ChatGPT-а (2026) ауторског текста из 1924. године, са обе изворне ауторове напомене; без независне људске редактуре.",
+    "translation_quality_note": "All source line ranges 0–450 covered; both original notes anchored and translated. Page fragments reflowed in English; Serbian source unchanged. Comparative religion arguments and dated historical interpretations remain those of the author.",
+    "ocr_uncertain": true,
+    "notes_en": [
+      {
+        "term": "slava",
+        "note": "A family patron-saint celebration in Serbian Orthodox tradition, with a ritual loaf, wine and hospitality. The author proposes a link with older ancestral rites."
+      },
+      {
+        "term": "daća or pomana",
+        "note": "Names for memorial or funerary meals and offerings shared in remembrance of the deceased, often at prescribed intervals."
+      },
+      {
+        "term": "Krstovdan",
+        "note": "Here the Orthodox feast of the Holy Cross on the eve of Epiphany, not the autumn feast of the Elevation of the Cross."
+      },
+      {
+        "term": "unbaptised days",
+        "note": "The traditional period between Christmas and Epiphany (nekršteni dani), associated in South Slav folklore with the activity of supernatural beings."
+      },
+      {
+        "term": "mirbožanje",
+        "note": "A customary Christmas reconciliation and greeting, accompanied by exchanges of good wishes and ritual kisses."
+      },
+      {
+        "term": "Babylonian mythology",
+        "note": "The essay reflects the comparative-religion debates of its time, including the Pan-Babylonian hypothesis of extensive Mesopotamian influence; these are historical scholarly arguments, not settled modern consensus."
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "некрштени дани",
+        "note": "У народним веровањима период од Божића до Богојављења, обележен представама о појачаној активности натприродних бића."
+      }
+    ]
   },
   {
     "id": "T152",
@@ -50894,15 +50944,88 @@
     "sha256": "a8a3b39a4f031fd88eac540d44431484d528c6cfff93621f99707e3ad6645e6d",
     "source_sha256": "a8a3b39a4f031fd88eac540d44431484d528c6cfff93621f99707e3ad6645e6d",
     "translation_status": "complete",
-    "notes_sr": [],
-    "notes_en": [
+    "notes_sr": [
       {
-        "term": "Beogradac",
-        "note": "The dictionary compiler was Jovan Beogradac, whose surname appears in the genitive in the historical Serbian title."
+        "term": "г. Ј. Београца",
+        "note": "Јован Београдац (1812–1899), аустријски официр и писац. Његов речник остао је у рукопису; оцена се односи на грађу под словом п.",
+        "source_url": "https://snp.org.rs/enciklopedija/?p=1248"
       },
       {
-        "term": "Vuk's Dictionary",
-        "note": "Vuk Stefanović Karadžić's Serbian Dictionary (1818; expanded 1852), foundational to the codification of the Serbian vernacular."
+        "term": "с Вуковим од године 1852-ге",
+        "note": "Друго, проширено издање Вуковог Српског рјечника објављено је у Бечу 1852. године, са немачким и латинским тумачењима. Бошковић га узима као мерило за оцену.",
+        "source_url": "https://pretraziva.rs/pregled/srpski-rjecnik-1852"
+      },
+      {
+        "term": "руско-словенских",
+        "note": "Рускословенски, руска редакција црквенословенског, користио се у српском црквеном, просветном и књижевном животу, нарочито од XVIII века. Бошковић га разликује од народног говора.",
+        "source_url": "https://inslav.ru/sites/default/files/editions/balkanskiy_tezaurus.pdf#page=125"
+      },
+      {
+        "term": "од 14 облика сваке именице",
+        "note": "Аутор броји седам падежа у оба броја. Поента је да генитив често даје податке о основи и акценту који се не могу извести само из номинатива.",
+        "source_url": "https://www.sanu.ac.rs/en/the-year-of-academician-djura-danicic/"
+      },
+      {
+        "term": "Малоруси",
+        "note": "Великоруси и Малоруси су историјски називи из XIX века за Русе, односно Украјинце. Задржани су као део изворног текста; не представљају савремену етничку или језичку терминологију.",
+        "source_url": "https://books.huri.harvard.edu/books/chapters/122"
+      },
+      {
+        "term": "чита ѣ",
+        "note": "Слово ѣ (јат) означавало је стари словенски самогласник. Његови рефлекси разликују екавски, ијекавски и икавски изговор. Бошковићев спор односи се на однос гласовног и историјског правописа.",
+        "source_url": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/en/article/download/428/427/890#page=2"
+      },
+      {
+        "term": "30 писаћих знакова",
+        "note": "Вук је српску ћириличну азбуку свео на тридесет слова, с гласовним начелом правописа. Образовни аргумент и наведена процена становништва припадају Бошковићу.",
+        "source_url": "https://blogdigitalna.nb.rs/clanak_lat.php?id=8"
+      },
+      {
+        "term": "Даничић (1858-ме) у својој синтакси",
+        "note": "Даничићева Српска синтакса (1858) садржи обиман опис српског падежног система. Бошковић је наводи као узор систематског распореда значења предлога.",
+        "source_url": "https://www.sanu.ac.rs/en/the-year-of-academician-djura-danicic/"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Mr J. Beogradac",
+        "note": "Jovan Beogradac (1812–1899), Austrian officer and writer, submitted a manuscript Serbian dictionary that remained unpublished. The review concerns the entries under the letter п, not an edition already in circulation.",
+        "source_url": "https://snp.org.rs/enciklopedija/?p=1248"
+      },
+      {
+        "term": "Vuk's of 1852",
+        "note": "Vuk Stefanović Karadžić’s expanded second edition of Srpski rječnik, published in Vienna in 1852, explains Serbian words with German and Latin equivalents. Bošković uses it as his benchmark throughout.",
+        "source_url": "https://pretraziva.rs/pregled/srpski-rjecnik-1852"
+      },
+      {
+        "term": "Russo-Slavonic",
+        "note": "The Russian recension of Church Slavonic was used in Serbian church, educational and literary writing, especially from the eighteenth century. Bošković distinguishes that inherited learned register from the vernacular and from newly coined Serbian vocabulary.",
+        "source_url": "https://inslav.ru/sites/default/files/editions/balkanskiy_tezaurus.pdf#page=125"
+      },
+      {
+        "term": "fourteen forms of every noun",
+        "note": "The author counts seven cases in each number. Some forms coincide or are absent for individual nouns; his point is that the genitive gives information about the stem and accent not recoverable from the nominative alone.",
+        "source_url": "https://www.sanu.ac.rs/en/the-year-of-academician-djura-danicic/"
+      },
+      {
+        "term": "Little Russians",
+        "note": "“Great Russians” and “Little Russians” are nineteenth-century imperial and philological designations referring respectively to Russians and Ukrainians. The historical wording is retained; it is not present-day ethnic or linguistic terminology.",
+        "source_url": "https://books.huri.harvard.edu/books/chapters/122"
+      },
+      {
+        "term": "ѣ to be read",
+        "note": "The letter ѣ (yat) represented an older Slavonic vowel. Its different descendants are heard in Ekavian e, Ijekavian ije/je and Ikavian i speech. Bošković argues that restoring the letter would make spelling dependent on learned historical knowledge rather than direct pronunciation.",
+        "source_url": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/en/article/download/428/427/890#page=2"
+      },
+      {
+        "term": "thirty written signs",
+        "note": "Vuk reduced the Serbian Cyrillic alphabet to thirty letters, making the correspondence between spelling and pronunciation central to his reform. The educational argument in this paragraph, including its historical population estimates, is Bošković’s own.",
+        "source_url": "https://blogdigitalna.nb.rs/clanak_lat.php?id=8"
+      },
+      {
+        "term": "Daničić showed (in 1858), in his syntax",
+        "note": "Đura Daničić’s Srpska sintaksa (1858) presents an extensive analysis of the Serbian case system. Bošković points to that work as a precedent for organising prepositional meanings systematically instead of merely accumulating examples.",
+        "source_url": "https://www.sanu.ac.rs/en/the-year-of-academician-djura-danicic/"
       }
     ],
     "ocr_uncertain": true,
