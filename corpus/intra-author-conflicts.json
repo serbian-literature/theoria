@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ducic-jugoslavija-1929-1942",
+    "author": "Jovan Dučić",
+    "title_sr": "Југославија: од националног идеала до критике југославизма",
+    "title_en": "Yugoslavia: from national ideal to criticism of Yugoslavism",
+    "context_sr": "У првом тексту, поводом преименовања државе 1929, Дучић југословенско име представља као остварење историјског идеала. У ратном тексту из 1942. оспорава саму идеологију. Наводи су ауторове тврдње, а не речи саговорника или цитираних противника.",
+    "context_en": "Writing on the renaming of the state in 1929, Dučić presented the Yugoslav name as the realization of a historical ideal. In his wartime text of 1942, he challenged that ideology itself. Both passages are the author’s own assertions, not quotations of interlocutors or opponents.",
+    "evidence": [
+      {
+        "work_id": "T309",
+        "quote_sr": "То је та нова и моћна енергија која је добила ономад име Југославија, и која разгони све заблуде и прецизира све појмове.",
+        "paragraph_id_sr": "p-1abb2d068a0bd521-1",
+        "source_path": "corpus/sr/T309.txt",
+        "source_sha256": "c09470d9ca0b63f3bfb0fc74df22ddb3030b86cd62c4e1ab5498825016fb84be",
+        "date_sr": "30. октобар 1929.",
+        "date_en": "30 October 1929",
+        "omitted_after_sr": false,
+        "quote_en": "This is the new and powerful energy which has just been given the name Yugoslavia, and which dispels every misconception and gives precision to every concept.",
+        "paragraph_id_en": "p-2a8d39006ea91754-1"
+      },
+      {
+        "work_id": "T203",
+        "quote_sr": "Југославизам је идеологија без свог идеолога; идеал који је, као што смо видели, поникао из интриге; утопија која је потисла и онемогућила идеју;",
+        "paragraph_id_sr": "p-d93923010c1ee5ed-1",
+        "source_path": "corpus/sr/T203.txt",
+        "source_sha256": "1bd5a5bc52054e0ce5602811902724e46eb51f085803f5051ea8852612fd915e",
+        "date_sr": "март 1942.",
+        "date_en": "March 1942",
+        "omitted_after_sr": true
+      }
+    ]
+  }
+]

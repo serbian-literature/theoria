@@ -758,3 +758,30 @@ header .brand::before{--initial:url("initial.svg?v=6");width:36px;height:42px;fl
 .reader .parallel .reading-text{min-width:0;overflow-x:auto;overflow-y:auto;overscroll-behavior-y:contain;touch-action:pan-x pan-y pinch-zoom;overflow-wrap:anywhere;}
 .reader .parallel .pane-language{white-space:nowrap;}
 @media(max-width:800px){.reader .parallel .text-pane+.text-pane{border-top:0;border-left:1px solid var(--line);}.reader .parallel .reading-text{height:clamp(210px,52dvh,480px);}}
+
+/* Reader controls remain reachable from any passage, without covering the text. */
+.reader-margin-controls{position:fixed;inset-inline-end:max(10px,calc((100vw - 1280px)/2 - 53px));inset-block-start:50%;transform:translateY(-50%);z-index:12}
+.reader-margin-controls>div{display:flex;flex-direction:column;gap:3px;padding:4px;background:#fffdf8;border:1px solid #d9d2c5;border-radius:12px;box-shadow:0 5px 18px #2d4d3522}
+.reader-margin-controls button{width:40px;height:40px;display:grid;place-items:center;border:0;background:transparent;border-radius:7px;color:#41654b;font:700 .76rem/1 var(--sans,Arial,sans-serif);cursor:pointer}
+.reader-margin-controls button svg{width:22px;height:22px}
+.reader-margin-controls button:hover,.reader-margin-controls button:focus-visible{background:#e8efe6;outline:2px solid #759574;outline-offset:1px}
+.reader-margin-controls button.active{background:#41654b;color:#fffdf8}
+.intra-conflicts{margin-block-start:2.8rem}
+.intra-conflict-card{margin:1.2rem 0;border:1px solid var(--line);border-radius:12px;background:#fffdf8;padding:1.5rem clamp(14px,3vw,30px);border-top:5px solid #41654b}
+.intra-conflict-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.intra-conflict-heading h3{margin:0;font-size:clamp(1.35rem,2vw,1.8rem)}
+.intra-conflict-heading a{font-weight:650;color:#41654b}
+.intra-conflict-context{font:1rem/1.6 var(--sans,Arial,sans-serif);color:var(--muted);margin:.7rem 0 1.2rem}
+.intra-conflict-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.intra-conflict-evidence .evidence{margin:0;min-width:0}
+.evidence-date{display:block;color:#41654b;font-weight:700;font-size:.8rem;letter-spacing:.035em;margin-bottom:.6rem}
+.evidence[data-passage-card]:focus-visible{outline:2px solid #41654b;outline-offset:3px}
+@media(max-width:1100px){
+ .reader-margin-controls{inset-block-start:auto;inset-block-end:max(10px,env(safe-area-inset-bottom));inset-inline-end:9px;transform:none}
+ .reader-margin-controls>div{flex-direction:row}
+ .reader-margin-controls button{width:44px;height:44px}
+ .reader{padding-bottom:90px}
+ .intra-conflict-evidence{grid-template-columns:1fr}
+}
+.intra-conflict-card{position:relative;overflow:hidden;border-top:1px solid var(--line);padding-top:calc(1.5rem + 6px)}
+.intra-conflict-card::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:#41654b url("art/design/resnik-pigment.jpg") center 56%/cover;pointer-events:none}
