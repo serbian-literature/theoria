@@ -36601,25 +36601,25 @@
     "acquisition_status": "ocr_draft",
     "status": "Whole work, source text acquired; not independently collated",
     "quality": "PDF conversion; transcription seems readable, not collated",
-    "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+    "source_url": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/279",
     "source_edition": "Studies from 1910–1924 (1994 edition, original authored papers only; separately headed complete articles). PDF: https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf",
     "revision_urls": "",
-    "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+    "rights": "Original authorial article published in 1921; author died 1946. Composed text excludes two verified later editorial glosses; original notes only. No modern editorial additions or scans republished.",
     "filename": "02 OCR drafts/Веселин Чајкановић — Неколике примедбе уз српски Бадњи дан и Божић (OCR).txt",
     "words": 11987,
     "chars": 70303,
     "bytes": 119402,
     "sha256": "d77706c89dd35b4bacf5bcee6c82919e96026606f7a99ea7192dbacb693fbb1b",
     "sr_path": "corpus/sr/T147.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T147.txt",
+    "translation_status": "complete",
     "source_sha256": "632039386e4af806824ced1b5882f3d954dbc6b6c647ee8be1ead9ae6e318e6b",
     "editorial_status": "contextual_ocr_correction_pass",
     "editorial_note": "Initial layout cleanup and conservative contextual correction of Latin/Cyrillic look-alikes and lexicon-confirmed broken line-end words. Not independently source-collated; historic spellings and doubtful passages remain. No guessed modernizations.",
     "status_sr": "Celo delo; izvorni tekst pribavljen, ali nije nezavisno upoređen s izdanjem.",
     "editorial_note_sr": "Početno uređenje preloma i oprezno ispravljanje pravopisno sličnih latiničnih i ćiriličnih znakova prema kontekstu i rečnički potvrđenih reči prelomljenih na kraju reda. Tekst nije nezavisno upoređen sa izvorom; zadržani istorijski oblici i nesigurna mesta. Nije primenjeno nagađanje radi osavremenjivanja.",
     "quality_sr": "Tekst konvertovan iz PDF-a; prepis deluje čitljivo, ali nije upoređen sa izdanjem.",
-    "rights_sr": "Rok zaštite autorskih prava u Srbiji je život autora i 70 godina; pre objavljivanja proveriti prava na izdanje i prepis, kao i međunarodni status prava. Istorijski autor umro je pre 1946. ili je delo objavljeno do 1930; zadržano navođenje izvornog izdanja.",
+    "rights_sr": "Ауторски чланак из 1921. године, са изворним напоменама; накнадне редакторске напомене изостављене.",
     "chronology_year": 1921,
     "chronology_label_sr": "1921 · objava",
     "chronology_label_en": "1921 · publication",
@@ -36634,10 +36634,10 @@
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
     ],
     "raw_source_incomplete": false,
-    "edition_reference_sr": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "edition_reference_en": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
-    "edition_reference_reading_sha256": "",
-    "edition_reference_source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+    "edition_reference_sr": "Годишњица Николе Чупића, 1921, стр. 258–288.",
+    "edition_reference_en": "Godišnjica Nikole Čupića, 1921, pp. 258–288.",
+    "edition_reference_reading_sha256": "c459e98f31c2f56ff8eb964bf7013df7562f5d9b2cdeb09aafb83ede805ca073",
+    "edition_reference_source_url": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/279",
     "edition_additional_urls": [
       "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/SabranaDela_IzSrpskeReligijeIMitologije_PrvaKnjiga_Cajkanovic.pdf"
     ],
@@ -36648,7 +36648,79 @@
     "source_colophon_display_en": "Godišnjica Nikole Čupića, XXXIV, 1921, pp. 258–288.",
     "category_en": "Folklore, myth, religious theory",
     "category_latn": "Folklor, mit i teorija religije",
-    "category_sr": "Фолклор, мит и теорија религије"
+    "category_sr": "Фолклор, мит и теорија религије",
+    "facsimile_url": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/279",
+    "sr_reading_path": "corpus/sr_reading/T147.txt",
+    "reading_sha256": "c459e98f31c2f56ff8eb964bf7013df7562f5d9b2cdeb09aafb83ede805ca073",
+    "reading_words": 11973,
+    "reading_bytes": 119297,
+    "reading_source_url": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/279",
+    "translation_source_sha256": "c459e98f31c2f56ff8eb964bf7013df7562f5d9b2cdeb09aafb83ede805ca073",
+    "translation_source_raw_sha256": "632039386e4af806824ced1b5882f3d954dbc6b6c647ee8be1ead9ae6e318e6b",
+    "en_sha256": "2af8ce56f175ebfdb14998dc3e75fc12c2d79e88779843416010cf684b5dad62",
+    "translation_sha256": "2af8ce56f175ebfdb14998dc3e75fc12c2d79e88779843416010cf684b5dad62",
+    "reading_scope": "Complete 1921 authorial article, printed pp. 258–288, with 25 original notes. Two later starred glosses excluded after comparison against exact first-edition printed pages. Earlier digital transcription retained; not a full first-edition collation.",
+    "reading_scope_sr": "Целовит ауторски чланак из 1921, стр. 258–288, са 25 изворних напомена. Две накнадне напомене обележене звездицом изостављене су након упоређивања са одговарајућим штампаним странама првог издања. Ранији препис је сачуван; није извршено потпуно упоређивање са првим издањем.",
+    "translation_attribution": "Complete machine English translation of the authorial text by ChatGPT (2026), 56/56 blocks and 25 original author notes; no independent human review.",
+    "translation_attribution_sr": "Целовит машински превод ауторског текста: ChatGPT (2026), свих 56 блокова и 25 изворних напомена; без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "слава",
+        "note": "Слава је породично празновање православног свеца заштитника. Данашње верско значење треба разликовати од Чајкановићевог историјског тумачења порекла славе као помена предака. UNESCO је ову српску традицију уписао на своју листу 2014.",
+        "source_url": "https://ich.unesco.org/en/RL/slava-celebration-of-family-saint-patron-s-day-01010"
+      },
+      {
+        "term": "бадњак",
+        "note": "Бадњак је храстова грана или дрво које се обредно уноси у кућу или цркву на Бадње вече. Обичај се одржао у породичном и јавном облику.",
+        "source_url": "https://folklife.si.edu/magazine/foodways-holidays-orthodox-christmas-serbian-cesnica"
+      },
+      {
+        "term": "чесницом",
+        "note": "Чесница је традиционални божићни обредни хлеб који се дели укућанима; предмети у тесту служе као знамења среће. Начин припреме разликује се од краја до краја.",
+        "source_url": "https://folklife.si.edu/magazine/foodways-holidays-orthodox-christmas-serbian-cesnica"
+      },
+      {
+        "term": "софри",
+        "note": "Софра (и синија) је ниска традиционална трпеза, често округла. Разлика између обедовања за трпезом и на поду важна је за Чајкановићево поређење божићних обичаја и даће.",
+        "source_url": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/282"
+      },
+      {
+        "term": "полаженик",
+        "note": "Први обредни гост на Божић, познат и као положајник, традиционално жели домаћинству благостање и добија дар. Чајкановић га тумачи у оквиру упоредне историје религије.",
+        "source_url": "https://www.easterndiocese.org/news/1760/the-polozajnik-first-guest-at-st-george-serbian/"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "slava",
+        "note": "The slava is the family celebration of its Orthodox Christian patron saint. Its present religious meaning is distinct from Čajkanović's historical interpretation of its origins as an ancestral commemoration. UNESCO inscribed this Serbian tradition in 2014.",
+        "source_url": "https://ich.unesco.org/en/RL/slava-celebration-of-family-saint-patron-s-day-01010"
+      },
+      {
+        "term": "badnjak",
+        "note": "The badnjak is the oak branch or log ceremonially brought into the house or church on Christmas Eve. The practice survives in modern Serbia, with family and communal forms.",
+        "source_url": "https://folklife.si.edu/magazine/foodways-holidays-orthodox-christmas-serbian-cesnica"
+      },
+      {
+        "term": "česnica",
+        "note": "Česnica is the traditional Serbian Christmas bread divided among members of the household; objects concealed inside have served as fortune tokens. Its preparation varies by region.",
+        "source_url": "https://folklife.si.edu/magazine/foodways-holidays-orthodox-christmas-serbian-cesnica"
+      },
+      {
+        "term": "sofra",
+        "note": "A sofra (also sinija) is the low traditional dining table, often round. The contrast between eating at the table and upon the floor is central to Čajkanović's comparison of Christmas and commemorations for the dead.",
+        "source_url": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/282"
+      },
+      {
+        "term": "polaženik",
+        "note": "The first ceremonial visitor on Christmas Day, also called položajnik, traditionally wishes prosperity to the household and receives a gift. Čajkanović interprets that guest through the comparative history of religion.",
+        "source_url": "https://www.easterndiocese.org/news/1760/the-polozajnik-first-guest-at-st-george-serbian/"
+      }
+    ],
+    "reading_audit_path": "corpus/editorial/T147-source-collation.json",
+    "ocr_uncertain": true
   },
   {
     "id": "T149",
