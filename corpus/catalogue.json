@@ -60431,36 +60431,84 @@
     "type_sr": "Расправа",
     "type_en": "Treatise",
     "acquisition_status": "full_text",
-    "status": "Complete authorial work in the cited historical edition.",
-    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "status": "Complete historical essay; normalized reading compared with second OCR of all 33 pages. Possible residual OCR errors; historical psychology, not current medical advice.",
+    "status_sr": "Целовита историјска расправа; уређени препис упоређен са другим OCR преписом све 33 стране. Могуће грешке OCR-а.",
     "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
     "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
     "edition_reference_sr": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
-    "edition_reference_en": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+    "edition_reference_en": "Branislav Petronijević, Članci i studije I [Articles and Studies I], Pančevo: Napredak, 1913, pp. 5–37; previously published in Bosanska vila according to the collection contents.",
     "edition_reference_source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
     "raw_source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
     "raw_source_kind": "historical_scan_transcription",
     "raw_source_incomplete": false,
-    "editorial_status": "historical_scan_collation",
+    "editorial_status": "second_ocr_comparison_and_manual_cleanup",
     "rights": "Historical publication 1913; author deceased 1954.",
     "rights_sr": "Историјско издање из 1913. године; дигитализовано према наведеном извору.",
-    "reading_scope": "Свих 33 страница оригиналног издања, нови OCR и исправке најчешћих грешака, изворне фусноте издвојене. Историјска психолошко-филозофска расправа; не представља савремени медицински или научни консензус.",
-    "reading_scope_sr": "Целовит самостални текст; изворне напомене су задржане.",
+    "reading_scope": "Complete 1913 authorial essay, printed pp. 5–37, all 33 pages checked against a second OCR output; clear OCR corruption and page stamps corrected, reading paragraph structure restored, all five original notes preserved including the p.15 note previously displaced into the body. Historical language retained; not independently collated line by line.",
+    "reading_scope_sr": "Целовита расправа из 1913, штампане стр. 5–37; све 33 стране упоређено са другим OCR преписом. Исправљене очигледне грешке и уклоњени отисци печата, уређени пасуси и очувано свих пет изворних напомена, укључујући раније измештену напомену са стр. 15. Историјски језик задржан.",
     "facsimile_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
     "filename": "corpus/sr/T456.txt",
     "sr_path": "corpus/sr/T456.txt",
-    "en_path": "",
+    "en_path": "corpus/en/T456.txt",
     "words": 6742,
     "chars": 38574,
     "bytes": 68948,
     "sha256": "2f01452b73d326f06271a7a5196d6db19adf7d7a5f6a739c63946de17f8525d1",
     "source_sha256": "2f01452b73d326f06271a7a5196d6db19adf7d7a5f6a739c63946de17f8525d1",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Стању спавања у телу",
+        "note": "Расправа је објављена пре научног разграничења REM и non-REM спавања. Савремена истраживања бележе снове у оба типа спавања. Физиолошка тумачења у тексту представљају историјске ставове.",
+        "source_url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      },
+      {
+        "term": "Кардакус",
+        "note": "Латински облик имена Ђиролама Кардана (1501–1576), ренесансног математичара и лекара који се бавио и тумачењем снова. Наведена прича о његовој смрти није утврђена историјска чињеница.",
+        "source_url": "https://plato.stanford.edu/entries/cardano/"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "representations",
+        "note": "Petronijević uses prestava in the historical philosophical sense corresponding to German Vorstellung: mental presentations or representations, not merely visual images."
+      },
+      {
+        "term": "The state of sleep in the body",
+        "note": "This essay predates the experimental distinction between REM and non-REM sleep. Modern research identifies dreams during both types of sleep; sleep physiology and dream activity vary by stage. The author’s physiological account is historical.",
+        "source_url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      },
+      {
+        "term": "a mara",
+        "note": "The Serbian mora is a folkloric nocturnal oppressive spirit; its association with breathlessness and nightmares also appears elsewhere in South Slavic traditions."
+      },
+      {
+        "term": "Bušija, Tenvil",
+        "note": "Бушија and Тенвила are printed separately in the historical Serbian edition; the names are rendered conservatively here rather than silently identified or corrected."
+      },
+      {
+        "term": "Cardanus",
+        "note": "The Latinized name of Girolamo Cardano (1501–1576), Renaissance mathematician and physician, who also investigated dreams and divination. The claimed circumstances of his death should not be treated as established historical fact.",
+        "source_url": "https://plato.stanford.edu/entries/cardano/"
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
-    "original_language": "sr"
+    "original_language": "sr",
+    "sr_reading_path": "corpus/sr_reading/T456.txt",
+    "reading_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+    "reading_words": 6729,
+    "reading_bytes": 68517,
+    "reading_source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+    "translation_sha256": "8fae2d730c88b149c4c3b4aee26cba153f14de51de807170f43103c4a059a9b3",
+    "en_sha256": "8fae2d730c88b149c4c3b4aee26cba153f14de51de807170f43103c4a059a9b3",
+    "translation_source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+    "translation_source_raw_sha256": "2f01452b73d326f06271a7a5196d6db19adf7d7a5f6a739c63946de17f8525d1",
+    "translation_language": "en",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026) of the 28 aligned authorial reading blocks and all five original notes; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод: ChatGPT (2026), свих 28 упоредних ауторских пасуса и пет изворних напомена; без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "id": "T457",
