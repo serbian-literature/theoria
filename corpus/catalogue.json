@@ -64480,5 +64480,199 @@
     ],
     "source_printed_date": "1901-09-01",
     "source_date_basis": "printed date; not calendar-converted"
+  },
+  {
+    "id": "T498",
+    "author_sr": "Јован Дучић",
+    "author_latn": "Jovan Dučić",
+    "birth": 1874,
+    "death": 1943,
+    "title_sr": "Светислав Симић",
+    "title_latn": "Svetislav Simić",
+    "title_en": "Svetislav Simić",
+    "date_or_collection": "1911",
+    "chronology_year": 1911,
+    "chronology_label_sr": "1911",
+    "chronology_label_en": "1911",
+    "chronology_basis": "Original periodical publication",
+    "chronology_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/145121",
+    "tier": "Intellectual history",
+    "category": "Intellectual history",
+    "category_sr": "Интелектуална историја",
+    "category_latn": "Intelektualna istorija",
+    "category_en": "Intellectual history",
+    "type": "esej",
+    "type_sr": "Есеј",
+    "type_en": "Essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial essay from historical journal edition, pinned Wikisource transcription.",
+    "status_sr": "Целовит ауторски есеј из часописа, према наведеном препису.",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/145121",
+    "source_edition": "Српски књижевни гласник, 1911, књ. XXVI, стр. 525–530.",
+    "edition_reference_sr": "Српски књижевни гласник, 1911, књ. XXVI, стр. 525–530.",
+    "edition_reference_en": "Serbian Literary Herald, 1911, vol. XXVI, pp. 525–530.",
+    "edition_reference_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/145121",
+    "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/145121",
+    "raw_source_kind": "Pinned Wikisource 145121, original paragraphs retained, navigation/signature omitted",
+    "raw_source_incomplete": false,
+    "editorial_status": "digital_transcription_light_cleanup",
+    "rights": "Historical original authorial text from 1911, Dučić died 1943; exact Wikisource transcription CC BY-SA 4.0.",
+    "rights_sr": "Препис: сарадници Викизворника, CC BY-SA 4.0.",
+    "reading_scope": "Complete authorial essay",
+    "reading_scope_sr": "Целовит ауторски есеј",
+    "filename": "corpus/sr/T498.txt",
+    "sr_path": "corpus/sr/T498.txt",
+    "en_path": "corpus/en/T498.txt",
+    "words": 1637,
+    "chars": 9582,
+    "bytes": 17324,
+    "sha256": "9a28325f4259121bc976d3b10fd576b5e092f21ccd21d3c037718ee7a2a773bb",
+    "source_sha256": "9a28325f4259121bc976d3b10fd576b5e092f21ccd21d3c037718ee7a2a773bb",
+    "translation_source_sha256": "9a28325f4259121bc976d3b10fd576b5e092f21ccd21d3c037718ee7a2a773bb",
+    "translation_sha256": "88b3cc0447a305671fbcd9014f095f58917479bb5ca99cc922230c9af8fd85c4",
+    "en_sha256": "88b3cc0447a305671fbcd9014f095f58917479bb5ca99cc922230c9af8fd85c4",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), all 9 paragraphs; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод: ChatGPT (2026), свих девет пасуса; без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "Кнеза Михаила",
+        "note": "Михаило Обреновић (1823–1868), кнез Србије, радио је на балканским савезима. Дучић пише из перспективе српске националне политике свога доба."
+      },
+      {
+        "term": "код Садове",
+        "note": "Битка код Садове (Кенигрец), 1866, одлучила је исход аустријско-пруског рата."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Prince Mihailo",
+        "note": "Mihailo Obrenović (1823–1868), Prince of Serbia, pursued Balkan alliances. Dučić writes from the standpoint of Serbian national policy at the time."
+      },
+      {
+        "term": "Sadowa",
+        "note": "The Battle of Sadowa (Königgrätz) in 1866 decided the Austro-Prussian War."
+      },
+      {
+        "term": "Zmaj Jovan Jovanović",
+        "note": "Jovan Jovanović Zmaj (1833–1904), major Serbian lyric poet, satirist and author of children's verse. Critic Ljubomir Nedić challenged the broad admiration for his work."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false
+  },
+  {
+    "id": "T499",
+    "author_sr": "Војислав С. Вељковић",
+    "author_latn": "Vojislav S. Veljković",
+    "birth": 1865,
+    "death": 1931,
+    "title_sr": "Рефлексије једног монархисте од Евгена Дифеја",
+    "title_latn": "Refleksije jednog monarhiste od Evgena Difeja",
+    "title_en": "Eugène Dufeuille: Reflections of a Monarchist",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n472/mode/1up",
+    "tier": "Political theory",
+    "category": "Political theory",
+    "category_en": "Political theory",
+    "category_latn": "Politička teorija",
+    "category_sr": "Политичка теорија",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n472/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 461–467.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 461–467.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. II, no. 6 (1901-06-16, printed date), pp. 461–467.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n472/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n472/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n472/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1931. Historical transcription; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution",
+    "reading_scope_sr": "Целовит изворни прилог",
+    "filename": "corpus/sr/T499.txt",
+    "sr_path": "corpus/sr/T499.txt",
+    "en_path": "corpus/en/T499.txt",
+    "words": 1896,
+    "chars": 11837,
+    "bytes": 21472,
+    "sha256": "916c356d743a7bc2c65e749e13775e62bfc09545b8f34352a4109a54cd793c61",
+    "source_sha256": "916c356d743a7bc2c65e749e13775e62bfc09545b8f34352a4109a54cd793c61",
+    "translation_source_sha256": "916c356d743a7bc2c65e749e13775e62bfc09545b8f34352a4109a54cd793c61",
+    "translation_sha256": "849bc072a02e5dc8b8e1e136b8691acc0b7ea0a620c6844aed189708e163537b",
+    "en_sha256": "849bc072a02e5dc8b8e1e136b8691acc0b7ea0a620c6844aed189708e163537b",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "грофа париског",
+        "note": "Луј-Филип Албер Орлеански (1838–1894), орлеански претендент на француски престо; његов син Филип (1869–1926) наследио је претензију."
+      },
+      {
+        "term": "грофа од Шамбора",
+        "note": "Анри од Артоа (1820–1883), легитимистички претендент на француски престо; одбио је да прихвати тробојку 1873. године."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Count of Paris",
+        "note": "Louis-Philippe Albert d’Orléans (1838–1894), Orléanist claimant to the French throne; his son Philippe (1869–1926) succeeded him in that claim."
+      },
+      {
+        "term": "Count of Chambord",
+        "note": "Henri d’Artois (1820–1883), legitimist claimant to the French throne, refused to accept the tricolour in 1873."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n9/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-06-115",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-06-115",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ],
+    "acta_id": "skg-1901-02-06-115",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-06-115",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-06-115",
+    "canonical_candidate_id": "acta:skg-1901-02-06-115",
+    "related_editions": [],
+    "source_actual_pages": [
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467
+    ],
+    "source_printed_date": "1901-06-16",
+    "source_date_basis": "printed date; not calendar-converted"
   }
 ]

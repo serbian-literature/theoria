@@ -4895,6 +4895,34 @@
     "portrait_kind": "portrait"
   },
   {
+    "author": "Vojislav S. Veljković",
+    "birth": "1865",
+    "death": "1931",
+    "lifespan_source_url": "https://srpskaenciklopedija.rs/books/slovo-v/page/veljkovic-vojislav",
+    "biography_links": [
+      {
+        "url": "https://srpskaenciklopedija.rs/books/slovo-v/page/veljkovic-vojislav",
+        "label_sr": "Српска енциклопедија",
+        "label_en": "Serbian Encyclopedia"
+      }
+    ],
+    "biography_sr": {
+      "text": "Правник, професор, политичар.",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-v/page/veljkovic-vojislav",
+      "source_label": "Српска енциклопедија",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Jurist, professor, politician.",
+      "source_url": "https://srpskaenciklopedija.rs/books/slovo-v/page/veljkovic-vojislav",
+      "source_label": "Serbian Encyclopedia",
+      "lang": "en",
+      "excerpt": true
+    },
+    "portrait_source_url": "https://srpskaenciklopedija.rs/books/slovo-v/page/veljkovic-vojislav"
+  },
+  {
     "author": "Vuk Stefanović Karadžić",
     "birth": "1787",
     "death": "1864",
