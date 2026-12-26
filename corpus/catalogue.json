@@ -63316,5 +63316,437 @@
     ],
     "source_printed_date": "1901-04-01",
     "source_date_basis": "printed date; not calendar-converted"
+  },
+  {
+    "id": "T488",
+    "author_sr": "Станоје Станојевић",
+    "author_latn": "Stanoje Stanojević",
+    "birth": "1874",
+    "death": "1937",
+    "title_sr": "Аустриска владавина у северној Србији од Драг. М. Павловића",
+    "title_latn": "Austriska vladavina u severnoj Srbiji od Drag. M. Pavlovića",
+    "title_en": "Dragoljub M. Pavlović: Austrian Rule in Northern Serbia",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
+    "tier": "History",
+    "category": "History",
+    "category_en": "History",
+    "category_latn": "Istorija",
+    "category_sr": "Историја",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. II, св. 3 (1901-05-01), стр. 229–233.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. II, св. 3 (1901-05-01), стр. 229–233.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. II, no. 3 (1901-05-01, printed date), pp. 229–233.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1937. Historical transcription; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution",
+    "reading_scope_sr": "Целовит изворни прилог",
+    "filename": "corpus/sr/T488.txt",
+    "sr_path": "corpus/sr/T488.txt",
+    "en_path": "corpus/en/T488.txt",
+    "words": 1250,
+    "chars": 7575,
+    "bytes": 13615,
+    "sha256": "f8cd54b3bce1b1a50147316b560fed06b44084441fe30074fd936d068398bffa",
+    "source_sha256": "f8cd54b3bce1b1a50147316b560fed06b44084441fe30074fd936d068398bffa",
+    "translation_source_sha256": "f8cd54b3bce1b1a50147316b560fed06b44084441fe30074fd936d068398bffa",
+    "translation_sha256": "2edc2f4d5e51843a6bdd6a9ea56fb9b5dc574d5007f3d3bc94d57a3f291c96e6",
+    "en_sha256": "2edc2f4d5e51843a6bdd6a9ea56fb9b5dc574d5007f3d3bc94d57a3f291c96e6",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "Пожаревачком Миру",
+        "note": "Мир склопљен 1718. године у Пожаревцу између Хабзбуршке монархије и Млетачке републике с једне и Османског царства с друге стране. Северни део данашње Србије био је под хабзбуршком управом до Београдског мира 1739."
+      },
+      {
+        "term": "данашњом окупацијом Босне",
+        "note": "Аустроугарска је 1878. окупирала Босну и Херцеговину на основу одлука Берлинског конгреса; формално ју је анектирала 1908. године."
+      },
+      {
+        "term": "рају",
+        "note": "Раја: поданици Османског царства, у балканском контексту нарочито немуслиманско становништво које је плаћало порез."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Treaty of Passarowitz",
+        "note": "The 1718 treaty signed at Požarevac (Passarowitz) by the Habsburg Monarchy and Venice on one side and the Ottoman Empire on the other. Part of present-day northern Serbia remained under Habsburg administration until the Treaty of Belgrade in 1739."
+      },
+      {
+        "term": "present occupation of Bosnia",
+        "note": "Austria-Hungary occupied Bosnia and Herzegovina in 1878 pursuant to the Congress of Berlin; formal annexation followed in 1908."
+      },
+      {
+        "term": "rayah",
+        "note": "Rayah: Ottoman subjects, especially the non-Muslim tax-paying population in the Balkan context."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n7/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-03-079",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-03-079",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ],
+    "acta_id": "skg-1901-02-03-079",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-03-079",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-03-079",
+    "canonical_candidate_id": "acta:skg-1901-02-03-079",
+    "related_editions": [],
+    "source_actual_pages": [
+      229,
+      230,
+      231,
+      232,
+      233
+    ],
+    "source_printed_date": "1901-05-01",
+    "source_date_basis": "printed date; not calendar-converted"
+  },
+  {
+    "id": "T489",
+    "author_sr": "Јован Жујовић",
+    "author_latn": "Jovan Žujović",
+    "birth": "1856",
+    "death": "1936",
+    "title_sr": "Планина од Е. Реклиа",
+    "title_latn": "Planina od E. Reklia",
+    "title_en": "Élisée Reclus: The Mountain",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n247/mode/1up",
+    "tier": "Natural sciences",
+    "category": "Natural sciences",
+    "category_en": "Natural sciences",
+    "category_latn": "Prirodne nauke",
+    "category_sr": "Природне науке",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n247/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. II, св. 3 (1901-05-01), стр. 236–238.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. II, св. 3 (1901-05-01), стр. 236–238.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. II, no. 3 (1901-05-01, printed date), pp. 236–238.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n247/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n247/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n247/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1936. Historical transcription; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution",
+    "reading_scope_sr": "Целовит изворни прилог",
+    "filename": "corpus/sr/T489.txt",
+    "sr_path": "corpus/sr/T489.txt",
+    "en_path": "corpus/en/T489.txt",
+    "words": 523,
+    "chars": 2985,
+    "bytes": 5353,
+    "sha256": "01e40caac774010c34f8f28b13bd59f8d4e7cc6a6a84959cdbb884412e3082a8",
+    "source_sha256": "01e40caac774010c34f8f28b13bd59f8d4e7cc6a6a84959cdbb884412e3082a8",
+    "translation_source_sha256": "01e40caac774010c34f8f28b13bd59f8d4e7cc6a6a84959cdbb884412e3082a8",
+    "translation_sha256": "d0eafd1cee63e15bc5ff04b710b21ddb77fad6e10f97f6616a0d571cb021c5e1",
+    "en_sha256": "d0eafd1cee63e15bc5ff04b710b21ddb77fad6e10f97f6616a0d571cb021c5e1",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "Е. Рекли",
+        "note": "Елизе Рекли (1830–1905), француски географ и анархистички мислилац; његова Histoire d’une montagne објављена је 1880."
+      },
+      {
+        "term": "Хецелову",
+        "note": "Пјер-Жил Ецел (Pierre-Jules Hetzel, 1814–1886), француски издавач познат по образовним издањима за младе."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "É. Reclus",
+        "note": "Élisée Reclus (1830–1905), French geographer and anarchist thinker; Histoire d’une montagne was published in 1880."
+      },
+      {
+        "term": "Hetzel's",
+        "note": "Pierre-Jules Hetzel (1814–1886), French publisher known for educational books for younger readers."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n7/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-03-081",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-03-081",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ],
+    "acta_id": "skg-1901-02-03-081",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-03-081",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-03-081",
+    "canonical_candidate_id": "acta:skg-1901-02-03-081",
+    "related_editions": [],
+    "source_actual_pages": [
+      236,
+      237,
+      238
+    ],
+    "source_printed_date": "1901-05-01",
+    "source_date_basis": "printed date; not calendar-converted"
+  },
+  {
+    "id": "T490",
+    "author_sr": "Момчило Нинчић",
+    "author_latn": "Momčilo Ninčić",
+    "birth": 1876,
+    "death": 1949,
+    "title_sr": "Историја политичке економије од Џона К. Ингрема",
+    "title_latn": "Istorija političke ekonomije od Džona K. Ingrema",
+    "title_en": "John K. Ingram: A History of Political Economy",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n401/mode/1up",
+    "tier": "Economics",
+    "category": "Economics",
+    "category_en": "Economics",
+    "category_latn": "Ekonomija",
+    "category_sr": "Економија",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n401/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 390–391.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 390–391.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. II, no. 5 (1901-06-01, printed date), pp. 390–391.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n401/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n401/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n401/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1949. Historical transcription; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution",
+    "reading_scope_sr": "Целовит изворни прилог",
+    "filename": "corpus/sr/T490.txt",
+    "sr_path": "corpus/sr/T490.txt",
+    "en_path": "corpus/en/T490.txt",
+    "words": 413,
+    "chars": 2655,
+    "bytes": 4819,
+    "sha256": "056af9990d156b8cb2ddadf4e018b692e3a6c2bd52f4d5ae711d1c34566db2e6",
+    "source_sha256": "056af9990d156b8cb2ddadf4e018b692e3a6c2bd52f4d5ae711d1c34566db2e6",
+    "translation_source_sha256": "056af9990d156b8cb2ddadf4e018b692e3a6c2bd52f4d5ae711d1c34566db2e6",
+    "translation_sha256": "72a644b190efd3ae5b6b5c6d862ec5fcbfc70cb5e4dda41897b5bf4307bda25c",
+    "en_sha256": "72a644b190efd3ae5b6b5c6d862ec5fcbfc70cb5e4dda41897b5bf4307bda25c",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "Велике Школе",
+        "note": "Велика школа у Београду је претходница Универзитета у Београду, основаног 1905. године."
+      },
+      {
+        "term": "Ингремово дело",
+        "note": "Џон Келс Инграм (1823–1907), ирски економиста и историчар економске мисли; A History of Political Economy објавио је 1888."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Higher School",
+        "note": "Belgrade’s Higher School was the predecessor of the University of Belgrade, established in 1905."
+      },
+      {
+        "term": "Ingram's work",
+        "note": "John Kells Ingram (1823–1907), Irish economist and historian of economic thought, published A History of Political Economy in 1888."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-05-105",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-05-105",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ],
+    "acta_id": "skg-1901-02-05-105",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-05-105",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-05-105",
+    "canonical_candidate_id": "acta:skg-1901-02-05-105",
+    "related_editions": [],
+    "source_actual_pages": [
+      390,
+      391
+    ],
+    "source_printed_date": "1901-06-01",
+    "source_date_basis": "printed date; not calendar-converted"
+  },
+  {
+    "id": "T491",
+    "author_sr": "Павле Поповић",
+    "author_latn": "Pavle Popović",
+    "birth": "1868",
+    "death": "1939",
+    "title_sr": "Моћ љубави од Душана Николића",
+    "title_latn": "Moć ljubavi od Dušana Nikolića",
+    "title_en": "Dušan Nikolić: The Power of Love",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n83/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n83/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. III, св. 1 (1901-07-01), стр. 72–73.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. III, св. 1 (1901-07-01), стр. 72–73.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. III, no. 1 (1901-07-01, printed date), pp. 72–73.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n83/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n83/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n83/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1939. Historical transcription; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution",
+    "reading_scope_sr": "Целовит изворни прилог",
+    "filename": "corpus/sr/T491.txt",
+    "sr_path": "corpus/sr/T491.txt",
+    "en_path": "corpus/en/T491.txt",
+    "words": 539,
+    "chars": 3021,
+    "bytes": 5407,
+    "sha256": "a9a16bf14d1ddf33f8f1c1cf582a914681b2f30d727b520c4191b880c30922ef",
+    "source_sha256": "a9a16bf14d1ddf33f8f1c1cf582a914681b2f30d727b520c4191b880c30922ef",
+    "translation_source_sha256": "a9a16bf14d1ddf33f8f1c1cf582a914681b2f30d727b520c4191b880c30922ef",
+    "translation_sha256": "63118046a27401a178ad523fe794ae2989b3a88f242644f34738db09db5be4e7",
+    "en_sha256": "63118046a27401a178ad523fe794ae2989b3a88f242644f34738db09db5be4e7",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "слику",
+        "note": "„Слик” је овде старији књижевнотеоријски назив за риму, а „слику” датив којим писац означава жртвовање смисла рими."
+      },
+      {
+        "term": "Дични Змају",
+        "note": "Јован Јовановић Змај (1833–1904), српски песник кога рецензирани писац у стиху помиње."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "rhyme",
+        "note": "The Serbian noun slik is an older literary term for rhyme. The review criticises artificial Serbian rhymes, so the actual forms are retained in the English discussion; the quoted verses are translated for meaning rather than assigned invented English rhymes."
+      },
+      {
+        "term": "Worthy Zmaj",
+        "note": "Jovan Jovanović Zmaj (1833–1904), the Serbian poet mentioned in Nikolić’s quoted verse."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n6/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-03-01-130",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-03-01-130",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ],
+    "acta_id": "skg-1901-03-01-130",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-03-01-130",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-03-01-130",
+    "canonical_candidate_id": "acta:skg-1901-03-01-130",
+    "related_editions": [],
+    "source_actual_pages": [
+      72,
+      73
+    ],
+    "source_printed_date": "1901-07-01",
+    "source_date_basis": "printed date; not calendar-converted"
   }
 ]
