@@ -4301,7 +4301,19 @@
       "extract_note_sr": "Превод кратког одломка из наведеног извора.",
       "extract_note_en": "English translation of a short extract from the cited source."
     },
-    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Svetolik_Radovanovi%C4%87.jpg"
+    "portrait_source_url": "https://commons.wikimedia.org/wiki/File:Svetolik_Radovanovi%C4%87.jpg",
+    "portrait_path": "art/authors/svetolik-radovanovic.jpg",
+    "portrait_blob_sha": "65e1ab52643081e42bc351e7ad07b49ccccf7e83",
+    "portrait_sha256": "50b3b6d344deabe26839e5ce4f665714b486825eb1da79446f93a587c0fb3124",
+    "portrait_credit_sr": "Завичајни музеј Алексинац, фотографија пре 1928. године.",
+    "portrait_credit_en": "Museum of Aleksinac, photograph before 1928.",
+    "portrait_license": "CC BY 3.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "portrait_changes_sr": "Без измена.",
+    "portrait_changes_en": "Unaltered.",
+    "portrait_rights_verified": "CC BY 3.0 museum permission confirmed by Wikimedia VRT ticket #2014053010008632 on exact file page",
+    "portrait_kind": "portrait",
+    "portrait_reference_url": "https://commons.wikimedia.org/wiki/File:Svetolik_Radovanovi%C4%87.jpg"
   },
   {
     "author": "Svetozar Marković",
