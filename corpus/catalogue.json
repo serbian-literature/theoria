@@ -51332,21 +51332,110 @@
     "rights_sr": "Историјски ауторски текст; без савремених редакторских прилога. Препис: сарадници Викизворника, CC BY-SA 4.0.",
     "filename": "01 Full texts/Јован Бошковић — О народности и о неговању српске народности наставом и васпитањем.txt",
     "sr_path": "corpus/sr/T367.txt",
-    "en_path": null,
+    "en_path": "corpus/en/T367.txt",
     "words": 10504,
     "chars": 64677,
     "bytes": 115955,
     "sha256": "c08bb064317737c2077e004c6a6cf45279dc968ea20bc4280d7cab2a307da096",
     "source_sha256": "c08bb064317737c2077e004c6a6cf45279dc968ea20bc4280d7cab2a307da096",
-    "translation_status": "not_started",
-    "notes_sr": [],
-    "notes_en": [],
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "св. Саве",
+        "note": "Свети Сава поштује се као први српски архиепископ и заштитник просвете. Беседа је одржана на његов празник 1887. у београдској Великој школи, која је 1905. постала Универзитет.",
+        "source_url": "https://www.bg.ac.rs/wp-content/uploads/2024/04/StatutUni_eng.pdf#page=4"
+      },
+      {
+        "term": "686",
+        "note": "У извору стоји 686, док се потом 637. наводи као друга година по доласку. Противречност је задржана без неутемељене исправке. За датум аутокефалности Српске цркве данас се узима 1219, а не 1222. наведена у овом пасусу.",
+        "source_url": "https://spc.rs/en/saint-sava-first-serbian-archbishop-and-enlightener-2/"
+      },
+      {
+        "term": "868 у Моравску",
+        "note": "Мисија Ћирила и Методија у Великој Моравској обично се датира у 863, док се 868. односи на њихов боравак у Риму. Бошковић у овом одељку следи спис А. И. Живног из 1886, што сам наводи у трећој напомени.",
+        "source_url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html"
+      },
+      {
+        "term": "1512",
+        "note": "Фортунијево дело Regole grammaticali della volgar lingua, прва штампана граматика италијанског, објављено је у Анкони 1516. Година 1512. задржана је како стоји у извору.",
+        "source_url": "https://www.treccani.it/enciclopedia/giovanni-francesco-fortunio/"
+      },
+      {
+        "term": "Бартуо Кашић",
+        "note": "Бартол Кашић, језуита са Пага, објавио је Institutionum linguae illyricae libri duo у Риму 1604. Историјски назив „илирски“ овде означава јужнословенски језик који описује, а не језик античких Илира.",
+        "source_url": "https://enciklopedija.hr/clanak/kasic-bartol"
+      },
+      {
+        "term": "Иван Филип Вездин",
+        "note": "Филип Иван Вездин, градишћански Хрват познат под монашким именом Paulinus a Sancto Bartholomaeo, објавио је прву штампану граматику санскрта у Риму 1790.",
+        "source_url": "https://enciklopedija.hr/clanak/sanskrt"
+      },
+      {
+        "term": "Митров дан",
+        "note": "Митровдан, празник Светог Димитрија, пада 26. октобра по јулијанском календару (7. новембра по грегоријанском у Вуково доба). САНУ наводи 26. октобар 1787. као историјски датум Вуковог рођења.",
+        "source_url": "https://www.sanu.ac.rs/en/member/karadzic-vuk/"
+      },
+      {
+        "term": "Даничићев",
+        "note": "Ђура Даничић (1825–1882) допринео је утемељивању Вукове правописне реформе филолошким радом, нарочито полемиком из 1847. и Малом српском граматиком из 1850.",
+        "source_url": "https://www.sanu.ac.rs/en/the-year-of-academician-djura-danicic/"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Saint Sava",
+        "note": "Saint Sava is honoured as the first Serbian archbishop and as a patron of education. This 1887 address at the Belgrade Great School was delivered on his feast day. The school became the University of Belgrade in 1905.",
+        "source_url": "https://www.bg.ac.rs/wp-content/uploads/2024/04/StatutUni_eng.pdf#page=4"
+      },
+      {
+        "term": "in 686",
+        "note": "The source gives 686 here, but describes 637 as the second year after the arrival. This internal chronological contradiction is retained rather than silently corrected. The standard date of Serbian Church autocephaly is 1219, not the 1222 given later in this paragraph.",
+        "source_url": "https://spc.rs/en/saint-sava-first-serbian-archbishop-and-enlightener-2/"
+      },
+      {
+        "term": "in 868 for Moravia",
+        "note": "The mission of Cyril and Methodius to Great Moravia conventionally dates to 863; 868 concerns their visit to Rome. Bošković explicitly follows an 1886 account by A. I. Živni in this section, as his third note states.",
+        "source_url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html"
+      },
+      {
+        "term": "1512",
+        "note": "Fortunio’s Regole grammaticali della volgar lingua, the first printed Italian grammar, was published at Ancona in 1516. The 1512 date is retained as in the source.",
+        "source_url": "https://www.treccani.it/enciclopedia/giovanni-francesco-fortunio/"
+      },
+      {
+        "term": "Bartol Kašić",
+        "note": "Kašić, a Jesuit from the island of Pag, published Institutionum linguae illyricae libri duo in Rome in 1604. The historical expression ‘Illyrian’ here denotes the South Slavic language described, rather than ancient Illyrian.",
+        "source_url": "https://enciklopedija.hr/clanak/kasic-bartol"
+      },
+      {
+        "term": "Ivan Filip Vesdin",
+        "note": "Filip Ivan Vesdin, a Burgenland Croat also known as Paulinus a Sancto Bartholomaeo, published the first printed Sanskrit grammar in Rome in 1790.",
+        "source_url": "https://enciklopedija.hr/clanak/sanskrt"
+      },
+      {
+        "term": "Saint Demetrius's Day",
+        "note": "Mitrovdan, the feast of Saint Demetrius, falls on 26 October in the Julian calendar, equivalent to 7 November Gregorian in Vuk's lifetime. The Serbian Academy records his birth on 26 October 1787.",
+        "source_url": "https://www.sanu.ac.rs/en/member/karadzic-vuk/"
+      },
+      {
+        "term": "Daničić",
+        "note": "Đura Daničić (1825–1882) helped establish Karadžić’s orthographic reform through his philological research, notably his 1847 polemic and the 1850 Little Serbian Grammar.",
+        "source_url": "https://www.sanu.ac.rs/en/the-year-of-academician-djura-danicic/"
+      }
+    ],
     "ocr_uncertain": true,
     "historical_script": false,
     "facsimile_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
     "category_en": "Social and political theory",
     "category_latn": "Društvena i politička teorija",
-    "category_sr": "Друштвена и политичка теорија"
+    "category_sr": "Друштвена и политичка теорија",
+    "translation_source_sha256": "c08bb064317737c2077e004c6a6cf45279dc968ea20bc4280d7cab2a307da096",
+    "translation_sha256": "79d24fe87b2c8332fcf8c208e41a4c06881cfc8a2f0cb67f7574d0df5c2d7367",
+    "en_sha256": "79d24fe87b2c8332fcf8c208e41a4c06881cfc8a2f0cb67f7574d0df5c2d7367",
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026), including 135 source blocks and all 19 original notes; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод: ChatGPT (2026), свих 135 блокова и 19 изворних напомена; без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026)."
   },
   {
     "id": "T368",
@@ -64075,5 +64164,321 @@
     ],
     "poesia_collection_id": "PC-e057f4eb0dde",
     "en_sha256": "c9005372182b2e4e45f979e18ae18f6b60a10c5a1d9713a5cfbcca02cc3f0497"
+  },
+  {
+    "id": "T495",
+    "author_sr": "Василије Ђерић",
+    "author_latn": "Vasilije Đerić",
+    "birth": 1867,
+    "death": 1931,
+    "title_sr": "Латинско-хрватски рјечник за школе",
+    "title_latn": "Latinsko-hrvatski rječnik za škole",
+    "title_en": "Mirko Divković: Latin–Croatian Dictionary for Schools",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
+    "tier": "Philology",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 391–393.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 391–393.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. II, no. 5 (1901-06-01, printed date), pp. 391–393.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1931. Historical transcription; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution",
+    "reading_scope_sr": "Целовит изворни прилог",
+    "filename": "corpus/sr/T495.txt",
+    "sr_path": "corpus/sr/T495.txt",
+    "en_path": "corpus/en/T495.txt",
+    "words": 816,
+    "chars": 4703,
+    "bytes": 7525,
+    "sha256": "978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2",
+    "source_sha256": "978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2",
+    "translation_source_sha256": "978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2",
+    "translation_sha256": "d506974bafea688704c5af816139ef9041da0122bb66b15ff809596dbe6ad9cf",
+    "en_sha256": "d506974bafea688704c5af816139ef9041da0122bb66b15ff809596dbe6ad9cf",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "Алцибијад",
+        "note": "У преводу су задржани транслитеровани облици које Ђерић критикује; наметање уобичајених енглеских облика имена прикрило би разлике у транскрипцији о којима расправља."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Alcibijad",
+        "note": "The contrasting name forms criticised by Đerić have been transliterated rather than replaced by conventional English spellings, since doing so would conceal the orthographic differences under discussion."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-05-106",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-05-106",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ],
+    "acta_id": "skg-1901-02-05-106",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-05-106",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-05-106",
+    "canonical_candidate_id": "acta:skg-1901-02-05-106",
+    "related_editions": [],
+    "source_actual_pages": [
+      391,
+      392,
+      393
+    ],
+    "source_printed_date": "1901-06-01",
+    "source_date_basis": "printed date; not calendar-converted"
+  },
+  {
+    "id": "T496",
+    "author_sr": "Станоје Станојевић",
+    "author_latn": "Stanoje Stanojević",
+    "birth": "1874",
+    "death": "1937",
+    "title_sr": "Додатак Поменику од 1888 од М. Ђ. Милићевића",
+    "title_latn": "Dodatak Pomeniku od 1888 od M. Đ. Milićevića",
+    "title_en": "Milan Đ. Milićević: Supplement to the Memorial Book of 1888",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 454–461.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 454–461.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. II, no. 6 (1901-06-16, printed date), pp. 454–461.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1937. Historical transcription; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution",
+    "reading_scope_sr": "Целовит изворни прилог",
+    "filename": "corpus/sr/T496.txt",
+    "sr_path": "corpus/sr/T496.txt",
+    "en_path": "corpus/en/T496.txt",
+    "words": 2146,
+    "chars": 12113,
+    "bytes": 21687,
+    "sha256": "3f27592c5abb12336e152de8e4b70c383f2f2bf3f7a93260530ae367e57cf259",
+    "source_sha256": "3f27592c5abb12336e152de8e4b70c383f2f2bf3f7a93260530ae367e57cf259",
+    "translation_source_sha256": "3f27592c5abb12336e152de8e4b70c383f2f2bf3f7a93260530ae367e57cf259",
+    "translation_sha256": "774418b731e95146cb01a81bb43d6ca0d9efaa02b18288a0a5c0012555edef2e",
+    "en_sha256": "774418b731e95146cb01a81bb43d6ca0d9efaa02b18288a0a5c0012555edef2e",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "каиме",
+        "note": "Каиме: османске папирне новчанице; ажија је разлика између вредности новца у различитим облицима, овде златног и папирног."
+      },
+      {
+        "term": "где је слава, ту је Србин",
+        "note": "Слава је породично обележавање светитеља заштитника у српској православној традицији."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "kaime",
+        "note": "Kaime: Ottoman paper notes; the premium (agio) is the difference in value between forms of currency, here gold and paper money."
+      },
+      {
+        "term": "where there is slava, there is a Serb",
+        "note": "Slava is the Serbian Orthodox tradition of a family’s annual celebration of its patron saint."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n9/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-06-114",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-06-114",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ],
+    "acta_id": "skg-1901-02-06-114",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-06-114",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-06-114",
+    "canonical_candidate_id": "acta:skg-1901-02-06-114",
+    "related_editions": [],
+    "source_actual_pages": [
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461
+    ],
+    "source_printed_date": "1901-06-16",
+    "source_date_basis": "printed date; not calendar-converted"
+  },
+  {
+    "id": "T497",
+    "author_sr": "Јеремија Живановић",
+    "author_latn": "Jeremija Živanović",
+    "birth": 1874,
+    "death": 1940,
+    "title_sr": "Туђински бисер од Вој. Ј. Илића",
+    "title_latn": "Tuđinski biser od Voj. J. Ilića",
+    "title_en": "Voj. J. Ilić: Foreign Pearls",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. III, св. 5 (1901-09-01), стр. 397–400.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. III, св. 5 (1901-09-01), стр. 397–400.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. III, no. 5 (1901-09-01, printed date), pp. 397–400.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1940. Historical transcription; no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution",
+    "reading_scope_sr": "Целовит изворни прилог",
+    "filename": "corpus/sr/T497.txt",
+    "sr_path": "corpus/sr/T497.txt",
+    "en_path": "corpus/en/T497.txt",
+    "words": 951,
+    "chars": 5297,
+    "bytes": 9223,
+    "sha256": "1b7eeed2e61341a5d314f08be8ec60c69d9ebf2249fac38318f21ce7b238d7cd",
+    "source_sha256": "1b7eeed2e61341a5d314f08be8ec60c69d9ebf2249fac38318f21ce7b238d7cd",
+    "translation_source_sha256": "1b7eeed2e61341a5d314f08be8ec60c69d9ebf2249fac38318f21ce7b238d7cd",
+    "translation_sha256": "555b22a62b6c11e267002da106d9fc58faa4888a2097478cd2087c62c1ff64e7",
+    "en_sha256": "555b22a62b6c11e267002da106d9fc58faa4888a2097478cd2087c62c1ff64e7",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "notes_sr": [
+      {
+        "term": "Nacht — Macht",
+        "note": "Немачки пар речи значи „ноћ — моћ”, па се његово значење и рима случајно подударају са српским паром."
+      },
+      {
+        "term": "упокојенога Војислава Ј. Илића",
+        "note": "Критичар разликује преводиоца од ранијег песника Војислава Илића (1860–1894), с којим је по имену и потпису могао бити замењен."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Nacht — Macht",
+        "note": "The German words mean “night — might”: their meanings and rhyme happen to correspond to the Serbian noć — moć. Serbian examples are translated semantically rather than artificially rhymed, so the reviewer’s observations remain intelligible."
+      },
+      {
+        "term": "late Vojislav J. Ilić",
+        "note": "The reviewer distinguishes the translator from the earlier poet Vojislav Ilić (1860–1894), with whom he could be confused because of their similar names and signature."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n8/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-03-05-173",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-03-05-173",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ],
+    "acta_id": "skg-1901-03-05-173",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-03-05-173",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-03-05-173",
+    "canonical_candidate_id": "acta:skg-1901-03-05-173",
+    "related_editions": [],
+    "source_actual_pages": [
+      397,
+      398,
+      399,
+      400
+    ],
+    "source_printed_date": "1901-09-01",
+    "source_date_basis": "printed date; not calendar-converted"
   }
 ]

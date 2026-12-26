@@ -1532,6 +1532,33 @@
     "portrait_license_url": "https://creativecommons.org/licenses/by-sa/3.0/rs/"
   },
   {
+    "author": "Jeremija Živanović",
+    "birth": "1874",
+    "death": "1940",
+    "lifespan_source_url": "https://www.ubnt.ni.ac.rs/legacy/images/pdf/digitalna%20biblioteka/pdf/Digitalna_Biblioteka/DGB_00050_Gradina_J_Zivanovic.pdf#page=13",
+    "biography_links": [
+      {
+        "url": "https://www.ubnt.ni.ac.rs/legacy/images/pdf/digitalna%20biblioteka/pdf/Digitalna_Biblioteka/DGB_00050_Gradina_J_Zivanovic.pdf#page=13",
+        "label_sr": "Универзитетска библиотека „Никола Тесла“, Ниш",
+        "label_en": "Универзитетска библиотека „Никола Тесла“, Ниш"
+      }
+    ],
+    "biography_sr": {
+      "text": "Покретач је и главни сарадник часописа „Градина“ (1900–1901), и покретач идеје о изградњи зграде Народног позоришта у Нишу.",
+      "source_url": "https://www.ubnt.ni.ac.rs/legacy/images/pdf/digitalna%20biblioteka/pdf/Digitalna_Biblioteka/DGB_00050_Gradina_J_Zivanovic.pdf#page=13",
+      "source_label": "Универзитетска библиотека „Никола Тесла“, Ниш",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Founder and principal contributor to the journal Gradina (1900–1901), and initiator of the project to construct the National Theatre building in Niš.",
+      "source_url": "https://www.ubnt.ni.ac.rs/legacy/images/pdf/digitalna%20biblioteka/pdf/Digitalna_Biblioteka/DGB_00050_Gradina_J_Zivanovic.pdf#page=13",
+      "source_label": "Универзитетска библиотека „Никола Тесла“, Ниш",
+      "lang": "en",
+      "excerpt": true
+    }
+  },
+  {
     "author": "Jevto Dedijer",
     "birth": "1880",
     "death": "1918",
@@ -4522,6 +4549,33 @@
       "excerpt": true,
       "extract_note_sr": "Odabrana dva pasusa iz navedenog izvora, bez viki-formatiranja.",
       "extract_note_en": "Two selected paragraphs from the cited source, without wiki markup."
+    }
+  },
+  {
+    "author": "Vasilije Đerić",
+    "birth": "1867",
+    "death": "1931",
+    "lifespan_source_url": "https://pseudonimi.unilib.rs/pregled/auth-31087463",
+    "biography_links": [
+      {
+        "url": "https://pseudonimi.unilib.rs/pregled/auth-31087463",
+        "label_sr": "Универзитетска библиотека „Светозар Марковић“",
+        "label_en": "Универзитетска библиотека „Светозар Марковић“"
+      }
+    ],
+    "biography_sr": {
+      "text": "Српски филолог и етнограф. Студирао је славистику и класичне науке у Загребу и Бечу где је докторирао 1898.",
+      "source_url": "https://pseudonimi.unilib.rs/pregled/auth-31087463",
+      "source_label": "Универзитетска библиотека „Светозар Марковић“",
+      "lang": "sr",
+      "excerpt": true
+    },
+    "biography_en": {
+      "text": "Serbian philologist and ethnographer. He studied Slavic studies and classics in Zagreb and Vienna, where he received his doctorate in 1898.",
+      "source_url": "https://pseudonimi.unilib.rs/pregled/auth-31087463",
+      "source_label": "Универзитетска библиотека „Светозар Марковић“",
+      "lang": "en",
+      "excerpt": true
     }
   },
   {
