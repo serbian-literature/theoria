@@ -1,0 +1,113 @@
+{
+  "source_pdf": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/12.pdf",
+  "scan_sha256": "eaccd1065c4eb5707b629fafdb0099d645997b88b09ea211f8070dcb9ec5b539",
+  "periodical_printed_pages": [
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316
+  ],
+  "scope": "PDF pages 2–9; p.316 only first four lines belonging to the preceding article; begins below author heading p.309. p.1 title leaf and p.316 section beginning Meccanica celeste are excluded.",
+  "page_note_anchors": {
+    "309": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "310": [
+      5,
+      6,
+      7
+    ],
+    "311": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "312": [
+      12,
+      13,
+      14
+    ],
+    "313": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "315": [
+      20,
+      21,
+      22
+    ]
+  },
+  "note_continuations": {
+    "4": [
+      309,
+      310
+    ],
+    "7": [
+      310,
+      311
+    ],
+    "11": [
+      311,
+      312
+    ],
+    "19": [
+      313,
+      314
+    ]
+  },
+  "data": {
+    "fr": {
+      "body_blocks": 14,
+      "body_words": 1524,
+      "notes_words": 2259,
+      "notes": 22,
+      "dest": "corpus/original/T506.fr.txt",
+      "sha256": "c7666b7149deede38c8e508b5d47bebbeb0e31e6a113a741e38c9df99a516f36",
+      "words": 3786,
+      "chars": 22185,
+      "bytes": 22984
+    },
+    "sr": {
+      "body_blocks": 14,
+      "body_words": 1202,
+      "notes_words": 1928,
+      "notes": 22,
+      "dest": "corpus/sr/T506.txt",
+      "sha256": "08987da096a6d2f71944c3b26ea7d510c676f42670b963ee8323351875a3cc3f",
+      "words": 3132,
+      "chars": 19749,
+      "bytes": 34473
+    },
+    "en": {
+      "body_blocks": 14,
+      "body_words": 1464,
+      "notes_words": 2226,
+      "notes": 22,
+      "dest": "corpus/en/T506.txt",
+      "sha256": "1f2f6d39da3e9c778633b22a07b4114c1f8b168bb1e1d4a02d35d4a02606d203",
+      "words": 3692,
+      "chars": 21677,
+      "bytes": 22049
+    }
+  },
+  "rights_evidence": {
+    "author_died_1954": "https://www.sanu.ac.rs/en/commemorating-the-150th-anniversary-of-the-birth-of-academician-branislav-petronijevic/",
+    "serbian_law_life_plus_70": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "institutional_publication_description": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic_sr.php",
+    "institutional_scholarship_context": "https://www.mi.sanu.ac.rs/novi_sajt/publications/veroneze.php",
+    "us_copyright_duration": "https://copyright.gov/what-is-copyright/"
+  },
+  "notation": "Unicode ω, ∞, ±, ×, ², ³, ⁴; inline division a/b and parentheses for nested superscripts. Mid-page line breaks removed, original section and paragraph sequence restored. Note numbers recur on printed pages and are renumbered 1–22; note references match in all three languages. Formula sequence dots follow print as separators, not multiplication. Historical wording and typographic variants retained where clear.",
+  "human_review": "No independent human review."
+}
