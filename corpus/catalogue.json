@@ -64987,5 +64987,106 @@
         "label_en": "Textual dossier"
       }
     ]
+  },
+  {
+    "id": "T502",
+    "author_sr": "Недељко Кошанин",
+    "author_latn": "Nedeljko Košanin",
+    "birth": 1874,
+    "death": 1934,
+    "title_sr": "Порекло човека од Ернеста Хекела",
+    "title_latn": "Poreklo čoveka od Ernesta Hekela",
+    "title_en": "The Origin of Man by Ernst Haeckel",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
+    "tier": "Scientific theory",
+    "category": "Natural sciences",
+    "category_en": "Natural sciences",
+    "category_latn": "Prirodne nauke",
+    "category_sr": "Природне науке",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; author signature and actual page boundaries collated against 1901 print.",
+    "status_sr": "Целовит прилог из часописа; потпис аутора и стварни опсег страница проверени у штампаном издању из 1901.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. IV, св. 1 (1901-10-01), стр. 79–80.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. IV, св. 1 (1901-10-01), стр. 79–80.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. IV, no. 1 (1901-10-01, printed date), pp. 79–80.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1901; author died 1934. Historical transcription, no modern editorial additions.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete original contribution; printed signature verified; actual pp. 79–80 correct the misleading printed contents entry.",
+    "reading_scope_sr": "Целовит изворни прилог; проверени потпис аутора и странице 79–80, у садржају издања погрешно назначена стр. 73.",
+    "filename": "corpus/sr/T502.txt",
+    "sr_path": "corpus/sr/T502.txt",
+    "en_path": "corpus/en/T502.txt",
+    "words": 199,
+    "chars": 1338,
+    "bytes": 2427,
+    "sha256": "65b8dfacd1c7b974a306ef2cf0b03b5c64c8c99f23dd4dc702f82cec8e7ae8ff",
+    "source_sha256": "65b8dfacd1c7b974a306ef2cf0b03b5c64c8c99f23dd4dc702f82cec8e7ae8ff",
+    "translation_source_sha256": "65b8dfacd1c7b974a306ef2cf0b03b5c64c8c99f23dd4dc702f82cec8e7ae8ff",
+    "translation_sha256": "5b264b304adcf1fe3dfad78b25e840f50d713fa57d98fd6458ed533fd4b292bf",
+    "en_sha256": "5b264b304adcf1fe3dfad78b25e840f50d713fa57d98fd6458ed533fd4b292bf",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), collated Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n6/mode/1up",
+    "acta_id": "skg-1901-04-01-192",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-04-01-192",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-04-01-192",
+    "canonical_candidate_id": "acta:skg-1901-04-01-192",
+    "source_printed_date": "1901-10-01",
+    "source_date_basis": "printed date; not calendar-converted",
+    "acta_source_sr_sha256": "65b8dfacd1c7b974a306ef2cf0b03b5c64c8c99f23dd4dc702f82cec8e7ae8ff",
+    "acta_source_en_sha256": "5b264b304adcf1fe3dfad78b25e840f50d713fa57d98fd6458ed533fd4b292bf",
+    "notes_sr": [
+      {
+        "term": "највишим мајмунима",
+        "note": "Историјска формулација с почетка XX века. Савремена еволуциона биологија утврђује заједничке претке људи и данашњих човеколиких мајмуна; данашњи мајмуни нису преци човека.",
+        "source_url": "https://humanorigins.si.edu/education/frequently-asked-questions"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "highest apes",
+        "note": "The author describes the early twentieth-century account of evolution. Modern evolutionary biology identifies common ancestors of humans and other living apes rather than treating present-day apes as ancestors of humans.",
+        "source_url": "https://humanorigins.si.edu/education/frequently-asked-questions"
+      }
+    ],
+    "source_actual_pages": [
+      79,
+      80
+    ],
+    "related_editions": [],
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-04-01-192",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://serbian-literature.github.io/philology/#acta/skg-1901-04-01-192",
+        "label_sr": "Текстолошки картон",
+        "label_en": "Textual dossier"
+      }
+    ]
   }
 ]
