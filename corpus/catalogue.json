@@ -36720,8 +36720,8 @@
     "bytes": 41161,
     "sha256": "9e79f91c5c515ee41cd4a6a873959912f4071024cb635b26073ee53928849fe4",
     "sr_path": "corpus/sr/T139.txt",
-    "en_path": null,
-    "translation_status": "not_started",
+    "en_path": "corpus/en/T139.txt",
+    "translation_status": "complete",
     "source_sha256": "ab043855efeca3ef425ac53b5890d8b425786e80ada9495a5a57c60405b694b0",
     "editorial_status": "initial_formatting_pass",
     "editorial_note": "Whitespace, explicit acquisition page markers, and unequivocal redundant title/page artifacts normalized. Printed source collation and prose reflow still pending for OCR.",
@@ -36757,7 +36757,49 @@
     "source_colophon_display_en": "Belgrade, 1912, published by the Christian Fellowship of University of Belgrade students.",
     "category_en": "Folklore, myth, religious theory",
     "category_latn": "Folklor, mit i teorija religije",
-    "category_sr": "Фолклор, мит и теорија религије"
+    "category_sr": "Фолклор, мит и теорија религије",
+    "title_en": "On Reading the Bible",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_source_sha256": "9e79f91c5c515ee41cd4a6a873959912f4071024cb635b26073ee53928849fe4",
+    "translation_source_raw_sha256": "ab043855efeca3ef425ac53b5890d8b425786e80ada9495a5a57c60405b694b0",
+    "translation_sha256": "7f625cb423a9632851b0cc37218364fab8b914c9fe48dd0586a38beb30352b36",
+    "en_sha256": "7f625cb423a9632851b0cc37218364fab8b914c9fe48dd0586a38beb30352b36",
+    "translation_word_count": 4206,
+    "translation_paragraph_count": 25,
+    "translation_scope": "complete_authorial_text_and_notes",
+    "unabridged": true,
+    "human_reviewed": false,
+    "translation_credit_en": "English machine translation by ChatGPT (2026); not independently human-reviewed.",
+    "translation_credit_sr": "Машински превод на енглески: ChatGPT (2026); без независне људске редактуре.",
+    "translation_attribution": "Complete original 1912 lecture translated by ChatGPT (2026), including the author’s note and publication colophon; no independent human review.",
+    "translation_attribution_sr": "Целовит текст предавања објављеног 1912. године у машинском преводу ChatGPT-а (2026), са ауторовом напоменом и подацима о издању; без независне људске редактуре.",
+    "translation_quality_note": "The source is a page-block transcription. English joins page-break sentence fragments and restores prose paragraphs; the original note is anchored and moved to the end. All authorial content retained. Source text SHA-256 refers to current readable file, raw acquisition hash remains separate.",
+    "ocr_uncertain": true,
+    "notes_en": [
+      {
+        "term": "Christian Fellowship of University Students",
+        "note": "The lecture was given on 21 November 1911 in Belgrade, in the context of the international student Christian movement (the World Student Christian Federation). It was published in 1912."
+      },
+      {
+        "term": "Old Testament",
+        "note": "The lecture reflects comparative religion and biblical criticism as practised in 1912. Its sweeping historical claims about ancient religions and religious communities are the author’s period views, not modern scholarly consensus."
+      },
+      {
+        "term": "George Smith",
+        "note": "Smith (1840–1876), a British Museum scholar and early Assyriologist, announced his discovery of the Babylonian flood narrative in 1872. The account is now identified with Tablet XI of the Epic of Gilgamesh."
+      },
+      {
+        "term": "Greek vernacular dialect",
+        "note": "The common Greek language of the Hellenistic and Roman periods is usually called Koine Greek; the non-literary papyri were central to demonstrating the everyday character of much New Testament Greek."
+      }
+    ],
+    "notes_sr": [
+      {
+        "term": "George",
+        "note": "Џорџ Смит (1840–1876), асириолог Британског музеја, саопштио је 1872. откриће вавилонске приче о потопу, данас познате као део XI таблице Епа о Гилгамешу."
+      }
+    ]
   },
   {
     "id": "T169",
