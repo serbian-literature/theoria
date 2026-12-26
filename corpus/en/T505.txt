@@ -1,0 +1,110 @@
+As is well known, the periodic system of the chemical elements, with which the scholar we are celebrating has also successfully concerned himself[1], was discovered almost simultaneously by the Russian chemist D. Mendeleev and the German chemist L. Meyer. But several years before them the Frenchman Chancourtois (1862) and the English chemist J. Newlands (1864) had already expressed the general idea of the periodicity of the chemical elements arranged in order of their atomic weights.
+
+In my extensive, as yet unpublished study of Mendeleev and L. Meyer as simultaneous discoverers[2], I showed that Mendeleev should be considered the principal and L. Meyer the secondary discoverer of the periodic system.[3]
+
+The purpose of the following remarks is to show that Newlands cannot be regarded as a true discoverer, but only as a precursor in the discovery of the periodic system.
+
+The distinction between the precursor and the true discoverer of an idea consists in this: the true discoverer not only grasps the idea in its general significance, but defines and substantiates it precisely enough to derive particular conclusions from it that can be tested by experience. In the case of the precursor of an idea, however, it is expressed only in its general form, so that the derivation of individual conclusions from it is not yet possible (or not possible in a definite manner). In short, in the principal discoverer the idea is fruitful, whereas in the precursor it is still unfruitful.
+
+Immediately after the publication of Mendeleev’s last and definitive treatise on the periodic system (in Annalen der Chemie und Pharmacie, 1872), J. Newlands came forward with his claims concerning the discovery of the periodic system of the chemical elements.[4] Subsequently he emphasized his merits in this respect even more strongly: he claims not only to have discovered the system before Mendeleev and L. Meyer, but also to have drawn its most important consequences before them.[5] Here is what he says on this subject:
+
+„To sum up: I claim to have been the first to publish a list of the elements in the order of their atomic weight, and also the first to describe the periodic law, showing the existence of a simple relation between them when so arranged.
+
+I have applied this periodic law to the following among other subjects:
+
+1. Prediction of the atomic weight of missing elements, such as the missing element of the carbon group = 73, since termed eka-silicium by M. Mendelejeff.
+
+2. Predicting the atomic weight of an element whose atomic weight was then unknown, viz. that of indium.
+
+3. Selection of Cannizaro’s atomic weights, instead of those of Gerhardt, or the old system, which do not show a periodic law (Chemical News, vol. XIII, p. 113).
+
+4. Predicting that the revision of atomic weights, or the discovery of new elements, would not upset the harmony of the law — since illustrated by the case of vanadium.
+
+5. Explaining the existence of numerical relations between the atomic weights (Chemical News, vol. XIII, p. 130).
+
+6. Where two atomic weights were assigned to the same element, selecting that most in accordance with the periodic law: for instance, taking the atomic weight of beryllium as 9.4 instead of 14.
+
+7. Grouping certain elements so as to conform to the periodic law instead of adopting ordinary groups.
+
+8. Relation of the periodic law to physical properties — —“[6]
+
+In what follows I shall confine myself to examining the justification of: 1. Newlands’s claim that he was the first to publish a list of all the elements arranged according to their atomic weights; 2. his claim to have discovered the periodic system of the chemical elements before Mendeleev and L. Meyer; 3. his claim to have predicted the existence of unknown elements; and 4. his claim to have predicted the atomic weights of elements whose atomic weights were previously unknown. His other, less important claims will not be discussed here.
+
+The articles to which Newlands appeals in support of his claims are these:[7]
+
+1. „On relations among the equivalents“ (in „Chemical News“, vol. VII, p. 70, Feb. 7, 1863);
+
+2. „Relations between equivalents“ (in „Chemical News“, vol. X, p. 59, July 30, 1864);
+
+3. „On relations among the equivalents“ (ib. vol. X, p. 94, Aug. 20, 1864);
+
+4. „Equivalent of indium“ (ib. vol. X, p. 95, Aug. 20, 1864);
+
+5. „On the equivalent of indium“ (ib. vol. X, p. 240, Nov. 12, 1864);
+
+6. „On the law of octaves“ (ib. vol. XII, p. 83, Aug. 18, 1865);
+
+7. „On the cause of numerical relations among the equivalents“ (ib. vol. XII, p. 94, Aug. 25, 1865);
+
+8. „Extract from Report of Meeting of the Chemical Society, March 1, 1866“ (ib. vol. XIII, p. 113, March 9, 1866); and
+
+9. „On the Law of octaves“ (ib. vol. XIII, p. 130, March 16, 1866).
+
+As regards Newlands’s first claim, that he was the first to publish a list of all the elements arranged according to their atomic weights, it has long been known that the Frenchman Chancourtois did so before him.
+
+Newlands’s second claim, that he was the first discoverer of the periodic system, must be examined in greater detail. If the periodic law means only the general idea of periodicity, that is, the idea that elements with similar chemical and physical properties recur periodically in a series of elements arranged according to their atomic weights, then Newlands’s claim is justified insofar as he did indeed express this idea before Mendeleev and L. Meyer; but here too he was not the first, since Chancourtois had already pointed to that periodicity.
+
+That Newlands’s first treatise (of 7 February 1863) contains no trace of the general idea of the periodicity of the elements is tacitly acknowledged by Newlands himself, since he nowhere appeals to it to establish his priority. Indeed, in that treatise Newlands merely developed Dumas’s idea of triads further, applying it to all the elements (which he divides into nine groups).[8]
+
+But the idea of periodicity is just as little apparent in Newlands’s second treatise (of 30 July 1864), even though Newlands appeals to it. True, that treatise contains a list of all the elements arranged by their atomic weights, but, as Newlands himself explicitly emphasizes, he publishes that list only to show (contrary to one writer’s assertion) that there is no regularity among the atomic weights of consecutive elements. According to Newlands, such regularities are found only among the atomic weights of elements forming triads. Dividing all the elements into ten groups—a division incomparably more rational than the one published earlier—Newlands shows in the following table that each of these groups contains only one triad.
+
+[Table I, p. 291; transcription of columns.] Triad: Lowest Term | Mean | Highest.
+
+I. | | Li 7 | +17 = Mg 24 | Zn 65 | Cd 112 |
+II. | | B 11 | | | | Au 196
+III. | | C 12 | +16 = Si 28 | | Sn 118 |
+IV. | | N 14 | +17 = P 31 | As 75 | Sb 122 | +88 = Bi 210
+V. | | O 16 | +16 = S 32 | Se 79·5 | Te 129 | +70 = Os 199
+VI. | | F 19 | +16·5 = Cl 35·5 | Br 80 | I 127 |
+VII. | Li 7 | +16 = Na 23 | +16 = K 39 | Rb 85 | Cs 133 | +70 = Tl 203
+VIII. | Li 7 | +17 = Mg 24 | +16 = Ca 40 | Sr 87·5 | Ba 137 | +70 = Pb 207
+IX. | | | Mo 96 | V 137 | W 184 |
+X. | | | Pd 106·5 | | Pt 197 |
+
+Although in this table the elements are arranged horizontally according to their atomic weights, and although it contains certain groups and subgroups of the periodic system, the actual text containing Newlands’s remarks on the individual groups has no trace of the idea of the periodicity of the elements. This may be seen from Newlands’s following general remark on the preceding table: “This table is by no means so perfect as it might be; in fact I have some by me of a more complete character, but as the position to be occupied by the various elements is open to considerable controversy, the above only is given as containing little more than those elementary groups the existence of which is almost universally acknowledged. I now subjoin few explanatory remarks on the different groups contained in the above table, the number attached to each group being merely for the purpose of reference” (loc. cit., p. 8). Thus, as in the earlier treatise, the numbers marking the groups serve in this one merely “for the purpose of reference”.
+
+It is only in Newlands’s third treatise (the treatise of 20 August 1864) that we find the idea of periodicity clearly expressed: “If the elements are arranged in the order of their equivalents, calling hydrogen 1, lithium 2, glucinium 3, boron 4, and so on (a seperate number being attached to each element having a distinct equivalent of its own, and where two elements happen to have the same equivalent, both being designated by the same number), it will be observed that elements having consecutive numbers frequently either belong to the same group or occupy similar positions in different groups”, and, more generally, “the eighth element starting from a given one is a kind of repetition of the first, like the eighth note of an octave in music” (hence Newlands also calls the periodic law the “law of octaves”). The table which Newlands publishes in this treatise is not yet complete. The complete table is found only in the treatise of 18 August 1865, and the definitive one (which we reproduce here) in the Report of the Meeting of the Chemical Society of 1 March 1866.
+
+[Table II, p. 292; transcription of columns.] No. | No. | No. | No. | No. | No. | No. | No.
+
+H 1 | F 8 | Cl 15 | Co & Ni 22 | Br 29 | Pd 36 | I 42 | Pt & Ir 50
+Li 2 | Na 9 | K 16 | Cu 23 | Rb 30 | Ag 37 | Cs 44 | Os 51
+G 3 | Mg 10 | Ca 17 | Zn 24 | Sr 31 | Cd 38 | Ba & V 45 | Hg 52
+Bo 4 | Al 11 | Cr 19 | Y 25 | Ce & La 33 | U 40 | Ta 46 | Tl 53
+C 5 | Si 12 | Ti 18 | In 26 | Zr 32 | Sn 39 | W 47 | Pb 54
+N 6 | P 13 | Mn 29 | As 27 | Di & Mo 34 | Sb 41 | Nb 48 | Bi 55
+O 7 | S 14 | Fe 21 | Se 28 | Ro & Ru 35 | Te 43 | Au 49 | Th 56
+
+As may be seen, this table contains eight vertical groups (eight octaves or periods) and seven horizontal groups (seven natural families), while Mendeleev’s definitive table contains (in the reverse arrangement) twelve periods and eight natural families. Whence this difference? It arises because the table of Newlands contains no specific, fully defined principle according to which the division into natural families (groups in the narrower sense) could be carried out; he merely asserts a similarity of properties (chemical and physical) among the elements of the same group (“the eighth element starting from a given one is a kind of repetition of the first” and “elements belonging to the same group usually appear on the same horizontal line”). In Mendeleev’s table, by contrast, the division into groups is based on a specific principle, the principle of the maximum valence of the element with respect to oxygen (in the formation of salt-forming oxides). Thus, whereas the idea of periodicity in Newlands’s table is merely general in character, in Mendeleev’s table it is given a specific form and thereby fully substantiated logically.[9] Newlands’s table contains just one original idea which is found neither in Mendeleev nor in L. Meyer: the idea of the ordinal number of the elements (the so-called atomic number). Although in more recent times (since 1914) that idea has acquired immediate importance in connection with theories of the electronic structure of the atom, in Newlands it remained just as unfruitful as the idea of periodicity.[10]
+
+The absence of a specific principle for the rational division of elements into groups in Newlands’s periodic system renders that system unfruitful, that is, incapable of yielding definite conclusions regarding new elements and new properties of elements already known.
+
+Indeed, Newlands’s third claim, that he predicted the existence of unknown elements on the basis of his table[11] (for example, Mendeleev’s eka-silicon, or germanium, discovered in 1886), is entirely without justification. On the basis of the table of triads published in his second treatise (see the first table in our text), Newlands did indeed predict the existence of eka-silicon[12]; but, as we have seen, that table still contains no trace of the idea of the periodicity of the elements. The table which does contain that idea (the second table in our text), on the other hand, completely excludes the possibility of such a conclusion, because it has no vacant places between the corresponding elements known at the time.[13]
+
+Finally, Newlands’s claim that he determined the atomic weight of indium on the basis of his system is likewise unjustified. One need only read his two treatises (of 20 August 1864 and 20 November 1864), which deal specifically with that question, to see how little his system was capable of giving a definitive solution. Even in the table of all the elements arranged in order of their atomic weights, published in the treatise of 25 August 1865, and in the definitive table of the periodic system, indium still figures with an atomic weight of 72. It was only Mendeleev who, on the basis of his system, definitively established the atomic weight of indium (= 114).
+
+Author’s notes
+
+[1] See S. Lozanić, “The Limits of the Periodic System of the Chemical Elements” in the Rad of the Serbian Royal Academy, 1905, and the German-language pamphlet of the same name (Belgrade, 1906).
+[2] This is the second of my three treatises on simultaneous discoverers. The first compares Lobachevsky and Bolyai as simultaneous discoverers of non-Euclidean geometry (that treatise was published in Serbian in the Rad of the Yugoslav Academy, vol. 203), and the third compares Darwin and Wallace as simultaneous discoverers of the theory of natural selection (this treatise too is as yet unpublished). I must note that the original German manuscript of the second treatise, sent to America during the war, has remained lost to this day.
+[3] On the distinction between the principal and secondary discoverer, see the aforementioned treatise “Lobachevsky and Bolyai”, 1914, Rad, p. 135.
+[4] In a letter of 21 May 1872 addressed to the publisher of Chemical News (this letter is reprinted in Newlands’s collected articles on the periodic law published under the title On the Discovery of the periodic law and on relations among the Atomic weights, 1884), Newlands says: „As several papers have recently appeared both in this country and on the continent, on the subject of ‘Relations between the Atomic Weights of Cannizaro’, may I be permitted to remind your readers that most of these relations were pointed out in a paper written by myself, and published in the Chemical News for July 30, 1864 (vol. X, p. 59). In a subsequent paper, published in the Chemical News for August 20, 1864 (vol. X, p. 94), I showed that the elements belonging to the same group stood to each other in a relation similar to that between the extremes of one or more octaves in music. In the Chemical News for August 18 and 25, 1865 (vol. XII, pp. 83 and 94), I discussed the whole question; and on March, 1, 1866, read a paper on the subject before the Chemical Society when I showed that it was only with the atomic weights of Cannizaro that such extremely simple relationship could be observed, thereby constituting an independent argument in favour of this system of atomic weights. As a former not unfrequent writer in your Journal, may I request the insertion of the above few lines to vindicate my priority in this matter“ (loc. cit., Appendix, p. 21).
+[5] See Newlands’s preface to his collected writings On the Discovery etc., pp. V–VIII.
+[6] Loc. cit., pp. VII–VIII.
+[7] Besides these articles, the collection contains in the Appendix, in addition to the aforementioned letter, four further articles by Newlands on the periodic system published after Mendeleev’s definitive treatise. These articles do not concern us here.
+[8] At the beginning of the treatise Newlands says: „Many chemists, and M. Dumas in particular, have, on several occasions, pointed out some very interesting relations between the equivalents of bodies belonging to the same natural family or group; and my present purpose is simply to endeavour to proceed a little further in the same direction... The numbers which I have attached to the various groups are merely for the purpose of reference, and have no further significance whatever“ (loc. cit., p. 1).
+[9] The superiority of Mendeleev’s table in this respect was acknowledged by Newlands himself, since in one of the treatises published after 1872 he explicitly accepted Mendeleev’s principle of maximum valence (see loc. cit., Appendix, the treatise of 16 July 1875, particularly p. 26 and Table II accompanying that page, which contains sixteen instead of twelve periods). The deficiency of Newlands’s table in this respect was also indirectly recognized by the members of the London Chemical Society in their remarks on Newlands’s periodic system. One of them observed that there was no room for new elements in Newlands’s table, while another observed that any other arrangement of the elements would also produce certain groups of similar elements (the latter even mockingly asked Newlands whether he had tried arranging the elements in the alphabetical order of their names). Though exaggerated, these remarks are nevertheless not wholly unjustified (see loc. cit., pp. 18–20).
+[10] More recent investigations have shown that the atomic number of an element cannot be determined otherwise (at least for the first two short periods following the hydrogen period) than by taking its valence with respect to oxygen (and hydrogen) into account and supposing the atomic number of hydrogen to be 1 and that of helium 2. A brief survey of these more recent investigations is given by E. Bauer, La Théorie de Bohr, la constitution de l’atome et la classification périodique des éléments, 1922.
+[11] In the preface to his collected writings, appealing to his second treatise, Newlands expresses himself on the subject in these terms: „Thus, in the trivalent group, commencing with boron, there was a blank next below zink, since filled by gallium, and another blank immediately below cadmium, since filled by indium. It was also pointed out that in the group containing carbon, silicon, titanium, and tin, there was an element wanting having an atomic weight of 73, being, in fact, the same missing element which M. Mendelejeff has recently predicted under the name of ekasilicium“ (loc. cit., p. IV).
+[12] See Newlands’s remark concerning the third group (group III), loc. cit., p. 8.
+[13] Newlands’s assertion in the treatise of 25 August 1865, “that all the numerical relations among the equivalents pointed out by M Dumas and others, including the well-known triads, are merely arithmetical results flowing from the existence of the law of octaves” (loc. cit., p. 15), is justified only insofar as such triads occur in his definitive table of the periodic system. Likewise, on the basis of this table new elements would be possible only in the sense of whole periods.
