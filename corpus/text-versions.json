@@ -6998,5 +6998,21 @@
     "sha256": "2af8ce56f175ebfdb14998dc3e75fc12c2d79e88779843416010cf684b5dad62",
     "blob_sha": "3e07a7772ca0dc5be21e06d2f6f74ada1e868fe0",
     "commit": "7036178b312695cf6d7e6b3286d9059739a0f3cd"
+  },
+  {
+    "work_id": "T500",
+    "lang": "sr",
+    "path": "corpus/sr/T500.txt",
+    "sha256": "e88487c771b10746f6cf83ad69dd2f92d4e2b0f091d463b0f09c85d3951e6027",
+    "blob_sha": "327cf75764e0ed723ef6c88d2042650620812940",
+    "commit": "e4451ac995dca14c4e14ab67e726f45f58d3bd91"
+  },
+  {
+    "work_id": "T500",
+    "lang": "en",
+    "path": "corpus/en/T500.txt",
+    "sha256": "a9c4b09fb67a3a49816db266b1833ee4f6fd9f437c30486aed9a05df8b93384f",
+    "blob_sha": "33c1ddc78837e145f0d56e97b0467902e30a548b",
+    "commit": "e4451ac995dca14c4e14ab67e726f45f58d3bd91"
   }
 ]
