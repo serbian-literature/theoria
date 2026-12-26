@@ -1149,39 +1149,6 @@
     "rights_review_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/21.pdf"
   },
   {
-    "id": "sanu-petronijevic-22",
-    "author_sr": "Бранислав Петронијевић",
-    "author_latn": "Branislav Petronijević",
-    "birth": 1875,
-    "death": 1954,
-    "title_sr": "О истовременим проналазачима",
-    "title_en": "On Simultaneous Discoverers",
-    "year": 1927,
-    "type_sr": "Научни рад",
-    "type_en": "Scientific paper",
-    "institution_sr": "Математички институт САНУ — дигитални репозиторијум",
-    "institution_en": "Mathematical Institute of SASA — Digital Repository",
-    "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/22.pdf",
-    "listing_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
-    "rights_sr": "Историјско издање из 1927. године; поуздан целовити препис и услови коришћења тек треба да буду утврђени.",
-    "rights_en": "Historical edition of 1927; a reliable complete transcription and reuse conditions remain to be established.",
-    "access_verified": "Official full-form digital repository; direct PDF header verified HTTP 206",
-    "links": [
-      {
-        "url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/22.pdf",
-        "label_sr": "Дигитализовано издање",
-        "label_en": "Digitised edition"
-      }
-    ],
-    "edition_reference": "Letopis Matice srpske 101, knj. 313, sv. 1–3.",
-    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
-    "terms_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic.php",
-    "rights_review_status": "historical_eligibility_candidate",
-    "rights_review_date": "2026-12-26",
-    "full_text_access_checked": 206,
-    "rights_review_source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/22.pdf"
-  },
-  {
     "id": "sanu-petronijevic-23",
     "author_sr": "Бранислав Петронијевић",
     "author_latn": "Branislav Petronijević",
