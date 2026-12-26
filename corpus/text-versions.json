@@ -6438,5 +6438,13 @@
     "commit": "a53e8c1c91f4c67667abf0e4a284b3f4c6ca7ae1",
     "sha256": "012766bcd656bb59782026a540501e68dbd352a28761e9fcb33cd4bd93913524",
     "blob_sha": "b9015407a46847272a7caa8f0439e8c3e02000da"
+  },
+  {
+    "work_id": "T345",
+    "lang": "en",
+    "path": "corpus/en/T345.txt",
+    "commit": "05bf2dd5fa6268f3c36b85a8092abc6baf9af5f9",
+    "sha256": "7fb608bbf1c7f5e0c0531e0c9471ced2e1a7387831d0958ce692c37a95b0beed",
+    "blob_sha": "b9f7796b2b0543701348effa957a93c136f06a0b"
   }
 ]
