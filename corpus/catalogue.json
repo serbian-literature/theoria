@@ -56917,7 +56917,15 @@
     "translation_source_sha256": "995db1848a84285f26ce76c7f5461c6002c8bdcb5d58a529fcbea5e7b7dec841",
     "category_en": "Literary criticism",
     "category_latn": "Književna kritika",
-    "category_sr": "Књижевна критика"
+    "category_sr": "Књижевна критика",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/poesia/#zbirka/PC-e057f4eb0dde",
+        "label_sr": "Poesia — збирка Песме (1869)",
+        "label_en": "Poesia — Poems (1869)"
+      }
+    ],
+    "poesia_collection_id": "PC-e057f4eb0dde"
   },
   {
     "id": "T424",
@@ -63976,5 +63984,96 @@
         "label_en": "Acta — Part II"
       }
     ]
+  },
+  {
+    "author_sr": "Јован Грчић Миленко",
+    "author_latn": "Jovan Grčić Milenko",
+    "birth": 1846,
+    "death": 1875,
+    "title_sr": "Поговор збирци „Песме“",
+    "title_latn": "Pogovor zbirci „Pesme“",
+    "title_en": "Afterword to Poems",
+    "chronology_year": 1869,
+    "date_or_collection": "1869",
+    "edition_reference_sr": "Јован Грчић Миленко, Целокупна дела, Библиотека српских писаца, Народна просвета, стр. 220; првобитно издање Песме (1869).",
+    "edition_reference_en": "Jovan Grčić Milenko, Collected Works, Biblioteka srpskih pisaca, Narodna prosveta, p. 220; first published in Poems (1869).",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/115378",
+    "category": "Literary criticism",
+    "type": "pogovor",
+    "type_en": "Afterword",
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "source_sha256": "9b44fa2840511d8d84a500f977b478d85b920edcf1dcf66353987e7ec4df826f",
+    "sha256": "9b44fa2840511d8d84a500f977b478d85b920edcf1dcf66353987e7ec4df826f",
+    "words": 117,
+    "chars": 677,
+    "acquisition_status": "full_text",
+    "raw_source_incomplete": false,
+    "raw_source_kind": "Pinned Wikisource revision with original line wraps joined, one Latin j normalized to Cyrillic ј",
+    "rights": "Original pre-1931 first publication; author dead more than 70 years. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+    "reading_scope": "Complete independent published text, includes both instalments where applicable; source navigation stripped; original historical orthography retained.",
+    "translation_status": "complete",
+    "id": "T494",
+    "tier": "Core theory",
+    "chronology_basis": "first edition",
+    "chronology_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/115378",
+    "chronology_label_sr": "1869",
+    "chronology_label_en": "1869",
+    "source_edition": "Јован Грчић Миленко, Целокупна дела, Библиотека српских писаца, Народна просвета, стр. 220.",
+    "edition_reference_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/115378",
+    "raw_source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/115378",
+    "rights_sr": "Историјски ауторски текст; препис: сарадници Викизворника, CC BY-SA 4.0.",
+    "reading_scope_sr": "Цео самостални објављени текст према наведеном извору; историјски правопис задржан.",
+    "editorial_status": "digital_transcription_light_cleanup",
+    "status": "Complete authorial text from the cited historical edition.",
+    "status_sr": "Целовит ауторски текст према наведеном издању.",
+    "sr_path": "corpus/sr/T494.txt",
+    "en_path": "corpus/en/T494.txt",
+    "filename": "corpus/sr/T494.txt",
+    "bytes": 1219,
+    "type_sr": "Поговор",
+    "notes_sr": [
+      {
+        "term": "четрнаести табак",
+        "note": "Табак је штампарска јединица, лист који после савијања даје више страница; аутор објашњава трошкове и обим штампаног издања."
+      },
+      {
+        "term": "Пламенове",
+        "note": "Наслов изостављеног шестог одељка који је Грчић помињао и у предговору."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "fourteenth printing sheet",
+        "note": "A printing sheet yields several pages after folding; the author is explaining the expense and size of the printed volume."
+      },
+      {
+        "term": "Flames",
+        "note": "The omitted sixth section, which Grčić had also announced in the preface."
+      }
+    ],
+    "translation_attribution": "Complete English machine translation by ChatGPT (2026); not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод: ChatGPT (2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "translation_sha256": "c9005372182b2e4e45f979e18ae18f6b60a10c5a1d9713a5cfbcca02cc3f0497",
+    "translation_source_sha256": "9b44fa2840511d8d84a500f977b478d85b920edcf1dcf66353987e7ec4df826f",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/poesia/#zbirka/PC-e057f4eb0dde",
+        "label_sr": "Poesia — збирка Песме (1869)",
+        "label_en": "Poesia — Poems (1869)"
+      },
+      {
+        "url": "https://serbian-literature.github.io/theoria/#delo/T423",
+        "label_sr": "Предговор истој збирци",
+        "label_en": "Preface to the same collection"
+      }
+    ],
+    "poesia_collection_id": "PC-e057f4eb0dde",
+    "en_sha256": "c9005372182b2e4e45f979e18ae18f6b60a10c5a1d9713a5cfbcca02cc3f0497"
   }
 ]
