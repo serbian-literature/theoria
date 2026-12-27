@@ -2990,5 +2990,545 @@
         ]
       }
     ]
+  },
+  {
+    "id": "vojislav-ilic-nezavisna-lepota-i-dnevne-borbe",
+    "title_sr": "Vojislav Ilić: od vremena nezavisna lepota ili pesnik javnih borbi?",
+    "title_en": "Vojislav Ilić: timeless beauty or poet of public struggles?",
+    "description_sr": "Dučić povodom inicijative za spomenik u Ilićevom delu vidi trajnu lepotu nezavisnu od vremena i okoline. Skerlić u drugoj prilici kritikuje čitanje tog pesnika samo kroz „umetnost radi umetnosti“, naglašavajući njegovo učešće u dnevnim borbama. Obojica razmatraju isto pesničko delo iz različitih kritičkih perspektiva.",
+    "description_en": "Dučić, writing about a proposed monument, finds lasting beauty independent of time and environment in Ilić’s work. Skerlić elsewhere criticizes the reading of the poet solely as art for art’s sake, emphasizing his involvement in contemporary struggles. They examine the same body of verse from different critical perspectives.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dučić očekuje da će celokupno Ilićevo delo nositi pečat samostalne, trajne lepote nezavisne od vremena i okoline.",
+        "claim_en": "Dučić expects Ilić’s collected work to bear the mark of autonomous, lasting beauty independent of time and environment.",
+        "evidence": [
+          {
+            "work_id": "T202",
+            "quote_sr": "Наша ће радост бити двострука ако оне дадну и иницијативу да се изда приликом откривања споменика и цјелокупна Војислављева књига — та лијепа књига која ће носити стално печат независне Љепоте, независне од времена и околине, који су пролазни, Љепоте која је ведра, лака, опћа; оне Љепоте која је свагда млада и лијепа: слична каквој статуи Венуса, коју нађу под земљом с осмејком, са оним истим осмејком којим се насмијала некада прије хиљадама година.",
+            "paragraph_id_sr": "p-b54c1e24aaea92d6-1",
+            "source_path": "corpus/sr/T202.txt",
+            "source_sha256": "bfa792eeab503fde790555ff347b03c3eb3bfa94a2e27879fcdc4e7b6b40649f",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D1%83",
+            "source_edition": "Дело, јула 1902. Књига 24. Свеска 2. Стр. 246-252.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 14,
+            "source_end_line": 16,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Skerlić kritikuje jednostrano čitanje Ilića: pesnik je često silazio u arenu dnevnih borbi.",
+        "claim_en": "Skerlić criticizes one-sided readings of Ilić: the poet frequently entered the arena of contemporary struggles.",
+        "evidence": [
+          {
+            "work_id": "T174",
+            "quote_sr": "Беговић, као и толики други, нешто једнострано је гледао на песничко дело Војислава Илића, који је врло често силазио са олимпских висина на арене дневних борби.",
+            "paragraph_id_sr": "p-be3db4875d05afce-1",
+            "source_path": "corpus/sr_reading/T174.txt",
+            "source_sha256": "6ee11c57bc9d66f37c472bde0042006dab560e9dcc2ac6a441e87d7e7ee559b3",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige.pdf",
+            "source_edition": "Pisci i knjige I, II izdanje, 1912, str. 132–139 (PDF str. 137–144).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "umetnost-publika-siroke-mase-i-obrazovani-citalac",
+    "title_sr": "Publika umetnosti: široko učešće i zahtevni obrazovani čitalac",
+    "title_en": "Art’s audience: broad participation and the demanding educated reader",
+    "description_sr": "Skerlić u raspravi o demokratizaciji umetnosti njen opstanak vezuje za povratak širokoj narodnoj masi. Dučić u članku o odnosu pisca i čitaoca govori o potrebi da pisac bude dorastao kulturnom, svetskom čitaocu. Razlika je u središtu pažnje: Skerlić se bavi društvenom dostupnošću, Dučić obrazovnim i estetskim zahtevima publike.",
+    "description_en": "In his discussion of democratizing art, Skerlić ties art’s survival to returning to the broad popular audience. Dučić, discussing writers and readers, calls for a writer who can meet the cultivated cosmopolitan reader. Their focal concerns differ: social access versus the audience’s educational and aesthetic expectations.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Skerlić traži povratak umetnosti širokoj narodnoj masi kao njenom izvornom životnom tlu.",
+        "claim_en": "Skerlić calls for art to return to the broad popular audience as its original source of vitality.",
+        "evidence": [
+          {
+            "work_id": "T228",
+            "quote_sr": "Уметност, ако хоће да живи, треба да се врати своме првом извору: широкој и свежој маси народној.",
+            "paragraph_id_sr": "p-c1cd5a7e645f4c25-1",
+            "source_path": "corpus/sr_reading/T228.txt",
+            "source_sha256": "5194fe534a5c103ab936077845b76fad62341fd8f077cdcb49c153ed3b5b1f21",
+            "source_url": "https://pretraziva.rs/show/unistenje-estetike-i-demokratizacija-umetnosti.pdf",
+            "source_edition": "Uništenje estetike i demokratizacija umetnosti, Beograd, Štamparija Svetozara Nikolića, 1903, str. 5–38.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 94,
+            "source_end_line": 94,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dučić ističe da kulturnom i svetskom čitaocu treba pisac koji mu je podoban i dorastao.",
+        "claim_en": "Dučić emphasizes that a cultivated, cosmopolitan reader needs a writer capable of meeting that reader.",
+        "evidence": [
+          {
+            "work_id": "T122",
+            "quote_sr": "За читаоца који је културан и светски човек, треба књига иза које стоји писац њему подобан и дорастао, — јер је тако много књига у којима што највише волимо то је баш тај мили човек иза књиге.",
+            "paragraph_id_sr": "p-78ea004dcb34a44d-1",
+            "source_path": "corpus/sr_reading/T122.txt",
+            "source_sha256": "62bb3c107c06bc9a140dcfee1344db601f22489c65113a98a02ddccb522bdbb5",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1908-04-26",
+            "source_edition": "Politika, br. 1535, 26. april 1908, str. 3.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kritika-kao-nauka-i-granice-saznanja-o-stvaranju",
+    "title_sr": "Književna kritika kao nauka i granice objašnjenja stvaranja",
+    "title_en": "Literary criticism as a science and the limits of explaining artistic creation",
+    "description_sr": "Skerlić smatra da kritika, shvaćena kao proverljivo, razvijajuće saznanje bez večnih dogmi, može biti nauka. Dučić sumnja da estetički sistemi dosežu tajnu umetničkog nastajanja i opisuje ih kao klasifikacije gotovih slučajeva. Reč je o dometu kritičkoga saznanja; nije tvrdnja da Skerlić obećava objašnjenje svake pojedinačne pesničke zamisli.",
+    "description_en": "Skerlić holds that criticism construed as developing, testable knowledge without eternal dogmas can be a science. Dučić doubts that aesthetic systems reach the mystery of artistic creation, depicting them as classifications of finished cases. The issue is the reach of critical knowledge, not a claim that Skerlić promises to explain every individual act of poetic conception.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Skerlić prihvata naučni karakter književne kritike ako se nauka shvati kao metod utvrđivanja znanja svog vremena, bez apsolutne istine.",
+        "claim_en": "Skerlić accepts literary criticism as scientific if science means a method of establishing the knowledge of its time, without absolute truth.",
+        "evidence": [
+          {
+            "work_id": "T034",
+            "quote_sr": "Но ако се остави на страну тражење апсолутне истине, ако се под науком сматра знање нашега доба, закони извесних сталних појава, методи којима се поступно сужава круг непознатога, онда и књижевна критика јесте наука, млада, нова, на несигурним ногама, али ипак наука, која само тражи времена па да се покаже достојна тога имена.",
+            "paragraph_id_sr": "p-1a20180261c9c430-1",
+            "source_path": "corpus/sr_reading/T034.txt",
+            "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+            "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
+            "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 13,
+            "source_end_line": 13,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dučić smatra da pisci estetičkih sistema klasifikuju već stvorena dela, ali ne dosežu suštinu pesničkog stvaranja.",
+        "claim_en": "Dučić considers writers of aesthetic systems classifiers of already completed works rather than explainers of poetic creation itself.",
+        "evidence": [
+          {
+            "work_id": "T121",
+            "quote_sr": "Зато писци разних естетика изгледају правом песнику обични класификатори готових случајева, онакви какви су ботаничари и зоолози.",
+            "paragraph_id_sr": "p-57dff491c1099fb8-1",
+            "source_path": "corpus/sr/T121.txt",
+            "source_sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D1%81%D0%BB%D0%B8_%D0%BE_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D1%83",
+            "source_edition": "Српски књижевни гласник, 1. јануар 1924. Књига XI, бр. 1. Стр. 19—25.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "azbuka-opsteslovensko-pismo-i-glasovni-sistem",
+    "title_sr": "Azbuka: zajedničko slovensko pismo ili glasovni sistem pojedinog jezika?",
+    "title_en": "Alphabet: a shared Slavic script or the sound system of each language?",
+    "description_sr": "Solarić izlaže slovensku azbuku uz latinična poređenja i smatra da njome najbolje mogu pisati sva slovenska narečja; Mrkalj, nasuprot tome, broj potrebnih slova određuje glasovnim sastavom konkretnog jezika. Dva istorijska programa pisma, ne tvrdnja o međusobnom odgovoru.",
+    "description_en": "Solarić presents the Slavic alphabet alongside Latin comparisons and considers it best suited to writing all Slavic dialects; Mrkalj, by contrast, derives the number of necessary letters from the sound inventory of the particular language. Two historical approaches to writing systems, without alleging a mutual exchange.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Solarić zastupa staru slovensku azbuku kao najbolje pismo svakog slovenskog narečja.",
+        "claim_en": "Solarić advocates the old Slavic alphabet as the most suitable script for every Slavic dialect.",
+        "evidence": [
+          {
+            "work_id": "T464",
+            "quote_sr": "Azbuka, pokazavshase najprije u Serbskom narjeçiju iliti dialektu, u kojem Ss. Kyrill i Methodij okolo polovine devetoga stoljetija ponesoshe Sveto Pismo k’ ostalym Slavenskim, ili kako drughii govore, Slovinskim Narodom, zovese Serbska, i Slaveno-Serbska; a Slavenska za to, shto je od tada medju Slavjane od Adriatskoga i Czernoga, do Blatskoga, Sjevernoga i Vostoçnoga Morja razvedena, i shto njom do vjeka najbolje pishese svako narjeçije Slavenskoga jezyka.",
+            "paragraph_id_sr": "p-ba4faac1e20e28c6-1",
+            "source_path": "corpus/sr/T464.txt",
+            "source_sha256": "6583f324e71feb26e5a2d789dc1b1ec8002a62dc51a1b7a57545f7ad52d4adae",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4814",
+            "source_edition": "У Млетках: У Славенској књигопечатни Пане Теодосиева, 1814.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Solarić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Mrkalj broj znakova izvodi iz broja glasovnih jedinica jezika za koji su namenjeni.",
+        "claim_en": "Mrkalj derives the number of signs from the sound units of the language for which they are intended.",
+        "evidence": [
+          {
+            "work_id": "T466",
+            "quote_sr": "Число писмена будути да су прости частица рѣчни очима видни знаци, равна се по езику, за кога су опредѣлена.",
+            "paragraph_id_sr": "p-69019b75d5ae705c-1",
+            "source_path": "corpus/sr/T466.txt",
+            "source_sha256": "1c123d78f98c36d71be97b6abe3cbda4cf32290be2702ca19bec7fa00d6c804e",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4107",
+            "source_edition": "У Будиму граду: Писменама Краљевскога свеучилишта венгерскога, 1810.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 17,
+            "source_end_line": 17,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Sava Mrkalj",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pojedinac-i-zajednica-harmonija-ili-samodovoljnost",
+    "title_sr": "Pojedinac i zajednica: sklad potreba ili duhovna samodovoljnost?",
+    "title_en": "The individual and society: harmony of needs or spiritual self-sufficiency?",
+    "description_sr": "Kujundžić odnose pojedinca i zajednice tumači kroz sklad njihovih potreba. Knežević u aforističkom određenju duhovne razvijenosti naglašava sve veću unutrašnju celovitost, koja podrazumeva manju potrebu za društvom. Različite filozofske interpretacije socijalnosti.",
+    "description_en": "Kujundžić interprets relations between individuals and communities in terms of the harmony of their needs. Knežević’s aphoristic account of spiritual development stresses increasing inner wholeness and consequently a smaller need for company. Distinct philosophical interpretations of sociality.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Kujundžić kao osnov odnosa čoveka prema porodici, narodu i čovečanstvu vidi harmoniju potreba pojedinca i zajednice.",
+        "claim_en": "Kujundžić sees the harmony of individual and collective needs as underlying a person’s relations to family, nation and humanity.",
+        "evidence": [
+          {
+            "work_id": "T287",
+            "quote_sr": "Одношаји човека свесног спрам породице, спрам дружине, спрам народа, спрам човечанства постају сад само излагање најсталније хармоније између потребе појединога који у друштво ступа и потребе свију скупа који друштво одржавају.",
+            "paragraph_id_sr": "p-9eaf6370087c81ac-1",
+            "source_path": "corpus/sr/T287.txt",
+            "source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+            "source_edition": "Милан Кујунџић, Свет хармоније: читао као приступ к својим филозофијским предавањима у Великој школи, Београд: Државна штампарија, 1866, стр. 3–12.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 115,
+            "source_end_line": 115,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Milan Kujundžić Aberdar",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Knežević veću duhovnu celovitost povezuje sa smanjenjem potrebe za društvom, a manju celovitost sa većom zavisnošću od njega.",
+        "claim_en": "Knežević links greater spiritual wholeness with a diminished need for company, and less wholeness with greater dependence on it.",
+        "evidence": [
+          {
+            "work_id": "T473",
+            "quote_sr": "Што је нижи дух све је више разломак, те му све више треба друштва да би у друштву с другима чинио целину и све више има друштва; што је виши дух све је више целина, све му је мање друштва и све му мање треба друштва.",
+            "paragraph_id_sr": "p-7082fc13ee38dbd0-1",
+            "source_path": "corpus/sr/T473.txt",
+            "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+            "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 87,
+            "source_end_line": 88,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Božidar Knežević",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "razmisljanje-dostupnost-i-elitisticko-saznanje",
+    "title_sr": "Pristup razmišljanju i pitanje granica znanja",
+    "title_en": "Access to reflection and the question of limits to knowledge",
+    "description_sr": "Dositej izričito smatra da je zadovoljstvo razmišljanja dostupno i zemljoradniku i učenom filozofu. Knežević metaforički isključuje „čoveka mase“ iz dosezanja čiste istine. Različiti antropološki naglasci: sposobnost svakodnevnog razmišljanja i mogućnost najvišeg filozofskog uvida nisu sasvim isti predmet.",
+    "description_en": "Dositej expressly holds that the enjoyment of reflection is accessible to farmers and learned philosophers alike. Knežević metaphorically excludes the “man of the masses” from attaining pure truth. Different anthropological emphases: the capacity for everyday reflection and the attainment of the highest philosophical insight are not identical questions.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej smatra da je put ka umerenoj i korisnoj refleksiji jednako otvoren zemljoradniku, zanatliji i filozofu.",
+        "claim_en": "Dositej regards the path to quiet, beneficial reflection as equally open to farmers, artisans and philosophers.",
+        "evidence": [
+          {
+            "work_id": "T248",
+            "quote_sr": "Ово ништа није друго него услажденије простога и тихога размишљенија и воспоминанија прошастих прикљученија и премененија вешти, к[а] који- ма је једнако отворен пут како простога разума земљеделцу и занатџији, тако и ученом философу.",
+            "paragraph_id_sr": "p-abfac296b4e380b6-1",
+            "source_path": "corpus/sr/T248.txt",
+            "source_sha256": "a87fce91fab122a27133135a8ef4c550a6fdc581bb6c30074ab23fbfefc33448",
+            "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=50",
+            "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 50–54.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Knežević u okviru svog elitističkog shvatanja saznanja smatra da „čovek mase“ ne doseže pravu, čistu istinu.",
+        "claim_en": "Within his elitist conception of knowledge, Knežević holds that the “man of the masses” does not attain true, pure truth.",
+        "evidence": [
+          {
+            "work_id": "T473",
+            "quote_sr": "Као што се до свести никад не дижу и не допиру нижи процеси тела — варење, циркулација, лучење, ни утисци нижих чула, тако се до свести, до праве чисте истине никад не диже човек масе.",
+            "paragraph_id_sr": "p-86d5fd0c955f6384-1",
+            "source_path": "corpus/sr/T473.txt",
+            "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+            "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 148,
+            "source_end_line": 149,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Božidar Knežević",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "makedonija-istorijska-etnografija-i-nacionalna-svest",
+    "title_sr": "Makedonija u istorijskoj etnografiji: jezička srodnost i nacionalna svest",
+    "title_en": "Macedonia in historical ethnography: linguistic proximity and national consciousness",
+    "description_sr": "Protić u polemičkom tekstu izvodi jedinstvenu etnografsku klasifikaciju iz svoje procene jezika i običaja. Cvijić u kasnijem metodološkom radu izričito beleži odsustvo čvrstog srpskog ili bugarskog nacionalnog osećanja kod stanovništva koje opisuje. To je prikaz istorijskih teorija, u kontekstu tadašnjih nacionalnih politika, a ne tvrdnja o današnjem makedonskom identitetu.",
+    "description_en": "Protić’s polemical text derives a single ethnographic classification from his assessment of language and custom. Cvijić’s later methodological account explicitly records the absence of firm Serbian or Bulgarian national sentiment in the population he describes. These are historical theories situated in the national politics of their time, not claims about present-day Macedonian identity.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Protić na osnovu jezičkih i etnografskih sličnosti tvrdi da se makedonska slovenska plemena ne mogu odvojeno klasifikovati od Srba.",
+        "claim_en": "Protić asserts that Macedonian Slavic groups cannot be classified separately from Serbs on linguistic and ethnographic grounds.",
+        "evidence": [
+          {
+            "work_id": "T468",
+            "quote_sr": "Данас су она и језиком и целим животом толико блиска и српском језики и српском животу, да се разложно од Срба не могу двојити ни лингвистички ни етнографски – то је јасно и за нас, а, надамо се, и за свакога који пажљиво, правилно и беспристрасно проучи и оцени све што је од меродавнога утицаја на лингвистичку и етнографску деобу племена и народа.",
+            "paragraph_id_sr": "p-bec2f01c4a9e99a2-1",
+            "source_path": "corpus/sr/T468.txt",
+            "source_sha256": "f545eb9b51da26f5cb73e82385c08a81df4b5e45e3a575f099a53393875b14c9",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/105129",
+            "source_edition": "Београд: Штампарија К. С. Таушановића, 1888. Прештампано из „Одјека“.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 457,
+            "source_end_line": 457,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Stojan Protić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Cvijić smatra da većina makedonskih Slovena tada nema ni srpsko ni bugarsko nacionalno osećanje i svest.",
+        "claim_en": "Cvijić argues that most Macedonian Slavs at that time possess neither Serbian nor Bulgarian national sentiment and consciousness.",
+        "evidence": [
+          {
+            "work_id": "T381",
+            "quote_sr": "Главна маса македонских Словена, народ у правом смислу, нема ни српско ни бугарско национално осећање и свест.",
+            "paragraph_id_sr": "p-6dd90132f51c1354-1",
+            "source_path": "corpus/sr_reading/T381.txt",
+            "source_sha256": "0db0f1f6f7be2494765cb7fab5fd8205dd57831eb90e3e0485b21a93d5543be3",
+            "source_url": "https://archive.org/details/govoriilanci0000cvij",
+            "source_edition": "Јован Цвијић, Срђ, Дубровник, 1907; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 57–63.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 13,
+            "source_end_line": 13,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Cvijić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radnicki-sporovi-nepristrasna-uprava-i-klasna-politika",
+    "title_sr": "Radnički sporovi: nepristrasna državna uprava ili strukturni sukob interesa?",
+    "title_en": "Labour disputes: impartial administration or structural conflict of interests?",
+    "description_sr": "Kočić u saborskom govoru zahteva nepristrasnost uprave u radničkim sporovima; Tucović u raspravi o socijalnim reformama naglašava da radnička klasa zaštitu mora izdejstvovati od predstavnika postojećeg sistema. Različiti politički i institucionalni konteksti, bez tvrdnje da Kočić poriče strukturne teškoće.",
+    "description_en": "Kočić demands administrative impartiality in his assembly speech on labour disputes; Tucović, discussing social reform, stresses that the working class must secure protection from representatives of the existing system through struggle. Different political and institutional settings, without claiming that Kočić denies structural difficulties.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Kočić smatra da upravne vlasti u radničkim sporovima treba da budu pravične i nepristrasne, iako su se u praksi stavljale na stranu poslodavaca.",
+        "claim_en": "Kočić maintains that administrative authorities should be fair and impartial in labour disputes, although in practice they sided with employers.",
+        "evidence": [
+          {
+            "work_id": "T206",
+            "quote_sr": "У споровима који често настају између радника и послодаваца, управне се власти редовно стављају на страну послодаваца, иако би оне морале да буду у таквим случајевима правичне и непристране.",
+            "paragraph_id_sr": "p-c62f4f5e4dc2b23a-1",
+            "source_path": "corpus/sr/T206.txt",
+            "source_sha256": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%BE_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5",
+            "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 21,
+            "source_end_line": 21,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Petar Kočić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Tucović vidi socijalne reforme kao ograničenu i iznuđenu zaštitu sve dok se ne promene sistemski odnosi.",
+        "claim_en": "Tucović sees social reforms as limited, hard-won protections pending transformation of the system.",
+        "evidence": [
+          {
+            "work_id": "T191",
+            "quote_sr": "Социјалне су реформе лек са хомеопатичним дозама и остаће такве докле се год морају отимати од представника тога система, али су неопходне да задрже процес дегенерисања пролетаријата док не сазре прилика за промену система коју ће он извести.",
+            "paragraph_id_sr": "p-c211659acf303362-1",
+            "source_path": "corpus/sr/T191.txt",
+            "source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
+            "source_edition": "Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 61,
+            "source_end_line": 61,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Tucović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civilizacija-rad-i-stvaralastvo-velikih-duhova",
+    "title_sr": "Stvaranje kulture: radnička delatnost i izuzetni intelektualni stvaraoci",
+    "title_en": "Creating culture: workers’ activity and exceptional intellectual creators",
+    "description_sr": "Pelagić opisuje kolektivni fizički rad kao osnovu materijalne i kulturne zgrade društva. Knežević aforistički razdvaja izvorne mislioce od onih koji njihove ideje prenose u svakodnevicu. Razmatraju se dve strane kulturnog stvaranja, a ne tvrdnja da autori nužno isključuju doprinos druge strane.",
+    "description_en": "Pelagić portrays collective physical labor as the foundation of society’s material and cultural edifice. Knežević distinguishes original thinkers from those who circulate their ideas in everyday life. These are two sides of cultural production; neither passage necessarily excludes the contribution emphasized by the other author.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Pelagić naziva radnika gradivom, tvorcem i održavaocem društvene i kulturne zgrade.",
+        "claim_en": "Pelagić calls workers the material, builders and maintainers of the social and cultural edifice.",
+        "evidence": [
+          {
+            "work_id": "T291",
+            "quote_sr": "Радник је полуга тој друштвеној и културној згради; он је потка и сва грађа њена; он је мајстор њен, он је одржач и поправљач.",
+            "paragraph_id_sr": "p-f37a349a6deeb2fd-1",
+            "source_path": "corpus/sr/T291.txt",
+            "source_sha256": "b4a6f0ea7c88096c46b4011a7921f77e7512469b7304edf4a9b96945f01b0e0b",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_38B71A17B3AC197B705FAB46A7E98629",
+            "source_edition": "Целина издања 1891, два одељка, додатак, завршна реч, песма Радниковац, четири ауторске напомене и ауторова белешка на ненумерисаном последњем листу; штампане стр. 3–36 (ПДФ 7–40), насловна (ПДФ 5) и последњи лист (ПДФ 42).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 30,
+            "source_end_line": 30,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vasa Pelagić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Knežević kroz metaforu kovanja novca razlikuje velike duhove koji stvaraju izvorne ideje od umova koji ih šire svakodnevnim životom.",
+        "claim_en": "Through an analogy with coinage, Knežević distinguishes great minds which originate ideas from minds which circulate them in daily life.",
+        "evidence": [
+          {
+            "work_id": "T473",
+            "quote_sr": "Велики духови кују баре мисли одакле нижи умови кују монете за циркулацију у свакидашњем животу.",
+            "paragraph_id_sr": "p-2ac4d54f7b1ab4ad-1",
+            "source_path": "corpus/sr/T473.txt",
+            "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+            "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 187,
+            "source_end_line": 188,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Božidar Knežević",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "srednjovekovna-knjizevnost-i-politicka-solidarnost",
+    "title_sr": "Srednjovekovno kulturno jedinstvo i politička solidarnost",
+    "title_en": "Medieval cultural unity and political solidarity",
+    "description_sr": "Popović nalazi specifične veze u počecima srednjovekovnih južnoslovenskih književnosti, dok Dučić odbacuje tumačenje srednjovekovlja kao doba jugoslovenske plemenske solidarnosti. Književno jedinstvo i političko-nacionalna solidarnost nisu isto; poređenje pokazuje kako različiti kriterijumi vode različitim istorijskim zaključcima, bez tvrdnje o međusobnom odgovoru.",
+    "description_en": "Popović finds particular connections in the beginnings of medieval South Slavic literatures, whereas Dučić rejects interpreting the medieval period as one of Yugoslav tribal solidarity. Literary connectedness and political-national solidarity are not identical: the comparison illustrates distinct historical criteria without alleging a direct exchange.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Popović u počecima srednjovekovne književnosti nalazi izrazitu zajedničku književnu crtu.",
+        "claim_en": "Popović finds a marked common literary feature in the beginnings of medieval literature.",
+        "evidence": [
+          {
+            "work_id": "T266",
+            "quote_sr": "Наш Средњи Век,\nу своме постању, показује уз то нарочиту црту\nкњижевног јединства у нашем народу.",
+            "paragraph_id_sr": "p-5379f6d2633e3008-1",
+            "source_path": "corpus/sr/T266.txt",
+            "source_sha256": "0cfe0c781e4b5c7e1f73aeee5baebc7aa56e35b27fdd101435b4770c0d59a6c0",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+            "source_edition": "Из књижевности III, 1926, PDF str. 11–65.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 142,
+            "source_end_line": 176,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dučić osporava postojanje plemenske solidarnosti i jugoslovenstva tokom srednjeg veka.",
+        "claim_en": "Dučić denies tribal solidarity and Yugoslavism throughout the medieval period.",
+        "evidence": [
+          {
+            "work_id": "T203",
+            "quote_sr": "Никакве племенске солидарности, и никаквог „југославизма” кроз цео средњи век.",
+            "paragraph_id_sr": "p-5b6a86eca181716c-1",
+            "source_path": "corpus/sr/T203.txt",
+            "source_sha256": "1bd5a5bc52054e0ce5602811902724e46eb51f085803f5051ea8852612fd915e",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%B8%D0%B4%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%98%D0%B0%3A_%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0_%D0%BE_%E2%80%9E%D1%98%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%B8%D0%B7%D0%BC%D1%83%E2%80%9D",
+            "source_edition": "Американски Србобран, 9. март 1942. Стр. 1-2. | Американски Србобран, 9. март 1942. Стр. 2. | Американски Србобран, 9. март 1942. Стр. 2. Американски Србобран, 10. март 1942. Стр. 1-2. | Американски Србобран, 11. март 1942. Стр. 1-2. | Американски Србобран, 11. март 1942. Стр. 2. Американски Србобран, 12. март 1942. Стр. 1. | Американски Србобран, 12. март 1942. Стр. 1-2. | Американски Србобран, 13. март 1942. Стр. 1. Американски Србобран, 16. март 1942. Стр. 1. | Американски Србобран, 16. март 1942. Стр. 1. | Американски Србобран, 16. март 1942. Стр. 1-2. | Американски Србобран, 16. март 1942. Стр. 2. Американски Србобран, 17. март 1942. Стр. 1. | Американски Србобран, 17. март 1942. Стр. 1-2. | Американски Србобран, 17, 18, 19. и 20. март 1942. Стр. 2; стр. 1; стр. 1; стр. 1-2.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 39,
+            "source_end_line": 39,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]
