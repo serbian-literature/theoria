@@ -3530,5 +3530,545 @@
         ]
       }
     ]
+  },
+  {
+    "id": "komedija-vedrina-i-kritika-drustvenih-poroka",
+    "title_sr": "Komedija: vedra pouka ili suočavanje sa društvenim porocima?",
+    "title_en": "Comedy: cheerful instruction or confrontation with social vices?",
+    "description_sr": "Dositej opisuje komediju kao veselu igru sa povoljnim ishodom koja kroz šalu daje moralne pouke. Sterija u predgovoru Rodoljubaca naglašava prikazivanje društvenih strasti i sebičnosti kao cilj svog pozorišnog dela. Dva pristupa poučnoj funkciji komedije: vedrina i razotkrivanje mana.",
+    "description_en": "Dositej describes comedy as an entertaining play with a happy outcome that teaches morals through humor. Sterija emphasizes exposing social passions and self-interest as the aim of his dramatic work Rodoljupci. Two approaches to the instructive function of comedy: cheerfulness and exposure of faults.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej komediju definiše kao zabavnu i šaljivu igru bez surovih događaja, sa blagopolučnim završetkom.",
+        "claim_en": "Dositej defines comedy as an entertaining, humorous play without cruel events and with a fortunate conclusion.",
+        "evidence": [
+          {
+            "work_id": "T255",
+            "quote_sr": "Комедија је једна игра која представља нешто увеселително и шаљиво, у коју не улази никакво жестоко и свирепо прикљученије и гди при кон- цу намереније началнога игре лица всегда благопоспешно излази и бла- гополучно се савршава.",
+            "paragraph_id_sr": "p-cc509e5b73e4ce1e-1",
+            "source_path": "corpus/sr/T255.txt",
+            "source_sha256": "d70dbc54f57fe5f789cd74ec5f1ea19bdae0536e44aa32b892a01fde1d656ea3",
+            "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=124",
+            "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 124–124.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Sterija u Rodoljupcima namerno predstavlja strasti i sebičnosti, ostavljajući dobre strane pokreta istoriji.",
+        "claim_en": "In Rodoljupci Sterija deliberately portrays passions and selfishness, leaving the movement’s good aspects to history.",
+        "evidence": [
+          {
+            "work_id": "T040",
+            "quote_sr": "Позорије, дакле, ово нека буде као приватна повесница српскога покрета. Све што је било добро, описаће историја; овде се само представљају страсти и себичности.",
+            "paragraph_id_sr": "p-84159f049f7b7b66-1",
+            "source_path": "corpus/sr/T040.txt",
+            "source_sha256": "86dbf2bd38e67ac3d656afd00ce6d560287c06319025add6d2f832be3e1fba5a",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%BE%D0%B4%D0%BE%D1%99%D1%83%D0%BF%D1%86%D0%B8/%D0%BF%D1%80%D0%B5%D0%B4%D0%B3%D0%BE%D0%B2%D0%BE%D1%80",
+            "source_edition": "Vikiizvornik; štampano izdanje nije navedeno.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 25,
+            "source_end_line": 25,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Sterija Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "naucno-stvaranje-okolnosti-i-glavni-pronalazac",
+    "title_sr": "Naučno stvaranje: uticaj okolnosti i originalnost pronalazača",
+    "title_en": "Scientific creation: circumstances and the originality of discoverers",
+    "description_sr": "Cvijić u raspravi o ličnostima ističe presudni uticaj prilika i slučajnosti na pravac razvoja čak i najdarovitijih pojedinaca. Petronijević pri ispitivanju istovremenih otkrića određuje glavnog pronalazača na osnovu različitog razvijanja zajedničke ideje. Porede se društveno-istorijski činilac i individualni naučni doprinos, a ne dokazuje da jedan isključuje drugi.",
+    "description_en": "Cvijić stresses circumstances and contingencies as shaping the direction even of the most gifted individuals. Petronijević’s study of simultaneous discoveries ranks principal discoverers according to their development of the common idea. The comparison concerns sociohistorical factors and individual scientific contribution, rather than claiming they exclude each other.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Cvijić smatra da prilike i slučajnosti najviše utiču na pravac delovanja najdarovitijih pojedinaca.",
+        "claim_en": "Cvijić holds that circumstances and contingencies most strongly shape the direction in which highly gifted people exercise their agency.",
+        "evidence": [
+          {
+            "work_id": "T425",
+            "quote_sr": "Прилике и случајности највише утичу на правац у коме ће личности и најдаровитији појединци развити своју акцију.",
+            "paragraph_id_sr": "p-0bd399d024d4513e-1",
+            "source_path": "corpus/sr/T425.txt",
+            "source_sha256": "a5948a46e7e0dfc58b303dcb12f3c71108255f773ce45c00c9d7693bb6faf645",
+            "source_url": "https://archive.org/details/govoriilanci0000cvij/page/n8/mode/2up",
+            "source_edition": "Јован Цвијић, „Утицаји и личности“. Просвета, календар за 1922, Сарајево и Нови Сад. Прештампано у Говорима и чланцима, IV (1923), стр. 5–11.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Cvijić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Petronijević tvrdi da u istovremenim otkrićima treba razlikovati jednog glavnog od sporednih pronalazača.",
+        "claim_en": "Petronijević argues that simultaneous discoveries should distinguish one principal discoverer from the secondary discoverers.",
+        "evidence": [
+          {
+            "work_id": "T504",
+            "quote_sr": "Ја сам, упоређујући проналазаче у неколико класичних примера ове врсте, дошао до општег резултата, да од два или више проналазача једне идеје постоји увек један који се има сматрати за главног проналазача, док други проналазач, односно остали проналазачи престављају споредне проналазаче.",
+            "paragraph_id_sr": "p-4b3f89da58ee625a-1",
+            "source_path": "corpus/sr/T504.txt",
+            "source_sha256": "c63e96ee4260bb9666f20c54e79fe613f52ac606bba86342fd1a7b3146b4288e",
+            "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/22.pdf",
+            "source_edition": "Летопис Матице српске, год. 101, књ. 313, св. 1–3 (1927), стр. 211–215.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Branislav Petronijević",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "samouprava-opstinska-republika-i-parlamentarna-decentralizacija",
+    "title_sr": "Samouprava: zajednica socioekonomskih opština ili decentralizovana parlamentarna država?",
+    "title_en": "Self-government: a union of socioeconomic communes or a decentralized parliamentary state?",
+    "description_sr": "Marković zamišlja državu organizovanu odozdo, kao zajednicu socioekonomskih opština i okruga. Grol u raspravi o decentralizaciji zadržava parlamentu nadležnosti u opštedržavnim poslovima. Dva različita modela decentralizacije u različitim političkim epohama.",
+    "description_en": "Marković imagines the state organized from below as a union of socioeconomic communes and districts. Grol’s conception of decentralization preserves Parliament’s authority over matters of state-wide concern. Two different models of decentralization in different political periods.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Marković zamišlja razvoj srpske civilizacije putem organizacije okruga kao zajednica socioekonomskih opština, a države kao zajednice okruga.",
+        "claim_en": "Marković imagines Serbian civilization developing by organizing districts as unions of socioeconomic communes and the state as a union of districts.",
+        "evidence": [
+          {
+            "work_id": "T292",
+            "quote_sr": "Природан развитак српске цивилизације био би, да се они исти појмови о одношајима чланова, што већ постојаху у српској општини, утврде, рашире и установама остваре, да се на том истом основу организује округ, као скуп социјално-економских општина, а цела држава, као скуп великих општина – округа.",
+            "paragraph_id_sr": "p-b397fe97d4e2aed4-1",
+            "source_path": "corpus/sr_reading/T292.txt",
+            "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
+            "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+            "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 478,
+            "source_end_line": 478,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Svetozar Marković",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Grol u decentralizovanom sistemu parlamentu ostavlja zakonodavni rad, finansije, pravdu, saobraćaj, spoljnu politiku i vojsku.",
+        "claim_en": "In a decentralized system Grol leaves legislative affairs, finance, justice, transport, foreign policy and the military to Parliament.",
+        "evidence": [
+          {
+            "work_id": "T415",
+            "quote_sr": "Оно што остаје Парламенту — законодавна радња, опште финансије, правда, саобраћај, спољна политика, војска — долази у виша питања, у којима су ситне спекулације демагога мање могућне.",
+            "paragraph_id_sr": "p-5b7cc4103339dd0e-1",
+            "source_path": "corpus/sr/T415.txt",
+            "source_sha256": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
+            "source_edition": "Милан Грол, Парламентаризам и децентрализација. Српски књижевни гласник, 1. јануар 1921, стр. 49–52.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 19,
+            "source_end_line": 19,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Milan Grol",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agrarno-pitanje-opstinska-zemlja-i-otkup-kmetstva",
+    "title_sr": "Agrarno pitanje: zemlja onome ko je radi ili oslobađanje kmetova otkupom?",
+    "title_en": "The agrarian question: land for those who work it or emancipation through redemption?",
+    "description_sr": "Marković vrednuje model ruske opštine u kojem pravo na zemlju pripada radniku dok je obrađuje. Kočić u sasvim drugom feudalnom i pravnom poretku Bosne i Hercegovine zahteva brzo oslobađanje kmetova otkupom, uz naknadu zemljišnim vlasnicima. Dve istorijske agrarne zamisli, bez tvrdnje da Kočić izričito odbacuje zajedničku zemlju.",
+    "description_en": "Marković values the Russian commune in which the right to land belongs to those who work it for as long as they do. In the different feudal and legal conditions of Bosnia and Herzegovina, Kočić demands the rapid emancipation of tenants through redemption, compensating landowners. Two historical approaches to agrarian reform, without claiming Kočić expressly rejects communal land.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Marković ceni ustanovu u kojoj pravo na zemlju pripada onome ko je obrađuje i traje dok je radi.",
+        "claim_en": "Marković values an institutional arrangement in which rights to land belong to its cultivator while they work it.",
+        "evidence": [
+          {
+            "work_id": "T292",
+            "quote_sr": "Руска општина још је савршенија установа но српска задруга у том смислу: да земља припада само ономе, који ради земљу и само дотле – докле је ради.",
+            "paragraph_id_sr": "p-e0a1afc6634d4dc9-1",
+            "source_path": "corpus/sr_reading/T292.txt",
+            "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
+            "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+            "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 454,
+            "source_end_line": 454,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Svetozar Marković",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Kočić smatra pravednim i hitnim oslobađanje kmetova putem otkupa, bez nepravde prema agama.",
+        "claim_en": "Kočić considers the prompt emancipation of tenants through redemption just and urgent, without injustice to landowners.",
+        "evidence": [
+          {
+            "work_id": "T337",
+            "quote_sr": "А праведно је, хумано, част Босне и државни интереси захтјевају, да се кметови што скоријим откупом ослободе, тиме се ништа не чини криво агама.",
+            "paragraph_id_sr": "p-1ca0106485af99ce-1",
+            "source_path": "corpus/sr/T337.txt",
+            "source_sha256": "c5b1ca99c733089c4357f7fe0df686525854616d538ccd43bbcc142b2ffbc24c",
+            "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#28",
+            "source_edition": "Петар Кочић, „Кметовско питање у Босни и Херцеговини“, Српска ријеч, год. VII, бр. 95. Дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 21,
+            "source_end_line": 21,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Petar Kočić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drustveni-ugovor-saglasnost-i-nejednakost",
+    "title_sr": "Društveni ugovor: slobodna saglasnost i problem nejednakih ugovarača",
+    "title_en": "Social contract: free consent and the problem of unequal contracting parties",
+    "description_sr": "Dositej nastanak zakona povezuje sa dobrovoljnim prihvatanjem uslova zajedničkog života. Skerlić u analizi solidarizma upozorava da ugovor između ekonomski nejednakih strana može biti nepravičan i izrabljivački i kad je formalno slobodan. Različita pitanja ugovorne teorije: legitimnost opštih zakona i društvena pravičnost konkretnog ugovora.",
+    "description_en": "Dositej connects the origin of laws with voluntary acceptance of the terms of communal life. Skerlić, analyzing solidarism, warns that a contract between economically unequal parties may be unjust and exploitative even if formally free. Distinct questions of contract theory: the legitimacy of general laws and the social justice of particular agreements.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej zakone tumači kao uslove i ugovore kojima su se ljudi svojevoljno podvrgli radi opstanka zajednice.",
+        "claim_en": "Dositej interprets laws as conditions and agreements accepted voluntarily to sustain communal life.",
+        "evidence": [
+          {
+            "work_id": "T089",
+            "quote_sr": "Зашто кад су се људи согласили да заједно живу, они су се својевољно подложили неким погодбама и уговором, без који[х] не би могло њи[х]ово содружество опстати, и то су закони.",
+            "paragraph_id_sr": "p-c1efc657e2729948-1",
+            "source_path": "corpus/sr_reading/T089.txt",
+            "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
+            "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
+            "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 555,
+            "source_end_line": 555,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Skerlić smatra da ozbiljna materijalna nejednakost strana dovodi do nepravičnih, izrabljivačkih ugovora.",
+        "claim_en": "Skerlić considers severe material inequality between contracting parties to generate unjust, exploitative agreements.",
+        "evidence": [
+          {
+            "work_id": "T200",
+            "quote_sr": "Каква је ту једнакост код уговорних страна, колико су једнаки ти услови уговора, како је неједнака та борба између рогатог и шутог, и како мора бити неправичан и експлоататорски уговор између та два неједнака човека!",
+            "paragraph_id_sr": "p-a03403ea8604e7fe-1",
+            "source_path": "corpus/sr/T200.txt",
+            "source_sha256": "a2267f1a541a662f0efd9eb0da406e17f2ce24d39b4f0bb71f3fa4ef3b880f21",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%87%D0%B5%D0%BB%D0%BE_%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+            "source_edition": "Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 592—595. | Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 595—602. | Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 602—607.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 87,
+            "source_end_line": 87,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "patriotizam-moralno-usavrsavanje-i-pravicna-raspodela",
+    "title_sr": "Patriotizam: samoispravljanje građana ili pravična raspodela javnih tereta?",
+    "title_en": "Patriotism: citizens’ moral improvement or equitable distribution of public burdens?",
+    "description_sr": "Dositej u raspravi o ljubavi prema otadžbini poziva građane da uočavaju greške i menjaju se nabolje, umesto da se žale i uzdižu svoje. Tucović u raspravi o patriotizmu ističe klasne razlike u raspodeli tereta države. Različito određivanje praktičnog patriotskog delovanja, u različitim političkim uslovima.",
+    "description_en": "In his essay on love of country, Dositej calls on citizens to recognize faults and improve rather than complain or exalt their own. Tucović, discussing patriotism, emphasizes class differences in how public burdens are distributed. Different conceptions of practical patriotic action under different political conditions.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej preporučuje uočavanje i ispravljanje grešaka i pojedinačno i zajedničko usavršavanje.",
+        "claim_en": "Dositej recommends recognizing and correcting mistakes through individual and collective improvement.",
+        "evidence": [
+          {
+            "work_id": "T297",
+            "quote_sr": "Овде није намереније тужити се и јадити што није тај и тај таки, а онај и онај другојачи, зашто то ни длаке не помаже; познати у чему стоји погрешка и почети исправљати се и по свевозможној снаги побољшавати се, како сваком понаособљиво, тако и свима воопште, ово је могуће.",
+            "paragraph_id_sr": "p-fc320a00de7db5e2-1",
+            "source_path": "corpus/sr/T297.txt",
+            "source_sha256": "da703bd9d51be53e73f547541c9b1b8de8c0d3e67cc13054d7a8ea0c641b7592",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/756",
+            "source_edition": "Доситеј Обрадовић, Собраније разних нравоучителних вештеј в ползу и увеселеније, Беч, Стефан Новаковић, 1793, стр. 98–108. Глава 12.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Tucović razlikuje socijaldemokratski patriotizam od patriotizma vladajućih klasa po zahtevu da se državni tereti pravedno raspodele prema imućnosti.",
+        "claim_en": "Tucović distinguishes social-democratic patriotism from that of ruling classes through the demand for public burdens to be distributed fairly according to wealth.",
+        "evidence": [
+          {
+            "work_id": "T192",
+            "quote_sr": "Наш патриотизам и није патриотизам владајућих класа, које хоће и што већу војску и што већи зајам за наоружање, али не пристају да се ти терети праведно расподеле према имућности и да се сиромашном делу народа не оптерећава и не одузима оно што му је за опстанак неопходно потребно.",
+            "paragraph_id_sr": "p-1efb3141d7eb5ee3-1",
+            "source_path": "corpus/sr/T192.txt",
+            "source_sha256": "f894dbf56e9102a0ff0b79590fe9a2b9dbc1221bb1ca9c887c274db1aff4db84",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%88_%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%BE%D1%82%D0%B8%D0%B7%D0%B0%D0%BC",
+            "source_edition": "Слобода, Народни социјалдемократски календар за 1910, Београд, 1909, стр. 17-24.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 12,
+            "source_end_line": 12,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Tucović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tipologija-narodnih-pripovedaka-cudesno-i-motivi",
+    "title_sr": "Tipologija narodnih pripovedaka: čudesnost ili fabularne varijante?",
+    "title_en": "Typology of folktales: marvelous contents or narrative variants?",
+    "description_sr": "Karadžić razlikuje široke vrste narodnih priča prema prisustvu nemogućih čudesa. Pavle Popović u komparativnoj studiji jedne priče razlikuje tipove i više njihovih pisanih i usmenih varijanti. To su različite metodološke ravni klasifikovanja, koje ne moraju biti međusobno isključive.",
+    "description_en": "Karadžić distinguishes broad kinds of folktales according to the presence of impossible marvels. Pavle Popović’s comparative study of a single tale distinguishes types and several written and oral variants. These are different methodological levels of classification, which need not be mutually exclusive.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Karadžić razlikuje istorijski nazvane „ženske“ i „muške“ pripovetke prema čudesnim odnosno mogućim događajima.",
+        "claim_en": "Karadžić distinguishes the historically named “women’s” and “men’s” tales according to marvelous or plausible events.",
+        "evidence": [
+          {
+            "work_id": "T023",
+            "quote_sr": "Женске су приповијетке оне у којима се приповиједају којекаква чудеса што не може бити (и по свој прилици само ће за њих бити ријеч гатка, Њемачки Mährchen); а мушке су оне у којима нема чудеса, него оно што се приповиједа рекао би човјек да је заиста могло бити.",
+            "paragraph_id_sr": "p-110727a6b61daabf-1",
+            "source_path": "corpus/sr_reading/T023.txt",
+            "source_sha256": "a638e8f452e8b5132e822edab6be4804a317b365ef3f34471dd728258c33b82d",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1256",
+            "source_edition": "Srpske narodne pripovijetke, I izdanje, 1853, str. III–XII (predgovor).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 15,
+            "source_end_line": 15,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vuk Stefanović Karadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović razdvaja tipove jedne pripovetke prema fabularnim varijantama, uz poseban pregled usmenih i pisanih svedočanstava.",
+        "claim_en": "Popović distinguishes types of a particular tale through narrative variants, surveying oral and written witnesses separately.",
+        "evidence": [
+          {
+            "work_id": "T046",
+            "quote_sr": "У писаној књижевности југословенској нашли смо први тип приповетке о девојци без руку само у једном делу; у усменој књижевности имамо тај исти тип у овећем броју приповедака, које можемо поделити у пет версија.",
+            "paragraph_id_sr": "p-96e122176bb2db93-1",
+            "source_path": "corpus/sr_reading/T046.txt",
+            "source_sha256": "c5b993df926bab1614e48025b6256818f81997140075f117d35d2291c547adbd",
+            "source_url": "https://archive.org/details/pripovetkaodevo00popogoog",
+            "source_edition": "Pripovetka o devojci bez ruku, štampane str. 1–123 (str. 112 prazna); digitalni snimak Internet Archive-a.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 412,
+            "source_end_line": 412,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recnik-etnografska-celovitost-i-skolska-upotrebljivost",
+    "title_sr": "Rečnik: etnografska celovitost ili efikasna školska upotreba?",
+    "title_en": "Dictionaries: ethnographic completeness or efficient classroom use?",
+    "description_sr": "Karadžić u narodnom rečniku uz značenja navodi priče i običaje kako bi dokumentovao jezik i kulturu. Đerić u oceni školskog latinsko-hrvatskog rečnika upozorava da preobimna obrada otežava učeniku pronalaženje značenja u konkretnom tekstu. Različite namene i kriterijumi leksikografskog rada.",
+    "description_en": "Karadžić includes stories and customs alongside meanings in his vernacular dictionary to document language and culture. Đerić, reviewing a school Latin-Croatian dictionary, warns that overlong entries impede a pupil’s search for a meaning in a particular text. Different purposes and criteria of lexicographical work.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Karadžić u rečniku želi da što potpunije objasni sve što narod o reči misli i pripoveda, pa dodaje običaje i priče.",
+        "claim_en": "Karadžić wants the dictionary to explain as fully as possible what people think and tell about a word, including customs and tales.",
+        "evidence": [
+          {
+            "work_id": "T002",
+            "quote_sr": "У рјечнику треба да се истолкује и опише што се боље може све, што народ о ријечи којој мисли и приповиједа: зато сам код ђекоји ријечи описао, што се краће могло, ђекоје народне обичаје, и додао приповијетке (и овђе може бити да је ђешто изостало, али додато и измишљено није заиста ништа).",
+            "paragraph_id_sr": "p-d2e8368f051af20e-1",
+            "source_path": "corpus/sr_reading/T002.txt",
+            "source_sha256": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
+            "source_url": "https://archive.org/details/skupljenigramati01karauoft",
+            "source_edition": "Skupljeni gramatički i polemički spisi II, 1894–1895, str. 3–26; Srpski rječnik, 1818 (uporedni izvor).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 113,
+            "source_end_line": 113,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vuk Stefanović Karadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Đerić prigovara školskom rečniku zbog toga što učenik na određivanje konkretnog značenja može nepotrebno potrošiti mnogo vremena.",
+        "claim_en": "Đerić criticizes a school dictionary because a pupil may waste considerable time locating the relevant sense of a word.",
+        "evidence": [
+          {
+            "work_id": "T495",
+            "quote_sr": "Ученик може каткад потрошити десет до двадесет минута, док нађе шта на неком месту у писца значе речи ratio, res и т.",
+            "paragraph_id_sr": "p-53c7b776699f290c-1",
+            "source_path": "corpus/sr/T495.txt",
+            "source_sha256": "978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2",
+            "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
+            "source_edition": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 391–393.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vasilije Đerić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gostoprimstvo-eticki-obicaj-i-religijska-teofanija",
+    "title_sr": "Gostoprimstvo: društvena vrlina i religijsko poreklo običaja",
+    "title_en": "Hospitality: social virtue and the religious origin of custom",
+    "description_sr": "Matavulj u opisu Boke gostoprimstvo vrednuje kao jednu od društvenih osobina stanovnika. Čajkanović istražuje mogućnost da je gost u starim verovanjima bio pojavljivanje preminulog oboženog pretka. Porede se etičko-etnografski opis savremenog običaja i istorijska religijska interpretacija njegovog porekla.",
+    "description_en": "Matavulj’s account of the Bay of Kotor values hospitality among the social characteristics of its inhabitants. Čajkanović investigates whether the guest in older beliefs represented an appearance of a deceased deified ancestor. The comparison distinguishes an ethical-ethnographic description of contemporary custom from a historical religious interpretation of its origin.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Matavulj gostoprimstvo ubraja u poželjne osobine društvenog života koje opaža u Boki.",
+        "claim_en": "Matavulj counts hospitality among admirable characteristics of social life he observes in the Bay of Kotor.",
+        "evidence": [
+          {
+            "work_id": "T379",
+            "quote_sr": "Истинито је и поуздано ово: у Боци су српске успомене јаче од свих осталих; српске особине, у главном и најлепшем, истичу се јако; јуначки понос, уздање у себе, побожност без лицемерства, гостољубље, љубав према старим обичајима, неговање свога језика и песме — све је то у цвету.",
+            "paragraph_id_sr": "p-6745476f418eb804-1",
+            "source_path": "corpus/sr/T379.txt",
+            "source_sha256": "15537f6ffb64fb2ca02dccfe6ff48495d49135114189876baed11cac803151ef",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144396",
+            "source_edition": "Симо Матавуљ, Бока и Бокељи, Нови Сад: Матица српска, 1893.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 91,
+            "source_end_line": 91,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Simo Matavulj",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Čajkanović iznosi istorijsku hipotezu da se u gostu moglo videti pojavljivanje preminulog oboženog pretka.",
+        "claim_en": "Čajkanović proposes the historical hypothesis that a guest could be regarded as an appearance of a deceased deified ancestor.",
+        "evidence": [
+          {
+            "work_id": "T157",
+            "quote_sr": "Али ми имамо разлога да верујемо да је наш народ у сваком госту уопште гледао евентуалну епифанију покојног деифицираног претка.",
+            "paragraph_id_sr": "p-0963c4e5329b05c7-1",
+            "source_path": "corpus/sr_reading/T157.txt",
+            "source_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
+            "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+            "source_edition": "Веселин Чајкановић, Студије из религије и фолклора, Српски етнографски зборник XXXI, Београд, 1924, стр. 1–24 и напомене стр. 169–171.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 51,
+            "source_end_line": 51,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Veselin Čajkanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pesnicki-postupak-oslobadjanje-reci-i-neobjasnjiva-inspiracija",
+    "title_sr": "Pesničko stvaranje: svesno oslobađanje izraza ili neobjašnjiv nastanak dela?",
+    "title_en": "Poetic creation: conscious liberation of expression or inexplicable genesis of a work?",
+    "description_sr": "Vinaver u ekspresionističkom manifestu iznosi programski zahtev da se zna kako osloboditi reči, pojmove i predstave ustaljenih veza. Dučić naglašava da ni sam pesnik ne može objasniti začetke i dovršenje svog dela. Razlika između eksplicitnog poetičkog postupka i teorije neobjašnjivosti inspiracije.",
+    "description_en": "In his expressionist manifesto, Vinaver sets out a program requiring knowledge of how to free words, concepts and representations from established constraints. Dučić stresses that even a poet cannot explain the genesis and completion of the work. The contrast is between an explicit poetic procedure and a theory of inspiration’s inexplicability.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Vinaver zahteva svesno otpočinjanje oslobađanja reči, pojmova i predstava od postojećih stega.",
+        "claim_en": "Vinaver calls for consciously beginning to free words, concepts and representations from established constraints.",
+        "evidence": [
+          {
+            "work_id": "T052",
+            "quote_sr": "Мора се знати: како да се почне са ослобођавањем речи, појмова, представа – од њихових стега и окова.",
+            "paragraph_id_sr": "p-5a2e2ccd260851d2-1",
+            "source_path": "corpus/sr/T052.txt",
+            "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%B5%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D1%88%D0%BA%D0%BE%D0%BB%D0%B5",
+            "source_edition": "Прогрес: независан политички дневник, 22. септембар 1920. стр. 3-4. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3. | Прогрес: независан политички дневник, 17. октобар 1920. стр. 2-4. | Прогрес: независан политички дневник, 20. октобар 1920. стр. 2-3. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 182,
+            "source_end_line": 182,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Stanislav Vinaver",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dučić smatra da čak ni pesnik ne može sebi objasniti kako nastaje delo i dolazi do savršenstva izraza.",
+        "claim_en": "Dučić holds that even a poet cannot explain how a work originates and reaches perfection of expression.",
+        "evidence": [
+          {
+            "work_id": "T121",
+            "quote_sr": "Како се једно дело зачне у уму песника, и како оно дође до савршенства израза, то не може себи ни сам песник да објасни.",
+            "paragraph_id_sr": "p-57dff491c1099fb8-1",
+            "source_path": "corpus/sr/T121.txt",
+            "source_sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D1%81%D0%BB%D0%B8_%D0%BE_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D1%83",
+            "source_edition": "Српски књижевни гласник, 1. јануар 1924. Књига XI, бр. 1. Стр. 19—25.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]
