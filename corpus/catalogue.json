@@ -70402,5 +70402,382 @@
     "author_identity_status": "M. V. Smiljanić confirmed as Manojlo V. Smiljanić (1869–1906) by bibliographic authority and scholarship on the same initials and field.",
     "reviewed_author": "Тихомир Р. Ђорђевић / Tihomir R. Đorđević",
     "reviewed_title": "Самртни обичаји у Турака (1902)"
+  },
+  {
+    "id": "T552",
+    "author_sr": "Михаило Гавриловић",
+    "author_latn": "Mihailo Gavrilović",
+    "birth": 1868,
+    "death": 1924,
+    "title_sr": "Савремена Србија Жозефа Малата (приказ)",
+    "title_latn": "Savremena Srbija Žozefa Malata (prikaz)",
+    "title_en": "Contemporary Serbia by Joseph Mallat (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/473/mode/1up",
+    "tier": "Historiography",
+    "category": "Historiography",
+    "category_en": "Historiography",
+    "category_latn": "Istoriografija",
+    "category_sr": "Историографија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/473/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. VI (1902), стр. 473–474, Оцене и прикази; потпис М. Г., пуно име у садржају.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. VI (1902), стр. 473–474, Оцене и прикази; потпис М. Г., пуно име у садржају.",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle VI (1902), pp. 473–474, Reviews; printed signature М. Г., full name in the contents.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/473/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/473/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original review published 1902, public domain (reviewer died 1924); independent transcription and translation, no scan image redistribution. Historical criticism, including only the short attributed quotations printed in the review; the reviewed book is not reproduced.",
+    "rights_sr": "Изворни приказ објављен 1902. у јавном домену (аутор приказа умро 1924); самосталан препис и превод, без преношења снимака. Историјска критика са кратким наведеним цитатима; приказана књига није пренета.",
+    "reading_scope": "Complete separately headed and separately signed review; all paragraphs, bibliography and signature; adjacent review on shared page excluded.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан приказ; библиографија, сви пасуси и потпис; суседни приказ на заједничкој страници није пренет.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/473/mode/1up",
+    "filename": "corpus/sr/T552.txt",
+    "sr_path": "corpus/sr/T552.txt",
+    "en_path": "corpus/en/T552.txt",
+    "words": 549,
+    "chars": 3210,
+    "bytes": 5531,
+    "sha256": "9a96fca968bbfb509ca369d55a73dfd3a6651ea12695623f1dc536b081676b1c",
+    "source_sha256": "9a96fca968bbfb509ca369d55a73dfd3a6651ea12695623f1dc536b081676b1c",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "М. Г.",
+        "note": "Пуно име др Михаила Гавриловића наведено у штампаном садржају (стр. VI, n9). Сваки од два приказа има засебан наслов и потпис. Година рођења 1868. према Српској енциклопедији и изложби САНУ; именик САНУ наводи 1869."
+      },
+      {
+        "term": "цивилизација",
+        "note": "Историјски искази Малата и Гавриловића из 1902, не савремене етничке или културолошке оцене."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "M. G.",
+        "note": "The printed table of contents (p. VI, n9) identifies Dr Mihailo Gavrilović. Each of two reviews has an independent heading and signature. Birth year 1868 follows the Serbian Encyclopaedia and the SASA exhibition; the SASA membership directory gives 1869."
+      },
+      {
+        "term": "civilisation",
+        "note": "The historical opinions quoted and criticised in this 1902 review are not modern ethnic or cultural assessments."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-473-t552",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n9/mode/1up",
+    "source_actual_pages": [
+      473,
+      474
+    ],
+    "translation_sha256": "28ec0116ed1616d94db8180789ebb927d8b41d01e07f4001b9bab4e9c1fa4057",
+    "en_sha256": "28ec0116ed1616d94db8180789ebb927d8b41d01e07f4001b9bab4e9c1fa4057",
+    "translation_source_sha256": "9a96fca968bbfb509ca369d55a73dfd3a6651ea12695623f1dc536b081676b1c",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/473/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/474/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n9/mode/1up",
+      "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-mixailo",
+      "https://www.sanu.ac.rs/akademik-mihailo-gavrilovic-istoricar-arhivist-diplomata/",
+      "https://www.sanu.ac.rs/clan/gavrilovic-mihailo/"
+    ],
+    "sr_sha256": "9a96fca968bbfb509ca369d55a73dfd3a6651ea12695623f1dc536b081676b1c",
+    "first_publication_year": 1902,
+    "page_range": "473–474",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 473,
+        "sha256": "40dc04ebf56512c5219cc6e766f0e65bb4eb75dd3a5d2a55ca663aa0f28750c3"
+      },
+      {
+        "printed_page": 474,
+        "sha256": "a8201a9089d2b0f0f828cb9bcc3eae215dd1765882c8ea0f1a6519dd80cce54c"
+      }
+    ],
+    "reviewed_author_sr": "Жозеф Малат",
+    "source_title_variant": "La Serbie contemporaine. Etudes, enquêtes statistiques",
+    "printed_signature": "М. Г.",
+    "author_identity_status": "Full reviewer name confirmed by printed issue contents and matching independent signatures; Serbian Encyclopaedia and SASA exhibition establish author identity and public-domain status.",
+    "reviewed_author": "Жозеф Малат / Joseph Mallat",
+    "reviewed_title": "La Serbie contemporaine (1902)"
+  },
+  {
+    "id": "T553",
+    "author_sr": "Михаило Гавриловић",
+    "author_latn": "Mihailo Gavrilović",
+    "birth": 1868,
+    "death": 1924,
+    "title_sr": "Словенска митологија Луја Лежеа (приказ)",
+    "title_latn": "Slovenska mitologija Luja Ležea (prikaz)",
+    "title_en": "Slavic Mythology by Louis Léger (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/474/mode/1up",
+    "tier": "Ethnography",
+    "category": "Ethnography",
+    "category_en": "Ethnography",
+    "category_latn": "Etnografija",
+    "category_sr": "Етнографија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/474/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. VI (1902), стр. 474–475, Оцене и прикази; потпис М. Г., пуно име у садржају.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. VI (1902), стр. 474–475, Оцене и прикази; потпис М. Г., пуно име у садржају.",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle VI (1902), pp. 474–475, Reviews; printed signature М. Г., full name in the contents.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/474/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/474/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original review published 1902, public domain (reviewer died 1924); independent transcription and translation, no scan image redistribution. Historical criticism, including only the short attributed quotations printed in the review; the reviewed book is not reproduced.",
+    "rights_sr": "Изворни приказ објављен 1902. у јавном домену (аутор приказа умро 1924); самосталан препис и превод, без преношења снимака. Историјска критика са кратким наведеним цитатима; приказана књига није пренета.",
+    "reading_scope": "Complete separately headed and separately signed review; all paragraphs, bibliography and signature; adjacent review on shared page excluded.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан приказ; библиографија, сви пасуси и потпис; суседни приказ на заједничкој страници није пренет.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/474/mode/1up",
+    "filename": "corpus/sr/T553.txt",
+    "sr_path": "corpus/sr/T553.txt",
+    "en_path": "corpus/en/T553.txt",
+    "words": 311,
+    "chars": 1938,
+    "bytes": 3284,
+    "sha256": "dc3ff2a5922affb546b34539c65a15bdc81adc9a9fd20a7ce3a7495ba1640feb",
+    "source_sha256": "dc3ff2a5922affb546b34539c65a15bdc81adc9a9fd20a7ce3a7495ba1640feb",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "М. Г.",
+        "note": "Пуно име др Михаила Гавриловића наведено у штампаном садржају (стр. VI, n9). Сваки од два приказа има засебан наслов и потпис. Година рођења 1868. према Српској енциклопедији и изложби САНУ; именик САНУ наводи 1869."
+      },
+      {
+        "term": "не многобожачку",
+        "note": "Тако у штампи на стр. 475 (вероватна штампарска грешка за „на многобожачку“); у преводу пренето према смислу."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "M. G.",
+        "note": "The printed table of contents (p. VI, n9) identifies Dr Mihailo Gavrilović. Each of two reviews has an independent heading and signature. Birth year 1868 follows the Serbian Encyclopaedia and the SASA exhibition; the SASA membership directory gives 1869."
+      },
+      {
+        "term": "polytheistic period",
+        "note": "Printed source reads не многобожачку, likely a misprint for на многобожачку; translated according to the clear contextual sense."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-474-t553",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n9/mode/1up",
+    "source_actual_pages": [
+      474,
+      475
+    ],
+    "translation_sha256": "f269d525706cbdf30ba8ad187d921c6f566c5a5e5ab19c8413e49f6f9fa8c085",
+    "en_sha256": "f269d525706cbdf30ba8ad187d921c6f566c5a5e5ab19c8413e49f6f9fa8c085",
+    "translation_source_sha256": "dc3ff2a5922affb546b34539c65a15bdc81adc9a9fd20a7ce3a7495ba1640feb",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/474/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/475/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n9/mode/1up",
+      "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-mixailo",
+      "https://www.sanu.ac.rs/akademik-mihailo-gavrilovic-istoricar-arhivist-diplomata/",
+      "https://www.sanu.ac.rs/clan/gavrilovic-mihailo/"
+    ],
+    "sr_sha256": "dc3ff2a5922affb546b34539c65a15bdc81adc9a9fd20a7ce3a7495ba1640feb",
+    "first_publication_year": 1902,
+    "page_range": "474–475",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 474,
+        "sha256": "a8201a9089d2b0f0f828cb9bcc3eae215dd1765882c8ea0f1a6519dd80cce54c"
+      },
+      {
+        "printed_page": 475,
+        "sha256": "900cd221e8e38386861ef05b677254e3ba0e0390d34cd0aab41f85faa586b0cc"
+      }
+    ],
+    "reviewed_author_sr": "Луј Леже",
+    "source_title_variant": "La Mythologie slave",
+    "printed_signature": "М. Г.",
+    "author_identity_status": "Full reviewer name confirmed by printed issue contents and matching independent signatures; Serbian Encyclopaedia and SASA exhibition establish author identity and public-domain status.",
+    "reviewed_author": "Луј Леже / Louis Léger",
+    "reviewed_title": "La Mythologie slave (1901)"
+  },
+  {
+    "id": "T557",
+    "author_sr": "Павле Поповић",
+    "author_latn": "Pavle Popović",
+    "birth": 1868,
+    "death": 1939,
+    "title_sr": "Дучићева задужбина",
+    "title_latn": "Dučićeva zadužbina",
+    "title_en": "Dučić's Endowment",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/759/mode/1up",
+    "tier": "Scholarly institutions and cultural policy",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Scholarly essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/759/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. VI, св. II (1902), стр. 759–764; потпис Павле Поповић.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. VI, св. II (1902), стр. 759–764; потпис Павле Поповић.",
+    "edition_reference_en": "Srpski književni glasnik, vol. VI, fascicle II (1902), pp. 759–764; signed Pavle Popović.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/759/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/759/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original authorial essay published 1902, public domain (author died 1939); independent transcription and translation, no redistribution of scan images. Original 1902 historical institutional rules discussed as criticism, not modern rules.",
+    "rights_sr": "Изворна ауторска расправа из 1902. у јавном домену (аутор умро 1939); самостални препис и превод, без преношења снимака. Критичка расправа о историјским правилима установе, не о савременим правилима.",
+    "reading_scope": "Complete independently titled and signed historical essay, all pages 759–764, all paragraphs and two original footnotes, renumbered continuously; adjacent items excluded.",
+    "reading_scope_sr": "Целовита засебно насловљена и потписана расправа, све стр. 759–764, сви пасуси и две изворне фусноте, континуирано нумерисане; суседни прилози искључени.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/759/mode/1up",
+    "filename": "corpus/sr/T557.txt",
+    "sr_path": "corpus/sr/T557.txt",
+    "en_path": "corpus/en/T557.txt",
+    "words": 1904,
+    "chars": 11255,
+    "bytes": 20262,
+    "sha256": "296bdd65fc97c35cf733a33b24a2ca68d8dbd7f01cede4f4a6381d4c73fdea0d",
+    "source_sha256": "296bdd65fc97c35cf733a33b24a2ca68d8dbd7f01cede4f4a6381d4c73fdea0d",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "стечај",
+        "note": "У овом историјском тексту стечај значи наградни конкурс, не савремени правни поступак стечаја."
+      },
+      {
+        "term": "[2]",
+        "note": "На стр. 761 и 763 обе изворне фусноте у штампи носе број 1; овде су ради јасне везе нумерисане 1 и 2."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "competition",
+        "note": "The Serbian word стечај in this historical context means a prize competition, not insolvency proceedings."
+      },
+      {
+        "term": "Great School",
+        "note": "Velika škola, the historical Serbian institution preceding the University of Belgrade."
+      },
+      {
+        "term": "[2]",
+        "note": "Both printed original footnotes are numbered 1 on their respective pages (761 and 763); sequential numbering is used here to avoid ambiguity."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-06-759-t557",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n7/mode/1up",
+    "source_actual_pages": [
+      759,
+      760,
+      761,
+      762,
+      763,
+      764
+    ],
+    "translation_sha256": "fdf5dc32d057c99dc173e79c8dcd9f9f7cecdd48c5fe9dbe1a6bb8dbd0663380",
+    "en_sha256": "fdf5dc32d057c99dc173e79c8dcd9f9f7cecdd48c5fe9dbe1a6bb8dbd0663380",
+    "translation_source_sha256": "296bdd65fc97c35cf733a33b24a2ca68d8dbd7f01cede4f4a6381d4c73fdea0d",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text; both original source footnotes retained and numbered continuously. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом; обе изворне фусноте сачуване и континуирано нумерисане. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/759/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/760/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/761/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/762/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/763/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/764/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n4/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n7/mode/1up"
+    ],
+    "sr_sha256": "296bdd65fc97c35cf733a33b24a2ca68d8dbd7f01cede4f4a6381d4c73fdea0d",
+    "first_publication_year": 1902,
+    "page_range": "759–764",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 759,
+        "sha256": "3faa09c8c97739b6cf66667c41bcf6ae0ce90b39cb7484ed07fe0ab024b89399"
+      },
+      {
+        "printed_page": 760,
+        "sha256": "89c5e5635e06c539a6df371c99af04984ba501a52e9b0096118f1f4a7b58cad1"
+      },
+      {
+        "printed_page": 761,
+        "sha256": "82582eae7d836ba943d8e251b34ada6f15a378910122cb08c6108bbb15153084"
+      },
+      {
+        "printed_page": 762,
+        "sha256": "cd5b474246f22a66d42b3166a7d024ae2aa1df8bddbe086c4559968811eef8f6"
+      },
+      {
+        "printed_page": 763,
+        "sha256": "4450cc127817f2cc80014c69d0f118fd14b00c847f25d9398f2a69a8ad03edeb"
+      },
+      {
+        "printed_page": 764,
+        "sha256": "7b129909815ccbf407ac0e318f76c196685b4c9a110e5277b6235e21334394b4"
+      }
+    ],
+    "source_title_variant": "Дучићева задужбина",
+    "printed_signature": "Павле Поповић.",
+    "author_identity_status": "Full printed signature and printed table of contents confirm author; same established author as prior Theoria works."
   }
 ]
