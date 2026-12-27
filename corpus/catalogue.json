@@ -66294,5 +66294,226 @@
       263
     ],
     "source_pdf_sha256": "24ecbc373c78ef270ca4737ee6785ff65fea17c8ec4e314aac77210c381e07d6"
+  },
+  {
+    "id": "T517",
+    "author_sr": "Јаша Продановић",
+    "author_latn": "Jaša Prodanović",
+    "birth": 1867,
+    "death": 1948,
+    "title_sr": "На клизавом путу (приказ приповетке Радослава Марковића)",
+    "title_latn": "Na klizavom putu (prikaz pripovetke Radoslava Markovića)",
+    "title_en": "On a Slippery Path (Review of Radoslav Marković’s Story)",
+    "date_or_collection": "1894",
+    "chronology_year": 1894,
+    "chronology_label_sr": "1894",
+    "chronology_label_en": "1894",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n565/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n565/mode/1up",
+    "source_edition": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 560–562, рубрика Критика и библиографија; потпис Ј. Прод.; у изворном садржају Ј. Продановић.",
+    "edition_reference_sr": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 560–562, рубрика Критика и библиографија; потпис Ј. Прод.; у изворном садржају Ј. Продановић.",
+    "edition_reference_en": "Delo: Journal for Science, Literature and Social Life, vol. II (1894), pp. 560–562, Criticism and Bibliography; signed J. Prod.; J. Prodanović in the original contents.",
+    "edition_reference_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n565/mode/1up",
+    "raw_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n565/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Independent transcription of public-domain original 1894 publication (author died 1948; identified by the 1894 volume’s contents and the Serbian Academy authority). No redistribution of scan images.",
+    "rights_sr": "Самостално начињен препис јавнодоменског изворног рада из 1894. (аутор умро 1948; идентификован у садржају књиге и одредници САНУ). Без преношења снимака.",
+    "reading_scope": "Complete independently titled signed review, including its original bibliographical heading and signature; all printed pages checked visually and OCR corrected, adjacent reviews excluded. Printed heading retained; TOC spelling variant recorded.",
+    "reading_scope_sr": "Целовити засебно насловљени и потписани приказ, са библиографским заглављем из штампе и потписом; све штампане странице визуелно проверене и OCR исправљен, суседни прикази искључени. Сачувано заглавље из текста; варијанта у садржају наведена засебно.",
+    "facsimile_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n565/mode/1up",
+    "filename": "corpus/sr/T517.txt",
+    "sr_path": "corpus/sr/T517.txt",
+    "en_path": "corpus/en/T517.txt",
+    "words": 712,
+    "chars": 4096,
+    "bytes": 7281,
+    "sha256": "2d11191f165c75012ad8389959c6df9a3444043d4a8e402d156102f2acc962aa",
+    "source_sha256": "2d11191f165c75012ad8389959c6df9a3444043d4a8e402d156102f2acc962aa",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "delo-1894-02-560-prodanovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+    "source_actual_pages": [
+      560,
+      561,
+      562
+    ],
+    "translation_sha256": "b2e6e7ba35ff83b7633cd321c593c813117086be264d365c0e615592726fce75",
+    "en_sha256": "b2e6e7ba35ff83b7633cd321c593c813117086be264d365c0e615592726fce75",
+    "translation_source_sha256": "2d11191f165c75012ad8389959c6df9a3444043d4a8e402d156102f2acc962aa",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n565/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n566/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n567/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+      "https://www.sanu.ac.rs/clan/prodanovic-jasa/"
+    ],
+    "sr_sha256": "2d11191f165c75012ad8389959c6df9a3444043d4a8e402d156102f2acc962aa",
+    "first_publication_year": 1894,
+    "page_range": "560–562",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 560,
+        "archive_leaf_display": 565,
+        "sha256": "3533c1564788cb7bac8383b9f4c8be2c39e6b05b2e60b27b0cd4dc6a5fcd56fe"
+      },
+      {
+        "printed_page": 561,
+        "archive_leaf_display": 566,
+        "sha256": "24e98cc340181e36c524f83cf90771ba0ae4788d1ff6071aac6a17245fd38db8"
+      },
+      {
+        "printed_page": 562,
+        "archive_leaf_display": 567,
+        "sha256": "0b76f0f3f1396e5ff162f2be347a53421cd68dff866edad85e5def8a7011f054"
+      }
+    ],
+    "reviewed_author_sr": "Радослав Марковић",
+    "source_title_variant": "На клизаву путу"
+  },
+  {
+    "id": "T518",
+    "author_sr": "Јаша Продановић",
+    "author_latn": "Jaša Prodanović",
+    "birth": 1867,
+    "death": 1948,
+    "title_sr": "Узроци препорођаја књижевне критике (приказ студије Радована Кошутића)",
+    "title_latn": "Uzroci preporođaja književne kritike (prikaz studije Radovana Košutića)",
+    "title_en": "Causes of the Revival of Literary Criticism (Review of Radovan Košutić’s Study)",
+    "date_or_collection": "1894",
+    "chronology_year": 1894,
+    "chronology_label_sr": "1894",
+    "chronology_label_en": "1894",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n567/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n567/mode/1up",
+    "source_edition": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 562–565, рубрика Критика и библиографија; потпис Ј. Прод.; у изворном садржају Ј. Продановић.",
+    "edition_reference_sr": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 562–565, рубрика Критика и библиографија; потпис Ј. Прод.; у изворном садржају Ј. Продановић.",
+    "edition_reference_en": "Delo: Journal for Science, Literature and Social Life, vol. II (1894), pp. 562–565, Criticism and Bibliography; signed J. Prod.; J. Prodanović in the original contents.",
+    "edition_reference_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n567/mode/1up",
+    "raw_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n567/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Independent transcription of public-domain original 1894 publication (author died 1948; identified by the 1894 volume’s contents and the Serbian Academy authority). No redistribution of scan images.",
+    "rights_sr": "Самостално начињен препис јавнодоменског изворног рада из 1894. (аутор умро 1948; идентификован у садржају књиге и одредници САНУ). Без преношења снимака.",
+    "reading_scope": "Complete independently titled signed review, including its original bibliographical heading and signature; all printed pages checked visually and OCR corrected, adjacent reviews excluded. Printed heading retained; TOC spelling variant recorded.",
+    "reading_scope_sr": "Целовити засебно насловљени и потписани приказ, са библиографским заглављем из штампе и потписом; све штампане странице визуелно проверене и OCR исправљен, суседни прикази искључени. Сачувано заглавље из текста; варијанта у садржају наведена засебно.",
+    "facsimile_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n567/mode/1up",
+    "filename": "corpus/sr/T518.txt",
+    "sr_path": "corpus/sr/T518.txt",
+    "en_path": "corpus/en/T518.txt",
+    "words": 1419,
+    "chars": 8883,
+    "bytes": 16068,
+    "sha256": "ecaf231c69ccccaa0bde71592ea22f791ed7ed3522966f9f5a20b23d3f0fcb82",
+    "source_sha256": "ecaf231c69ccccaa0bde71592ea22f791ed7ed3522966f9f5a20b23d3f0fcb82",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Узроци препорођају",
+        "note": "Тако у штампаном заглављу на стр. 562; у садржају књиге и библиографији Кошутићевог рада стоји „Узроци препорођаја књижевне критике“."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Causes of the Revival of Literary Criticism",
+        "note": "The review heading has the printed form “Узроци препорођају књижевне критике”; the contents and bibliographic record give the grammatically correct title “Узроци препорођаја књижевне критике”."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "delo-1894-02-562-prodanovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+    "source_actual_pages": [
+      562,
+      563,
+      564,
+      565
+    ],
+    "translation_sha256": "5e77441f98f36bc69f90465aefc3aa92726ea4b424c1ef7ccac77f1c24b3d037",
+    "en_sha256": "5e77441f98f36bc69f90465aefc3aa92726ea4b424c1ef7ccac77f1c24b3d037",
+    "translation_source_sha256": "ecaf231c69ccccaa0bde71592ea22f791ed7ed3522966f9f5a20b23d3f0fcb82",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n567/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n568/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n569/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n570/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+      "https://www.sanu.ac.rs/clan/prodanovic-jasa/"
+    ],
+    "sr_sha256": "ecaf231c69ccccaa0bde71592ea22f791ed7ed3522966f9f5a20b23d3f0fcb82",
+    "first_publication_year": 1894,
+    "page_range": "562–565",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 562,
+        "archive_leaf_display": 567,
+        "sha256": "0b76f0f3f1396e5ff162f2be347a53421cd68dff866edad85e5def8a7011f054"
+      },
+      {
+        "printed_page": 563,
+        "archive_leaf_display": 568,
+        "sha256": "da5e2336a342aed09b6240602de9a8c5a4093e833d34ff5e6cde8f3ee77448c7"
+      },
+      {
+        "printed_page": 564,
+        "archive_leaf_display": 569,
+        "sha256": "ee8f4d4265a02c21069462c621d4ba68b04d0052f8630b79d1954f78d064f4b8"
+      },
+      {
+        "printed_page": 565,
+        "archive_leaf_display": 570,
+        "sha256": "ce9e318799e0388d6cdf5f3f655fab35f43516bf71ce933fa1a6b19431bae520"
+      }
+    ],
+    "reviewed_author_sr": "Радован Кошутић",
+    "source_title_variant": "Узроци препорођају књижевне критике"
   }
 ]
