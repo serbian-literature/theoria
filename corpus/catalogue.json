@@ -68508,5 +68508,273 @@
     "author_authority_url": "https://www.sanu.ac.rs/clan/skerlic-jovan/",
     "author_life_dates_note": "Contemporary printed TOC n6 explicitly names Dr Jovan Skerlić; signature С. on final page.",
     "printed_signature": "С."
+  },
+  {
+    "id": "T534",
+    "author_sr": "Љубомир Стојановић",
+    "author_latn": "Ljubomir Stojanović",
+    "birth": 1860,
+    "death": 1930,
+    "title_sr": "Весник словенске филологије и друга библиографска издања (приказ)",
+    "title_latn": "Vesnik slovenske filologije i druga bibliografska izdanja (prikaz)",
+    "title_en": "Bulletin of Slavic Philology and Related Bibliographies (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/229/mode/1up",
+    "tier": "Philology; linguistic criticism",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/229/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. III (1902), стр. 229–232, Оцене и прикази; „Весник словенске филологије ит.д.“ (потпис Љ. Ст.; пуно име у садржају).",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. III (1902), стр. 229–232, Оцене и прикази; „Весник словенске филологије ит.д.“ (потпис Љ. Ст.; пуно име у садржају).",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle III (1902), pp. 229–232, Reviews; “Bulletin of Slavic Philology etc.” (signed Lj. St.; full name in contents).",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/229/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/229/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original authorial review first published 1902, public domain (author died 1930); independent scan transcription and translation; no reuse of scan images.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор умро 1930); самостални препис и превод, без преношења снимака.",
+    "reading_scope": "Complete single comparative review of two bibliographical publications, printed pp. 229–232; both bibliographic headings, all analysis and recommendations, and printed initials. Next article by Aleksandar Belić begins after signature in lower half of p. 232 and is excluded. TOC n8 identifies Ljubomir Stojanović.",
+    "reading_scope_sr": "Цео јединствени упоредни приказ две библиографске публикације, штампане стр. 229–232; оба заглавља, сви пасуси, препоруке и потпис. Следећи приказ Александра Белића почиње испод потписа на стр. 232 и није укључен. Садржај n8 именује Љубомира Стојановића.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/229/mode/1up",
+    "filename": "corpus/sr/T534.txt",
+    "sr_path": "corpus/sr/T534.txt",
+    "en_path": "corpus/en/T534.txt",
+    "words": 1054,
+    "chars": 6415,
+    "bytes": 11142,
+    "sha256": "32ce3c26af568c06d1c173cee9c85eeb6c4823873b7d2cafea40655c61978469",
+    "source_sha256": "32ce3c26af568c06d1c173cee9c85eeb6c4823873b7d2cafea40655c61978469",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "V[ě]stník",
+        "note": "У чешким насловима и изразима на стр. 229–232 поједина слова/дијакритички знаци у штампи готово су невидљиви. Допуњени су у угластим заградама према контексту и историјском библиографском запису. За цитирање штампе меродаван је снимак."
+      },
+      {
+        "term": "Љ. Ст.",
+        "note": "Пуно име Љубомира Стојановића изричито је наведено у штампаном садржају, стр. V, n8."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Věstník",
+        "note": "Faint or indistinct Czech letters and diacritics in the Serbian typesetting are supplied in brackets in the source transcription, using context and the historical bibliography. The English translation uses the readable title. The facsimile is authoritative for exact typography."
+      },
+      {
+        "term": "Lj. St.",
+        "note": "The signed initials appear on p. 232. The printed contents, p. V (n8), identify the reviewer by full name, Ljubomir Stojanović."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-229-stojanovic-review",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      229,
+      230,
+      231,
+      232
+    ],
+    "translation_sha256": "14884d76b4d7ac836c29a8c2d99daa1e812509d77cbb3a321db75cfd2d18dbd5",
+    "en_sha256": "14884d76b4d7ac836c29a8c2d99daa1e812509d77cbb3a321db75cfd2d18dbd5",
+    "translation_source_sha256": "32ce3c26af568c06d1c173cee9c85eeb6c4823873b7d2cafea40655c61978469",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/229/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/230/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/231/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/232/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n8/mode/1up",
+      "https://bc.umcs.pl/Content/33276/PDF/czas18_17_1903_3.pdf#page=120"
+    ],
+    "sr_sha256": "32ce3c26af568c06d1c173cee9c85eeb6c4823873b7d2cafea40655c61978469",
+    "first_publication_year": 1894,
+    "page_range": "229–232",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 229,
+        "sha256": "7d684f6e729a8b0710a40fedbff314862df8ebd6bda62c108b4961786f8dfabe"
+      },
+      {
+        "printed_page": 230,
+        "sha256": "f622256c49ec5bde226149155c6cfa7f57a7b1d677cc4574b1997666c69377ce"
+      },
+      {
+        "printed_page": 231,
+        "sha256": "670bb607920370722e0356fa002a6475a8005d3c174a2e8e7dba2c73d28d1e5b"
+      },
+      {
+        "printed_page": 232,
+        "sha256": "1a92f7886f8f11077d90c1b695359b333dd612f2f180ab4c9298279605346b00"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
+    "reviewed_author": "L. Niederle, F. Pastrnek, J. Polívka, J. Zubatý (first publication); Imperial Academy of Sciences in St Petersburg (second publication)",
+    "reviewed_title": "Věstník slovanské filologie a starožitnosti (1901); Славяновѣдѣніе въ повременныхъ изданіяхъ (1901)",
+    "ocr_quality": "possible_errors",
+    "ocr_quality_note": "Complete scan collation; faint Czech letters and diacritics are supplied locally in square brackets using historical title evidence. No paragraphs missing.",
+    "ocr_quality_note_sr": "Целовито упоређено са снимком; слабо видљиви чешки знаци допуњени у угластим заградама на основу историјског наслова и контекста. Ниједан пасус не недостаје."
+  },
+  {
+    "id": "T538",
+    "author_sr": "Станоје Станојевић",
+    "author_latn": "Stanoje Stanojević",
+    "birth": 1874,
+    "death": 1937,
+    "title_sr": "Почетак Самуилове владе Божидара А. Прокића (приказ)",
+    "title_latn": "Početak Samuilove vlade Božidara A. Prokića (prikaz)",
+    "title_en": "The Beginning of Samuil’s Reign by Božidar A. Prokić (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/70/mode/1up",
+    "tier": "Historical criticism; historiography",
+    "category": "History",
+    "category_en": "History",
+    "category_latn": "Istorija",
+    "category_sr": "Историја",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/70/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. I (1902), стр. 70–73, Оцене и прикази; „Почетак Самуилове владе од Божидара А. Прокића“, потпис Ст. Станојевић (пуно име у садржају).",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. I (1902), стр. 70–73, Оцене и прикази; „Почетак Самуилове владе од Божидара А. Прокића“, потпис Ст. Станојевић (пуно име у садржају).",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle I (1902), pp. 70–73, Reviews; “The Beginning of Samuil’s Reign by Božidar A. Prokić”; signed St. Stanojević (full name in the contents).",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/70/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/70/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original authorial review first published 1902, public domain (author died 1937); independent scan transcription and translation; no reuse of scan images.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор умро 1937); самостални препис и превод, без преношења снимака.",
+    "reading_scope": "Complete critical review, printed pp. 70–73; starts after preceding Nikola Vulić review, ends at St. Stanojević signature before separate Jovan Skerlić review. Includes historical chronology, source criticism, quoted Greek and bibliographic citations. Author identified by printed contents n6.",
+    "reading_scope_sr": "Цео критички приказ, стр. 70–73; почиње после претходног приказа Николе Вулића, завршава се потписом Ст. Станојевића пре наредног приказа Јована Скерлића. Хронологија, изворна критика, грчки цитати и библиографски наводи очувани. Пуно име потврђено садржајем n6.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/70/mode/1up",
+    "filename": "corpus/sr/T538.txt",
+    "sr_path": "corpus/sr/T538.txt",
+    "en_path": "corpus/en/T538.txt",
+    "words": 928,
+    "chars": 5311,
+    "bytes": 9373,
+    "sha256": "70c7fe3bb6ecce4f6831b8a6940b563828817d87f4074173d622a55299ea067a",
+    "source_sha256": "70c7fe3bb6ecce4f6831b8a6940b563828817d87f4074173d622a55299ea067a",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "αναγκαθες",
+        "note": "Грчки облик на стр. 72 у штампи је нејасан; пренет приближно према увећаном снимку без исправљања на стандардни грчки. Аутор одмах тумачи значење „Ја... приморан од апостате“. Факсимил је меродаван за тачан облик."
+      },
+      {
+        "term": "македонска држава",
+        "note": "Историографски став аутора из 1902. и део критике Прокићеве хипотезе, не независно потврђена савремена класификација."
+      },
+      {
+        "term": "Ст. Станојевић",
+        "note": "Штампани садржај (n6) потврђује пуно име Станоја Станојевића."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "αναγκαθες",
+        "note": "The participle on p. 72 is imperfectly legible; it is represented approximately as printed rather than silently restored to standard Greek. The reviewer supplies its Serbian meaning immediately. Consult the facsimile for exact orthography."
+      },
+      {
+        "term": "Macedonian state",
+        "note": "This is Stanojević’s historical terminology and conclusion from his 1902 source criticism, not an independently verified contemporary scholarly classification."
+      },
+      {
+        "term": "St. Stanojević",
+        "note": "Printed signature on p. 73; the contents at n6 give the name Stanoje Stanojević."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-70-stanojevic-review",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+    "source_actual_pages": [
+      70,
+      71,
+      72,
+      73
+    ],
+    "translation_sha256": "83985695501dc35271d3d0e7a6c64e31974777f89729a4aac3697260476585b5",
+    "en_sha256": "83985695501dc35271d3d0e7a6c64e31974777f89729a4aac3697260476585b5",
+    "translation_source_sha256": "70c7fe3bb6ecce4f6831b8a6940b563828817d87f4074173d622a55299ea067a",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/70/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/71/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/72/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/73/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up"
+    ],
+    "sr_sha256": "70c7fe3bb6ecce4f6831b8a6940b563828817d87f4074173d622a55299ea067a",
+    "first_publication_year": 1894,
+    "page_range": "70–73",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 70,
+        "sha256": "3b2b34f1e2aa1fde53dcd31f6d66a698f7a7b5067cf35b9d46f7642884a3e6cb"
+      },
+      {
+        "printed_page": 71,
+        "sha256": "14b57c5ba7491ab8dd99011fa4a7bacc69107e613e571f842eab1df419015fe8"
+      },
+      {
+        "printed_page": 72,
+        "sha256": "602596a48830fc29652f9ea4811536db10338baff3ba039bcf42804d4838ce2e"
+      },
+      {
+        "printed_page": 73,
+        "sha256": "2146ecf37b5a4fc6b1b14aa61e560ec86a7dd8f2f7c767c6f219a3cebe8d6fe4"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
+    "reviewed_author": "Божидар А. Прокић / Božidar A. Prokić",
+    "reviewed_title": "Почетак Самуилове владе. Прилог историји Балканских Словена у X веку (1901)",
+    "ocr_quality": "possible_errors",
+    "ocr_quality_note": "Complete scan collation; one Greek participle imperfectly legible, approximate print form explicitly noted; no missing prose.",
+    "ocr_quality_note_sr": "Целовито упоређено са снимком; један грчки партицип није сасвим јасан, приближан штампани облик изричито означен; нема изостављених пасуса."
   }
 ]
