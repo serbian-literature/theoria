@@ -67635,5 +67635,311 @@
       }
     ],
     "author_authority_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/"
+  },
+  {
+    "id": "T529",
+    "author_sr": "Драгомир М. Јанковић",
+    "author_latn": "Dragomir M. Janković",
+    "birth": 1867,
+    "death": 1942,
+    "title_sr": "Позоришни преглед: репертоар, приход, „Позоришни лист“",
+    "title_latn": "Pozorišni pregled: repertoar, prihod, „Pozorišni list“",
+    "title_en": "Theatre review: repertoire, revenue, the Theatre Gazette",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n229/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n229/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. I, св. 3 (1901), стр. 222–226.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. I, св. 3 (1901), стр. 222–226.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. I, no. 3 (1901), pp. 222–226.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n229/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n229/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n229/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original 1901 journal publication. Author Dragomir M. Janković (1867–1942; alternative 1944). Exact previously collated Acta textual witness, no modern editorial additions or scan redistribution.",
+    "rights_sr": "Препис према наведеном изворном издању.",
+    "reading_scope": "Complete independently titled theatre review, including subtitle and author signature; exact unchanged source and complete ChatGPT English translation from the same Acta witness.",
+    "reading_scope_sr": "Целовит засебно насловљен позоришни преглед са поднасловом и потписом аутора; истоветан непромењен изворни препис и цео енглески превод ChatGPT-а са истог издања у Acta.",
+    "filename": "corpus/sr/T529.txt",
+    "sr_path": "corpus/sr/T529.txt",
+    "en_path": "corpus/en/T529.txt",
+    "words": 1352,
+    "chars": 8008,
+    "bytes": 14388,
+    "sha256": "3c271097c2215708fada53602b6ffca7c13a1da42103e1a19eb56fd03b13f705",
+    "source_sha256": "3c271097c2215708fada53602b6ffca7c13a1da42103e1a19eb56fd03b13f705",
+    "translation_source_sha256": "3c271097c2215708fada53602b6ffca7c13a1da42103e1a19eb56fd03b13f705",
+    "translation_sha256": "552393e535fd182dcdd92772ac964cd7fec022819347ca81e7b5a765139c6980",
+    "en_sha256": "552393e535fd182dcdd92772ac964cd7fec022819347ca81e7b5a765139c6980",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-01-03-029",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://mpus.org.rs/wp-content/uploads/2016/10/Teatron-174-175.pdf#page=42",
+        "label_sr": "Аутор — Театрон",
+        "label_en": "Author — Teatron"
+      }
+    ],
+    "acta_id": "skg-1901-01-03-029",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-01-03-029",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-01-03-029",
+    "canonical_candidate_id": "acta:skg-1901-01-03-029",
+    "related_editions": [],
+    "source_actual_pages": [
+      222,
+      223,
+      224,
+      225,
+      226
+    ],
+    "acta_source_sha256": "3c271097c2215708fada53602b6ffca7c13a1da42103e1a19eb56fd03b13f705",
+    "acta_translation_sha256": "552393e535fd182dcdd92772ac964cd7fec022819347ca81e7b5a765139c6980",
+    "source_notes_count": 0,
+    "notes_sr": [],
+    "notes_en": []
+  },
+  {
+    "id": "T530",
+    "author_sr": "Н. С. П.",
+    "author_latn": "N. S. P.",
+    "birth": null,
+    "death": null,
+    "title_sr": "Васпитање средњих и управљачких класа у Енглеској од Макса Леклера (приказ)",
+    "title_latn": "Vaspitanje srednjih i upravljačkih klasa u Engleskoj od Maksa Leklera (prikaz)",
+    "title_en": "The Education of the Middle and Governing Classes in England, by Max Leclerc (Review)",
+    "date_or_collection": "1894",
+    "chronology_year": 1894,
+    "chronology_label_sr": "1894",
+    "chronology_label_en": "1894",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n586/mode/1up",
+    "tier": "Education; scholarly criticism",
+    "category": "Education",
+    "category_en": "Education",
+    "category_latn": "Pedagogija",
+    "category_sr": "Педагогија",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n586/mode/1up",
+    "source_edition": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 581–582, Критика и библиографија; потпис Н. С. П. (идентитет непотврђен).",
+    "edition_reference_sr": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 581–582, Критика и библиографија; потпис Н. С. П. (идентитет непотврђен).",
+    "edition_reference_en": "Delo: Journal for Science, Literature and Social Life, vol. II (1894), pp. 581–582, Criticism and Bibliography; signed N. S. P. (identity not independently verified).",
+    "edition_reference_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n586/mode/1up",
+    "raw_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n586/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1894; reviewer unidentified, unsigned or initials only. Serbia Copyright and Related Rights Act Art. 102(2), anonymous/pseudonymous term; independent transcription, no scan reproduction.",
+    "rights_sr": "Изворни приказ из 1894, идентитет аутора није утврђен; чл. 102 ст. 2 Закона о ауторским и сродним правима. Самостални препис, без репродукције снимка.",
+    "reading_scope": "Complete independently headed critical review, all substantive analysis paragraphs, bibliographic heading, printed signature if present; adjacent reviews excluded; not a work by the reviewed author.",
+    "reading_scope_sr": "Цео засебно насловљен критички приказ, сви садржински пасуси, библиографско заглавље и потпис ако је наведен; суседни прикази искључени; није дело аутора приказане књиге.",
+    "facsimile_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n586/mode/1up",
+    "filename": "corpus/sr/T530.txt",
+    "sr_path": "corpus/sr/T530.txt",
+    "en_path": "corpus/en/T530.txt",
+    "words": 483,
+    "chars": 3115,
+    "bytes": 5384,
+    "sha256": "5d774e15315721cc343eb2a2baebf877d107b513ef84a275ebbe081e3e107be4",
+    "source_sha256": "5d774e15315721cc343eb2a2baebf877d107b513ef84a275ebbe081e3e107be4",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "dirige[a]ntes",
+        "note": "На стр. 581 недостаје/није добро видљиво слово a; допуњено у угластој загради."
+      },
+      {
+        "term": "све [ј]е",
+        "note": "Недовољно видљиво слово ј на стр. 582 допуњено у загради."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Marlborough",
+        "note": "Printed Serbian review spells the place Malborough."
+      },
+      {
+        "term": "N. S. P.",
+        "note": "Initials are printed at the end; identity is not independently established. Max Leclerc is the author of the reviewed book, not the reviewer."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "delo-1894-02-581-t530",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n586/mode/1up",
+    "source_actual_pages": [
+      581,
+      582
+    ],
+    "translation_sha256": "a9fe67db78289fc9d6e59863c49510109d100245818521c8ec3ba4db1b4ae74c",
+    "en_sha256": "a9fe67db78289fc9d6e59863c49510109d100245818521c8ec3ba4db1b4ae74c",
+    "translation_source_sha256": "5d774e15315721cc343eb2a2baebf877d107b513ef84a275ebbe081e3e107be4",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n586/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n587/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up"
+    ],
+    "sr_sha256": "5d774e15315721cc343eb2a2baebf877d107b513ef84a275ebbe081e3e107be4",
+    "first_publication_year": 1894,
+    "page_range": "581–582",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 581,
+        "sha256": "c5f6e9cf95e65f3a5f3f788c94d49b0c855d34e37390e912d5fd99b3daa35cc7"
+      },
+      {
+        "printed_page": 582,
+        "sha256": "494baaf9fb80da6099d7ff30c6578811563909dfddfa8277c0d1cee74c518d1b"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П."
+  },
+  {
+    "id": "T531",
+    "author_sr": "Непознати аутор",
+    "author_latn": "Nepoznati autor",
+    "birth": null,
+    "death": null,
+    "title_sr": "Наставник, књ. V, св. 1–2 (приказ)",
+    "title_latn": "Nastavnik, knj. V, sv. 1–2 (prikaz)",
+    "title_en": "Nastavnik, Volume V, Issues 1–2 (Review)",
+    "date_or_collection": "1894",
+    "chronology_year": 1894,
+    "chronology_label_sr": "1894",
+    "chronology_label_en": "1894",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n587/mode/1up",
+    "tier": "Education; scholarly criticism",
+    "category": "Education",
+    "category_en": "Education",
+    "category_latn": "Pedagogija",
+    "category_sr": "Педагогија",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n587/mode/1up",
+    "source_edition": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 582–583, Критика и библиографија; непотписани приказ.",
+    "edition_reference_sr": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 582–583, Критика и библиографија; непотписани приказ.",
+    "edition_reference_en": "Delo: Journal for Science, Literature and Social Life, vol. II (1894), pp. 582–583, Criticism and Bibliography; unsigned review.",
+    "edition_reference_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n587/mode/1up",
+    "raw_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n587/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1894; reviewer unidentified, unsigned or initials only. Serbia Copyright and Related Rights Act Art. 102(2), anonymous/pseudonymous term; independent transcription, no scan reproduction.",
+    "rights_sr": "Изворни приказ из 1894, идентитет аутора није утврђен; чл. 102 ст. 2 Закона о ауторским и сродним правима. Самостални препис, без репродукције снимка.",
+    "reading_scope": "Complete independently headed critical review, all substantive analysis paragraphs, bibliographic heading, printed signature if present; adjacent reviews excluded; not a work by the reviewed author.",
+    "reading_scope_sr": "Цео засебно насловљен критички приказ, сви садржински пасуси, библиографско заглавље и потпис ако је наведен; суседни прикази искључени; није дело аутора приказане књиге.",
+    "facsimile_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n587/mode/1up",
+    "filename": "corpus/sr/T531.txt",
+    "sr_path": "corpus/sr/T531.txt",
+    "en_path": "corpus/en/T531.txt",
+    "words": 463,
+    "chars": 2908,
+    "bytes": 5217,
+    "sha256": "882025f40181b1f1a404efd0e92d69c1948f0657d4ed0335f86d05e014141372",
+    "source_sha256": "882025f40181b1f1a404efd0e92d69c1948f0657d4ed0335f86d05e014141372",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "љрскар",
+        "note": "Овај облик је одштампан у Делу (стр. 583); библиографија Природњачког музеја потврђује наслов Миливоја Симића „Један интересантан српски љускар“ (Наставник, 1894), https://nhmbeo.rs/wp-content/pdfovi/glasnik-p.m.-u-Beogradu-serija-B-knjiga-24-OCR.pdf#page=156 . У преводу је значење разјашњено, а изворна штампарска грешка сачувана."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "An Interesting Serbian Crustacean",
+        "note": "The Delo source prints љрскар; the bibliography of the Natural History Museum confirms Milivoje Simić’s 1894 title Један интересантан српски љускар (https://nhmbeo.rs/wp-content/pdfovi/glasnik-p.m.-u-Beogradu-serija-B-knjiga-24-OCR.pdf#page=156). Original typo retained in Serbian."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "delo-1894-02-582-t531",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n587/mode/1up",
+    "source_actual_pages": [
+      582,
+      583
+    ],
+    "translation_sha256": "22fad77c2a5806c9670b43817754ae85462fd753dfd8c7a4e8ed2de0c5c1d091",
+    "en_sha256": "22fad77c2a5806c9670b43817754ae85462fd753dfd8c7a4e8ed2de0c5c1d091",
+    "translation_source_sha256": "882025f40181b1f1a404efd0e92d69c1948f0657d4ed0335f86d05e014141372",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n587/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n588/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+      "https://nhmbeo.rs/wp-content/pdfovi/glasnik-p.m.-u-Beogradu-serija-B-knjiga-24-OCR.pdf#page=156"
+    ],
+    "sr_sha256": "882025f40181b1f1a404efd0e92d69c1948f0657d4ed0335f86d05e014141372",
+    "first_publication_year": 1894,
+    "page_range": "582–583",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 582,
+        "sha256": "494baaf9fb80da6099d7ff30c6578811563909dfddfa8277c0d1cee74c518d1b"
+      },
+      {
+        "printed_page": 583,
+        "sha256": "44b6be935ddf0814b709e78f31e5924828d1534febc11ea8905b652e4810726f"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": ""
   }
 ]
