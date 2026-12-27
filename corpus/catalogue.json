@@ -67059,5 +67059,119 @@
       }
     ],
     "author_authority_url": "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-andra"
+  },
+  {
+    "id": "T525",
+    "author_sr": "Стојан Новаковић",
+    "author_latn": "Stojan Novaković",
+    "birth": 1842,
+    "death": 1915,
+    "title_sr": "Параспор — прилог к познавању старих аграрних обичаја Балканскога полуострва",
+    "title_latn": "Paraspor — prilog k poznavanju starih agrarnih običaja Balkanskoga poluostrva",
+    "title_en": "Paraspor — A Contribution to the Knowledge of the Old Agrarian Customs of the Balkan Peninsula",
+    "date_or_collection": "1907",
+    "chronology_year": 1907,
+    "chronology_label_sr": "1907",
+    "chronology_label_en": "1907",
+    "chronology_basis": "Serbian printed edition; author notes a French printing, not dated here",
+    "chronology_source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/191/mode/1up",
+    "tier": "Philology; agrarian history",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Scholarly essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/191/mode/1up",
+    "source_edition": "Стојан Новаковић, Параспор — παρασπορία: прилог к познавању старих аграрних обичаја Балканскога полуострва, Годишњица Николе Чупића, књ. XXVI, Београд 1907, стр. 191–195.",
+    "edition_reference_sr": "Стојан Новаковић, Параспор — παρασπορία: прилог к познавању старих аграрних обичаја Балканскога полуострва, Годишњица Николе Чупића, књ. XXVI, Београд 1907, стр. 191–195.",
+    "edition_reference_en": "Stojan Novaković, Paraspor — παρασπορία: A Contribution to the Knowledge of the Old Agrarian Customs of the Balkan Peninsula, Godišnjica Nikole Čupića, vol. XXVI, Belgrade 1907, pp. 191–195.",
+    "edition_reference_source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/191/mode/1up",
+    "raw_source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/191/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Independent transcription of the author’s 1907 Serbian printed edition, now public domain (died 1915); article itself notes a French printing. No scan image redistribution.",
+    "rights_sr": "Самосталан препис ауторовог српског штампаног рада из 1907. (аутор умро 1915). Сам рад напомиње француско издање. Без преношења снимака.",
+    "reading_scope": "Complete independently titled bylined study pp.191–195, all prose and Greek/Latin/German technical citations, five original source footnotes renumbered consecutively across pages; no adjacent articles. Greek spellings retained from the 1907 print.",
+    "reading_scope_sr": "Цела засебно насловљена ауторска расправа, стр. 191–195; сви пасуси, грчки, латински и немачки стручни цитати и пет изворних фуснота нумерисаних узастопно. Суседни прилози искључени; грчки облици према штампи 1907.",
+    "facsimile_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/191/mode/1up",
+    "filename": "corpus/sr/T525.txt",
+    "sr_path": "corpus/sr/T525.txt",
+    "en_path": "corpus/en/T525.txt",
+    "words": 1273,
+    "chars": 7632,
+    "bytes": 13354,
+    "sha256": "0ad8ea44b9b141e9b6cd5749a851b1f8b2d6689fa54f2563265a054aa79805b4",
+    "source_sha256": "0ad8ea44b9b141e9b6cd5749a851b1f8b2d6689fa54f2563265a054aa79805b4",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "paraspor",
+        "note": "The historical agrarian terms paraspor/paraspur denote subsidiary sowing, which could be obligatory labour or a supplementary plot assigned as remuneration, as Novaković distinguishes in three regional cases."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "godisnjica-1907-26-191-novakovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      191,
+      192,
+      193,
+      194,
+      195
+    ],
+    "translation_sha256": "0b6743f97dc309922787ab0ee91f66ec4ecd29e386e87644a72c8a72ada219a4",
+    "en_sha256": "0b6743f97dc309922787ab0ee91f66ec4ecd29e386e87644a72c8a72ada219a4",
+    "translation_source_sha256": "0ad8ea44b9b141e9b6cd5749a851b1f8b2d6689fa54f2563265a054aa79805b4",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/191/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/192/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/193/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/194/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/195/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/n8/mode/1up",
+      "https://www.sanu.ac.rs/clan/novakovic-stojan/"
+    ],
+    "sr_sha256": "0ad8ea44b9b141e9b6cd5749a851b1f8b2d6689fa54f2563265a054aa79805b4",
+    "page_range": "191–195",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 191,
+        "sha256": "161ac3ace8a89bcc098fdd8e6000cc053892ee87f17c4fe0a7945684c7a87fe9"
+      },
+      {
+        "printed_page": 192,
+        "sha256": "f2332a417f0766daa5908830619ab687480dac3f7950d20c30a0b910564058d1"
+      },
+      {
+        "printed_page": 193,
+        "sha256": "16c47b4953fe66b84b9e77666c52c59d4838062d25ff3bd2e99d7b43b55b9b7f"
+      },
+      {
+        "printed_page": 194,
+        "sha256": "e2c6ffe44177ce00b9af2d86358b0d20a7abf60b2971a11bef1c454bbad66e37"
+      },
+      {
+        "printed_page": 195,
+        "sha256": "486bb03ae1dcfdcaad3f5bcb59fdbe946f2cea2ace8a050702adb1911d44c80d"
+      }
+    ],
+    "author_authority_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/"
   }
 ]
