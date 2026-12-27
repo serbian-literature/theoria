@@ -68068,9 +68068,9 @@
         "sha256": "9fb94b6e1f31b5a5e72d8cdb2d1c03f1411ed7e15955d65e9a45b2242bacf8f9"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
+    "reviewed_author_sr": "П. А. Лавров",
+    "source_title_variant": "Обзоръ звуковыхъ и формальныхъ особенностей болгарскаго языка",
+    "printed_signature": "С. Томић.",
     "author_identity_status": "printed_initial_and_surname; full identity uncertain",
     "reviewed_author": "П. А. Лавров / P. A. Lavrov",
     "reviewed_title": "Обзоръ звуковыхъ и формальныхъ особенностей болгарскаго языка (1893)"
@@ -68610,7 +68610,7 @@
       "https://bc.umcs.pl/Content/33276/PDF/czas18_17_1903_3.pdf#page=120"
     ],
     "sr_sha256": "32ce3c26af568c06d1c173cee9c85eeb6c4823873b7d2cafea40655c61978469",
-    "first_publication_year": 1894,
+    "first_publication_year": 1902,
     "page_range": "229–232",
     "source_page_image_sha256": [
       {
@@ -68630,9 +68630,9 @@
         "sha256": "1a92f7886f8f11077d90c1b695359b333dd612f2f180ab4c9298279605346b00"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
+    "reviewed_author_sr": "Л. Нидерле, Ф. Пастрнек, Ј. Поливка, Ј. Зубати; Царска академија наука у Санкт Петербургу",
+    "source_title_variant": "Весник словенске филологије ит.д.",
+    "printed_signature": "Љ. Ст.",
     "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
     "reviewed_author": "L. Niederle, F. Pastrnek, J. Polívka, J. Zubatý (first publication); Imperial Academy of Sciences in St Petersburg (second publication)",
     "reviewed_title": "Věstník slovanské filologie a starožitnosti (1901); Славяновѣдѣніе въ повременныхъ изданіяхъ (1901)",
@@ -68747,7 +68747,7 @@
       "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up"
     ],
     "sr_sha256": "70c7fe3bb6ecce4f6831b8a6940b563828817d87f4074173d622a55299ea067a",
-    "first_publication_year": 1894,
+    "first_publication_year": 1902,
     "page_range": "70–73",
     "source_page_image_sha256": [
       {
@@ -68767,9 +68767,9 @@
         "sha256": "2146ecf37b5a4fc6b1b14aa61e560ec86a7dd8f2f7c767c6f219a3cebe8d6fe4"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
+    "reviewed_author_sr": "Божидар А. Прокић",
+    "source_title_variant": "Почетак Самуилове владе. Прилог историји Балканских Словена у X веку",
+    "printed_signature": "Ст. Станојевић.",
     "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
     "reviewed_author": "Божидар А. Прокић / Božidar A. Prokić",
     "reviewed_title": "Почетак Самуилове владе. Прилог историји Балканских Словена у X веку (1901)",
@@ -69498,7 +69498,7 @@
       "https://sr.wikisource.org/wiki/Аутор:Димитрије_Глигорић_Сокољанин"
     ],
     "sr_sha256": "0390b56890bc5ea370454f867f1d3f744242b0ff5fbf4e6fec271de54b5ab4ae",
-    "first_publication_year": 1894,
+    "first_publication_year": 1902,
     "page_range": "143–146",
     "source_page_image_sha256": [
       {
@@ -69518,9 +69518,9 @@
         "sha256": "ad2d04e57de99ba4f7ae47cde73d473ae2798800248db3e6abde5b3dc9524eee"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
+    "reviewed_author_sr": "Димитрије Глигорић Сокољанин",
+    "source_title_variant": "Песме Дим. Глигорића, Сокољанина.",
+    "printed_signature": "Б. П.",
     "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
     "reviewed_author": "Димитрије Глигорић Сокољанин / Dimitrije Gligorić Sokoljanin",
     "reviewed_title": "Песме Дим. Глигорића, Сокољанина (1901)",
@@ -69603,8 +69603,8 @@
     "en_sha256": "429e00323f4d96e89b40e977d22735b2dca8f76493fdd6b14d05450cf7cbb353",
     "translation_source_sha256": "ac14936fd1ab6f694cc5ef8ff3deb6c87b3a2e075794923e3b9303b29a301f3a",
     "translation_language": "en",
-    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
-    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом. Без независне људске провере.",
     "translation_credit_en": "Machine translation: ChatGPT (2026).",
     "translation_credit_sr": "Машински превод: ChatGPT (2026).",
     "facsimile_urls": [
@@ -69616,7 +69616,7 @@
       "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up"
     ],
     "sr_sha256": "ac14936fd1ab6f694cc5ef8ff3deb6c87b3a2e075794923e3b9303b29a301f3a",
-    "first_publication_year": 1894,
+    "first_publication_year": 1902,
     "page_range": "148–149",
     "source_page_image_sha256": [
       {
@@ -69628,9 +69628,9 @@
         "sha256": "20da747fbf465e5e2259ec18c0cfa0a1e4c87e13363ca8eca9ad35f3c06ccba6"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
+    "reviewed_author_sr": "Алфред Јенсен",
+    "source_title_variant": "Bilješke o Gunduliću i njegovu vremenu",
+    "printed_signature": "П. Поповић.",
     "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
     "reviewed_author": "Алфред Јенсен / Alfred Jensen",
     "reviewed_title": "Bilješke o Gunduliću i njegovu vremenu (1901)"
@@ -69734,7 +69734,7 @@
       "https://portalibris.rs/autori/tadija-kostic/"
     ],
     "sr_sha256": "fb28bc8ccbafbc2f292e6aa824945b5a0c96861219eed602979212be70a12743",
-    "first_publication_year": 1894,
+    "first_publication_year": 1902,
     "page_range": "146–148",
     "source_page_image_sha256": [
       {
@@ -69750,9 +69750,9 @@
         "sha256": "877e2a6e04d2f878496c40f5c82badeab77e3f013644e6483fa8f5ca2b6f8831"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
+    "reviewed_author_sr": "Тадија П. Костић",
+    "source_title_variant": "Чикино дете",
+    "printed_signature": "С.",
     "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
     "reviewed_author": "Тадија П. Костић / Tadija P. Kostić",
     "reviewed_title": "Чикино дете (1901)",
@@ -69845,8 +69845,8 @@
     "en_sha256": "eeecfe17d5024af6b6f41056b902755d6264dfa0ee2ba0d8c8666a854c35f5e4",
     "translation_source_sha256": "493d7ffb6f038479191299eb1ad70b13eeb3da729b479c62d867277a4636ab09",
     "translation_language": "en",
-    "translation_attribution": "Complete direct machine translation by ChatGPT (2026) from scan-collated source, consulted original historical verse quotations rendered semantically for the review. No independent human review.",
-    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са српског текста упоређеног са штампом; цитирани стихови преведени значењски ради приказа. Без независне људске провере.",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text; cited verse rendered semantically for the review. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом; цитирани стихови преведени по значењу за потребе приказа. Без независне људске провере.",
     "translation_credit_en": "Machine translation: ChatGPT (2026).",
     "translation_credit_sr": "Машински превод: ChatGPT (2026).",
     "facsimile_urls": [
@@ -69861,7 +69861,7 @@
       "https://pseudonimi.unilib.rs/pregled/l-039"
     ],
     "sr_sha256": "493d7ffb6f038479191299eb1ad70b13eeb3da729b479c62d867277a4636ab09",
-    "first_publication_year": 1894,
+    "first_publication_year": 1902,
     "page_range": "140–143",
     "source_page_image_sha256": [
       {
@@ -69881,9 +69881,9 @@
         "sha256": "baf4df4e2b8676c389822112289b0b84e01c70f72af6de280595b38ee0841589"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
+    "reviewed_author_sr": "Сима Лукин Лазић",
+    "source_title_variant": "Дивљи човек",
+    "printed_signature": "Милорад Ј. Митровић.",
     "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
     "reviewed_author": "Сима Лукин Лазић / Sima Lukin Lazić",
     "reviewed_title": "Дивљи човек (1901)",
@@ -70243,8 +70243,8 @@
     "en_sha256": "9841ba81c7d563e66cbc3ce6bbb5a6eacc27f767ea5d484240f1fe882fc24262",
     "translation_source_sha256": "13bd6d23ab99c273ede2b6688d53e6fc16c5caf7d3377d416409967b9539e576",
     "translation_language": "en",
-    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
-    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом. Без независне људске провере.",
     "translation_credit_en": "Machine translation: ChatGPT (2026).",
     "translation_credit_sr": "Машински превод: ChatGPT (2026).",
     "facsimile_urls": [
@@ -70257,7 +70257,7 @@
       "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up"
     ],
     "sr_sha256": "13bd6d23ab99c273ede2b6688d53e6fc16c5caf7d3377d416409967b9539e576",
-    "first_publication_year": 1894,
+    "first_publication_year": 1902,
     "page_range": "543–545",
     "source_page_image_sha256": [
       {
@@ -70273,10 +70273,10 @@
         "sha256": "c0e84fc337c0e03bfbe7e74d50c1499a2e88f7a57933214c75a9f8f00074c132"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
-    "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
+    "reviewed_author_sr": "Антон Чехов",
+    "source_title_variant": "Мужици",
+    "printed_signature": "Јаша М. Продановић.",
+    "author_identity_status": "full name confirmed by printed issue contents and full printed signature",
     "reviewed_author": "Антон Чехов / Anton Chekhov",
     "reviewed_title": "Мужици, прев. Петко Лукић-Новица (Загреб, 1901)"
   },
@@ -70364,8 +70364,8 @@
     "en_sha256": "ac15e7b2f4c8d7e6844712bc125d913f75b70a07119d6f9b5c337be2547c9d44",
     "translation_source_sha256": "9e893fbc60dde0fca19b1cd2c4a3c58770d11dd1ac4508e5f2e3bc5bc2d5f9a1",
     "translation_language": "en",
-    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
-    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом. Без независне људске провере.",
     "translation_credit_en": "Machine translation: ChatGPT (2026).",
     "translation_credit_sr": "Машински превод: ChatGPT (2026).",
     "facsimile_urls": [
@@ -70380,7 +70380,7 @@
       "https://plus-legacy.cobiss.net/cobiss/sr/en/bib/search/expert?c=su%3DBrak&db=cobib&mat=allmaterials"
     ],
     "sr_sha256": "9e893fbc60dde0fca19b1cd2c4a3c58770d11dd1ac4508e5f2e3bc5bc2d5f9a1",
-    "first_publication_year": 1894,
+    "first_publication_year": 1902,
     "page_range": "548–550",
     "source_page_image_sha256": [
       {
@@ -70396,9 +70396,9 @@
         "sha256": "093b0adc267c0ce6fc9f7b4c2edecabb4accae2b71e034e8cf943495abfe40d0"
       }
     ],
-    "reviewed_author_sr": "Ђорђе Дера",
-    "source_title_variant": "У радише свега бише, у штедише још и више",
-    "printed_signature": "Н. С. П.",
+    "reviewed_author_sr": "Тихомир Р. Ђорђевић",
+    "source_title_variant": "Самртни обичаји у Турака",
+    "printed_signature": "Др. М. В. Смиљанић.",
     "author_identity_status": "M. V. Smiljanić confirmed as Manojlo V. Smiljanić (1869–1906) by bibliographic authority and scholarship on the same initials and field.",
     "reviewed_author": "Тихомир Р. Ђорђевић / Tihomir R. Đorđević",
     "reviewed_title": "Самртни обичаји у Турака (1902)"
