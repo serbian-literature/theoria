@@ -68776,5 +68776,617 @@
     "ocr_quality": "possible_errors",
     "ocr_quality_note": "Complete scan collation; one Greek participle imperfectly legible, approximate print form explicitly noted; no missing prose.",
     "ocr_quality_note_sr": "Целовито упоређено са снимком; један грчки партицип није сасвим јасан, приближан штампани облик изричито означен; нема изостављених пасуса."
+  },
+  {
+    "id": "T539",
+    "author_sr": "Павле Поповић",
+    "author_latn": "Pavle Popović",
+    "birth": 1868,
+    "death": 1939,
+    "title_sr": "Изложба аматерских фотографских снимака",
+    "title_latn": "Izložba amaterskih fotografskih snimaka",
+    "title_en": "Exhibition of amateur photographs",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n395/mode/1up",
+    "tier": "Art criticism",
+    "category": "Art criticism",
+    "category_en": "Art criticism",
+    "category_latn": "Likovna kritika",
+    "category_sr": "Ликовна критика",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n395/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 384–387.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 384–387.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. II, no. 5 (1901-06-01, printed date), pp. 384–387.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n395/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n395/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n395/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Јавни домен: изворни чланак из 1901. године; аутор Павле Поповић (1868–1939), САНУ: https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/ . Псеудоним Rhacusinus за овај приказ посебно потврђује чланак о Марку Стојановићу у еАBH билтену с ауторима из Народне банке Србије (https://bankinghistory.org/wp-content/uploads/EABH37-Bulletin4-Web.pdf#page=121). Не преноси се фотографија ни факсимил, само историјски текст.",
+    "rights_sr": "Јавни домен: изворни чланак из 1901. године; аутор Павле Поповић (1868–1939), САНУ: https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/ . Псеудоним Rhacusinus за овај приказ посебно потврђује чланак о Марку Стојановићу у еАBH билтену с ауторима из Народне банке Србије (https://bankinghistory.org/wp-content/uploads/EABH37-Bulletin4-Web.pdf#page=121). Не преноси се фотографија ни факсимил, само историјски текст.",
+    "reading_scope": "Complete independently headed and signed art criticism, all four pages, exact same Acta source and full English translation. Printed signature Rhacusinus independently attributed to Pavle Popović by archival research; TOC misspells pseudonym Rhasusinus. All catalogue numbers including duplicate 770 and historical print error preserved. No image or photographs reproduced.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан уметнички приказ, све четири стране, исти извор и цео енглески превод као у Acta. Потпис Rhacusinus посебно идентификован као псеудоним Павла Поповића, а у садржају је погрешно одштампано Rhasusinus. Сви каталошки бројеви (укључујући двапут 770) и штампарска грешка сачувани. Не преносимо слике ни фотографије.",
+    "filename": "corpus/sr/T539.txt",
+    "sr_path": "corpus/sr/T539.txt",
+    "en_path": "corpus/en/T539.txt",
+    "words": 715,
+    "chars": 4463,
+    "bytes": 7858,
+    "sha256": "b8dd2d9dca15dc26359200fdcbfde07f1a4d65bcc579084f9e78dc7560726799",
+    "source_sha256": "b8dd2d9dca15dc26359200fdcbfde07f1a4d65bcc579084f9e78dc7560726799",
+    "translation_source_sha256": "b8dd2d9dca15dc26359200fdcbfde07f1a4d65bcc579084f9e78dc7560726799",
+    "translation_sha256": "49c3e3180f754943461f32f9b2e4e6ecf325c592eb3dfb8976065e31b2168c3b",
+    "en_sha256": "49c3e3180f754943461f32f9b2e4e6ecf325c592eb3dfb8976065e31b2168c3b",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-05-103",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/",
+        "label_sr": "САНУ — аутор",
+        "label_en": "SANU — author"
+      },
+      {
+        "url": "https://bankinghistory.org/wp-content/uploads/EABH37-Bulletin4-Web.pdf#page=121",
+        "label_sr": "Потврда ауторства под псеудонимом",
+        "label_en": "Pseudonym attribution evidence"
+      }
+    ],
+    "acta_id": "skg-1901-02-05-103",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-05-103",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-05-103",
+    "canonical_candidate_id": "acta:skg-1901-02-05-103",
+    "related_editions": [],
+    "source_actual_pages": [
+      384,
+      385,
+      386,
+      387
+    ],
+    "source_printed_date": "1901-06-01",
+    "source_date_basis": "printed date; not calendar-converted",
+    "acta_source_sha256": "b8dd2d9dca15dc26359200fdcbfde07f1a4d65bcc579084f9e78dc7560726799",
+    "acta_translation_sha256": "49c3e3180f754943461f32f9b2e4e6ecf325c592eb3dfb8976065e31b2168c3b",
+    "source_notes_count": 0,
+    "notes_sr": [
+      {
+        "term": "acqe forti.",
+        "note": "Тако је штампано на стр. 385; италијански acqueforti означава бакрописе. Gummidruck је поступак гуменог отиска."
+      },
+      {
+        "term": "Офелију бр. 770.",
+        "note": "Број 770 у изворнику наведен је и за Главу старца и за Офелију; задржано је како је штампано, без нагађања исправног броја."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "etchings.",
+        "note": "Printed as acqe forti on p. 385; Italian acqueforti means etchings. Gummidruck is gum printing."
+      },
+      {
+        "term": "Ophelia, no. 770.",
+        "note": "The printed text assigns number 770 both to Head of an Old Man and to Ophelia. Both occurrences are retained; no conjectural catalogue number is supplied."
+      }
+    ],
+    "printed_signature": "Rhacusinus.",
+    "printed_attribution": "Rhasusinus-а",
+    "attribution_evidence": "Потпис Rhacusinus на штампаној стр. 387. Идентификација са Павлом Поповићем у истом тексту о изложби: https://bankinghistory.org/wp-content/uploads/EABH37-Bulletin4-Web.pdf#page=121 . Садржај изворника наведен као Rhasusinus-а; стварни потпис чита се Rhacusinus.",
+    "author_authority_url": "https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n395/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n396/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n397/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up"
+    ]
+  },
+  {
+    "id": "T540",
+    "author_sr": "Драгомир М. Јанковић",
+    "author_latn": "Dragomir M. Janković",
+    "birth": 1867,
+    "death": 1942,
+    "title_sr": "Аделаида Ристори",
+    "title_latn": "Adelaida Ristori",
+    "title_en": "Adelaide Ristori",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/218/mode/1up",
+    "tier": "Theatre criticism; aesthetics",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/218/mode/1up",
+    "source_edition": "Драгомир М. Јанковић, Аделаида Ристори, Српски књижевни гласник, књ. V, св. 3 (1902), стр. 218–221.",
+    "edition_reference_sr": "Драгомир М. Јанковић, Аделаида Ристори, Српски књижевни гласник, књ. V, св. 3 (1902), стр. 218–221.",
+    "edition_reference_en": "Dragomir M. Janković, Adelaide Ristori, Serbian Literary Herald, vol. V, issue 3 (1902), pp. 218–221.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/218/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/218/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original independent 1902 signed article, author died 1942 (some sources 1944, see authority). Public-domain original historical edition, no scan reproduction.",
+    "rights_sr": "Изворни засебни потписани чланак из 1902, аутор умро 1942 (према неким изворима 1944). Самостални препис јавнодоменског издања, без репродуковања факсимила.",
+    "reading_scope": "Complete signed theatre criticism, independently headed subarticle within theatre review, opening p218 to signature p221; all substantive theatre criticism (including Diderot-related acting theory) and historical observations retained. Adjacent work reviewed separately; one worn letter transparently supplied.",
+    "reading_scope_sr": "Цео потписани засебно насловљен позоришни оглед, од наслова на стр. 218 до потписа на стр. 221, са свим садржинским критичким разматрањима (укључујући Дидроа и теорију глуме). Суседни текстови искључени; једно бледо слово допуњено у загради.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/218/mode/1up",
+    "filename": "corpus/sr/T540.txt",
+    "sr_path": "corpus/sr/T540.txt",
+    "en_path": "corpus/en/T540.txt",
+    "words": 821,
+    "chars": 4776,
+    "bytes": 8570,
+    "sha256": "b7ba1d11693786a279d09bb26aab9512945fbe29ad71c5ce351a5bfc68f7dad3",
+    "source_sha256": "b7ba1d11693786a279d09bb26aab9512945fbe29ad71c5ce351a5bfc68f7dad3",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "доп[р]о",
+        "note": "Бледо слово р на стр. 219 допуњено у загради према речи и контексту."
+      },
+      {
+        "term": "vederemo",
+        "note": "Италијански облик је тако штампан у изворнику; задржан изворни облик."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "vederemo",
+        "note": "Italian word as printed in the 1902 Serbian source. Retained rather than silently modernized."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v5-218-jankovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      218,
+      219,
+      220,
+      221
+    ],
+    "translation_sha256": "c40bfb9355b85f4fce19d613abd978c3b1c281d832fb7d83d0d788f038c8eba2",
+    "en_sha256": "c40bfb9355b85f4fce19d613abd978c3b1c281d832fb7d83d0d788f038c8eba2",
+    "translation_source_sha256": "b7ba1d11693786a279d09bb26aab9512945fbe29ad71c5ce351a5bfc68f7dad3",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/218/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/219/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/220/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n8/mode/1up",
+      "https://mpus.org.rs/wp-content/uploads/2016/10/Teatron-174-175.pdf#page=42"
+    ],
+    "sr_sha256": "b7ba1d11693786a279d09bb26aab9512945fbe29ad71c5ce351a5bfc68f7dad3",
+    "first_publication_year": 1894,
+    "page_range": "218–221",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 218,
+        "sha256": "836f1462bc5d7036e90b55f5b4879d9eeadae6968f21c24a741d8578575e919d"
+      },
+      {
+        "printed_page": 219,
+        "sha256": "31cb0564d36e031a2761e5cee5fec4034e34b6114ed60f7456dc5a409b4a78d8"
+      },
+      {
+        "printed_page": 220,
+        "sha256": "ec1a1413ceeac2c8da049e044bd06ce26c70003c2e9aa38fc9e259272e0392f4"
+      },
+      {
+        "printed_page": 221,
+        "sha256": "42bcdb360953bc5561e5919aca3531075b921d3ea477d47a54effa453e40b967"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу",
+    "author_authority_url": "https://mpus.org.rs/wp-content/uploads/2016/10/Teatron-174-175.pdf#page=42",
+    "author_life_dates_note": "Contemporary printed TOC gives Dragomir M. Janković, full signature on p221. Some authorities differ by two years (1942/1944).",
+    "printed_signature": "Драгомир М. Јанковић."
+  },
+  {
+    "id": "T543",
+    "author_sr": "Војислав С. Вељковић",
+    "author_latn": "Vojislav S. Veljković",
+    "birth": 1865,
+    "death": 1931,
+    "title_sr": "Припрема за нове трговинске уговоре (приказ)",
+    "title_latn": "Priprema za nove trgovinske ugovore (prikaz)",
+    "title_en": "Preparations for New Commercial Treaties (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/545/mode/1up",
+    "tier": "Economics; trade policy",
+    "category": "Economics",
+    "category_en": "Economics",
+    "category_latn": "Ekonomija",
+    "category_sr": "Економија",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/545/mode/1up",
+    "source_edition": "Војислав С. Вељковић, Припрема за нове трговинске уговоре (приказ), Српски књижевни гласник, књ. V, св. 7 (1902), стр. 545–548.",
+    "edition_reference_sr": "Војислав С. Вељковић, Припрема за нове трговинске уговоре (приказ), Српски књижевни гласник, књ. V, св. 7 (1902), стр. 545–548.",
+    "edition_reference_en": "Vojislav S. Veljković, Preparations for New Commercial Treaties (Review), Serbian Literary Herald, vol. V, issue 7 (1902), pp. 545–548.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/545/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/545/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original 1902 signed review, printed signature В. С. В.; contemporary TOC gives Dr V. S. Veljković. Author died 1931. Public domain; no scan reproduction.",
+    "rights_sr": "Изворни потписани приказ из 1902, потпис В. С. В.; садржај наводи др В. С. Вељковића (умро 1931). Самостални препис из јавнодоменске штампе, без репродукције факсимила.",
+    "reading_scope": "Complete independently headed and signed economic review, full historical trade-law argument pp. 545–548, not the memorandum under review. Adjacent contributions excluded, printed syntactic omission retained and clarified in translation. Historical analysis only, not current legal/trade advice.",
+    "reading_scope_sr": "Цео засебно насловљен и потписан економски приказ, сви аргументи о трговинском праву на стр. 545–548; није приказана представка. Суседни радови искључени, изворни синтаксички пропуст задржан и објашњен у преводу. Историјска анализа, не савремени правни савет.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/545/mode/1up",
+    "filename": "corpus/sr/T543.txt",
+    "sr_path": "corpus/sr/T543.txt",
+    "en_path": "corpus/en/T543.txt",
+    "words": 1032,
+    "chars": 6198,
+    "bytes": 11204,
+    "sha256": "dacac38eef6db26874a626f4976b18cda40e51166229f4cf8e34d0c36bbc1b38",
+    "source_sha256": "dacac38eef6db26874a626f4976b18cda40e51166229f4cf8e34d0c36bbc1b38",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "повлашћења ограниченом",
+        "note": "Тако штампано на стр. 548, без очекиваног глагола замене. Превод је разјаснио смисао, извор остао непромењен."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "most-favoured-nation treatment",
+        "note": "Historical trade-policy term, used in the author’s 1902 argument. This is not a statement of current treaty law."
+      },
+      {
+        "term": "in favour of one confined",
+        "note": "Words supplied in English for sense; the corresponding source sentence lacks the expected verb of substitution."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v5-545-veljkovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      545,
+      546,
+      547,
+      548
+    ],
+    "translation_sha256": "74eae3394c482fc424d1a737396e22f423a9889ed39155079d9e2181a0ee9794",
+    "en_sha256": "74eae3394c482fc424d1a737396e22f423a9889ed39155079d9e2181a0ee9794",
+    "translation_source_sha256": "dacac38eef6db26874a626f4976b18cda40e51166229f4cf8e34d0c36bbc1b38",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/545/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/546/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/547/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/548/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up"
+    ],
+    "sr_sha256": "dacac38eef6db26874a626f4976b18cda40e51166229f4cf8e34d0c36bbc1b38",
+    "first_publication_year": 1894,
+    "page_range": "545–548",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 545,
+        "sha256": "c0e84fc337c0e03bfbe7e74d50c1499a2e88f7a57933214c75a9f8f00074c132"
+      },
+      {
+        "printed_page": 546,
+        "sha256": "27499dbfa3b42ef6f2ac3237c0d0ddf4551249cb2bd7d5c9b05d44ce7311d954"
+      },
+      {
+        "printed_page": 547,
+        "sha256": "f616611c35c8102e44ac8cf1f386432b5570eb533229e1be8bf6bf786943d974"
+      },
+      {
+        "printed_page": 548,
+        "sha256": "b8c7054884fdd86bdde6cd3fb5a99b3502c1c2d0b86fc03cba97e4d80e5a0661"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу",
+    "author_life_dates_note": "Contemporary TOC n10 identifies Dr V. S. Veljković, matching known author of prior T499. Printed signature on p548: В. С. В.",
+    "printed_signature": "В. С. В."
+  },
+  {
+    "id": "T544",
+    "author_sr": "Богдан Поповић",
+    "author_latn": "Bogdan Popović",
+    "birth": 1863,
+    "death": 1944,
+    "title_sr": "Баксуз, Џенабет, Тежак грех, Погрешила, Златни куршуми од Благоја Недељковића Кечкића (приказ)",
+    "title_latn": "Baksuz, Dženabet, Težak greh, Pogrešila, Zlatni kuršumi od Blagoja Nedeljkovića Kečkića (prikaz)",
+    "title_en": "Five Sketches by Blagoje Nedeljković Kečkić (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/633/mode/1up",
+    "tier": "Literary criticism; narrative poetics",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/633/mode/1up",
+    "source_edition": "Богдан Поповић, Баксуз, Џенабет, Тежак грех, Погрешила, Златни куршуми од Благ. Нед. Кечкића (приказ), Српски књижевни гласник, књ. V, св. 8 (1902), стр. 633–636.",
+    "edition_reference_sr": "Богдан Поповић, Баксуз, Џенабет, Тежак грех, Погрешила, Златни куршуми од Благ. Нед. Кечкића (приказ), Српски књижевни гласник, књ. V, св. 8 (1902), стр. 633–636.",
+    "edition_reference_en": "Bogdan Popović, Baksuz, Dženabet, A Grave Sin, She Went Astray, Golden Bullets by Blag. Ned. Kečkić (Review), Serbian Literary Herald, vol. V, issue 8 (1902), pp. 633–636.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/633/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/633/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original 1902 review signed Б. П.; contemporary printed TOC explicitly attributes to B. Popović (Bogdan, d. 1944). Quoted narrative passage from Blagoje Nedeljković Kečkić (1879–1911, Matica Srpska biographical dictionary); public-domain original edition, no scan reproduction.",
+    "rights_sr": "Изворни приказ 1902, потпис Б. П., у садржају Б. Поповић (Богдан, умро 1944). Навод из прозе Благоја Недељковића Кечкића (1879–1911, Српски биографски речник Матице српске). Самостални препис јавнодоменског изворника, без преноса скена.",
+    "reading_scope": "Complete independently titled review and one quoted literary dialogue, all four printed pages from heading p633 to signature p636; fictional narrative and dream descriptions discussed as literature; the five stories not separately added or counted. No adjacent notices.",
+    "reading_scope_sr": "Цео засебно насловљен критички приказ са једним наведеним књижевним дијалогом, стр. 633–636, од наслова до потписа; наративи и сан обрађују се као књижевна фикција. Пет приказаних прича нису засебно додате нити бројане.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/633/mode/1up",
+    "filename": "corpus/sr/T544.txt",
+    "sr_path": "corpus/sr/T544.txt",
+    "en_path": "corpus/en/T544.txt",
+    "words": 951,
+    "chars": 5308,
+    "bytes": 9508,
+    "sha256": "2dd40597482102083cf9807aaa5f475c2ec76cbb4b2b7d58e3d137a06c2de440",
+    "source_sha256": "2dd40597482102083cf9807aaa5f475c2ec76cbb4b2b7d58e3d137a06c2de440",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "наџак баба",
+        "note": "Изворни народски израз за свадљиву, џангризаву жену."
+      },
+      {
+        "term": "Златним куршумима",
+        "note": "Реч је о књижевном приказу фикционалнога сна, не о историјском догађају."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Dženabet",
+        "note": "A colloquial word of Ottoman origin for a disagreeable or malicious person; here it is the story’s title."
+      },
+      {
+        "term": "Golden Bullets",
+        "note": "This is a literary discussion of a fictional dream, not an account of a historical incident."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v5-633-popovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      633,
+      634,
+      635,
+      636
+    ],
+    "translation_sha256": "d3bb860a26d6ccb4fe8d38411b498d61990d65a51e6628ed36ebdda6280370f9",
+    "en_sha256": "d3bb860a26d6ccb4fe8d38411b498d61990d65a51e6628ed36ebdda6280370f9",
+    "translation_source_sha256": "2dd40597482102083cf9807aaa5f475c2ec76cbb4b2b7d58e3d137a06c2de440",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/633/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/634/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/635/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/636/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up",
+      "https://www.sanu.ac.rs/clan/popovic-bogdan/",
+      "https://www.maticasrpska.org.rs/stariSajt/biografije/tom05.pdf#page=3"
+    ],
+    "sr_sha256": "2dd40597482102083cf9807aaa5f475c2ec76cbb4b2b7d58e3d137a06c2de440",
+    "first_publication_year": 1894,
+    "page_range": "633–636",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 633,
+        "sha256": "905cfc253d5029811773c353d29c1890c31cd987dd8e2391ef6908fa5b358cf0"
+      },
+      {
+        "printed_page": 634,
+        "sha256": "1eb580a123571142c10154e71a2d32a52d3b15c869b2f4d61e1f108967ce46f5"
+      },
+      {
+        "printed_page": 635,
+        "sha256": "91a14f183cd39a77a93b43317a3bd32163161c8d6f16c7c73df5e04a35790863"
+      },
+      {
+        "printed_page": 636,
+        "sha256": "4552c5124cccf80fd5ff11491a8ab4ff512825989873aec85d078a11ca639c53"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/popovic-bogdan/",
+    "author_life_dates_note": "TOC n10 gives Б. Поповића; printed signature Б. П. Author is Bogdan Popović (1863–1944). Reviewed author Kečkić dates confirmed by Matica Srpska.",
+    "printed_signature": "Б. П."
+  },
+  {
+    "id": "T545",
+    "author_sr": "Душан Л. Ђокић",
+    "author_latn": "Dušan L. Đokić",
+    "birth": 1869,
+    "death": 1939,
+    "title_sr": "Песме Цветка Јаковљевића (приказ)",
+    "title_latn": "Pesme Cvetka Jakovljevića (prikaz)",
+    "title_en": "Poems by Cvetko Jakovljević (Review)",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "tier": "Literary criticism; poetry and rhyme",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 387–389.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 387–389.",
+    "edition_reference_en": "Serbian Literary Herald (Srpski književni glasnik), vol. II, no. 5 (1901-06-01, printed date), pp. 387–389.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Јавни домен: изворни приказ штампан 1901; рецензент Душан Л. Ђокић (1869–1939), Енциклопедија СНП https://snp.org.rs/enciklopedija/?p=1913 . Цитирани стихови пренети само као кратки примери критичког прилога из 1901, не као засебна дела.",
+    "rights_sr": "Јавни домен: изворни приказ штампан 1901; рецензент Душан Л. Ђокић (1869–1939), Енциклопедија СНП https://snp.org.rs/enciklopedija/?p=1913 . Цитирани стихови пренети само као кратки примери критичког прилога из 1901, не као засебна дела.",
+    "reading_scope": "Complete independent literary critical review, all three printed pages, literal same source and full English translation in Acta. Printed signature and contemporary TOC attribution preserved. Quoted historical verse examples part of criticism, not independently counted poems.",
+    "reading_scope_sr": "Цео засебни књижевнокритички приказ, све три штампане стране, исти изворни препис и цео енглески превод као у Acta. Сачуван потпис и атрибуција изворног садржаја; цитирани стихови су примери у критици, не засебне песме.",
+    "filename": "corpus/sr/T545.txt",
+    "sr_path": "corpus/sr/T545.txt",
+    "en_path": "corpus/en/T545.txt",
+    "words": 848,
+    "chars": 4732,
+    "bytes": 8431,
+    "sha256": "787b637f2f22aa3749b58878b9e2211345a098bcd8ffb12eff2a451e105d3ac8",
+    "source_sha256": "787b637f2f22aa3749b58878b9e2211345a098bcd8ffb12eff2a451e105d3ac8",
+    "translation_source_sha256": "787b637f2f22aa3749b58878b9e2211345a098bcd8ffb12eff2a451e105d3ac8",
+    "translation_sha256": "811ce58c1087fdb8f64be57e05a7e3cf7b404b01e81db141465dae54a84eabd5",
+    "en_sha256": "811ce58c1087fdb8f64be57e05a7e3cf7b404b01e81db141465dae54a84eabd5",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-05-104",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://snp.org.rs/enciklopedija/?p=1913",
+        "label_sr": "Енциклопедија СНП — аутор",
+        "label_en": "Serbian National Theatre Encyclopedia — author"
+      }
+    ],
+    "acta_id": "skg-1901-02-05-104",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-05-104",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-05-104",
+    "canonical_candidate_id": "acta:skg-1901-02-05-104",
+    "related_editions": [],
+    "source_actual_pages": [
+      387,
+      388,
+      389
+    ],
+    "source_printed_date": "1901-06-01",
+    "source_date_basis": "printed date; not calendar-converted",
+    "acta_source_sha256": "787b637f2f22aa3749b58878b9e2211345a098bcd8ffb12eff2a451e105d3ac8",
+    "acta_translation_sha256": "811ce58c1087fdb8f64be57e05a7e3cf7b404b01e81db141465dae54a84eabd5",
+    "source_notes_count": 0,
+    "notes_sr": [
+      {
+        "term": "слик,",
+        "note": "„Слик“ и „сликовање“ овде су старији термини за риму и римовање. Цитирани стихови су примери из критике, а не целе песме."
+      },
+      {
+        "term": "Милоша и Ђорђа Његоша и Сарајлије,",
+        "note": "На крају реда на стр. 387 после Ђорђа нема зареза; у преводу је ради смисла раздвојено набрајање имена."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "rhyme,",
+        "note": "Slik and slikovanje are older terms for rhyme and rhyming. The lines quoted are examples within the review, not complete poems."
+      },
+      {
+        "term": "Miloš and Đorđe, Njegoš and Sarajlija,",
+        "note": "No comma is printed after Đorđe at the line break on p. 387; the translation clarifies the list of names."
+      }
+    ],
+    "printed_signature": "Ђ.",
+    "printed_attribution": "Д. Л. Ђокића",
+    "attribution_evidence": "Штампани садржај: Д. Л. Ђокића; потпис на стр. 389: Ђ. Подударање иницијала и делатности са одредницом Душан Ђокић, Енциклопедија СНП (преводи и критика у СКГ 1901–1914; потпис Душан Л. Ђокић у библиографији): https://snp.org.rs/enciklopedija/?p=1913 .",
+    "author_authority_url": "https://snp.org.rs/enciklopedija/?p=1913",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n399/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n400/mode/1up"
+    ]
   }
 ]
