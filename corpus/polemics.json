@@ -2450,5 +2450,545 @@
         ]
       }
     ]
+  },
+  {
+    "id": "lazarevic-umetnicka-vrednost-i-nacionalni-ton",
+    "title_sr": "Laza Lazarević: umetničko oblikovanje ili nacionalni ton?",
+    "title_en": "Laza Lazarević: artistic craft or national tone?",
+    "description_sr": "Skerlić u Lazareviću, uprkos njegovom idejnom tradicionalizmu, nalazi velikog umetnika koji književnim likovima daje život; Mitrinović upozorava da se u njegovim pripovetkama više uživa u nacionalnom tonu nego u njihovoj umetničkoj vrednosti. Dve kritičke perspektive na istog pripovedača, bez tvrdnje o neposrednoj razmeni.",
+    "description_en": "Despite Lazarević’s intellectual traditionalism, Skerlić recognizes a great artist who brings fictional characters to life; Mitrinović warns that readers enjoy the national tone of the stories more than their artistic merit. Two critical perspectives on the same storyteller, without claiming a direct exchange.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Skerlić ističe Lazarevićevu sposobnost književnog oblikovanja životnih i uverljivih likova.",
+        "claim_en": "Skerlić emphasizes Lazarević’s ability to fashion convincing, lifelike fictional characters.",
+        "evidence": [
+          {
+            "work_id": "T031",
+            "quote_sr": "Лазаревић има способност не само да види што је важно у животу и карактеристично код које личности но је исто тако у стању да својим личностима дâ живота, да од њих направи живе људе, да целом причању дâ рељефа.",
+            "paragraph_id_sr": "p-6bf5212cce09abc5-1",
+            "source_path": "corpus/sr_reading/T031.txt",
+            "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+            "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+            "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 2020,
+            "source_end_line": 2020,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Mitrinović smatra da se Lazarevićeve pripovetke više vole zbog nacionalnog i prostosrdačnog tona nego zbog njihove čisto umetničke vrednosti.",
+        "claim_en": "Mitrinović considers Lazarević’s stories more appreciated for their national and candid tone than for their purely artistic value.",
+        "evidence": [
+          {
+            "work_id": "T471",
+            "quote_sr": "У приповијеткама Лазаревићевим више се ужива у оном српском и простосрдачном тону њихову, него у њиховој чисто умјетничкој вриједности.",
+            "paragraph_id_sr": "p-78ac681399356e14-1",
+            "source_path": "corpus/sr/T471.txt",
+            "source_sha256": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B23ACC13C096C0AC62D73D55CF57B785-1908-07-B019",
+            "source_edition": "Босанска вила, XXIII, бр. 19 (10. јул 1908), стр. 289–290; бр. 20 (20. јул 1908), стр. 305–307.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Mitrinović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dobrodetelj-korist-i-moralna-nezavisnost",
+    "title_sr": "Dobrodetelj i moralna vrednost: zadovoljstvo, korist ili nezavisnost od koristi?",
+    "title_en": "Virtue and moral worth: well-being, benefit, or independence from benefit?",
+    "description_sr": "Dositej definiše dobrodetelj preko skupa razumnih i dobrih dela koja mogu obezbediti lično i opšte blagostanje; Knežević određuje pravi moral prema nezavisnosti od sopstvenog interesa. Dositej na drugim mestima iste rasprave pripisuje dobrodetelji i unutrašnju vrednost, pa nisu posredi potpuno nespojivi sistemi.",
+    "description_en": "Dositej defines virtue through rational and good deeds capable of securing individual and common well-being; Knežević defines true morality by independence from one’s own interest. Dositej elsewhere in this text also attributes intrinsic worth to virtue, so the systems are not wholly incompatible.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej dobra dela povezuje s ličnim i opštim zadovoljstvom, mirom i korišću.",
+        "claim_en": "Dositej links good deeds with the satisfaction, peace and benefit of both the individual and everyone.",
+        "evidence": [
+          {
+            "work_id": "T253",
+            "quote_sr": "Под именом добродетели разумева се све собраније наравни[х], мужествени[х], великодушни[х], разумни[х] и добри[х] дела, кроз која се може не само своје својствено, него и всеопште задовољство, мир и пол- за приузроковати и содержати.",
+            "paragraph_id_sr": "p-ca6a9bfd215d31d4-1",
+            "source_path": "corpus/sr/T253.txt",
+            "source_sha256": "0b640fa94f3a14b0556609d2956bead704bfd111d0ff2a141cbde61b72adca1b",
+            "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=111",
+            "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 111–114.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Knežević pravi moral nalazi u radnjama preduzetim nezavisno od spoljne prinude i ličnog interesa.",
+        "claim_en": "Knežević locates true morality in acts undertaken independently of external coercion and personal interest.",
+        "evidence": [
+          {
+            "work_id": "T473",
+            "quote_sr": "Прави је морал само у оним радњама које човек ради независно од спољне природе, од спољних утицаја и подстрека, које ради без страха од спољних невољности, казна и несрећа, без обзира на своју корист и своје интересе.",
+            "paragraph_id_sr": "p-474fd92adabf2a3d-1",
+            "source_path": "corpus/sr/T473.txt",
+            "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+            "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 166,
+            "source_end_line": 168,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Božidar Knežević",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "etnografska-klasifikacija-jezik-i-svest",
+    "title_sr": "Pripadnost narodu: jezička klasifikacija i promenljiva nacionalna svest",
+    "title_en": "National affiliation: linguistic classification and changing national consciousness",
+    "description_sr": "Karadžić u tekstu iz 1849. polazi od svoje jezičke klasifikacije, iako beleži da ljudi drugačije nazivaju sami sebe. Cvijić kasnije zagovara kartografsko označavanje neustaljenih etnografskih obeležja i nacionalnog osećanja bez prisilnog opredeljivanja. Reč je o istorijskim naučnim stanovištima, ne o današnjem određivanju identiteta.",
+    "description_en": "In his 1849 text Karadžić starts from his linguistic classification although he records people’s differing self-designations. Cvijić later proposes cartographic treatment of fluid ethnographic traits and national sentiment without imposing classifications. These are historical scholarly positions, not present-day determinations of identity.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Karadžić u okviru svog istorijskog jezičkog modela pretpostavlja jedno narodno ime i za grupe koje ga same ne prihvataju.",
+        "claim_en": "Within his historical linguistic model, Karadžić assumes one national name for groups that do not themselves accept it.",
+        "evidence": [
+          {
+            "work_id": "T088",
+            "quote_sr": "Сви паметни људи и од Грчкијех и од Римскијех Срба признају да су један народ и труде се да би мрзост због закона или са свијем искоријенили или барем умалили што се више може, само је онима Римскога закона још тешко Србима назвати се, али ће се по свој прилици и томе мало по мало навикнути; јер ако не ће да су Срби, они немају никаквога народнога имена[3].",
+            "paragraph_id_sr": "p-96dc13f765b1b77b-1",
+            "source_path": "corpus/sr_reading/T088.txt",
+            "source_sha256": "bf9bf7e6a8810e0c5d4e90375bf4c519e36a82d9e5a335b16b21a059e2f3f9dc",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/645",
+            "source_edition": "Kovčežić, Beč, 1849, str. 1–27 (I poglavlje).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 11,
+            "source_end_line": 11,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vuk Stefanović Karadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Cvijić smatra da etnografska karta ne sme prinudno razrešavati pripadnost tamo gde su obeležja i nacionalno osećanje u procesu stvaranja.",
+        "claim_en": "Cvijić argues that an ethnographic map should not forcibly resolve affiliations where traits and national consciousness are in formation.",
+        "evidence": [
+          {
+            "work_id": "T381",
+            "quote_sr": "Њоме се не би на силу и шовинистички решавала питања оних области где су етнографска обележја и национално осећање народних маса флотантни и у стварању.",
+            "paragraph_id_sr": "p-bc9767a944f6fd28-1",
+            "source_path": "corpus/sr_reading/T381.txt",
+            "source_sha256": "0db0f1f6f7be2494765cb7fab5fd8205dd57831eb90e3e0485b21a93d5543be3",
+            "source_url": "https://archive.org/details/govoriilanci0000cvij",
+            "source_edition": "Јован Цвијић, Срђ, Дубровник, 1907; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 57–63.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 55,
+            "source_end_line": 55,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Cvijić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "istorija-moralni-primer-i-kriticka-istina",
+    "title_sr": "Istorijsko čitanje: moralni primer i kritičko istraživanje istine",
+    "title_en": "Reading history: moral exemplars and critical investigation of truth",
+    "description_sr": "Dositej posebno preporučuje čitanje života dobrih i slavnih ljudi kao korisno i prijatno. Skerlić, ocenjujući istorijski rad Ilariona Ruvarca, ističe istinu kao naučni cilj nasuprot ulepšavanju prošlosti. Različite namene istorijske lektire i naučne istoriografije, bez pripisivanja ljubavi prema izmišljotinama Dositeju.",
+    "description_en": "Dositej particularly recommends reading the lives of good and celebrated people as useful and enjoyable. Skerlić, assessing Ilarion Ruvarac’s historiography, stresses truth as the scholarly goal against embellishment of the past. Different purposes of historical reading and scholarly historiography, without suggesting that Dositej favored fabrications.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej vidi životopise slavnih i dobrodeteljnih žena i muškaraca kao naročito korisnu istorijsku lektiru.",
+        "claim_en": "Dositej regards biographies of famous and virtuous women and men as especially useful historical reading.",
+        "evidence": [
+          {
+            "work_id": "T247",
+            "quote_sr": "Сверх свега обаче у исторши нај- веселије је и најполезније читати описаније живота и дела, понаособи- то именити[х], славни[х] и добродетелни[х] мужескога и женскога пола људи.",
+            "paragraph_id_sr": "p-8294d7775ed3ce78-1",
+            "source_path": "corpus/sr/T247.txt",
+            "source_sha256": "95225e33ce52fe9487afe32cf48e3d9c517c8064ab5138a652c2e8440d265603",
+            "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=29",
+            "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 29–36.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Skerlić u Ruvarčevom istoriografskom radu posebno ceni suprotstavljanje idola i legendi naučnoj istini.",
+        "claim_en": "Skerlić particularly values Ruvarac’s historiographical rejection of idols and legends in favor of scholarly truth.",
+        "evidence": [
+          {
+            "work_id": "T177",
+            "quote_sr": "Требало је бити врло храбар и врло јак човек те ударити на све идоле и легенде, објавити да наука има само један циљ: и то је истина, да историја не сме да буде сплет лепих басана, и да један народ не може да оснива свој живот на поетским лажима.",
+            "paragraph_id_sr": "p-ffa6d50a941c919f-1",
+            "source_path": "corpus/sr_reading/T177.txt",
+            "source_sha256": "738394274e62ffcc29ee2dd6aa4639a78a330c4ddeda0fc3771e1babe32027e6",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf?page=68",
+            "source_edition": "Јован Скерлић, Писци и књиге VII, Издавачка књижарница Геце Кона, Београд, 1922, стр. 66–70.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 22,
+            "source_end_line": 22,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "biblijska-lektira-ispovedanje-i-kriticko-citanje",
+    "title_sr": "Religijski tekst: ispovedanje vere i čitanje bez preduslova vere",
+    "title_en": "Religious texts: profession of faith and reading without a confessional prerequisite",
+    "description_sr": "Rajićev pravoslavni katihizis izlaže veru kao nepokolebljivo priznanje istine simvola vere; Čajkanović kasnije razmatra čitanje Biblije kao naučnu lektiru kojoj se može pristupiti bez bezuslovne verske opredeljenosti. Faktički različit žanr i cilj, ne teza da Čajkanović pobija veru.",
+    "description_en": "Rajić’s Orthodox catechism presents faith as unwavering acknowledgment of the truth of the creed; Čajkanović later considers scholarly reading of the Bible without unconditional religious allegiance. The genres and aims differ; this does not claim that Čajkanović refutes faith.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Rajić veru predstavlja kao Božji dar i nesumnjivo priznavanje istine simvola vere.",
+        "claim_en": "Rajić presents faith as a gift of God and undoubting acknowledgment of the truth of the creed.",
+        "evidence": [
+          {
+            "work_id": "T472",
+            "quote_sr": "Вѣра есть даръ Божій, по кому мы несумнѣнно срцемъ признаемо, и оусты исповѣдамо, да то све есть истинно и право штосе годъ оу сѵмволу изображава.",
+            "paragraph_id_sr": "p-d074cd5446d0967a-1",
+            "source_path": "corpus/sr/T472.txt",
+            "source_sha256": "b75928ed3162895400393bf0df88239004ad7e195ea0ec77edcbf57540fd4896",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/315",
+            "source_edition": "Беч: Стефан Новаковић, 1793, 64 стр. Катихисїсъ малый, или Сокращенное Православное Исповѣданїе во употребленїе Славенно-Сербскія юности (потврђен од Неумитског епископског синода у Карловцима 1774).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 51,
+            "source_end_line": 52,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Rajić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Čajkanović smatra da čitanje i tumačenje Biblije ne zahteva bezuslovnu religioznu opredeljenost, kao ni čitanje drugih antičkih tekstova.",
+        "claim_en": "Čajkanović holds that reading and interpreting the Bible requires no unconditional religious allegiance, just as reading other ancient texts does not.",
+        "evidence": [
+          {
+            "work_id": "T139",
+            "quote_sr": "На овом месту важно је само то да за читање и тумачење\nБиблије исто онако није потребна ни безусловна религиозна партаичност, као што није потребна,\nна пример, ни за читање Хомерових епова, Есхилових трагедија, Херодотове историје.",
+            "paragraph_id_sr": "p-9f24eff597ad2bf5-1",
+            "source_path": "corpus/sr/T139.txt",
+            "source_sha256": "9e79f91c5c515ee41cd4a6a873959912f4071024cb635b26073ee53928849fe4",
+            "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+            "source_edition": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 42,
+            "source_end_line": 94,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Veselin Čajkanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poreklo-epskih-motiva-mit-i-istorija",
+    "title_sr": "Poreklo epskih motiva: mitološka analogija ili istorijski događaji?",
+    "title_en": "Origins of epic motifs: mythological analogy or historical events?",
+    "description_sr": "Čajkanović u pesmama o kosovskom junaku razmatra motiv izgubljene besmrtnosti u okvirima svetske mitologije; Novaković pesme o Leđanima i poljskim vitezovima dovodi u vezu sa konkretnim istorijskim odnosima. Ova dva primera pokazuju različite metodološke mogućnosti, a ne suprotna objašnjenja istog pojedinačnog motiva.",
+    "description_en": "Čajkanović reads the motif of lost immortality in songs about the Kosovo hero through world mythology; Novaković relates poems about Ledjan and Polish knights to concrete historical circumstances. These examples illustrate distinct methodological approaches rather than rival explanations of the same particular motif.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Čajkanović motiv jedva propuštene besmrtnosti povezuje s rasprostranjenim mitovima i skaskama različitih naroda.",
+        "claim_en": "Čajkanović connects the motif of narrowly missed immortality with widespread myths and tales among different peoples.",
+        "evidence": [
+          {
+            "work_id": "T154",
+            "quote_sr": "Мотив да је овај или онај јунак, или и цео људски род, тако рећи за длаку проиграо своју бесмртност, радо се препричава у митовима и скаскама свих народа.",
+            "paragraph_id_sr": "p-e7d3af7c8a2c1fc9-1",
+            "source_path": "corpus/sr_reading/T154.txt",
+            "source_sha256": "3a53c702f86d50544905080c92da3ccfe5ef6e22b66972370af94817245b6d0e",
+            "source_url": "https://olympias.lib.uoi.gr/jspui/handle/123456789/25737",
+            "source_edition": "Веселин Чајкановић, Мотиви прве арнаутске песме о боју на Косову, Архив за арбанаску старину, језик и етнологију I, св. 1–2, Београд, 1923, стр. 68–77.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 89,
+            "source_end_line": 89,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Veselin Čajkanović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Novaković nastanak pesama o poljskim vitezovima objašnjava istorijskim položajem Poljske i odnosima prema narodima pod osmanskom vlašću.",
+        "claim_en": "Novaković explains the existence of songs about Polish knights through Poland’s historical position and relations with peoples under Ottoman rule.",
+        "evidence": [
+          {
+            "work_id": "T360",
+            "quote_sr": "Да je оваких и друкчијих, правих песама о пољским витезовима било у српској народној поезији онда, кад je Пољска према Турцима и потчињеним Турској народима стајала у положају садање Русије, то je изван сумње, а може се и позитивно тврдити.",
+            "paragraph_id_sr": "p-59084791b9dfa8a9-1",
+            "source_path": "corpus/sr/T360.txt",
+            "source_sha256": "058187b77b920e8d923093d87780324d6acab5ce71b1ea20a937f8b5078ec858",
+            "source_url": "https://rastko.rs/rastko-pl/umetnost/knjizevnost/studije/snovakovic-ledjan.php",
+            "source_edition": "Стојан Новаковић, Летопис Матице српске 120 (1879), стр. 159–174; први део раније на немачком: Archiv für slavische Philologie III, стр. 124–130.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 154,
+            "source_end_line": 154,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Stojan Novaković",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prevodilac-sloboda-i-rekonstrukcija-autorovog-glasa",
+    "title_sr": "Prevodilačka sloboda i rekonstrukcija autorovog jezika",
+    "title_en": "Translation freedom and reconstruction of an author’s language",
+    "description_sr": "Ruvarac u Kostićevom pesničkom prevodu Homera ceni slikovitost i snagu pesničkog duha, iako za slobode ima i zamerke. Pavle Popović u srpskom prevodu Vukove knjige iz nemačkog zahteva baš individualni Vukov jezik. Različiti prevodilački zadaci, koje određuju žanr i ciljevi izdavanja.",
+    "description_en": "Ruvarac values the imagery and poetic spirit of Kostić’s verse translation of Homer, although he also objects to certain liberties. Pavle Popović demands Vuk’s individual idiom in the Serbian translation of Vuk’s book from German. Distinct translation tasks with different genres and editorial goals.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Ruvarac hvali Kostićeve slike i pesničku veštinu, čak i umetanje ponekog vlastitog stiha u prevod.",
+        "claim_en": "Ruvarac praises Kostić’s imagery and poetic skill, including an occasional verse of the translator’s own insertion.",
+        "evidence": [
+          {
+            "work_id": "T289",
+            "quote_sr": "Од суопарности нема ни трага, но напротив свугде наилазиш на изреке и слике убавим цвећем искићене, а красотом зачињене, а то све показује не мали песнички дух у самога преводиоца, који је свр тога по декоју и своју врсту вешто у превод уметуо.",
+            "paragraph_id_sr": "p-6b26e862dad240a6-1",
+            "source_path": "corpus/sr/T289.txt",
+            "source_sha256": "5e6655ac1c11d10654dc9ad3670ddbf2f61f5426a2e06b953881888d7a128c70",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+            "source_edition": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 301–313 (снимци 305–317); наслов у метаподацима, година на крају текста.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 21,
+            "source_end_line": 21,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Kosta Ruvarac",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović traži da se Vukova knjiga s nemačkog prevede upravo na Vukov individualni srpski jezik, ne na opšti starinski jezik.",
+        "claim_en": "Popović requires a translation from German into Vuk’s own particular Serbian idiom, not a generically archaic language.",
+        "evidence": [
+          {
+            "work_id": "T267",
+            "quote_sr": "Његово је било да преведе\nдело не у старинском језику уопште, него спе-\nциално у Вукову.",
+            "paragraph_id_sr": "p-581160e3e772042f-1",
+            "source_path": "corpus/sr/T267.txt",
+            "source_sha256": "245e83d0ececee1794c10ad46e27d39792a0bfe7018a729d05ecd904cb73af6e",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+            "source_edition": "Из књижевности III, 1926, PDF str. 66–90.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 28,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "medjunarodni-knjizevni-kriterijum-i-prestiz-prevoda",
+    "title_sr": "Svetski književni kriterijumi i prestiž prevedenog dela",
+    "title_en": "International literary criteria and the prestige of translated works",
+    "description_sr": "Dučić u međunarodnom duhovnom uticaju vidi približavanje opštim merilima vrednosti. Nedić upozorava na neosnovano proglašavanje prevedenog dela boljim od onog što domaća obrazložena kritika utvrdi. Teza o zajedničkim merilima nije isto što i slepo prihvatanje inostrane recepcije.",
+    "description_en": "Dučić sees international intellectual influence as convergence toward shared standards of value. Nedić warns against treating a translated work as superior despite substantiated domestic criticism. Shared criteria are not the same as uncritical acceptance of foreign reception.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dučić smatra da međunarodni književni uticaji pokazuju sve veći sporazum oko opštih kriterijuma i vrednosti.",
+        "claim_en": "Dučić holds that international literary influences show increasing agreement on general criteria and values.",
+        "evidence": [
+          {
+            "work_id": "T125",
+            "quote_sr": "Од Гетеа, у најмању руку, па до данашњих модерниста утицај духовни, у књижевности најочевидније стоји као манифестни доказ да се данас већма него икада у врховима постигао споразум на утврђивању општих критеријума и утврђивању општих вредности.",
+            "paragraph_id_sr": "p-c404139fcb9e64c1-1",
+            "source_path": "corpus/sr/T125.txt",
+            "source_sha256": "0b85a31ab4df3fe1571bb1aa204b259c134fe81ac80403c36091253441072a4f",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9A%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%B7%D0%B0%D0%BC",
+            "source_edition": "Политика, 30. новембар 1928. Бр. 3795. Стр. 8.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Nedić osporava upotrebu same činjenice da je delo prevedeno na strani jezik kao presudnog argumenta protiv domaće kritike.",
+        "claim_en": "Nedić rejects using the mere fact of translation into a foreign language as a decisive argument against domestic criticism.",
+        "evidence": [
+          {
+            "work_id": "T108",
+            "quote_sr": "Нарочито се треба чувати да се не падне у погрешку што је напред наговестисмо: да се на супрот домаћој, образложеној критици дела које се, случајно, преведе на какав стран језик, као пресудан истиче факат да је оно преведено на овај или онај страни језик, и да она, као што рекосмо, постају за њу неприкосновена.",
+            "paragraph_id_sr": "p-f8076c4da10ff36b-1",
+            "source_path": "corpus/sr/T108.txt",
+            "source_sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D1%83_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D0%BC_%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D0%B8%D0%BC%D0%B0",
+            "source_edition": "Зора, 1. 7. 1900. Година V, Број VII, стр. 233-236.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 19,
+            "source_end_line": 19,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Ljubomir Nedić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "psihicko-i-telesno-fiziologija-i-razlikovanje",
+    "title_sr": "Psihičko i telesno: fiziološka povezanost i pojmovno razlikovanje",
+    "title_en": "Mind and body: physiological connection and conceptual distinction",
+    "description_sr": "Belović Bernadžikovska pri raspravi o psihologiji žena zahteva fiziološko razmatranje; Petronijević u proučavanju sna razlikuje psihičko stanje od fiziološkog, ali izričito zadržava među njima odnos uslovljenosti. Različit epistemološki naglasak; istorijski iskazi o psihologiji nisu potvrda savremenih bioloških generalizacija.",
+    "description_en": "Belović Bernadžikovska calls for physiological consideration in discussing women’s psychology; Petronijević distinguishes the psychological from the physiological state in studying dreams, while expressly retaining their dependence. Different epistemological emphases; historical psychological statements do not validate contemporary biological generalizations.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Belović Bernadžikovska smatra da se psihologija ne može odvojiti od fiziologije.",
+        "claim_en": "Belović Bernadžikovska maintains that psychology cannot be separated from physiology.",
+        "evidence": [
+          {
+            "work_id": "T374",
+            "quote_sr": "Психологија се не да одијелити од физиологије и ради тога ако хоћемо да судимо о споменутим теоријама о женској природи, треба да прије промотримо секундарне сполне знакове који карактеришу по новим назорима устројство жене.",
+            "paragraph_id_sr": "p-f9bb919ec7e5afdc-1",
+            "source_path": "corpus/sr/T374.txt",
+            "source_sha256": "6620c619153dabecd73a14788d8a4008fb31c3750434bfcd016663e65c0337e4",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/145885",
+            "source_edition": "Јелица Беловић Бернаджиковска, „Модерне жене“, Зора, год. IV, бр. XII, 1. децембар 1899, стр. 393–396.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 13,
+            "source_end_line": 13,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jelica Belović-Bernadžikovska",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Petronijević razlikuje spavanje kao fiziološko stanje organizma od sna kao psihičkog stanja, koje je spavanjem uslovljeno.",
+        "claim_en": "Petronijević distinguishes sleep as a physiological condition from dreaming as a psychological state conditioned by sleep.",
+        "evidence": [
+          {
+            "work_id": "T456",
+            "quote_sr": "Спавање и сан нису дакле исто, и то зато што тело и душа нису исто, спавање је физиолошко стање организма, док је сан психичко стање душе, условљено спавањем као стањем организма.",
+            "paragraph_id_sr": "p-b2b4096d86c6943e-1",
+            "source_path": "corpus/sr_reading/T456.txt",
+            "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+            "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+            "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Branislav Petronijević",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geometrijski-prostor-fizicka-stvarnost",
+    "title_sr": "Geometrijski prostor i fizička stvarnost",
+    "title_en": "Geometrical space and physical reality",
+    "description_sr": "Petronijević u raspravi o beskrajnosti pripisuje realnom prostoru trodimenzionalnost i koristi je kao argument za konačnost sveta. Stojanović geometrijski prostor posmatra kao apstrakciju kojoj u prirodi ništa neposredno ne odgovara. Ova dva iskaza pokazuju razliku u ontološkom tumačenju prostora, ne savremeni dokaz kosmološke teorije.",
+    "description_en": "In his discussion of infinity, Petronijević attributes three-dimensionality to real space and uses it as an argument for a finite world. Stojanović treats geometrical space as an abstraction without a direct counterpart in nature. The statements illustrate differing ontological interpretations, not modern proof of a cosmological theory.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Petronijević smatra trodimenzionalnost realnog prostora činjenicom koja ide u prilog prostornoj konačnosti sveta.",
+        "claim_en": "Petronijević takes the three-dimensionality of real space as evidence favoring a spatially finite world.",
+        "evidence": [
+          {
+            "work_id": "T451",
+            "quote_sr": "На послетку, да је свет крајан у простору говори још један важан факт, који смо раније споменули а то је тродимензионалитет реалног простора.",
+            "paragraph_id_sr": "p-57d88f310710235e-1",
+            "source_path": "corpus/sr/T451.txt",
+            "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+            "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+            "source_edition": "Дело, књ. 30, стр. 96–110",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 37,
+            "source_end_line": 37,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Branislav Petronijević",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Stojanović smatra da geometrijski prostor proizlazi iz apstrakcije i da mu ništa u prirodi neposredno ne odgovara.",
+        "claim_en": "Stojanović holds that geometrical space derives from abstraction and lacks a direct counterpart in nature.",
+        "evidence": [
+          {
+            "work_id": "T427",
+            "quote_sr": "Сама апстракција свега што је физичко, да се дође до појма о простору и времену, указује да они нису априорни, али је тачно и то, да у природи ништа не одговара геометријском простору и не физичком времену.",
+            "paragraph_id_sr": "p-c0340b67d562e7d1-1",
+            "source_path": "corpus/sr/T427.txt",
+            "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+            "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 19,
+            "source_end_line": 19,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Kosta Stojanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]
