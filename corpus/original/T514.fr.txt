@@ -1,0 +1,63 @@
+1. On peut, de la manière suivante, former des classes étendues de courbes planes C douées de la propriété remarquable de rencontrer une droite fixe (que nous prendrons pour l’axe des x) aux points dont les abscisses forment la suite indéfinie de nombres premiers positifs.
+
+Soit θ(x, u) une fonction réelle de deux variables x et u, ne s’annulant pour aucune paire de valeurs réelles fractionnaires (x, u) et s’annulant pour toute paire de valeurs entières de ces variables.
+
+Telle serait, par exemple, la fonction
+
+a cos 2πx + b cos 2πu − (a + b)
+
+ou bien la fonction
+
+a sinᵐ πx + b sinᵐ πu
+
+(m étant un entier pair positif, a et b deux constantes positives); et, plus généralement, la fonction
+
+φ₁(sin πx) + φ₂(sin πu),
+
+où φ₁(z) et φ₂(z) sont deux fonctions réelles, paires, positives, s’annulant pour z = 0. D’ailleurs une puissance positive quelconque d’une fonction θ(x, u) est également une fonction θ(x, u).
+
+Soit Φ(x) l’une quelconque parmi les fonctions obtenues en remplaçant dans une fonction θ(x, u) la variable u par la fonction
+
+(1) u = (1 + Γ(x))/x.
+
+D’après le théorème arithmétique de Waring-Wilson, complété par Lagrange, et les propriétés élémentaires de la fonction Γ(x), pour que l’expression (1), x étant un entier, ait également une valeur entière, il faut et il suffit que x soit un nombre premier positif.
+
+Toute courbe
+
+(2) y = Φ(x)
+
+est donc une courbe C.
+
+Ainsi la courbe
+
+y = (a + b) − a cos 2πx − b cos 2πu.
+
+présente un nombre illimité d’oscillations à droite de l’axe des y et au-dessus l’axe des x, d’amplitudes variables inférieures à 2(a + b), touchant l’axe des x aux points dont les abscisses sont les nombres premiers; tout point de l’axe des x, ayant pour abscisse un nombre premier positif, est un point de contact de la courbe et de cet axe.
+
+La courbe
+
+y² = (a + b) − a cos 2πx − b cos 2πu
+
+coupe, en oscillant, l’axe des x aux points dont les abscisses forment la suite indéfinie des nombres premiers positifs.
+
+2. Nous signalerons une question qui se présente dans ce même ordre d’idées et qui, résolue dans le sens affirmatif, ne serait pas dénuée d’un certain intérêt arithmétique.
+
+Il existe des fonctions telles qu’elles-mêmes et leurs dérivées secondes soient réelles, finies et continues pour les valeurs positives de x, ayant la suite indéfinie de nombres entiers positifs comme zéros simples, sans s’annuler pour aucune autre valeur positive de x. Telle serait, par exemple, la fonction élémentaire sin πx.
+
+Peut-on construire une fonction Φ(x) telle qu’elle-même et sa dérivée seconde soient réelles, finies et continues pour les valeurs positives de x et qu’elles aient la suite indéfinie des nombres premiers positifs comme zéros simples, sans s’annuler pour aucune autre valeur positive de x² ?
+
+Une telle fonction Φ étant supposée construite, l’expression
+
+(3) (1/Φ)(d²Φ/dx²)
+
+serait réelle, finie, continue et différente de zéro pour toute valeur positive de x. De plus, elle serait nécessairement négative pour x variant de 0 à ∞, car s’il n’en était pas ainsi, comme elle ne changerait pas de signe dans cet intervalle, elle y serait constamment positive et, d’après le théorème connu sur les équations linéaires du second ordre, la fonction Φ aurait au plus un zéro simple positif, ce qui n’est pas le cas.
+
+La courbe (2), représentant une telle fonction Φ, aurait pour x positif une allure sinusoïdale, tournant constamment sa concavité vers l’axe des x et coupant cet axe (sans jamais le toucher) aux points dont les abscisses seraient les nombres premiers; c’est en ces points que l’ordonnée de la courbe et sa concavité changeraient à la fois de sens et ce seraient les seuls points d’inflexion de la courbe.
+
+En désignant alors par −M et −N une limite inférieure et une limite supérieure de l’expression (3), le nombre de nombres premiers, compris dans un intervalle positif donné (a, b), serait compris entre les valeurs
+
+(b − a)√N/π et (b − a)√M/π + 2.
+
+D’après ce qu’on sait sur les zéros simples des intégrales oscillantes des équations linéaires du second ordre [1], il y aurait même moyen de resserrer notablement ces limites.
+
+[1] Voir par exemple ma Communication : Fonctions implicites oscillantes (Proceedings of the fifth Congress of mathematicians, Cambridge, 1912).

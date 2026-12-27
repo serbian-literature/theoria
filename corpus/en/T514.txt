@@ -1,0 +1,63 @@
+1. In the following way one can form extensive classes of plane curves C endowed with the remarkable property of meeting a fixed straight line (which we shall take as the x-axis) at points whose abscissas form the infinite sequence of positive prime numbers.
+
+Let θ(x, u) be a real function of two variables x and u, which vanishes for no pair of fractional real values (x, u) and vanishes for every pair of integer values of these variables.
+
+Such would be, for example, the function
+
+a cos 2πx + b cos 2πu − (a + b)
+
+or else the function
+
+a sinᵐ πx + b sinᵐ πu
+
+(m being a positive even integer, and a and b two positive constants); and, more generally, the function
+
+φ₁(sin πx) + φ₂(sin πu),
+
+where φ₁(z) and φ₂(z) are two real, even, positive functions, vanishing for z = 0. Moreover, any positive power of a function θ(x, u) is also a function θ(x, u).
+
+Let Φ(x) be any of the functions obtained by replacing, in a function θ(x, u), the variable u by the function
+
+(1) u = (1 + Γ(x))/x.
+
+According to the arithmetic theorem of Waring–Wilson, completed by Lagrange, and the elementary properties of the function Γ(x), in order that expression (1), x being an integer, should likewise have an integer value, it is necessary and sufficient that x be a positive prime number.
+
+Every curve
+
+(2) y = Φ(x)
+
+is therefore a curve C.
+
+Thus the curve
+
+y = (a + b) − a cos 2πx − b cos 2πu.
+
+exhibits an unlimited number of oscillations to the right of the y-axis and above the x-axis, of varying amplitudes less than 2(a + b), touching the x-axis at the points whose abscissas are prime numbers; every point of the x-axis having a positive prime number as its abscissa is a point of contact of the curve and that axis.
+
+The curve
+
+y² = (a + b) − a cos 2πx − b cos 2πu
+
+in its oscillations, crosses the x-axis at points whose abscissas form the infinite sequence of positive prime numbers.
+
+2. We shall point out a question that arises in this same train of thought and that, if answered in the affirmative, would not be devoid of a certain arithmetical interest.
+
+There exist functions such that they themselves and their second derivatives are real, finite and continuous for positive values of x, having the infinite sequence of positive integers as simple zeros, without vanishing for any other positive value of x. Such would be, for example, the elementary function sin πx.
+
+Can one construct a function Φ(x) such that it and its second derivative are real, finite and continuous for positive values of x, and that they have the infinite sequence of positive prime numbers as simple zeros, without vanishing for any other positive value of x²?
+
+Supposing such a function Φ to have been constructed, the expression
+
+(3) (1/Φ)(d²Φ/dx²)
+
+would be real, finite, continuous and nonzero for every positive value of x. Furthermore, it would necessarily be negative for x varying from 0 to ∞, for if this were not so, since it would not change sign in this interval, it would be constantly positive there and, according to the well-known theorem on second-order linear equations, the function Φ would have at most one positive simple zero, which is not the case.
+
+Curve (2), representing such a function Φ, would have a sinusoidal form for positive x, constantly turning its concavity toward the x-axis and crossing that axis (without ever merely touching it) at the points whose abscissas would be the prime numbers; it is at these points that the ordinate of the curve and its concavity would simultaneously change direction, and these would be the only points of inflection of the curve.
+
+Denoting then by −M and −N a lower bound and an upper bound for expression (3), the number of prime numbers contained in a given positive interval (a, b) would lie between the values
+
+(b − a)√N/π and (b − a)√M/π + 2.
+
+From what is known about simple zeros of oscillatory solutions of second-order linear equations [1], it would even be possible to narrow these bounds considerably.
+
+[1] See, for example, my communication: Oscillatory Implicit Functions (Proceedings of the fifth Congress of mathematicians, Cambridge, 1912).
