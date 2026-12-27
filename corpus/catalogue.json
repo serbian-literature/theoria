@@ -67173,5 +67173,140 @@
       }
     ],
     "author_authority_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/"
+  },
+  {
+    "id": "T526",
+    "author_sr": "Стојан Новаковић",
+    "author_latn": "Stojan Novaković",
+    "birth": 1842,
+    "death": 1915,
+    "title_sr": "К испитивању речи српскога језика: сугаре — поша јањичарска",
+    "title_latn": "K ispitivanju reči srpskoga jezika: sugare — poša janjičarska",
+    "title_en": "Towards the Study of Words of the Serbian Language: Sugare — the Janissary Poša",
+    "date_or_collection": "1907",
+    "chronology_year": 1907,
+    "chronology_label_sr": "1907",
+    "chronology_label_en": "1907",
+    "chronology_basis": "Serbian printed edition; author notes separately printed French version of second part",
+    "chronology_source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/222/mode/1up",
+    "tier": "Philology; agrarian history",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Scholarly essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/222/mode/1up",
+    "source_edition": "Стојан Новаковић, К испитивању речи српскога језика: сугаре — поша јањичарска, Годишњица Николе Чупића, књ. XXVI, Београд 1907, стр. 222–228.",
+    "edition_reference_sr": "Стојан Новаковић, К испитивању речи српскога језика: сугаре — поша јањичарска, Годишњица Николе Чупића, књ. XXVI, Београд 1907, стр. 222–228.",
+    "edition_reference_en": "Stojan Novaković, Towards the Study of Words of the Serbian Language: Sugare — the Janissary Poša, Godišnjica Nikole Čupića, vol. XXVI, Belgrade 1907, pp. 222–228.",
+    "edition_reference_source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/222/mode/1up",
+    "raw_source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/222/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Independent transcription of the original 1907 Serbian printed article by Stojan Novaković (died 1915); whole two-part work, including public-domain historical lexical quotations. No scan redistribution.",
+    "rights_sr": "Самостални препис оригиналног српског штампаног чланка из 1907. године (аутор умро 1915); цела дводелна расправа са јавнодоменским историјским језичким наводима.",
+    "reading_scope": "Complete independently headed two-part authorial lexical study, pp. 222–228; original title, parts I and II (not counted as separate works), verse and prose lexical examples, four original source notes numbered consecutively across pages. Historical terminology and source stress marks retained. Full English translation including quoted examples of language use.",
+    "reading_scope_sr": "Цела засебно насловљена ауторска дводелна лексиколошка расправа, стр. 222–228; одељци I и II (не броје се као посебна дела), примери из прозе и стихова и четири изворне напомене узастопно нумерисане. Сачувани историјски изрази и акцентске ознаке из извора. Цео енглески превод са примерима језичке употребе.",
+    "facsimile_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/222/mode/1up",
+    "filename": "corpus/sr/T526.txt",
+    "sr_path": "corpus/sr/T526.txt",
+    "en_path": "corpus/en/T526.txt",
+    "words": 2137,
+    "chars": 12308,
+    "bytes": 21784,
+    "sha256": "92ee1c9872ec5d1704670553fd6360030bddd22e7f4899bdbc936438532824f8",
+    "source_sha256": "92ee1c9872ec5d1704670553fd6360030bddd22e7f4899bdbc936438532824f8",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Цигани",
+        "note": "Историјски етноним у изворном тексту из 1907. године; у савременом контексту Роми."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "sugare",
+        "note": "The Serbian dialect word denotes a late-born suckling lamb or kid according to the author’s inquiry. The lexical examples are translated literally for contextual meaning, not separately counted poems."
+      },
+      {
+        "term": "Roma",
+        "note": "The original Serbian text uses the historical exonym; the complete English translation uses Roma."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "godisnjica-1907-26-222-novakovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228
+    ],
+    "translation_sha256": "340b13633bd9e0a075f27ee5f2353a4bf0cb0a5431b9be6138816dbb3312f621",
+    "en_sha256": "340b13633bd9e0a075f27ee5f2353a4bf0cb0a5431b9be6138816dbb3312f621",
+    "translation_source_sha256": "92ee1c9872ec5d1704670553fd6360030bddd22e7f4899bdbc936438532824f8",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/222/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/223/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/224/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/225/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/226/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/227/mode/1up",
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/228/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/godisnjicanikola26cupiuoft/page/n8/mode/1up",
+      "https://www.sanu.ac.rs/clan/novakovic-stojan/"
+    ],
+    "sr_sha256": "92ee1c9872ec5d1704670553fd6360030bddd22e7f4899bdbc936438532824f8",
+    "page_range": "222–228",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 222,
+        "sha256": "d239f5c03eeef2f32652270ffc530194389a34b9e125a212f3838e15787dd24c"
+      },
+      {
+        "printed_page": 223,
+        "sha256": "dbef179c17599fe973876625be903325dff4fcb63155dda4493205c38e43f59b"
+      },
+      {
+        "printed_page": 224,
+        "sha256": "cc9d09eed9d9b29903533cd29ea19d15e8c51842f713cdfbbc05020dc067ec30"
+      },
+      {
+        "printed_page": 225,
+        "sha256": "cfce93a6bd9d5bf1ea185515d478da98db69b3b6ca5ddabded0618859bf04ec1"
+      },
+      {
+        "printed_page": 226,
+        "sha256": "bed9334fafe0344e292f9a4a5b477a0ff181a2abd09902e7125d445bb331e45e"
+      },
+      {
+        "printed_page": 227,
+        "sha256": "c9d363fa705d60ae658dbfa16e26e747531aefb3cf18195977ce418f5a30ea3f"
+      },
+      {
+        "printed_page": 228,
+        "sha256": "40910b7cf4be14dc9e3543dcfcedc1ee456a702b343d67be952c7888a1215094"
+      }
+    ],
+    "author_authority_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/"
   }
 ]
