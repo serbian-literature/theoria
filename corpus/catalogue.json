@@ -66825,5 +66825,239 @@
     ],
     "reviewed_author_sr": "Ђорђе С. Ђорђевић",
     "source_title_variant": "Још нека о Сими Милутиновићу"
+  },
+  {
+    "id": "T522",
+    "author_sr": "Милан Ђ. Милићевић",
+    "author_latn": "Milan Đ. Milićević",
+    "birth": 1831,
+    "death": 1908,
+    "title_sr": "Шта значи реч трап",
+    "title_latn": "Šta znači reč trap",
+    "title_en": "What Does the Word Trap Mean?",
+    "date_or_collection": "1905",
+    "chronology_year": 1905,
+    "chronology_label_sr": "1905",
+    "chronology_label_en": "1905",
+    "chronology_basis": "Original printed volume; authorial date 1 September 1904",
+    "chronology_source_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+    "tier": "Philology; ethnography",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Scholarly essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+    "source_edition": "М. Ђ. Милићевић, Шта значи реч трап, Годишњица Николе Чупића, књ. XXIV, Београд 1905, стр. 124–126. Датирано у Београду 1. септембра 1904.",
+    "edition_reference_sr": "М. Ђ. Милићевић, Шта значи реч трап, Годишњица Николе Чупића, књ. XXIV, Београд 1905, стр. 124–126. Датирано у Београду 1. септембра 1904.",
+    "edition_reference_en": "M. Đ. Milićević, What Does the Word Trap Mean?, Godišnjica Nikole Čupića, vol. XXIV, Belgrade 1905, pp. 124–126; author dates text Belgrade, 1 September 1904.",
+    "edition_reference_source_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+    "raw_source_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Independent transcription of the 1905 public-domain original printed article; author died 1908; scanned title page, contents and signed complete article collated. No redistribution of scan images.",
+    "rights_sr": "Самосталан препис јавнодоменског изворног рада из 1905. године; аутор умро 1908; проверене насловна страна, садржај и потписани чланак. Без преношења снимка.",
+    "reading_scope": "Complete independently titled signed article on printed pp.124–126, all paragraphs, the full quotation from Daničić and Dr Radojković, date and signature retained. All three pages directly visually transcribed.",
+    "reading_scope_sr": "Цео засебно насловљен и потписан чланак, стр. 124–126, сви пасуси, целокупан наведени текст Даничића и др Радојковића, датум и потпис. Све три странице визуелно преписане.",
+    "facsimile_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+    "filename": "corpus/sr/T522.txt",
+    "sr_path": "corpus/sr/T522.txt",
+    "en_path": "corpus/en/T522.txt",
+    "words": 551,
+    "chars": 2998,
+    "bytes": 5306,
+    "sha256": "64391b203eff156b8a35a9d3647da9c18bda1efef665a5d916f2412210d1bd2f",
+    "source_sha256": "64391b203eff156b8a35a9d3647da9c18bda1efef665a5d916f2412210d1bd2f",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "trap",
+        "note": "In the article, a Serbian regional place-name and common noun, not the unrelated English word trap; the author distinguishes terrain, storage pit and wagon-gear senses."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "godisnjica-1905-24-124-milicevic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      124,
+      125,
+      126
+    ],
+    "translation_sha256": "5a1b2de87bcee917309fc8345cd9fe130a55aa397a96807ab54c4b544045f352",
+    "en_sha256": "5a1b2de87bcee917309fc8345cd9fe130a55aa397a96807ab54c4b544045f352",
+    "translation_source_sha256": "64391b203eff156b8a35a9d3647da9c18bda1efef665a5d916f2412210d1bd2f",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+      "https://archive.org/details/godisnjicanikola24cupiuoft/page/125/mode/1up",
+      "https://archive.org/details/godisnjicanikola24cupiuoft/page/126/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/godisnjicanikola24cupiuoft/page/n10/mode/1up",
+      "https://archive.org/details/godisnjicanikola24cupiuoft/page/n6/mode/1up",
+      "https://www.sanu.ac.rs/clan/milicevic-milan/"
+    ],
+    "sr_sha256": "64391b203eff156b8a35a9d3647da9c18bda1efef665a5d916f2412210d1bd2f",
+    "first_publication_year": 1905,
+    "page_range": "124–126",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 124,
+        "sha256": "9323dff884ed7dc26dd55b4f7c70bda7bc04bc0220b3c92dbb287e449a9be6e7"
+      },
+      {
+        "printed_page": 125,
+        "sha256": "ba45578c1c0aa3a5f9e75523a4a34dc48c867abaab178a5d5af26f2681ccef2b"
+      },
+      {
+        "printed_page": 126,
+        "sha256": "3a2a4264dfe3afbabaa8459d57a17c77d3ebefec03dd328f172d157e95098836"
+      }
+    ],
+    "author_authority_url": "https://www.sanu.ac.rs/clan/milicevic-milan/"
+  },
+  {
+    "id": "T523",
+    "author_sr": "Андра Гавриловић",
+    "author_latn": "Andra Gavrilović",
+    "birth": 1864,
+    "death": 1929,
+    "title_sr": "Година Његошева рођења",
+    "title_latn": "Godina Njegoševa rođenja",
+    "title_en": "The Year of Njegoš’s Birth",
+    "date_or_collection": "1910",
+    "chronology_year": 1910,
+    "chronology_label_sr": "1910",
+    "chronology_label_en": "1910",
+    "chronology_basis": "Original printed volume",
+    "chronology_source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+    "tier": "Literary history",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Scholarly essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+    "source_edition": "Андра Гавриловић, Година Његошева рођења, Годишњица Николе Чупића, књ. XXIX, Београд 1910, стр. 171–176.",
+    "edition_reference_sr": "Андра Гавриловић, Година Његошева рођења, Годишњица Николе Чупића, књ. XXIX, Београд 1910, стр. 171–176.",
+    "edition_reference_en": "Andra Gavrilović, The Year of Njegoš’s Birth, Godišnjica Nikole Čupića, vol. XXIX, Belgrade 1910, pp. 171–176.",
+    "edition_reference_source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+    "raw_source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Independent transcription of the 1910 public-domain original printed article; author died 1929; complete six printed pages visually compared. No redistribution of scan images.",
+    "rights_sr": "Самостални препис јавнодоменског изворног рада из 1910. године; аутор умро 1929, свих шест штампаних страна проверено. Без преношења снимака.",
+    "reading_scope": "Complete independently titled bylined historical argument, pp.171–176, all prose and source quotations, single original footnote retained. Historical claim of 1811 explicitly distinguished from the National Museum of Montenegro’s current 1813 date.",
+    "reading_scope_sr": "Цео засебно насловљен ауторски прилог, стр. 171–176, сви пасуси и изворни наводи, једна изворна фуснота. Историјско становиште (1811) изричито одвојено од савремене музејске одреднице (1813).",
+    "facsimile_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+    "filename": "corpus/sr/T523.txt",
+    "sr_path": "corpus/sr/T523.txt",
+    "en_path": "corpus/en/T523.txt",
+    "words": 1687,
+    "chars": 9966,
+    "bytes": 17752,
+    "sha256": "51b941f558c27e51c8472cb36eac2ccafb268887589f4a333aed38c2999e22f5",
+    "source_sha256": "51b941f558c27e51c8472cb36eac2ccafb268887589f4a333aed38c2999e22f5",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "1811",
+        "note": "Аутор овде 1910. године износи историографску тезу о 1811. години. Народни музеј Црне Горе у савременој одредници Његошеве родне куће наводи 1813. годину; изворни аргумент је сачуван, не представља текући биографски податак.",
+        "source": "https://narodnimuzej.me/njegoseva-rodna-kuca/"
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "1811",
+        "note": "This is Gavrilović’s historical thesis of 1910. The National Museum of Montenegro currently places Njegoš’s birth in 1813; the author’s argument has been preserved, not presented as a current biographical datum.",
+        "source": "https://narodnimuzej.me/njegoseva-rodna-kuca/"
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "godisnjica-1910-29-171-gavrilovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "translation_sha256": "d90dab1f9c9c910699d07137f16bbf3d0030c6a80121100faec907af621adcd7",
+    "en_sha256": "d90dab1f9c9c910699d07137f16bbf3d0030c6a80121100faec907af621adcd7",
+    "translation_source_sha256": "51b941f558c27e51c8472cb36eac2ccafb268887589f4a333aed38c2999e22f5",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+      "https://archive.org/details/godisnjicanikola29cupiuoft/page/172/mode/1up",
+      "https://archive.org/details/godisnjicanikola29cupiuoft/page/173/mode/1up",
+      "https://archive.org/details/godisnjicanikola29cupiuoft/page/174/mode/1up",
+      "https://archive.org/details/godisnjicanikola29cupiuoft/page/175/mode/1up",
+      "https://archive.org/details/godisnjicanikola29cupiuoft/page/176/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/godisnjicanikola29cupiuoft/page/n10/mode/1up",
+      "https://archive.org/details/godisnjicanikola29cupiuoft/page/n6/mode/1up",
+      "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-andra",
+      "https://narodnimuzej.me/njegoseva-rodna-kuca/"
+    ],
+    "sr_sha256": "51b941f558c27e51c8472cb36eac2ccafb268887589f4a333aed38c2999e22f5",
+    "first_publication_year": 1910,
+    "page_range": "171–176",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 171,
+        "sha256": "5b57fcd8cc180aa44a9220d8bacc746f26409e0b9cf6e45cd980fdbe948ebdb0"
+      },
+      {
+        "printed_page": 172,
+        "sha256": "98538eb7aedacf52ea6891ad4fa6607c682f38d463e6a81068421f8ef06289ed"
+      },
+      {
+        "printed_page": 173,
+        "sha256": "ee04e62fa8e6bc34d0709ed4e6c1ac0e10ea7a9f79bf45f41ec0b38050651705"
+      },
+      {
+        "printed_page": 174,
+        "sha256": "5ef9ba47d0e20d132e63820868c0a17a2a05c6de667ed9e0f2be6cd083907c27"
+      },
+      {
+        "printed_page": 175,
+        "sha256": "443934cb930f5e5bac7c72919d8904fe1b8b9f145bbb8869d3063144095adcf4"
+      },
+      {
+        "printed_page": 176,
+        "sha256": "2b10491632db611082bd3833e661d47dd0667e02525738e978e21e4ba53da72d"
+      }
+    ],
+    "author_authority_url": "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-andra"
   }
 ]
