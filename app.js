@@ -688,7 +688,7 @@ function evidenceCard(e){
  const sourceQuote=translated?e.quote_en:e.quote_sr;
  // Omission markers are presentation metadata: the stored quote is an exact source substring.
  const quote=(e['omitted_before_'+language]?'... ':'')+sourceQuote+(e['omitted_after_'+language]?' ...':'');
- return '<article class="evidence passage-card" data-passage-card tabindex="0" role="group" aria-label="'+esc(t('Odlomak','Passage'))+'">'+(e.date_sr||e.date_en?'<span class="evidence-date">'+esc(bilingual(e,'date'))+'</span>':'')+'<blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(e.source_role==='serbian-translation'&&!translated?'<p class="excerpt-label">'+esc(t('Srpski prevod izvornika ('+e.original_language+')','Serbian translation of the original ('+e.original_language+')'))+'</p>':en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite class="passage-citation"><span class="passage-source"><a class="citation-author" href="'+esc(writerHref(authorKey(w)))+'"><span class="citation-field">'+t('Autor','Author')+': </span>'+esc(authorLabel(w))+'</a><a class="citation-work" href="'+esc(href(w))+'"><span class="citation-field">'+t('Delo','Work')+': </span><i>'+esc(title(w))+'</i></a></span><a class="passage-click-target" href="'+esc(philEvidenceHref(w,language,sourceQuote,e['paragraph_id_'+language]||''))+'">'+t('Otvori odlomak','Open passage')+' →</a>'+philEvidenceBadge(w,language,sourceQuote)+'</cite></article>';
+ return '<article class="evidence passage-card" data-passage-card tabindex="0" role="group" aria-label="'+esc(t('Odlomak','Passage'))+'">'+(e.date_sr||e.date_en?'<span class="evidence-date">'+esc(bilingual(e,'date'))+'</span>':'')+'<blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(e.source_role==='serbian-translation'&&!translated?'<p class="excerpt-label">'+esc(t('Srpski prevod izvornika ('+e.original_language+')','Serbian translation of the original ('+e.original_language+')'))+'</p>':en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite class="passage-citation"><span class="passage-source"><a class="citation-author" href="'+esc(writerHref(authorKey(w)))+'"><span class="citation-field">'+t('Autor','Author')+': </span>'+esc(authorLabel(w))+'</a><a class="citation-work" href="'+esc(href(w))+'"><span class="citation-field">'+t('Delo','Work')+': </span><i>'+esc(title(w))+'</i></a></span><a class="passage-click-target" href="'+esc(philEvidenceHref(w,language,sourceQuote,e['paragraph_id_'+language]||'',e))+'">'+t('Otvori odlomak','Open passage')+' →</a>'+philEvidenceBadge(w,language,sourceQuote,e)+'</cite></article>';
 }
 function collectionSourcesMarkup(){
  const sourceRows=(collectionSources||[]).map(s=>'<li><div>'+link(s.url,bilingual(s,'name'))+'</div><p>'+esc(bilingual(s,'description'))+'</p></li>').join('');
@@ -1665,7 +1665,7 @@ async function start(){
     try{const response=await fetch(path,{cache:"no-cache"});if(!response.ok)return [];const d=await response.json();return Array.isArray(d)?d.filter(validator):[]}catch{return []}
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics,intraConflicts]=await Promise.all([
-    optional('corpus/concepts.json?v=20261227-concepts2',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
+    optional('corpus/concepts.json?v=20261227-concepts3',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
     optional('corpus/polemics.json?v=20261227-polemics2',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
     optional('corpus/authors.json?v=20261225-2112',p=>p&&typeof p.author==='string'),
     optional('corpus/historical-events.json?v=20261225-0800',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
@@ -1739,7 +1739,14 @@ function philExternalReader(w){
 function philRawWork(w){
  return {...w,_rawEdition:true,_baseWork:w,sr_reading_path:null,chapter_manifest:null,reading_source_url:null,reading_sha256:null,edition_reference_sr:w.raw_edition_reference_sr||w.source_edition,edition_reference_en:w.raw_edition_reference_en||w.raw_edition_reference_sr||w.source_edition,edition_reference_reading_sha256:null,edition_reference_source_url:w.raw_source_url||w.source_url,source_url:w.raw_source_url||w.source_url,revision_urls:w.raw_source_revisions||w.revision_urls,editorial_status:w.raw_source_incomplete?'incomplete_source':'initial_formatting_pass',en_path:null,translation_status:'not_started',translation:null,source_figures:[],notes_sr:[],notes_en:[]};
 }
-function philEvidenceHref(w,l,q,paragraphId){
+function exactEvidenceVersion(e,l){
+ if(l!=='sr'||!e?.source_sha256||!validEvidence(e))return null;
+ const pinned=/^[a-f0-9]{40}$/.test(e.source_commit||'')&&Number.isSafeInteger(e.source_start_line)&&Number.isSafeInteger(e.source_end_line)&&e.source_start_line>=1&&e.source_end_line>=e.source_start_line;
+ return {sha:e.source_sha256,path:e.source_path,paragraph:e.paragraph_id_sr,pinned,commit:e.source_commit,start:e.source_start_line,end:e.source_end_line};
+}
+function philEvidenceHref(w,l,q,paragraphId,e=null){
+ const version=exactEvidenceVersion(e,l);
+ if(version?.pinned)return TheoriaPassages.evidencePassageHref(w,l,q,version.paragraph)+'?rev='+version.commit+'&path='+encodeURIComponent(version.path)+'&lines='+version.start+'-'+version.end;
  const r=philEvidence[w.id+':'+l+':'+TheoriaPassages.digest(q)];
  if(r?.status==='matched'){
   const base=TheoriaPassages.evidencePassageHref(w,l,q,r.paragraph_id);
@@ -1747,7 +1754,12 @@ function philEvidenceHref(w,l,q,paragraphId){
  }
  return evidencePassageHref(w,l,q,paragraphId);
 }
-function philEvidenceBadge(w,l,q){
+function philEvidenceBadge(w,l,q,e=null){
+ const version=exactEvidenceVersion(e,l);
+ if(version){
+  const label=t('Tačna verzija teksta','Exact text version')+' · '+version.sha.slice(0,12)+'…',tip=esc(t('Proveren kontrolni zbir digitalnog prepisa; nije nezavisna filološka provera.','Verified checksum of the digital transcription; not independent philological review.')+' SHA-256 '+version.sha);
+  return version.pinned?'<a class="phil-evidence-version" href="https://github.com/serbian-literature/theoria/blob/'+version.commit+'/'+version.path+'#L'+version.start+'-L'+version.end+'" target="_blank" rel="noopener noreferrer" title="'+tip+'">'+esc(label)+'</a>':'<span class="phil-evidence-version" title="'+tip+'">'+esc(label)+'</span>';
+ }
  const r=philEvidence[w.id+':'+l+':'+TheoriaPassages.digest(q)];
  if(r?.status==='matched')return '<a class="phil-evidence-version" href="https://github.com/serbian-literature/theoria/blob/'+r.commit+'/'+r.path+'#L'+r.startLine+'-L'+r.endLine+'" target="_blank" rel="noopener noreferrer" title="'+esc('SHA-256 '+r.sha256)+'">'+t('Verzija odlomka','Passage version')+' · '+r.sha256.slice(0,12)+'…</a>';
  return '<span class="phil-evidence-version">'+t('Verzija navoda nije utvrđena','Quotation version not established')+'</span>';

@@ -1092,6 +1092,9 @@
         "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
         "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
         "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Skerlić"
@@ -1104,6 +1107,9 @@
         "source_sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
         "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D1%83_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D0%BC_%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D0%B8%D0%BC%D0%B0",
         "source_edition": "Зора, 1. 7. 1900. Година V, Број VII, стр. 233-236.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 19,
+        "source_end_line": 19,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Ljubomir Nedić"
@@ -1125,6 +1131,9 @@
         "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
         "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
         "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 45,
+        "source_end_line": 45,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Skerlić"
@@ -1146,6 +1155,9 @@
         "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
         "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
         "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 41,
+        "source_end_line": 41,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Skerlić"
@@ -1167,6 +1179,9 @@
         "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
         "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
         "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
@@ -1188,6 +1203,9 @@
         "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
         "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
         "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
@@ -1209,6 +1227,9 @@
         "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
         "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%B5%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D1%88%D0%BA%D0%BE%D0%BB%D0%B5",
         "source_edition": "Прогрес: независан политички дневник, 22. септембар 1920. стр. 3-4. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3. | Прогрес: независан политички дневник, 17. октобар 1920. стр. 2-4. | Прогрес: независан политички дневник, 20. октобар 1920. стр. 2-3. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Stanislav Vinaver"
@@ -1221,6 +1242,9 @@
         "source_sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
         "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D1%81%D0%BB%D0%B8_%D0%BE_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D1%83",
         "source_edition": "Српски књижевни гласник, 1. јануар 1924. Књига XI, бр. 1. Стр. 19—25.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Dučić"
@@ -1242,6 +1266,9 @@
         "source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
         "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
         "source_edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Skerlić"
@@ -1263,6 +1290,9 @@
         "source_sha256": "cccdfd4442c531cb2f1ea2f1024607e835e241f0dd28fcfb27634c46f0e2da91",
         "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
         "source_edition": "Pisci i knjige, zbirni digitalni snimak, PDF str. 158–166.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 241,
+        "source_end_line": 297,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Skerlić"
@@ -1284,6 +1314,9 @@
         "source_sha256": "eb128976fb144450f98287e30c3da9feab902aa44e30ae367effc00a37c52936",
         "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%98%D0%B5_%D0%BE_%D0%B1%D0%B0%D1%81%D0%BD%D0%B0%D1%85",
         "source_edition": "Антологија српске књижевности; дигитални препис на Викизворнику.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
@@ -1305,6 +1338,9 @@
         "source_sha256": "546f2ead651ed1da25ce8640a5d68cf5dc19cb7db481df24f4c1bb9d491bb6b3",
         "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
         "source_edition": "Метафоре и алегорије, 1997, PDF str. 9–121.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 27,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Mihailo Petrović Alas"
@@ -1326,6 +1362,9 @@
         "source_sha256": "546f2ead651ed1da25ce8640a5d68cf5dc19cb7db481df24f4c1bb9d491bb6b3",
         "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
         "source_edition": "Метафоре и алегорије, 1997, PDF str. 9–121.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 27,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Mihailo Petrović Alas"
@@ -1347,6 +1386,9 @@
         "source_sha256": "a638e8f452e8b5132e822edab6be4804a317b365ef3f34471dd728258c33b82d",
         "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1256",
         "source_edition": "Srpske narodne pripovijetke, I izdanje, 1853, str. III–XII (predgovor).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Vuk Stefanović Karadžić"
@@ -1368,6 +1410,9 @@
         "source_sha256": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
         "source_url": "https://archive.org/details/skupljenigramati01karauoft",
         "source_edition": "Skupljeni gramatički i polemički spisi II, 1894–1895, str. 3–26; Srpski rječnik, 1818 (uporedni izvor).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 113,
+        "source_end_line": 113,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Vuk Stefanović Karadžić"
@@ -1380,6 +1425,9 @@
         "source_sha256": "978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2",
         "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
         "source_edition": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 391–393.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Vasilije Đerić"
@@ -1401,6 +1449,9 @@
         "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
         "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
         "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 31,
+        "source_end_line": 31,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
@@ -1413,6 +1464,9 @@
         "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
         "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
         "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 108,
+        "source_end_line": 109,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Božidar Knežević"
@@ -1434,6 +1488,9 @@
         "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
         "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
         "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 173,
+        "source_end_line": 173,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
@@ -1455,6 +1512,9 @@
         "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
         "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
         "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 159,
+        "source_end_line": 159,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
@@ -1476,6 +1536,9 @@
         "source_sha256": "443608718ffc55eede81722f375b561aaa80a4a651c7aaed2b653cada157a686",
         "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=82",
         "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 82–87.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 9,
+        "source_end_line": 9,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
@@ -1497,6 +1560,9 @@
         "source_sha256": "c8e8c937e21b28a4e7d467b7c0431adffeeafba795c7dfe3ef86d2fbdd968667",
         "source_url": "https://sr.wikisource.org/wiki/%D0%89%D1%83%D0%B1%D0%B5%D0%B7%D0%BD%D0%B8_%D0%A5%D0%B0%D1%80%D0%B0%D0%BB%D0%B0%D0%BC%D0%BF%D0%B8%D1%98%D0%B5",
         "source_edition": "Антологија српске књижевности; дигитални препис на Викизворнику.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 111,
+        "source_end_line": 111,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
@@ -1518,6 +1584,9 @@
         "source_sha256": "f421dad371701d10c65db389d446913bc0bb4db3b82490f9ed19f149c48c514b",
         "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=21",
         "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 21–25.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 47,
+        "source_end_line": 47,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
@@ -1539,6 +1608,9 @@
         "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
         "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
         "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 320,
+        "source_end_line": 320,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Svetozar Marković"
@@ -1551,6 +1623,9 @@
         "source_sha256": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
         "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
         "source_edition": "Милан Грол, Парламентаризам и децентрализација. Српски књижевни гласник, 1. јануар 1921, стр. 49–52.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 19,
+        "source_end_line": 19,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Milan Grol"
@@ -1572,6 +1647,9 @@
         "source_sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
         "source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%BE%D1%80%D0%B1%D0%B0_%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3_%D0%B8_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D0%BE%D0%B3_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC%D0%B0_%D1%83_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%BE%D1%98",
         "source_edition": "Друга интернационала, Београд, 1951.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 57,
+        "source_end_line": 57,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
@@ -1593,6 +1671,9 @@
         "source_sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
         "source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%BE%D1%80%D0%B1%D0%B0_%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3_%D0%B8_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D0%BE%D0%B3_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC%D0%B0_%D1%83_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%BE%D1%98",
         "source_edition": "Друга интернационала, Београд, 1951.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 15,
+        "source_end_line": 15,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
@@ -1614,6 +1695,9 @@
         "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
         "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
         "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 17,
+        "source_end_line": 17,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
@@ -1635,6 +1719,9 @@
         "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
         "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
         "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 19,
+        "source_end_line": 19,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
@@ -1647,6 +1734,9 @@
         "source_sha256": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
         "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%BE_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5",
         "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 11,
+        "source_end_line": 11,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
@@ -1668,6 +1758,9 @@
         "source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
         "source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
         "source_edition": "Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 39,
+        "source_end_line": 39,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
@@ -1689,6 +1782,9 @@
         "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
         "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
         "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 71,
+        "source_end_line": 71,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Svetozar Marković"
@@ -1701,6 +1797,9 @@
         "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
         "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
         "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
@@ -1722,6 +1821,9 @@
         "source_sha256": "b9298cbfe583caa24dc472be0971fdec56dcfd6fcb4f3fe1a3e38d2bcf4f8f6f",
         "source_url": "https://sr.wikisource.org/wiki/%D0%90%D0%B3%D1%80%D0%B0%D1%80%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%B1%D0%BE%D1%81%D0%B0%D0%BD%D1%81%D0%BA%D0%B5_%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5",
         "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
@@ -1743,6 +1845,9 @@
         "source_sha256": "c5b1ca99c733089c4357f7fe0df686525854616d538ccd43bbcc142b2ffbc24c",
         "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#28",
         "source_edition": "Петар Кочић, „Кметовско питање у Босни и Херцеговини“, Српска ријеч, год. VII, бр. 95. Дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
@@ -1764,6 +1869,9 @@
         "source_sha256": "79c4d23880971ccff95d637b8d7a308ebb4ed6e1ccd26663be8776ce435e4159",
         "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144412",
         "source_edition": "Петар Кочић, Босанскохерцеговачки сабор, I заседање, LII седница, 6. фебруар 1911; Сабрана дјела, Пројекат Растко, 2002.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
@@ -1785,6 +1893,9 @@
         "source_sha256": "7cd6b14937bbb3f25c65190eb6dca2c12725b4e6ba4fa72764acf30c21e507a3",
         "source_url": "https://sr.wikisource.org/wiki/%D0%A8%D1%83%D0%BC%D1%81%D0%BA%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%82%D1%83%D1%82%D0%BD%D0%BE_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE",
         "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
@@ -1806,6 +1917,9 @@
         "source_sha256": "482b2568c59fcc0e31c569f9462daf8de63f553552237c418cd02533a3f98f74",
         "source_url": "https://archive.org/details/govoriilanci0000cvij",
         "source_edition": "Јован Цвијић, Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174. Из списа: Југословенска Демократска Лига. Женева, јануар 1919.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 17,
+        "source_end_line": 17,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Cvijić"
@@ -1818,6 +1932,9 @@
         "source_sha256": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
         "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
         "source_edition": "Милан Грол, Парламентаризам и децентрализација. Српски књижевни гласник, 1. јануар 1921, стр. 49–52.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Milan Grol"
@@ -1839,6 +1956,9 @@
         "source_sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
         "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
         "source_edition": "Светозар Милетић, „Основа програма за србску либерално-опозиционо странку“, Застава, год. IV, бр. 3 (5. јануар 1869) и бр. 4 (8. јануар 1869).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 171,
+        "source_end_line": 171,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Svetozar Miletić"
@@ -1860,6 +1980,9 @@
         "source_sha256": "9082bef52a6a18205074297352cf36d414f1d8d74ca5adbec097178cf407f76c",
         "source_url": "https://archive.org/details/govoriilanci0000cvij",
         "source_edition": "Јован Цвијић, Предавање, Народна скупштина, Београд, 26. марта 1922, објављено у Просветиној библиотеци, Сарајево 1922; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 145–164.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Cvijić"
@@ -1881,6 +2004,9 @@
         "source_sha256": "0db0f1f6f7be2494765cb7fab5fd8205dd57831eb90e3e0485b21a93d5543be3",
         "source_url": "https://archive.org/details/govoriilanci0000cvij",
         "source_edition": "Јован Цвијић, Срђ, Дубровник, 1907; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 57–63.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Cvijić"
@@ -1902,6 +2028,9 @@
         "source_sha256": "14717007132ef3e1f74ab99f598f946931fe4e42f7338ea4724981ed0e069537",
         "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-5-godina-19303.pdf#page=19",
         "source_edition": "Гласник Етнографског музеја у Београду, књ. 5 (1930), стр. 1–5",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Erdeljanović"
@@ -1914,6 +2043,9 @@
         "source_sha256": "7156401a982f95a4ecf152b2af7e0429d5cc8ef61f32c90f22394c971e10f79b",
         "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=48",
         "source_edition": "Гласник Етнографског музеја у Београду, књ. 1 (1926), стр. 45–53",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 32,
+        "source_end_line": 32,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Tihomir Đorđević"
@@ -1935,6 +2067,9 @@
         "source_sha256": "e191327d830b66e774f52ff4649fb54ca67b58e9b66b6787d9de71fed654afa6",
         "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=57",
         "source_edition": "Гласник Етнографског музеја у Београду, књ. 1 (1926), стр. 54–56",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Erdeljanović"
@@ -1947,6 +2082,9 @@
         "source_sha256": "bb75b3407acf4aea0a962c1cebb1adc76e37e51c6b41cdda6718fdbedc899128",
         "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=83",
         "source_edition": "Гласник Етнографског музеја у Београду, књ. 2 (1927), стр. 81–82",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Tihomir Đorđević"
@@ -1968,6 +2106,9 @@
         "source_sha256": "67a5591c2e9155cc18b36e7a158afdfeeb313a2cafeb0fe0de84d3dc29972fc5",
         "source_url": "https://velikirat.nb.rs/items/show/1179",
         "source_edition": "The Geographical Review, vol. 5, no. 6 (June 1918), pp. 470–482",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "serbian-translation",
         "original_language": "en",
         "bibliographic_author": "Jovan Cvijić"
@@ -1989,6 +2130,9 @@
         "source_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
         "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
         "source_edition": "Веселин Чајкановић, Студије из религије и фолклора, Српски етнографски зборник XXXI, Београд, 1924, стр. 1–24 и напомене стр. 169–171.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Veselin Čajkanović"
@@ -2010,6 +2154,9 @@
         "source_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
         "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
         "source_edition": "Веселин Чајкановић, Студије из религије и фолклора, Српски етнографски зборник XXXI, Београд, 1924, стр. 1–24 и напомене стр. 169–171.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 33,
+        "source_end_line": 33,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Veselin Čajkanović"
@@ -2031,6 +2178,9 @@
         "source_sha256": "b6e59af2bf822febde3314f7c70db1f86befa2133c4a43573c71f8bbe8ec12ed",
         "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
         "source_edition": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 30,
+        "source_end_line": 81,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Veselin Čajkanović"
@@ -2052,6 +2202,9 @@
         "source_sha256": "25ffa2fc9675b285bc1788da7f6b909b49ab48b157c186788b7c88a3f02f81d5",
         "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
         "source_edition": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 40,
+        "source_end_line": 92,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Veselin Čajkanović"
@@ -2073,6 +2226,9 @@
         "source_sha256": "9cc9470230b613e7df96ffa884737498e7c098db253f014cb22e9a5abee40738",
         "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
         "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, str. 25–42, 172–173, 180 (ispravka).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 57,
+        "source_end_line": 57,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Veselin Čajkanović"
@@ -2094,6 +2250,9 @@
         "source_sha256": "cc0da19695a9ff31d47ba031541b2e9b67635cfd4b065d55fbf9fd0eb8f2dfa4",
         "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
         "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, str. 85–98, 175–176.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Veselin Čajkanović"
@@ -2115,6 +2274,9 @@
         "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
         "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
         "source_edition": "Дело, књ. 30, стр. 96–110",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
@@ -2136,6 +2298,9 @@
         "source_sha256": "5ae3890b770b1554f997b9fab104e9090977a6c76fd2cdc9c4bb2c8a06a578f6",
         "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/13.pdf",
         "source_edition": "Revue générale des sciences pures et appliquées, t. 33, no. 13 (15 July 1922), pp. 401–402.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 15,
+        "source_end_line": 15,
         "source_role": "serbian-translation",
         "original_language": "fr",
         "bibliographic_author": "Branislav Petronijević"
@@ -2157,6 +2322,9 @@
         "source_sha256": "3de58d95f954581ff1b0062831da07a45da2b307f25bbf416481cd03f83328f9",
         "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/05.pdf",
         "source_edition": "Kant-Studien 13, nos. 1–3 (1908), pp. 158–159, Selbstanzeigen.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 9,
+        "source_end_line": 9,
         "source_role": "serbian-translation",
         "original_language": "de",
         "bibliographic_author": "Branislav Petronijević"
@@ -2178,6 +2346,9 @@
         "source_sha256": "5ae3890b770b1554f997b9fab104e9090977a6c76fd2cdc9c4bb2c8a06a578f6",
         "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/13.pdf",
         "source_edition": "Revue générale des sciences pures et appliquées, t. 33, no. 13 (15 July 1922), pp. 401–402.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 11,
+        "source_end_line": 11,
         "source_role": "serbian-translation",
         "original_language": "fr",
         "bibliographic_author": "Branislav Petronijević"
@@ -2190,6 +2361,9 @@
         "source_sha256": "d0b5382f21ebc8f6797ebdcbc0242956a125b8cad80a16962ec682e12c1f63c6",
         "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/74827",
         "source_edition": "Београд: Српска књижевна задруга, Државна штампарија Краљевине Србије, 1895.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 299,
+        "source_end_line": 299,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Đorđe Stanojević"
@@ -2211,6 +2385,9 @@
         "source_sha256": "3ba5aab25ddf6fd2c7050b65d7cdd0f325a07b57e765bd4651fd9ab412aadfbf",
         "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
         "source_edition": "Метафоре и алегорије, 1997, PDF str. 127–139.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 23,
+        "source_end_line": 51,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Mihailo Petrović Alas"
@@ -2232,6 +2409,9 @@
         "source_sha256": "fbc848a09982a7523dcf4071598508296e23f0c3e50accd88d5eb9814c340b85",
         "source_url": "https://www.numdam.org/item/NAM_1919_4_19__281_0/",
         "source_edition": "Михаило Петровић Алас, Théorème général sur les équations algébriques, Nouvelles annales de mathématiques, 4e série, t. 19 (August 1919), pp. 281–284.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
         "source_role": "serbian-translation",
         "original_language": "fr",
         "bibliographic_author": "Mihailo Petrović Alas"
@@ -2253,6 +2433,9 @@
         "source_sha256": "dc04ef8d427773c3a6f17c352b9cf1c86c5a0f1c98882e4ca35adca7c330b3fe",
         "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/63.pdf",
         "source_edition": "Споменица педесетогодишњице професорског рада С. М. Лозанића, Београд, Будућност, 1922, стр. 287–294.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
@@ -2274,6 +2457,9 @@
         "source_sha256": "79e340dfe8a12d6380bfe4738c3815e9cf0d2bba8538e984703c5593c71a55c3",
         "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/68.pdf",
         "source_edition": "Женски покрет, год. IV, св. 9 и 10 (новембар и децембар 1923), стр. 385–387.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
@@ -2295,6 +2481,9 @@
         "source_sha256": "c63e96ee4260bb9666f20c54e79fe613f52ac606bba86342fd1a7b3146b4288e",
         "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/22.pdf",
         "source_edition": "Летопис Матице српске, год. 101, књ. 313, св. 1–3 (1927), стр. 211–215.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
@@ -2307,6 +2496,9 @@
         "source_sha256": "d3621dc1654cd227a364a5b59fccfae065be3dc3df4fbc76ba8bea83dbc81916",
         "source_url": "https://archive.org/details/jstor-1623596",
         "source_edition": "М. И. Пупин, Science, New Series, vol. 3, no. 59, 14 February 1896, pp. 231–235, Plate III, Fig. 1.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
         "source_role": "serbian-translation",
         "original_language": "en",
         "bibliographic_author": "Mihajlo Pupin"
@@ -2328,6 +2520,9 @@
         "source_sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
         "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
         "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 7–11",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
@@ -2340,6 +2535,9 @@
         "source_sha256": "0db0f1f6f7be2494765cb7fab5fd8205dd57831eb90e3e0485b21a93d5543be3",
         "source_url": "https://archive.org/details/govoriilanci0000cvij",
         "source_edition": "Јован Цвијић, Срђ, Дубровник, 1907; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 57–63.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Cvijić"
@@ -2361,6 +2559,9 @@
         "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
         "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
         "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
@@ -2382,6 +2583,9 @@
         "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
         "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
         "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
@@ -2394,6 +2598,9 @@
         "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
         "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
         "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 314,
+        "source_end_line": 315,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Božidar Knežević"
@@ -2415,6 +2622,9 @@
         "source_sha256": "76747e976d5e2652a3c7fbede1cdabbe75f368db9e6b61538889eaf9aeeee728",
         "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04#page/113/mode/1up",
         "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4 (1914), стр. 211–212.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Cvijić"
@@ -2427,6 +2637,9 @@
         "source_sha256": "eda490661df006122c32a9c5c60c8960e4702b1dba9e7c6899214d0e2e22c3fb",
         "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04?pageIndex=00114",
         "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4, април 1914, стр. 212–214",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 15,
+        "source_end_line": 15,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Rista T. Nikolić"
@@ -2448,6 +2661,9 @@
         "source_sha256": "eda490661df006122c32a9c5c60c8960e4702b1dba9e7c6899214d0e2e22c3fb",
         "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04?pageIndex=00114",
         "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4, април 1914, стр. 212–214",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Rista T. Nikolić"
@@ -2460,6 +2676,9 @@
         "source_sha256": "76747e976d5e2652a3c7fbede1cdabbe75f368db9e6b61538889eaf9aeeee728",
         "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04#page/113/mode/1up",
         "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4 (1914), стр. 211–212.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Cvijić"
@@ -2481,6 +2700,9 @@
         "source_sha256": "57f87cb4d2b07d68364a473b446740e7c3ea82c8c5aba4e4d4396a60ef4fb64e",
         "source_url": "https://archive.org/details/annalesdegeograp0018lgal/page/n410/mode/1up",
         "source_edition": "Annales de géographie, XVIII, no 102, 15 novembre 1909, pp. 385–389",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 19,
+        "source_end_line": 19,
         "source_role": "serbian-translation",
         "original_language": "fr",
         "bibliographic_author": "Jovan Cvijić"
@@ -2502,6 +2724,9 @@
         "source_sha256": "6cd9a8e2a1ea08a6eb48be7cf15888272ad712c44dbd785369da556b15af6657",
         "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00063",
         "source_edition": "Гласник Српског географског друштва, св. 1 (1912), стр. 110–112",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 9,
+        "source_end_line": 9,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jevto Dedijer"
@@ -2514,6 +2739,9 @@
         "source_sha256": "6e155ecd277fe7f352c5bea286feba090c089a06da8c749d5c9acd43197cc903",
         "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04#page/116/mode/1up",
         "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4 (1914), стр. 215–218.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Cvijić"
@@ -2535,6 +2763,9 @@
         "source_sha256": "e9d8443eaeb64e434289c6e996def0ea01db5298b779707a33ec85c7d59405ff",
         "source_url": "https://www.digitalna.resavskabiblioteka.rs/index.php/items/show/1019",
         "source_edition": "Јован Жујовић, Камено доба. Београд: Српска књижевна задруга, 1893, 207 стр. Препис: Distributed Proofreaders Europe, пројекат Растко; обрада Никола Смоленски.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 143,
+        "source_end_line": 143,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Žujović"
@@ -2556,6 +2787,9 @@
         "source_sha256": "d0b5382f21ebc8f6797ebdcbc0242956a125b8cad80a16962ec682e12c1f63c6",
         "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/74827",
         "source_edition": "Београд: Српска књижевна задруга, Државна штампарија Краљевине Србије, 1895.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 447,
+        "source_end_line": 447,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Đorđe Stanojević"
@@ -2577,6 +2811,9 @@
         "source_sha256": "1fd4cac061f24a6af8e15aa08e7c06899a85ef0ae4379348debca627333e7f54",
         "source_url": "https://en.wikisource.org/wiki/The_Losses_Due_to_Hysteresis_in_Transformers",
         "source_edition": "Nikola Tesla, The Losses Due to Hysteresis in Transformers. The Electrical Engineer (New York), 9 April 1890, p. 221.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
         "source_role": "serbian-translation",
         "original_language": "en",
         "bibliographic_author": "Nikola Tesla"
@@ -2598,6 +2835,9 @@
         "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
         "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
         "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
@@ -2619,6 +2859,9 @@
         "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
         "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
         "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 35,
+        "source_end_line": 35,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
@@ -2640,6 +2883,9 @@
         "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
         "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
         "source_edition": "Време, 26. април 1924. Стр. 24.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 8,
+        "source_end_line": 8,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Anica Savić Rebac"
@@ -2661,6 +2907,9 @@
         "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
         "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
         "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 199,
+        "source_end_line": 200,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Božidar Knežević"
@@ -2682,6 +2931,9 @@
         "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
         "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
         "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 31,
+        "source_end_line": 31,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
@@ -2703,6 +2955,9 @@
         "source_sha256": "f13cd367b3f7bcd4c534d70df2293eb49490d395ff95d3cce8e7a9fc3cf77da9",
         "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49747",
         "source_edition": "Никодим Милаш, Застарјелост у црквеном казненом праву. Задар, 1910.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Nikodim Milaš"
@@ -2724,9 +2979,1932 @@
         "source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22",
         "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/140456",
         "source_edition": "Павле Чубровић, Земљораднички кредити. Живот и рад, год. I, књ. I, св. 1, 1928, стр. 6–9.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Pavle Čubrović"
+      }
+    ]
+  },
+  {
+    "id": "lirizam",
+    "label_sr": "Lirizam",
+    "label_en": "Lyricism",
+    "definition_sr": "Pesnički izraz u kome preovlađuju osećanja i subjektivni doživljaj.",
+    "definition_en": "Poetic expression in which feeling and subjective experience predominate.",
+    "evidence": [
+      {
+        "work_id": "T014",
+        "quote_sr": "Под лирском песмом уредник је разумевао песму у којој преовлађује осећање, или га у њој довољно има да је разликује од чисто описних, дидактичних и приповедних песама, хладнијих, нижих у тону.",
+        "paragraph_id_sr": "p-a43e7877fd5ddf17-1",
+        "source_path": "corpus/sr_reading/T014.txt",
+        "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+        "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 11,
+        "source_end_line": 11,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Bogdan Popović"
+      }
+    ]
+  },
+  {
+    "id": "balada",
+    "label_sr": "Balada",
+    "label_en": "Ballad",
+    "definition_sr": "Pesnička vrsta koja pripoveda događaj, često preplićući lirske i dramske elemente.",
+    "definition_en": "A poetic genre narrating an event, often interweaving lyric and dramatic elements.",
+    "evidence": [
+      {
+        "work_id": "T014",
+        "quote_sr": "Према томе, баладе, сатиричне, хумористичне, политичке и пригодне песме нису ушле у збирку.",
+        "paragraph_id_sr": "p-a43e7877fd5ddf17-1",
+        "source_path": "corpus/sr_reading/T014.txt",
+        "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+        "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 11,
+        "source_end_line": 11,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Bogdan Popović"
+      }
+    ]
+  },
+  {
+    "id": "strofa",
+    "label_sr": "Strofa",
+    "label_en": "Stanza",
+    "definition_sr": "Formalna celina od više stihova koja se može ponavljati kroz pesmu.",
+    "definition_en": "A formal unit of multiple verse lines which may recur throughout a poem.",
+    "evidence": [
+      {
+        "work_id": "T036",
+        "quote_sr": "Ракић је унео у српску књижевност једну стару строфу из песника Средњег Века и из Обнове, врсту rondel, коју су песници ХIХ века модернизовали, и дао њене типске обрасце:",
+        "paragraph_id_sr": "p-47d21045d9e82920-1",
+        "source_path": "corpus/sr/T036.txt",
+        "source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+        "source_edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 134,
+        "source_end_line": 134,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "diktija",
+    "label_sr": "Dikcija",
+    "label_en": "Diction",
+    "definition_sr": "Izbor i oblikovanje reči u izrazu, naročito pesničkom.",
+    "definition_en": "The choice and formation of words in expression, especially in poetry.",
+    "evidence": [
+      {
+        "work_id": "T014",
+        "quote_sr": "Бранко Радичевић, са својим простим, „примитивним“ песништвом, својим полу народним полу уметничким темама и дикцијом, почиње коло, наслањајући се на народно лирско песништво.",
+        "paragraph_id_sr": "p-73f3ae1ac466f769-1",
+        "source_path": "corpus/sr_reading/T014.txt",
+        "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+        "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Bogdan Popović"
+      }
+    ]
+  },
+  {
+    "id": "stil",
+    "label_sr": "Stil",
+    "label_en": "Style",
+    "definition_sr": "Prepoznatljiv način jezičkog i umetničkog izražavanja.",
+    "definition_en": "A distinctive manner of linguistic and artistic expression.",
+    "evidence": [
+      {
+        "work_id": "T014",
+        "quote_sr": "Најзад поколебаност, узнемиреност, иронија, сумња, песимизам (уз афирмацију живота), фамилиарност, нешто анархије, сувише отворене личне исповести, у стилу неправилном и мутном, често сплетеном, у облику разлабављеном; „сецесија“ и декадентизам, али са клицама обнове у себи.",
+        "paragraph_id_sr": "p-73f3ae1ac466f769-1",
+        "source_path": "corpus/sr_reading/T014.txt",
+        "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+        "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Bogdan Popović"
+      }
+    ]
+  },
+  {
+    "id": "ritam",
+    "label_sr": "Ritam",
+    "label_en": "Rhythm",
+    "definition_sr": "Raspored ponavljanja, akcenata ili pokreta koji oblikuje tok izraza.",
+    "definition_en": "The arrangement of recurrences, stresses or movements that shapes the flow of expression.",
+    "evidence": [
+      {
+        "work_id": "T052",
+        "quote_sr": "Све, што је он отуда изнео јесу појмови, слике и представе – а ритам, који има то све да веже, механизам, који треба све то да покреће, није из тог специфичног света, већ је динамизам лично Золин.",
+        "paragraph_id_sr": "p-88140bee2923bb78-1",
+        "source_path": "corpus/sr/T052.txt",
+        "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%B5%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D1%88%D0%BA%D0%BE%D0%BB%D0%B5",
+        "source_edition": "Прогрес: независан политички дневник, 22. септембар 1920. стр. 3-4. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3. | Прогрес: независан политички дневник, 17. октобар 1920. стр. 2-4. | Прогрес: независан политички дневник, 20. октобар 1920. стр. 2-3. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 226,
+        "source_end_line": 226,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Stanislav Vinaver"
+      }
+    ]
+  },
+  {
+    "id": "simbol",
+    "label_sr": "Simbol",
+    "label_en": "Symbol",
+    "definition_sr": "Znak, slika ili motiv koji upućuje na širi smisao od svog neposrednog značenja.",
+    "definition_en": "A sign, image or motif pointing to a meaning broader than its immediate sense.",
+    "evidence": [
+      {
+        "work_id": "T052",
+        "quote_sr": "Ибзен је проналазио карактеристичан симбол и удубљавао се у њ, а смисао, живот, илузија, драматичност – све је то долазило само по себи.",
+        "paragraph_id_sr": "p-2ffdfaec5d111a00-1",
+        "source_path": "corpus/sr/T052.txt",
+        "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%B5%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D1%88%D0%BA%D0%BE%D0%BB%D0%B5",
+        "source_edition": "Прогрес: независан политички дневник, 22. септембар 1920. стр. 3-4. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3. | Прогрес: независан политички дневник, 17. октобар 1920. стр. 2-4. | Прогрес: независан политички дневник, 20. октобар 1920. стр. 2-3. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 174,
+        "source_end_line": 174,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Stanislav Vinaver"
+      }
+    ]
+  },
+  {
+    "id": "knjizevni-kanon",
+    "label_sr": "Književni kanon",
+    "label_en": "Literary canon",
+    "definition_sr": "Skup dela ili autora kojima se u književnoj tradiciji pripisuje uzoran značaj; podložan preispitivanju.",
+    "definition_en": "A body of works or authors granted exemplary status in literary tradition, subject to reassessment.",
+    "evidence": [
+      {
+        "work_id": "T034",
+        "quote_sr": "Разлог догматичара да се књижевни укус не мења, да је оно што је било лепо пре две хиљаде година лепо и данас, да је вредност класичних писаца освештана вековима дивљења у свима расама, и на свима местима, тај разлог исто толико вреди колико и тврђења теолога, у побијању еволуционе теорије, да су кокоши на египатским обелисцима од пре три хиљаде година исте онакве какве су и данас.",
+        "paragraph_id_sr": "p-721bea56b55b57fc-1",
+        "source_path": "corpus/sr_reading/T034.txt",
+        "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
+        "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 41,
+        "source_end_line": 41,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "emocija",
+    "label_sr": "Emocija",
+    "label_en": "Emotion",
+    "definition_sr": "Osećajni doživljaj kao element ljudskog iskustva i umetničkog stvaranja.",
+    "definition_en": "An affective experience as an element of human experience and artistic creation.",
+    "evidence": [
+      {
+        "work_id": "T127",
+        "quote_sr": "Чудесно је како он цео свој унутарњи живот транспонује у сферу лепоте, како се у њу без остатка уливају струје његових најдубљих осећања, еротских и космичких.",
+        "paragraph_id_sr": "p-339f1a345568332e-1",
+        "source_path": "corpus/sr/T127.txt",
+        "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+        "source_edition": "Време, 26. април 1924. Стр. 24.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Anica Savić Rebac"
+      }
+    ]
+  },
+  {
+    "id": "erotika",
+    "label_sr": "Erotika",
+    "label_en": "Erotic sensibility",
+    "definition_sr": "U književnosti, tematizovanje ljubavne žudnje, telesnosti i intimnosti.",
+    "definition_en": "In literature, the treatment of desire, corporeality and intimacy.",
+    "evidence": [
+      {
+        "work_id": "T127",
+        "quote_sr": "Но иако је Дучићева еротика непрекидно таласање осећања, она не улази у космос као јединствен сан.",
+        "paragraph_id_sr": "p-e176204e173d2a4b-1",
+        "source_path": "corpus/sr/T127.txt",
+        "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+        "source_edition": "Време, 26. април 1924. Стр. 24.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 12,
+        "source_end_line": 12,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Anica Savić Rebac"
+      }
+    ]
+  },
+  {
+    "id": "senzualnost",
+    "label_sr": "Senzualnost",
+    "label_en": "Sensuality",
+    "definition_sr": "Svojstvo izraza povezanog sa čulnim doživljajem i osećajnom snagom.",
+    "definition_en": "A quality of expression associated with sensuous experience and affective force.",
+    "evidence": [
+      {
+        "work_id": "T127",
+        "quote_sr": "Празна формална лепота уопште не постоји, то није лепота; уметничког значаја има једино транспоновање душевних садржаја у сферу сензуалне лепоте.",
+        "paragraph_id_sr": "p-339f1a345568332e-1",
+        "source_path": "corpus/sr/T127.txt",
+        "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+        "source_edition": "Време, 26. април 1924. Стр. 24.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Anica Savić Rebac"
+      }
+    ]
+  },
+  {
+    "id": "diletantizam",
+    "label_sr": "Diletantizam",
+    "label_en": "Dilettantism",
+    "definition_sr": "Površno ili nestručno bavljenje delatnošću, ovde književnošću.",
+    "definition_en": "A superficial or unskilled engagement in an activity, here literature.",
+    "evidence": [
+      {
+        "work_id": "T385",
+        "quote_sr": "U takom stanju stvari, lako je shvatiti da književnost ne može da bude prosta razbibriga za dokone čitaoce, ili neka vrsta diletantizma za ljude pismene.",
+        "paragraph_id_sr": "p-14fbef54fe4b3753-1",
+        "source_path": "corpus/sr/T385.txt",
+        "source_sha256": "3f41acebfe812a6a7a077aed7b069ebefb67f183cd3773eb972b07cc74c4f797",
+        "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
+        "source_edition": "Marko Car, Nacionalni duh u literaturi i umjetnosti, Rijeka: G. Trbojević, 1914, str. 3–20.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 44,
+        "source_end_line": 44,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Marko Car"
+      }
+    ]
+  },
+  {
+    "id": "romantizam",
+    "label_sr": "Romantizam",
+    "label_en": "Romanticism",
+    "definition_sr": "Književni i umetnički pokret koji naglašava imaginaciju, osećanje, pojedinca i nacionalnu ili istorijsku prošlost.",
+    "definition_en": "A literary and artistic movement emphasizing imagination, feeling, the individual and the national or historical past.",
+    "evidence": [
+      {
+        "work_id": "T036",
+        "quote_sr": "Наши романтичари имали су за музу или белу Равијојлу Вилу, која гони облаке и натпева се са јунацима у гори зеленој, или смерну Косовку Девојку која на бојном пољу пребира рањенике и рида над пропалим царством; код наших модерних, код Јована Дучића, муза је „бледо, тихо девојче што снева”; — муза Г.",
+        "paragraph_id_sr": "p-082e3f7a354ac260-1",
+        "source_path": "corpus/sr/T036.txt",
+        "source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+        "source_edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 29,
+        "source_end_line": 29,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "dekadencija",
+    "label_sr": "Dekadencija",
+    "label_en": "Decadence",
+    "definition_sr": "Pojam pozne esteticističke i fin-de-siècle poetike, često povezan sa osećanjem krize i propadanja.",
+    "definition_en": "A notion in late aestheticist and fin-de-siècle poetics, often associated with a sense of crisis and decline.",
+    "evidence": [
+      {
+        "work_id": "T014",
+        "quote_sr": "Најзад поколебаност, узнемиреност, иронија, сумња, песимизам (уз афирмацију живота), фамилиарност, нешто анархије, сувише отворене личне исповести, у стилу неправилном и мутном, често сплетеном, у облику разлабављеном; „сецесија“ и декадентизам, али са клицама обнове у себи.",
+        "paragraph_id_sr": "p-73f3ae1ac466f769-1",
+        "source_path": "corpus/sr_reading/T014.txt",
+        "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+        "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Bogdan Popović"
+      }
+    ]
+  },
+  {
+    "id": "knjizevni-uticaj",
+    "label_sr": "Književni uticaj",
+    "label_en": "Literary influence",
+    "definition_sr": "Odnos u kome književni postupci, ideje ili dela utiču na druge autore i književne sredine.",
+    "definition_en": "A relation in which literary practices, ideas or works influence other authors and literary communities.",
+    "evidence": [
+      {
+        "work_id": "T125",
+        "quote_sr": "Од Гетеа, у најмању руку, па до данашњих модерниста утицај духовни, у књижевности најочевидније стоји као манифестни доказ да се данас већма него икада у врховима постигао споразум на утврђивању општих критеријума и утврђивању општих вредности.",
+        "paragraph_id_sr": "p-c404139fcb9e64c1-1",
+        "source_path": "corpus/sr/T125.txt",
+        "source_sha256": "0b85a31ab4df3fe1571bb1aa204b259c134fe81ac80403c36091253441072a4f",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9A%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%B7%D0%B0%D0%BC",
+        "source_edition": "Политика, 30. новембар 1928. Бр. 3795. Стр. 8.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Dučić"
+      }
+    ]
+  },
+  {
+    "id": "publika",
+    "label_sr": "Književna publika",
+    "label_en": "Literary audience",
+    "definition_sr": "Skup čitalaca kojem se književno delo obraća i koji ga prima.",
+    "definition_en": "The body of readers to whom a literary work is addressed and who receive it.",
+    "evidence": [
+      {
+        "work_id": "T122",
+        "quote_sr": "Последње године нашег књижевног живота представљају једну нову периоду, не по броју нових писаца и нових дела, него по чудном односу који је наступио одједном између писаца и између читалаца: остали су стари писци а дошли су нови читаоци.",
+        "paragraph_id_sr": "p-d77614c9434a5ce0-1",
+        "source_path": "corpus/sr_reading/T122.txt",
+        "source_sha256": "62bb3c107c06bc9a140dcfee1344db601f22489c65113a98a02ddccb522bdbb5",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1908-04-26",
+        "source_edition": "Politika, br. 1535, 26. april 1908, str. 3.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Dučić"
+      }
+    ]
+  },
+  {
+    "id": "glas",
+    "label_sr": "Glas (fonetika)",
+    "label_en": "Speech sound",
+    "definition_sr": "Osnovna jedinica izgovorenog govora kao predmet fonetike.",
+    "definition_en": "A basic unit of spoken speech studied in phonetics.",
+    "evidence": [
+      {
+        "work_id": "T002",
+        "quote_sr": "2) Тако исто има у Славенском језику гласова, којије Српски језик нема: а кад нема гласова, не требају му ни слова: а) ѡ ми друкчије не можемо изговорити, него као о, а Пољаци и Крањци имају друкчији глас за ѡ, и зато сваки зна без икакве науке, ђе га треба писати.",
+        "paragraph_id_sr": "p-f6fd0a40bd47d330-1",
+        "source_path": "corpus/sr_reading/T002.txt",
+        "source_sha256": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
+        "source_url": "https://archive.org/details/skupljenigramati01karauoft",
+        "source_edition": "Skupljeni gramatički i polemički spisi II, 1894–1895, str. 3–26; Srpski rječnik, 1818 (uporedni izvor).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 121,
+        "source_end_line": 121,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Vuk Stefanović Karadžić"
+      }
+    ]
+  },
+  {
+    "id": "azbuka",
+    "label_sr": "Azbuka",
+    "label_en": "Alphabet",
+    "definition_sr": "Uređen skup slovnih znakova kojima se beleže glasovi jezika.",
+    "definition_en": "An ordered set of letters used to represent the sounds of a language.",
+    "evidence": [
+      {
+        "work_id": "T466",
+        "quote_sr": "Заисто, кад би тако 2, 3, 4, --- и више гласчитьа све у едан посѣбни знак, морала би азбука на конац, као што веть дѣйствително код Синеза бива, на сметню и пакост кньижества потежити.",
+        "paragraph_id_sr": "p-9347bae5a610b58e-1",
+        "source_path": "corpus/sr/T466.txt",
+        "source_sha256": "1c123d78f98c36d71be97b6abe3cbda4cf32290be2702ca19bec7fa00d6c804e",
+        "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/4107",
+        "source_edition": "У Будиму граду: Писменама Краљевскога свеучилишта венгерскога, 1810.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 19,
+        "source_end_line": 19,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Sava Mrkalj"
+      }
+    ]
+  },
+  {
+    "id": "koren-reci",
+    "label_sr": "Koren reči",
+    "label_en": "Word root",
+    "definition_sr": "Nosilac osnovnog leksičkog značenja reči; istorijski pokušaji utvrđivanja korena mogu se razlikovati od savremenih.",
+    "definition_en": "The bearer of the basic lexical meaning of a word; historical proposals for roots may differ from modern accounts.",
+    "evidence": [
+      {
+        "work_id": "T005",
+        "quote_sr": "Првобытный нѣнъ коренъ єсть Кън или Кнъ, коє се при постепенномъ єзыка развіянію изобразило у Кон, и већъ као коренъ добыло своє постоянно значенѣ, коє се у различитомъ виду и данъ данышній у єзыку нашемъ задржало.",
+        "paragraph_id_sr": "p-eefa17844ddf04af-1",
+        "source_path": "corpus/sr_reading/T005.txt",
+        "source_sha256": "400fc151f1d2418d7ce682b2464472c6152ba09a540ce0da46af836df98f9e6d",
+        "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1142",
+        "source_edition": "Sitnice jezikoslovne I, 1837, str. 3–15 i moto; Biblioteka Matice srpske.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 15,
+        "source_end_line": 15,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Hadžić"
+      }
+    ]
+  },
+  {
+    "id": "toponim",
+    "label_sr": "Toponim",
+    "label_en": "Place-name",
+    "definition_sr": "Ime geografskog objekta ili područja.",
+    "definition_en": "The name of a geographical feature or area.",
+    "evidence": [
+      {
+        "work_id": "T283",
+        "quote_sr": "Сва имена река и потока писац је поделио у 15 одељака.",
+        "paragraph_id_sr": "p-8e22a5f4c968f778-1",
+        "source_path": "corpus/sr/T283.txt",
+        "source_sha256": "7c15fbfad908540a0c8f7b73ff7d107ef340c269bcd35ec1263e79b32faf5605",
+        "source_url": "https://archive.org/details/govoriilanci0000cvij/page/97/mode/2up",
+        "source_edition": "Јован Цвијић, Говори и чланци, књ. IV, Београд, 1923, стр. 97–100; ауторово упућивање: „Из Прегледа Геоградске Литературе за 1894. г.“ Предметни преглед за 1894. објављен 1895.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "geografska-terminologija",
+    "label_sr": "Geografska terminologija",
+    "label_en": "Geographical terminology",
+    "definition_sr": "Sistem stručnih naziva za geografske pojave, objekte i procese.",
+    "definition_en": "The system of technical terms for geographical phenomena, features and processes.",
+    "evidence": [
+      {
+        "work_id": "T284",
+        "quote_sr": "Уредништво „Nastavnog Vjesnika“ постакло је хрватске наставнике на рад о научној терминологији за средње школе; тим поводом су штампана и два горња чланка о географској терминологији.",
+        "paragraph_id_sr": "p-7136ed27cba07e91-1",
+        "source_path": "corpus/sr/T284.txt",
+        "source_sha256": "0f1a229fce18115fb619e290ae83d6e8a61a0ebe1d7ff67e2e1530efe76cbe89",
+        "source_url": "https://archive.org/details/govoriilanci0000cvij/page/91/mode/2up",
+        "source_edition": "Јован Цвијић, Говори и чланци, књ. IV, Београд, 1923, стр. 91–96; ауторово упућивање: Преглед Геогр. Литературе о Балканском Полуострву, 1895–1897, с. 34–36 (1897).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 8,
+        "source_end_line": 8,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "rukopis",
+    "label_sr": "Rukopis",
+    "label_en": "Manuscript",
+    "definition_sr": "Ručno ispisani tekst kao fizički dokument i izvor za filološko ili istorijsko proučavanje.",
+    "definition_en": "A handwritten text as a physical document and source for philological or historical study.",
+    "evidence": [
+      {
+        "work_id": "T485",
+        "quote_sr": "За сразмерно кратко време скупило се у Софији, које у Народној које у Синодској Библиотеци, доста велики број рукописа, и обе те збирке ево већ имају наштампане и своје каталоге: збирку рукописа Нар.",
+        "paragraph_id_sr": "p-fb725e9826fd2bbc-1",
+        "source_path": "corpus/sr/T485.txt",
+        "source_sha256": "21044d9c5b6d7b4e4d8932ed660ec0108ceda103d5188610b7c68fe9f6e63657",
+        "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n80/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. II, св. 1 (1901-04-01), стр. 69–71.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Ljubomir Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "knjizevno-istorijski-period",
+    "label_sr": "Književnoistorijski period",
+    "label_en": "Literary period",
+    "definition_sr": "Razdoblje književne istorije određeno zajedničkim obeležjima razvoja.",
+    "definition_en": "A period of literary history distinguished by common features of development.",
+    "evidence": [
+      {
+        "work_id": "T266",
+        "quote_sr": "Како ћемо поделити нашу књижевност на\nпериоде?",
+        "paragraph_id_sr": "p-c59f3ec9a2542eae-1",
+        "source_path": "corpus/sr/T266.txt",
+        "source_sha256": "0cfe0c781e4b5c7e1f73aeee5baebc7aa56e35b27fdd101435b4770c0d59a6c0",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+        "source_edition": "Из књижевности III, 1926, PDF str. 11–65.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 30,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Pavle Popović"
+      }
+    ]
+  },
+  {
+    "id": "monografija",
+    "label_sr": "Monografija",
+    "label_en": "Monograph",
+    "definition_sr": "Opsežno sistematsko istraživanje jedne teme, autora, razdoblja ili problema.",
+    "definition_en": "A substantial systematic investigation of a single topic, author, period or problem.",
+    "evidence": [
+      {
+        "work_id": "T031",
+        "quote_sr": "А они који после извесног броја година — када се буду израдиле монографије о појединим периодима, утицајима и писцима — буду понова писали историју српске књижевности, извесно ће је дати још потпунију, тачнију и бољу.",
+        "paragraph_id_sr": "p-4cf61dff9416246f-1",
+        "source_path": "corpus/sr_reading/T031.txt",
+        "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+        "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+        "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 23,
+        "source_end_line": 23,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "istorijski-determinizam",
+    "label_sr": "Istorijski determinizam",
+    "label_en": "Historical determinism",
+    "definition_sr": "Uverenje da su istorijske pojave uslovljene određenim društvenim i kulturnim okolnostima.",
+    "definition_en": "The belief that historical phenomena are conditioned by particular social and cultural circumstances.",
+    "evidence": [
+      {
+        "work_id": "T031",
+        "quote_sr": "И ја сам, схватајући књижевност као највиши израз народнога живота, у своме историјском детерминизму толико убеђен у потребу и корисност излагања културно-историјске средине, да бих томе само још више могао поклонити пажње.",
+        "paragraph_id_sr": "p-8d456d7c1076bda5-1",
+        "source_path": "corpus/sr_reading/T031.txt",
+        "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+        "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+        "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 11,
+        "source_end_line": 11,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "pozitivizam",
+    "label_sr": "Pozitivizam",
+    "label_en": "Positivism",
+    "definition_sr": "Filozofska orijentacija koja naglašava proverljivo iskustveno znanje i činjenice.",
+    "definition_en": "A philosophical orientation emphasizing verifiable empirical knowledge and facts.",
+    "evidence": [
+      {
+        "work_id": "T034",
+        "quote_sr": "Но не само да спиритуализам и веровање у слободну вољу воде у догматичну критику, Тен је доказао да се и позитивизмом може доћи до истих резултата.",
+        "paragraph_id_sr": "p-47cac806d132199a-1",
+        "source_path": "corpus/sr_reading/T034.txt",
+        "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
+        "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 27,
+        "source_end_line": 27,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "iskrenost",
+    "label_sr": "Iskrenost",
+    "label_en": "Sincerity",
+    "definition_sr": "Težnja ka istinitom izražavanju namere i odmerenoj otvorenosti prema drugima.",
+    "definition_en": "The pursuit of truthfulness in expressing intentions and measured openness toward others.",
+    "evidence": [
+      {
+        "work_id": "T089",
+        "quote_sr": "Слободно је, кад је потреба, другога погрешку показати, но са умјереностију, и за саму искрену љубов к истини.",
+        "paragraph_id_sr": "p-9aefed8765834177-1",
+        "source_path": "corpus/sr_reading/T089.txt",
+        "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
+        "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
+        "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 263,
+        "source_end_line": 263,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      }
+    ]
+  },
+  {
+    "id": "razboritost",
+    "label_sr": "Razboritost",
+    "label_en": "Prudence",
+    "definition_sr": "Sposobnost razumnog prosuđivanja i upravljanja željama i postupcima.",
+    "definition_en": "The ability to judge rationally and govern desires and actions.",
+    "evidence": [
+      {
+        "work_id": "T089",
+        "quote_sr": "Али пристојно и разумно владање и управљеније страсти и захтевања наши[х], то је и могуће и неотложно.",
+        "paragraph_id_sr": "p-4c44ad9645bf8f26-1",
+        "source_path": "corpus/sr_reading/T089.txt",
+        "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
+        "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
+        "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 33,
+        "source_end_line": 33,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      }
+    ]
+  },
+  {
+    "id": "dostojanstvo",
+    "label_sr": "Dostojanstvo",
+    "label_en": "Dignity",
+    "definition_sr": "Vrednost i samopoštovanje ličnosti; u društvenoj misli i pravo na dostojan život.",
+    "definition_en": "The worth and self-respect of a person; in social thought also the right to a dignified life.",
+    "evidence": [
+      {
+        "work_id": "T009",
+        "quote_sr": "Шта је, дакле, изазвало онај позив, и то баш у време када наш народ чињеницом, устанком у Боки показа да он много дубље и силније осећа своје човечанско достојанство него његови „осетљиви” песници?",
+        "paragraph_id_sr": "p-d1db5e0b4df21d62-1",
+        "source_path": "corpus/sr/T009.txt",
+        "source_sha256": "cc47af8cd638625db116388bdbcb1480fb520f8eecd8f9ca525735bd278c6528",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B5%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82_%D1%83_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B8%D1%98%D0%B8",
+        "source_edition": "Матица, 31. мај 1870. Број 15. Година пета, стр. 344-348.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Marković"
+      }
+    ]
+  },
+  {
+    "id": "pravednost",
+    "label_sr": "Pravednost",
+    "label_en": "Justice",
+    "definition_sr": "Načelo pravičnog postupanja i razlike između pravde i nepravde.",
+    "definition_en": "The principle of equitable treatment and the distinction between justice and injustice.",
+    "evidence": [
+      {
+        "work_id": "T473",
+        "quote_sr": "Тек од човека настају туга и бол, радост и жалост, зло и добро, истина и заблуда, правда и неправда, ропство и слобода, мора и треба.",
+        "paragraph_id_sr": "p-21bb008d2b3ea8f9-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 55,
+        "source_end_line": 56,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "moral",
+    "label_sr": "Moral",
+    "label_en": "Morality",
+    "definition_sr": "Skup načela dobra, ispravnog postupanja i dužnosti.",
+    "definition_en": "A set of principles of goodness, right conduct and duty.",
+    "evidence": [
+      {
+        "work_id": "T473",
+        "quote_sr": "Морал је слобода од свих тих спољних обзира и снага; морал је слобода од „мора“ и „може“, морал је у треба.",
+        "paragraph_id_sr": "p-474fd92adabf2a3d-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 166,
+        "source_end_line": 168,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "duznost",
+    "label_sr": "Dužnost",
+    "label_en": "Duty",
+    "definition_sr": "Obaveza koja proizlazi iz etičkog ili društvenog načela.",
+    "definition_en": "An obligation arising from an ethical or social principle.",
+    "evidence": [
+      {
+        "work_id": "T473",
+        "quote_sr": "Једина философија обичног живота јесте у томе, помирити дужност са уживањем, уживати у ономе што треба радити.",
+        "paragraph_id_sr": "p-22768e1b9d607bf9-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 263,
+        "source_end_line": 264,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "istoriografska-slucajnost",
+    "label_sr": "Slučajnost u istoriji",
+    "label_en": "Historical contingency",
+    "definition_sr": "Pitanje u kojoj meri istorijski događaji zavise od nepredvidivih okolnosti, a u kojoj od pravilnosti.",
+    "definition_en": "The question of how far historical events depend on unforeseen circumstances or regularity.",
+    "evidence": [
+      {
+        "work_id": "T473",
+        "quote_sr": "Случајност у историји значи немоћ људског мишљења, законитост у историји значи немоћ људске воље.",
+        "paragraph_id_sr": "p-ecbd4bce64554834-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 102,
+        "source_end_line": 103,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "psihologija",
+    "label_sr": "Psihologija",
+    "label_en": "Psychology",
+    "definition_sr": "Nauka o duševnim procesima, ponašanju i njihovim vezama sa telesnim procesima.",
+    "definition_en": "The study of mental processes, behaviour and their relationship to bodily processes.",
+    "evidence": [
+      {
+        "work_id": "T456",
+        "quote_sr": "Новија, тако звана физиолошка психологија, која испитује однос између тела и душе, утврдила је, да стања моје свести, према томе и моје преставе, зависе од стања мога тела, а у првом реду од стања мога нервног система (а особито централног органа његовог, мозга), али та наука јасно разликује стања свести од самих нервних процеса, који их условљавају и у души изазивају.",
+        "paragraph_id_sr": "p-b2b4096d86c6943e-1",
+        "source_path": "corpus/sr_reading/T456.txt",
+        "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+        "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "iluzija",
+    "label_sr": "Iluzija",
+    "label_en": "Illusion",
+    "definition_sr": "Obmana ili privid u doživljaju koji nije u skladu sa stvarnim okolnostima.",
+    "definition_en": "A misleading appearance or experience not corresponding to actual circumstances.",
+    "evidence": [
+      {
+        "work_id": "T456",
+        "quote_sr": "Колико ли пута сан пружа каквој бригама и патњама намученој души у сну визију среће и живота без бола: у таквим случајевима сан као да блаженим илузијама, које у себи пружа, хоће да надокнади и сувише патнички живот јаве!",
+        "paragraph_id_sr": "p-5e053fa70315f7d8-1",
+        "source_path": "corpus/sr_reading/T456.txt",
+        "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+        "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "halucinacija",
+    "label_sr": "Halucinacija",
+    "label_en": "Hallucination",
+    "definition_sr": "Doživljaj nalik opažanju koji nastaje bez odgovarajućeg spoljnog čulnog nadražaja.",
+    "definition_en": "A perception-like experience occurring without a corresponding external sensory stimulus.",
+    "evidence": [
+      {
+        "work_id": "T456",
+        "quote_sr": "Преставе сна су или чисте халуцинације или илузије.",
+        "paragraph_id_sr": "p-735a8ce93275ec27-1",
+        "source_path": "corpus/sr_reading/T456.txt",
+        "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+        "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "percepcija",
+    "label_sr": "Percepcija",
+    "label_en": "Perception",
+    "definition_sr": "Proces opažanja i oblikovanja iskustva preko čula i saznajnih funkcija.",
+    "definition_en": "The process of perceiving and structuring experience through sensory and cognitive functions.",
+    "evidence": [
+      {
+        "work_id": "T456",
+        "quote_sr": "Кад обичан човек говори о себи, онда он не мисли тиме на себе као свесно биће, као психички субјект опажања, већ мисли на своје тело, он замишља, да су његово ја и његово тело једно и исто.",
+        "paragraph_id_sr": "p-b2b4096d86c6943e-1",
+        "source_path": "corpus/sr_reading/T456.txt",
+        "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+        "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "asocijacija-ideja",
+    "label_sr": "Asocijacija ideja",
+    "label_en": "Association of ideas",
+    "definition_sr": "Povezivanje predstava i misli u svesti.",
+    "definition_en": "The linking of representations and thoughts in consciousness.",
+    "evidence": [
+      {
+        "work_id": "T456",
+        "quote_sr": "Мислилац, који има да решава какав тежак проблем, решава га често у сну, и то стога, што на јави утисци спољнег света и друге асоцијације чине те се не може сва пажња да обрати на проблем и да се изазову баш оне преставе и у оном реду, како то захтева решење датог проблема.",
+        "paragraph_id_sr": "p-a97fb3f025c47f15-1",
+        "source_path": "corpus/sr_reading/T456.txt",
+        "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+        "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 43,
+        "source_end_line": 43,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "besmrtnost",
+    "label_sr": "Besmrtnost duše",
+    "label_en": "Immortality of the soul",
+    "definition_sr": "Religijski i filozofski pojam trajanja duše posle telesne smrti.",
+    "definition_en": "A religious and philosophical notion of the soul’s persistence after bodily death.",
+    "evidence": [
+      {
+        "work_id": "T451",
+        "quote_sr": "Од великих проблема Метафизике проблем бескрајности је, поред проблема бесмртности душе, најпопуларнији проблем њен.",
+        "paragraph_id_sr": "p-d918e7b3ce9b9fff-1",
+        "source_path": "corpus/sr/T451.txt",
+        "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+        "source_edition": "Дело, књ. 30, стр. 96–110",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "metafizika",
+    "label_sr": "Metafizika",
+    "label_en": "Metaphysics",
+    "definition_sr": "Oblast filozofije koja ispituje temeljne pojmove bića, prostora, vremena i stvarnosti.",
+    "definition_en": "A branch of philosophy investigating fundamental notions of being, space, time and reality.",
+    "evidence": [
+      {
+        "work_id": "T451",
+        "quote_sr": "Од великих проблема Метафизике проблем бескрајности је, поред проблема бесмртности душе, најпопуларнији проблем њен.",
+        "paragraph_id_sr": "p-d918e7b3ce9b9fff-1",
+        "source_path": "corpus/sr/T451.txt",
+        "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+        "source_edition": "Дело, књ. 30, стр. 96–110",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "filozofija",
+    "label_sr": "Filozofija",
+    "label_en": "Philosophy",
+    "definition_sr": "Sistematsko kritičko razmatranje temeljnih pitanja stvarnosti, saznanja i vrednosti.",
+    "definition_en": "Systematic critical inquiry into fundamental questions of reality, knowledge and values.",
+    "evidence": [
+      {
+        "work_id": "T473",
+        "quote_sr": "Што је виша философија, тим више има у њој религије и појезије.",
+        "paragraph_id_sr": "p-e5ac8ff3ce44c49f-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 105,
+        "source_end_line": 106,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "opazanje",
+    "label_sr": "Opažanje",
+    "label_en": "Observation",
+    "definition_sr": "Registrovanje i praćenje pojava pomoću čula ili instrumenata.",
+    "definition_en": "The registering and monitoring of phenomena through the senses or instruments.",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "У колико је пространство веће и пружање даље онога што чулима можемо пратити, у толико су и промене, за нас као посматраче, мање и изгледа да се налазимо у једном поретку ствари, чија је стабилност готово вечита.",
+        "paragraph_id_sr": "p-0588685a516bdcc9-1",
+        "source_path": "corpus/sr/T427.txt",
+        "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "teorija",
+    "label_sr": "Teorija",
+    "label_en": "Theory",
+    "definition_sr": "Sistem pojmova i odnosa koji objašnjava pojave i omogućava zaključivanje.",
+    "definition_en": "A system of concepts and relations that explains phenomena and enables inference.",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "Предвиђање, што је основни услов за ваљаност какве теорије, заснива се на налажењу односа између просторних количина и времена.",
+        "paragraph_id_sr": "p-c0340b67d562e7d1-1",
+        "source_path": "corpus/sr/T427.txt",
+        "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 19,
+        "source_end_line": 19,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "eksperiment",
+    "label_sr": "Eksperiment",
+    "label_en": "Experiment",
+    "definition_sr": "Planski postupak kojim se pod kontrolisanim uslovima istražuje ili proverava pojava.",
+    "definition_en": "A planned procedure for investigating or testing a phenomenon under controlled conditions.",
+    "evidence": [
+      {
+        "work_id": "T426",
+        "quote_sr": "Векови, који буду дошли после нашег имаће нове методе математичке, механичке и експерименталне за проучавање појава.",
+        "paragraph_id_sr": "p-d017693bc59c8d4b-1",
+        "source_path": "corpus/sr/T426.txt",
+        "source_sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 7–11",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "ustavna-rasprava",
+    "label_sr": "Ustav",
+    "label_en": "Constitution",
+    "definition_sr": "Najviši pravni akt države i temeljni okvir njenog političkog uređenja.",
+    "definition_en": "The highest legal act and fundamental framework of a state’s political order.",
+    "evidence": [
+      {
+        "work_id": "T415",
+        "quote_sr": "Други је, да се поједина уставна питања расправљају свако за се, негледана у њиховом органском склопу.",
+        "paragraph_id_sr": "p-c4a06fc2dda98a9c-1",
+        "source_path": "corpus/sr/T415.txt",
+        "source_sha256": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
+        "source_edition": "Милан Грол, Парламентаризам и децентрализација. Српски књижевни гласник, 1. јануар 1921, стр. 49–52.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Milan Grol"
+      }
+    ]
+  },
+  {
+    "id": "podela-vlasti",
+    "label_sr": "Podela vlasti",
+    "label_en": "Separation of powers",
+    "definition_sr": "Raspodela državnih ovlašćenja među različitim organima sa međusobno utvrđenim nadležnostima.",
+    "definition_en": "The allocation of state powers among institutions with defined respective competences.",
+    "evidence": [
+      {
+        "work_id": "T415",
+        "quote_sr": "Начин на који он наглашава равноправну поделу власти између Парламента и Председника показује чак да би он можда био склон поверити том изабраном државном поглавару шири мандат но Народној Скупштини.",
+        "paragraph_id_sr": "p-5fd7ded25f80f8c8-1",
+        "source_path": "corpus/sr/T415.txt",
+        "source_sha256": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
+        "source_edition": "Милан Грол, Парламентаризам и децентрализација. Српски књижевни гласник, 1. јануар 1921, стр. 49–52.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 9,
+        "source_end_line": 9,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Milan Grol"
+      }
+    ]
+  },
+  {
+    "id": "politicka-partija",
+    "label_sr": "Politička stranka",
+    "label_en": "Political party",
+    "definition_sr": "Organizovano političko udruženje koje zastupa određeni program i teži učešću u vlasti.",
+    "definition_en": "An organized political association that represents a programme and seeks participation in governing.",
+    "evidence": [
+      {
+        "work_id": "T422",
+        "quote_sr": "Па томе полу налазимо у Угарској две велике странке: тако звану Деаковску, или владину, и опозициону, одпорну странку, која три огранка има; али који се странци ако не у путу, оно у последњој мети слажу, и кои сад настоје, да општи програм склопе.",
+        "paragraph_id_sr": "p-50a668a52215b58d-1",
+        "source_path": "corpus/sr/T422.txt",
+        "source_sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+        "source_edition": "Светозар Милетић, „Основа програма за србску либерално-опозиционо странку“, Застава, год. IV, бр. 3 (5. јануар 1869) и бр. 4 (8. јануар 1869).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 27,
+        "source_end_line": 27,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Miletić"
+      }
+    ]
+  },
+  {
+    "id": "opozicija",
+    "label_sr": "Politička opozicija",
+    "label_en": "Political opposition",
+    "definition_sr": "Političke snage koje se suprotstavljaju vlasti i zastupaju alternativne politike.",
+    "definition_en": "Political forces that oppose the governing power and advocate alternative policies.",
+    "evidence": [
+      {
+        "work_id": "T422",
+        "quote_sr": "Ми Срби имамо два главна разлога, зашто да такође на страни опозиције будемо: један је тој, што на опозицији морамо бити противу сваке владајуће странке, која нам захтеве народности наше у задовољавајућој мери не испуни, а друго, што су начела и спољашње и унутрашње политике постојеће опозиционе странке боља, либералнија, и така, да нас посредно пре до наше цели довести могу, него начела владајуће странке.",
+        "paragraph_id_sr": "p-50a668a52215b58d-1",
+        "source_path": "corpus/sr/T422.txt",
+        "source_sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+        "source_edition": "Светозар Милетић, „Основа програма за србску либерално-опозиционо странку“, Застава, год. IV, бр. 3 (5. јануар 1869) и бр. 4 (8. јануар 1869).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 27,
+        "source_end_line": 27,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Miletić"
+      }
+    ]
+  },
+  {
+    "id": "cinovnistvo",
+    "label_sr": "Činovništvo",
+    "label_en": "Civil service",
+    "definition_sr": "Službenički aparat javne uprave.",
+    "definition_en": "The body of officials in public administration.",
+    "evidence": [
+      {
+        "work_id": "T351",
+        "quote_sr": "Што се тиче специјално босанско-херцеговачког чиновништва, то оно, по досадашњем своме раду, не може тражити ни пажње, а некмоли помоћи од народног представништва.",
+        "paragraph_id_sr": "p-b463d4c7695ead61-1",
+        "source_path": "corpus/sr/T351.txt",
+        "source_sha256": "a729501d7df8beb2a22cf5f15789e86257101c0d703c7646c1e9a425a78b9892",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144411",
+        "source_edition": "Петар Кочић, Босанскохерцеговачки сабор, I заседање, XLII седница, 7. децембар 1910; Сабрана дјела, Пројекат Растко, 2002.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 9,
+        "source_end_line": 9,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
+      }
+    ]
+  },
+  {
+    "id": "birokratija",
+    "label_sr": "Birokratija",
+    "label_en": "Bureaucracy",
+    "definition_sr": "Sistem upravljanja posredstvom hijerarhijski organizovanih službenika i propisa.",
+    "definition_en": "A system of administration through hierarchically organized officials and regulations.",
+    "evidence": [
+      {
+        "work_id": "T292",
+        "quote_sr": "Тек пошто су се Турци научили од Европејаца бирократизму они су почели да уништавају општинску самоуправу.",
+        "paragraph_id_sr": "p-2b5262ddb698fc66-1",
+        "source_path": "corpus/sr_reading/T292.txt",
+        "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
+        "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+        "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 48,
+        "source_end_line": 48,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Marković"
+      }
+    ]
+  },
+  {
+    "id": "lokalna-opstina",
+    "label_sr": "Opština",
+    "label_en": "Municipality",
+    "definition_sr": "Lokalna teritorijalna zajednica kao jedinica javnog upravljanja.",
+    "definition_en": "A local territorial community as a unit of public administration.",
+    "evidence": [
+      {
+        "work_id": "T292",
+        "quote_sr": "% Још до последњег времена Турци су остављали општинама у Босни право да бирају своје учитеље и свештенике и да отварају школе.",
+        "paragraph_id_sr": "p-2b5262ddb698fc66-1",
+        "source_path": "corpus/sr_reading/T292.txt",
+        "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
+        "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+        "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 48,
+        "source_end_line": 48,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Marković"
+      }
+    ]
+  },
+  {
+    "id": "drustvena-reforma",
+    "label_sr": "Društvena reforma",
+    "label_en": "Social reform",
+    "definition_sr": "Izmena društvenih ustanova ili pravila radi rešavanja prepoznatih društvenih problema.",
+    "definition_en": "A change to social institutions or rules to address recognized social problems.",
+    "evidence": [
+      {
+        "work_id": "T191",
+        "quote_sr": "Социјалне су реформе лек са хомеопатичним дозама и остаће такве докле се год морају отимати од представника тога система, али су неопходне да задрже процес дегенерисања пролетаријата док не сазре прилика за промену система коју ће он извести.",
+        "paragraph_id_sr": "p-c211659acf303362-1",
+        "source_path": "corpus/sr/T191.txt",
+        "source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
+        "source_edition": "Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 61,
+        "source_end_line": 61,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "obavezna-nastava",
+    "label_sr": "Obavezno školovanje",
+    "label_en": "Compulsory schooling",
+    "definition_sr": "Zakonski propisana obaveza pohađanja određenog stepena osnovnog obrazovanja.",
+    "definition_en": "A legal requirement to attend a specified level of basic education.",
+    "evidence": [
+      {
+        "work_id": "T208",
+        "quote_sr": "Земаљска је влада предложила Сабору законску основу о обавезној настави.",
+        "paragraph_id_sr": "p-65437628dcf7c207-1",
+        "source_path": "corpus/sr/T208.txt",
+        "source_sha256": "6c3a1e3474abf7572daaf22ae61809749a544890305ab3e148a3d5e2b8ca3c63",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9E%D0%B1%D0%B0%D0%B2%D0%B5%D0%B7%D0%BD%D0%B0_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0_%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B0",
+        "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
+      }
+    ]
+  },
+  {
+    "id": "pismenost",
+    "label_sr": "Pismenost",
+    "label_en": "Literacy",
+    "definition_sr": "Sposobnost čitanja i pisanja, kao i njeno širenje kroz obrazovne ustanove.",
+    "definition_en": "The capacity to read and write and its dissemination through educational institutions.",
+    "evidence": [
+      {
+        "work_id": "T208",
+        "quote_sr": "Како из наведеног параграфа, тако и из осталих параграфа просвјетног одбора, кад се буду читали, опазиће господа посланици одборско становиште које иде за тим да се основна настава демократизује, да се за школу и писменост заинтересују широки слојеви народни; да у школским пословима учествују самостално, без вјечитог полицијског туторства, и мали, ситни људи из народа, дакле сам народ.",
+        "paragraph_id_sr": "p-839559f0bf7f54d5-1",
+        "source_path": "corpus/sr/T208.txt",
+        "source_sha256": "6c3a1e3474abf7572daaf22ae61809749a544890305ab3e148a3d5e2b8ca3c63",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9E%D0%B1%D0%B0%D0%B2%D0%B5%D0%B7%D0%BD%D0%B0_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0_%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B0",
+        "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 23,
+        "source_end_line": 23,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
+      }
+    ]
+  },
+  {
+    "id": "nastavni-program",
+    "label_sr": "Nastavni program",
+    "label_en": "Curriculum",
+    "definition_sr": "Planirani sadržaj i ciljevi nastave u određenom predmetu ili obrazovnom razredu.",
+    "definition_en": "The planned content and objectives of instruction in a subject or school year.",
+    "evidence": [
+      {
+        "work_id": "T399",
+        "quote_sr": "д-ра Тихомира Ђорђевића, професора университета и претседника Просветног савета, да се уведе предавање етнологије онако како смо малочас означили, а тако исто је усвојио и наставни програм из етнологије који је г.",
+        "paragraph_id_sr": "p-84f30974e6603752-1",
+        "source_path": "corpus/sr_reading/T399.txt",
+        "source_sha256": "14717007132ef3e1f74ab99f598f946931fe4e42f7338ea4724981ed0e069537",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-5-godina-19303.pdf#page=19",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 5 (1930), стр. 1–5",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Erdeljanović"
+      }
+    ]
+  },
+  {
+    "id": "univerzitet",
+    "label_sr": "Univerzitet",
+    "label_en": "University",
+    "definition_sr": "Visokoškolska i naučnoistraživačka ustanova.",
+    "definition_en": "An institution of higher education and scholarly research.",
+    "evidence": [
+      {
+        "work_id": "T389",
+        "quote_sr": "између Етнографског Музеја у Београду и нашег Университета, односно његова Етнолошког Семинара, није било никакве везе.",
+        "paragraph_id_sr": "p-4df6293d3916552f-1",
+        "source_path": "corpus/sr/T389.txt",
+        "source_sha256": "e191327d830b66e774f52ff4649fb54ca67b58e9b66b6787d9de71fed654afa6",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=57",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 1 (1926), стр. 54–56",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Erdeljanović"
+      }
+    ]
+  },
+  {
+    "id": "rad-dece",
+    "label_sr": "Dečji rad",
+    "label_en": "Child labour",
+    "definition_sr": "Rad dece, naročito njihovo angažovanje u ekonomskim delatnostima pod uslovima koji ugrožavaju razvoj.",
+    "definition_en": "Children’s labour, particularly their employment in economic activities under conditions harmful to development.",
+    "evidence": [
+      {
+        "work_id": "T190",
+        "quote_sr": "Покрет се претежно ослања на радништво које је упословано у занатској производњи која је пољуљана и разорена капиталистичком конкуренцијом, и која се одржава гладним надницама, дечјом радном снагом и бескрајно дугим радним временом.",
+        "paragraph_id_sr": "p-8620932eeee8b73e-1",
+        "source_path": "corpus/sr/T190.txt",
+        "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+        "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 23,
+        "source_end_line": 23,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "kapitalizam",
+    "label_sr": "Kapitalizam",
+    "label_en": "Capitalism",
+    "definition_sr": "Privredni sistem zasnovan na kapitalu, privatnoj svojini, tržišnoj razmeni i najamnom radu.",
+    "definition_en": "An economic system based on capital, private property, market exchange and wage labour.",
+    "evidence": [
+      {
+        "work_id": "T190",
+        "quote_sr": "Револуционисање привредних односа, које у другим земљама врши капитализам у земљи, извршено је у Србији под претежним утицајем страног капитализма.",
+        "paragraph_id_sr": "p-bf95c76dc7b94d6c-1",
+        "source_path": "corpus/sr/T190.txt",
+        "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+        "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 25,
+        "source_end_line": 25,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "trgovacka-konkurencija",
+    "label_sr": "Tržišna konkurencija",
+    "label_en": "Market competition",
+    "definition_sr": "Takmičenje nezavisnih proizvođača ili trgovaca za tržište, kupce i resurse.",
+    "definition_en": "Competition among independent producers or merchants for markets, customers and resources.",
+    "evidence": [
+      {
+        "work_id": "T190",
+        "quote_sr": "Занатлијство је прихватило мисао оснивања произвођачких задруга, као спас од странога капитализма, под чијом је конкуренцијом падало, али су оне за живота Светозарева испропадале или изгубиле задругарски карактер.",
+        "paragraph_id_sr": "p-f3f359ed89729950-1",
+        "source_path": "corpus/sr/T190.txt",
+        "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+        "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 9,
+        "source_end_line": 9,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "naturalna-privreda",
+    "label_sr": "Naturalna privreda",
+    "label_en": "Subsistence economy",
+    "definition_sr": "Privreda u kojoj se dobra pretežno proizvode za neposrednu potrošnju i razmenu u naturi.",
+    "definition_en": "An economy in which goods are produced chiefly for direct consumption and exchange in kind.",
+    "evidence": [
+      {
+        "work_id": "T190",
+        "quote_sr": "А новчана је привреда почела вршити свој утицај још пре ослобођења од Турака, а после револуције, кад је Србија дошла у већи трговачки додир са Европом и под утицајем државне порезе, она је нагло потискивала натуралну привреду, растварајући остатке првобитног комунизма.",
+        "paragraph_id_sr": "p-92ee2eb6698edc0f-1",
+        "source_path": "corpus/sr/T190.txt",
+        "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+        "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "novcana-privreda",
+    "label_sr": "Novčana privreda",
+    "label_en": "Monetary economy",
+    "definition_sr": "Privreda u kojoj novac služi kao osnovno sredstvo razmene i obračuna.",
+    "definition_en": "An economy in which money serves as the primary medium of exchange and accounting.",
+    "evidence": [
+      {
+        "work_id": "T190",
+        "quote_sr": "Задруга, као и општинска својина и остали остаци првобитног комунизма одговарали су натуралној привреди; новчана је привреда за њих што и киселина за хемијска тела.",
+        "paragraph_id_sr": "p-92ee2eb6698edc0f-1",
+        "source_path": "corpus/sr/T190.txt",
+        "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+        "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 13,
+        "source_end_line": 13,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "zelenastvo",
+    "label_sr": "Zelenaštvo",
+    "label_en": "Usury",
+    "definition_sr": "Pozajmljivanje novca pod preterano nepovoljnim i izrabljivačkim uslovima.",
+    "definition_en": "Lending money under excessively unfavourable and exploitative terms.",
+    "evidence": [
+      {
+        "work_id": "T411",
+        "quote_sr": "У тој нужди, обманут привидним спасењем, баца се он у наручје зеленаша, и банкара, који му позајмљују новац са великим интересом, и тај дуг, односно тај зајам, учињен под таквим условима, бава у економско и политичко ропство зајмо-примаоца, и као такав постане играчка и средство капиталиста банкара у њиховим разноврсним економским и политичким предузећима.",
+        "paragraph_id_sr": "p-1b1bc5e9366cef7e-1",
+        "source_path": "corpus/sr/T411.txt",
+        "source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/140456",
+        "source_edition": "Павле Чубровић, Земљораднички кредити. Живот и рад, год. I, књ. I, св. 1, 1928, стр. 6–9.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Pavle Čubrović"
+      }
+    ]
+  },
+  {
+    "id": "budzet",
+    "label_sr": "Državni budžet",
+    "label_en": "State budget",
+    "definition_sr": "Plan javnih prihoda i rashoda za određeno razdoblje.",
+    "definition_en": "A plan of public revenues and expenditures for a specified period.",
+    "evidence": [
+      {
+        "work_id": "T411",
+        "quote_sr": "Тај положај његов може се у неколико поправити једино на тај начин, ако се, било на подлози каквог већег зајма, или уношењем редовних позиција у државни буџет, оснују кредитни заводи, који ће давати земљорадницима зајмове са малим интересом.",
+        "paragraph_id_sr": "p-3f2b34510eae83d8-1",
+        "source_path": "corpus/sr/T411.txt",
+        "source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/140456",
+        "source_edition": "Павле Чубровић, Земљораднички кредити. Живот и рад, год. I, књ. I, св. 1, 1928, стр. 6–9.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Pavle Čubrović"
+      }
+    ]
+  },
+  {
+    "id": "javni-dug",
+    "label_sr": "Javni dug",
+    "label_en": "Public debt",
+    "definition_sr": "Ukupne neizmirene finansijske obaveze države ili drugog javnog tela.",
+    "definition_en": "The total outstanding financial obligations of a state or another public body.",
+    "evidence": [
+      {
+        "work_id": "T481",
+        "quote_sr": "Како је та држава дошла у финансијску кризу, кад је до скора, без по муке, исплаћивала интересе својих дугова?",
+        "paragraph_id_sr": "p-c945317db35b2b98-1",
+        "source_path": "corpus/sr/T481.txt",
+        "source_sha256": "04778c2cf9871eef27336f50c67c214247a35c31dc877ac38fbfe6e014a25224",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n294/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. I, св. 4 (1901-03-16), стр. 287–290.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Momčilo Ninčić"
+      }
+    ]
+  },
+  {
+    "id": "carina",
+    "label_sr": "Carina",
+    "label_en": "Customs duty",
+    "definition_sr": "Davanje naplaćeno na robu pri uvozu ili, u određenim sistemima, izvozu.",
+    "definition_en": "A duty levied on goods when imported or, in some systems, exported.",
+    "evidence": [
+      {
+        "work_id": "T281",
+        "quote_sr": "Царина звала се и зове се у нашем народу, и у старо доба и данас, такса на робу при увозу и извозу из државе, la douane, der Zoll, ђумручина.",
+        "paragraph_id_sr": "p-97e351531f697928-1",
+        "source_path": "corpus/sr/T281.txt",
+        "source_sha256": "8ce8e6c48cdabe34e74d2992dc9dc9d5c320258542817c62a53bb5bb57f2ab5b",
+        "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/280/mode/2up",
+        "source_edition": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 280–282; први пут објављено у: Цариник, 1885.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 15,
+        "source_end_line": 15,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Bošković"
+      }
+    ]
+  },
+  {
+    "id": "monopol",
+    "label_sr": "Monopol",
+    "label_en": "Monopoly",
+    "definition_sr": "Isključiva ili pretežno isključiva kontrola određene delatnosti ili tržišta.",
+    "definition_en": "Exclusive or predominantly exclusive control over an activity or market.",
+    "evidence": [
+      {
+        "work_id": "T186",
+        "quote_sr": "Колико су писци Турског програма били занијети идејом државног социјализма види се и из тога што су тражил ида држава монополизира наставу.",
+        "paragraph_id_sr": "p-2b946d01f4d659f8-1",
+        "source_path": "corpus/sr/T186.txt",
+        "source_sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%BE%D1%80%D0%B1%D0%B0_%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3_%D0%B8_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D0%BE%D0%B3_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC%D0%B0_%D1%83_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%BE%D1%98",
+        "source_edition": "Друга интернационала, Београд, 1951.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 57,
+        "source_end_line": 57,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "etnografija",
+    "label_sr": "Etnografija",
+    "label_en": "Ethnography",
+    "definition_sr": "Terensko prikupljanje, opis i dokumentovanje kulturnih praksi i društvenih zajednica.",
+    "definition_en": "Field collection, description and documentation of cultural practices and social communities.",
+    "evidence": [
+      {
+        "work_id": "T388",
+        "quote_sr": "Вредан, енергичан и великих планова\nон је, између осталога, позвао сеоске свештенике и учитеље да скупљају етнографску грађу из народа.",
+        "paragraph_id_sr": "p-a62b6456dd27e1e0-1",
+        "source_path": "corpus/sr/T388.txt",
+        "source_sha256": "7156401a982f95a4ecf152b2af7e0429d5cc8ef61f32c90f22394c971e10f79b",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=48",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 1 (1926), стр. 45–53",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 3,
+        "source_end_line": 10,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Tihomir Đorđević"
+      }
+    ]
+  },
+  {
+    "id": "mit",
+    "label_sr": "Mit",
+    "label_en": "Myth",
+    "definition_sr": "Tradicionalna pripovest koja simbolički oblikuje tumačenje sveta, porekla i iskustva.",
+    "definition_en": "A traditional narrative that symbolically shapes interpretations of the world, origins and experience.",
+    "evidence": [
+      {
+        "work_id": "T473",
+        "quote_sr": "Мити су првобитна, хаотичка магла у којој су клице свих потоњих ствари — религије, философије, појезије, наука.",
+        "paragraph_id_sr": "p-c07e82f30ea0bdf2-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 117,
+        "source_end_line": 118,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "folklor",
+    "label_sr": "Folklor",
+    "label_en": "Folklore",
+    "definition_sr": "Usmeno stvaralaštvo, predanja, običaji i drugi oblici tradicijske kulture.",
+    "definition_en": "Oral creative expression, traditions, customs and other forms of traditional culture.",
+    "evidence": [
+      {
+        "work_id": "T270",
+        "quote_sr": "О нашој народној поезији писано је у последње време много и разноврсно.",
+        "paragraph_id_sr": "p-07c490c8cd726a8d-1",
+        "source_path": "corpus/sr_reading/T270.txt",
+        "source_sha256": "c4248349c4bda03ec91dd7f8a142cedd0bd5463a2e7477577a93002b039c6a21",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+        "source_edition": "Павле Поповић, Из књижевности IV (Београд, 1938), стр. 1–20 (PDF стр. 11–30). Првобитно објављено у Мисли, књ. XL, 1. децембра 1932, према напомени у издању из 1938.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Pavle Popović"
+      }
+    ]
+  },
+  {
+    "id": "predanje",
+    "label_sr": "Predanje",
+    "label_en": "Tradition / oral legend",
+    "definition_sr": "Usmeno prenošena priča o istorijskim, legendarnim ili drugim događajima.",
+    "definition_en": "An orally transmitted narrative about historical, legendary or other events.",
+    "evidence": [
+      {
+        "work_id": "T453",
+        "quote_sr": "Осим песама које више или мање тачно описују стварне догађаје, многе народне песме казују легенде или предања.",
+        "paragraph_id_sr": "p-09b9d966f1fb9f0b-1",
+        "source_path": "corpus/sr/T453.txt",
+        "source_sha256": "cf304c32b6ba8a8936dcb60d8fdfef7160102c8164291a4bb585a9399a5d5ba3",
+        "source_url": "https://www.gutenberg.org/cache/epub/38571/pg38571-images.html",
+        "source_edition": "Woislav M. Petrovitch, Hero Tales and Legends of the Serbians, London: George G. Harrap, 1914, pp. v–xii; 1921 reprint.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 11,
+        "source_end_line": 11,
+        "source_role": "serbian-translation",
+        "original_language": "en",
+        "bibliographic_author": "Čedomilj Mijatović"
+      }
+    ]
+  },
+  {
+    "id": "zagonetka",
+    "label_sr": "Zagonetka",
+    "label_en": "Riddle",
+    "definition_sr": "Kratak usmeni ili pisani oblik koji traži da se na osnovu posrednog opisa odgonetne skriveni odgovor.",
+    "definition_en": "A short oral or written form requiring a concealed answer to be inferred from an indirect description.",
+    "evidence": [
+      {
+        "work_id": "T023",
+        "quote_sr": "Године 1821 ја сам у Давидовићевијем новинама наштампао неколико нашијех народнијех приповиједака и загонетака, уз које сам ово казао:",
+        "paragraph_id_sr": "p-555962c984c88d6e-1",
+        "source_path": "corpus/sr_reading/T023.txt",
+        "source_sha256": "a638e8f452e8b5132e822edab6be4804a317b365ef3f34471dd728258c33b82d",
+        "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1256",
+        "source_edition": "Srpske narodne pripovijetke, I izdanje, 1853, str. III–XII (predgovor).",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Vuk Stefanović Karadžić"
+      }
+    ]
+  },
+  {
+    "id": "hriscanski-brak",
+    "label_sr": "Hrišćanski brak",
+    "label_en": "Christian marriage",
+    "definition_sr": "Brak razmatran prema hrišćanskom verskom učenju i odnosu crkvenih i građanskih propisa.",
+    "definition_en": "Marriage considered in Christian religious teaching and in relation to ecclesiastical and civil rules.",
+    "evidence": [
+      {
+        "work_id": "T404",
+        "quote_sr": "На вјерску страну брака законик се овај не осврће, и према томе признаје законитим и брак између хришћана и нехришћана, само ако нема других закоником предвиђених сметњи за дотични брак.",
+        "paragraph_id_sr": "p-46881920dcf3313c-1",
+        "source_path": "corpus/sr/T404.txt",
+        "source_sha256": "717f602039e0cde5461261004e25f73cd29895bcbb96dc056beb5e3869103ea6",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49749",
+        "source_edition": "Никодим Милаш, Брак између хришћана и нехришћана. Београд, 1907.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Nikodim Milaš"
+      }
+    ]
+  },
+  {
+    "id": "kanon",
+    "label_sr": "Kanon (crkveni)",
+    "label_en": "Church canon",
+    "definition_sr": "Crkveni propis određen autoritetom crkvenog predanja ili sabora.",
+    "definition_en": "An ecclesiastical rule established by the authority of church tradition or councils.",
+    "evidence": [
+      {
+        "work_id": "T405",
+        "quote_sr": "Као што је познато, црквено казнено право усвојило је све оне одредбе свјетовнога казненога права, које су биле у хришћанском духу и које су одговарале канонским одредбама о дотичном предмету; особито пак усвојило је оно готово све одредбе дисциплинарнога карактера, које су важиле у грчко-римском праву, и по истима је затијем уређена била она дисциплинарна система, која је у основи својој на снази и данас у православној цркви.",
+        "paragraph_id_sr": "p-50d6eb9014ea1044-1",
+        "source_path": "corpus/sr/T405.txt",
+        "source_sha256": "f13cd367b3f7bcd4c534d70df2293eb49490d395ff95d3cce8e7a9fc3cf77da9",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49747",
+        "source_edition": "Никодим Милаш, Застарјелост у црквеном казненом праву. Задар, 1910.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Nikodim Milaš"
+      }
+    ]
+  },
+  {
+    "id": "episkop",
+    "label_sr": "Episkop",
+    "label_en": "Bishop",
+    "definition_sr": "Crkveni velikodostojnik koji upravlja episkopijom i ima određene duhovne i upravne nadležnosti.",
+    "definition_en": "An ecclesiastical dignitary governing a diocese with spiritual and administrative responsibilities.",
+    "evidence": [
+      {
+        "work_id": "T406",
+        "quote_sr": "Ја сам био запитан: може ли епископ самолично и без формалног црквеног суда казнити једног подручног му свештеника забраном богослужења?",
+        "paragraph_id_sr": "p-425ffcb64981177c-1",
+        "source_path": "corpus/sr/T406.txt",
+        "source_sha256": "f12394e28bbefa282a19f1b382e4e09bf83a6f16177151e8d8945680f2f6327c",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48986",
+        "source_edition": "Никодим Милаш, Самолични епископов суд над свештеницима. Београд, 1913.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Nikodim Milaš"
+      }
+    ]
+  },
+  {
+    "id": "crkveni-sud",
+    "label_sr": "Crkveni sud",
+    "label_en": "Ecclesiastical court",
+    "definition_sr": "Ustanova koja odlučuje o pitanjima iz nadležnosti crkvenog prava.",
+    "definition_en": "An institution adjudicating matters within ecclesiastical jurisdiction.",
+    "evidence": [
+      {
+        "work_id": "T406",
+        "quote_sr": "Ја сам био запитан: може ли епископ самолично и без формалног црквеног суда казнити једног подручног му свештеника забраном богослужења?",
+        "paragraph_id_sr": "p-425ffcb64981177c-1",
+        "source_path": "corpus/sr/T406.txt",
+        "source_sha256": "f12394e28bbefa282a19f1b382e4e09bf83a6f16177151e8d8945680f2f6327c",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48986",
+        "source_edition": "Никодим Милаш, Самолични епископов суд над свештеницима. Београд, 1913.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Nikodim Milaš"
+      }
+    ]
+  },
+  {
+    "id": "energija",
+    "label_sr": "Energija",
+    "label_en": "Energy",
+    "definition_sr": "Fizička veličina povezana sa sposobnošću sistema da vrši rad ili izaziva promene.",
+    "definition_en": "A physical quantity associated with a system’s capacity to perform work or produce changes.",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "Простор, време, материја, кретање, дух, сила, енергија не дају се дефинисати на исти начин у разним системима.",
+        "paragraph_id_sr": "p-d53108b84bd529c3-1",
+        "source_path": "corpus/sr/T427.txt",
+        "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "mehanika",
+    "label_sr": "Mehanika",
+    "label_en": "Mechanics",
+    "definition_sr": "Oblast fizike koja proučava kretanje, sile i ravnotežu tela.",
+    "definition_en": "The branch of physics studying motion, forces and the equilibrium of bodies.",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "Џосматране појаве релативних кретања, која су за дуго узимана за апсолутна, дале су основе механике у два принципа: принципу акције и реакције и принципу инерције.",
+        "paragraph_id_sr": "p-0544679a1234a727-1",
+        "source_path": "corpus/sr/T427.txt",
+        "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 7,
+        "source_end_line": 7,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "materija",
+    "label_sr": "Materija",
+    "label_en": "Matter",
+    "definition_sr": "U fizici, sastav i struktura onoga što čini materijalne sisteme.",
+    "definition_en": "In physics, the composition and structure of material systems.",
+    "evidence": [
+      {
+        "work_id": "T426",
+        "quote_sr": "Последњих 20 година су из основа измењени наши погледи: на геометрију, механику и природу, склоп материје.",
+        "paragraph_id_sr": "p-6cfee6f3b2ddb504-1",
+        "source_path": "corpus/sr/T426.txt",
+        "source_sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 7–11",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "atom",
+    "label_sr": "Atom",
+    "label_en": "Atom",
+    "definition_sr": "Osnovna jedinica hemijskog elementa sa jezgrom i elektronima; istorijski fizički modeli atoma podložni su promenama.",
+    "definition_en": "A basic unit of a chemical element with a nucleus and electrons; historical physical models of atoms have changed.",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "Атом се и ако не директно, оно индиректно може пратити кроз процесе и промене и за њега се позитивно може узети да је састављен из корпускула, који су носиоци шаржа.",
+        "paragraph_id_sr": "p-32e7db3a8bb09a19-1",
+        "source_path": "corpus/sr/T427.txt",
+        "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 11,
+        "source_end_line": 11,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "radioaktivnost",
+    "label_sr": "Radioaktivnost",
+    "label_en": "Radioactivity",
+    "definition_sr": "Spontana transformacija nestabilnih atomskih jezgara praćena emisijom zračenja.",
+    "definition_en": "The spontaneous transformation of unstable atomic nuclei accompanied by the emission of radiation.",
+    "evidence": [
+      {
+        "work_id": "T438",
+        "quote_sr": "Радиоактивитет је особина извесних елементарних тела да спонтано и непрекидно производе извесна невидљива зрачења.",
+        "paragraph_id_sr": "p-09477d683545ced3-1",
+        "source_path": "corpus/sr/T438.txt",
+        "source_sha256": "79e340dfe8a12d6380bfe4738c3815e9cf0d2bba8538e984703c5593c71a55c3",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/68.pdf",
+        "source_edition": "Женски покрет, год. IV, св. 9 и 10 (новембар и децембар 1923), стр. 385–387.",
+        "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+        "source_start_line": 1,
+        "source_end_line": 1,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
       }
     ]
   }
