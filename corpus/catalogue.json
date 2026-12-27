@@ -68074,5 +68074,439 @@
     "author_identity_status": "printed_initial_and_surname; full identity uncertain",
     "reviewed_author": "П. А. Лавров / P. A. Lavrov",
     "reviewed_title": "Обзоръ звуковыхъ и формальныхъ особенностей болгарскаго языка (1893)"
+  },
+  {
+    "id": "T533",
+    "author_sr": "Непознати аутор",
+    "author_latn": "Nepoznati autor",
+    "birth": null,
+    "death": null,
+    "title_sr": "Белешке о архиепископу Никодиму од Светислава Вуловића (приказ)",
+    "title_latn": "Beleške o arhiepiskopu Nikodimu od Svetislava Vulovića (prikaz)",
+    "title_en": "Notes on Archbishop Nikodim by Svetislav Vulović (Review)",
+    "date_or_collection": "1894",
+    "chronology_year": 1894,
+    "chronology_label_sr": "1894",
+    "chronology_label_en": "1894",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n583/mode/1up",
+    "tier": "Literary and textual scholarship",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n583/mode/1up",
+    "source_edition": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 578–579, Критика и библиографија; непотписани приказ.",
+    "edition_reference_sr": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 578–579, Критика и библиографија; непотписани приказ.",
+    "edition_reference_en": "Delo: Journal for Science, Literature and Social Life, vol. II (1894), pp. 578–579, Criticism and Bibliography; unsigned review.",
+    "edition_reference_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n583/mode/1up",
+    "raw_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n583/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original publication 1894; unsigned and uncredited in contents, author remains unidentified. Serbian Copyright and Related Rights Act Article 102(2), anonymous work term; independent transcription, no scan redistribution.",
+    "rights_sr": "Непотписани рад објављен 1894. године, аутор неидентификован; чл. 102 ст. 2 Закона о ауторским и сродним правима. Самостални препис без преношења снимка.",
+    "reading_scope": "Complete independent unsigned scholarly review, all three critical paragraphs and bibliographical header, collated against pp. 578–579; deliberately excludes the adjacent reviews. Not Vulović’s original monograph.",
+    "reading_scope_sr": "Цео засебно насловљен непотписани научни приказ са три садржинска пасуса и библиографским заглављем, према стр. 578–579; суседни прикази нису укључени. Није Вуловићева изворна расправа.",
+    "facsimile_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n583/mode/1up",
+    "filename": "corpus/sr/T533.txt",
+    "sr_path": "corpus/sr/T533.txt",
+    "en_path": "corpus/en/T533.txt",
+    "words": 265,
+    "chars": 1638,
+    "bytes": 2922,
+    "sha256": "c3f412da25242f920d06019c5b47e5d8b1c469b3f3f25d48fcb021b9b8896431",
+    "source_sha256": "c3f412da25242f920d06019c5b47e5d8b1c469b3f3f25d48fcb021b9b8896431",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "chrysobulls",
+        "note": "Golden-sealed official charters. The paragraph reports Vulović’s 1894 historical arguments, not independent verification."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "delo-1894-02-578-anon-533",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n583/mode/1up",
+    "source_actual_pages": [
+      578,
+      579
+    ],
+    "translation_sha256": "effaa834b3a57aae26435a8417027faeaead6aa2684717c2693cb9b3564df6b1",
+    "en_sha256": "effaa834b3a57aae26435a8417027faeaead6aa2684717c2693cb9b3564df6b1",
+    "translation_source_sha256": "c3f412da25242f920d06019c5b47e5d8b1c469b3f3f25d48fcb021b9b8896431",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n583/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n584/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up"
+    ],
+    "sr_sha256": "c3f412da25242f920d06019c5b47e5d8b1c469b3f3f25d48fcb021b9b8896431",
+    "first_publication_year": 1894,
+    "page_range": "578–579",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 578,
+        "sha256": "bb5e978ce6912b57f1f673602388943d5dcac1141aa944528b36ebee8d5d79f4"
+      },
+      {
+        "printed_page": 579,
+        "sha256": "3727e23b8407e0de6fbcaa26afaab2baf401da8440a679b3afbbada356f94bcb"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу"
+  },
+  {
+    "id": "T535",
+    "author_sr": "Милорад Ј. Митровић",
+    "author_latn": "Milorad J. Mitrović",
+    "birth": 1867,
+    "death": 1907,
+    "title_sr": "С мора и с планине од Сима Матавуља (приказ)",
+    "title_latn": "S mora i s planine od Sima Matavulja (prikaz)",
+    "title_en": "From Sea and Mountain by Simo Matavulj (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+    "tier": "Literary and textual scholarship",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+    "source_edition": "Милорад Ј. Митровић, „С мора и с планине“ Сима Матавуља (приказ), Српски књижевни гласник, књ. V, св. 3 (1902), стр. 221–223.",
+    "edition_reference_sr": "Милорад Ј. Митровић, „С мора и с планине“ Сима Матавуља (приказ), Српски књижевни гласник, књ. V, св. 3 (1902), стр. 221–223.",
+    "edition_reference_en": "Milorad J. Mitrović, From Sea and Mountain by Simo Matavulj (Review), Serbian Literary Herald, vol. V, issue 3 (1902), pp. 221–223.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original 1902 independently signed review, author died 1907 (NBS and Serbian Legacy authority). Public-domain original edition, independently transcribed; no scan reproduction.",
+    "rights_sr": "Изворни потписани приказ из 1902. године, аутор умро 1907. Самостални препис историјске јавнодоменске штампе; без репродуковања снимка.",
+    "reading_scope": "Complete independently titled and signed critical review (not collection reviewed), all five substantive paragraphs and bibliographic header, included original final signature. pp. 221–223, adjacent reviews excluded. One damaged letter restored in brackets.",
+    "reading_scope_sr": "Цео засебно насловљен и потписан критички приказ (није приказана збирка), свих пет садржинских пасуса и библиографско заглавље са изворним потписом. Стр. 221–223, суседни текстови искључени; једно мање оштећење слова допуњено у загради.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+    "filename": "corpus/sr/T535.txt",
+    "sr_path": "corpus/sr/T535.txt",
+    "en_path": "corpus/en/T535.txt",
+    "words": 563,
+    "chars": 3208,
+    "bytes": 5780,
+    "sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+    "source_sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "п[е]ли",
+        "note": "Једно бледо штампано слово на стр. 222 допуњено према значењу."
+      },
+      {
+        "term": "Воденим силама",
+        "note": "Тако одштампано први пут на стр. 222; потом извор наводи „Водене слике“. Изворна варијанта сачувана."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Water Pictures",
+        "note": "Original prints the title differently at the first mention (Воденим силама); a later occurrence gives Водене слике."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v5-221-mitrovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      221,
+      222,
+      223
+    ],
+    "translation_sha256": "fe306e5be7083f6f8394219fe44926c6dbab6148532485b01ba77b1c43f4108b",
+    "en_sha256": "fe306e5be7083f6f8394219fe44926c6dbab6148532485b01ba77b1c43f4108b",
+    "translation_source_sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/222/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/223/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n8/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://www.srpskilegat.rs/rodjen-je-pesnik-milorad-mitrovic/"
+    ],
+    "sr_sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+    "first_publication_year": 1894,
+    "page_range": "221–223",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 221,
+        "sha256": "42bcdb360953bc5561e5919aca3531075b921d3ea477d47a54effa453e40b967"
+      },
+      {
+        "printed_page": 222,
+        "sha256": "c5220d660cac7bdeb55715c76883df1936b7da5fe55436045040647b2a2d30a2"
+      },
+      {
+        "printed_page": 223,
+        "sha256": "d44c2f510dc98f91364c65fec5326daa6e3884a784fdc204c9b6cf977daa12c6"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу",
+    "author_authority_url": "https://www.srpskilegat.rs/rodjen-je-pesnik-milorad-mitrovic/",
+    "author_life_dates_note": "NBS authority portraits and Serbian Legacy give 1867–1907; some bibliographies give birth in 1866. Death year 1907 consistent.",
+    "printed_signature": "Милорад Ј. Митровић."
+  },
+  {
+    "id": "T536",
+    "author_sr": "Јован Скерлић",
+    "author_latn": "Jovan Skerlić",
+    "birth": 1877,
+    "death": 1914,
+    "title_sr": "Песме Петра Прерадовића, издање Милана Шевића (приказ)",
+    "title_latn": "Pesme Petra Preradovića, izdanje Milana Ševića (prikaz)",
+    "title_en": "Poems of Petar Preradović, Edited by Milan Šević (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/73/mode/1up",
+    "tier": "Literary and textual scholarship",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/73/mode/1up",
+    "source_edition": "Јован Скерлић, Песме Петра Прерадовића, издање Милана Шевића (приказ), Српски књижевни гласник, књ. V, св. 1 (1902), стр. 73–74.",
+    "edition_reference_sr": "Јован Скерлић, Песме Петра Прерадовића, издање Милана Шевића (приказ), Српски књижевни гласник, књ. V, св. 1 (1902), стр. 73–74.",
+    "edition_reference_en": "Jovan Skerlić, Poems of Petar Preradović, Edited by Milan Šević (Review), Serbian Literary Herald, vol. V, issue 1 (1902), pp. 73–74.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/73/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/73/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original 1902 review; signature С. attributed explicitly to Dr Jovan Skerlić in contemporary printed contents. Author died 1914; independently transcribed original public-domain work. No scan redistribution.",
+    "rights_sr": "Изворни приказ из 1902, потпис С. у изворном садржају изричито приписан др Јовану Скерлићу (умро 1914). Самостални препис јавнодоменског дела, без преноса снимка.",
+    "reading_scope": "Complete independently headed review, full bibliography, prose arguments and printed signature; all historical quotations retained and translated as part of review; not the reviewed book, adjacent reviews excluded.",
+    "reading_scope_sr": "Цео засебно насловљен приказ са библиографским заглављем, свим садржинским пасусима и потписом; историјски наводи сачувани и преведени у оквиру приказа, не као засебне јединице. Суседни прикази искључени.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/73/mode/1up",
+    "filename": "corpus/sr/T536.txt",
+    "sr_path": "corpus/sr/T536.txt",
+    "en_path": "corpus/en/T536.txt",
+    "words": 390,
+    "chars": 2342,
+    "bytes": 4191,
+    "sha256": "6db9b7eed9b29f2f3d9430e83bcef4868f27d5e9812002a168224595ffe62e7b",
+    "source_sha256": "6db9b7eed9b29f2f3d9430e83bcef4868f27d5e9812002a168224595ffe62e7b",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "ћилицом",
+        "note": "Тако је одштампано на стр. 73; значи ћирилицом."
+      },
+      {
+        "term": "двосложни",
+        "note": "Изворна реч се односи на дистих; задржано штампано место."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "distichs",
+        "note": "The text prints двосложни in reference to the two-line verses. The quoted verses are translated literally as critical examples; not separately counted poems."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v5-73-skerlic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+    "source_actual_pages": [
+      73,
+      74
+    ],
+    "translation_sha256": "f02b84f00abb3f0fdf3a20a9fc1cd4a5390fa6c1b8b4fdda1f05e4b28b459273",
+    "en_sha256": "f02b84f00abb3f0fdf3a20a9fc1cd4a5390fa6c1b8b4fdda1f05e4b28b459273",
+    "translation_source_sha256": "6db9b7eed9b29f2f3d9430e83bcef4868f27d5e9812002a168224595ffe62e7b",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/73/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/74/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://www.sanu.ac.rs/clan/skerlic-jovan/"
+    ],
+    "sr_sha256": "6db9b7eed9b29f2f3d9430e83bcef4868f27d5e9812002a168224595ffe62e7b",
+    "first_publication_year": 1894,
+    "page_range": "73–74",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 73,
+        "sha256": "2146ecf37b5a4fc6b1b14aa61e560ec86a7dd8f2f7c767c6f219a3cebe8d6fe4"
+      },
+      {
+        "printed_page": 74,
+        "sha256": "ddb3fb4753ecedb7e9b985e8f3df7e9a76fdb6153b3513cedcceebed600f3a83"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/skerlic-jovan/",
+    "author_life_dates_note": "Contemporary printed TOC n6 explicitly names Dr Jovan Skerlić; signature С. on final page.",
+    "printed_signature": "С."
+  },
+  {
+    "id": "T537",
+    "author_sr": "Јован Скерлић",
+    "author_latn": "Jovan Skerlić",
+    "birth": 1877,
+    "death": 1914,
+    "title_sr": "Из прошлих дана од Милана Савића (приказ)",
+    "title_latn": "Iz prošlih dana od Milana Savića (prikaz)",
+    "title_en": "From Days Gone By by Milan Savić (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/74/mode/1up",
+    "tier": "Literary and textual scholarship",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/74/mode/1up",
+    "source_edition": "Јован Скерлић, Из прошлих дана од Милана Савића (приказ), Српски књижевни гласник, књ. V, св. 1 (1902), стр. 74–75.",
+    "edition_reference_sr": "Јован Скерлић, Из прошлих дана од Милана Савића (приказ), Српски књижевни гласник, књ. V, св. 1 (1902), стр. 74–75.",
+    "edition_reference_en": "Jovan Skerlić, From Days Gone By by Milan Savić (Review), Serbian Literary Herald, vol. V, issue 1 (1902), pp. 74–75.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/74/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/74/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original 1902 review; signature С. attributed explicitly to Dr Jovan Skerlić in contemporary printed contents. Author died 1914; independently transcribed original public-domain work. No scan redistribution.",
+    "rights_sr": "Изворни приказ из 1902, потпис С. у изворном садржају изричито приписан др Јовану Скерлићу (умро 1914). Самостални препис јавнодоменског дела, без преноса снимка.",
+    "reading_scope": "Complete independently headed review, full bibliography, prose arguments and printed signature; all historical quotations retained and translated as part of review; not the reviewed book, adjacent reviews excluded.",
+    "reading_scope_sr": "Цео засебно насловљен приказ са библиографским заглављем, свим садржинским пасусима и потписом; историјски наводи сачувани и преведени у оквиру приказа, не као засебне јединице. Суседни прикази искључени.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/74/mode/1up",
+    "filename": "corpus/sr/T537.txt",
+    "sr_path": "corpus/sr/T537.txt",
+    "en_path": "corpus/en/T537.txt",
+    "words": 297,
+    "chars": 1834,
+    "bytes": 3260,
+    "sha256": "1f9614d684c522c9835ed3356d3291fff36a0e7c62258e4f6b9f4b9713631264",
+    "source_sha256": "1f9614d684c522c9835ed3356d3291fff36a0e7c62258e4f6b9f4b9713631264",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "мулат",
+        "note": "Историјски расни израз у приказу из 1902. Превод користи неутрални опис порекла; наведена тврдња о родитељству је изворна тврдња, а не независно потврђена историјска чињеница."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "the son of Prince Miloš",
+        "note": "This is the 1902 reviewer’s report of a memoir detail, not independent genealogical evidence. The original uses an outdated racial term, translated neutrally."
+      },
+      {
+        "term": "hated Turks and philistines to death",
+        "note": "The historian’s characterization of the Romantic youth movement, not an endorsement or a present-day generalization."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v5-74-skerlic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+    "source_actual_pages": [
+      74,
+      75
+    ],
+    "translation_sha256": "c0f0fae2e4224626cd67872b72b5714e6edd0393f9aa5eaa005bb8a764af1c49",
+    "en_sha256": "c0f0fae2e4224626cd67872b72b5714e6edd0393f9aa5eaa005bb8a764af1c49",
+    "translation_source_sha256": "1f9614d684c522c9835ed3356d3291fff36a0e7c62258e4f6b9f4b9713631264",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/74/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/75/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://www.sanu.ac.rs/clan/skerlic-jovan/"
+    ],
+    "sr_sha256": "1f9614d684c522c9835ed3356d3291fff36a0e7c62258e4f6b9f4b9713631264",
+    "first_publication_year": 1894,
+    "page_range": "74–75",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 74,
+        "sha256": "ddb3fb4753ecedb7e9b985e8f3df7e9a76fdb6153b3513cedcceebed600f3a83"
+      },
+      {
+        "printed_page": 75,
+        "sha256": "21c733c1e91f2397b0abfb572d48e89da60368ae149d227e75cc052efc428acc"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/skerlic-jovan/",
+    "author_life_dates_note": "Contemporary printed TOC n6 explicitly names Dr Jovan Skerlić; signature С. on final page.",
+    "printed_signature": "С."
   }
 ]
