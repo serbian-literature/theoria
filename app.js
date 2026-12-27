@@ -277,7 +277,12 @@ const bilingual=(entry,field)=>en?entry[field+'_en']||entry[field+'_sr']||'':ent
 const conceptName=c=>bilingual(c,'label');
 const polemicName=p=>bilingual(p,'title');
 const sortIndex=(arr,name)=>[...arr].sort((a,b)=>name(a).localeCompare(name(b),en?'en':srLang(),{sensitivity:'base'}));
-const validEvidence=e=>e&&byId(e.work_id)&&typeof e.quote_sr==='string'&&e.quote_sr.trim();
+const validEvidence=e=>{
+ const w=e&&byId(e.work_id);if(!w||typeof e.quote_sr!=='string'||!e.quote_sr.trim())return false;
+ // New records bind their excerpt to the exact hosted source witness; stale editions are not silently reused.
+ if(e.source_path||e.source_sha256){const path=w.sr_reading_path||w.sr_path,hash=w.sr_reading_path?w.reading_sha256:w.sha256;if(e.source_path!==path||e.source_sha256!==hash||!TheoriaPassages.validParagraph(e.paragraph_id_sr))return false;}
+ return true;
+};
 const conceptEvidence=c=>(Array.isArray(c.evidence)?c.evidence:[]).filter(validEvidence);
 // The author's own assertion must be identified by an editor. A quotation or
 // report of an absent opponent is not sufficient. An author cannot occupy
@@ -630,7 +635,7 @@ function listing(){
  }
  if(route==='pojmovi'){
  const ids=new Set(categoryWorks(category).map(w=>w.id));
- const idx=sortIndex(concepts,conceptName).filter(c=>conceptEvidence(c).some(e=>ids.has(e.work_id))&&match([c.label_sr,c.label_en,...conceptEvidence(c).flatMap(e=>[e.quote_sr,e.quote_en])].join(' ')));
+ const idx=sortIndex(concepts,conceptName).filter(c=>conceptEvidence(c).some(e=>ids.has(e.work_id))&&match([c.label_sr,c.label_en,c.definition_sr,c.definition_en,...conceptEvidence(c).flatMap(e=>[e.quote_sr,e.quote_en])].join(' ')));
  $('.list').innerHTML=idx.length?'<div class="concept-grid">'+idx.map(c=>'<a class="item concept-card" href="'+conceptsHref(c.id)+'"><h3>'+esc(conceptName(c))+'</h3><span class="concept-attestations">'+attestationWorkCount(evidenceCount(c))+'</span><span class="index-arrow" aria-hidden="true">↗</span></a>').join('')+'</div>':none();
  $('.count').textContent='('+idx.length+')';return;
  }
@@ -683,7 +688,7 @@ function evidenceCard(e){
  const sourceQuote=translated?e.quote_en:e.quote_sr;
  // Omission markers are presentation metadata: the stored quote is an exact source substring.
  const quote=(e['omitted_before_'+language]?'... ':'')+sourceQuote+(e['omitted_after_'+language]?' ...':'');
- return '<article class="evidence passage-card" data-passage-card tabindex="0" role="group" aria-label="'+esc(t('Odlomak','Passage'))+'">'+(e.date_sr||e.date_en?'<span class="evidence-date">'+esc(bilingual(e,'date'))+'</span>':'')+'<blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite class="passage-citation"><span class="passage-source"><a class="citation-author" href="'+esc(writerHref(authorKey(w)))+'"><span class="citation-field">'+t('Autor','Author')+': </span>'+esc(authorLabel(w))+'</a><a class="citation-work" href="'+esc(href(w))+'"><span class="citation-field">'+t('Delo','Work')+': </span><i>'+esc(title(w))+'</i></a></span><a class="passage-click-target" href="'+esc(philEvidenceHref(w,language,sourceQuote,e['paragraph_id_'+language]||''))+'">'+t('Otvori odlomak','Open passage')+' →</a>'+philEvidenceBadge(w,language,sourceQuote)+'</cite></article>';
+ return '<article class="evidence passage-card" data-passage-card tabindex="0" role="group" aria-label="'+esc(t('Odlomak','Passage'))+'">'+(e.date_sr||e.date_en?'<span class="evidence-date">'+esc(bilingual(e,'date'))+'</span>':'')+'<blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+(e.source_role==='serbian-translation'&&!translated?'<p class="excerpt-label">'+esc(t('Srpski prevod izvornika ('+e.original_language+')','Serbian translation of the original ('+e.original_language+')'))+'</p>':en&&!translated?'<p class="excerpt-label">'+t('','Serbian original; English excerpt not yet available')+'</p>':'')+'<cite class="passage-citation"><span class="passage-source"><a class="citation-author" href="'+esc(writerHref(authorKey(w)))+'"><span class="citation-field">'+t('Autor','Author')+': </span>'+esc(authorLabel(w))+'</a><a class="citation-work" href="'+esc(href(w))+'"><span class="citation-field">'+t('Delo','Work')+': </span><i>'+esc(title(w))+'</i></a></span><a class="passage-click-target" href="'+esc(philEvidenceHref(w,language,sourceQuote,e['paragraph_id_'+language]||''))+'">'+t('Otvori odlomak','Open passage')+' →</a>'+philEvidenceBadge(w,language,sourceQuote)+'</cite></article>';
 }
 function collectionSourcesMarkup(){
  const sourceRows=(collectionSources||[]).map(s=>'<li><div>'+link(s.url,bilingual(s,'name'))+'</div><p>'+esc(bilingual(s,'description'))+'</p></li>').join('');
@@ -788,11 +793,11 @@ function indexPage(){
  const c=concepts.find(c=>c.id===key);
  if(!c&&categories().includes(key))content='<h1>'+esc(cat(key))+'</h1><a href="'+categoryHref(key)+'">'+t('Otvori kategoriju','Open category')+'</a>';
  else if(!c)content='<h1>'+t('Pojam nije pronađen','Concept not found')+'</h1><a href="#pojmovi">'+t('Svi pojmovi','All concepts')+'</a>';
- else content='<a href="#pojmovi">'+t('Svi pojmovi','All concepts')+'</a><h1>'+esc(conceptName(c))+'</h1><div class="evidence-list">'+conceptEvidence(c).map(evidenceCard).join('')+'</div>';
+ else content='<a href="#pojmovi">'+t('Svi pojmovi','All concepts')+'</a><h1>'+esc(conceptName(c))+'</h1>'+(c.definition_sr?'<p class="desc"><strong>'+t('Definicija','Definition')+': </strong>'+esc(bilingual(c,'definition'))+'</p>':'')+'<div class="evidence-list">'+conceptEvidence(c).map(evidenceCard).join('')+'</div>';
  } else if(route==='polemika'){
  const p=polemics.find(p=>p.id===key&&validDebate(p));
  if(!p)content='<h1>'+t('Polemika nije pronađena','Debate not found')+'</h1><a href="#polemike">'+t('Sve polemike','All debates')+'</a>';
- else content='<a href="#polemike">'+t('Sve polemike','All debates')+'</a><h1>'+esc(polemicName(p))+'</h1>'+exchangeNote(p)+'<div class="debate-sides">'+debateSides(p).map((s,i)=>'<section class="debate-side"><span class="label">'+esc(sideAuthorNames(s))+'</span><h2>'+esc(bilingual(s,'claim'))+'</h2>'+s.evidence.filter(validEvidence).map(evidenceCard).join('')+'</section>').join('')+'</div>';
+ else content='<a href="#polemike">'+t('Sve polemike','All debates')+'</a><h1>'+esc(polemicName(p))+'</h1>'+exchangeNote(p)+(p.description_sr?'<p class="desc">'+esc(bilingual(p,'description'))+'</p>':'')+'<div class="debate-sides">'+debateSides(p).map((s,i)=>'<section class="debate-side"><span class="label">'+esc(sideAuthorNames(s))+'</span><h2>'+esc(bilingual(s,'claim'))+'</h2>'+s.evidence.filter(validEvidence).map(evidenceCard).join('')+'</section>').join('')+'</div>';
  } else {
  const translated=works.filter(hasTranslation).length,incomplete=works.filter(isIncomplete).length,reading=works.filter(hasReadingEdition).length;
  const projectCopyEn=["Theoria is one component of a project, initiated by three students, to digitize Serbian literature and present it to the world. The platform aims to present the most important publicly available {works}, together with their {translations}. The website enables {parallel} and provides {notes} for foreign readers, who cannot be assumed to be familiar with the context of Serbian culture and history.", "The {concepts} section of the website also offers an overview of the terms authors use in their works. Each term is accompanied by a direct quotation with an explanation; where several authors use the same term, a passage from each author is given. This leads directly to the {debates} page, which presents differences of opinion found in the texts.", "Concepts, debates and works can be filtered by {categories}. Curious readers can also explore a {timeline} on the homepage, accompanied by historical context from Serbia and around the world."];
@@ -1660,8 +1665,8 @@ async function start(){
     try{const response=await fetch(path,{cache:"no-cache"});if(!response.ok)return [];const d=await response.json();return Array.isArray(d)?d.filter(validator):[]}catch{return []}
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics,intraConflicts]=await Promise.all([
-    optional('corpus/concepts.json?v=20261225-evidence1',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261225-evidence1',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/concepts.json?v=20261227-concepts2',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
+    optional('corpus/polemics.json?v=20261227-polemics2',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
     optional('corpus/authors.json?v=20261225-2112',p=>p&&typeof p.author==='string'),
     optional('corpus/historical-events.json?v=20261225-0800',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json?v=20261225-0800',validPublication),

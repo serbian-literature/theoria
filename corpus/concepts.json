@@ -1076,5 +1076,1658 @@
         "source_sha256_en": "1a46b38a1c69ee48f140148e0f8057444e5a7594cc06c6f8a1f4a58741671b5f"
       }
     ]
+  },
+  {
+    "id": "knjizevna-kritika",
+    "label_sr": "Književna kritika",
+    "label_en": "Literary criticism",
+    "definition_sr": "Ocena, tumačenje i rasuđivanje o književnim delima.",
+    "definition_en": "Evaluation, interpretation and judgement of literary works.",
+    "evidence": [
+      {
+        "work_id": "T034",
+        "quote_sr": "Књижевна критика, према томе, била би суђење о књижевним производима, оцењивање њихових мана и врлина.",
+        "paragraph_id_sr": "p-d782f2041b4bf75c-1",
+        "source_path": "corpus/sr_reading/T034.txt",
+        "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
+        "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      },
+      {
+        "work_id": "T108",
+        "quote_sr": "У критикама, у полемикама наводе се у нас страни писци свакада као крајњи и пресудан разлог; њима се увек запуше уста противнику.",
+        "paragraph_id_sr": "p-f8076c4da10ff36b-1",
+        "source_path": "corpus/sr/T108.txt",
+        "source_sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D1%83_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D0%BC_%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D0%B8%D0%BC%D0%B0",
+        "source_edition": "Зора, 1. 7. 1900. Година V, Број VII, стр. 233-236.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Ljubomir Nedić"
+      }
+    ]
+  },
+  {
+    "id": "impresionisticka-kritika",
+    "label_sr": "Impresionistička kritika",
+    "label_en": "Impressionist criticism",
+    "definition_sr": "Kritički pristup koji naglašava lični doživljaj književnog dela.",
+    "definition_en": "An approach to criticism emphasizing the reader’s personal experience of a literary work.",
+    "evidence": [
+      {
+        "work_id": "T034",
+        "quote_sr": "Догматична критика хоће да буде искључиво наука; нова, импресионистичка критика, која се расцветала последњих двадесет година у Француској, само је једна уметност.",
+        "paragraph_id_sr": "p-aab1abed4287931a-1",
+        "source_path": "corpus/sr_reading/T034.txt",
+        "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
+        "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "dogmaticka-kritika",
+    "label_sr": "Dogmatička kritika",
+    "label_en": "Dogmatic criticism",
+    "definition_sr": "Kritički pristup koji polazi od navodno nepromenljivih merila i kanona.",
+    "definition_en": "An approach to criticism based on supposedly unchanging criteria and canons.",
+    "evidence": [
+      {
+        "work_id": "T034",
+        "quote_sr": "Разлог догматичара да се књижевни укус не мења, да је оно што је било лепо пре две хиљаде година лепо и данас, да је вредност класичних писаца освештана вековима дивљења у свима расама, и на свима местима, тај разлог исто толико вреди колико и тврђења теолога, у побијању еволуционе теорије, да су кокоши на египатским обелисцима од пре три хиљаде година исте онакве какве су и данас.",
+        "paragraph_id_sr": "p-721bea56b55b57fc-1",
+        "source_path": "corpus/sr_reading/T034.txt",
+        "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
+        "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "antologija",
+    "label_sr": "Antologija",
+    "label_en": "Anthology",
+    "definition_sr": "Odabrana zbirka tekstova oblikovana određenim uredničkim merilima.",
+    "definition_en": "A selected collection of texts shaped by editorial criteria.",
+    "evidence": [
+      {
+        "work_id": "T014",
+        "quote_sr": "Једно обележје ове „Антологије“ према већини других у томе је што је она састављена, од почетка до краја, у циљу и по мерилима чисто естетичким.",
+        "paragraph_id_sr": "p-2994d7f3e30bb35e-1",
+        "source_path": "corpus/sr_reading/T014.txt",
+        "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+        "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Bogdan Popović"
+      }
+    ]
+  },
+  {
+    "id": "pesnicki-oblik",
+    "label_sr": "Pesnički oblik",
+    "label_en": "Poetic form",
+    "definition_sr": "Način formalnog i stilskog oblikovanja pesničkog teksta.",
+    "definition_en": "The formal and stylistic organization of a poem.",
+    "evidence": [
+      {
+        "work_id": "T014",
+        "quote_sr": "За овим долази песништво с највишим уметничким обликом и углађеношћу, с дикцијом пуном и разгранатом, песништво преимућствено стилистичко, песништво виртуозно (Дучић, Шантић, Ракић).",
+        "paragraph_id_sr": "p-73f3ae1ac466f769-1",
+        "source_path": "corpus/sr_reading/T014.txt",
+        "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+        "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Bogdan Popović"
+      }
+    ]
+  },
+  {
+    "id": "umetnicko-stvaranje",
+    "label_sr": "Umetničko stvaranje",
+    "label_en": "Artistic creation",
+    "definition_sr": "Proces oblikovanja umetničkog dela; u ekspresionističkoj poetici stvarnost je sredstvo, ne krajnji cilj.",
+    "definition_en": "The process of making art; in Expressionist poetics reality is a means rather than an end.",
+    "evidence": [
+      {
+        "work_id": "T052",
+        "quote_sr": "Ми сви узимамо стварност за средство свога стварања.",
+        "paragraph_id_sr": "p-0dc38559981d7b7f-1",
+        "source_path": "corpus/sr/T052.txt",
+        "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%B5%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D1%88%D0%BA%D0%BE%D0%BB%D0%B5",
+        "source_edition": "Прогрес: независан политички дневник, 22. септембар 1920. стр. 3-4. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3. | Прогрес: независан политички дневник, 17. октобар 1920. стр. 2-4. | Прогрес: независан политички дневник, 20. октобар 1920. стр. 2-3. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Stanislav Vinaver"
+      },
+      {
+        "work_id": "T121",
+        "quote_sr": "Тајна песниковог стварања исто је тако дубока и необјашњива као и тајна божјег стварања.",
+        "paragraph_id_sr": "p-57dff491c1099fb8-1",
+        "source_path": "corpus/sr/T121.txt",
+        "source_sha256": "4b04086c1de98fbc069d53d43c82a04b210710bbd2cdbe4f33e3ae66d4899b23",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D1%81%D0%BB%D0%B8_%D0%BE_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D1%83",
+        "source_edition": "Српски књижевни гласник, 1. јануар 1924. Књига XI, бр. 1. Стр. 19—25.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Dučić"
+      }
+    ]
+  },
+  {
+    "id": "knjizevni-modernizam",
+    "label_sr": "Književni modernizam",
+    "label_en": "Literary modernism",
+    "definition_sr": "Književne težnje ka obnovi dotadašnjih izražajnih postupaka; predmet polemičkih vrednovanja.",
+    "definition_en": "Literary tendencies toward renewal of existing expressive methods, subject to polemical evaluation.",
+    "evidence": [
+      {
+        "work_id": "T036",
+        "quote_sr": "То је наша Модерна, што рекли Хрвати, то је хипер-модернизам у нашој поезији, то је последња реч у књижевности, како се то верује у извесним круговима врло младих и врло наивних људи.",
+        "paragraph_id_sr": "p-65659c852195adfa-1",
+        "source_path": "corpus/sr/T036.txt",
+        "source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+        "source_edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "knjizevna-tradicija",
+    "label_sr": "Književna tradicija",
+    "label_en": "Literary tradition",
+    "definition_sr": "Kontinuitet književnih postupaka, normi i nasleđa kroz generacije.",
+    "definition_en": "The continuity of literary practices, norms and inheritance across generations.",
+    "evidence": [
+      {
+        "work_id": "T035",
+        "quote_sr": "У њему су исто-\nвремено\nналазили\nместа и најстарији и нај-\nмлађи писци наши, и они који имају велика\nимена и они\nкоји се\nдотле\nникад нису јав-\nљали, и они који су се држали старих традиција и они који су ударали сасвим новим пу-\nтевима.",
+        "paragraph_id_sr": "p-f3503e28e35e8361-1",
+        "source_path": "corpus/sr/T035.txt",
+        "source_sha256": "cccdfd4442c531cb2f1ea2f1024607e835e241f0dd28fcfb27634c46f0e2da91",
+        "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+        "source_edition": "Pisci i knjige, zbirni digitalni snimak, PDF str. 158–166.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
+      }
+    ]
+  },
+  {
+    "id": "basna",
+    "label_sr": "Basna",
+    "label_en": "Fable",
+    "definition_sr": "Kratka naracija koja posredno prenosi pouku.",
+    "definition_en": "A brief narrative that conveys a lesson indirectly.",
+    "evidence": [
+      {
+        "work_id": "T027",
+        "quote_sr": "Сви народи на свету имали су, и до данас имаду, у великом почтенију морална поученија која се дају у баснам.",
+        "paragraph_id_sr": "p-605c8a9e26ff44f5-1",
+        "source_path": "corpus/sr/T027.txt",
+        "source_sha256": "eb128976fb144450f98287e30c3da9feab902aa44e30ae367effc00a37c52936",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%98%D0%B5_%D0%BE_%D0%B1%D0%B0%D1%81%D0%BD%D0%B0%D1%85",
+        "source_edition": "Антологија српске књижевности; дигитални препис на Викизворнику.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      }
+    ]
+  },
+  {
+    "id": "alegorija",
+    "label_sr": "Alegorija",
+    "label_en": "Allegory",
+    "definition_sr": "Predstavljanje jednog smisla ili pojave konkretnim prikazom neke druge.",
+    "definition_en": "Representation of one meaning or phenomenon through the concrete depiction of another.",
+    "evidence": [
+      {
+        "work_id": "T257",
+        "quote_sr": "На једној слици у двору Хенриха Четвртог у Поу представљено је божанство Еола како дувајући диже на мору буре, а сликом се хтела алегоријски изразити снага ветрова и аркана; метафора замељује оркан\nЕолом, а алегорија изражава ефекат акције тога божанства, односно\nветра.",
+        "paragraph_id_sr": "p-a53d086c219c9998-1",
+        "source_path": "corpus/sr/T257.txt",
+        "source_sha256": "546f2ead651ed1da25ce8640a5d68cf5dc19cb7db481df24f4c1bb9d491bb6b3",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
+        "source_edition": "Метафоре и алегорије, 1997, PDF str. 9–121.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Mihailo Petrović Alas"
+      }
+    ]
+  },
+  {
+    "id": "metafora",
+    "label_sr": "Metafora",
+    "label_en": "Metaphor",
+    "definition_sr": "Prenos značenja između pojava na osnovu uočene veze ili sličnosti.",
+    "definition_en": "Transfer of meaning between phenomena based on a perceived relation or resemblance.",
+    "evidence": [
+      {
+        "work_id": "T257",
+        "quote_sr": "На једној слици у двору Хенриха Четвртог у Поу представљено је божанство Еола како дувајући диже на мору буре, а сликом се хтела алегоријски изразити снага ветрова и аркана; метафора замељује оркан\nЕолом, а алегорија изражава ефекат акције тога божанства, односно\nветра.",
+        "paragraph_id_sr": "p-a53d086c219c9998-1",
+        "source_path": "corpus/sr/T257.txt",
+        "source_sha256": "546f2ead651ed1da25ce8640a5d68cf5dc19cb7db481df24f4c1bb9d491bb6b3",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
+        "source_edition": "Метафоре и алегорије, 1997, PDF str. 9–121.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Mihailo Petrović Alas"
+      }
+    ]
+  },
+  {
+    "id": "narodna-pripovetka",
+    "label_sr": "Narodna pripovetka",
+    "label_en": "Folk tale",
+    "definition_sr": "Pripovedna prozna vrsta koja živi u usmenoj tradiciji.",
+    "definition_en": "A narrative prose genre that lives in oral tradition.",
+    "evidence": [
+      {
+        "work_id": "T023",
+        "quote_sr": "Приповијетка у народу нашему, особито по јужнијем крајевима, највише се зове прича, као што се говори и причати мјесто приповиједати, а гдјешто и гатка.",
+        "paragraph_id_sr": "p-b118f6769cd45317-1",
+        "source_path": "corpus/sr_reading/T023.txt",
+        "source_sha256": "a638e8f452e8b5132e822edab6be4804a317b365ef3f34471dd728258c33b82d",
+        "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1256",
+        "source_edition": "Srpske narodne pripovijetke, I izdanje, 1853, str. III–XII (predgovor).",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Vuk Stefanović Karadžić"
+      }
+    ]
+  },
+  {
+    "id": "recnik",
+    "label_sr": "Rečnik",
+    "label_en": "Dictionary",
+    "definition_sr": "Zbirka reči sa objašnjenjima značenja i, po potrebi, kulturnog konteksta.",
+    "definition_en": "A collection of words with explanations of their meanings and, where appropriate, cultural context.",
+    "evidence": [
+      {
+        "work_id": "T002",
+        "quote_sr": "У рјечнику треба да се истолкује и опише што се боље може све, што народ о ријечи којој мисли и приповиједа: зато сам код ђекоји ријечи описао, што се краће могло, ђекоје народне обичаје, и додао приповијетке (и овђе може бити да је ђешто изостало, али додато и измишљено није заиста ништа).",
+        "paragraph_id_sr": "p-d2e8368f051af20e-1",
+        "source_path": "corpus/sr_reading/T002.txt",
+        "source_sha256": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
+        "source_url": "https://archive.org/details/skupljenigramati01karauoft",
+        "source_edition": "Skupljeni gramatički i polemički spisi II, 1894–1895, str. 3–26; Srpski rječnik, 1818 (uporedni izvor).",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Vuk Stefanović Karadžić"
+      },
+      {
+        "work_id": "T495",
+        "quote_sr": "Жепић превели Хајнихенов латински речник (који је протумачен немачким речима).",
+        "paragraph_id_sr": "p-72edc38c43ad0eb2-1",
+        "source_path": "corpus/sr/T495.txt",
+        "source_sha256": "978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2",
+        "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 391–393.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Vasilije Đerić"
+      }
+    ]
+  },
+  {
+    "id": "sreca",
+    "label_sr": "Sreća",
+    "label_en": "Happiness",
+    "definition_sr": "Blagostanje ili ispunjenost života; kod Dositeja povezani sa sposobnošću upravljanja sobom.",
+    "definition_en": "Well-being or fulfilment in life, linked by Dositej to the ability to govern oneself.",
+    "evidence": [
+      {
+        "work_id": "T089",
+        "quote_sr": "Под именем мудра и разумна човека, од первог почетка разумевао се је навластито онај који би добро знао управљати себе, без шта човек не може бити благополучан, илити просто срећан.",
+        "paragraph_id_sr": "p-1e822eb258ea20ce-1",
+        "source_path": "corpus/sr_reading/T089.txt",
+        "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
+        "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
+        "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      },
+      {
+        "work_id": "T473",
+        "quote_sr": "Обичан, просечни човек може ударити свима путевима у животу и на сваком доћи до неког ступња среће и задовољства; индивидуалније, оригиналније природе имају само један пут пред собом, и тражећи га много више лутају и бивају несрећне, ако га не прокрче.",
+        "paragraph_id_sr": "p-9f3f8f356602168c-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "mudrost",
+    "label_sr": "Mudrost",
+    "label_en": "Wisdom",
+    "definition_sr": "Sposobnost promišljanja i primene znanja u razumnom vođenju života.",
+    "definition_en": "The capacity to reflect and apply knowledge in the rational conduct of life.",
+    "evidence": [
+      {
+        "work_id": "T089",
+        "quote_sr": "Од ови[х] расмотренија ум његов сокровишта мудрости истините сабира, и на управљеније себе, и своји[х] ближњи[х] употребљава.",
+        "paragraph_id_sr": "p-d2c04b55904535e1-1",
+        "source_path": "corpus/sr_reading/T089.txt",
+        "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
+        "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
+        "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      }
+    ]
+  },
+  {
+    "id": "samoljublje",
+    "label_sr": "Samoljublje",
+    "label_en": "Self-love",
+    "definition_sr": "Preterana ljubav prema sebi koja potiskuje obzir prema drugima.",
+    "definition_en": "Excessive self-love that displaces consideration for others.",
+    "evidence": [
+      {
+        "work_id": "T089",
+        "quote_sr": "Самољубије пак, за ону љубов бешчиновну и беспутну, која нас високоумним, и к другима грабитељем и неправедним показује и твори.",
+        "paragraph_id_sr": "p-e6a13ffcafb6fffa-1",
+        "source_path": "corpus/sr_reading/T089.txt",
+        "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
+        "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
+        "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      }
+    ]
+  },
+  {
+    "id": "citanje",
+    "label_sr": "Čitanje",
+    "label_en": "Reading",
+    "definition_sr": "Usvajanje i razumevanje pisanog teksta kao saznajna i obrazovna delatnost.",
+    "definition_en": "The apprehension and understanding of written texts as a cognitive and educational activity.",
+    "evidence": [
+      {
+        "work_id": "T251",
+        "quote_sr": "За получити пристојеће ползовање од читања, најпре потреба је да је ово оном који чита пријатно.",
+        "paragraph_id_sr": "p-064c6bc966debeeb-1",
+        "source_path": "corpus/sr/T251.txt",
+        "source_sha256": "443608718ffc55eede81722f375b561aaa80a4a651c7aaed2b653cada157a686",
+        "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=82",
+        "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 82–87.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      }
+    ]
+  },
+  {
+    "id": "prosvetiteljstvo",
+    "label_sr": "Prosvećivanje",
+    "label_en": "Enlightenment",
+    "definition_sr": "Širenje znanja i razumnog rasuđivanja izvan uskog kruga učenih.",
+    "definition_en": "The dissemination of knowledge and rational judgement beyond a narrow learned circle.",
+    "evidence": [
+      {
+        "work_id": "T001",
+        "quote_sr": "Нека само окренемо један поглед на народе просвештене целе Европе; у садашњем веку сви се народи силе свој дијалект у совршенство довести; дело весма полезно, будући, да кад учени људи мисли своје на општему целога народа језику пишу, онда просвештеније разума и свет ученија не остаје само при онима који разумевају стари књижевни језик, но простире се и достиже и до сељана, преподавајући се најпростијему народу и чобаном, само ако знаду читати.",
+        "paragraph_id_sr": "p-991f1b092e5219ae-1",
+        "source_path": "corpus/sr/T001.txt",
+        "source_sha256": "c8e8c937e21b28a4e7d467b7c0431adffeeafba795c7dfe3ef86d2fbdd968667",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%89%D1%83%D0%B1%D0%B5%D0%B7%D0%BD%D0%B8_%D0%A5%D0%B0%D1%80%D0%B0%D0%BB%D0%B0%D0%BC%D0%BF%D0%B8%D1%98%D0%B5",
+        "source_edition": "Антологија српске књижевности; дигитални препис на Викизворнику.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      }
+    ]
+  },
+  {
+    "id": "opste-dobro",
+    "label_sr": "Opšte dobro",
+    "label_en": "Common good",
+    "definition_sr": "Dobro zajednice kao cilj usklađivanja pojedinačnih želja i postupaka.",
+    "definition_en": "The common welfare as an objective for coordinating individual desires and actions.",
+    "evidence": [
+      {
+        "work_id": "T245",
+        "quote_sr": "Од мудрога и паметнога иштимо добар савет и на- стављеније, од шаљива и весељака шалу и увесељеније; са верним и пос- тојаним содружавајмо се, у настојању за опште добро будимо сложни и испоручителни; за децу нашу избирајмо они начин живота к[а] којему се показују склони и способни, од зли[х] и неправедни[х] сви сложно бра- нимо се и желанија наша к добру управљајмо.",
+        "paragraph_id_sr": "p-2dcf93d695d9ebd2-1",
+        "source_path": "corpus/sr/T245.txt",
+        "source_sha256": "f421dad371701d10c65db389d446913bc0bb4db3b82490f9ed19f149c48c514b",
+        "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=21",
+        "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 21–25.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dositej Obradović"
+      }
+    ]
+  },
+  {
+    "id": "samouprava-narodna",
+    "label_sr": "Samouprava",
+    "label_en": "Local self-government",
+    "definition_sr": "Pravo i mogućnost zajednice da samostalno upravlja svojim poslovima.",
+    "definition_en": "The right and capacity of a community to administer its own affairs.",
+    "evidence": [
+      {
+        "work_id": "T292",
+        "quote_sr": "Према тој цељи све је било удешено: од централног прављенија до кмета у општини – нигде народ није добио ни трунка самоуправе.",
+        "paragraph_id_sr": "p-fc0d92340973ccbb-1",
+        "source_path": "corpus/sr_reading/T292.txt",
+        "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
+        "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+        "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Marković"
+      },
+      {
+        "work_id": "T415",
+        "quote_sr": "Бринући бригу о својим најближим дневним питањима сам, у својим локалним самоуправама, народ задовољава највећи део свога идеала — непосредног учешћа у управи.",
+        "paragraph_id_sr": "p-5b7cc4103339dd0e-1",
+        "source_path": "corpus/sr/T415.txt",
+        "source_sha256": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
+        "source_edition": "Милан Грол, Парламентаризам и децентрализација. Српски књижевни гласник, 1. јануар 1921, стр. 49–52.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Milan Grol"
+      }
+    ]
+  },
+  {
+    "id": "drzavni-socijalizam",
+    "label_sr": "Državni socijalizam",
+    "label_en": "State socialism",
+    "definition_sr": "Pravac socijalizma koji teži promenama prvenstveno kroz državni aparat.",
+    "definition_en": "A socialist tendency seeking change primarily through the state apparatus.",
+    "evidence": [
+      {
+        "work_id": "T186",
+        "quote_sr": "Колико су писци Турског програма били занијети идејом државног социјализма види се и из тога што су тражил ида држава монополизира наставу.",
+        "paragraph_id_sr": "p-2b946d01f4d659f8-1",
+        "source_path": "corpus/sr/T186.txt",
+        "source_sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%BE%D1%80%D0%B1%D0%B0_%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3_%D0%B8_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D0%BE%D0%B3_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC%D0%B0_%D1%83_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%BE%D1%98",
+        "source_edition": "Друга интернационала, Београд, 1951.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "revolucionarni-socijalizam",
+    "label_sr": "Revolucionarni socijalizam",
+    "label_en": "Revolutionary socialism",
+    "definition_sr": "Pravac socijalizma koji društvenu promenu vezuje za revolucionarnu političku borbu.",
+    "definition_en": "A socialist tendency linking social transformation to revolutionary political struggle.",
+    "evidence": [
+      {
+        "work_id": "T186",
+        "quote_sr": "Од њене побједе зависи побједа револуционарног социјализма над државним, зависи будућност социјалиситчког покрета у Француској.",
+        "paragraph_id_sr": "p-c7f76bcf3437d44e-1",
+        "source_path": "corpus/sr/T186.txt",
+        "source_sha256": "e9a82b4d2c57b77330dbf024bfa85dadb050f110504cdf9b9d869f0fa5cc2d50",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%BE%D1%80%D0%B1%D0%B0_%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3_%D0%B8_%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D0%BE%D0%B3_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC%D0%B0_%D1%83_%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D1%81%D0%BA%D0%BE%D1%98",
+        "source_edition": "Друга интернационала, Београд, 1951.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "radnicka-klasa",
+    "label_sr": "Radnička klasa",
+    "label_en": "Working class",
+    "definition_sr": "Društvena klasa koju čine radnici, u socijalističkoj teoriji posmatrana i kao politički činilac.",
+    "definition_en": "The social class comprising workers, regarded in socialist theory as a political agent.",
+    "evidence": [
+      {
+        "work_id": "T190",
+        "quote_sr": "Социјализам у Србији постаје политички самосталан фактор тек када је добио у одељеној радничкој класи своју кичму.",
+        "paragraph_id_sr": "p-e1940548b7cffeb9-1",
+        "source_path": "corpus/sr/T190.txt",
+        "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+        "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "radnicka-organizacija",
+    "label_sr": "Radnička organizacija",
+    "label_en": "Workers’ organisation",
+    "definition_sr": "Udruživanje radnika radi zastupanja njihovih ekonomskih i političkih interesa.",
+    "definition_en": "The association of workers to represent their economic and political interests.",
+    "evidence": [
+      {
+        "work_id": "T190",
+        "quote_sr": "Од самог почетка он је ударио сасвим новим путем, стварајући синдикалне и политичке организације, прихватајући економске интересе радничке класе и концентришући је за потпуно самосталну политичку борбу.",
+        "paragraph_id_sr": "p-a3cb01beb65656f3-1",
+        "source_path": "corpus/sr/T190.txt",
+        "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+        "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      },
+      {
+        "work_id": "T206",
+        "quote_sr": "И наши се радници, слично радницима свију културних земаља, самостално удружују у своје социјалистичке организације.",
+        "paragraph_id_sr": "p-02884576b3cb8c66-1",
+        "source_path": "corpus/sr/T206.txt",
+        "source_sha256": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%BE_%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5",
+        "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
+      }
+    ]
+  },
+  {
+    "id": "socijalna-politika",
+    "label_sr": "Socijalna politika",
+    "label_en": "Social policy",
+    "definition_sr": "Politika javnih ustanova usmerena na rešavanje društvenih problema i zaštitu stanovništva.",
+    "definition_en": "Public policy directed toward addressing social problems and protecting the population.",
+    "evidence": [
+      {
+        "work_id": "T191",
+        "quote_sr": "У таквим приликама мисао социјалних рефорама има да савлада много окорелог егоизма, лењости у мишљењу и огрезлости у блаженом животу дана и комада, да би држава престала бити само егзекутор и полицајац и примила на себе друштвене задаће око којих се данас креће политика свих културних земаља.",
+        "paragraph_id_sr": "p-9a53d751671e40dd-1",
+        "source_path": "corpus/sr/T191.txt",
+        "source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
+        "source_edition": "Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "zadruga",
+    "label_sr": "Zadruga",
+    "label_en": "Household cooperative",
+    "definition_sr": "Tradicionalna porodična zajednica sa zajedničkim radom, imovinom i raspodelom obaveza.",
+    "definition_en": "A traditional extended household with collective labour, property and allocation of duties.",
+    "evidence": [
+      {
+        "work_id": "T292",
+        "quote_sr": "О пословима у задрузи саветују се сви чланови задруге и мушки и женски, па и слуге ако их има; који ће шта радити, то је тако рећи само по себи одређено самим способностима задругара.",
+        "paragraph_id_sr": "p-9bd50c31c9c3f04a-1",
+        "source_path": "corpus/sr_reading/T292.txt",
+        "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
+        "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+        "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Marković"
+      },
+      {
+        "work_id": "T190",
+        "quote_sr": "У недостатку радничке класе, чија је историјска улога као носиоца радничког покрета и социјалистичке идеје могла имати за Светозара и његове другове само теоријски значај, они су нашли утехе и накнаде у задругама, као што су њихови руски учитељи рачунали на мир.",
+        "paragraph_id_sr": "p-cdb132afb7ccb30a-1",
+        "source_path": "corpus/sr/T190.txt",
+        "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+        "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
+      }
+    ]
+  },
+  {
+    "id": "agrarno-pitanje",
+    "label_sr": "Agrarno pitanje",
+    "label_en": "Agrarian question",
+    "definition_sr": "Pitanje uređenja zemljišnih odnosa i ekonomskog položaja zemljoradnika.",
+    "definition_en": "The question of land relations and the economic position of agricultural workers.",
+    "evidence": [
+      {
+        "work_id": "T207",
+        "quote_sr": "Једна од најглавнијих запрека економског напредовања нашег тежака јест, без сумње, неријешено аграрно питање, затим нерегулисано шумско питање и тешки застарјели и неправедни порески систем.",
+        "paragraph_id_sr": "p-f4870d2117672a09-1",
+        "source_path": "corpus/sr/T207.txt",
+        "source_sha256": "b9298cbfe583caa24dc472be0971fdec56dcfd6fcb4f3fe1a3e38d2bcf4f8f6f",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%90%D0%B3%D1%80%D0%B0%D1%80%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%B1%D0%BE%D1%81%D0%B0%D0%BD%D1%81%D0%BA%D0%B5_%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5",
+        "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
+      }
+    ]
+  },
+  {
+    "id": "kmetstvo",
+    "label_sr": "Kmetstvo",
+    "label_en": "Serfdom / tenant obligations",
+    "definition_sr": "Istorijski agrarni odnos kmeta i zemljoposednika koji povlači obaveze korišćenja zemlje.",
+    "definition_en": "A historical agrarian relationship between tenant and landowner involving obligations connected to land use.",
+    "evidence": [
+      {
+        "work_id": "T337",
+        "quote_sr": "Са свију страна чује се поклик да се мора већ једном и у нас почети озбиљно кидати са кметско-агинским одношајима.",
+        "paragraph_id_sr": "p-7f588dd9a9713e7d-1",
+        "source_path": "corpus/sr/T337.txt",
+        "source_sha256": "c5b1ca99c733089c4357f7fe0df686525854616d538ccd43bbcc142b2ffbc24c",
+        "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#28",
+        "source_edition": "Петар Кочић, „Кметовско питање у Босни и Херцеговини“, Српска ријеч, год. VII, бр. 95. Дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
+      }
+    ]
+  },
+  {
+    "id": "otkup-kmetova",
+    "label_sr": "Otkup kmetova",
+    "label_en": "Redemption of tenant obligations",
+    "definition_sr": "Ukidanje istorijskih kmetovskih obaveza otkupom prava na zemlju.",
+    "definition_en": "The abolition of historical tenancy obligations by redemption of land rights.",
+    "evidence": [
+      {
+        "work_id": "T352",
+        "quote_sr": "Многи су у тој тежњи сатрли сав свој иметак да намире другу половицу за откуп.",
+        "paragraph_id_sr": "p-cda7e1879ce9c18f-1",
+        "source_path": "corpus/sr/T352.txt",
+        "source_sha256": "79c4d23880971ccff95d637b8d7a308ebb4ed6e1ccd26663be8776ce435e4159",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144412",
+        "source_edition": "Петар Кочић, Босанскохерцеговачки сабор, I заседање, LII седница, 6. фебруар 1911; Сабрана дјела, Пројекат Растко, 2002.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
+      }
+    ]
+  },
+  {
+    "id": "servitut",
+    "label_sr": "Servitut",
+    "label_en": "Servitude",
+    "definition_sr": "Stvarno pravo ograničenog korišćenja tuđe imovine; kod Kočića se odnosi na šumske službenosti.",
+    "definition_en": "A limited right to use another’s property; Kočić considers woodland easements.",
+    "evidence": [
+      {
+        "work_id": "T205",
+        "quote_sr": "То толико проширено сервитутско право ограничила је босанско-херцеговачка управа постављајући границе појединим опћинама, затим продавањем шума појединим фирмама на експлоатисање и напосљетку забрањивањем оних шума које су одређене да боље расту.",
+        "paragraph_id_sr": "p-f63dacebadbfcde4-1",
+        "source_path": "corpus/sr/T205.txt",
+        "source_sha256": "7cd6b14937bbb3f25c65190eb6dca2c12725b4e6ba4fa72764acf30c21e507a3",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A8%D1%83%D0%BC%D1%81%D0%BA%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%82%D1%83%D1%82%D0%BD%D0%BE_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE",
+        "source_edition": "Петар Кочић: САБРАНА ДЈЕЛA I-IV, Ars libri • Бесједа • ТИА Јанус и Пројекат Растко библиотека српске културе на Интернету, aприл 2002.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
+      }
+    ]
+  },
+  {
+    "id": "demokratija",
+    "label_sr": "Demokratija",
+    "label_en": "Democracy",
+    "definition_sr": "Političko uređenje zasnovano na učešću građana u upravljanju zajednicom.",
+    "definition_en": "A political order founded on citizens’ participation in governing the community.",
+    "evidence": [
+      {
+        "work_id": "T384",
+        "quote_sr": "Не може се извести наше потпуно народно стапање, не може бити пуног развитка личности, група, народне целине, ако се наша држава не стави на чисто демократску основу.",
+        "paragraph_id_sr": "p-959a063de9d0ae85-1",
+        "source_path": "corpus/sr_reading/T384.txt",
+        "source_sha256": "482b2568c59fcc0e31c569f9462daf8de63f553552237c418cd02533a3f98f74",
+        "source_url": "https://archive.org/details/govoriilanci0000cvij",
+        "source_edition": "Јован Цвијић, Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174. Из списа: Југословенска Демократска Лига. Женева, јануар 1919.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      },
+      {
+        "work_id": "T415",
+        "quote_sr": "Очевидно је да парламентаризам није последња реч демократије.",
+        "paragraph_id_sr": "p-18293106b449369e-1",
+        "source_path": "corpus/sr/T415.txt",
+        "source_sha256": "e628b992b69616aa511faf0ea7cec82afc3af05aa2b2c6777c9bbc85482ff523",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
+        "source_edition": "Милан Грол, Парламентаризам и децентрализација. Српски књижевни гласник, 1. јануар 1921, стр. 49–52.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Milan Grol"
+      }
+    ]
+  },
+  {
+    "id": "liberalizam",
+    "label_sr": "Liberalizam",
+    "label_en": "Liberalism",
+    "definition_sr": "Politički pravac koji naglašava građanske slobode i ograničavanje samovoljne vlasti.",
+    "definition_en": "A political tradition emphasizing civil liberties and restraints on arbitrary authority.",
+    "evidence": [
+      {
+        "work_id": "T422",
+        "quote_sr": "Ово су у кратким цртама основи наше народне либерално-опозиционе политике.",
+        "paragraph_id_sr": "p-70216bbc823a87a3-1",
+        "source_path": "corpus/sr/T422.txt",
+        "source_sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+        "source_edition": "Светозар Милетић, „Основа програма за србску либерално-опозиционо странку“, Застава, год. IV, бр. 3 (5. јануар 1869) и бр. 4 (8. јануар 1869).",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Miletić"
+      }
+    ]
+  },
+  {
+    "id": "migracija",
+    "label_sr": "Migracija",
+    "label_en": "Migration",
+    "definition_sr": "Kretanje i preseljavanje stanovništva iz jedne sredine u drugu.",
+    "definition_en": "The movement and resettlement of populations from one area to another.",
+    "evidence": [
+      {
+        "work_id": "T383",
+        "quote_sr": "Истина, из историјских извора су познате извесне сеобе српскога народа у турско доба, и ти су нам податци драгоцени.",
+        "paragraph_id_sr": "p-1715a6292f0856a0-1",
+        "source_path": "corpus/sr/T383.txt",
+        "source_sha256": "9082bef52a6a18205074297352cf36d414f1d8d74ca5adbec097178cf407f76c",
+        "source_url": "https://archive.org/details/govoriilanci0000cvij",
+        "source_edition": "Јован Цвијић, Предавање, Народна скупштина, Београд, 26. марта 1922, објављено у Просветиној библиотеци, Сарајево 1922; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 145–164.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "etnografska-karta",
+    "label_sr": "Etnografska karta",
+    "label_en": "Ethnographic map",
+    "definition_sr": "Kartografski prikaz rasprostranjenosti etničkih ili kulturnih skupina, podložan metodološkoj kritici.",
+    "definition_en": "A map of the distribution of ethnic or cultural groups, subject to methodological criticism.",
+    "evidence": [
+      {
+        "work_id": "T381",
+        "quote_sr": "Највећи њихов број, етнографске карте балканских аутора, несумњиво су шовинистичке.",
+        "paragraph_id_sr": "p-e9671a48f295abe9-1",
+        "source_path": "corpus/sr_reading/T381.txt",
+        "source_sha256": "0db0f1f6f7be2494765cb7fab5fd8205dd57831eb90e3e0485b21a93d5543be3",
+        "source_url": "https://archive.org/details/govoriilanci0000cvij",
+        "source_edition": "Јован Цвијић, Срђ, Дубровник, 1907; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 57–63.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "etnologija",
+    "label_sr": "Etnologija",
+    "label_en": "Ethnology",
+    "definition_sr": "Naučna disciplina koja proučava kulturne prakse i zajednice ljudi.",
+    "definition_en": "The scholarly discipline studying cultural practices and human communities.",
+    "evidence": [
+      {
+        "work_id": "T399",
+        "quote_sr": "Од ове школске године уводи се у наше средње школе предавање етнологије, и то у VII разреду са једним часом недељно — засад истина још под општим именом земљописа као наставног предмета: али ипак као засебан отсек, који се засебно и предаје.",
+        "paragraph_id_sr": "p-9e3464ec215849ba-1",
+        "source_path": "corpus/sr_reading/T399.txt",
+        "source_sha256": "14717007132ef3e1f74ab99f598f946931fe4e42f7338ea4724981ed0e069537",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-5-godina-19303.pdf#page=19",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 5 (1930), стр. 1–5",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Erdeljanović"
+      },
+      {
+        "work_id": "T388",
+        "quote_sr": "У њима је рефирисано о врло многим књигама и из области Етнологије, Етнографије и Антропогеографије.",
+        "paragraph_id_sr": "p-4313629ee257f4aa-1",
+        "source_path": "corpus/sr/T388.txt",
+        "source_sha256": "7156401a982f95a4ecf152b2af7e0429d5cc8ef61f32c90f22394c971e10f79b",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=48",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 1 (1926), стр. 45–53",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Tihomir Đorđević"
+      }
+    ]
+  },
+  {
+    "id": "muzeologija",
+    "label_sr": "Muzej kao naučna ustanova",
+    "label_en": "Museum as a research institution",
+    "definition_sr": "Uloga muzeja u prikupljanju, čuvanju, stručnom proučavanju i predstavljanju predmeta.",
+    "definition_en": "The museum’s role in collecting, preserving, researching and presenting objects.",
+    "evidence": [
+      {
+        "work_id": "T389",
+        "quote_sr": "На првом месту, у свима градовима, у којима сам ја имао прилике да се изближе упознам са историјом и радом главних музеја, и творци и руковаоци музеја су били стручњаци, научници, обично професори университета.",
+        "paragraph_id_sr": "p-af9809f63aa6339d-1",
+        "source_path": "corpus/sr/T389.txt",
+        "source_sha256": "e191327d830b66e774f52ff4649fb54ca67b58e9b66b6787d9de71fed654afa6",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=57",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 1 (1926), стр. 54–56",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Erdeljanović"
+      },
+      {
+        "work_id": "T395",
+        "quote_sr": "У свима већим градовима Европе и Америке, гдешто и ван њих, има бар по један Етнографски Музеј.",
+        "paragraph_id_sr": "p-9c3c001bbcac3f04-1",
+        "source_path": "corpus/sr/T395.txt",
+        "source_sha256": "bb75b3407acf4aea0a962c1cebb1adc76e37e51c6b41cdda6718fdbedc899128",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=83",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 2 (1927), стр. 81–82",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Tihomir Đorđević"
+      }
+    ]
+  },
+  {
+    "id": "kulturna-zona",
+    "label_sr": "Kulturna zona",
+    "label_en": "Cultural zone",
+    "definition_sr": "Područje obeleženo širenjem i međusobnim prožimanjem kulturnih uticaja.",
+    "definition_en": "An area characterized by the distribution and interaction of cultural influences.",
+    "evidence": [
+      {
+        "work_id": "T454",
+        "quote_sr": "Тако су се различите цивилизацијске зоне развиле у тесној вези с основним географским особинама, нарочито с онима које би се могле назвати особинама спајања и продирања.",
+        "paragraph_id_sr": "p-1a768e6991dabff6-1",
+        "source_path": "corpus/sr/T454.txt",
+        "source_sha256": "67a5591c2e9155cc18b36e7a158afdfeeb313a2cafeb0fe0de84d3dc29972fc5",
+        "source_url": "https://velikirat.nb.rs/items/show/1179",
+        "source_edition": "The Geographical Review, vol. 5, no. 6 (June 1918), pp. 470–482",
+        "source_role": "serbian-translation",
+        "original_language": "en",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "gostoprimstvo",
+    "label_sr": "Gostoprimstvo",
+    "label_en": "Hospitality",
+    "definition_sr": "Običaj primanja i zaštite gosta; predmet uporednog proučavanja običaja.",
+    "definition_en": "The custom of receiving and protecting a guest, a subject of comparative study of customs.",
+    "evidence": [
+      {
+        "work_id": "T157",
+        "quote_sr": "Обичај гостопримства констатован је код врло многих народа, и био је, вероватно, познат уопште свима народима на примитивном ступњу.",
+        "paragraph_id_sr": "p-5c6e79f9fd41dcc9-1",
+        "source_path": "corpus/sr_reading/T157.txt",
+        "source_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
+        "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+        "source_edition": "Веселин Чајкановић, Студије из религије и фолклора, Српски етнографски зборник XXXI, Београд, 1924, стр. 1–24 и напомене стр. 169–171.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Veselin Čajkanović"
+      }
+    ]
+  },
+  {
+    "id": "teofanija",
+    "label_sr": "Teofanija",
+    "label_en": "Theophany",
+    "definition_sr": "Pojava ili otkrivanje božanstva u priči, verovanju ili religijskom iskustvu.",
+    "definition_en": "The appearance or manifestation of a deity in narrative, belief or religious experience.",
+    "evidence": [
+      {
+        "work_id": "T157",
+        "quote_sr": "И у веровањима и умотворинама нашег народа (као што се уосталом само може и очекивати), има доста примера за теофанију и теоксенију.",
+        "paragraph_id_sr": "p-280475ff81caabe9-1",
+        "source_path": "corpus/sr_reading/T157.txt",
+        "source_sha256": "17f55edfdf5f114d290bd120ccc6f92ba27416301a80b451199572155c813ee6",
+        "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+        "source_edition": "Веселин Чајкановић, Студије из религије и фолклора, Српски етнографски зборник XXXI, Београд, 1924, стр. 1–24 и напомене стр. 169–171.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Veselin Čajkanović"
+      }
+    ]
+  },
+  {
+    "id": "donji-svet",
+    "label_sr": "Donji svet",
+    "label_en": "Underworld",
+    "definition_sr": "U mitološkim predstavama, prostor ispod sveta živih, često povezan sa mrtvima.",
+    "definition_en": "In mythology, the region beneath the world of the living, often associated with the dead.",
+    "evidence": [
+      {
+        "work_id": "T166",
+        "quote_sr": "Да наш народ доњи свет (или улазак у њега) замишља као дубоку јаму,\nима и иначе доказа.",
+        "paragraph_id_sr": "p-a5414b0ca89792a7-1",
+        "source_path": "corpus/sr/T166.txt",
+        "source_sha256": "b6e59af2bf822febde3314f7c70db1f86befa2133c4a43573c71f8bbe8ec12ed",
+        "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+        "source_edition": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Veselin Čajkanović"
+      }
+    ]
+  },
+  {
+    "id": "ritual",
+    "label_sr": "Ritual",
+    "label_en": "Ritual",
+    "definition_sr": "Obredno određen postupak ili niz postupaka sa simboličkim ili religijskim značenjem.",
+    "definition_en": "A prescribed ceremonial act or sequence of acts with symbolic or religious meaning.",
+    "evidence": [
+      {
+        "work_id": "T156",
+        "quote_sr": "Довољно је, на пример,\nподсетити на ритуално једење рибе у разним мистеријама, на рибу као символ на гробовима,\nхришћанским и паганским, или као украс на вазама и пехарима, које су многи од средоземних\nнарода стављали у гробове, поред мртваца.",
+        "paragraph_id_sr": "p-019ff96450a77ad7-1",
+        "source_path": "corpus/sr/T156.txt",
+        "source_sha256": "25ffa2fc9675b285bc1788da7f6b909b49ab48b157c186788b7c88a3f02f81d5",
+        "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+        "source_edition": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Veselin Čajkanović"
+      }
+    ]
+  },
+  {
+    "id": "magija",
+    "label_sr": "Magija",
+    "label_en": "Magic",
+    "definition_sr": "Verovanje da određene radnje ili pojave mogu natprirodno uticati na druge događaje.",
+    "definition_en": "Belief that particular acts or phenomena can exert supernatural influence on other events.",
+    "evidence": [
+      {
+        "work_id": "T158",
+        "quote_sr": "Када дакле знамо какву магичну снагу, у датом тренутку, може имати смеј, неће нам бити тешко да разумемо стихове из народне песме са којима сам почео овај чланак.",
+        "paragraph_id_sr": "p-d8843763972117e4-1",
+        "source_path": "corpus/sr_reading/T158.txt",
+        "source_sha256": "9cc9470230b613e7df96ffa884737498e7c098db253f014cb22e9a5abee40738",
+        "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+        "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, str. 25–42, 172–173, 180 (ispravka).",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Veselin Čajkanović"
+      }
+    ]
+  },
+  {
+    "id": "kumstvo",
+    "label_sr": "Kumstvo",
+    "label_en": "Ritual kinship",
+    "definition_sr": "Duhovno ili obredno srodstvo sa tradicionalno propisanim međuljudskim obavezama.",
+    "definition_en": "Spiritual or ritual kinship involving traditionally prescribed interpersonal obligations.",
+    "evidence": [
+      {
+        "work_id": "T161",
+        "quote_sr": "Станојло зна да не сме дићи руку на кума, са којим је везан везом кумства, и зато гледа да ту везу раскине, или да се, бар за овај тренутак, сачува од одговорности.",
+        "paragraph_id_sr": "p-b25a15f2d21ca5ae-1",
+        "source_path": "corpus/sr_reading/T161.txt",
+        "source_sha256": "cc0da19695a9ff31d47ba031541b2e9b67635cfd4b065d55fbf9fd0eb8f2dfa4",
+        "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+        "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, str. 85–98, 175–176.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Veselin Čajkanović"
+      }
+    ]
+  },
+  {
+    "id": "beskonacnost",
+    "label_sr": "Beskonačnost",
+    "label_en": "Infinity",
+    "definition_sr": "Pojam neograničenog, odnosno odsustva krajnje granice.",
+    "definition_en": "The notion of the unbounded, or the absence of a final limit.",
+    "evidence": [
+      {
+        "work_id": "T451",
+        "quote_sr": "Од великих проблема Метафизике проблем бескрајности је, поред проблема бесмртности душе, најпопуларнији проблем њен.",
+        "paragraph_id_sr": "p-d918e7b3ce9b9fff-1",
+        "source_path": "corpus/sr/T451.txt",
+        "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+        "source_edition": "Дело, књ. 30, стр. 96–110",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "finitizam",
+    "label_sr": "Finitizam",
+    "label_en": "Finitism",
+    "definition_sr": "Učenje koje u određenoj oblasti odbacuje stvarnu beskonačnost; Petronijević ga primenjuje na prostor i vreme.",
+    "definition_en": "A doctrine rejecting actual infinity in a given domain; Petronijević applies it to space and time.",
+    "evidence": [
+      {
+        "work_id": "T440",
+        "quote_sr": "Финитистичко учење о простору и времену формулисано је у два јасно различита облика: униформни и биформни финитизам.",
+        "paragraph_id_sr": "p-36ae43a1e58ff38f-1",
+        "source_path": "corpus/sr/T440.txt",
+        "source_sha256": "5ae3890b770b1554f997b9fab104e9090977a6c76fd2cdc9c4bb2c8a06a578f6",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/13.pdf",
+        "source_edition": "Revue générale des sciences pures et appliquées, t. 33, no. 13 (15 July 1922), pp. 401–402.",
+        "source_role": "serbian-translation",
+        "original_language": "fr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "neprekidnost",
+    "label_sr": "Neprekidnost",
+    "label_en": "Continuity",
+    "definition_sr": "Svojstvo kontinuuma; u matematici i filozofiji pitanje odnosa neprekidnosti prostora i brojeva.",
+    "definition_en": "A property of the continuum; in mathematics and philosophy, the relation between the continuity of space and numbers.",
+    "evidence": [
+      {
+        "work_id": "T437",
+        "quote_sr": "Најзад, у четвртом и последњем одељку расправе изнето је неколико примедаба о такозваном проблему континуума; нарочито се утврђује да се проблем бројног континуума не поклапа с проблемом просторног континуума, како се то обично претпоставља.",
+        "paragraph_id_sr": "p-4c1a61b305b5c5e5-1",
+        "source_path": "corpus/sr/T437.txt",
+        "source_sha256": "3de58d95f954581ff1b0062831da07a45da2b307f25bbf416481cd03f83328f9",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/05.pdf",
+        "source_edition": "Kant-Studien 13, nos. 1–3 (1908), pp. 158–159, Selbstanzeigen.",
+        "source_role": "serbian-translation",
+        "original_language": "de",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "brzina-svetlosti",
+    "label_sr": "Brzina svetlosti",
+    "label_en": "Speed of light",
+    "definition_sr": "Brzina prostiranja svetlosti; u fizici granična brzina u vakuumu, ovde predmet istorijske interpretacije.",
+    "definition_en": "The speed at which light propagates; in physics the limiting speed in vacuum, here the subject of a historical interpretation.",
+    "evidence": [
+      {
+        "work_id": "T440",
+        "quote_sr": "Постоји само једно рационално објашњење чињенице постојања граничне брзине светлости: оно које даје финитистичко учење о простору и времену.",
+        "paragraph_id_sr": "p-d6630c405d4ceab3-1",
+        "source_path": "corpus/sr/T440.txt",
+        "source_sha256": "5ae3890b770b1554f997b9fab104e9090977a6c76fd2cdc9c4bb2c8a06a578f6",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/13.pdf",
+        "source_edition": "Revue générale des sciences pures et appliquées, t. 33, no. 13 (15 July 1922), pp. 401–402.",
+        "source_role": "serbian-translation",
+        "original_language": "fr",
+        "bibliographic_author": "Branislav Petronijević"
+      },
+      {
+        "work_id": "T469",
+        "quote_sr": "У осталом посматрање помрачења Јупитерових пратилаца важно је за науку о светлости и због тога, што се помоћу њих може одредити брзина светлости, као што ћемо доцније видети.",
+        "paragraph_id_sr": "p-fb66204c1de149c1-1",
+        "source_path": "corpus/sr/T469.txt",
+        "source_sha256": "d0b5382f21ebc8f6797ebdcbc0242956a125b8cad80a16962ec682e12c1f63c6",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/74827",
+        "source_edition": "Београд: Српска књижевна задруга, Државна штампарија Краљевине Србије, 1895.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Đorđe Stanojević"
+      }
+    ]
+  },
+  {
+    "id": "preslikavanje",
+    "label_sr": "Preslikavanje",
+    "label_en": "Mapping",
+    "definition_sr": "Uspostavljanje odgovaranja između elemenata ili odnosa različitih skupova ili pojava.",
+    "definition_en": "Establishing a correspondence between elements or relations in different sets or phenomena.",
+    "evidence": [
+      {
+        "work_id": "T258",
+        "quote_sr": "Али, општи појам пресликавања далеко је опсежнији и он се, као\nцрвен конац, провлачи не само кроз све области науке већ и кроз све\nманифестације људског духовног живота.",
+        "paragraph_id_sr": "p-f51c54192fc8e93a-1",
+        "source_path": "corpus/sr/T258.txt",
+        "source_sha256": "3ba5aab25ddf6fd2c7050b65d7cdd0f325a07b57e765bd4651fd9ab412aadfbf",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
+        "source_edition": "Метафоре и алегорије, 1997, PDF str. 127–139.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Mihailo Petrović Alas"
+      }
+    ]
+  },
+  {
+    "id": "algebarska-jednacina",
+    "label_sr": "Algebarska jednačina",
+    "label_en": "Algebraic equation",
+    "definition_sr": "Jednačina u kojoj su nepoznate povezane algebarskim operacijama.",
+    "definition_en": "An equation relating unknowns through algebraic operations.",
+    "evidence": [
+      {
+        "work_id": "T373",
+        "quote_sr": "Претпоставимо a₀ ≠ 0, a₁ ≠ 0 (што нимало не умањује општост), и нека је α онај корен једначине (1) који је најближи координатном почетку (или један од таквих корена, ако их има више истог модула).",
+        "paragraph_id_sr": "p-f6dbce28c6a09aa0-1",
+        "source_path": "corpus/sr/T373.txt",
+        "source_sha256": "fbc848a09982a7523dcf4071598508296e23f0c3e50accd88d5eb9814c340b85",
+        "source_url": "https://www.numdam.org/item/NAM_1919_4_19__281_0/",
+        "source_edition": "Михаило Петровић Алас, Théorème général sur les équations algébriques, Nouvelles annales de mathématiques, 4e série, t. 19 (August 1919), pp. 281–284.",
+        "source_role": "serbian-translation",
+        "original_language": "fr",
+        "bibliographic_author": "Mihailo Petrović Alas"
+      }
+    ]
+  },
+  {
+    "id": "periodni-sistem",
+    "label_sr": "Periodni sistem",
+    "label_en": "Periodic table",
+    "definition_sr": "Sistem raspoređivanja hemijskih elemenata prema periodičnim svojstvima; u istorijskim raspravama razmatraju se i atomske težine.",
+    "definition_en": "The arrangement of chemical elements by periodic properties; historical discussions also consider atomic weights.",
+    "evidence": [
+      {
+        "work_id": "T505",
+        "quote_sr": "Њуландс (1864) већ су изразили општу мисао периодичности хемиских елемената поређаних по величини њихових атомских тежина.",
+        "paragraph_id_sr": "p-3712df03e4b5ef0a-1",
+        "source_path": "corpus/sr/T505.txt",
+        "source_sha256": "dc04ef8d427773c3a6f17c352b9cf1c86c5a0f1c98882e4ca35adca7c330b3fe",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/63.pdf",
+        "source_edition": "Споменица педесетогодишњице професорског рада С. М. Лозанића, Београд, Будућност, 1922, стр. 287–294.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "radijum",
+    "label_sr": "Radijum",
+    "label_en": "Radium",
+    "definition_sr": "Hemijski element Ra, prirodno radioaktivan zemnoalkalni metal.",
+    "definition_en": "The chemical element Ra, a naturally radioactive alkaline-earth metal.",
+    "evidence": [
+      {
+        "work_id": "T438",
+        "quote_sr": "Код радијума, једног од најактивнијих и најпознатијих радиоактивних елемената, констатоване су три врсте тих зракова: зраци α, састављени из позитивно наелектрисаних делића; зраци β, састављени из негативно наелектрисаних делића; и зраци γ, који представљају таласаста кретања слично обичним светлосним и Рентгеновим зрацима.",
+        "paragraph_id_sr": "p-09477d683545ced3-1",
+        "source_path": "corpus/sr/T438.txt",
+        "source_sha256": "79e340dfe8a12d6380bfe4738c3815e9cf0d2bba8538e984703c5593c71a55c3",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/68.pdf",
+        "source_edition": "Женски покрет, год. IV, св. 9 и 10 (новембар и децембар 1923), стр. 385–387.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "naucno-otkrice",
+    "label_sr": "Naučno otkriće",
+    "label_en": "Scientific discovery",
+    "definition_sr": "Utvrđivanje ranije nepoznate naučne činjenice ili odnosa; ovde i pitanje prvenstva otkrića.",
+    "definition_en": "Establishing a previously unknown scientific fact or relation; here also the question of priority.",
+    "evidence": [
+      {
+        "work_id": "T504",
+        "quote_sr": "Ја сам, упоређујући проналазаче у неколико класичних примера ове врсте, дошао до општег резултата, да од два или више проналазача једне идеје постоји увек један који се има сматрати за главног проналазача, док други проналазач, односно остали проналазачи престављају споредне проналазаче.",
+        "paragraph_id_sr": "p-4b3f89da58ee625a-1",
+        "source_path": "corpus/sr/T504.txt",
+        "source_sha256": "c63e96ee4260bb9666f20c54e79fe613f52ac606bba86342fd1a7b3146b4288e",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/22.pdf",
+        "source_edition": "Летопис Матице српске, год. 101, књ. 313, св. 1–3 (1927), стр. 211–215.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      },
+      {
+        "work_id": "T465",
+        "quote_sr": "Рендгеново откриће вероватно ће нам ускоро омогућити да одлучимо која је од неколико постојећих теорија исправна.",
+        "paragraph_id_sr": "p-18835c94b57439d6-1",
+        "source_path": "corpus/sr/T465.txt",
+        "source_sha256": "d3621dc1654cd227a364a5b59fccfae065be3dc3df4fbc76ba8bea83dbc81916",
+        "source_url": "https://archive.org/details/jstor-1623596",
+        "source_edition": "М. И. Пупин, Science, New Series, vol. 3, no. 59, 14 February 1896, pp. 231–235, Plate III, Fig. 1.",
+        "source_role": "serbian-translation",
+        "original_language": "en",
+        "bibliographic_author": "Mihajlo Pupin"
+      }
+    ]
+  },
+  {
+    "id": "naucni-metod",
+    "label_sr": "Naučni metod",
+    "label_en": "Scientific method",
+    "definition_sr": "Skup sistematskih postupaka kojima se proučavaju i proveravaju pojave.",
+    "definition_en": "A set of systematic procedures for studying and testing phenomena.",
+    "evidence": [
+      {
+        "work_id": "T426",
+        "quote_sr": "Векови, који буду дошли после нашег имаће нове методе математичке, механичке и експерименталне за проучавање појава.",
+        "paragraph_id_sr": "p-d017693bc59c8d4b-1",
+        "source_path": "corpus/sr/T426.txt",
+        "source_sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 7–11",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      },
+      {
+        "work_id": "T381",
+        "quote_sr": "Ја ћу о првим двема тачкама, о принципима и методама, изнети неколико напомена које би могле послужити као база за дискусију.",
+        "paragraph_id_sr": "p-670823eded9f29a0-1",
+        "source_path": "corpus/sr_reading/T381.txt",
+        "source_sha256": "0db0f1f6f7be2494765cb7fab5fd8205dd57831eb90e3e0485b21a93d5543be3",
+        "source_url": "https://archive.org/details/govoriilanci0000cvij",
+        "source_edition": "Јован Цвијић, Срђ, Дубровник, 1907; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 57–63.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "zakon-prirode",
+    "label_sr": "Prirodni zakon",
+    "label_en": "Law of nature",
+    "definition_sr": "Opšti odnos ili pravilnost među prirodnim pojavama.",
+    "definition_en": "A general relation or regularity among natural phenomena.",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "Природни су закони општи, вреде за све векове и просторе; они су израз општих особина, појава и процеса у вечним променама.",
+        "paragraph_id_sr": "p-091e86b7d41698f9-1",
+        "source_path": "corpus/sr/T427.txt",
+        "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "uzrocnost",
+    "label_sr": "Uzročnost",
+    "label_en": "Causality",
+    "definition_sr": "Odnos uzroka i posledice u objašnjenju pojava.",
+    "definition_en": "The relation of cause and effect in explaining phenomena.",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "Свако доба има својих одговора на питање: шта је узрок односа међу природним појавама“ 'Ти одговори одговарају стању развијености човека, његовој интелектуалној моћи, управо рећи природи апарата мишљења, који је и постао под утицајем природе, њених процеса и промена.",
+        "paragraph_id_sr": "p-091e86b7d41698f9-1",
+        "source_path": "corpus/sr/T427.txt",
+        "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      },
+      {
+        "work_id": "T473",
+        "quote_sr": "Наука је посредница између знања и философије; знање је испрекидано и оно само има кратке везе, наука тражи даље узроке и дуже везе, док философија провлачи најдуже, најдаље, те и најфиније, најтеже конце кроз области појава.",
+        "paragraph_id_sr": "p-0a092c4808ff086f-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "glecer",
+    "label_sr": "Glečer",
+    "label_en": "Glacier",
+    "definition_sr": "Velika masa prirodnog leda nastala nagomilavanjem snega, koja se pod dejstvom gravitacije kreće.",
+    "definition_en": "A large mass of natural ice formed by accumulated snow, moving under gravity.",
+    "evidence": [
+      {
+        "work_id": "T430",
+        "quote_sr": "У цирку Широкога Дола морао је бити или фирнски глечер, или можда глечер с малим глечерским језиком, који је висио на страни долине.",
+        "paragraph_id_sr": "p-9cbc62330155f180-1",
+        "source_path": "corpus/sr/T430.txt",
+        "source_sha256": "76747e976d5e2652a3c7fbede1cdabbe75f368db9e6b61538889eaf9aeeee728",
+        "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04#page/113/mode/1up",
+        "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4 (1914), стр. 211–212.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      },
+      {
+        "work_id": "T461",
+        "quote_sr": "Узрок томе биће у недостатку пластичких погодаба, које су неопходне за развитак глечера на тој висини.",
+        "paragraph_id_sr": "p-e7a1e227f1d3f7a2-1",
+        "source_path": "corpus/sr/T461.txt",
+        "source_sha256": "eda490661df006122c32a9c5c60c8960e4702b1dba9e7c6899214d0e2e22c3fb",
+        "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04?pageIndex=00114",
+        "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4, април 1914, стр. 212–214",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Rista T. Nikolić"
+      }
+    ]
+  },
+  {
+    "id": "glacijalni-reljef",
+    "label_sr": "Glacijalni reljef",
+    "label_en": "Glacial landforms",
+    "definition_sr": "Oblici terena nastali erozijom i taloženjem ledenjačkog materijala.",
+    "definition_en": "Landforms produced by glacial erosion and deposition.",
+    "evidence": [
+      {
+        "work_id": "T461",
+        "quote_sr": "Највиши делови Копаоника, Суво Рудиште (2140) и Вучи Крш (2036), прелазе дилувијалну глацијалну снежну линију и били су заглечерени са северо-источне стране.",
+        "paragraph_id_sr": "p-c336a3bb42a1053e-1",
+        "source_path": "corpus/sr/T461.txt",
+        "source_sha256": "eda490661df006122c32a9c5c60c8960e4702b1dba9e7c6899214d0e2e22c3fb",
+        "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04?pageIndex=00114",
+        "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4, април 1914, стр. 212–214",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Rista T. Nikolić"
+      },
+      {
+        "work_id": "T430",
+        "quote_sr": "На путовањима по Србији пажљиво сам тражио трагове старих глечера, нарочито на Миџору, Копаонику, Голији и Сувој Планини.",
+        "paragraph_id_sr": "p-e1ddb58909f848d4-1",
+        "source_path": "corpus/sr/T430.txt",
+        "source_sha256": "76747e976d5e2652a3c7fbede1cdabbe75f368db9e6b61538889eaf9aeeee728",
+        "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04#page/113/mode/1up",
+        "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4 (1914), стр. 211–212.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "erozija",
+    "label_sr": "Erozija",
+    "label_en": "Erosion",
+    "definition_sr": "Proces odnošenja i preoblikovanja površinskog materijala delovanjem vode, vetra ili leda.",
+    "definition_en": "The removal and reshaping of surface material by water, wind or ice.",
+    "evidence": [
+      {
+        "work_id": "T428",
+        "quote_sr": "де Мартон се бави циклусом речне ерозије; можда је претрес питања клисурастих долина и тераса могао бити темељнији и у већој мери узети у обзир најновије резултате.",
+        "paragraph_id_sr": "p-4eedad24388bbf67-1",
+        "source_path": "corpus/sr/T428.txt",
+        "source_sha256": "57f87cb4d2b07d68364a473b446740e7c3ea82c8c5aba4e4d4396a60ef4fb64e",
+        "source_url": "https://archive.org/details/annalesdegeograp0018lgal/page/n410/mode/1up",
+        "source_edition": "Annales de géographie, XVIII, no 102, 15 novembre 1909, pp. 385–389",
+        "source_role": "serbian-translation",
+        "original_language": "fr",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "hidrografija",
+    "label_sr": "Hidrografija",
+    "label_en": "Hydrography",
+    "definition_sr": "Proučavanje i opis rasporeda, tokova i osobina voda.",
+    "definition_en": "The study and description of the distribution, courses and properties of waters.",
+    "evidence": [
+      {
+        "work_id": "T445",
+        "quote_sr": "Из ових хидрографских појава види се како су хидрографске прилике у Чепелици више зависне од моментаних и локалних појава него у Требишњици.",
+        "paragraph_id_sr": "p-755b4454ab94d7d1-1",
+        "source_path": "corpus/sr/T445.txt",
+        "source_sha256": "6cd9a8e2a1ea08a6eb48be7cf15888272ad712c44dbd785369da556b15af6657",
+        "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00063",
+        "source_edition": "Гласник Српског географског друштва, св. 1 (1912), стр. 110–112",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jevto Dedijer"
+      },
+      {
+        "work_id": "T431",
+        "quote_sr": "Карсна хидрографија и карсни облици изложени су због тога знатним променама.",
+        "paragraph_id_sr": "p-a6c1121b4959b1de-1",
+        "source_path": "corpus/sr/T431.txt",
+        "source_sha256": "6e155ecd277fe7f352c5bea286feba090c089a06da8c749d5c9acd43197cc903",
+        "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04#page/116/mode/1up",
+        "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4 (1914), стр. 215–218.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
+      }
+    ]
+  },
+  {
+    "id": "kameno-doba",
+    "label_sr": "Kameno doba",
+    "label_en": "Stone Age",
+    "definition_sr": "Praistorijsko razdoblje obeleženo pretežno kamenim oruđima, tradicionalno podeljeno na starije i mlađe kameno doba.",
+    "definition_en": "A prehistoric era characterized chiefly by stone tools, traditionally divided into older and newer periods.",
+    "evidence": [
+      {
+        "work_id": "T448",
+        "quote_sr": "Прво доба људске културе зове се старо камено доба или палеолитска периода, а други се део зове ново камено доба или неолитска периода.",
+        "paragraph_id_sr": "p-dab15aef7f84197a-1",
+        "source_path": "corpus/sr/T448.txt",
+        "source_sha256": "e9d8443eaeb64e434289c6e996def0ea01db5298b779707a33ec85c7d59405ff",
+        "source_url": "https://www.digitalna.resavskabiblioteka.rs/index.php/items/show/1019",
+        "source_edition": "Јован Жујовић, Камено доба. Београд: Српска књижевна задруга, 1893, 207 стр. Препис: Distributed Proofreaders Europe, пројекат Растко; обрада Никола Смоленски.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Žujović"
+      }
+    ]
+  },
+  {
+    "id": "refleksija",
+    "label_sr": "Ogledanje svetlosti",
+    "label_en": "Reflection of light",
+    "definition_sr": "Odraz svetlosti pri susretu sa površinom, u zavisnosti od osobina te površine.",
+    "definition_en": "The reflection of light at a surface, depending on the characteristics of that surface.",
+    "evidence": [
+      {
+        "work_id": "T469",
+        "quote_sr": "Какво ће пак то одбијање светлости бити, зависи од природе самих површина, које светлост одбијају; ако су те површине зрнасте, неравне, рапаве, дакле у опште неправилне, онда се светлост, одбијајући се, растура на све стране, те се зато и каже, да је то растурена (дифузна) светлост.",
+        "paragraph_id_sr": "p-a5c43f41eac995ff-1",
+        "source_path": "corpus/sr/T469.txt",
+        "source_sha256": "d0b5382f21ebc8f6797ebdcbc0242956a125b8cad80a16962ec682e12c1f63c6",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/74827",
+        "source_edition": "Београд: Српска књижевна задруга, Државна штампарија Краљевине Србије, 1895.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Đorđe Stanojević"
+      }
+    ]
+  },
+  {
+    "id": "histerezis",
+    "label_sr": "Histerezis",
+    "label_en": "Hysteresis",
+    "definition_sr": "Zavisnost trenutnog stanja sistema od prethodnih stanja; u magnetizmu istorijska zavisnost magnetizacije od pobude.",
+    "definition_en": "Dependence of a system’s present state on its previous states; in magnetism, dependence of magnetization on prior excitation.",
+    "evidence": [
+      {
+        "work_id": "T401",
+        "quote_sr": "До сада није дато задовољавајуће објашњење узрока хистерезе.",
+        "paragraph_id_sr": "p-43a454c75924a97f-1",
+        "source_path": "corpus/sr/T401.txt",
+        "source_sha256": "1fd4cac061f24a6af8e15aa08e7c06899a85ef0ae4379348debca627333e7f54",
+        "source_url": "https://en.wikisource.org/wiki/The_Losses_Due_to_Hysteresis_in_Transformers",
+        "source_edition": "Nikola Tesla, The Losses Due to Hysteresis in Transformers. The Electrical Engineer (New York), 9 April 1890, p. 221.",
+        "source_role": "serbian-translation",
+        "original_language": "en",
+        "bibliographic_author": "Nikola Tesla"
+      }
+    ]
+  },
+  {
+    "id": "san",
+    "label_sr": "San",
+    "label_en": "Dreaming",
+    "definition_sr": "Subjektivno iskustvo slika, misli ili osećanja tokom spavanja.",
+    "definition_en": "The subjective experience of images, thoughts or feelings during sleep.",
+    "evidence": [
+      {
+        "work_id": "T456",
+        "quote_sr": "Сан долази несумњиво међу најчудније и најзагонетније појаве, којима се бави мислени дух људски.",
+        "paragraph_id_sr": "p-5e053fa70315f7d8-1",
+        "source_path": "corpus/sr_reading/T456.txt",
+        "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+        "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "proricanje",
+    "label_sr": "Proricanje iz snova",
+    "label_en": "Divination by dreams",
+    "definition_sr": "Verovanje da snovi mogu nagovestiti buduće događaje; predmet kritičkog ispitivanja.",
+    "definition_en": "The belief that dreams may foretell future events, a subject of critical examination.",
+    "evidence": [
+      {
+        "work_id": "T456",
+        "quote_sr": "Колико има истине у овом прорицању из снова и да ли уопште има ма какве истине у томе?",
+        "paragraph_id_sr": "p-894bbc0d7b5d38cb-1",
+        "source_path": "corpus/sr_reading/T456.txt",
+        "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+        "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
+      }
+    ]
+  },
+  {
+    "id": "pamcenje",
+    "label_sr": "Pamćenje",
+    "label_en": "Memory",
+    "definition_sr": "Sposobnost zadržavanja i ponovnog prizivanja iskustava i saznanja.",
+    "definition_en": "The capacity to retain and recall experiences and knowledge.",
+    "evidence": [
+      {
+        "work_id": "T127",
+        "quote_sr": "Као што без меморије нема интелектуалног живота, тако нема ни сентименталног.",
+        "paragraph_id_sr": "p-90675c2c609be467-1",
+        "source_path": "corpus/sr/T127.txt",
+        "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+        "source_edition": "Време, 26. април 1924. Стр. 24.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Anica Savić Rebac"
+      }
+    ]
+  },
+  {
+    "id": "bol",
+    "label_sr": "Patnja",
+    "label_en": "Suffering",
+    "definition_sr": "Neprijatno iskustvo telesnog ili duševnog bola; u filozofiji i povod za razmišljanje o životu.",
+    "definition_en": "The unpleasant experience of physical or mental pain; in philosophy also an occasion for reflection on life.",
+    "evidence": [
+      {
+        "work_id": "T473",
+        "quote_sr": "Што је човек незадовољнији са животом, што га живот више притискује, тим он више мисли; што дубље осећа болове од живота, тим дубље и мисли.",
+        "paragraph_id_sr": "p-07aae36ee51a5e26-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
+      }
+    ]
+  },
+  {
+    "id": "saznanje",
+    "label_sr": "Saznanje",
+    "label_en": "Knowledge",
+    "definition_sr": "Proces i rezultat sticanja znanja; u nauci vezan za tumačenje i proveru pojava.",
+    "definition_en": "The process and result of gaining knowledge; in science linked to explanation and testing of phenomena.",
+    "evidence": [
+      {
+        "work_id": "T427",
+        "quote_sr": "Тако модификована, механика, даће нове услове за боља тумачења, и донеће и нова експериментална открића, која су права добит за научно сазнање наше.",
+        "paragraph_id_sr": "p-49b5d3064582b94e-1",
+        "source_path": "corpus/sr/T427.txt",
+        "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
+      }
+    ]
+  },
+  {
+    "id": "crkveno-pravo",
+    "label_sr": "Crkveno pravo",
+    "label_en": "Ecclesiastical law",
+    "definition_sr": "Pravila i pravne ustanove koje uređuju organizaciju i život crkve.",
+    "definition_en": "Rules and legal institutions governing the organization and life of the church.",
+    "evidence": [
+      {
+        "work_id": "T405",
+        "quote_sr": "А пошто, како ми се чини, није се начисто са учењем црквенога права о застарјелости не само у области српске цркве, него ни у другим помјесним црквама, а само питање врло је важно, то односни мој одговор на поменуто питање ево сада предајем јавности.",
+        "paragraph_id_sr": "p-ad06ba09f9d2724b-1",
+        "source_path": "corpus/sr/T405.txt",
+        "source_sha256": "f13cd367b3f7bcd4c534d70df2293eb49490d395ff95d3cce8e7a9fc3cf77da9",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49747",
+        "source_edition": "Никодим Милаш, Застарјелост у црквеном казненом праву. Задар, 1910.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Nikodim Milaš"
+      }
+    ]
+  },
+  {
+    "id": "bankarski-kredit",
+    "label_sr": "Kredit",
+    "label_en": "Credit",
+    "definition_sr": "Davanje sredstava na zajam uz obavezu vraćanja prema ugovorenim uslovima.",
+    "definition_en": "The lending of funds subject to repayment on agreed terms.",
+    "evidence": [
+      {
+        "work_id": "T411",
+        "quote_sr": "Тај положај његов може се у неколико поправити једино на тај начин, ако се, било на подлози каквог већег зајма, или уношењем редовних позиција у државни буџет, оснују кредитни заводи, који ће давати земљорадницима зајмове са малим интересом.",
+        "paragraph_id_sr": "p-3f2b34510eae83d8-1",
+        "source_path": "corpus/sr/T411.txt",
+        "source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/140456",
+        "source_edition": "Павле Чубровић, Земљораднички кредити. Живот и рад, год. I, књ. I, св. 1, 1928, стр. 6–9.",
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Pavle Čubrović"
+      }
+    ]
   }
 ]

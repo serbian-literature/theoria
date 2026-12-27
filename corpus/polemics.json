@@ -968,5 +968,677 @@
         ]
       }
     ]
+  },
+  {
+    "id": "gramaticki-sistem-prethodni-rad",
+    "title_sr": "Kada je moguće sastaviti sistematsku gramatiku?",
+    "title_en": "When can a systematic grammar be written?",
+    "description_sr": "Neposredni spor o tome da li je nepostojanje ranije sistematske gramatike prednost ili prepreka istraživanju.",
+    "description_en": "A direct exchange over whether the absence of earlier systematic grammars is an advantage or a hindrance to research.",
+    "exchange": "direct",
+    "sides": [
+      {
+        "claim_sr": "Hadžić smatra da se sistem ne sme graditi pre pojedinačnih kritičkih ispitivanja i da odsustvo prethodne potpune gramatike može biti prednost.",
+        "claim_en": "Hadžić holds that a system must not precede individual critical investigations and regards the absence of a previous complete grammar as an advantage.",
+        "evidence": [
+          {
+            "work_id": "T005",
+            "quote_sr": "Овоме подобно я бы слободно смео казати: да є срећа за Србскій єзыкъ, што до данасъ іоштъ подпуне и у системи написане Грамматике Србльи немају",
+            "paragraph_id_sr": "p-54875db3abc86d4b-1",
+            "source_path": "corpus/sr_reading/T005.txt",
+            "source_sha256": "400fc151f1d2418d7ce682b2464472c6152ba09a540ce0da46af836df98f9e6d",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1142",
+            "source_edition": "Sitnice jezikoslovne I, 1837, str. 3–15 i moto; Biblioteka Matice srpske.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Hadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Karadžić osporava prednost odsustva prethodne naučne građe: prethodna istraživanja omogućavaju kasnije poređenje i zaključivanje.",
+        "claim_en": "Karadžić questions the advantage of having no earlier scholarly material: previous investigations make later comparison and inference possible.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "Може бити, да је оно њему само дошло на ум, те казао срдећи се на погрјешке у историјама другијех народа; јер ако је срећа, што је у старој Руској историји мало писано, онда би морала још већа срећа бити, да није нимало: па шта би онда Шлецер сравњивао?",
+            "paragraph_id_sr": "p-3a1cc87b48d4f542-1",
+            "source_path": "corpus/sr_reading/T006.txt",
+            "source_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1092",
+            "source_edition": "Odgovor na Sitnice jezikoslovne, 1839, str. 2–19; Biblioteka Matice srpske.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vuk Stefanović Karadžić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "etimologija-komsija",
+    "title_sr": "Poreklo reči „komšija“",
+    "title_en": "The origin of the word komšija",
+    "description_sr": "U neposrednoj jezikoslovnoj raspravi Karadžić zastupa tursko poreklo, dok Hadžić mogućnost svoga korena kon ostavlja otvorenom. Citati predstavljaju istorijska gledišta, ne savremenu etimološku presudu.",
+    "description_en": "In the linguistic exchange, Karadžić favours a Turkish origin while Hadžić leaves open derivation from his proposed root kon. These are historical views, not a modern etymological verdict.",
+    "exchange": "direct",
+    "sides": [
+      {
+        "claim_sr": "Rasprostranjenost reči upućuje Karadžića na tursko poreklo.",
+        "claim_en": "The geographical distribution of the word leads Karadžić to favour a Turkish origin.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "а коншија мислим да је ријеч Турска, јер кад би била од кон, онда би ваљало да је познатија по западњијем крајевима народа нашега (гдје данас готово није ни позната, већ се мјесто ње говори ријеч Славенска сусјед), него по источнијем и сјевернијем, куда мјесто ње друге ријечи и нема",
+            "paragraph_id_sr": "p-238eed3722f7e831-1",
+            "source_path": "corpus/sr_reading/T006.txt",
+            "source_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1092",
+            "source_edition": "Odgovor na Sitnice jezikoslovne, 1839, str. 2–19; Biblioteka Matice srpske.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vuk Stefanović Karadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Hadžić ne tvrdi izvesno poreklo, ali odbija da se mogućnost veze sa kon tako brzo isključi.",
+        "claim_en": "Hadžić asserts no certain derivation but rejects dismissing the possibility of a link with kon so quickly.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "А є ли коншія одъ истога извора, то опетъ остає кодъ „може быти,“ као што самъ и пре рекао, нити допуштамъ тако на брзу руку, да Г. Вукъ коренъ кон пославяни и у нарѣчія сагна.",
+            "paragraph_id_sr": "p-a5eb9d37c58d9779-1",
+            "source_path": "corpus/sr_reading/T007.txt",
+            "source_sha256": "319ae351a42d80795ff074aa7bec54c779f23b99922bf6b956ec036247d2f91f",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2618",
+            "source_edition": "Utuk, 1839, str. 3–29 i moto; Biblioteka Matice srpske.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Hadžić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doslednost-pisanja-odgovornost",
+    "title_sr": "Doslednost pisanja: odgovornost pisca ili štamparije?",
+    "title_en": "Consistency in spelling: the writer’s or printer’s responsibility?",
+    "description_sr": "Spor o pisanju iste reči u različitim oblicima na istoj stranici, a ne o mešanju dijalekata.",
+    "description_en": "A disagreement about spelling the same word in different ways on one page, distinct from dialect mixing.",
+    "exchange": "direct",
+    "sides": [
+      {
+        "claim_sr": "Karadžić traži da iskusni pisac sam uspostavi pravilo i u pisanju ga dosledno poštuje.",
+        "claim_en": "Karadžić requires an experienced writer to establish a consistent rule and adhere to it.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "И за велико је чудо, како Г. Светић, који већ око 20 година не само којешта пише и штампа, него тобоже и о Грамматици мисли и Грамматике учи и поправља, не постави себи какво правило, па онога у писању да се тврдо држи, него и данашњи дан (не само на једноме табаку, него на једној страни и готово у једној врсти) једне ријечи сад пише овако, сад онако!",
+            "paragraph_id_sr": "p-def13a8843df8692-1",
+            "source_path": "corpus/sr_reading/T006.txt",
+            "source_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1092",
+            "source_edition": "Odgovor na Sitnice jezikoslovne, 1839, str. 2–19; Biblioteka Matice srpske.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vuk Stefanović Karadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Hadžić neujednačenost smatra teško izbežnom u tadašnjim štamparijama i očekuje da je reše vešti slagači i korektori.",
+        "claim_en": "Hadžić considers inconsistency difficult to avoid in contemporary printing houses and expects skilled typesetters and proofreaders to solve it.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "Што се пакъ каса неєднакостi, то є за садъ тежко избѣћи у печатняма, гди различити начини слагачу и корректору свакай данъ подъ руку долазе.",
+            "paragraph_id_sr": "p-ad6523e7b7fd3f22-1",
+            "source_path": "corpus/sr_reading/T007.txt",
+            "source_sha256": "319ae351a42d80795ff074aa7bec54c779f23b99922bf6b956ec036247d2f91f",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2618",
+            "source_edition": "Utuk, 1839, str. 3–29 i moto; Biblioteka Matice srpske.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Hadžić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uzroci-gramatickih-pogresaka",
+    "title_sr": "Da li sistematske gramatike proizvode jezičke greške?",
+    "title_en": "Do systematic grammars produce linguistic errors?",
+    "description_sr": "Hadžić govori o greškama nastalim zbog preuranjenog propisivanja, a Karadžić ukazuje na greške i tamo gde uopšte nema prihvaćenih gramatika.",
+    "description_en": "Hadžić concerns himself with errors arising from premature prescriptions; Karadžić points to errors even where no grammar is accepted.",
+    "exchange": "direct",
+    "sides": [
+      {
+        "claim_sr": "Hadžić smatra posebno štetnim greške rođene iz gramatičkih sistema napisanih bez dovoljnog ispitivanja jezika.",
+        "claim_en": "Hadžić considers especially harmful errors produced by grammars written without sufficient investigation of the language.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "Моє є главно теженѣ было, говорити о погрѣшкама, коє се рађаю изъ Грамматика’ у системи писани’ безъ довольногъ испыта єзыка;",
+            "paragraph_id_sr": "p-7ab8cb14d7dc8397-1",
+            "source_path": "corpus/sr_reading/T007.txt",
+            "source_sha256": "319ae351a42d80795ff074aa7bec54c779f23b99922bf6b956ec036247d2f91f",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2618",
+            "source_edition": "Utuk, 1839, str. 3–29 i moto; Biblioteka Matice srpske.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Hadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Karadžić osporava da su postojeće gramatike dovoljan uzrok: grešaka ima čak i kod pisaca koji ih nemaju.",
+        "claim_en": "Karadžić rejects existing grammars as a sufficient cause: errors occur even among writers who lack them.",
+        "evidence": [
+          {
+            "work_id": "T006",
+            "quote_sr": "На 3) Ако су Грамматике (Дела Белина, Рељковићева, Ланошевићева и Волтицијева) криве, што се „толико погрешака у єзыку Србаля западне цркве у ньове кньиге увукло,“ то би ваљало, да су књиге Србаља источне цркве, који Грамматике још немају, или „поне“ који су увјерени, да је немају, без погрјешака у језику; а видимо, да то не само што није истина, него би се готово могло доказати, да у овијех погрјешака има више, него у онијех.",
+            "paragraph_id_sr": "p-aab045fea0f9c548-1",
+            "source_path": "corpus/sr_reading/T006.txt",
+            "source_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/1092",
+            "source_edition": "Odgovor na Sitnice jezikoslovne, 1839, str. 2–19; Biblioteka Matice srpske.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vuk Stefanović Karadžić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knjizevnost-drustvena-korist-estetski-izbor",
+    "title_sr": "Šta je merilo književnosti: društvena korist ili estetski izbor?",
+    "title_en": "What is the criterion of literature: social usefulness or aesthetic selection?",
+    "description_sr": "Poređenje dve deklarisane uredničke i teorijske orijentacije. Popović govori o izboru lirskih pesama, a Marković o zadacima književnosti uopšte; ne tvrdi se da su neposredno polemisali.",
+    "description_en": "Two declared editorial and theoretical orientations. Popović discusses the selection of lyric poems, while Marković addresses the tasks of literature more broadly; no direct exchange is claimed.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Za Markovića književnost treba da odgovori na savremena društvena pitanja i predstavi stvarni život.",
+        "claim_en": "For Marković, literature should address contemporary social questions and represent real life.",
+        "evidence": [
+          {
+            "work_id": "T008",
+            "quote_sr": "Од књижевности се захтева да доноси само оно што је заиста корисно друштву: да претреса и подиже сувремена питања, да претставља истински живот народни са гледишта сувремене науке, једном речи да је по мислима и осећајима својим сувремена.",
+            "paragraph_id_sr": "p-146e040c6bb90029-1",
+            "source_path": "corpus/sr_reading/T008.txt",
+            "source_sha256": "c04181db95d7ffdd84e55986a5f34b3962a6502de576496a56733d4629e6d62a",
+            "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Matica-_list_za_knji%C5%BEevnost_i_zabavu_%28IA_maticalistzaknj02serbgoog%29.pdf",
+            "source_edition": "Matica III, br. 32–34, 20. i 30. novembar i 10. decembar 1868, str. 745–749, 769–772, 793–795.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Svetozar Marković",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović izbor pesama u svojoj antologiji izričito zasniva na čistim estetskim merilima.",
+        "claim_en": "Popović expressly bases the selection of poems for his anthology on purely aesthetic criteria.",
+        "evidence": [
+          {
+            "work_id": "T014",
+            "quote_sr": "Једно обележје ове „Антологије“ према већини других у томе је што је она састављена, од почетка до краја, у циљу и по мерилима чисто естетичким.",
+            "paragraph_id_sr": "p-2994d7f3e30bb35e-1",
+            "source_path": "corpus/sr_reading/T014.txt",
+            "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+            "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Bogdan Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jasnost-i-poetika-kontradikcije",
+    "title_sr": "Jasnost pesničkog izraza ili stvaralačka kontradikcija?",
+    "title_en": "Clarity of poetic expression or creative contradiction?",
+    "description_sr": "Popović jasnoću postavlja kao uslov antologijskog izbora; Vinaver u ekspresionističkom manifestu dopušta nesklad i protivurečnost kao deo građenja izraza.",
+    "description_en": "Popović requires clarity in anthology selection; Vinaver’s Expressionist manifesto includes discord and contradiction in the work of artistic construction.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Pesma treba da bude jasna i u celini i u svojim delovima.",
+        "claim_en": "A poem should be clear both as a whole and in its constituent parts.",
+        "evidence": [
+          {
+            "work_id": "T014",
+            "quote_sr": "Други је услов, да песма буде јасна; јасна у целини, с јасном основном мишљу, и јасна у својим деловима.",
+            "paragraph_id_sr": "p-5a0a4e43a26b3dc8-1",
+            "source_path": "corpus/sr_reading/T014.txt",
+            "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+            "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Bogdan Popović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Nesklad, greška i kontradikcija mogu biti podsticaj stvaralačkoj logici.",
+        "claim_en": "Discord, error and contradiction can act as stimuli to creative logic.",
+        "evidence": [
+          {
+            "work_id": "T052",
+            "quote_sr": "У наш план грађења и разграђивања, као заносни и горки подстрек за рад једне све органскије и органскије логике, улази и погрешка, и несклад, и неизводљивост и контраст и контрадикција.",
+            "paragraph_id_sr": "p-da084503b718f176-1",
+            "source_path": "corpus/sr/T052.txt",
+            "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%B5%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D1%88%D0%BA%D0%BE%D0%BB%D0%B5",
+            "source_edition": "Прогрес: независан политички дневник, 22. септембар 1920. стр. 3-4. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3. | Прогрес: независан политички дневник, 17. октобар 1920. стр. 2-4. | Прогрес: независан политички дневник, 20. октобар 1920. стр. 2-3. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Stanislav Vinaver",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knjizevnost-patriotizam-estetska-svrha",
+    "title_sr": "Književno rodoljublje ili afirmacija lepote?",
+    "title_en": "Literary patriotism or the affirmation of beauty?",
+    "description_sr": "Dučić naglašava patriotizam kao pokretač odgovornog književnog rada, dok Car razlikuje nacionalističku afirmaciju od estetskog cilja umetnosti. Razlika je u naglasku, ne tvrdnja o međusobnoj polemici.",
+    "description_en": "Dučić emphasizes patriotism as a motive for responsible literary work, whereas Car distinguishes nationalist affirmation from art’s aesthetic purpose. The contrast is one of emphasis, not a claim of direct debate.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Za Dučića je vaspitavanje i uređenje srpske književnosti najviši patriotski zadatak.",
+        "claim_en": "For Dučić, fostering and developing Serbian literature is a paramount patriotic duty.",
+        "evidence": [
+          {
+            "work_id": "T120",
+            "quote_sr": "Но да се Књижевност српска, дорасло дјетенце народа нашег, васпита, да се његовом организму дадне правилан развитак, да се поставе границе његових дјетињских прохтијева и обиљежи пут напредовања, то је данас прва задаћа, најсветији позив нашег патриотизма.",
+            "paragraph_id_sr": "p-a51c85a0bd5b03f4-1",
+            "source_path": "corpus/sr/T120.txt",
+            "source_sha256": "e212fda464b31032f7e0f7bcdd3e04db491cfeac9c93d842027aedb0e2910cfb",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D0%BE%D1%82%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D0%9A%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+            "source_edition": "Зора, 1. март 1899. Год. IV, Бр. III, Стр. 81-82. | Зора, 1. март 1899. Год. IV, Бр. III, Стр. 82-84. | Зора, 1. март 1899. Год. IV, Бр. III, Стр. 84-85.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Car ističe da umetničko delo nema nužno zadatak afirmisanja nacionalizma, već afirmisanja lepote.",
+        "claim_en": "Car argues that artistic creation need not affirm nationalism but may aim at affirming beauty.",
+        "evidence": [
+          {
+            "work_id": "T386",
+            "quote_sr": "I doista, braniti klasično vaspitanje kao školu visokog književnog ukusa, i dokazivati kako umjetničkom stvaranju ne mora da je smjer afirmacija nacionalizma, nego afirmacija ljepote — sve to može nekome izgledati i duboko i originalno, ali je u samoj stvari vrlo prosto i, u svojoj tačnosti, vrlo banalno.",
+            "paragraph_id_sr": "p-98f52ed9f9c3e257-1",
+            "source_path": "corpus/sr/T386.txt",
+            "source_sha256": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
+            "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
+            "source_edition": "Marko Car, Nacionalni duh u literaturi i umjetnosti, Rijeka: G. Trbojević, 1914, str. 21–33.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Marko Car",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "savremena-poezija-moderna-sloboda",
+    "title_sr": "Lažna novina ili sloboda savremene poezije?",
+    "title_en": "False novelty or freedom in contemporary poetry?",
+    "description_sr": "Skerlićeva kritika konkretnog pesničkog podražavanja i Mitrinovićeva odbrana promenljivosti modernosti upoređene su kao različiti naglasci u vrednovanju savremenog pesništva.",
+    "description_en": "Skerlić’s criticism of particular poetic imitation and Mitrinović’s defence of the changing character of modernity are compared as different emphases in judging contemporary poetry.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Skerlić smatra da se pod maskom ultramodernizma može ponavljati stari dekadentni obrazac, bez stvarne umetničke novine.",
+        "claim_en": "Skerlić argues that purported ultramodernism may repeat an old decadent pattern without genuine artistic innovation.",
+        "evidence": [
+          {
+            "work_id": "T036",
+            "quote_sr": "Петковићу може изгледати као неки ултра-модернизам, у ствари је подмлађивање старога дарданелизма, — за који смо мислили да је нестао са престанком „Звезде”, — али без талента писаца који су се онда тровали и лудовали, и без светлих тренутака које су они имали.",
+            "paragraph_id_sr": "p-fbda1cba071b42fb-1",
+            "source_path": "corpus/sr/T036.txt",
+            "source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+            "source_edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Mitrinović modernost ne vidi kao nepromenljivo pravilo, već kao relativnu i promenljivu pojavu.",
+        "claim_en": "Mitrinović regards modernity not as an unchanging norm but as relative and subject to change.",
+        "evidence": [
+          {
+            "work_id": "T471",
+            "quote_sr": "Модерност није нешто, што је стагнирано и апсолутно и једно, као што и морал није апсолутан и један, него релативан и подложен различитим промјенама.",
+            "paragraph_id_sr": "p-d294cfccf2567885-1",
+            "source_path": "corpus/sr/T471.txt",
+            "source_sha256": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B23ACC13C096C0AC62D73D55CF57B785-1908-07-B019",
+            "source_edition": "Босанска вила, XXIII, бр. 19 (10. јул 1908), стр. 289–290; бр. 20 (20. јул 1908), стр. 305–307.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Mitrinović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "opseg-knjizevne-istorije",
+    "title_sr": "Nacionalna književna istorija ili zajednička periodizacija?",
+    "title_en": "National literary history or a shared periodization?",
+    "description_sr": "Skerlić izričito ograničava svoju istoriju na srpske pisce; Pavle Popović ispituje naučnu mogućnost zajedničke periodizacije jugoslovenske književne građe, uočavajući njene zasebne celine.",
+    "description_en": "Skerlić expressly limits his history to Serbian writers; Pavle Popović investigates a common periodization of Yugoslav literary materials while recognizing their distinct components.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Skerlić u datoj istoriji bira pisce koji su se nesumnjivo osećali Srbima.",
+        "claim_en": "In this history, Skerlić selects writers who clearly regarded themselves as Serbs.",
+        "evidence": [
+          {
+            "work_id": "T031",
+            "quote_sr": "Ово је само историја нове српске књижевности, писаца који су се несумњиво осећали Србима.",
+            "paragraph_id_sr": "p-79c786bb876bcf04-1",
+            "source_path": "corpus/sr_reading/T031.txt",
+            "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+            "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+            "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović postavlja pitanje kako periodizovati jugoslovensku književnost kao celinu, umesto da pođe od jedne nacionalne granice.",
+        "claim_en": "Popović asks how to periodize Yugoslav literature as a whole rather than beginning from a single national boundary.",
+        "evidence": [
+          {
+            "work_id": "T266",
+            "quote_sr": "ЈУГОСЛОВЕНСКА КЊИЖЕВНОСТ\nКАО ЦЕЛИНА*)\nI\n„Југословенска књижевност као целина“\nнаслов је можда нешто неодређен и широк, али\nја под њим разумем једно питање о научној кла-\nсификацији у историји југословенске књижев-\nности, боље рећи, питање о подели на периоде\nу њој.",
+            "paragraph_id_sr": "p-c59f3ec9a2542eae-1",
+            "source_path": "corpus/sr/T266.txt",
+            "source_sha256": "0cfe0c781e4b5c7e1f73aeee5baebc7aa56e35b27fdd101435b4770c0d59a6c0",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+            "source_edition": "Из књижевности III, 1926, PDF str. 11–65.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nacionalni-pokret-i-internacionalizam",
+    "title_sr": "Nacionalna svest i međunarodni socijalizam",
+    "title_en": "National consciousness and international socialism",
+    "description_sr": "Car odobrava nacionalni pokret usmeren protiv međunarodnog socijalizma u određenom kontekstu; Tucović nacionalne pokrete analizira iz ugla položaja radničke klase i potisnutih naroda. Ne tvrdi se da su raspravljali jedan sa drugim.",
+    "description_en": "Car approves a national movement opposed to international socialism in a particular context; Tucović analyses national politics from the position of the working class and oppressed peoples. No direct exchange is claimed.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Car odobrava nacionalizam kada ga razume kao buđenje narodne svesti nasuprot međunarodnom socijalizmu.",
+        "claim_en": "Car approves nationalism when he understands it as awakening national consciousness in opposition to international socialism.",
+        "evidence": [
+          {
+            "work_id": "T386",
+            "quote_sr": "Ali gdje se nacionalizam manifestuje, kao na primjer u Italiji, kao ustuk megjunarodnog socializma, a sa težnjom da budi uspavanu narodnosnu svijest i začmalo narodno pregalaštvo, onda je takav nacionalizam za mene jedno isto što i patriotizam, i ja ga iskreno odobravam.",
+            "paragraph_id_sr": "p-23b9482de8a38a92-1",
+            "source_path": "corpus/sr/T386.txt",
+            "source_sha256": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
+            "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
+            "source_edition": "Marko Car, Nacionalni duh u literaturi i umjetnosti, Rijeka: G. Trbojević, 1914, str. 21–33.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Marko Car",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Tucović razlikuje korist kapitalista i imućnih od interesa radničke klase u ime iste otadžbine.",
+        "claim_en": "Tucović distinguishes the interests of capitalists and the wealthy from those of the working class within the same homeland.",
+        "evidence": [
+          {
+            "work_id": "T192",
+            "quote_sr": "И кад се верује да и владајуће класе желе добра својој отаџбини, остаје питање да оно што може бити веома корисно за отаџбину капиталиста и имућне класе није од највеће штете за масу народа и радничке класе која ту живи и ради.",
+            "paragraph_id_sr": "p-007a35cb79c76f57-1",
+            "source_path": "corpus/sr/T192.txt",
+            "source_sha256": "f894dbf56e9102a0ff0b79590fe9a2b9dbc1221bb1ca9c887c274db1aff4db84",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%88_%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%BE%D1%82%D0%B8%D0%B7%D0%B0%D0%BC",
+            "source_edition": "Слобода, Народни социјалдемократски календар за 1910, Београд, 1909, стр. 17-24.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Tucović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zadruga-i-novcana-privreda",
+    "title_sr": "Zadruga kao društveni resurs ili zastareli ekonomski oblik?",
+    "title_en": "The zadruga as a social resource or an obsolete economic form?",
+    "description_sr": "Marković u tradicionalnim zadrugama vidi očuvane društveno-ekonomske vrednosti; Tucović naglašava razaranje takvog oblika razvojem novčane privrede. Tekstovi nastaju u različitim istorijskim okolnostima.",
+    "description_en": "Marković sees preserved socio-economic values in the traditional zadruga; Tucović emphasizes its dissolution under monetary economic development. The texts arose under different historical circumstances.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Marković osporava pretpostavku da je samostalna porodična privreda nužno naprednija od zadruge.",
+        "claim_en": "Marković rejects the assumption that an independent household economy is necessarily more advanced than the zadruga.",
+        "evidence": [
+          {
+            "work_id": "T292",
+            "quote_sr": "Нико неће тврдити да су Србији чланови инокосне породице имућнији или разборитији или моралнији но чланови задруге; тако исто нико неће рећи да је производња српског сељака савршенија данас но што беше пређе 30-40 година.",
+            "paragraph_id_sr": "p-516ee449c9825e84-1",
+            "source_path": "corpus/sr_reading/T292.txt",
+            "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
+            "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+            "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Svetozar Marković",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Tucović istorijsku zadrugu vezuje za naturalnu privredu i smatra da novčana privreda potkopava njen opstanak.",
+        "claim_en": "Tucović associates the historical zadruga with a subsistence economy and holds that a monetary economy undermines it.",
+        "evidence": [
+          {
+            "work_id": "T190",
+            "quote_sr": "Задруга, као и општинска својина и остали остаци првобитног комунизма одговарали су натуралној привреди; новчана је привреда за њих што и киселина за хемијска тела.",
+            "paragraph_id_sr": "p-92ee2eb6698edc0f-1",
+            "source_path": "corpus/sr/T190.txt",
+            "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8",
+            "source_edition": "Димитрије Туцовић, Сабрана дела, књига друга, Београд 1975.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Tucović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "glacijalni-tragovi-kopaonik",
+    "title_sr": "Morenski tragovi na Kopaoniku: sumnja i naknadna potvrda",
+    "title_en": "Moraine traces on Kopaonik: uncertainty and later identification",
+    "description_sr": "Upoređeni su iskaz o nemogućnosti pouzdanog utvrđivanja morena pri ranijem istraživanju i kasniji opis morenskog bedema; ovo nije lični spor već razlika u opservacionom nalazu.",
+    "description_en": "An earlier statement that moraines could not reliably be established is compared with a later description of a moraine ridge. This is a difference in observational findings, not a personal dispute.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Cvijić pri ranijem istraživanju starih glečera u Srbiji nije uspeo pouzdano da utvrdi morene.",
+        "claim_en": "Cvijić could not reliably establish moraines during his earlier investigations of old glaciers in Serbia.",
+        "evidence": [
+          {
+            "work_id": "T430",
+            "quote_sr": "Нигде нисам могао утврдити морене, и ако овде онде има сумњивих наноса.",
+            "paragraph_id_sr": "p-e1ddb58909f848d4-1",
+            "source_path": "corpus/sr/T430.txt",
+            "source_sha256": "76747e976d5e2652a3c7fbede1cdabbe75f368db9e6b61538889eaf9aeeee728",
+            "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04#page/113/mode/1up",
+            "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4 (1914), стр. 211–212.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Cvijić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Nikolić u opisu kopaoničke doline identifikuje konkretan morenski bedem.",
+        "claim_en": "Nikolić identifies a specific moraine ridge in his description of the Kopaonik valley.",
+        "evidence": [
+          {
+            "work_id": "T461",
+            "quote_sr": "Изнад тога нивоа одмах уз долину издиже се прокинут моренски бедем, висок 9—11 м.",
+            "paragraph_id_sr": "p-3b771f5897bed0be-1",
+            "source_path": "corpus/sr/T461.txt",
+            "source_sha256": "eda490661df006122c32a9c5c60c8960e4702b1dba9e7c6899214d0e2e22c3fb",
+            "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1914/b003-04?pageIndex=00114",
+            "source_edition": "Гласник Српског географског друштва, год. III, св. 3–4, април 1914, стр. 212–214",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Rista T. Nikolić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slobodna-volja-determinizam",
+    "title_sr": "Da li ljudska volja podrazumeva nezavisnost od uzročnosti?",
+    "title_en": "Does human will imply independence from causation?",
+    "description_sr": "Dositej slobodnu volju navodi među prirodnim darovima čoveka; Stojanović priznaje voljne akte, ali ih objašnjava uzročno. Različite filozofske postavke, ne dokumentovana međusobna polemika.",
+    "description_en": "Dositej includes free will among humanity’s natural gifts; Stojanović recognizes acts of will but explains them causally. Different philosophical positions, not a documented exchange.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej slobodnu volju ubraja među prirodne sposobnosti razumnog čoveka.",
+        "claim_en": "Dositej regards free will as one of the natural capacities of a rational person.",
+        "evidence": [
+          {
+            "work_id": "T242",
+            "quote_sr": "Умни чловек има природно дар и способност разума, мудрости, свободне воље и добродетељи.",
+            "paragraph_id_sr": "p-bf55843af6686789-1",
+            "source_path": "corpus/sr_reading/T242.txt",
+            "source_sha256": "2a0a40ffd4bc0d77d2665434ec5445f7e2d60db984756a90ebf477932ee77bf2",
+            "source_url": "https://pretraziva.rs/browse/mezimac-dos%D1%96tea-obradovica",
+            "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 179–268; Mezimac, 1818, str. 37–230.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Stojanović smatra da su voljni akti uzrokovani fiziološkim i psihičkim činiocima i da postojanje volje ne isključuje determinizam.",
+        "claim_en": "Stojanović holds that acts of will have physiological and psychological causes and that the existence of will does not preclude determinism.",
+        "evidence": [
+          {
+            "work_id": "T427",
+            "quote_sr": "Налазим да је ово привидно, јер су у ствари вољни акти продукат физиолошкопсихичких узрока, који се могу мерити и опажати, и који самим тим, у вези са вољним покретима, говоре у корист детерминизма.",
+            "paragraph_id_sr": "p-3cb590bf91c7679c-1",
+            "source_path": "corpus/sr/T427.txt",
+            "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+            "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Kosta Stojanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sreca-samoupravljanje-i-urodjena-nesreca",
+    "title_sr": "Sreća: upravljanje sobom ili duboko ukorenjeno raspoloženje?",
+    "title_en": "Happiness: self-governance or a deeply rooted disposition?",
+    "description_sr": "Dositejeva praktična etika naglašava mogućnost upravljanja sobom, dok Kneževićeva aforistička misao naglašava unutrašnju, pa i urođenu patnju. Poređenje ne tvrdi da su filozofije u celini suprotne.",
+    "description_en": "Dositej’s practical ethics emphasizes self-governance, whereas Knežević’s aphoristic thought emphasizes inner, even innate suffering. This comparison does not imply wholesale opposition between their philosophies.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Sposobnost razumnog upravljanja sobom preduslov je srećnog života.",
+        "claim_en": "The capacity for rational self-governance is a prerequisite for a happy life.",
+        "evidence": [
+          {
+            "work_id": "T089",
+            "quote_sr": "Под именем мудра и разумна човека, од первог почетка разумевао се је навластито онај који би добро знао управљати себе, без шта човек не може бити благополучан, илити просто срећан.",
+            "paragraph_id_sr": "p-1e822eb258ea20ce-1",
+            "source_path": "corpus/sr_reading/T089.txt",
+            "source_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
+            "source_url": "https://pretraziva.rs/browse/etika-ili-filosof%D1%96ja-naravoucitelna",
+            "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 87–163; Etika, 1803, str. 75–76, 118, 158–160.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Najviša nesreća ne dolazi spolja, već proizlazi iz čovekove unutrašnje dispozicije.",
+        "claim_en": "The deepest unhappiness does not come from outside but arises from the person’s inner disposition.",
+        "evidence": [
+          {
+            "work_id": "T473",
+            "quote_sr": "Права, највиша несрећа никад не долази човеку с поља, него је може само у себи носити; право несрећан човек мора се као несрећан родити, он мора у себи носити клицу своје несреће.",
+            "paragraph_id_sr": "p-14786fcbd76e0979-1",
+            "source_path": "corpus/sr/T473.txt",
+            "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+            "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Božidar Knežević",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]
