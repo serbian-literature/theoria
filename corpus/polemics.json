@@ -4610,5 +4610,545 @@
         ]
       }
     ]
+  },
+  {
+    "id": "likovna-umetnost-neposredni-utisak-i-tumacenje-kritike",
+    "title_sr": "Likovna umetnost: neposredni utisak ili pomoć kritičkog tumačenja?",
+    "title_en": "Visual art: direct impression or the aid of critical interpretation?",
+    "description_sr": "Dučić povodom izložbe Milunovića i Stojanovića ne veruje da tumačenje može promeniti neposredni utisak umetničkog dela. Bogdan Popović ističe značaj otvorene galerije u kojoj se umetničko delo može ponovo videti posle pročitane kritike. To su dve izričite koncepcije odnosa gledanja i kritičkog razumevanja.",
+    "description_en": "Discussing the exhibition of Milunović and Stojanović, Dučić doubts that interpretation can change the direct impression made by an artwork. Bogdan Popović stresses the significance of an open gallery where a work may be revisited after reading criticism. These are explicit contrasting conceptions of the relation between viewing and critical understanding.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dučić smatra da umetnosti nije potrebno tumačenje i da se njime ne može promeniti dobro ili loše neposredno dejstvo dela.",
+        "claim_en": "Dučić holds that art needs no interpretation and that interpretation cannot alter a work’s direct positive or negative effect.",
+        "evidence": [
+          {
+            "work_id": "T124",
+            "quote_sr": "Ја не верујем да ишта треба тумачити у уметности, ни да се да ишта изменити у добром или у рђавом које нам једно уметничко дело само собом учини.",
+            "paragraph_id_sr": "p-5959f8b79c0b6672-1",
+            "source_path": "corpus/sr_reading/T124.txt",
+            "source_sha256": "9c3b870d56ebbd9535fcf4287821a82a4ff0a31fa86e7bf8667d83f9923c0da8",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1922-11-06",
+            "source_edition": "Politika, br. 5222, 6. novembar 1922, str. 3–5.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović smatra potrebnim da se posle čitanja kritike posetilac može vratiti u galeriju i ponovo pogledati umetničko delo.",
+        "claim_en": "Popović considers it necessary for visitors to return to the gallery after reading criticism and look again at the work.",
+        "evidence": [
+          {
+            "work_id": "T483",
+            "quote_sr": "С отвореном галеријом, међутим, у коју би се публика могла вратити да слику или кип после прочитане критике поново види, добија се оно што је потребно.",
+            "paragraph_id_sr": "p-208d39251b106076-1",
+            "source_path": "corpus/sr/T483.txt",
+            "source_sha256": "c5a5cff225c9ff17660737cacfe1d4800c0c6ec6b3d6d6c4b0dcdd6cebeaf543",
+            "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n314/mode/1up",
+            "source_edition": "Српски књижевни гласник, књ. I, св. 4 (1901-03-16), стр. 307–311.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 1,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Bogdan Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "izvor-ukusa-instinkt-i-licno-iskustvo",
+    "title_sr": "Poreklo estetskog ukusa: instinkt ili lično iskustvo?",
+    "title_en": "Origins of aesthetic taste: instinct or personal experience?",
+    "description_sr": "Dučić ukus za lepotu izvodi iz čovekovog instinkta. Bogdan Popović govori o ukusu kao rezultatu individualnog iskustva, koje se među ljudima razlikuje. Različita objašnjenja porekla ukusa, bez zanemarivanja toga da Dučić u istom članku govori i o razvoju kolektivnog ukusa.",
+    "description_en": "Dučić derives taste for beauty from human instinct. Bogdan Popović speaks of taste as the result of individual experience, which differs from person to person. Distinct accounts of the origin of taste, while recognizing that Dučić in the same text also considers the development of collective taste.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dučić smatra da je ukus za lepotu usađen u samom instinktu.",
+        "claim_en": "Dučić holds that taste for beauty is inherent in instinct itself.",
+        "evidence": [
+          {
+            "work_id": "T124",
+            "quote_sr": "Ја сам увек био уверен да је уметност ствар споља, ствар физичка, баш и зато што је укус за лепоту усађен у самом инстинкту.",
+            "paragraph_id_sr": "p-cb9c59f1920daff8-1",
+            "source_path": "corpus/sr_reading/T124.txt",
+            "source_sha256": "9c3b870d56ebbd9535fcf4287821a82a4ff0a31fa86e7bf8667d83f9923c0da8",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1922-11-06",
+            "source_edition": "Politika, br. 5222, 6. novembar 1922, str. 3–5.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 11,
+            "source_end_line": 11,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović tumači ukus kao rezultat ličnih iskustava, koja se kod svih ljudi ne mogu potpuno podudarati.",
+        "claim_en": "Popović interprets taste as the result of personal experiences that cannot coincide fully across different people.",
+        "evidence": [
+          {
+            "work_id": "T014",
+            "quote_sr": "Укус је резултат личних искустава; јасно је да се лична искуства свих људи не могу потпуно поклапати.",
+            "paragraph_id_sr": "p-9e8f8fb94acdb742-1",
+            "source_path": "corpus/sr_reading/T014.txt",
+            "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+            "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 47,
+            "source_end_line": 47,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Bogdan Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nastanak-nove-umetnosti-religija-i-drustveno-blagostanje",
+    "title_sr": "Nastanak nove umetnosti: religijska promena ili društveni napredak?",
+    "title_en": "Emergence of new art: religious transformation or social progress?",
+    "description_sr": "Dučić pojavu nove umetnosti vezuje za pojavu nove religije. Skerlić kao tlo umetnosti naglašava napredak i blagostanje naroda, mada i sam razmatra istorijsku ulogu verskih ideala. Dva različita naglaska u tumačenju uslova umetničkog razvoja.",
+    "description_en": "Dučić associates the emergence of new art with the arrival of a new religion. Skerlić stresses popular progress and well-being as the soil for art, although he too considers the historical role of religious ideals. Different emphases in interpreting the conditions of artistic development.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dučić iznosi tezu da nema nove umetnosti bez nove religije.",
+        "claim_en": "Dučić advances the thesis that there is no new art without a new religion.",
+        "evidence": [
+          {
+            "work_id": "T124",
+            "quote_sr": "И ја се усуђујем још једном да поновим: да нема нове уметности без нове религије.",
+            "paragraph_id_sr": "p-6116e8af4c2c535a-1",
+            "source_path": "corpus/sr_reading/T124.txt",
+            "source_sha256": "9c3b870d56ebbd9535fcf4287821a82a4ff0a31fa86e7bf8667d83f9923c0da8",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1922-11-06",
+            "source_edition": "Politika, br. 5222, 6. novembar 1922, str. 3–5.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 17,
+            "source_end_line": 17,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Skerlić smatra da umetnost izrasta iz napretka i blagostanja naroda.",
+        "claim_en": "Skerlić holds that art grows out of the progress and well-being of the people.",
+        "evidence": [
+          {
+            "work_id": "T228",
+            "quote_sr": "Уметност је биљка која ниче из народа, из његова напретка и благостања.",
+            "paragraph_id_sr": "p-8d8d0ee653ed9fd3-1",
+            "source_path": "corpus/sr_reading/T228.txt",
+            "source_sha256": "5194fe534a5c103ab936077845b76fad62341fd8f077cdcb49c153ed3b5b1f21",
+            "source_url": "https://pretraziva.rs/show/unistenje-estetike-i-demokratizacija-umetnosti.pdf",
+            "source_edition": "Uništenje estetike i demokratizacija umetnosti, Beograd, Štamparija Svetozara Nikolića, 1903, str. 5–38.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 92,
+            "source_end_line": 92,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pozorisna-moralna-svrha-i-emocionalna-vrednost",
+    "title_sr": "Pozorište: moralna svrha i emocionalna vrednost drame",
+    "title_en": "Theatre: moral purpose and the emotional worth of drama",
+    "description_sr": "Dositej u raspravi o komediji naglašava mogućnost pružanja vrednih pouka kroz igru i šalu. Pavle Popović ocenjujući dramski rad Matije Bana smatra da slavljenje vrline i heroizma nije nadoknadilo nedostatak emocije u njegovim delima. Porede se didaktički cilj pozorišta i estetski kriterijum dramske kritike, u različitim žanrovskim okolnostima.",
+    "description_en": "In his essay on comedy, Dositej emphasizes the capacity to teach valuable lessons through play and humor. Assessing Matija Ban’s dramatic work, Pavle Popović holds that celebrating virtue and heroism did not compensate for its lack of emotion. The contrast concerns the didactic goal of theatre and the aesthetic criterion of dramatic criticism in different generic settings.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej pohvaljuje moralno i obrazovno delovanje komedije kroz zabavu i šalu.",
+        "claim_en": "Dositej praises comedy’s moral and educational influence through entertainment and humor.",
+        "evidence": [
+          {
+            "work_id": "T255",
+            "quote_sr": "При первом погледу, дакле, комедија се не чини ништа друго него весело и шаљиво времена пробављеније, но отмени и општеполезни на свету људи знали су се и с овом приликом ползовати и дали су человеческом роду у игри и у шали прекрасне и превисоке науке.",
+            "paragraph_id_sr": "p-cc509e5b73e4ce1e-1",
+            "source_path": "corpus/sr/T255.txt",
+            "source_sha256": "d70dbc54f57fe5f789cd74ec5f1ea19bdae0536e44aa32b892a01fde1d656ea3",
+            "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=124",
+            "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 124–124.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović kritikuje Banovo moralno pozorište zbog oskudne emocije, uprkos njegovom slavljenju vrline i heroizma.",
+        "claim_en": "Popović criticizes Ban’s moral theatre for its limited emotion despite the celebration of virtue and heroism.",
+        "evidence": [
+          {
+            "work_id": "T272",
+            "quote_sr": "Баново је позориште морално, у њему се слави врлина и хероизам, али у њему никад нема ни толико емоције колико је има Стерија (који такође није обиловао њом) у познатој сцени Лахана кад збачени цар Константин дочекује новога цара Лахана.",
+            "paragraph_id_sr": "p-89532381b07bbc10-1",
+            "source_path": "corpus/sr_reading/T272.txt",
+            "source_sha256": "d84594794e950f8badecd9fee98fc752547f592af30ea1e336b8a00e433aaded",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+            "source_edition": "Iz književnosti II, Beograd, 1919, str. 117–135; Srpski književni glasnik VIII, 1903 (prvo izdanje).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slikarski-prostor-perspektiva-i-kubisticka-rekonstrukcija",
+    "title_sr": "Slikarski prostor: perspektiva ili kubistička rekonstrukcija oblika?",
+    "title_en": "Pictorial space: perspective or Cubist reconstruction of form?",
+    "description_sr": "Bogdan Popović istorijskoj slici Krstića zamera nedostatak vazdušne perspektive, koji umanjuje njenu preglednost i uverljivost. Rastko Petrović u kritici kubističkog slikarstva vrednuje Pikasoovo razlaganje i arhitektonsko ponovno građenje tela. Različita merila slikarskog prostora u dvema istorijski različitim poetikama.",
+    "description_en": "Bogdan Popović criticizes a historical painting by Krstić for its lack of aerial perspective, diminishing clarity and convincingness. Rastko Petrović’s discussion of Cubism values Picasso’s decomposition and architectural reconstruction of the body. Different criteria for pictorial space in two historically distinct artistic poetics.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Popović odsustvo vazdušne perspektive i dubine vidi kao veliku manu u Krstićevoj istorijskoj slici.",
+        "claim_en": "Popović regards the absence of aerial perspective and depth as a major defect in Krstić’s historical painting.",
+        "evidence": [
+          {
+            "work_id": "T483",
+            "quote_sr": "Друга је њена мана, такође велика, што слика нема ваздушне перспективе, нема дубине. На њој је, по колориту, скоро све у једној равни.",
+            "paragraph_id_sr": "p-5bb698a0d25df83c-1",
+            "source_path": "corpus/sr/T483.txt",
+            "source_sha256": "c5a5cff225c9ff17660737cacfe1d4800c0c6ec6b3d6d6c4b0dcdd6cebeaf543",
+            "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n314/mode/1up",
+            "source_edition": "Српски књижевни гласник, књ. I, св. 4 (1901-03-16), стр. 307–311.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Bogdan Popović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Petrović hvali Pikasoovu kubističku sintezu u kojoj je telo razloženo pa ponovo izgrađeno po arhitektonskom načelu.",
+        "claim_en": "Petrović praises Picasso’s Cubist synthesis, in which the body is decomposed and rebuilt on architectural principles.",
+        "evidence": [
+          {
+            "work_id": "T470",
+            "quote_sr": "Jedinstveno je zbijena sinteza Mandolinaša, gde je vrednost boja dovedena do najslikarskijeg momenta a telo rasparčano, razruženo pa sagrađeno iznova potpuno arhitektonski; tako još dve mrtve prirode i jedan pogled sa prozora.",
+            "paragraph_id_sr": "p-5c477da730bb4415-1",
+            "source_path": "corpus/sr/T470.txt",
+            "source_sha256": "4265729de3804fd682a5dd1b36af93287411e09ca930e6e5e1d1d04b6ba8fd69",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_51F1A0D8D270362F7578CCF4F0A3689E-1921-B003",
+            "source_edition": "Зенит, I, бр. 3 (април 1921), стр. 7–8.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 1,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Rastko Petrović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "umetnicki-zanat-profesionalizacija-i-majstorstvo",
+    "title_sr": "Umetnički zanat: komercijalizovanje stvaranja ili majstorstvo postupka?",
+    "title_en": "Artistic craft: commercialization of creation or technical mastery?",
+    "description_sr": "Dučić kritikuje pretvaranje književnosti u zanimanje za zaradu umesto nadahnuća i poziva. Rastko Petrović u slikarstvu naglašava umetničku vrednost savladanih specifičnih postupaka zanata. Reč „zanat“ koristi se u dva smisla, komercijalnom i stvaralačko-tehničkom, što je i središte ovog sučeljavanja.",
+    "description_en": "Dučić criticizes turning literature into a livelihood instead of inspiration and vocation. Rastko Petrović emphasizes the artistic value of mastering specific techniques in painting. The word “craft” is used in two senses, commercial and creatively technical, which is central to the comparison.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dučić s neodobravanjem predviđa da će književnost postati zanat i izvor zarade umesto inspiracije i misije.",
+        "claim_en": "Dučić disapprovingly predicts literature becoming a trade and means of earning a living rather than inspiration and vocation.",
+        "evidence": [
+          {
+            "work_id": "T126",
+            "quote_sr": "Литература ће постати занат и ухљебије, а не инспирација и мисија.",
+            "paragraph_id_sr": "p-686053dfd08c004d-1",
+            "source_path": "corpus/sr_reading/T126.txt",
+            "source_sha256": "416cfd0cb5ea1b08fdf9b642b7bbf59d9c1f818874e0b3e211839dfe4cb66320",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1929-11-26",
+            "source_edition": "Politika, br. 7746, 26. novembar 1929, str. 9.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 1,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Petrović u Pikasoovom slikarstvu ceni umeće biranja posebnih postupaka za svaku granu umetničkog zanata.",
+        "claim_en": "Petrović values Picasso’s mastery in choosing distinct procedures for each branch of artistic craft.",
+        "evidence": [
+          {
+            "work_id": "T470",
+            "quote_sr": "Picassova je slikarska lepota i zato još, što on za svaku granu svog „zanata“ i upotrebljava najdirektniji put; komponirati arhitektonski, slikati slikarski i crtati crtački.",
+            "paragraph_id_sr": "p-5c477da730bb4415-1",
+            "source_path": "corpus/sr/T470.txt",
+            "source_sha256": "4265729de3804fd682a5dd1b36af93287411e09ca930e6e5e1d1d04b6ba8fd69",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_51F1A0D8D270362F7578CCF4F0A3689E-1921-B003",
+            "source_edition": "Зенит, I, бр. 3 (април 1921), стр. 7–8.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 1,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Rastko Petrović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "predmet-filozofije-unutrasnji-zivot-i-metafizicki-svet",
+    "title_sr": "Predmet filozofije: unutrašnji život čoveka ili metafizički odnosi sveta?",
+    "title_en": "The subject of philosophy: human inner life or metaphysical relations of the world?",
+    "description_sr": "Kujundžić izričito odbacuje filozofiju kao nauku o krajnjim uzrocima sveta po sebi i određuje joj predmet u zakonima unutrašnjeg života čoveka. Petronijević metafizici kao najvišoj nauci dodeljuje upravo ispitivanje i rešavanje osnovnog odnosa prostora i materije. Dve različite koncepcije predmeta filozofskog znanja.",
+    "description_en": "Kujundžić explicitly rejects philosophy as a science of the ultimate causes of the world in itself and assigns it the laws of human inner life. Petronijević, by contrast, assigns metaphysics as the highest science the investigation and resolution of the fundamental relationship between space and matter. Two distinct conceptions of the subject of philosophical knowledge.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Kujundžić smatra da filozofija treba da bude nauka o zakonima čovekovog unutrašnjeg života, ne o krajnjim uzrocima sveta po sebi.",
+        "claim_en": "Kujundžić holds that philosophy should be the science of the laws of human inner life, not of the world’s ultimate causes.",
+        "evidence": [
+          {
+            "work_id": "T287",
+            "quote_sr": "Задатак дакле филозофији нашој не ће бити ни наука о крајним причинама света, ни наука о свету „по себи“, него наука о законима унутарњег живота човечијег.",
+            "paragraph_id_sr": "p-91d257240bc57013-1",
+            "source_path": "corpus/sr/T287.txt",
+            "source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+            "source_edition": "Милан Кујунџић, Свет хармоније: читао као приступ к својим филозофијским предавањима у Великој школи, Београд: Државна штампарија, 1866, стр. 3–12.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 103,
+            "source_end_line": 103,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Milan Kujundžić Aberdar",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Petronijević smatra da metafizika treba da ispita pretpostavljeni dualitet prostora i materije i reši problem s najvišeg stanovišta.",
+        "claim_en": "Petronijević holds that metaphysics should examine the presumed duality of space and matter and resolve the issue from its highest standpoint.",
+        "evidence": [
+          {
+            "work_id": "T451",
+            "quote_sr": "Метафивика, као највиша наука, има у првом реду да испита, да ли је овај претпостављени дуалитет простора пи материје тачан, затим да узме да са свога највишег гледишта решава сам проблем.",
+            "paragraph_id_sr": "p-c5219967bd4ad978-1",
+            "source_path": "corpus/sr/T451.txt",
+            "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+            "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+            "source_edition": "Дело, књ. 30, стр. 96–110",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Branislav Petronijević",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "temelj-vrline-bozansko-svojstvo-i-prirodno-objasnjenje",
+    "title_sr": "Temelj vrline: božansko svojstvo ili prirodno naučno objašnjenje?",
+    "title_en": "Foundations of virtue: divine attribute or natural scientific explanation?",
+    "description_sr": "Dositej u pohvali dobrodetelji njenu unutrašnju vrednost vezuje za božansko svojstvo i blaženstvo. Kujundžić u filozofskom uvodu traži da nauka razjasni prirodne osnove istine, vrline i lepote. To su različiti pristupi osnivanju vrednosti, bez tvrdnje da Dositej odbacuje razum ili da Kujundžić time poriče religiju u celini.",
+    "description_en": "In his praise of virtue, Dositej connects its intrinsic worth with a divine attribute and blessedness. Kujundžić’s philosophical introduction demands that science clarify the natural foundations of truth, virtue and beauty. These are contrasting approaches to grounding values, without implying Dositej rejects reason or Kujundžić rejects religion in general.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej dobrodetelj smatra vrednošću i nagradom po sebi, povezujući je s božanskim svojstvom i blaženstvom.",
+        "claim_en": "Dositej considers virtue valuable and rewarding in itself, linking it to divine attributes and blessedness.",
+        "evidence": [
+          {
+            "work_id": "T253",
+            "quote_sr": "У внутренем суштеству својем содержава добродетељ сву цену своју и она је сама собом највеће награжденије што добродетелна може имати душа, зашто је својство божје, царство небесно, вечно бла- женство и чрез саму њу може се човек син все|вишњаго нарећи.",
+            "paragraph_id_sr": "p-ca6a9bfd215d31d4-1",
+            "source_path": "corpus/sr/T253.txt",
+            "source_sha256": "0b640fa94f3a14b0556609d2956bead704bfd111d0ff2a141cbde61b72adca1b",
+            "source_url": "https://dositej.unilib.rs/objekat/?q=&o=5&p=111",
+            "source_edition": "Zadužbina Dositeja Obradovića / Univerzitetska biblioteka; Sabrana dela, 2007, TEI, digitalne str. 111–114.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Kujundžić smatra neophodnim da nauka razjasni prirodne osnove istine, vrline i lepote.",
+        "claim_en": "Kujundžić considers it necessary that science explain the natural foundations of truth, virtue and beauty.",
+        "evidence": [
+          {
+            "work_id": "T287",
+            "quote_sr": "Бадава ће још 2000 година викати људи: љубите оно само што је истинито, што је добро, што је лепо; бадава ће се гомилице скупљати да се заклињу под заставу ту, догод наука челичним цртама својим не растумачи природни основ истини, врлини и лепоти, док не означи разговетно суштину њину, границу њину и свезу њину узајамну, док потпуну свест о њима у срце не зареже.",
+            "paragraph_id_sr": "p-1ab79dfee47b545a-1",
+            "source_path": "corpus/sr/T287.txt",
+            "source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+            "source_edition": "Милан Кујунџић, Свет хармоније: читао као приступ к својим филозофијским предавањима у Великој школи, Београд: Државна штампарија, 1866, стр. 3–12.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 47,
+            "source_end_line": 47,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Milan Kujundžić Aberdar",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bozic-teolosko-znacenje-i-poreklo-narodnog-obreda",
+    "title_sr": "Božić: teološko značenje Hristovog rođenja i poreklo narodnog obreda",
+    "title_en": "Christmas: theological meaning of Christ’s birth and the origins of folk ritual",
+    "description_sr": "Rajić u pravoslavnom katihizisu izlaže doktrinu o Hristovom čudesnom rođenju. Čajkanović istražuje starije domaće obrede koji su se u istoriji povezali sa crkvenim praznikom. Poređenje razlikuje teološko značenje praznika od istorijskog porekla pojedinih običaja; ne tvrdi se da jedan autor pobija samu veru drugoga.",
+    "description_en": "Rajić’s Orthodox catechism sets out the doctrine of Christ’s miraculous birth. Čajkanović investigates older household rituals historically associated with the Christian celebration. The comparison distinguishes the theological meaning of the feast from the historical origins of particular customs; it does not claim that one author refutes the faith of the other.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Rajić Hristovo začeće i rođenje opisuje kao čudesno, usled dejstva Svetoga Duha.",
+        "claim_en": "Rajić describes Christ’s conception and birth as miraculous, through the action of the Holy Spirit.",
+        "evidence": [
+          {
+            "work_id": "T472",
+            "quote_sr": "Будући да нѣгово зачатїє и рожденїє єсть чудесно было найтїємъ Святаго Духа, и осѣненїємъ силы вышняго, зато и неима оца на земли по начину человѣческому, но само хранителя оца, кой єсть быо Іосифъ обручникъ матере єго.",
+            "paragraph_id_sr": "p-effc530b8d871867-1",
+            "source_path": "corpus/sr/T472.txt",
+            "source_sha256": "b75928ed3162895400393bf0df88239004ad7e195ea0ec77edcbf57540fd4896",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/315",
+            "source_edition": "Беч: Стефан Новаковић, 1793, 64 стр. Катихисїсъ малый, или Сокращенное Православное Исповѣданїе во употребленїе Славенно-Сербскія юности (потврђен од Неумитског епископског синода у Карловцима 1774).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 209,
+            "source_end_line": 210,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Rajić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Čajkanović smatra da je crkva prihvatila starinski božićni obred i pridala mu sopstveno hrišćansko objašnjenje.",
+        "claim_en": "Čajkanović argues that the Church adopted an older Christmas ritual and gave it its own Christian interpretation.",
+        "evidence": [
+          {
+            "work_id": "T156",
+            "quote_sr": "У овом чланку биће говора о том старинском Божићу, који је црква примила као свој, дала\nму своје објашњење, и неколике доста безначајне детаље из хришћанског култа.",
+            "paragraph_id_sr": "p-fb16230d21e52b0b-1",
+            "source_path": "corpus/sr/T156.txt",
+            "source_sha256": "25ffa2fc9675b285bc1788da7f6b909b49ab48b157c186788b7c88a3f02f81d5",
+            "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+            "source_edition": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 38,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Veselin Čajkanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prevod-tacnost-pojma-i-pesnicka-sloboda",
+    "title_sr": "Prevod: preciznost izvornog pojma ili sloboda pesničkog izraza?",
+    "title_en": "Translation: precision of the original concept or freedom of poetic expression?",
+    "description_sr": "Čajkanović raspravlja o tačnom značenju grčke reči za biblijski „zavet“ i predlaže precizniji srpski termin. Ruvarac u oceni Kostićevog prevoda Homera vrednuje pesničku slobodu i lepotu izraza, mada izričito konstatuje da je prevodilac katkad bio i previše slobodan. Različiti kriterijumi prevođenja religijsko-pojmovnog i epsko-pesničkog teksta.",
+    "description_en": "Čajkanović discusses the exact meaning of the Greek word for the biblical “testament” and proposes a more precise Serbian term. Ruvarac’s assessment of Kostić’s translation of Homer values poetic freedom and beauty, while expressly acknowledging that the translator was sometimes too free. Different translation criteria for religious-conceptual and epic-poetic text.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Čajkanović smatra da smisao grčkog izraza u biblijskom naslovu tačnije prenosi „Stari i Novi savez“ nego „zavet“.",
+        "claim_en": "Čajkanović holds that the meaning of the Greek term in the biblical title is expressed more accurately by “Old and New Covenant” than “Testament”.",
+        "evidence": [
+          {
+            "work_id": "T148",
+            "quote_sr": "Коректан превод у српском тексту требао би да гласи не Стари и Нови завет, већ\nСтари и Нови савез.",
+            "paragraph_id_sr": "p-a75a683791a10c9e-1",
+            "source_path": "corpus/sr/T148.txt",
+            "source_sha256": "735410d9d016353ce478f04097317938228427911227b2d78690d8d52b1c1553",
+            "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+            "source_edition": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 11,
+            "source_end_line": 62,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Veselin Čajkanović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Ruvarac ističe da je Kostićev prevod pesnički slobodan i privlačan čitaocima, i beleži da je na nekim mestima čak preterano slobodan.",
+        "claim_en": "Ruvarac highlights the poetic freedom and appeal of Kostić’s translation, noting that in some places the translator went too far.",
+        "evidence": [
+          {
+            "work_id": "T289",
+            "quote_sr": "Ту неможеш казати, да се преводилац ропски подлиника држао, но шта више, да је на многи мести и више слободан, но што би требало.",
+            "paragraph_id_sr": "p-6b26e862dad240a6-1",
+            "source_path": "corpus/sr/T289.txt",
+            "source_sha256": "5e6655ac1c11d10654dc9ad3670ddbf2f61f5426a2e06b953881888d7a128c70",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+            "source_edition": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 301–313 (снимци 305–317); наслов у метаподацима, година на крају текста.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 21,
+            "source_end_line": 21,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Kosta Ruvarac",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]

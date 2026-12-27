@@ -1666,7 +1666,7 @@ async function start(){
   };
   [concepts,polemics,authorProfiles,historicalEvents,publications,designArt,textVersions,collectionSources,authorReferences,externalWorks,corpusStatistics,intraConflicts]=await Promise.all([
     optional('corpus/concepts.json?v=20261227-concepts3',c=>c&&typeof c.id==='string'&&c.label_sr&&c.label_en&&conceptEvidence(c).length>0),
-    optional('corpus/polemics.json?v=20261227-polemics7',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
+    optional('corpus/polemics.json?v=20261227-polemics8',p=>p&&typeof p.id==='string'&&p.title_sr&&p.title_en&&validDebate(p)),
     optional('corpus/authors.json?v=20261225-2112',p=>p&&typeof p.author==='string'),
     optional('corpus/historical-events.json?v=20261225-0800',e=>e&&Number.isInteger(e.year)&&e.event_sr&&e.event_en&&safeUrl(e.source_url)),
     optional('corpus/publications.json?v=20261225-0800',validPublication),
