@@ -70158,5 +70158,249 @@
     "author_authority_url": "https://www.sanu.ac.rs/clan/skerlic-jovan/",
     "author_life_dates_note": "Contemporary printed TOC n9 identifies author; final signature recorded.",
     "printed_signature": "С."
+  },
+  {
+    "id": "T550",
+    "author_sr": "Јаша Продановић",
+    "author_latn": "Jaša Prodanović",
+    "birth": 1867,
+    "death": 1948,
+    "title_sr": "Мужици А. Чехова у преводу Петка Лукића-Новице (приказ)",
+    "title_latn": "Mužici A. Čehova u prevodu Petka Lukića-Novice (prikaz)",
+    "title_en": "Chekhov’s Peasants, Translated by Petko Lukić-Novica (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/543/mode/1up",
+    "tier": "Literary criticism; social thought",
+    "category": "Applied literary criticism",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/543/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. VII (1902), стр. 543–545, Оцене и прикази; потпис Јаша М. Продановић.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. VII (1902), стр. 543–545, Оцене и прикази; потпис Јаша М. Продановић.",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle VII (1902), pp. 543–545, Reviews; printed signature Јаша М. Продановић.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/543/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/543/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Authorial review first published 1902, public domain (reviewer died 1948); independent source transcription and translation, no scan image redistribution. Only the reviewer’s own prose is reproduced, with its ordinary four-word quoted exclamation from the book; no text or translation of the reviewed novel beyond that short phrase.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор умро 1948); самостални препис и превод, без преношења снимака. Пренет је само ауторски приказ, са обичним четвороречним цитираним узвиком; приказана приповетка и њен превод нису објављени.",
+    "reading_scope": "Complete independently headed critical review, all paragraphs and printed signature, exact printed-page boundaries; adjacent reviews and notes excluded. Reviewer is distinct from the reviewed author and translator.",
+    "reading_scope_sr": "Целовит засебно насловљен приказ, сви пасуси и потпис, границе по штампаним страницама; суседни прикази и белешке искључени. Аутор приказа раздвојен од аутора приказаног дела и преводиоца.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/543/mode/1up",
+    "filename": "corpus/sr/T550.txt",
+    "sr_path": "corpus/sr/T550.txt",
+    "en_path": "corpus/en/T550.txt",
+    "words": 653,
+    "chars": 4085,
+    "bytes": 7420,
+    "sha256": "13bd6d23ab99c273ede2b6688d53e6fc16c5caf7d3377d416409967b9539e576",
+    "source_sha256": "13bd6d23ab99c273ede2b6688d53e6fc16c5caf7d3377d416409967b9539e576",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Јаша М. Продановић",
+        "note": "Потпис у штампи и садржај (n10); аутор приказа, не аутор приказане књиге."
+      },
+      {
+        "term": "Петко Лукић-Новица",
+        "note": "Преводилац приказаног издања, не аутор приказа; његово ауторство је наведено према насловном библиографском опису. Приказ садржи само обичан четвороречни узвик из дела."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Review",
+        "note": "The signature, printed contents (n10), and bibliographic context identify the reviewer, not the reviewed author."
+      },
+      {
+        "term": "Petko Lukić-Novica",
+        "note": "Translator of the reviewed 1901 edition, distinct from reviewer Prodanović and author Chekhov. This is a review, not a reproduction of the novel or translation."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-543-t550",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      543,
+      544,
+      545
+    ],
+    "translation_sha256": "9841ba81c7d563e66cbc3ce6bbb5a6eacc27f767ea5d484240f1fe882fc24262",
+    "en_sha256": "9841ba81c7d563e66cbc3ce6bbb5a6eacc27f767ea5d484240f1fe882fc24262",
+    "translation_source_sha256": "13bd6d23ab99c273ede2b6688d53e6fc16c5caf7d3377d416409967b9539e576",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/543/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/544/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/545/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up"
+    ],
+    "sr_sha256": "13bd6d23ab99c273ede2b6688d53e6fc16c5caf7d3377d416409967b9539e576",
+    "first_publication_year": 1894,
+    "page_range": "543–545",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 543,
+        "sha256": "16418a4694a3530be339c8bb5f8e7ce2d457f83ea617ccb2548acde20b7c1ea4"
+      },
+      {
+        "printed_page": 544,
+        "sha256": "141a15f389857361bfbe32937690d934a5eaf6089244f72f7be4fff8a1758647"
+      },
+      {
+        "printed_page": 545,
+        "sha256": "c0e84fc337c0e03bfbe7e74d50c1499a2e88f7a57933214c75a9f8f00074c132"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
+    "reviewed_author": "Антон Чехов / Anton Chekhov",
+    "reviewed_title": "Мужици, прев. Петко Лукић-Новица (Загреб, 1901)"
+  },
+  {
+    "id": "T551",
+    "author_sr": "Манојло В. Смиљанић",
+    "author_latn": "Manojlo V. Smiljanić",
+    "birth": 1869,
+    "death": 1906,
+    "title_sr": "Самртни обичаји у Турака Тих. Р. Ђорђевића (приказ)",
+    "title_latn": "Samrtni običaji u Turaka Tih. R. Đorđevića (prikaz)",
+    "title_en": "Funerary Customs among the Turks by Tihomir R. Đorđević (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/548/mode/1up",
+    "tier": "Ethnography; comparative folklore",
+    "category": "Ethnography",
+    "category_en": "Ethnography",
+    "category_latn": "Etnografija",
+    "category_sr": "Етнографија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/548/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. VII (1902), стр. 548–550, Оцене и прикази; потпис Др. М. В. Смиљанић.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. VII (1902), стр. 548–550, Оцене и прикази; потпис Др. М. В. Смиљанић.",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle VII (1902), pp. 548–550, Reviews; printed signature Др. М. В. Смиљанић.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/548/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/548/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Authorial review first published 1902, public domain (reviewer died 1906); independent source transcription and translation, no scan image redistribution. Reviewer identified by initial-surname signature plus independent bibliographic and scholarly authority (COBISS, Folkloristika 2016). No reproduction of Đorđević’s reviewed essay.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор умро 1906); самостални препис и превод, без преношења снимака. Аутор утврђен према потпису и независним библиографским и научним изворима (COBISS, Фолклористика 2016). Приказани Ђорђевићев рад није пренет.",
+    "reading_scope": "Complete independently headed critical review, all paragraphs and printed signature, exact printed-page boundaries; adjacent reviews and notes excluded. Reviewer is distinct from the reviewed author and translator.",
+    "reading_scope_sr": "Целовит засебно насловљен приказ, сви пасуси и потпис, границе по штампаним страницама; суседни прикази и белешке искључени. Аутор приказа раздвојен од аутора приказаног дела и преводиоца.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/548/mode/1up",
+    "filename": "corpus/sr/T551.txt",
+    "sr_path": "corpus/sr/T551.txt",
+    "en_path": "corpus/en/T551.txt",
+    "words": 448,
+    "chars": 2663,
+    "bytes": 4798,
+    "sha256": "9e893fbc60dde0fca19b1cd2c4a3c58770d11dd1ac4508e5f2e3bc5bc2d5f9a1",
+    "source_sha256": "9e893fbc60dde0fca19b1cd2c4a3c58770d11dd1ac4508e5f2e3bc5bc2d5f9a1",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Др. М. В. Смиљанић",
+        "note": "Потпис у штампи и садржај (n10); аутор приказа, не аутор приказане књиге."
+      },
+      {
+        "term": "Турски су народи",
+        "note": "Историјска етнографска терминологија и ауторове тврдње из 1902; нису савремена антрополошка одређења."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Review",
+        "note": "The signature, printed contents (n10), and bibliographic context identify the reviewer, not the reviewed author."
+      },
+      {
+        "term": "Turkic peoples",
+        "note": "Historical ethnographic terminology and claims from 1902, not presented as modern anthropological findings. The author distinguishes the Turkic peoples generally from the Ottoman Turkish people."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-548-t551",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      548,
+      549,
+      550
+    ],
+    "translation_sha256": "ac15e7b2f4c8d7e6844712bc125d913f75b70a07119d6f9b5c337be2547c9d44",
+    "en_sha256": "ac15e7b2f4c8d7e6844712bc125d913f75b70a07119d6f9b5c337be2547c9d44",
+    "translation_source_sha256": "9e893fbc60dde0fca19b1cd2c4a3c58770d11dd1ac4508e5f2e3bc5bc2d5f9a1",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/548/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/549/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/550/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n10/mode/1up",
+      "https://folkloristics.org/arhiva/2016/bibliografija-casopisa-karadzic.pdf#page=65",
+      "https://plus-legacy.cobiss.net/cobiss/sr/en/bib/search/expert?c=su%3DBrak&db=cobib&mat=allmaterials"
+    ],
+    "sr_sha256": "9e893fbc60dde0fca19b1cd2c4a3c58770d11dd1ac4508e5f2e3bc5bc2d5f9a1",
+    "first_publication_year": 1894,
+    "page_range": "548–550",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 548,
+        "sha256": "b8c7054884fdd86bdde6cd3fb5a99b3502c1c2d0b86fc03cba97e4d80e5a0661"
+      },
+      {
+        "printed_page": 549,
+        "sha256": "7b8c4bc8818b2ddc31549f95d4142b7e03b608ca0971cf2e81c90fac56d6108d"
+      },
+      {
+        "printed_page": 550,
+        "sha256": "093b0adc267c0ce6fc9f7b4c2edecabb4accae2b71e034e8cf943495abfe40d0"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "M. V. Smiljanić confirmed as Manojlo V. Smiljanić (1869–1906) by bibliographic authority and scholarship on the same initials and field.",
+    "reviewed_author": "Тихомир Р. Ђорђевић / Tihomir R. Đorđević",
+    "reviewed_title": "Самртни обичаји у Турака (1902)"
   }
 ]
