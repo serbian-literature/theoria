@@ -67480,5 +67480,148 @@
     "ocr_quality": "possible_errors",
     "ocr_quality_note": "Manually collated against all eleven pages, including enlarged accent and Greek quotations. One tiny mark above the long vowel in да̄̇о on p. 167 is visibly preserved but its function remains unverified. No omission of line or prose.",
     "ocr_quality_note_sr": "Ручно упоређено са свих једанаест страница, укључујући увећане акценте и грчки цитат. Ситан знак изнад дугог вокала у да̄̇о на стр. 167 пренет је како се види, али његова функција није потврђена. Ниједан стих или пасус није изостављен."
+  },
+  {
+    "id": "T528",
+    "author_sr": "Стојан Новаковић",
+    "author_latn": "Stojan Novaković",
+    "birth": 1842,
+    "death": 1915,
+    "title_sr": "Гиџа",
+    "title_latn": "Gidža",
+    "title_en": "Gidža (Grapevine)",
+    "date_or_collection": "1897",
+    "chronology_year": 1897,
+    "chronology_label_sr": "1897",
+    "chronology_label_en": "1897",
+    "chronology_basis": "Original Serbian edition; author dates text 6 Oct 1897, Belgrade; first note cites shorter version in Archiv für slavische Philologie, vol. XX.",
+    "chronology_source_url": "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+    "tier": "Philology; historical dialect geography",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Scholarly essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+    "source_edition": "Стојан Новаковић, Гиџа, Годишњица Николе Чупића, књ. XVII, Београд 1897, стр. 407–413.",
+    "edition_reference_sr": "Стојан Новаковић, Гиџа, Годишњица Николе Чупића, књ. XVII, Београд 1897, стр. 407–413.",
+    "edition_reference_en": "Stojan Novaković, Gidža, Godišnjica Nikole Čupića, vol. XVII, Belgrade 1897, pp. 407–413.",
+    "edition_reference_source_url": "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+    "raw_source_url": "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Independent transcription of the whole original 1897 article by Stojan Novaković (d. 1915), including historical public-domain lexical citations. No scan redistribution.",
+    "rights_sr": "Самостални препис целог ауторског чланка из 1897. године (аутор умро 1915), са јавнодоменским историјским језичким наводима.",
+    "reading_scope": "Complete independently titled philological study, pp. 407–413; author’s title and byline recorded in catalogue, four original notes renumbered continuously; all geographical observations, quoted dialect forms, lexical song citation, and historical Scripture and lexicon citations preserved. Printed spellings (including apparent typographical errors) retained; historical payerok mark transcribed with Unicode ꙿ. Old Greek and Slavonic lexical forms manually transcribed and linked to facsimile p413; no independent specialist review.",
+    "reading_scope_sr": "Цела засебно насловљена филолошка расправа, стр. 407–413; наслов и име аутора у каталогу, четири изворне напомене нумерисане узастопно; сачувани географски подаци, дијалекатски облици, обредни стихови и историјски библијски и лексикографски наводи. Сачувана и изворна словна места (укључујући могуће штампарске грешке); пајерак је пренет Unicode знаком ꙿ. Старословенски и грчки лексички наводи ручно преписани, упоредити факсимил стр. 413; без независне стручне провере.",
+    "facsimile_url": "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+    "filename": "corpus/sr/T528.txt",
+    "sr_path": "corpus/sr/T528.txt",
+    "en_path": "corpus/en/T528.txt",
+    "words": 1644,
+    "chars": 9237,
+    "bytes": 16071,
+    "sha256": "604506b074fcf872c8cb6793a2d67e36b543d6f755ff54b7e740aa2223bf4e1c",
+    "source_sha256": "604506b074fcf872c8cb6793a2d67e36b543d6f755ff54b7e740aa2223bf4e1c",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "листовє съ винꙿничꙿнааго гръма",
+        "note": "Старословенски навод на стр. 413. Пајерак (ꙿ) представља надредни знак у штампи; факсимил је меродаван. За старословенске облике није обављена независна стручна провера."
+      },
+      {
+        "term": "prophetarna inteopretatio",
+        "note": "Овај облик је одштампан у изворној напомени на стр. 412; није тихо исправљан."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "gidža",
+        "note": "The author investigates dialect terms for a grapevine or its woody stock. Terms discussed are retained in transliteration even when their sense is explained."
+      },
+      {
+        "term": "листовє съ винꙿничꙿнааго гръма",
+        "note": "Old Slavonic citation on p. 413, preserving the printed superscript payerok (ꙿ) in Unicode. No independent specialist verification; consult the facsimile."
+      },
+      {
+        "term": "Istrian Croatian",
+        "note": "The original running text prints историјско-хрватском; its source footnote identifies the historical Istrian Croatian translation. The printed spelling of the Latin title in note 4 is retained."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": true,
+    "original_language": "sr",
+    "external_id": "godisnjica-1897-17-407-novakovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/godisnjicanikola17cupiuoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413
+    ],
+    "translation_sha256": "4d2eabcc459931f5d9dd43a2300323e076aa87d5de7692bbad0c36df1747b62e",
+    "en_sha256": "4d2eabcc459931f5d9dd43a2300323e076aa87d5de7692bbad0c36df1747b62e",
+    "translation_source_sha256": "604506b074fcf872c8cb6793a2d67e36b543d6f755ff54b7e740aa2223bf4e1c",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+      "https://archive.org/details/godisnjicanikola17cupiuoft/page/408/mode/1up",
+      "https://archive.org/details/godisnjicanikola17cupiuoft/page/409/mode/1up",
+      "https://archive.org/details/godisnjicanikola17cupiuoft/page/410/mode/1up",
+      "https://archive.org/details/godisnjicanikola17cupiuoft/page/411/mode/1up",
+      "https://archive.org/details/godisnjicanikola17cupiuoft/page/412/mode/1up",
+      "https://archive.org/details/godisnjicanikola17cupiuoft/page/413/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/godisnjicanikola17cupiuoft/page/n10/mode/1up",
+      "https://www.sanu.ac.rs/clan/novakovic-stojan/"
+    ],
+    "sr_sha256": "604506b074fcf872c8cb6793a2d67e36b543d6f755ff54b7e740aa2223bf4e1c",
+    "page_range": "407–413",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 407,
+        "sha256": "8ee42620dbab9c631feff16c09a5c128d9f8249fe5cb7ff8246009596aae293a"
+      },
+      {
+        "printed_page": 408,
+        "sha256": "031180c0d1ab6498d5328716e4a1db6fb6368421d0bbd660e5424023c63eb9b6"
+      },
+      {
+        "printed_page": 409,
+        "sha256": "690726cb2344c6ce3c46c453787ece8ea3c3c7cb079e3dc438603c807dadb806"
+      },
+      {
+        "printed_page": 410,
+        "sha256": "b76bcfcfdb2dedbe85edce68c738c3e20d9bc5f6134a4e56e660f95f24d5065a"
+      },
+      {
+        "printed_page": 411,
+        "sha256": "ce61fdcaa26a5b1dd60fb22e9c8ccd47b8b7b27e9e3df1b12a824ba074808cb1"
+      },
+      {
+        "printed_page": 412,
+        "sha256": "996e826e81f855728a480ebc330dc6abc628572c1d201f4df131ed5edf5a023b"
+      },
+      {
+        "printed_page": 413,
+        "sha256": "6a9d910458c5d15d7f5e7208f1617e87965cfee12aa1e18a16ff4b4424558e6b"
+      }
+    ],
+    "author_authority_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/"
   }
 ]
