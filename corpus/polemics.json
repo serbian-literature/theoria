@@ -1640,5 +1640,815 @@
         ]
       }
     ]
+  },
+  {
+    "id": "ekavsko-narecje-prvenstvo",
+    "title_sr": "Treba li odrediti prvenstvo književnog narečja?",
+    "title_en": "Should one literary dialect be given precedence?",
+    "description_sr": "Hadžić 1839. prepušta prvenstvo književnoj praksi, dok Skerlić kasnije izričito zagovara istočno narečje. Razlikuju se istorijske okolnosti i kriterijumi izbora.",
+    "description_en": "Hadžić in 1839 leaves precedence to literary practice, whereas Skerlić later expressly advocates the eastern dialect. The historical circumstances and criteria differ.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Hadžić smatra da se prvenstvo ne može unapred propisati; preovladaće narečje koje književna praksa nametne.",
+        "claim_en": "Hadžić holds that precedence cannot be prescribed in advance; the dialect that prevails in literary practice will remain.",
+        "evidence": [
+          {
+            "work_id": "T007",
+            "quote_sr": "2) То првенство неће се ни моћи опредѣлити, него ће се писати, па ће остати оно нарѣчіє, было чисто было измешано, коє се отме, и како се отме.",
+            "paragraph_id_sr": "p-40f555982b9ceda1-1",
+            "source_path": "corpus/sr_reading/T007.txt",
+            "source_sha256": "319ae351a42d80795ff074aa7bec54c779f23b99922bf6b956ec036247d2f91f",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2618",
+            "source_edition": "Utuk, 1839, str. 3–29 i moto; Biblioteka Matice srpske.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 45,
+            "source_end_line": 45,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Hadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Skerlić smatra da u novim okolnostima ima sve jačih razloga za izbor istočnog, ekavskog narečja.",
+        "claim_en": "Skerlić argues that the later circumstances provide increasingly strong reasons for choosing the eastern, Ekavian dialect.",
+        "evidence": [
+          {
+            "work_id": "T038",
+            "quote_sr": "И данас, готово после сто година од како је Вук Караџић почео писати јужним наречјем, има све више и све јачих разлога који говоре да источно, екавско наречје, треба да постане књижевно наречје српско-хрватско.",
+            "paragraph_id_sr": "p-25f4f1b4ad53ac44-1",
+            "source_path": "corpus/sr_reading/T038.txt",
+            "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+            "source_edition": "Pisci i knjige VII, 1922, str. 7–46; Srpski književni glasnik XXXI, 1. i 16. decembar 1913, str. 756–770, 862–873 (uporedni izvor).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 122,
+            "source_end_line": 122,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ducic-forma-i-dubina-osecanja",
+    "title_sr": "Dučić: pesnik osećaja ili dubokih osećanja?",
+    "title_en": "Dučić: poet of sensations or deep feelings?",
+    "description_sr": "Dve kritičke ocene istog pesnika. Skerlić naglašava prevlast opisnog i čulnog, a Savić Rebac vidi u Dučićevoj estetizaciji duboko unutrašnje osećanje. Reč je o različitim kritičkim čitanjima, ne neposrednom sporu.",
+    "description_en": "Two critical readings of the same poet. Skerlić stresses the descriptive and sensory, whereas Savić Rebac finds profound inward feeling in Dučić’s aesthetic transformation. This is a contrast in readings, not a direct exchange.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Skerlić u Dučićevom pesništvu vidi pre opisnost i čulne osećaje nego duboku emocionalnost.",
+        "claim_en": "Skerlić finds description and sensory perception predominant in Dučić’s verse rather than deeper emotion.",
+        "evidence": [
+          {
+            "work_id": "T112",
+            "quote_sr": "Он је више дескриптиван но интелектуалан, више песник осећаја но осећања.",
+            "paragraph_id_sr": "p-b0b9ab059384cc48-1",
+            "source_path": "corpus/sr/T112.txt",
+            "source_sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
+            "source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5%E2%80%9D_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%94%D1%83%D1%87%D0%B8%D1%9B%D0%B0",
+            "source_edition": "Летопис Матице српске, књига 210. Свеска VI. за годину 1901. У Новом Саду, у издању Матице српске, стр. 77—86.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 24,
+            "source_end_line": 24,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Savić Rebac smatra da su prividno prolazna Dučićeva osećanja u stvari veoma duboka.",
+        "claim_en": "Savić Rebac argues that Dučić’s apparently passing emotions are actually very deep.",
+        "evidence": [
+          {
+            "work_id": "T127",
+            "quote_sr": "Дучић је песник тих привидно пролазних, у ствари врло дубоких осећања.",
+            "paragraph_id_sr": "p-90675c2c609be467-1",
+            "source_path": "corpus/sr/T127.txt",
+            "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+            "source_edition": "Време, 26. април 1924. Стр. 24.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 8,
+            "source_end_line": 8,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Anica Savić Rebac",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zmaj-licni-dnevnik-ili-odsustvo-ja",
+    "title_sr": "Zmajeva lirika: ljubavni dnevnik ili nedostatak ličnog glasa?",
+    "title_en": "Zmaj’s lyric verse: a love diary or an absence of individual voice?",
+    "description_sr": "Popović posebno čita Đuliće kao sled ličnih emocija; Mitrinović prigovara Zmaju da retko progovara o vlastitoj duši. Nisu posredi iste pesme u svakom primeru, što je važno za tumačenje razlike.",
+    "description_en": "Popović reads Đulići specifically as a sequence of personal emotions; Mitrinović criticizes Zmaj for seldom speaking about his own soul. The poems considered are not always the same, which matters in interpreting the contrast.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Popović u Đulićima prepoznaje lične emocije zaljubljenog pesnika, zabeležene dan po dan.",
+        "claim_en": "Popović recognizes the lover’s personal emotions in Đulići, recorded day by day.",
+        "evidence": [
+          {
+            "work_id": "T278",
+            "quote_sr": "Ту су\nдан по дан бележене све емоције, лепе и нежне,\nједног срећног љубавника и мужа, који уз то зна\nда их изрази.",
+            "paragraph_id_sr": "p-86b58c83c846b425-1",
+            "source_path": "corpus/sr/T278.txt",
+            "source_sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+            "source_edition": "Из књижевности IV, 1938, PDF str. 116–165.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 561,
+            "source_end_line": 594,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Mitrinović smatra da Zmajevo pesništvo premalo govori o njegovom ličnom biću i pogledu na život.",
+        "claim_en": "Mitrinović holds that Zmaj’s poetry says too little about his individual self and outlook on life.",
+        "evidence": [
+          {
+            "work_id": "T471",
+            "quote_sr": "Међутим тај змајски славуј мало умије да нам каже о себи и својој души, о свом ја и свом погледу на свијет и живот.",
+            "paragraph_id_sr": "p-b3b6ea52e1228402-1",
+            "source_path": "corpus/sr/T471.txt",
+            "source_sha256": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B23ACC13C096C0AC62D73D55CF57B785-1908-07-B019",
+            "source_edition": "Босанска вила, XXIII, бр. 19 (10. јул 1908), стр. 289–290; бр. 20 (20. јул 1908), стр. 305–307.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Mitrinović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nacionalna-umetnost-granice-lokalnog",
+    "title_sr": "Nacionalno tlo i granice lokalnog u umetnosti",
+    "title_en": "National grounding and the limits of locality in art",
+    "description_sr": "Car naglašava nacionalnu zajednicu kao prostor umetničkog oblikovanja; Mitrinović kritikuje svođenje umetnosti na lokalnu etnografsku posebnost. Obojica u drugim iskazima prihvataju vezu umetnosti i narodne kulture, pa se poredi njihov naglasak, ne tvrdi bezuslovna suprotnost.",
+    "description_en": "Car emphasizes the national community as a sphere of artistic formation; Mitrinović criticizes reducing art to local ethnographic particularity. Both elsewhere recognize the relation between art and national culture, so the comparison concerns emphasis rather than unconditional opposition.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Car smatra da umetnost ima svoje osobeno zemljište u nacionalnoj zajednici.",
+        "claim_en": "Car holds that art has its particular ground within the national community.",
+        "evidence": [
+          {
+            "work_id": "T387",
+            "quote_sr": "No, štogod se o tome mislilo i protiv toga iznosilo, mi smo uvjereni da umjetnosti nije sav svijet otadžbina, već da i ona ima svoje omegjeno zemljište u nacionalnoj zajednici.",
+            "paragraph_id_sr": "p-345bd5e82755b733-1",
+            "source_path": "corpus/sr/T387.txt",
+            "source_sha256": "7fdec223f39b50cc23c1ff7f46ca3ee0a6e8850a940bfb11f7dcd93a3140d977",
+            "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
+            "source_edition": "Marko Car, Nacionalni duh u literaturi i umjetnosti, Rijeka: G. Trbojević, 1914, str. 34–53.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 17,
+            "source_end_line": 17,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Marko Car",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Mitrinović smatra da tačno prikazivanje lokalnih osobina samo po sebi ne čini pripovedača umetnikom.",
+        "claim_en": "Mitrinović argues that accurately depicting local peculiarities does not by itself make a storyteller an artist.",
+        "evidence": [
+          {
+            "work_id": "T471",
+            "quote_sr": "Врло велика већина наших приповједача нијесу умјетници, него етнографи посебне неке врсте, скупљачи народних умотворина, и највише што они могу да даду, то је тачно приказано оно што је специфично, локално, небитно на једном Србину, још мање, на једном Србијанцу, још мање на једном Мачванину.",
+            "paragraph_id_sr": "p-b3b6ea52e1228402-1",
+            "source_path": "corpus/sr/T471.txt",
+            "source_sha256": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B23ACC13C096C0AC62D73D55CF57B785-1908-07-B019",
+            "source_edition": "Босанска вила, XXIII, бр. 19 (10. јул 1908), стр. 289–290; бр. 20 (20. јул 1908), стр. 305–307.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Mitrinović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "majcinstvo-i-samostalni-individualitet",
+    "title_sr": "Nacionalna dužnost majčinstva i samostalnost žene",
+    "title_en": "Motherhood as national duty and women’s individual autonomy",
+    "description_sr": "U tekstu upućenom majkama Draga Dimitrijević Dejanović opisuje majčinstvo kao najviši patriotski doprinos; Jelica Belović Bernadžikovska u modernoj ženi naglašava samostalan individualitet. Istorijski različiti okviri delovanja, bez tvrdnje o ličnoj polemici.",
+    "description_en": "Addressing mothers, Draga Dimitrijević Dejanović describes motherhood as the highest patriotic contribution; Jelica Belović Bernadžikovska emphasizes the modern woman’s independent individuality. Historical frameworks differ; no personal debate is alleged.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dimitrijević Dejanović poručuje da žena najviše doprinosi narodu kao valjana majka koja vaspitava decu.",
+        "claim_en": "Dimitrijević Dejanović tells women that their greatest contribution to the nation lies in raising children as devoted mothers.",
+        "evidence": [
+          {
+            "work_id": "T185",
+            "quote_sr": "Ако која сестра хоће своме роду да какво добро учини, ако хоће која да родољупкињом постане, верујте ми, ничим другим у толикој мери не ће то учинити, до ли само ако буде ваљаном српском мајком постала и ваљане чланове народу дала.",
+            "paragraph_id_sr": "p-461c53ff7a09ac49-1",
+            "source_path": "corpus/sr/T185.txt",
+            "source_sha256": "c5713310cc758a275ef6b0230c0225dfe34bb5b73f7337013fe78ea38f8d64f8",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8%D0%BC_%D0%BC%D0%B0%D1%98%D0%BA%D0%B0%D0%BC%D0%B0",
+            "source_edition": "1871. Млада Србадија, 31. март, 10. април. Бр. 6. и 7. Година II, стр. 85-89; 100-105.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 43,
+            "source_end_line": 43,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Draga Dimitrijević Dejanović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Belović Bernadžikovska opisuje modernu ženu kao samostalnu ličnost kojoj ne treba tuđi podsticaj da bi živela i delovala.",
+        "claim_en": "Belović Bernadžikovska describes the modern woman as an independent person who does not need an external impulse to live and act.",
+        "evidence": [
+          {
+            "work_id": "T374",
+            "quote_sr": "Модерна је жена самосталан индивидуалитет, коме не треба тек туђи дах, да га дозове и пробуди у живот и свијест, па оне за то и не увехну, када им отмеш тај дах, што им га је случај удахнуо…",
+            "paragraph_id_sr": "p-5093fb99f970c2d4-1",
+            "source_path": "corpus/sr/T374.txt",
+            "source_sha256": "6620c619153dabecd73a14788d8a4008fb31c3750434bfcd016663e65c0337e4",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/145885",
+            "source_edition": "Јелица Беловић Бернаджиковска, „Модерне жене“, Зора, год. IV, бр. XII, 1. децембар 1899, стр. 393–396.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jelica Belović-Bernadžikovska",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "metafizika-ili-eksperiment",
+    "title_sr": "Šta presuđuje u tumačenju prirode: metafizika ili eksperiment?",
+    "title_en": "What adjudicates interpretations of nature: metaphysics or experiment?",
+    "description_sr": "Petronijević određuje metafiziku kao najviši okvir ispitivanja prostora i materije, dok Stojanović naglašava opservacioni i eksperimentalni kriterijum. Autori ne raspravljaju o potpuno istom pojedinačnom naučnom pitanju, ali daju različite metodološke iskaze.",
+    "description_en": "Petronijević places metaphysics at the highest level of investigation of space and matter, whereas Stojanović emphasizes observational and experimental adjudication. The authors do not discuss exactly the same particular problem, but state different methodological priorities.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Petronijević metafizici kao najvišoj nauci pripisuje zadatak da ispita i rešava problem odnosa prostora i materije.",
+        "claim_en": "Petronijević assigns metaphysics, as the highest science, the task of investigating and resolving the relation between space and matter.",
+        "evidence": [
+          {
+            "work_id": "T451",
+            "quote_sr": "Метафивика, као највиша наука, има у првом реду да испита, да ли је овај претпостављени дуалитет простора пи материје тачан, затим да узме да са свога највишег гледишта решава сам проблем.",
+            "paragraph_id_sr": "p-c5219967bd4ad978-1",
+            "source_path": "corpus/sr/T451.txt",
+            "source_sha256": "d68bd452c4b516db9aae2f35e323578feaff70be5ea26f629ea90b8fab75020e",
+            "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/69.pdf",
+            "source_edition": "Дело, књ. 30, стр. 96–110",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Branislav Petronijević",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Stojanović smatra da u velikim naučnim sporovima na kraju odlučuju opažanje i eksperiment.",
+        "claim_en": "Stojanović argues that observation and experiment ultimately adjudicate major scientific disputes.",
+        "evidence": [
+          {
+            "work_id": "T427",
+            "quote_sr": "Оно што пресуђује на крају крајева у великим споровима, јесте опажање, експрерименат, и он даје право онима, који не стоје на гледишту научном да је човек извор и утока, крајњи циљ свих промена у васиони.",
+            "paragraph_id_sr": "p-d53108b84bd529c3-1",
+            "source_path": "corpus/sr/T427.txt",
+            "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+            "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Kosta Stojanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "religija-kao-trajni-izvor-nauke",
+    "title_sr": "Religija i nauka: trajni izvor ili razvojna etapa?",
+    "title_en": "Religion and science: a continuing source or a developmental stage?",
+    "description_sr": "Knežević vidi religiju kao trajnu atmosferu iz koje nauka i filozofija crpu snagu; Stojanović religijske motive razmatra kao istorijske faze ljudskog traženja racionalnih odgovora. U pitanju su različita filozofska tumačenja saznajnog razvoja.",
+    "description_en": "Knežević sees religion as a continuing atmosphere sustaining science and philosophy; Stojanović treats religious motifs as historical phases in the search for rational answers. These are contrasting philosophical accounts of intellectual development.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Knežević smatra da religija ostaje trajni okvir u kome filozofija i nauka nastaju i nestaju.",
+        "claim_en": "Knežević regards religion as an enduring framework within which philosophy and science arise and ultimately dissolve.",
+        "evidence": [
+          {
+            "work_id": "T473",
+            "quote_sr": "Религија остаје као атмосфера из које философија и наука црпу своју снагу и у којој ће се најзад опет распасти.",
+            "paragraph_id_sr": "p-c07e82f30ea0bdf2-1",
+            "source_path": "corpus/sr/T473.txt",
+            "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+            "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 117,
+            "source_end_line": 118,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Božidar Knežević",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Stojanović opisuje nauku i filozofiju kao više faze iste potrebe za sistematskim i racionalnim odgovorima.",
+        "claim_en": "Stojanović describes science and philosophy as higher stages of the same need for systematic and rational answers.",
+        "evidence": [
+          {
+            "work_id": "T427",
+            "quote_sr": "Сва филозофија и наука нису ништа друго до више фазе истих потреба, да се систематски и рационално даду одговори на питања, која су се ставила на дневни ред, и ако не у данашњој форми, од давнашњих времена.",
+            "paragraph_id_sr": "p-0588685a516bdcc9-1",
+            "source_path": "corpus/sr/T427.txt",
+            "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+            "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 1,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Kosta Stojanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prosveta-i-narodnost-cilj",
+    "title_sr": "Cilj narodnog obrazovanja: opšta korist ili negovanje narodnosti?",
+    "title_en": "The aim of popular education: general benefit or cultivation of national identity?",
+    "description_sr": "Dositej opravdava narodni jezik širenjem pristupa saznanju; Bošković izričito postavlja negovanje narodne pripadnosti kroz nastavu kao predmet govora. Različiti naglasci u obrazovnom programu.",
+    "description_en": "Dositej justifies the vernacular by widening access to knowledge; Bošković explicitly makes the cultivation of national identity through instruction the subject of his address. The emphasis in their educational programmes differs.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej vrednost književnog jezika meri korišću koju donosi čitavom narodu.",
+        "claim_en": "Dositej measures the value of literary language by the benefit it brings to the whole people.",
+        "evidence": [
+          {
+            "work_id": "T001",
+            "quote_sr": "Језик има своју цену, од ползе коју узрокује. А који може више ползовати него општи целога народа језик?",
+            "paragraph_id_sr": "p-439a8b436a755b7a-1",
+            "source_path": "corpus/sr/T001.txt",
+            "source_sha256": "c8e8c937e21b28a4e7d467b7c0431adffeeafba795c7dfe3ef86d2fbdd968667",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%89%D1%83%D0%B1%D0%B5%D0%B7%D0%BD%D0%B8_%D0%A5%D0%B0%D1%80%D0%B0%D0%BB%D0%B0%D0%BC%D0%BF%D0%B8%D1%98%D0%B5",
+            "source_edition": "Антологија српске књижевности; дигитални препис на Викизворнику.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 113,
+            "source_end_line": 113,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Bošković ističe negovanje narodne pripadnosti i rodoljubivosti kao zadatak vaspitanja.",
+        "claim_en": "Bošković emphasizes the cultivation of national identity and patriotism as an aim of upbringing.",
+        "evidence": [
+          {
+            "work_id": "T367",
+            "quote_sr": "Вредно је дакле да ту ствар мало више разложимо, и то најпре шта је народност, једна од првих крупних речи нашега времена, која у овај мах покреће сву Европу, па онда да видимо, шта васпитање може учинити за унапређење српске народности и родољубивог начина мишљења.",
+            "paragraph_id_sr": "p-29873f6fa5af415f-1",
+            "source_path": "corpus/sr/T367.txt",
+            "source_sha256": "c08bb064317737c2077e004c6a6cf45279dc968ea20bc4280d7cab2a307da096",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49518",
+            "source_edition": "Јован Бошковић, Просветни гласник, 1887; О српском језику: скупљени списи, св. II, Београд, 1888, стр. 199–259.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 11,
+            "source_end_line": 11,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Bošković",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "socijalne-reforme-kredit-i-preobrazaj",
+    "title_sr": "Institucionalna pomoć i strukturni preobražaj društva",
+    "title_en": "Institutional assistance and structural transformation",
+    "description_sr": "Čubrović predlaže konkretnu javnu kreditnu ustanovu za zemljoradnike; Tucović u raspravi o radničkoj zaštiti socijalne reforme ocenjuje kao nužne, ali nedovoljne za promenu sistema. Autori govore o različitim društvenim skupinama i ne tvrdi se da je Tucović odgovarao Čubroviću.",
+    "description_en": "Čubrović proposes a particular public credit institution for agricultural workers; Tucović regards social reforms for worker protection as necessary but insufficient for changing the system. The texts address different social groups and no direct response by Tucović is asserted.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Čubrović vidi praktičan način poboljšanja položaja zemljoradnika u jeftinom zajmu preko javnih kreditnih zavoda.",
+        "claim_en": "Čubrović sees inexpensive loans through public credit institutions as a practical way to improve the position of agricultural workers.",
+        "evidence": [
+          {
+            "work_id": "T411",
+            "quote_sr": "Тај положај његов може се у неколико поправити једино на тај начин, ако се, било на подлози каквог већег зајма, или уношењем редовних позиција у државни буџет, оснују кредитни заводи, који ће давати земљорадницима зајмове са малим интересом.",
+            "paragraph_id_sr": "p-3f2b34510eae83d8-1",
+            "source_path": "corpus/sr/T411.txt",
+            "source_sha256": "531a1cd69e491cf1e762ea796874829dc4e46cce3af5367508e6cc8f8c53bb22",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/140456",
+            "source_edition": "Павле Чубровић, Земљораднички кредити. Живот и рад, год. I, књ. I, св. 1, 1928, стр. 6–9.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Čubrović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Tucović reforme smatra neophodnim merama zaštite, ali samo privremenim olakšanjem do društvenog preobražaja.",
+        "claim_en": "Tucović regards reforms as necessary protections but as temporary relief pending social transformation.",
+        "evidence": [
+          {
+            "work_id": "T191",
+            "quote_sr": "Социјалне су реформе лек са хомеопатичним дозама и остаће такве докле се год морају отимати од представника тога система, али су неопходне да задрже процес дегенерисања пролетаријата док не сазре прилика за промену система коју ће он извести.",
+            "paragraph_id_sr": "p-c211659acf303362-1",
+            "source_path": "corpus/sr/T191.txt",
+            "source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
+            "source_edition": "Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 61,
+            "source_end_line": 61,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Tucović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jugoslovenska-ideja-istorijsko-pitanje",
+    "title_sr": "Zajednička državna svest i kritika istorijskog jugoslovenstva",
+    "title_en": "Shared state consciousness and criticism of historical Yugoslavism",
+    "description_sr": "Cvijić 1919. zagovara izgradnju zajedničke državne svesti; Dučić u kasnijem istorijskom i političkom kontekstu kritikuje tumačenje ranijeg jugoslavenskog pokreta kao narodne solidarnosti. Različite su i predmet i vreme iskaza; ne pripisuje im se neposredna polemika.",
+    "description_en": "Cvijić in 1919 advocates a shared state consciousness; Dučić in a later historical and political context criticizes interpreting an earlier Yugoslav movement as national solidarity. The subject and period differ; no direct debate is asserted.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Cvijić smatra da u novoj državi treba razvijati zajedničku državnu svest u najširim društvenim slojevima.",
+        "claim_en": "Cvijić calls for developing a shared state consciousness among the widest social strata in the new state.",
+        "evidence": [
+          {
+            "work_id": "T384",
+            "quote_sr": "Даље нам предстоји знатан рад на развијању заједничке државне свести, која треба да продре у најшире народне слојеве.",
+            "paragraph_id_sr": "p-ba76e488abb3111d-1",
+            "source_path": "corpus/sr_reading/T384.txt",
+            "source_sha256": "482b2568c59fcc0e31c569f9462daf8de63f553552237c418cd02533a3f98f74",
+            "source_url": "https://archive.org/details/govoriilanci0000cvij",
+            "source_edition": "Јован Цвијић, Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174. Из списа: Југословенска Демократска Лига. Женева, јануар 1919.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Cvijić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dučić određene istorijske iskaze o jugoslovenstvu tumači kao političku kombinaciju, a ne kao zajednički ideal.",
+        "claim_en": "Dučić interprets certain historical statements about Yugoslavism as political combination rather than a common ideal.",
+        "evidence": [
+          {
+            "work_id": "T203",
+            "quote_sr": "Ако је Штросмајер говорио о Југословенству, то је ствар политике а не осећања, идеје а не идеала, комбинације а не идеологије.",
+            "paragraph_id_sr": "p-3a3ec42cf0b166bb-1",
+            "source_path": "corpus/sr/T203.txt",
+            "source_sha256": "1bd5a5bc52054e0ce5602811902724e46eb51f085803f5051ea8852612fd915e",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%B8%D0%B4%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%98%D0%B0%3A_%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0_%D0%BE_%E2%80%9E%D1%98%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%B8%D0%B7%D0%BC%D1%83%E2%80%9D",
+            "source_edition": "Американски Србобран, 9. март 1942. Стр. 1-2. | Американски Србобран, 9. март 1942. Стр. 2. | Американски Србобран, 9. март 1942. Стр. 2. Американски Србобран, 10. март 1942. Стр. 1-2. | Американски Србобран, 11. март 1942. Стр. 1-2. | Американски Србобран, 11. март 1942. Стр. 2. Американски Србобран, 12. март 1942. Стр. 1. | Американски Србобран, 12. март 1942. Стр. 1-2. | Американски Србобран, 13. март 1942. Стр. 1. Американски Србобран, 16. март 1942. Стр. 1. | Американски Србобран, 16. март 1942. Стр. 1. | Американски Србобран, 16. март 1942. Стр. 1-2. | Американски Србобран, 16. март 1942. Стр. 2. Американски Србобран, 17. март 1942. Стр. 1. | Американски Србобран, 17. март 1942. Стр. 1-2. | Американски Србобран, 17, 18, 19. и 20. март 1942. Стр. 2; стр. 1; стр. 1; стр. 1-2.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 101,
+            "source_end_line": 101,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "krstno-ime-nacionalni-obicaj-kult-predaka",
+    "title_sr": "Krsno ime kao znak pripadnosti ili domaći kult predaka?",
+    "title_en": "The patronal feast as a sign of affiliation or a household cult of ancestors?",
+    "description_sr": "Gligorić opisuje postojanost običaja slave kao važno obeležje nacionalnog života; Čajkanović raspravlja o njegovom poreklu i prvobitnoj religijskoj funkciji. Različita objašnjenja značaja i funkcije, ne međusobna polemika.",
+    "description_en": "Gligorić describes the persistence of the patronal feast as a salient feature of national life; Čajkanović considers its origin and early religious function. These are different accounts of significance and function, not a mutual debate.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Gligorić smatra slavu naročito postojanim i svetim običajem u životu srpske zajednice.",
+        "claim_en": "Gligorić regards the patronal feast as an especially enduring and sacred custom of Serbian communal life.",
+        "evidence": [
+          {
+            "work_id": "T408",
+            "quote_sr": "Србину је слава нешто најсветије; имање, благо, све ће презрети, славу пак нигда напустити неће.",
+            "paragraph_id_sr": "p-a8a8de383f2cd1a9-1",
+            "source_path": "corpus/sr/T408.txt",
+            "source_sha256": "fb6db5d9f92d08c945d23f3a5850d3e458bc792d7d50fd1034a71faf391bf795",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/122160",
+            "source_edition": "Димитрије Глигорић Сокољанин, Слава у Србовлаха. Босанска вила, год. IX, бр. 8, 1894, стр. 120.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 1,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Gligorić Sokoljanin",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Čajkanović poreklo krsnog imena tumači kao domaći kult pretka.",
+        "claim_en": "Čajkanović interprets the origins of the patronal feast as a household cult of an ancestor.",
+        "evidence": [
+          {
+            "work_id": "T150",
+            "quote_sr": "Крсно име је култ предака, односно првог, фиктивног претка, домаћег »лара«.",
+            "paragraph_id_sr": "p-0c0b33f3f022b868-1",
+            "source_path": "corpus/sr/T150.txt",
+            "source_sha256": "fac3d16dcb6e24143d110aeaf203d5135a59d9934005ba4a16333071dc6ef35d",
+            "source_url": "https://www.svetlostistine.org/Knjige/SabranaDelaIzSrpskeReligijePrvaKnjigaCajkanovic/Sadrzaj.htm",
+            "source_edition": "Studije iz srpske religije i folklora (1910–1924), Sabrana dela iz srpske religije i mitologije I, 1994.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 20,
+            "source_end_line": 64,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Veselin Čajkanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "svrha-razuma-tvorac-priroda",
+    "title_sr": "Razum i saznanje: svrha prema Tvorcu i dejstvo prirode",
+    "title_en": "Reason and knowledge: purpose in relation to the Creator and the action of nature",
+    "description_sr": "Rajićev katihizis rasuđivanje tumači teološki, prema svrsi stvaranja čoveka. Stojanović razmatra prirodno nastajanje mišljenja i naučne potrebe. Različiti su im istorijski i žanrovski okviri; ne tvrdi se da je jedna vrsta objašnjenja logičko pobijanje druge.",
+    "description_en": "Rajić’s catechism accounts for reason theologically, in relation to the purpose of human creation. Stojanović considers the natural genesis of thought and the impulse towards science. Historical and generic contexts differ; the accounts are not claimed to logically refute one another.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Rajić razmatranje sebe i drugih stvorenja vidi kao način proslavljanja mudrosti i sile Tvorca.",
+        "claim_en": "For Rajić, contemplating oneself and other created beings serves to glorify the wisdom and power of the Creator.",
+        "evidence": [
+          {
+            "work_id": "T472",
+            "quote_sr": "Потреба е была ова, дабы человѣкъ како оумна тварь разсматривальюћи себе и све друге твари хвалїо, и славїо, премудрость и силу, и величество творца.",
+            "paragraph_id_sr": "p-787f874552063e04-1",
+            "source_path": "corpus/sr/T472.txt",
+            "source_sha256": "b75928ed3162895400393bf0df88239004ad7e195ea0ec77edcbf57540fd4896",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/315",
+            "source_edition": "Беч: Стефан Новаковић, 1793, 64 стр. Катихисїсъ малый, или Сокращенное Православное Исповѣданїе во употребленїе Славенно-Сербскія юности (потврђен од Неумитског епископског синода у Карловцима 1774).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 138,
+            "source_end_line": 139,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Rajić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Stojanović potrebu za naukom izvodi iz dejstva prirode na aparat mišljenja koji je sama priroda stvorila.",
+        "claim_en": "Stojanović derives the need for science from nature acting on the apparatus of thought that nature itself produced.",
+        "evidence": [
+          {
+            "work_id": "T427",
+            "quote_sr": "Нећемо спорити и овај разлог да се јави наука, али од овога има један који је виши и лежи у томе, што природа, која је створила апарат мишљења, дејством својим на њега у нама изазива такве промене равнотежних питања и такве вибрације да је неминовна.",
+            "paragraph_id_sr": "p-d53108b84bd529c3-1",
+            "source_path": "corpus/sr/T427.txt",
+            "source_sha256": "bbec9779727cf94d5e9269d7925f77ad4841beb104b871445bb8fd824c27a2ca",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+            "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 15–25 (title page 13)",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Kosta Stojanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obrazovanje-i-emancipacija-zena",
+    "title_sr": "Obrazovanje žena: put do ravnopravnosti ili tek deo emancipacije?",
+    "title_en": "Women’s education: a route to equality or only part of emancipation?",
+    "description_sr": "Marković ističe obrazovanje kao praktičan dokaz sposobnosti i kao put ka ravnopravnosti; Tucović četiri decenije kasnije naglašava ograničen domet pristupa obrazovanju i profesijama bez širih društvenih promena. Obojica podržavaju ravnopravnost, ali ističu različite uslove njenog ostvarivanja.",
+    "description_en": "Marković emphasizes education as practical proof of ability and a route to equality; four decades later, Tucović stresses the limited impact of opening education and professions without wider social change. Both support equal rights but emphasize different conditions for realizing them.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Marković očekuje da obrazovanje većeg broja žena opovrgne predrasude o njihovim sposobnostima i da sledi izjednačavanje prava.",
+        "claim_en": "Marković expects greater numbers of educated women to disprove prejudices about their abilities and be followed by equal rights.",
+        "evidence": [
+          {
+            "work_id": "T463",
+            "quote_sr": "Кад буде жена образованих у разним струкама у већем броју, онда ће се и најзатуцанији назадњак уверити, да је његова сумња у женску способност била сасвим неоснована, а тада неизбежно мора следовати да се и њена права изједначе са правима човековим.",
+            "paragraph_id_sr": "p-7b75ea257944136e-1",
+            "source_path": "corpus/sr/T463.txt",
+            "source_sha256": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_5849377EC458C379EAF950CFD2074A6F-1870-04-B001?virtuelne=NBS/Periodika/drustvo",
+            "source_edition": "Млада Србадија, бр. 1 и 2, 15. април и 15. мај 1870; Целокупна дела II, Народна књига, 1987, стр. 63–71",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 27,
+            "source_end_line": 27,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Svetozar Marković",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Tucović smatra da je ostvarivanje zahteva za jednak pristup školovanju i profesijama samo početak rešavanja ženskog pitanja.",
+        "claim_en": "Tucović considers equal access to education and professions only a beginning in addressing the women’s question.",
+        "evidence": [
+          {
+            "work_id": "T197",
+            "quote_sr": "Женско питање је и сувише далеко од тога да остварењем ових захтева буде исцрпљено: оно је њиме само додирнуто.",
+            "paragraph_id_sr": "p-7838871dad3e67eb-1",
+            "source_path": "corpus/sr/T197.txt",
+            "source_sha256": "6c8ee0d34e31ebd17a9c683db67c003e3c1a5a0b3f3a174ff70c4c498e39c409",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%9E%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D1%92%D0%B5%D1%9A%D0%B5_%D0%B6%D0%B5%D0%BD%D0%B5",
+            "source_edition": "Радничке новине, бр. 109, 11. септембар 1910.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Tucović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pisac-i-kosmopolitska-publika",
+    "title_sr": "Pisac pred kosmopolitskom publikom i nacionalni okvir književnosti",
+    "title_en": "The writer before a cosmopolitan readership and the national setting of literature",
+    "description_sr": "Dučić zahteva da moderni pisac bude dorastao čitaocu koji poznaje svetske književnosti; Car se protivi bezbojnom književnom internacionalizmu. Dučić priznaje i značaj zajedničkog maternjeg jezika, dok Car ne odbacuje opšteljudsku sadržinu umetnosti. Ovo je razlika u naglascima, ne dokaz neposredne razmene.",
+    "description_en": "Dučić requires modern writers to rise to a readership acquainted with world literature; Car opposes colourless literary internationalism. Dučić also recognizes the shared mother tongue, while Car does not reject art’s universal human content. This juxtaposes emphases rather than documenting an exchange.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dučić smatra da savremeni pisac treba da bude evropski i kosmopolitski obrazovan kao njegov zahtevni čitalac.",
+        "claim_en": "Dučić holds that a contemporary writer should be as European and cosmopolitan as the demanding reader.",
+        "evidence": [
+          {
+            "work_id": "T122",
+            "quote_sr": "Наш данашњи писац мора бити европљанин и космополита, онолико колико и његов најотменији читалац; треба да постоји искрена и нежна веза између уметника који пише и читаоца који треба да га заволи, и да га заволи толико да и поред све своје библиотеке на страним језицима могне да узме његову књигу и да јој поклони целу тишину оних драгих вечери које поклањамо писцима које волимо као што се воле, родитељи.",
+            "paragraph_id_sr": "p-78ea004dcb34a44d-1",
+            "source_path": "corpus/sr_reading/T122.txt",
+            "source_sha256": "62bb3c107c06bc9a140dcfee1344db601f22489c65113a98a02ddccb522bdbb5",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1908-04-26",
+            "source_edition": "Politika, br. 1535, 26. april 1908, str. 3.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Car odbacuje tvrdnju da književnost nema nacionalne i topografske granice i treba da ima zajedničku, internacionalnu suštinu.",
+        "claim_en": "Car rejects the claim that literature has no national or geographical boundaries and has a single international essence.",
+        "evidence": [
+          {
+            "work_id": "T387",
+            "quote_sr": "Danas su kod nas posve rijetki apostoli onog bezbojnog internacionalizma, koji htjedoše da nas uvjere o megjunarodnim ciljevima literature, koja da tobože ne zna za nacionalne i topografske granice i kojoj je, tobože, suština zajednička.",
+            "paragraph_id_sr": "p-3196f4f082a5f39a-1",
+            "source_path": "corpus/sr/T387.txt",
+            "source_sha256": "7fdec223f39b50cc23c1ff7f46ca3ee0a6e8850a940bfb11f7dcd93a3140d977",
+            "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
+            "source_edition": "Marko Car, Nacionalni duh u literaturi i umjetnosti, Rijeka: G. Trbojević, 1914, str. 34–53.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Marko Car",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poetska-sredstva-u-naucnom-izlaganju",
+    "title_sr": "Pesnička sredstva u naučnom izlaganju: prepreka ili pomoć?",
+    "title_en": "Poetic devices in scientific exposition: obstacle or aid?",
+    "description_sr": "Košanin odbacuje pesničke dodatke kao sredstvo objašnjenja prirode; Mihailo Petrović u metafori i alegoriji prepoznaje postupke koji mogu služiti i pozitivnoj nauci. Razlika je u funkciji izražajnog sredstva: nijedan ne tvrdi da pesnički stil sam dokazuje naučni iskaz.",
+    "description_en": "Košanin rejects poetic embellishment as a means of explaining nature; Mihailo Petrović identifies metaphor and allegory as devices that can also serve positive science. The contrast concerns their function: neither claims that poetic style alone establishes a scientific proposition.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Košanin će prirodu izlagati bez pesničkih primesa, jer pesma ne objašnjava njene pojave.",
+        "claim_en": "Košanin will explain nature without poetic embellishment, because verse does not explain natural phenomena.",
+        "evidence": [
+          {
+            "work_id": "T414",
+            "quote_sr": "Моје излагање биће просто и без „песничких примеса“, јер природа и неизмерна разноврсност њених облика и манифестација могу истина дати полета песничкој машти, али се песмом не могу објаснити.",
+            "paragraph_id_sr": "p-b2710921c703197b-1",
+            "source_path": "corpus/sr/T414.txt",
+            "source_sha256": "e61cd7a51edd66403cf76e6b9c9e482ada0532f4cacdb8181ddd4b57989ceedb",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/140896",
+            "source_edition": "Недељко Кошанин, Основни проблеми модерне биологије. Борба, год. I, бр. 1, 1910, стр. 12–14.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Nedeljko Košanin",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Petrović smatra da metafore i alegorije koje otkrivaju zajedničke odlike raznorodnih činjenica pružaju dragocenu pomoć pozitivnoj nauci.",
+        "claim_en": "Petrović holds that metaphors and allegories revealing common features of disparate facts provide valuable support to positive science.",
+        "evidence": [
+          {
+            "work_id": "T257",
+            "quote_sr": "Тиме метафоре и алегорије улазе у пространу област позитивне науке и ту су чиниле и чине\nдрагоцених услуга.",
+            "paragraph_id_sr": "p-a927419029caad79-1",
+            "source_path": "corpus/sr/T257.txt",
+            "source_sha256": "546f2ead651ed1da25ce8640a5d68cf5dc19cb7db481df24f4c1bb9d491bb6b3",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Михило-Петровић-Алас-МЕТАФОРЕ-И-АЛЕГОРИЈЕ.pdf",
+            "source_edition": "Метафоре и алегорије, 1997, PDF str. 9–121.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 29,
+            "source_end_line": 61,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Mihailo Petrović Alas",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]
