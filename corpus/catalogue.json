@@ -67941,5 +67941,138 @@
     "reviewed_author_sr": "Ђорђе Дера",
     "source_title_variant": "У радише свега бише, у штедише још и више",
     "printed_signature": ""
+  },
+  {
+    "id": "T532",
+    "author_sr": "С. Томић",
+    "author_latn": "S. Tomić",
+    "birth": null,
+    "death": null,
+    "title_sr": "Преглед гласовних и морфолошких особина бугарског језика П. А. Лаврова (приказ)",
+    "title_latn": "Pregled glasovnih i morfoloških osobina bugarskog jezika P. A. Lavrova (prikaz)",
+    "title_en": "Overview of the Phonetic and Morphological Features of the Bulgarian Language by P. A. Lavrov (Review)",
+    "date_or_collection": "1894",
+    "chronology_year": 1894,
+    "chronology_label_sr": "1894",
+    "chronology_label_en": "1894",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n571/mode/1up",
+    "tier": "Philology; linguistic criticism",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n571/mode/1up",
+    "source_edition": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 566–568, Критика и библиографија; потпис С. Томић.",
+    "edition_reference_sr": "Дело: лист за науку, књижевност и друштвени живот, књ. II (1894), стр. 566–568, Критика и библиографија; потпис С. Томић.",
+    "edition_reference_en": "Delo: Journal for Science, Literature and Social Life, vol. II (1894), pp. 566–568, Criticism and Bibliography; signed S. Tomić.",
+    "edition_reference_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n571/mode/1up",
+    "raw_source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n571/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original 1894 publication; signed S. Tomić (full name not independently established; likely Sima N. Tomić, 1866–1903). Unresolved author identity retained as printed; anonymous/pseudonymous term under Serbia Copyright and Related Rights Act Art. 102(2). Independent transcription and translation; no scan reproduction.",
+    "rights_sr": "Изворни приказ објављен 1894; потпис С. Томић (пуно име није независно потврђено; вероватно Сима Н. Томић, 1866–1903). Име по штампаном потпису. Чл. 102 ст. 2 Закона о ауторским и сродним правима. Самостални препис и превод; без преношења снимка.",
+    "reading_scope": "Complete independently headed critical review of Lavrov’s 1893 book, including all three printed pages, pre-reform Russian heading, all paragraphs and one source footnote. Reviewer signed S. Tomić; Lavrov is the reviewed author, not the reviewer. Adjacent reviews excluded.",
+    "reading_scope_sr": "Цео засебно насловљен приказ Лавровљеве књиге из 1893, све три штампане стране, руско заглавље у старом правопису, сви пасуси и једна изворна фуснота. Потпис С. Томић; Лавров је аутор приказане књиге, не приказа. Суседни прикази искључени.",
+    "facsimile_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n571/mode/1up",
+    "filename": "corpus/sr/T532.txt",
+    "sr_path": "corpus/sr/T532.txt",
+    "en_path": "corpus/en/T532.txt",
+    "words": 1451,
+    "chars": 8824,
+    "bytes": 15775,
+    "sha256": "67ed6e37d626a4248342c1ee643a720098d5061fbde59ce2ffdd83c0e7629f9b",
+    "source_sha256": "67ed6e37d626a4248342c1ee643a720098d5061fbde59ce2ffdd83c0e7629f9b",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "С. Томић",
+        "note": "И заглавље садржаја (стр. III, n595) и потпис на стр. 568 наводе С. Томића. Вероватно Сима Н. Томић (1866–1903), филолог, али пуно име овог аутора није независно утврђено; задржан штампани потпис."
+      },
+      {
+        "term": "основ апотпуно",
+        "note": "Тако у штампи (стр. 568); вероватно погрешно раздвојено „основа потпуно”."
+      },
+      {
+        "term": "маћедонске",
+        "note": "Текст одражава лингвистичке расправе и терминологију 1894; историјске тврдње о класификацији говора нису савремена језичка или национална одређења."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "S. Tomić",
+        "note": "Both the signature on p. 568 and the printed contents (p. III, n595) identify the reviewer as S. Tomić. Probably Sima N. Tomić (1866–1903), a philologist, but the full identity for this exact article has not been independently confirmed. P. A. Lavrov wrote the book reviewed, not this review."
+      },
+      {
+        "term": "akanje",
+        "note": "The unstressed vowel phenomenon traditionally called akanye/akanje in Slavic linguistics. The author challenges its identification from orthographic evidence alone."
+      },
+      {
+        "term": "jus",
+        "note": "A letter for a nasal vowel in historical Slavic orthography; ѣ is the letter yat. The excerpt preserves historical linguistic symbols and their ordering as printed."
+      },
+      {
+        "term": "Macedonian dialects",
+        "note": "The article reflects 1894 scholarly controversies and historical classifications; its claims are not presented as current linguistic or national determinations."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "delo-1894-02-566-t532",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+    "source_actual_pages": [
+      566,
+      567,
+      568
+    ],
+    "translation_sha256": "186d1e989898d34c460a39de076c835f4068636918ac39905c5cf6607df193e0",
+    "en_sha256": "186d1e989898d34c460a39de076c835f4068636918ac39905c5cf6607df193e0",
+    "translation_source_sha256": "67ed6e37d626a4248342c1ee643a720098d5061fbde59ce2ffdd83c0e7629f9b",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n571/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n572/mode/1up",
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n573/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+      "https://www.mgb.org.rs/public/files/yearbook_by_year_documents/document/219-238GodisnjakXXIII-1976.pdf"
+    ],
+    "sr_sha256": "67ed6e37d626a4248342c1ee643a720098d5061fbde59ce2ffdd83c0e7629f9b",
+    "first_publication_year": 1894,
+    "page_range": "566–568",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 566,
+        "sha256": "da5def283b01cdb6aa802d3182501de99cd7b9130e4738b7b07bb75f66014451"
+      },
+      {
+        "printed_page": 567,
+        "sha256": "dc46306f262c11af8c731d5eb11d7bce7c9efaae5ec5d613c395c50c2e45047a"
+      },
+      {
+        "printed_page": 568,
+        "sha256": "9fb94b6e1f31b5a5e72d8cdb2d1c03f1411ed7e15955d65e9a45b2242bacf8f9"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "printed_initial_and_surname; full identity uncertain",
+    "reviewed_author": "П. А. Лавров / P. A. Lavrov",
+    "reviewed_title": "Обзоръ звуковыхъ и формальныхъ особенностей болгарскаго языка (1893)"
   }
 ]
