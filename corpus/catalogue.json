@@ -71154,5 +71154,271 @@
     "author_authority_url": "https://www.sanu.ac.rs/en/sasa-library/sasa-library-collections/special-collections/",
     "author_life_dates_note": "Contemporary TOC n10 names reviewer; signed М. Грол. Author life dates from institutional authority.",
     "printed_signature": "М. Грол."
+  },
+  {
+    "id": "T558",
+    "author_sr": "Јован Н. Томић",
+    "author_latn": "Jovan N. Tomić",
+    "birth": 1869,
+    "death": 1932,
+    "title_sr": "Неколико докумената о вјековној независности Црне Горе Марка Драговића (приказ)",
+    "title_latn": "Nekoliko dokumenata o vjekovnoj nezavisnosti Crne Gore Marka Dragovića (prikaz)",
+    "title_en": "Several Documents on Montenegro's Centuries-Old Independence by Marko Dragović (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/949/mode/1up",
+    "tier": "Historiography; source criticism",
+    "category": "Historiography",
+    "category_en": "Historiography",
+    "category_latn": "Istoriografija",
+    "category_sr": "Историографија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/949/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. VI, св. IV (1902), стр. 949–952, Оцене и прикази; потпис Јов. Н. Томић.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. VI, св. IV (1902), стр. 949–952, Оцене и прикази; потпис Јов. Н. Томић.",
+    "edition_reference_en": "Srpski književni glasnik, vol. VI, fascicle IV (1902), pp. 949–952, Reviews; signed Јов. Н. Томић.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/949/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/949/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original authorial review published 1902, public domain (reviewer died 1932; reviewed author died 1918); independent transcription and translation, no redistribution of scan images. Only short attributed quotations within the review; no reproduction of the reviewed book.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор приказа умро 1932, приказани аутор 1918); самостални препис и превод, без преношења снимака. Само кратки наведени цитати у приказу, без преношења приказане књиге.",
+    "reading_scope": "Complete separately headed and signed critical review, all text pp. 949–952; adjacent items excluded.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан приказ, сав текст стр. 949–952; суседни прилози искључени.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/949/mode/1up",
+    "filename": "corpus/sr/T558.txt",
+    "sr_path": "corpus/sr/T558.txt",
+    "en_path": "corpus/en/T558.txt",
+    "words": 926,
+    "chars": 5396,
+    "bytes": 9660,
+    "sha256": "8589ce00adb008cfbe43a8748799bda8bfca38a3860b617e61d079a460f16b53",
+    "source_sha256": "8589ce00adb008cfbe43a8748799bda8bfca38a3860b617e61d079a460f16b53",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Јов. Н. Томић",
+        "note": "Потпис у штампи и садржај (стр. V, n8); идентитет и датуме потврђује САНУ."
+      },
+      {
+        "term": "Црне Горе",
+        "note": "Историографски спор из 1902. о политичком положају Црне Горе према Османском царству. Националне и политичке квалификације представљају исказе аутора тог доба, не савремене историјске чињенице или став сајта."
+      },
+      {
+        "term": "10ᵇ",
+        "note": "Подигнути знак на штампаној стр. 951 пренет приближно као ᵇ. За прецизну библиографску ознаку меродаван је факсимил."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Jov. N. Tomić",
+        "note": "The printed signature and table of contents (p. V, n8) establish the reviewer; the Serbian Academy of Sciences and Arts confirms the identity and dates."
+      },
+      {
+        "term": "Montenegro",
+        "note": "This 1902 historiographical debate concerns Montenegro’s political position in relation to the Ottoman Empire. National and political classifications represent historical authors’ assertions, not present-day findings or the website’s views."
+      },
+      {
+        "term": "10ᵇ",
+        "note": "The superscript in the citation on printed p. 951 is approximately represented as ᵇ; the facsimile is authoritative for the precise bibliographical mark."
+      }
+    ],
+    "ocr_uncertain": true,
+    "ocr_quality": "possible_errors",
+    "ocr_quality_note": "Manually collated with all four pages; one small superscript bibliographical mark on p. 951 rendered approximately.",
+    "ocr_quality_note_sr": "Ручно упоређено са све четири странице; једна ситна виша библиографска ознака на стр. 951 пренета приближно.",
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-06-949-t558",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      949,
+      950,
+      951,
+      952
+    ],
+    "translation_sha256": "0b8682fc696eec3cb0e655af6e91568d874bba16f5669a1c5d6c4397ac35dce7",
+    "en_sha256": "0b8682fc696eec3cb0e655af6e91568d874bba16f5669a1c5d6c4397ac35dce7",
+    "translation_source_sha256": "8589ce00adb008cfbe43a8748799bda8bfca38a3860b617e61d079a460f16b53",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/949/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/950/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/951/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/952/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n4/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n8/mode/1up",
+      "https://www.sanu.ac.rs/clan/tomic-jovan/",
+      "https://leks.canu.ac.me/web/lshcg.php?OID=8606",
+      "https://www.sanu.ac.rs/clan/ruvarac-ilarion/"
+    ],
+    "sr_sha256": "8589ce00adb008cfbe43a8748799bda8bfca38a3860b617e61d079a460f16b53",
+    "first_publication_year": 1902,
+    "page_range": "949–952",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 949,
+        "sha256": "a7711d7037a443619cddcf8d29ef25c326c6cc34996eb75b3ceff30efd19ac72"
+      },
+      {
+        "printed_page": 950,
+        "sha256": "cc866e80c8a50c17110fe71d50efc5be9c5a66357fec68294b4df9cb27edae5e"
+      },
+      {
+        "printed_page": 951,
+        "sha256": "310309d70b5a6ccb8adf76e9a56963066c8ff16504c32b556626ad669a4506a4"
+      },
+      {
+        "printed_page": 952,
+        "sha256": "742f6585596b1673eec3ce128913ff1b8f3175066fd0158eedf1fe6b24b0cede"
+      }
+    ],
+    "source_title_variant": "Неколико докумената о вјековној независности Црне Горе",
+    "printed_signature": "Јов. Н. Томић.",
+    "author_identity_status": "Printed signature, issue contents and SASA authority establish reviewer Jovan N. Tomić (1869–1932).",
+    "reviewed_author_sr": "Марко Драговић",
+    "reviewed_author": "Марко Драговић / Marko Dragović",
+    "reviewed_title": "Неколико докумената о вјековној независности Црне Горе (1901)"
+  },
+  {
+    "id": "T560",
+    "author_sr": "Јован Н. Томић",
+    "author_latn": "Jovan N. Tomić",
+    "birth": 1869,
+    "death": 1932,
+    "title_sr": "Привилегије српског народа у Угарској и рад Благовештенског сабора Јове Адамовића (приказ)",
+    "title_latn": "Privilegije srpskog naroda u Ugarskoj i rad Blagoveštenskog sabora Jove Adamovića (prikaz)",
+    "title_en": "The Privileges of the Serbian People in Hungary and the Proceedings of the Annunciation Assembly by Jova Adamović (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1189/mode/1up",
+    "tier": "Historiography; public law; historical popularisation",
+    "category": "Historiography",
+    "category_en": "Historiography",
+    "category_latn": "Istoriografija",
+    "category_sr": "Историографија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1189/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. VI, св. VII (1902), стр. 1189–1191, Оцене и прикази; потпис Јов. Н. Томић.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. VI, св. VII (1902), стр. 1189–1191, Оцене и прикази; потпис Јов. Н. Томић.",
+    "edition_reference_en": "Srpski književni glasnik, vol. VI, fascicle VII (1902), pp. 1189–1191, Reviews; signed Јов. Н. Томић.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1189/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1189/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original authorial review published 1902, public domain (reviewer died 1932; reviewed author Jova Adamović died 1913); independent transcription and translation, no redistribution of scan images or Bukovac painting. Quoted historical preface statements reproduced as part of the review only, not the reviewed book.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор приказа умро 1932, приказани аутор Јова Адамовић умро 1913); самостални препис и превод, без преношења снимака или Буковчеве слике. Цитирани искази из предговора пренети само у оквиру приказа, без преношења приказане књиге.",
+    "reading_scope": "Complete separately headed and signed review, all text pp. 1189–1191; adjacent articles excluded.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан приказ, сав текст стр. 1189–1191; суседни прилози искључени.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1189/mode/1up",
+    "filename": "corpus/sr/T560.txt",
+    "sr_path": "corpus/sr/T560.txt",
+    "en_path": "corpus/en/T560.txt",
+    "words": 856,
+    "chars": 5322,
+    "bytes": 9653,
+    "sha256": "238488984080018738e3c7a48153d3092d1af00b40ec6535c6a98cfbaaffbb84",
+    "source_sha256": "238488984080018738e3c7a48153d3092d1af00b40ec6535c6a98cfbaaffbb84",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Јов. Н. Томић",
+        "note": "Потпис у штампи и садржај (стр. VI, n9); идентитет и датуме потврђује САНУ."
+      },
+      {
+        "term": "Благовештенског Сабора",
+        "note": "Историјска расправа о правном положају Срба у Хабзбуршкој монархији. Тврдње о правима и политичком положају јесу ауторова оцена из 1902, не савремени правни искази."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Jov. N. Tomić",
+        "note": "The issue contents (p. VI, n9), printed signature and SASA authority identify the reviewer."
+      },
+      {
+        "term": "Annunciation Assembly",
+        "note": "The historical discussion concerns the legal position of Serbs in the Habsburg monarchy, and Tomić’s judgments are those of a 1902 author, not present-day legal findings."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-06-1189-t560",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n9/mode/1up",
+    "source_actual_pages": [
+      1189,
+      1190,
+      1191
+    ],
+    "translation_sha256": "9f83faabc9a25a380d31def2805b4ea792faece24994ad72b2f75a2a9a895e33",
+    "en_sha256": "9f83faabc9a25a380d31def2805b4ea792faece24994ad72b2f75a2a9a895e33",
+    "translation_source_sha256": "238488984080018738e3c7a48153d3092d1af00b40ec6535c6a98cfbaaffbb84",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1189/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1190/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1191/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n4/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n9/mode/1up",
+      "https://www.sanu.ac.rs/clan/tomic-jovan/",
+      "https://srpskaenciklopedija.rs/books/slovo-a/page/adamovic-jovan"
+    ],
+    "sr_sha256": "238488984080018738e3c7a48153d3092d1af00b40ec6535c6a98cfbaaffbb84",
+    "first_publication_year": 1902,
+    "page_range": "1189–1191",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 1189,
+        "sha256": "3c44037e08a91c92046b0e7f7e8ad4a9e683f24013b563f63d59bbb713a333dc"
+      },
+      {
+        "printed_page": 1190,
+        "sha256": "ecfc9da271cf6535b1d50b587af3c7d6d03fcec29a68e93e11ce04766c048190"
+      },
+      {
+        "printed_page": 1191,
+        "sha256": "ff5a7ac45b131c09f1548ff29ec85499d2e033b6e89d6e403ca417c689f04794"
+      }
+    ],
+    "source_title_variant": "Привилегије Српског Народа у Угарској и рад Благовештенског Сабора",
+    "printed_signature": "Јов. Н. Томић.",
+    "author_identity_status": "Printed signature, issue contents and SASA authority establish reviewer Jovan N. Tomić (1869–1932).",
+    "reviewed_author_sr": "Јова Адамовић",
+    "reviewed_author": "Јова Адамовић / Jova Adamović",
+    "reviewed_title": "Привилегије Српског Народа у Угарској и рад Благовештенског Сабора (1902)"
   }
 ]
