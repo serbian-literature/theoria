@@ -67308,5 +67308,177 @@
       }
     ],
     "author_authority_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/"
+  },
+  {
+    "id": "T527",
+    "author_sr": "Владимир Ћоровић",
+    "author_latn": "Vladimir Ćorović",
+    "birth": 1885,
+    "death": 1941,
+    "title_sr": "О српскоме јамбу",
+    "title_latn": "O srpskome jambu",
+    "title_en": "On the Serbian Iamb",
+    "date_or_collection": "1909",
+    "chronology_year": 1909,
+    "chronology_label_sr": "1909",
+    "chronology_label_en": "1909",
+    "chronology_basis": "Serbian printed edition",
+    "chronology_source_url": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "tier": "Philology; versification",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Scholarly essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "source_edition": "Владимир Ћоровић, О српскоме јамбу, Годишњица Николе Чупића, књ. XXVIII, Београд 1909, стр. 162–172.",
+    "edition_reference_sr": "Владимир Ћоровић, О српскоме јамбу, Годишњица Николе Чупића, књ. XXVIII, Београд 1909, стр. 162–172.",
+    "edition_reference_en": "Vladimir Ćorović, On the Serbian Iamb, Godišnjica Nikole Čupića, vol. XXVIII, Belgrade 1909, pp. 162–172.",
+    "edition_reference_source_url": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "raw_source_url": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Independent transcription and translation of the author’s 1909 printed work, in the public domain (author died 1941); no scan image redistribution.",
+    "rights_sr": "Самосталан препис и превод изворног штампаног рада из 1909. у јавном домену (аутор умро 1941); без преношења снимака.",
+    "reading_scope": "Complete independently titled and signed study, pp. 162–172; all prose, folk and authored verse quotations, Greek and German quotations, scansion patterns and five original footnotes (renumbered continuously). Contemporary print spelling retained. No adjacent articles.",
+    "reading_scope_sr": "Целовита засебно насловљена и потписана расправа, стр. 162–172; сви пасуси, примери народних и ауторских стихова, грчки и немачки цитати, метричке схеме и пет нумерисаних изворних фуснота. Правопис према штампи. Без суседних прилога.",
+    "facsimile_url": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "filename": "corpus/sr/T527.txt",
+    "sr_path": "corpus/sr/T527.txt",
+    "en_path": "corpus/en/T527.txt",
+    "words": 3158,
+    "chars": 18321,
+    "bytes": 32433,
+    "sha256": "38b39bc4fddf95a9e90254ff7a4f5aed098e49757315351c62f4ad7712f3ecfc",
+    "source_sha256": "38b39bc4fddf95a9e90254ff7a4f5aed098e49757315351c62f4ad7712f3ecfc",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "да̄̇о",
+        "note": "На штампаној стр. 167 над а видљиви су водоравна црта и ситна тачка; обе су пренете као комбиновани знаци. Функција ситне тачке није потврђена; факсимил је меродаван. За знаке квантитета и метричког нагласка употребљени су Unicode знаци (нпр. ⏑, —, макрон и бревис), уз очувану слоговну позицију. Изворни акценат на стр. 165 аутор посебно објашњава у фусноти 4."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "да̄̇о",
+        "note": "On printed p. 167, both a horizontal stroke and a small dot above а are visible. Both are represented by combining marks; whether the dot is a meaningful diacritic has not been established. See the facsimile. The metrical and accent symbols are represented by Unicode signs, preserving their syllabic placement; Ćorović explains his generic acute sign in original note 4."
+      },
+      {
+        "term": "women’s songs",
+        "note": "Ženske pjesme is the traditional Serbian folklore classification for lyric, as opposed to heroic epic, songs; it does not imply all performers were women."
+      },
+      {
+        "term": "dipodies",
+        "note": "A dipody is a pair of metrical feet. Greek iambic trimeter has three pairs; the five-foot scheme discussed here is the adaptation to Shakespearean verse."
+      },
+      {
+        "term": "feminine endings",
+        "note": "A feminine ending adds an unstressed syllable after the last metrically stressed one; a masculine ending terminates with the last stressed syllable."
+      },
+      {
+        "term": "Ra(c)",
+        "note": "Rac, Raci is a historical designation for Serbs in the Hungarian and Habsburg context."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "godisnjica-1909-28-162-corovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "source_actual_pages": [
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172
+    ],
+    "translation_sha256": "17e40ac1e5030dbba2770c7011994f2416997c33e2248e81825ecc18e214157c",
+    "en_sha256": "17e40ac1e5030dbba2770c7011994f2416997c33e2248e81825ecc18e214157c",
+    "translation_source_sha256": "38b39bc4fddf95a9e90254ff7a4f5aed098e49757315351c62f4ad7712f3ecfc",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; English verse quotations are sense translations with original metrical examples retained where discussed. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са српског текста упоређеног са штампом; цитирани стихови преведени су значењски, уз изворне примере при метричком разматрању. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/163/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/164/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/165/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/166/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/167/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/168/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/169/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/170/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/171/mode/1up",
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/172/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/godisnjicanikola28cupiuoft/page/172/mode/1up"
+    ],
+    "sr_sha256": "38b39bc4fddf95a9e90254ff7a4f5aed098e49757315351c62f4ad7712f3ecfc",
+    "page_range": "162–172",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 162,
+        "sha256": "e1aa991da858eba1f762fdf069d8c81c4cad0b18165691c6d0abd41830742541"
+      },
+      {
+        "printed_page": 163,
+        "sha256": "daac963b6217117551cb8454f4b5933c11b81546bb2a82f145599edbbb255965"
+      },
+      {
+        "printed_page": 164,
+        "sha256": "2fbe8b095288cd1e893a50c8b58fc603bf73c0b7871f5f3626b8ca1ec124a709"
+      },
+      {
+        "printed_page": 165,
+        "sha256": "4665c227a3f950b624513a544ab0a16e46a78e79d81a45bc90ed6f1e2283c4b4"
+      },
+      {
+        "printed_page": 166,
+        "sha256": "65158b8a2e18c4dfd23e80632fa49671f1518b145c3c3cd0edde79840c88d7cb"
+      },
+      {
+        "printed_page": 167,
+        "sha256": "6415f7990178552cd5310415eca3629c61eeb5fcb1e119a665ed463f012cdfc4"
+      },
+      {
+        "printed_page": 168,
+        "sha256": "85cd419f73e123087575ae9fe9754a7c33e93869e1be4191e08720f3e6a08f1d"
+      },
+      {
+        "printed_page": 169,
+        "sha256": "b581bb52c5e367ca0c59fd48e6a7739198f58db5b5daa23316182295477b6dad"
+      },
+      {
+        "printed_page": 170,
+        "sha256": "3e1ab38ad01de5412c1ca8c0d1275ad4d8cae99159b844f9e81bcf7052b90342"
+      },
+      {
+        "printed_page": 171,
+        "sha256": "052679cc9c8fa748f9f4d559b7982cdc3917ff32292b751cf11377a19fed5caf"
+      },
+      {
+        "printed_page": 172,
+        "sha256": "23708012ddc747de905b9b64ff91457cbed8aa8524a478f44d7ab68c22a70739"
+      }
+    ],
+    "ocr_quality": "possible_errors",
+    "ocr_quality_note": "Manually collated against all eleven pages, including enlarged accent and Greek quotations. One tiny mark above the long vowel in да̄̇о on p. 167 is visibly preserved but its function remains unverified. No omission of line or prose.",
+    "ocr_quality_note_sr": "Ручно упоређено са свих једанаест страница, укључујући увећане акценте и грчки цитат. Ситан знак изнад дугог вокала у да̄̇о на стр. 167 пренет је како се види, али његова функција није потврђена. Ниједан стих или пасус није изостављен."
   }
 ]

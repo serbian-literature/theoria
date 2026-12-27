@@ -1,0 +1,274 @@
+ON THE SERBIAN IAMB
+
+It was interesting to observe how our philologists and metrists regularly maintain that Serbian is anti-iambic, that the iambic metre is impossible for us, and that one of the main reasons for this is that “apart from monosyllables, not a single word is accented at its end, and monosyllabic words, except enclitics, are placed at the end of a line only in certain cases” [1], while our dramatists spoke of their iambic verses, their suitability for the stage, and the success of that metre. The public was naturally confronted with the question: who is wrong here, and which of the two sides is mistaken? For, owing to the exclusive and categorical nature of their assertions, it seemed impossible that they should both be mistaken. We shall therefore attempt in this article, by examining the verses, to determine how much truth there is in both assertions and what can be sustained from all this.
+
+After Maretić’s study of folk metre [2], in which attention was drawn to the familiar folk combinations “inkpot and paper” (дивит и хартија), “fur cap and plume” (калпак и челенка), and “wings and shelter” (крила и окриље), which show us clearly that trochaic ordering is not obligatory among us (in which case the order would have to be “paper and inkpot,” “plume and cap,” “shelter and wings”), and after even the most elementary study of the metres of our women’s [lyric folk] songs, it may be observed that the claim that the Serbian language, and particularly its verse, is obligatorily and exclusively characterised by trochees does not hold. For there are as many dactylic feet in our women’s songs as there are trochaic feet, and we could speak with just as much justification of their dactylic as of their trochaic character. To cite only these examples:
+
+May your wedding raiment bring you happiness!
+May it bring you happiness and long life!
+
+(Sretno ti bilo ruo venčano!
+Sretno ti bilo i dugovečno!)
+
+Here we have two dactyls (the first and the last) and two trochees (the middle two).
+
+Or:
+
+An apple tree grew before Ranko’s house:
+A silver trunk, golden branches,
+Golden branches, pearl leaves,
+Pearl leaves, coral apples;
+Grey doves settled upon it.
+
+Here we have variations of dactyls and trochees: in the first line the first and third feet are trochees and the second and fourth dactyls, as in the fifth line; in the two middle lines the first and third feet are dactyls and the second and fourth trochees; in the penultimate line there are trochees in the middle and dactyls in the first and fourth feet.
+
+In the song:
+
+I am dying, mother, for a young woman,
+For her heavenly beauty,
+His mother spoke meekly to him, etc.
+
+(Umrijeh, majko, za mladom,
+Za njenom rajskom ljepotom,
+Majka mu smjerno veljaše, etc.)
+
+We have predominantly dactyls: the first and third feet are dactyls and the second a trochee.
+
+Vuk, one of the most profound connoisseurs of folk poetry, maintained the same in the preface to his second edition of the songs in 1824. There is, however, no mention in his writing of iambs, just as there is generally no trace of them in our metre before the appearance of Laza Kostić and Jovan Andrejević. Before them, in the 1820s, Lukijan Mušicki alone imagined he was composing fluent and regular iambs; but this hardly admits discussion in a survey such as this, or otherwise, since his metre rested on an entirely erroneous basis: accenting Slavonic words according to Russian usage. Iambic verse of its own particular kind was introduced into Serbian metre by Dr Jovan Andrejević through his translation from Richard III, and by Dr Laza Kostić through his translation from Romeo and Juliet, in 1860. As Laza Kostić himself says [3], it was introduced on the Greek model, with this scheme:
+
+⏑ — ⏑ — ⏑ — ⏑ — ⏑ —
+
+The Attic iambic trimeter, although sonorous and very easy-flowing, very often contained violations of the Greek accent and prosody. Anyone who has read Sophocles after Homer has felt this, and it can be observed otherwise too, although Greek is full of words accented iambically. We observe it, for example, when reading these lines from Sophocles’ Oedipus the King:
+
+Ἐσθλήν λέγω γαρ, καὶ τὰ δὺσφορ᾽ εἰ τύχοι
+καὶ ὀρθὸν ἐξελθόντα, πάντ᾽ ἂν εὐτυχεῖν.
+
+[Sense: I call it good; even the difficulties, should things turn out aright, might all issue in good fortune.]
+
+Mr Kostić arranged his own metre in accordance with these iambs, adapting it to Shakespeare’s by subtracting one foot. For Sophocles’ trimeter, with three dipodies, has twelve syllables, or six feet.
+
+Before I proceed to examine the iambic lines themselves, I wish to emphasize one point important to my position. If we assume that the accent contributes greatly, indeed predominantly, to the character of what we might call trochaic and dactylic words, then the same must be assumed of the iamb. It too, simply to distinguish it from the others, must have a definite stress by which it can be recognised and made prominent. It is true that in Serbian, in the Štokavian dialect, we have no disyllabic word so accented that it would in itself have an iambic character, as happens in the Čakavian dialect with words such as vodè and zemljè. What is more, all the disyllabic words that have quantity as well as accent are against the iamb, for instance бра̀ни̑к [shield], брѝја̑ч [razor], го̏спо̑д [Lord], твр̑ђа̑ [fortress], ру́ка̑ [hand], etc. For if we reckon, as is often the case, that both accent and quantity have their respective metrical stress, we obtain a spondaic rhythm, and such words become absolutely unusable for the iamb, whose first syllable must always be unstressed. [The Serbian print actually reads “line” (стих) here.] But this need not be the case with words that have more than two syllables.
+
+We have many words in which the accent is not on the first syllable: бала̀бан, батѝнати, бјело̀кос, близѝна, etc. (a large fellow; to beat with a stick; white-haired; proximity), and which have nothing trochaic or dactylic in them. If we try joining these words together suitably and deliberately, we can make correct and perfectly pure iambs, such as батѝнам ја̑ (I beat), близѝна та̑ (that nearness), бјело̀кос ђа̑к (a white-haired pupil), quite good iambic dipodies. Or even an entire line: Бјело́кос ђа́к у ча́су ми́ је то́м(е) (A white-haired pupil in that hour of mine). Accordingly, I do not maintain that iambic verse is impossible for us; but it is extraordinarily restricted by the small number of words with which it can operate. Therefore it cannot be entirely pure and consistent, but must make compromises and mix with other rhythms.
+
+In Kostić’s Pera Segedinac a great number of lines show us at first sight that the metre does not proceed as his scheme represents it:
+
+Is the sacred sanction thus observed?
+The ancient enemy of their faith,
+On the spur of the moment, I think, will not refuse,
+I bow to you, illustrious gentlemen,
+As major of our Serbian cavalry,
+Moscow was founded, I think, by Mosko.
+
+That this is not iambic metre is shown by the examples of accented first words [4]: та́ко л’ се пази (is it thus observed); кла́њам се вама (I bow to you); Мо́скву је (Moscow was); and it is further shown by the ends of the lines: са́нкција (sanction), њи́хове (their), о́дбити (refuse), го́сподо (gentlemen), ко́њице (cavalry). In both cases these are purely dactylic feet, just as in the verses of the folk song already mentioned, “May your wedding raiment bring you happiness,” with the scheme:
+
+— ⏑ ⏑ — ⏑ — ⏑ — ⏑ ⏑.
+
+It might be remarked, however, that the examples cited contain initial words without an accent on the first syllable, as an iamb requires, such as крвни́ка (enemy), на пре́чац (on the spur of the moment), маја́ром (as major), and that these feet contain something iambic. But that is not so. When we know that accent is not a determining factor in our metre as it is, for example, in German, and when we know that even purely trochaic ten-syllable lines of the folk heroic songs contain unstressed initial syllables, this objection falls away. Here are examples of that:
+
+They were two brothers born. (Већ то́ била два брата рођена.)
+Then he calls Radul’s wife, (Па до́зива љубу Радулову,)
+To set brother and sister at odds, (Да о́мразим брата и сестрицу,)
+But Radul’s wife speaks, (Ал’ го́вори љуба Радулова,)
+Oh, by God, my sister-in-law, (Ој Бо́га ми, моја јетрвице,)
+And brought me every kindness. (И ми́лост ми сваку доносила.)
+
+In such cases the decisive factor is always the spontaneous rhythm of the verse, which determines the fundamental stresses for us almost of itself. That is the case with the above lines of Laza Kostić or, for example, those of Đura Jakšić. Only the latter sometimes changed the order of the above scheme, interchanging dactyl and trochee in the last two feet.
+
+Black are the letters ... then blood-red;
+With trembling hand the sufferer cuts —
+The world’s derision in a single letter.
+
+How the rhythmic quality of a line can be felt is shown by Opitz, who, finding only the iamb and trochee in German metre, gave good fundamental examples by which they could be recognised. For the iamb: Erhalt uns herr bey deinem wort (Lord, keep us in thy word); and for the trochee: Mitten wir in leben sind (In the midst of life are we). [5]
+
+But Laza Kostić has another kind of iambic line with the following form:
+
+Then you will not even leave us the Serbs?
+I did not say that, but their word is the emperor’s.
+I may be a good hammer for the French.
+The emperor hates them; they need a king.
+Would you go against France? Why not?
+Against the Turk alone they are bound.
+
+The first of these, the words of the Serb, corresponds perfectly to the scheme he established:
+
+Ни Раца нам не напуштате зар?
+⏑ — ⏑ — ⏑ — ⏑ — ⏑ —
+
+What is particularly striking is that strong, intense stress at the end of the line, which is unusual in trochaic and dactylic feet, for the last syllable in trochaic verse must be unstressed (and frequently this happens spontaneously to an entire foot), just as in dactylic verse, according to the fundamental properties of their rhythm. The sole exception is provided by certain thirteen-syllable lines in which, although the rhythm is purely trochaic, the ending sometimes contains a stressed word:
+
+To some the old, to some the young, to each what fortune gives.
+Whoever wished to do you harm, may God deny him.
+
+But here the whole line has its own pronounced and pure rhythm, which is not disturbed by that last stressed syllable, whereas that is not the case with Laza Kostić’s ten-syllable lines.
+
+If from the above examples we examine those words used at the end of the iambic line — зар, реч, маљ, краљ, не, тек (really?, word, hammer, king, not, only) — we see that they are all monosyllables, and only these. Trisyllabic words regularly become dactyls:
+
+In the family? What, Your Highness? (Све́тлости)
+May it remain in your family. (о́стане)
+Great is your ingenuity. (ве́лика)
+
+Disyllabic words are even more difficult. Either they occur with a preposition which bears their accent, as in:
+
+Against France, to the emperor’s aid. (у́ помоћ)
+
+Or the same happens with a negation:
+
+You fool, I did not know either. (не́ знадох)
+Let us not disturb him, lest he scold us. (не́ кара)
+
+Or, if they occur independently, they can be contracted:
+
+Were it not so, would he give so much?
+Indeed, I would give a thousand such purses,
+
+so that да̄̇о becomes до̑. Or else they are quite without rhythm on their own:
+
+If my count does not pay, it will cost me lamentation. (лелек)
+
+Thus, after all, we obtain either dactyls or monosyllabic words again, or, as in the last case, nothing. Of four-syllable words the greatest number are proparoxytones, hence dactylic:
+
+Better still will they be when enslaved. (узро́бују)
+The Magyar is created to be master. (госпо́дује)
+You dear-bought pretender. (драго́купи)
+I do not correspond with the municipalities. (допи́сујем)
+
+Or without rhythm:
+
+And so thinks the metropolitan too.
+
+In five-syllable words the accent is towards the beginning, with the result that to a certain extent the whole last foot has fallen silent:
+
+Does the emperor’s word extend even to pagans? (по́ганицима)
+
+Or the ordinary prose accent must be changed in verse, as in:
+
+Oh, holy mother, Mother of God, (богоро́дице)
+And the bishop’s estate, (заоста́вине)
+
+Or we obtain dactyls:
+
+Yes, that is the metropolitan’s scribe, (Митропо́литов)
+
+Or, as in the above cases, we obtain nothing:
+
+By strange prostrations. (метанијама)
+
+This survey tells us clearly that iambic verse in this form is possible only with monosyllabic words [at the end of the line]. With them and with no others. And this because only they can be stressed and maintain the stress at the end of the thought and of the line. However, this is not invariably the case even with them. In all cases where the monosyllabic word in question is not stressed, either by a suitable rhythm of speech or by the word preceding it, and where it is of no importance, it enters as the unstressed third syllable of a dactyl:
+
+With faith, Serb? Do you know what that is? (шта́ је то)
+For that rabble has no intelligence. (сто́ци тој)
+Then they are yours, God and your conscience be witness. (ду́ша вам)
+How before the people? How, my God! (Бо́же мој)
+
+The same is the case with enclitics and third-person forms of the auxiliary verb “to be” (je, su):
+
+In a cage, admittedly, he held him. (др́жа га)
+That is so, illustrious father, that is so! (та́ко је)
+I have reported to His Majesty. (Велича́нство му)
+
+Naturally drawing conclusions from these phenomena, we must stress two things: the poverty of this verse form and a certain stiffness in it. If only accented words can be taken for the ending, then in our language their number is reduced to monosyllables alone, and not even to all of them. More precisely: the number of Serbian iambic ten-syllable lines is restricted to a certain number of monosyllabic final words; it exists only with them, and indeed with them only when they bear an invariably intense accent, while without them it not only loses its character but does not exist at all. At the same time this shows us most clearly how neither our language nor our metre offers any permanent favourable conditions for developing an iambic rhythm in the customary ten-syllable line.
+
+The poverty and incompleteness of this form of verse may also be observed in the fact that it cannot be consistently realised in a series of lines, and that even Mr Kostić, who is undoubtedly the best at handling it, often violates its chief rules. Of the first one hundred lines of Pera Segedinac, sixty-one follow the scheme we have indicated, and only thirty-nine, that is, little more than one third, follow Mr Kostić’s scheme. For that reason we consider the making of iambic ten-syllable lines of this kind only an attempt, an experiment that did not succeed, entirely because of the poverty of the ground on which it developed. But in contrast to the monotonous recitative of the folk ten-syllable line, we consider this form of verse very well suited to declamation and especially to theatrical performances, because it varies, being unable to remain consistent, and because the intensity of its final syllables allows it to avoid monotony.
+
+We said earlier that Đura Jakšić’s lines are dactylic and trochaic, mostly following his pattern: и́ овај ка́мен зе́мље Ср́бије (and this stone of Serbia’s land). Zmaj followed him rather than Laza Kostić in the verses of his translation of Goethe’s Iphigenia:
+
+Oh, blessed be our Pylades.
+May his happiness blossom henceforth forever!
+In battle he is the strength of youth.
+In council he is the wisdom of age:
+His soul is holy tranquillity,
+Within which the happiness of others ripens.
+
+In the verses of Mr Dragutin Ilić there is a great number of monosyllabic endings; for example, of the first hundred lines in Saul, fifty-eight have a stressed final monosyllable, and thirty-eight are pure dactyls. Besides those there are four indeterminate lines:
+
+And Israel killed Goliath,
+Nor would a woman! Well, that Israel.
+
+In these two lines, if the word Israel is accented Изра́иљ, as is correct, then the verse is not good either according to our scheme or according to Mr Kostić’s; hence in reading it one must pronounce it и́зраиљ, thus obtaining a dactylic foot in the line. (The pronunciation Израи́љ would be a terrible barbarism in Serbian.) The other two lines are:
+
+Saul slew a thousand, and David.
+The cut of the victorious sword as many times as,
+
+whose irregularity requires no particular demonstration. We should also know that Mr Ilić here made poor experiments in verse and language, for example:
+
+To her shepherd she gave word (давала је јав),
+The king’s son saved all Israel (ва̏с),
+Fine glory indeed! Oh, from the sling a stone whistled (кам),
+Then to the word he added.
+
+Furthermore there are lines whose beginnings are not iambic, such as:
+
+They raised a battle around David, (О́ко Давида)
+Thus it was! when the king asked, (Та́ко је било)
+Then Doeg said: has not the Prophet already, (До́ик рече)
+The shepherd went to fight him. (Чо́банин пође)
+
+but are purely dactylic, as in the second and fourth.
+
+Of our other poets — the more notable ones, of course — who have composed in this metre, none has anything further distinctive or especially characteristic, and therefore our exposition acquires a more general significance on this question.
+
+Among the Croats, Dr Franjo Marković was the first to try his hand at iambic verse, in 1872, and two years after him Ivan Trnski. In his Charles of Durazzo, Marković has lines such as these:
+
+And for a second time you have set, my sun.
+Long since the sun of love, now of my power,
+Not a single ray remains above my brow,
+Not one within my heart; I sink entire in darkness.
+If from his eye to me at least a single
+Ray would shine, I would turn that ray into a spear,
+Hurl you up, my sun,
+To your own noon, though I might pierce
+Someone’s heart, or even a hundred hearts.
+
+These are hendecasyllables, the familiar English and German iambic line, which in Marković here has surrendered some of its freedom by using only feminine endings in place of both masculine and feminine. It is the verse form we find in Schlegel’s translation of Shakespeare:
+
+Ich habe nachgedacht, wie ich der Welt
+Den Kerker, wo ich lebe, mag vergleichen, etc.
+(Richard’s monologue)
+
+The scheme for this form of verse is as follows: ⏑ — ⏑ — ⏑ — ⏑ — ⏑ — ⏑
+There are lines here by Marković which correspond exactly to this scheme and are incontestable in theory:
+
+И други пут си запало ми сунце (And for a second time you have set, my sun.)
+⏑ — ⏑ — ⏑ — ⏑ — ⏑ — ⏑
+Просинут хоће тај бих трак у копље. (A ray would shine, I would make it into a spear.)
+
+But we must observe that he does this all the time in the hendecasyllable, in a form of verse which is less common in folk metre and which, if one may so put it, has no tradition of its own. Yet his success, except in general and in principle, is only intermittent. Already the second line in the above quotation is not strictly iambic; neither is the fourth, nor the fifth, nor the seventh, from its very beginning: про́метнула (turned). In these lines we have noticeable dactyls, which cannot be read otherwise: in the second, љӯбӑвй (love); in the fourth, ӯ ср̆цў (in the heart); in the fifth, ње̄го̆вӑ (his); in the seventh, the purely trochaic про̄мӗтнӯлӑ (turned). This may, however, be justified for two reasons: first, on account of the novelty of the metre, and second, on account of Marković’s insufficiently refined knowledge of the Štokavian dialect. He does not have a particularly good ear for the music of the language or for that sound fluency of verse necessary for poetic and especially dramatic speech. There are moments when it seems that in his chorus each singer lives only for himself and sings in his own fashion, and that every line has its own rhythm. In the lines:
+
+To your noon, though I might pierce
+Someone’s heart, or even a hundred hearts,
+
+a strong disharmony is felt. It does not arise from the fact that we have a ten-syllable line alongside an eleven-syllable line, but from the unfortunate grouping of the words, whereby the stress falls on the muffled sound of the word срдаца (hearts), which, moreover, according to the rule of the metre, is to be accented срда̀ца.
+
+Marković’s success in comparison with Kostić’s is explained by his having taken the hendecasyllable in place of the more traditional ten-syllable line and adopted the feminine ending. In that way he gained greater opportunities to arrange the words in a line so as to obtain, more or less, an iambic tempo. And that tempo is clearly felt in his work.
+
+In his translation of Othello, Trnski has iambic verses of the following kind:
+
+Her father loved me greatly, and would himself
+Invite me and ask me of all the events,
+And every year where I had fought, or where
+I stormed, or whither I had journeyed through the world.
+I told him all — from the time my sufferings began
+To that day on which I recounted them to him.
+
+He has both masculine and feminine endings: the masculine iamb is perfectly correct, whereas in the feminine lines there are deviations (ју́ришах, ка́зивах — I stormed, I told), and these cause the line to lose its iambic character. For without effort the line can be read as follows: — ⏑ ⏑ — ⏑ — ⏑ — ⏑ — ⏑. Moreover, if we disregard the first syllable, the eleventh in number, a great deal of trochaic rhythm can be felt in these lines of I. Trnski:
+
+И  | свако љето гдје војевах, гдје ли
+⏑  | — ⏑ — ⏑ — ⏑ — ⏑ — ⏑
+До | оног дана кад му приповједах.
+
+This should be especially emphasized, because otherwise these lines, in their outward appearance, correspond exactly to the established scheme of iambic hendecasyllables.
+
+*
+
+From this it may be seen that both our philologists and our dramatists were to some extent right in their assertions. The former were right insofar as the language itself affords very few conditions favourable to the development of the iamb, whether through the position of the accent in the majority of words or through syntactic determination and the formation of long words which absolutely cannot have iambic rhythms. We have seen how often a single syllable, a single stress, can transform the iamb into something quite different, changing the entire character of the line. The reasons for this lie not in metre but solely in the characteristics of the language. Nevertheless, by a careful arrangement of words, and particularly with a great deal of feeling for the language, the iambic line can be constructed and employed better than any other line in dramatic works. This form of verse is restricted within a certain number of syllables (as a ten-syllable line), but as a hendecasyllable it will particularly be possible to cultivate and develop it with much success.
+
+Dr Vladimir Ćorović
+
+ORIGINAL SOURCE NOTES
+
+[1] L. Zima: Nacrt naše narodne metrike [Outline of Our Folk Metre], Rad XLVIII, p. 195.–106. [The page range is reproduced as printed.]
+[2] Rad Jugoslov. Akademije [Proceedings of the Yugoslav Academy], 1907, vols. 168–170.
+[3] Letopis, 1907, vol. 243, p. 11.
+[4] On this occasion I use the sign ´ to indicate the accent, whatever its nature elsewhere. For this is only metrical stress.
+[5] Friedrich Kaufmann: Deutsche Metrik [German Metre], Marburg 1897, p. 141.
