@@ -69388,5 +69388,507 @@
       "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n399/mode/1up",
       "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n400/mode/1up"
     ]
+  },
+  {
+    "id": "T541",
+    "author_sr": "Богдан Поповић",
+    "author_latn": "Bogdan Popović",
+    "birth": 1863,
+    "death": 1944,
+    "title_sr": "Песме Димитрија Глигорића Сокољанина (приказ)",
+    "title_latn": "Pesme Dimitrija Gligorića Sokoljanina (prikaz)",
+    "title_en": "Poems by Dimitrije Gligorić Sokoljanin (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/143/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Applied literary criticism",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/143/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. II (1902), стр. 143–146, Оцене и прикази; потпис Б. П. Пуно име у садржају.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. II (1902), стр. 143–146, Оцене и прикази; потпис Б. П. Пуно име у садржају.",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle II (1902), pp. 143–146, Reviews; printed signature Б. П.; full name in contents.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/143/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/143/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Authorial review first published 1902, public domain (reviewer died 1944); independent transcription and translation; no scan image reproduction. Quoted verse is by Dimitrije Gligorić Sokoljanin (1869–1913), also in public domain.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор умро 1944); самостални препис и превод, без преношења снимака. Цитати песама Димитрија Глигорића Сокољанина (1869–1913) такође су у јавном домену.",
+    "reading_scope": "Complete independently headed review with all prose and quoted material; bounded by adjacent authors’ signatures and headings. Printed contents n7 gives the full reviewer’s name. The reviewed author did not write this review.",
+    "reading_scope_sr": "Целовит засебно насловљен приказ са свим пасусима и цитираним материјалом; границе по потписима и заглављима суседних прилога. Садржај n7 потврђује пуно име аутора. Аутор приказане књиге није написао овај приказ.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/143/mode/1up",
+    "filename": "corpus/sr/T541.txt",
+    "sr_path": "corpus/sr/T541.txt",
+    "en_path": "corpus/en/T541.txt",
+    "words": 771,
+    "chars": 4520,
+    "bytes": 8095,
+    "sha256": "0390b56890bc5ea370454f867f1d3f744242b0ff5fbf4e6fec271de54b5ab4ae",
+    "source_sha256": "0390b56890bc5ea370454f867f1d3f744242b0ff5fbf4e6fec271de54b5ab4ae",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Б. П",
+        "note": "Пуно име Богдан Поповић наведено у штампаном садржају (стр. IV, n7); потпис на стр. 146."
+      },
+      {
+        "term": "Зимска идила",
+        "note": "Цитати песама припадају критичком приказу; нису бројани као засебна целовита песничка дела."
+      },
+      {
+        "term": "муч[н]о",
+        "note": "На стр. 144 једно слабо видљиво слово н допуњено је у загради."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Review",
+        "note": "The printed contents at n7 give the reviewer’s full name, Bogdan Popović; the signature on p. 146 confirms the attribution."
+      },
+      {
+        "term": "Winter Idyll",
+        "note": "Verse passages are quoted as part of an authorial prose review; supplied with sense translations for the critical argument. They are not independently counted as canonical whole Poesia works."
+      },
+      {
+        "term": "Six days one works with toil",
+        "note": "The letter н in мучно is faint in the 1902 print (p. 144), and is supplied in square brackets in the transcription."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-143-t541",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up",
+    "source_actual_pages": [
+      143,
+      144,
+      145,
+      146
+    ],
+    "translation_sha256": "c9f1b2e27c63a35e34dc299283348423a36cefc2b1f144b34e6f6a328a762b21",
+    "en_sha256": "c9f1b2e27c63a35e34dc299283348423a36cefc2b1f144b34e6f6a328a762b21",
+    "translation_source_sha256": "0390b56890bc5ea370454f867f1d3f744242b0ff5fbf4e6fec271de54b5ab4ae",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually source-collated Serbian prose; cited poetic passages translated semantically for the argument; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са српског прозног текста провереног према штампи; цитирани стихови преведени значењски ради аргументације; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/143/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/144/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/145/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/146/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up",
+      "https://sr.wikisource.org/wiki/Аутор:Димитрије_Глигорић_Сокољанин"
+    ],
+    "sr_sha256": "0390b56890bc5ea370454f867f1d3f744242b0ff5fbf4e6fec271de54b5ab4ae",
+    "first_publication_year": 1894,
+    "page_range": "143–146",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 143,
+        "sha256": "baf4df4e2b8676c389822112289b0b84e01c70f72af6de280595b38ee0841589"
+      },
+      {
+        "printed_page": 144,
+        "sha256": "d235268f5f250f913f82555d7ae8812b85844a58cbc0245344fbe51d8f11ac64"
+      },
+      {
+        "printed_page": 145,
+        "sha256": "394919ce3e26e85396bfbfc0b18b3655e01db86d0144c2ddac70f593ca40016e"
+      },
+      {
+        "printed_page": 146,
+        "sha256": "ad2d04e57de99ba4f7ae47cde73d473ae2798800248db3e6abde5b3dc9524eee"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
+    "reviewed_author": "Димитрије Глигорић Сокољанин / Dimitrije Gligorić Sokoljanin",
+    "reviewed_title": "Песме Дим. Глигорића, Сокољанина (1901)",
+    "ocr_quality": "possible_errors",
+    "ocr_quality_note": "All four pages collated. One faint letter н in муч[н]о p. 144 is supplied in square brackets; line and context are complete.",
+    "ocr_quality_note_sr": "Све четири странице упоређене са штампом. Једно слабо видљиво слово н у муч[н]о на стр. 144 допуњено у угластој загради; стих је целовит."
+  },
+  {
+    "id": "T542",
+    "author_sr": "Павле Поповић",
+    "author_latn": "Pavle Popović",
+    "birth": 1868,
+    "death": 1939,
+    "title_sr": "Биљешке о Гундулићу и његову времену Алфреда Јенсена (приказ)",
+    "title_latn": "Bilješke o Gunduliću i njegovu vremenu Alfreda Jensena (prikaz)",
+    "title_en": "Notes on Gundulić and His Age by Alfred Jensen (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/148/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Applied literary criticism",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/148/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. II (1902), стр. 148–149, Оцене и прикази; потпис П. Поповић. Пуно име у садржају.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. II (1902), стр. 148–149, Оцене и прикази; потпис П. Поповић. Пуно име у садржају.",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle II (1902), pp. 148–149, Reviews; printed signature П. Поповић.; full name in contents.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/148/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/148/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Authorial review first published 1902, public domain (reviewer died 1939); independent transcription and translation; no scan image reproduction. Quotes Jensen’s already published 1901 statement (Alfred Jensen died 1921).",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор умро 1939); самостални препис и превод, без преношења снимака. Цитира тврдњу Алфреда Јенсена из 1901. (умро 1921).",
+    "reading_scope": "Complete independently headed review with all prose and quoted material; bounded by adjacent authors’ signatures and headings. Printed contents n7 gives the full reviewer’s name. The reviewed author did not write this review.",
+    "reading_scope_sr": "Целовит засебно насловљен приказ са свим пасусима и цитираним материјалом; границе по потписима и заглављима суседних прилога. Садржај n7 потврђује пуно име аутора. Аутор приказане књиге није написао овај приказ.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/148/mode/1up",
+    "filename": "corpus/sr/T542.txt",
+    "sr_path": "corpus/sr/T542.txt",
+    "en_path": "corpus/en/T542.txt",
+    "words": 352,
+    "chars": 2152,
+    "bytes": 3752,
+    "sha256": "ac14936fd1ab6f694cc5ef8ff3deb6c87b3a2e075794923e3b9303b29a301f3a",
+    "source_sha256": "ac14936fd1ab6f694cc5ef8ff3deb6c87b3a2e075794923e3b9303b29a301f3a",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "П. Поповић",
+        "note": "Пуно име Павле Поповић наведено у штампаном садржају (стр. IV, n7); потпис на стр. 149."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Review",
+        "note": "The printed contents at n7 give the reviewer’s full name, Pavle Popović; the signature on p. 149 confirms the attribution."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-148-t542",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up",
+    "source_actual_pages": [
+      148,
+      149
+    ],
+    "translation_sha256": "429e00323f4d96e89b40e977d22735b2dca8f76493fdd6b14d05450cf7cbb353",
+    "en_sha256": "429e00323f4d96e89b40e977d22735b2dca8f76493fdd6b14d05450cf7cbb353",
+    "translation_source_sha256": "ac14936fd1ab6f694cc5ef8ff3deb6c87b3a2e075794923e3b9303b29a301f3a",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/148/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/149/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up"
+    ],
+    "sr_sha256": "ac14936fd1ab6f694cc5ef8ff3deb6c87b3a2e075794923e3b9303b29a301f3a",
+    "first_publication_year": 1894,
+    "page_range": "148–149",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 148,
+        "sha256": "877e2a6e04d2f878496c40f5c82badeab77e3f013644e6483fa8f5ca2b6f8831"
+      },
+      {
+        "printed_page": 149,
+        "sha256": "20da747fbf465e5e2259ec18c0cfa0a1e4c87e13363ca8eca9ad35f3c06ccba6"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
+    "reviewed_author": "Алфред Јенсен / Alfred Jensen",
+    "reviewed_title": "Bilješke o Gunduliću i njegovu vremenu (1901)"
+  },
+  {
+    "id": "T546",
+    "author_sr": "Јован Скерлић",
+    "author_latn": "Jovan Skerlić",
+    "birth": 1877,
+    "death": 1914,
+    "title_sr": "Чикино дете Тадије П. Костића (приказ)",
+    "title_latn": "Čikino dete Tadije P. Kostića (prikaz)",
+    "title_en": "Uncle’s Child by Tadija P. Kostić (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/146/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Applied literary criticism",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/146/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. II (1902), стр. 146–148, Оцене и прикази; потпис С. Пуно име у садржају.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. II (1902), стр. 146–148, Оцене и прикази; потпис С. Пуно име у садржају.",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle II (1902), pp. 146–148, Reviews; printed signature С.; full author name in contents.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/146/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/146/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Authorial review first published 1902, public domain (reviewer died 1914); independently transcribed and translated, no scan image reproduction. Quoted excerpts from the 1901 story by Tadija Kostić (1863–1927) are also public domain.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор умро 1914); самостални препис и превод, без преношења снимака. Цитати из приповетке Тадије Костића из 1901. (1863–1927) такође у јавном домену.",
+    "reading_scope": "Complete separately headed critical review with all prose and quotes, bounded by adjacent signatures and titles. The full name of the reviewer is confirmed by printed contents n7. Not a separate work by the reviewed author.",
+    "reading_scope_sr": "Целовит засебно насловљен приказ са свим пасусима и цитатима; границе по потписима и заглављима суседних прилога. Садржај n7 потврђује пуно име аутора. Није засебно дело приказаног писца.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/146/mode/1up",
+    "filename": "corpus/sr/T546.txt",
+    "sr_path": "corpus/sr/T546.txt",
+    "en_path": "corpus/en/T546.txt",
+    "words": 691,
+    "chars": 4283,
+    "bytes": 7719,
+    "sha256": "fb28bc8ccbafbc2f292e6aa824945b5a0c96861219eed602979212be70a12743",
+    "source_sha256": "fb28bc8ccbafbc2f292e6aa824945b5a0c96861219eed602979212be70a12743",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "С",
+        "note": "Пуно име Јован Скерлић наведено у штампаном садржају (стр. IV, n7); потпис на стр. 148."
+      },
+      {
+        "term": "бе[з]",
+        "note": "Једно слово з у бе[з] на десној ивици стр. 147 допуњено у угластој загради; остали дијалекатски примери проверени увећавањем."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Review",
+        "note": "The printed contents at n7 give the reviewer’s full name, Jovan Skerlić; signature on p. 148."
+      },
+      {
+        "term": "cattle without tails",
+        "note": "One letter з in бе[з] at the right edge of p. 147 is supplied in brackets; unusual vernacular words have been checked against an enlarged scan."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-146-t546",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up",
+    "source_actual_pages": [
+      146,
+      147,
+      148
+    ],
+    "translation_sha256": "ea0636ad5b3f496cf291b27d8080dcbc40f0c5de6f52ce3171827933ca255d94",
+    "en_sha256": "ea0636ad5b3f496cf291b27d8080dcbc40f0c5de6f52ce3171827933ca255d94",
+    "translation_source_sha256": "fb28bc8ccbafbc2f292e6aa824945b5a0c96861219eed602979212be70a12743",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text with original linguistics examples retained. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом, уз очување изворних лингвистичких примера. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/146/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/147/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/148/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up",
+      "https://portalibris.rs/autori/tadija-kostic/"
+    ],
+    "sr_sha256": "fb28bc8ccbafbc2f292e6aa824945b5a0c96861219eed602979212be70a12743",
+    "first_publication_year": 1894,
+    "page_range": "146–148",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 146,
+        "sha256": "ad2d04e57de99ba4f7ae47cde73d473ae2798800248db3e6abde5b3dc9524eee"
+      },
+      {
+        "printed_page": 147,
+        "sha256": "08d9ff3335d598846a42b9888a7701f491332f1119190804d1cba1fb5b4471bd"
+      },
+      {
+        "printed_page": 148,
+        "sha256": "877e2a6e04d2f878496c40f5c82badeab77e3f013644e6483fa8f5ca2b6f8831"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
+    "reviewed_author": "Тадија П. Костић / Tadija P. Kostić",
+    "reviewed_title": "Чикино дете (1901)",
+    "ocr_quality": "possible_errors",
+    "ocr_quality_note": "One letter з in бе[з] at the right edge of p. 147 is supplied in brackets; unusual vernacular words have been checked against an enlarged scan.",
+    "ocr_quality_note_sr": "Једно слово з у бе[з] на десној ивици стр. 147 допуњено у угластој загради; остали дијалекатски примери проверени увећавањем."
+  },
+  {
+    "id": "T547",
+    "author_sr": "Милорад Ј. Митровић",
+    "author_latn": "Milorad J. Mitrović",
+    "birth": 1867,
+    "death": 1907,
+    "title_sr": "Дивљи човек Симе Лукина Лазића (приказ)",
+    "title_latn": "Divlji čovek Sime Lukina Lazića (prikaz)",
+    "title_en": "The Wild Man by Sima Lukin Lazić (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/140/mode/1up",
+    "tier": "Literary criticism",
+    "category": "Applied literary criticism",
+    "category_en": "Applied literary criticism",
+    "category_latn": "Primenjena književna kritika",
+    "category_sr": "Примењена књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/140/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. V, св. II (1902), стр. 140–143, Оцене и прикази; потпис Милорад Ј. Митровић. Пуно име у садржају.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. V, св. II (1902), стр. 140–143, Оцене и прикази; потпис Милорад Ј. Митровић. Пуно име у садржају.",
+    "edition_reference_en": "Srpski književni glasnik, vol. V, fascicle II (1902), pp. 140–143, Reviews; printed signature Милорад Ј. Митровић.; full author name in contents.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/140/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/140/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Authorial review first published 1902, public domain (reviewer died 1907); independently transcribed and translated, no scan image reproduction. Quoted verse by Sima Lukin Lazić (1863–1904) is public domain.",
+    "rights_sr": "Изворни ауторски приказ из 1902. у јавном домену (аутор умро 1907); самостални препис и превод, без преношења снимака. Цитирани стихови Симе Лукина Лазића (1863–1904) у јавном домену.",
+    "reading_scope": "Complete separately headed critical review with all prose and quotes, bounded by adjacent signatures and titles. The full name of the reviewer is confirmed by printed contents n7. Not a separate work by the reviewed author.",
+    "reading_scope_sr": "Целовит засебно насловљен приказ са свим пасусима и цитатима; границе по потписима и заглављима суседних прилога. Садржај n7 потврђује пуно име аутора. Није засебно дело приказаног писца.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/140/mode/1up",
+    "filename": "corpus/sr/T547.txt",
+    "sr_path": "corpus/sr/T547.txt",
+    "en_path": "corpus/en/T547.txt",
+    "words": 994,
+    "chars": 5564,
+    "bytes": 9988,
+    "sha256": "493d7ffb6f038479191299eb1ad70b13eeb3da729b479c62d867277a4636ab09",
+    "source_sha256": "493d7ffb6f038479191299eb1ad70b13eeb3da729b479c62d867277a4636ab09",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Милорад Ј. Митровић",
+        "note": "Пуно име Милорад Ј. Митровић наведено у штампаном садржају (стр. IV, n7); потпис на стр. 143."
+      },
+      {
+        "term": "Промете[ј]а",
+        "note": "Слабо видљиво слово ј у Промете[ј]а на стр. 141 допуњено у загради. Стихови и ставови о народу су историјски цитати из 1901/1902."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Review",
+        "note": "The printed contents at n7 give the reviewer’s full name, Milorad J. Mitrović; signature on p. 143."
+      },
+      {
+        "term": "Prometheus",
+        "note": "A faint letter ј in Промете[ј]а on p. 141 is supplied in brackets. The patriotic verses are historical quotations in the 1902 critique, not current factual or national assertions."
+      }
+    ],
+    "ocr_uncertain": true,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-05-140-t547",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up",
+    "source_actual_pages": [
+      140,
+      141,
+      142,
+      143
+    ],
+    "translation_sha256": "eeecfe17d5024af6b6f41056b902755d6264dfa0ee2ba0d8c8666a854c35f5e4",
+    "en_sha256": "eeecfe17d5024af6b6f41056b902755d6264dfa0ee2ba0d8c8666a854c35f5e4",
+    "translation_source_sha256": "493d7ffb6f038479191299eb1ad70b13eeb3da729b479c62d867277a4636ab09",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026) from scan-collated source, consulted original historical verse quotations rendered semantically for the review. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са српског текста упоређеног са штампом; цитирани стихови преведени значењски ради приказа. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/140/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/141/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/142/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/143/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n7/mode/1up",
+      "https://pseudonimi.unilib.rs/pregled/l-039"
+    ],
+    "sr_sha256": "493d7ffb6f038479191299eb1ad70b13eeb3da729b479c62d867277a4636ab09",
+    "first_publication_year": 1894,
+    "page_range": "140–143",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 140,
+        "sha256": "95d3d48961cec30daf929ae17e91f114681d90eb08fb23453e095f2a2ccc0f83"
+      },
+      {
+        "printed_page": 141,
+        "sha256": "63cab744fea5c3afbb2408a4bd3629bd0482f90dea5cdf53b9a9e19a983ac5b4"
+      },
+      {
+        "printed_page": 142,
+        "sha256": "47fe5768af5132f9ce18df90738cdcc9371bf10bb36f80a879c48ab1cd561e65"
+      },
+      {
+        "printed_page": 143,
+        "sha256": "baf4df4e2b8676c389822112289b0b84e01c70f72af6de280595b38ee0841589"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе Дера",
+    "source_title_variant": "У радише свега бише, у штедише још и више",
+    "printed_signature": "Н. С. П.",
+    "author_identity_status": "full name confirmed by printed issue contents and matching signed initials",
+    "reviewed_author": "Сима Лукин Лазић / Sima Lukin Lazić",
+    "reviewed_title": "Дивљи човек (1901)",
+    "ocr_quality": "possible_errors",
+    "ocr_quality_note": "A faint letter ј in Промете[ј]а on p. 141 is supplied in brackets. The patriotic verses are historical quotations in the 1902 critique, not current factual or national assertions.",
+    "ocr_quality_note_sr": "Слабо видљиво слово ј у Промете[ј]а на стр. 141 допуњено у загради. Стихови и ставови о народу су историјски цитати из 1901/1902."
   }
 ]
