@@ -5150,5 +5150,599 @@
         ]
       }
     ]
+  },
+  {
+    "id": "liricka-vrednost-svemoc-forme-i-neophodnost-emocije",
+    "title_sr": "Lirska vrednost: svemoć forme ili neophodnost osećanja?",
+    "title_en": "Lyric value: the power of form or the necessity of emotion?",
+    "description_sr": "Dučić u eseju o Vojislavu Iliću dopušta da forma često zameni sve ostale sastojke pesme. Bogdan Popović u predgovoru antologije zahteva fin kvalitet emocije pored savršene obrade. Dve izričite i različite procene odnosa obrade i sadržine u najvišoj lirskoj umetnosti.",
+    "description_en": "In his essay on Vojislav Ilić, Dučić allows that form can often replace all other constituents of a poem. In his anthology preface, Bogdan Popović requires a refined quality of emotion alongside accomplished technique. Two explicit contrasting accounts of the relation between form and feeling in the highest lyric art.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dučić smatra da forma u pesmi često može zameniti sve drugo, dok sadržina sama po sebi ne mora biti poezija.",
+        "claim_en": "Dučić holds that form in a poem can often replace everything else, while content alone need not be poetry.",
+        "evidence": [
+          {
+            "work_id": "T202",
+            "quote_sr": "Форма у пјесми може да често замијени све друго, а садржина често може да буде све друго само не поезија.",
+            "paragraph_id_sr": "p-1264b9372d98e3af-1",
+            "source_path": "corpus/sr/T202.txt",
+            "source_sha256": "bfa792eeab503fde790555ff347b03c3eb3bfa94a2e27879fcdc4e7b6b40649f",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D1%83",
+            "source_edition": "Дело, јула 1902. Књига 24. Свеска 2. Стр. 246-252.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović tvrdi da sama originalnost, snaga i stil ne čine pesmu najvišeg reda ako nije zagrejana osećanjem.",
+        "claim_en": "Popović asserts that originality, power and style alone do not make a highest-order poem if it is not warmed by feeling.",
+        "evidence": [
+          {
+            "work_id": "T014",
+            "quote_sr": "Она може имати других добрих особина: мисли, оригиналности, стила, снаге; али ако није загрејана осећањем, она неће бити лепа песма највишега реда, — оно високо уметничко дело које, поред савршене обраде, има и фини квалитет емоције, фини квалитет осећајнога тона.",
+            "paragraph_id_sr": "p-8d9cc9e96191ca67-1",
+            "source_path": "corpus/sr_reading/T014.txt",
+            "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+            "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 23,
+            "source_end_line": 23,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Bogdan Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "branko-radicevic-narodna-lirika-i-knjizevna-kultura",
+    "title_sr": "Branko Radičević: narodna lirska osnova i složena književna kultura",
+    "title_en": "Branko Radičević: folk lyric foundations and sophisticated literary culture",
+    "description_sr": "Bogdan Popović u antologiji predstavlja Radičevića kao početak razvoja moderne lirike, oslonjen na jednostavno polunarodno pesništvo. Pavle Popović detaljnom analizom Tuge i opomene ističe njegovu književnu kulturu i složene književne uzore. Razlikuju se opšti razvojni prikaz i analiza konkretnog manje poznatog dela.",
+    "description_en": "Bogdan Popović’s anthology presents Radičević at the head of modern lyric development, rooted in simple semi-folk poetry. Pavle Popović’s detailed study of Tuga i opomena emphasizes his literary cultivation and sophisticated literary exemplars. The general developmental account differs from the analysis of a particular less familiar work.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Bogdan Popović naglašava jednostavno, „primitivno“ Radičevićevo pesništvo, blisko narodnoj lirici.",
+        "claim_en": "Bogdan Popović emphasizes Radičević’s simple, “primitive” poetry close to folk lyric verse.",
+        "evidence": [
+          {
+            "work_id": "T014",
+            "quote_sr": "Бранко Радичевић, са својим простим, „примитивним“ песништвом, својим полу народним полу уметничким темама и дикцијом, почиње коло, наслањајући се на народно лирско песништво.",
+            "paragraph_id_sr": "p-73f3ae1ac466f769-1",
+            "source_path": "corpus/sr_reading/T014.txt",
+            "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+            "source_edition": "Antologija novije srpske lirike, II izdanje, Beograd, S. B. Cvijanović, 1912, str. III–XXIX.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 13,
+            "source_end_line": 13,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Bogdan Popović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Pavle Popović u Tugi i opomeni vidi obilato svedočanstvo Radičevićeve književne kulture.",
+        "claim_en": "Pavle Popović sees Tuga i opomena as abundant testimony to Radičević’s literary cultivation.",
+        "evidence": [
+          {
+            "work_id": "T265",
+            "quote_sr": "Туга и опомена обилато сведочи о његовој књижевној култури; друга би се сведочанства о томе такође могла навести.",
+            "paragraph_id_sr": "p-9beddf4d15a17c08-1",
+            "source_path": "corpus/sr_reading/T265.txt",
+            "source_sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+            "source_edition": "Iz književnosti II, Beograd, 1919, str. 83–102; prvo izdanje u Hrvatsko-srpskom almanahu, 1911.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 203,
+            "source_end_line": 203,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "biografsko-citanje-intimnog-knjizevnog-teksta",
+    "title_sr": "Intimno književno delo: lično iskustvo ili umetnička konstrukcija?",
+    "title_en": "An intimate literary work: personal experience or artistic construction?",
+    "description_sr": "Pavle Popović u analizi Tuge i opomene, oslonjen na rukopise, pisma i pesničke paralele, prihvata lični doživljaj kao osnovu dela. Skerlić u analizi knjige Saputnici Isidore Sekulić upozorava da ni izrazito subjektivno delo ne sme biti uzeto u celini kao intimno priznanje. U pitanju su različiti konkretni tekstovi i različiti kritički odnosi prema autobiografskom čitanju.",
+    "description_en": "In his study of Tuga i opomena, drawing on manuscripts, correspondence and poetic parallels, Pavle Popović accepts personal experience as the foundation of the work. Analyzing Isidora Sekulić’s Saputnici, Skerlić cautions that even a highly subjective work must not be taken entirely as intimate confession. The works differ, and so do the critical approaches to autobiographical reading.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Popović smatra da je u Tugi i opomeni opisan stvarni događaj koji je pesnik lično doživeo.",
+        "claim_en": "Popović believes that Tuga i opomena describes a real event personally experienced by the poet.",
+        "evidence": [
+          {
+            "work_id": "T265",
+            "quote_sr": "Ја, дакле, ипак држим да је догађај који је у Тузи и опомени опеван, истинит догађај, лични песников и лично од њега проживљен.",
+            "paragraph_id_sr": "p-0983a47be6a3d03f-1",
+            "source_path": "corpus/sr_reading/T265.txt",
+            "source_sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+            "source_edition": "Iz književnosti II, Beograd, 1919, str. 83–102; prvo izdanje u Hrvatsko-srpskom almanahu, 1911.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 34,
+            "source_end_line": 34,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Skerlić upozorava da ni u vrlo subjektivnim Saputnicima ne treba sve čitati kao intimnu istinu i priznanje, već razlikovati umetničko oblikovanje.",
+        "claim_en": "Skerlić cautions that even in the highly subjective Saputnici not everything should be read as intimate truth or confession; literary construction must be distinguished.",
+        "evidence": [
+          {
+            "work_id": "T039",
+            "quote_sr": "Разуме се да и у овако субјективним женским књигама као што су Сапутници не треба и не сме се узети све као лична истина и интимно признање; треба оделити истину од песништва и много одбити на литературу.",
+            "paragraph_id_sr": "p-5f746f2a775ea3e6-1",
+            "source_path": "corpus/sr_reading/T039.txt",
+            "source_sha256": "6f32c9b3b4de67b509a461c0d18d72a2943428fa87d5128212f708f42ef67f8a",
+            "source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-07-01/402",
+            "source_edition": "Srpski književni glasnik XXXI, br. 5, 1. septembar 1913, str. 379–391; Pisci i knjige VII, 1922, str. 94–113 (uporedni izvor).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 17,
+            "source_end_line": 17,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deseterac-epiki-i-lirskom-metrickom-jedinstvu",
+    "title_sr": "Narodni deseterac: pogodnost za epiku i granice metričkog jedinstva lirskog dela",
+    "title_en": "The folk decasyllable: suitability for epic verse and limits of lyric metrical coherence",
+    "description_sr": "Kosta Ruvarac ceni izbor narodnog desetostopnog metra za prevođenje grčke epike. Pavle Popović zamera nagli prelaz na trohejski deseterac u završnom delu Radičevićeve pesme započete jambom. Isti tradicionalni metar dobija različitu vrednost u zavisnosti od žanra i kompozicije.",
+    "description_en": "Kosta Ruvarac values the choice of the traditional ten-syllable meter for translating Greek epic. Pavle Popović criticizes an abrupt transition to the trochaic decasyllable near the end of Radičević’s poem begun in iambic meter. The same traditional verse length receives different evaluations according to genre and composition.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Ruvarac smatra narodni deseterac naročito pogodnim metrom za grčke epopeje.",
+        "claim_en": "Ruvarac considers the traditional decasyllable an especially suitable meter for Greek epics.",
+        "evidence": [
+          {
+            "work_id": "T289",
+            "quote_sr": "И само је мерило боље од њега изабрао, наиме наше десетостопно, које грчким епопејама понајпре одговара.",
+            "paragraph_id_sr": "p-d5d670db931717a9-1",
+            "source_path": "corpus/sr/T289.txt",
+            "source_sha256": "5e6655ac1c11d10654dc9ad3670ddbf2f61f5426a2e06b953881888d7a128c70",
+            "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/2672",
+            "source_edition": "Целовит засебно насловљен рад из Скупљених списа Косте Руварца I, 1866, стр. 301–313 (снимци 305–317); наслов у метаподацима, година на крају текста.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Kosta Ruvarac",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Popović u Tugi i opomeni smatra nagli prelaz sa jamba na narodni trohejski deseterac kompoziciono neusklađenim.",
+        "claim_en": "Popović considers the sudden shift from iambic meter to the folk trochaic decasyllable in Tuga i opomena compositionally discordant.",
+        "evidence": [
+          {
+            "work_id": "T265",
+            "quote_sr": "Тече цела песма у јамбу, па одједанпут, при крају, искрсне однекуд трохеј, наш народни десетерачки трохеј, који тако вулгарно одудара од лепог јамба којим је песма почета.",
+            "paragraph_id_sr": "p-871b8770bf4c42a0-1",
+            "source_path": "corpus/sr_reading/T265.txt",
+            "source_sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
+            "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+            "source_edition": "Iz književnosti II, Beograd, 1919, str. 83–102; prvo izdanje u Hrvatsko-srpskom almanahu, 1911.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Pavle Popović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "znacenje-reci-terensko-svedocanstvo-i-istorijska-etimologija",
+    "title_sr": "Značenje reči: živo terensko svedočanstvo ili istorijska etimologija?",
+    "title_en": "Word meanings: living field testimony or historical etymology?",
+    "description_sr": "Milićević nejasno značenje istorijske reči trap istražuje pribavljanjem terenske beleške o današnjem narodnom govoru i oblicima terena. Bošković značenje i oblik reči tačka razmatra istorijski, preko staroslovenskog i ruskog oblika i poređenja sa drugim izvedenicama. Dva različita filološka puta utvrđivanja značenja i oblika reči.",
+    "description_en": "Milićević investigates the uncertain historical word trap by obtaining a field report on contemporary vernacular usage and landforms. Bošković treats the meaning and form of tačka historically through Old Church Slavonic and Russian forms and comparisons with other derivatives. Two distinct philological approaches to establishing word meanings and forms.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Milićević se radi objašnjenja reči trap obraća poznavaocu terena i pribavlja podatke o njenoj lokalnoj upotrebi i konkretnom geografskom objektu.",
+        "claim_en": "Milićević seeks the explanation of trap from a field observer, obtaining information on local usage and the specific geographical feature.",
+        "evidence": [
+          {
+            "work_id": "T522",
+            "quote_sr": "Доцније сам, пријатељским посредовањем, умолио бањскога лекара г. д-ра Рад. Радојковића, и он ми се љубазно одазвао и послао белешку о Трапу у опште, и о овом Дугом Трапу на по се.",
+            "paragraph_id_sr": "p-2be3b170ee220ca9-1",
+            "source_path": "corpus/sr/T522.txt",
+            "source_sha256": "64391b203eff156b8a35a9d3647da9c18bda1efef665a5d916f2412210d1bd2f",
+            "source_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+            "source_edition": "М. Ђ. Милићевић, Шта значи реч трап, Годишњица Николе Чупића, књ. XXIV, Београд 1905, стр. 124–126. Датирано у Београду 1. септембра 1904.",
+            "source_commit": "f9d34efd0652eee99d5b64c183e07c0a4d2c519c",
+            "source_start_line": 9,
+            "source_end_line": 9,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Milan Đ. Milićević",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Bošković u raspravi o tački polazi od starih i srodnih jezičkih oblika i od utvrđivanja njihovog korena.",
+        "claim_en": "In discussing tačka, Bošković starts from older and cognate language forms and the identification of their root.",
+        "evidence": [
+          {
+            "work_id": "T516",
+            "quote_sr": "Према староме тъчька, руски точка, punctum — од корена: тък тъкнѫти 1. pungere, impingere, 2. fixum esse, haerere.",
+            "paragraph_id_sr": "p-6e8d7f30ae8c8246-1",
+            "source_path": "corpus/sr/T516.txt",
+            "source_sha256": "7aacde4004152ce01e1b2edd608e55759db53c434b056ed365606f6456a79f9b",
+            "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft/page/263/mode/2up",
+            "source_edition": "Јован Бошковић, О српском језику, св. II, Београд: Штампарија Краљевине Србије, 1888, стр. 263; изворна ознака Вила 1865.",
+            "source_commit": "b5d78ce675068c4a6adda307dd847eb3cee9db93",
+            "source_start_line": 3,
+            "source_end_line": 3,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Bošković",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geografija-nacionalna-nastava-i-istrazivanje-bez-drzavnih-granica",
+    "title_sr": "Geografija: rodoljubiva nastava i naučno istraživanje izvan državnih granica",
+    "title_en": "Geography: patriotic schooling and scientific research beyond state borders",
+    "description_sr": "Bošković u programu obrazovanja vidi geografsku nastavu kao način razvijanja rodoljubivosti. Cvijić u programu geografskih istraživanja odbacuje ograničavanje naučnog rada na državno-političke granice Srbije. Razlikuju se nastavni cilj i naučni kriterijum prostornog obuhvata; jedno ne mora isključivati drugo.",
+    "description_en": "Bošković’s educational programme views geography lessons as a way of developing patriotic sentiment. Cvijić’s programme of geographical research rejects confining scientific investigation to Serbia’s political boundaries. The educational goal differs from the scientific criterion for geographical scope; one need not exclude the other.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Bošković geografskoj, kao i istorijskoj nastavi, pripisuje ulogu negovanja rodoljubivog načina mišljenja kod omladine.",
+        "claim_en": "Bošković assigns geography, like history teaching, a role in cultivating patriotic sentiment among youth.",
+        "evidence": [
+          {
+            "work_id": "T367",
+            "quote_sr": "Поред историјске наставе, кадра је и земљописна у срцима омладине да буди и потхрањује родољубиви начин мишљења.",
+            "paragraph_id_sr": "p-6bb6e893004eaf05-1",
+            "source_path": "corpus/sr/T367.txt",
+            "source_sha256": "c08bb064317737c2077e004c6a6cf45279dc968ea20bc4280d7cab2a307da096",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49518",
+            "source_edition": "Јован Бошковић, Просветни гласник, 1887; О српском језику: скупљени списи, св. II, Београд, 1888, стр. 199–259.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 215,
+            "source_end_line": 215,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Bošković",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Cvijić smatra da geografsko istraživanje ne treba ograničiti na državne granice, jer se prirodne i etnografske celine preko njih prostiru.",
+        "claim_en": "Cvijić holds that geographical investigation should not be limited by state borders, since natural and ethnographic systems extend across them.",
+        "evidence": [
+          {
+            "work_id": "T450",
+            "quote_sr": "Али се при студијама ове врсте не можемо ограничити само на Србију, која је тесна, претесна, и чије границе нису природне, научне, већ случајне, државне, политичке; ни планинске системе, ни велике долине, ни геолошке формације, ни биљни и етнографски комплекси не заустављају се на границама Србије; многи географски, геолошки и фитогеографски објекти, цели народи и етнографски можда најинтересантнији делови нашега народа изван граница су Србије.",
+            "paragraph_id_sr": "p-10ea4bc23b90fb65-1",
+            "source_path": "corpus/sr/T450.txt",
+            "source_sha256": "32c86ffd9567b1c6be26e247ae56e62419bc0fdb7d52a449be2731a7d0ee0693",
+            "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00008",
+            "source_edition": "Гласник Српског географског друштва, год. I, св. 1, март 1912, стр. 1–5",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Cvijić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nacionalna-prava-u-postojecim-drzavama-i-balkanski-savez",
+    "title_sr": "Sloboda naroda: prava u postojećim državama ili zajednička balkanska otadžbina?",
+    "title_en": "Freedom of peoples: rights in existing states or a common Balkan polity?",
+    "description_sr": "Miletić u liberalno-opozicionom programu postavlja razvoj slobode i narodnosti u svim državama gde Srbi žive kao politički značajna zajednica. Tucović u drugom istorijskom kontekstu ističe zajedničku otadžbinu u vidu balkanskog saveza koji bi garantovao slobodu svim narodima. Različiti institucionalni okviri istorijskih političkih programa.",
+    "description_en": "In his liberal opposition programme, Miletić calls for liberty and national development in every state where Serbs form a politically significant community. In a different historical setting, Tucović stresses a common polity in the form of a Balkan union guaranteeing freedom for all peoples. Distinct institutional settings for historical political programmes.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Miletić formuliše program utvrđivanja i razvoja slobode i srpske narodnosti u svim državama gde Srbi čine politički značajnu zajednicu.",
+        "claim_en": "Miletić formulates a programme of securing and developing liberty and Serbian national identity in all states where Serbs form a politically significant community.",
+        "evidence": [
+          {
+            "work_id": "T422",
+            "quote_sr": "Наша је девиза дакле била и јесте: слобода и народност, или утврђење и развитак и свестране слободе, и србске народности у свакој држави, где има Србала у политично важећем броју.",
+            "paragraph_id_sr": "p-87147f26e46adf4f-1",
+            "source_path": "corpus/sr/T422.txt",
+            "source_sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+            "source_edition": "Светозар Милетић, „Основа програма за србску либерално-опозиционо странку“, Застава, год. IV, бр. 3 (5. јануар 1869) и бр. 4 (8. јануар 1869).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 23,
+            "source_end_line": 23,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Svetozar Miletić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Tucović zamišlja zajedničku državnu zajednicu balkanskih naroda u kojoj bi bilo mesta i slobode za sve.",
+        "claim_en": "Tucović imagines a common political association of Balkan peoples in which all would have room and freedom.",
+        "evidence": [
+          {
+            "work_id": "T193",
+            "quote_sr": "У таквој једној заједничкој отаџбини, као што би то био Балкански Савез, било би места и слободе за све...",
+            "paragraph_id_sr": "p-759d9df4ea4d2b85-1",
+            "source_path": "corpus/sr/T193.txt",
+            "source_sha256": "57ac760c182a478f784f4de8b4687aab2aaf0f7a04a528278e62fcf4b558738e",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%98%D0%B0",
+            "source_edition": "Радничке новине, бр. 151, 23. децембар 1909.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dimitrije Tucović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knjizevnicko-ucenje-podsticaj-za-pisanje-i-komercijalni-prirucnici",
+    "title_sr": "Učenje pisanja: podsticanje novih pisaca ili kritika komercijalnih priručnika?",
+    "title_en": "Learning to write: encouraging new writers or criticizing commercial manuals?",
+    "description_sr": "Dositej želi da čitaoci iz njegovih nedostataka izvuku pouke i nauče bolje da sastavljaju i pišu. Dučić u kasnijoj kritici komercijalizovanja književnosti upozorava na priručnike koji bi i polupismenima nudili lak put do zvanja pisca. Razlikuju se prosvetiteljsko osposobljavanje i kritika masovne profesionalizacije književnosti.",
+    "description_en": "Dositej wants his readers to learn from his shortcomings so that they may write and compose better. In his later criticism of literature’s commercialization, Dučić warns against manuals promising an easy route to authorship even for the partially literate. Enlightening instruction differs from the mass professionalization of literature criticized by Dučić.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Dositej smatra opštom srećom ako drugi iz primedbi na njegovo pisanje nauče da bolje sastavljaju i pišu.",
+        "claim_en": "Dositej regards it as a common good if others learn from criticism of his writing and compose better themselves.",
+        "evidence": [
+          {
+            "work_id": "T242",
+            "quote_sr": "Срећа наша општа ако и[х] буду с тим намеренијем тражили и находили, да то себи за увештаније приму и да они боље састављају и пишу.",
+            "paragraph_id_sr": "p-b36c10534ab96281-1",
+            "source_path": "corpus/sr_reading/T242.txt",
+            "source_sha256": "2a0a40ffd4bc0d77d2665434ec5445f7e2d60db984756a90ebf477932ee77bf2",
+            "source_url": "https://pretraziva.rs/browse/mezimac-dos%D1%96tea-obradovica",
+            "source_edition": "Sabrana dela Dositeja Obradovića, 2007, TEI, digitalne str. 179–268; Mezimac, 1818, str. 37–230.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 21,
+            "source_end_line": 21,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Dositej Obradović",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dučić s neodobravanjem opisuje zamisao da polupismeni ljudi pomoću priručnika postanu pisci.",
+        "claim_en": "Dučić disapprovingly describes the notion that partially literate people might become writers by using manuals.",
+        "evidence": [
+          {
+            "work_id": "T126",
+            "quote_sr": "Сад се тражи да и полуписмени постану писци, и да пишу књигу са уџбеником у руци.",
+            "paragraph_id_sr": "p-686053dfd08c004d-1",
+            "source_path": "corpus/sr_reading/T126.txt",
+            "source_sha256": "416cfd0cb5ea1b08fdf9b642b7bbf59d9c1f818874e0b3e211839dfe4cb66320",
+            "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2F6F6602455A67B1B521D786232CBF4A-1929-11-26",
+            "source_edition": "Politika, br. 7746, 26. novembar 1929, str. 9.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 1,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Dučić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knjizevni-jezik-pozajmljenice-i-prirodni-razvoj",
+    "title_sr": "Razvoj književnog jezika: ograničavanje pozajmljenica ili otvorenost novim izrazima?",
+    "title_en": "Development of literary language: restricting borrowings or openness to new expressions?",
+    "description_sr": "Nedić smatra da unos pokrajinskih reči mora imati meru radi jedinstva književnog jezika. Skerlić podvlači da se živi jezik razvija upravo i neologizmima i pozajmljenicama. Različiti naglasci u normiranju jezika; nijedan iskaz ne znači da je svaka pozajmljenica nužno dobra ili loša.",
+    "description_en": "Nedić argues that the introduction of provincial words must be limited in the interest of literary language unity. Skerlić emphasizes that living language develops partly through neologisms and borrowings. Different priorities in language normalization; neither passage means that every borrowing is necessarily good or bad.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Nedić dopušta bogaćenje književnog jezika pokrajinskim rečima, ali izričito traži meru njihovog unošenja.",
+        "claim_en": "Nedić allows literary language to be enriched by provincial words but explicitly calls for restraint in their introduction.",
+        "evidence": [
+          {
+            "work_id": "T109",
+            "quote_sr": "Колико је корисно поједине провинцијалне речи уносити у књижевни језик, те га, тим начином, богатити, и у томе има мере.",
+            "paragraph_id_sr": "p-e0be18740dd3e75f-1",
+            "source_path": "corpus/sr/T109.txt",
+            "source_sha256": "7e584c97c5ac87a1a739d6a3924d56429b979d1d2b432e5d071ae015f53c10c3",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%A5%D1%80%D0%B2%D0%B0%D1%88%D1%82%D0%B8%D0%BD%D0%B0_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D0%BC%D0%B5_%D1%98%D0%B5%D0%B7%D0%B8%D0%BA%D1%83",
+            "source_edition": "Зора, 1. 9. 1900. Година пета. стр. 267-270.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 5,
+            "source_end_line": 5,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Ljubomir Nedić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Skerlić smatra književni jezik živim organizmom koji se razvija i usavršava neologizmima i pozajmljenicama.",
+        "claim_en": "Skerlić regards literary language as a living organism which develops and improves through neologisms and borrowings.",
+        "evidence": [
+          {
+            "work_id": "T037",
+            "quote_sr": "да је и језик\nжив организам који се развија и усавршава,\nп то баш неологизмима и повајмицама.",
+            "paragraph_id_sr": "p-b2565185e9579785-1",
+            "source_path": "corpus/sr/T037.txt",
+            "source_sha256": "0690a5f12f3ae69876b6d5267793bcae473f01e39becdefb5c504d250dc27724",
+            "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+            "source_edition": "Pisci i knjige V (1911), str. 156–164; zbirni snimci Pretražive str. 328–336.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 191,
+            "source_end_line": 233,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "izdavanje-usmenih-tekstova-i-standardni-knjizevni-izgovor",
+    "title_sr": "Izdavanje usmenih tekstova: očuvanje narečja i standardni književni izgovor",
+    "title_en": "Publishing oral texts: preservation of dialect and standard literary pronunciation",
+    "description_sr": "Karadžić u oglasu narodnih priča obećava da će izdanje sačuvati različita narečja iz kojih su tekstovi dobijeni. Skerlić znatno kasnije zagovara opšti ekavski književni standard. Razlikuju se vernost pojedinačnom usmenom izvoru i ujednačavanje opšteg književnog jezika; ovo nije tvrdnja da je Skerlić tražio prepravljanje narodnih priča.",
+    "description_en": "Karadžić’s announcement of his folktale collection promises to preserve the different dialects in which the texts were obtained. Much later, Skerlić advocates a general Ekavian literary standard. Fidelity to individual oral sources differs from standardizing a common literary language; the comparison does not claim that Skerlić called for rewriting folktales.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Karadžić namerava narodne priče štampati u narečjima iz kojih ih je dobio, kao što je činio sa narodnim pesmama.",
+        "claim_en": "Karadžić intends to print folktales in the dialects in which he received them, as with his collection of folk songs.",
+        "evidence": [
+          {
+            "work_id": "T105",
+            "quote_sr": "Као што сам пјесме штампао у различнијем нарјечијама, како сам коју гдје добио, тако ће бити наштампане и ове приповијетке: биће их из Бачке, из Сријема, из Србије, из Херцеговине, из Боке Которске и т.",
+            "paragraph_id_sr": "p-4563c97f0196187b-1",
+            "source_path": "corpus/sr/T105.txt",
+            "source_sha256": "1197d96264eebbcf9af1a039c84d5af1e7b17d80f771ccff15b2e20e25f9ab03",
+            "source_url": "https://sr.wikisource.org/wiki/%D0%92%D1%83%D0%BA%D0%BE%D0%B2_%D0%BE%D0%B3%D0%BB%D0%B0%D1%81_%D0%B7%D0%B0_%E2%80%9E%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B5_%D0%BF%D1%80%D0%B8%D0%BF%D0%BE%D0%B2%D0%B5%D1%82%D0%BA%D0%B5%E2%80%9C_%2C_1853",
+            "source_edition": "Vikiizvornik; štampano izdanje nije navedeno.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 1,
+            "source_end_line": 1,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vuk Stefanović Karadžić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Skerlić u drugom istorijskom i jezičkom kontekstu zagovara opšte istočno, ekavsko književno narečje.",
+        "claim_en": "Skerlić in a different historical and linguistic setting advocates the general eastern, Ekavian literary dialect.",
+        "evidence": [
+          {
+            "work_id": "T038",
+            "quote_sr": "И данас, готово после сто година од како је Вук Караџић почео писати јужним наречјем, има све више и све јачих разлога који говоре да источно, екавско наречје, треба да постане књижевно наречје српско-хрватско.",
+            "paragraph_id_sr": "p-25f4f1b4ad53ac44-1",
+            "source_path": "corpus/sr_reading/T038.txt",
+            "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+            "source_edition": "Pisci i knjige VII, 1922, str. 7–46; Srpski književni glasnik XXXI, 1. i 16. decembar 1913, str. 756–770, 862–873 (uporedni izvor).",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 122,
+            "source_end_line": 122,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Jovan Skerlić",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zenski-rad-i-predstave-o-zenstvenosti",
+    "title_sr": "Ženski rad i predstave o ženstvenosti",
+    "title_en": "Women’s work and conceptions of femininity",
+    "description_sr": "Bakić istorijski zastupa shvatanje da telesne i duhovne osobine određuju ženama domaći i porodični prostor. Draga Dimitrijević Dejanović odbacuje tadašnji prigovor da bi privređivanje oduzelo ženi njenu ženstvenost i upozorava na opasnost životne neizvesnosti. Prikazane su istorijske rasprave o rodnim ulogama, ne potvrđene biološke činjenice.",
+    "description_en": "Bakić historically advocates the view that women’s bodily and intellectual characteristics direct them toward the home and family. Draga Dimitrijević Dejanović rejects the contemporary objection that work for a living would deprive a woman of femininity and warns of the risks of economic uncertainty. These are historical debates about gender roles, not established biological facts.",
+    "exchange": "indirect",
+    "sides": [
+      {
+        "claim_sr": "Bakić smatra da telesne i duhovne osobine žena određuju njihovu upućenost na kuću i porodicu.",
+        "claim_en": "Bakić holds that women’s bodily and intellectual characteristics direct them toward the home and family.",
+        "evidence": [
+          {
+            "work_id": "T375",
+            "quote_sr": "И телесне и духовне особине, кома се женскиње одликује и разликује од мушкиња, упућују женскиње на кућу и породицу.",
+            "paragraph_id_sr": "p-67fad5681acd5269-1",
+            "source_path": "corpus/sr/T375.txt",
+            "source_sha256": "11a2bf20f85f208beec6ac7a03d1dd2ec96ffe3cb896472580d144ffdb30d23f",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/143315",
+            "source_edition": "Војислав Бакић, „Је ли потребно женскињу исто образовање као и мушкињу?“, Босанска вила, год. 11, бр. 1, 1896, стр. 8–10.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 7,
+            "source_end_line": 7,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Vojislav Bakić",
+            "direct_author_claim": true
+          }
+        ]
+      },
+      {
+        "claim_sr": "Dimitrijević Dejanović smatra da rad ne uništava ono što se tada nazivalo „poezijom“ ženske prirode, za razliku od brige za opstanak.",
+        "claim_en": "Dimitrijević Dejanović argues that work does not destroy what was then called the “poetry” of woman’s nature, unlike insecurity about survival.",
+        "evidence": [
+          {
+            "work_id": "T313",
+            "quote_sr": "Неће поезија у женској природи пропасти од посла, него услед бриге за опстанак и од употребљавања онаких средства, која су недостојна женске.",
+            "paragraph_id_sr": "p-88c8e2526fb0a998-1",
+            "source_path": "corpus/sr/T313.txt",
+            "source_sha256": "c80437a766f29bb40f342f7cbc397f7e61e9c9417e5c4daef9b5a4cabdbdd3e4",
+            "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/146651",
+            "source_edition": "Драга Димитријевић Дејановић, „Зла срећа девојачка“, Даница, год. III, бр. 2, 20. јануар 1862, стр. 28–29.",
+            "source_commit": "1a85d754d82fda6aa3a5f083239fd33a72c79668",
+            "source_start_line": 13,
+            "source_end_line": 13,
+            "source_role": "original-serbian",
+            "original_language": "sr",
+            "bibliographic_author": "Draga Dimitrijević Dejanović",
+            "direct_author_claim": true
+          }
+        ]
+      }
+    ]
   }
 ]
