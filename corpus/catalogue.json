@@ -69890,5 +69890,273 @@
     "ocr_quality": "possible_errors",
     "ocr_quality_note": "A faint letter ј in Промете[ј]а on p. 141 is supplied in brackets. The patriotic verses are historical quotations in the 1902 critique, not current factual or national assertions.",
     "ocr_quality_note_sr": "Слабо видљиво слово ј у Промете[ј]а на стр. 141 допуњено у загради. Стихови и ставови о народу су историјски цитати из 1901/1902."
+  },
+  {
+    "id": "T548",
+    "author_sr": "Павле Поповић",
+    "author_latn": "Pavle Popović",
+    "birth": 1868,
+    "death": 1939,
+    "title_sr": "Срђ, лист за књижевност и науку (приказ)",
+    "title_latn": "Srđ, list za književnost i nauku (prikaz)",
+    "title_en": "Srđ, Journal of Literature and Science (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/382/mode/1up",
+    "tier": "Literary and textual scholarship",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/382/mode/1up",
+    "source_edition": "Павле Поповић, Срђ, лист за књижевност и науку (приказ), Српски књижевни гласник, књ. V, св. 5 (1902), стр. 382–386.",
+    "edition_reference_sr": "Павле Поповић, Срђ, лист за књижевност и науку (приказ), Српски књижевни гласник, књ. V, св. 5 (1902), стр. 382–386.",
+    "edition_reference_en": "Pavle Popović, Srđ, Journal of Literature and Science (Review), Serbian Literary Herald, vol. V, issue 5 (1902), pp. 382–386.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/382/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/382/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original full signed 1902 review by Pavle Popović (d. 1939), author explicitly named in contemporary TOC. Textual quotations in historic critical context; no scan reproduction.",
+    "rights_sr": "Изворни целовит потписани приказ из 1902, Павле Поповић (умро 1939), изричито наведен у садржају. Историјски наводи у оквиру критике, без репродуковања скена.",
+    "reading_scope": "Complete independently headed and signed periodical review, five printed pages, two original notes, all substantive discussion of literary periodicals and their social role retained. Historical national-political claims contextualized; no separate periodical issue or adjacent review counted.",
+    "reading_scope_sr": "Цео засебно насловљен и потписан приказ часописа, пет страна, две изворне напомене и сва разматрања улоге књижевних часописа; историјски национално-политички ставови контекстуализовани. Суседни приказ искључен.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/382/mode/1up",
+    "filename": "corpus/sr/T548.txt",
+    "sr_path": "corpus/sr/T548.txt",
+    "en_path": "corpus/en/T548.txt",
+    "words": 1403,
+    "chars": 8326,
+    "bytes": 14818,
+    "sha256": "acca32086656d97e0cc87f3839b428cffedcc6e37a92a3bee5c8982c6fb13e8b",
+    "source_sha256": "acca32086656d97e0cc87f3839b428cffedcc6e37a92a3bee5c8982c6fb13e8b",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "добровачка општина",
+        "note": "Тако одштампано на стр. 382; задржан изворни облик."
+      },
+      {
+        "term": "Српство у Дубровнику",
+        "note": "Ауторов политички и национално-културни став из 1902. године; не представља независно потврђене савремене језичке, националне или демографске чињенице."
+      },
+      {
+        "term": "домаћих Турака",
+        "note": "Историјска полемичка метафора са књижевним наводом. Пренета у контексту изворног приказа, не као становиште савременог уредника."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Serbian community of Dubrovnik",
+        "note": "The writer’s political and national-cultural viewpoint of 1902; not an independently verified statement about modern national identity, language or demographics."
+      },
+      {
+        "term": "domestic Turks",
+        "note": "Historical polemical metaphor used in the original author’s literary quotation, not endorsed by the editor."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v5-382-t548",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n9/mode/1up",
+    "source_actual_pages": [
+      382,
+      383,
+      384,
+      385,
+      386
+    ],
+    "translation_sha256": "20edaa007941455a0518d66c1e52efc5d82d6b34c74b40e6a9c93f77f2b563b5",
+    "en_sha256": "20edaa007941455a0518d66c1e52efc5d82d6b34c74b40e6a9c93f77f2b563b5",
+    "translation_source_sha256": "acca32086656d97e0cc87f3839b428cffedcc6e37a92a3bee5c8982c6fb13e8b",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/382/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/383/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/384/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/385/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/386/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n9/mode/1up",
+      "https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/"
+    ],
+    "sr_sha256": "acca32086656d97e0cc87f3839b428cffedcc6e37a92a3bee5c8982c6fb13e8b",
+    "first_publication_year": 1894,
+    "page_range": "382–386",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 382,
+        "sha256": "61fc500c7486a5f20526a4010fb89ee4ddeaa2fae76b5c737cd13a493364bd07"
+      },
+      {
+        "printed_page": 383,
+        "sha256": "1076008702fdb48b1dda6f352a56c4b7d69bf8462bbc0667abf6bbda402761b1"
+      },
+      {
+        "printed_page": 384,
+        "sha256": "e24f8041798b063e0a074355f27bc43d9e7af90894dcbf2732d083df34eedee8"
+      },
+      {
+        "printed_page": 385,
+        "sha256": "5eb1597cf985afdcd6d592c1391d5fd76f3b2c8882a52b4f2d7b461d8ae2b5fe"
+      },
+      {
+        "printed_page": 386,
+        "sha256": "dfce5ec6ae734aa7fe3b5a09abf6e584b960f82f67d029f01a9bda804f595913"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу",
+    "author_authority_url": "https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/",
+    "author_life_dates_note": "Contemporary printed TOC n9 identifies author; final signature recorded.",
+    "printed_signature": "Павле Поповић."
+  },
+  {
+    "id": "T549",
+    "author_sr": "Јован Скерлић",
+    "author_latn": "Jovan Skerlić",
+    "birth": 1877,
+    "death": 1914,
+    "title_sr": "Сељанчице од Милорада Петровића (приказ)",
+    "title_latn": "Seljančice od Milorada Petrovića (prikaz)",
+    "title_en": "Village Girls by Milorad Petrović (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/386/mode/1up",
+    "tier": "Literary and textual scholarship",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/386/mode/1up",
+    "source_edition": "Јован Скерлић, Сељанчице од Милорада Петровића (приказ), Српски књижевни гласник, књ. V, св. 5 (1902), стр. 386–390.",
+    "edition_reference_sr": "Јован Скерлић, Сељанчице од Милорада Петровића (приказ), Српски књижевни гласник, књ. V, св. 5 (1902), стр. 386–390.",
+    "edition_reference_en": "Jovan Skerlić, Village Girls by Milorad Petrović (Review), Serbian Literary Herald, vol. V, issue 5 (1902), pp. 386–390.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/386/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/386/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original 1902 review signed С., exact contemporary TOC attributes to Jovan Skerlić (d. 1914). Reviewed poet Milorad Petrović Seljančica died 1921; original verse citations as textual literary analysis only, no music or modern editions. No scan reproduction.",
+    "rights_sr": "Изворни приказ из 1902, потпис С., у садржају изричито приписан Јовану Скерлићу (умро 1914). Цитирани стихови Милорада Петровића Сељанчице (умро 1921) искључиво као текстуални књижевни примери, без музике и савремених издања; нема репродукције скена.",
+    "reading_scope": "Complete independently titled poetry review, all five pages from heading to signature, original historical verse quotations translated for critical reading only. Neither book reviewed nor quoted passages separately counted. Printed typos preserved; adjacent review excluded.",
+    "reading_scope_sr": "Цео засебно насловљен књижевни приказ, свих пет страна до потписа, сви изворни стиховни наводи преведени ради критичког читања; нису засебна дела. Штампарске омашке сачуване, суседни текст искључен.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/386/mode/1up",
+    "filename": "corpus/sr/T549.txt",
+    "sr_path": "corpus/sr/T549.txt",
+    "en_path": "corpus/en/T549.txt",
+    "words": 840,
+    "chars": 4979,
+    "bytes": 8856,
+    "sha256": "4c26f062a48464cb34bc0751d5c7f417e1cb8ac44c364e6fee15e8d6161f791d",
+    "source_sha256": "4c26f062a48464cb34bc0751d5c7f417e1cb8ac44c364e6fee15e8d6161f791d",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "остао јео нај",
+        "note": "Тако је раздвојено у штампи на стр. 389 (очигледно „остао је онај“). Задржано у оригиналу."
+      },
+      {
+        "term": "Сва те еротична поезија",
+        "note": "Изворни одштампани облик (стр. 387) задржан без тихог исправљања."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "that idiotic alcoholic patriotism",
+        "note": "The Serbian printed source has a misplaced space (јео нај), evidently meaning је онај. The original is preserved."
+      },
+      {
+        "term": "The night is fragrant",
+        "note": "Original verse quoted in the 1902 critical essay is rendered literally for critical reading; it is not a separate poem record and no melody is reproduced."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v5-386-t549",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n9/mode/1up",
+    "source_actual_pages": [
+      386,
+      387,
+      388,
+      389,
+      390
+    ],
+    "translation_sha256": "a0f9089a4f12fff5c966c84092b0447c4aaf011ec9f42780bc5838eb44e3fb35",
+    "en_sha256": "a0f9089a4f12fff5c966c84092b0447c4aaf011ec9f42780bc5838eb44e3fb35",
+    "translation_source_sha256": "4c26f062a48464cb34bc0751d5c7f417e1cb8ac44c364e6fee15e8d6161f791d",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/386/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/387/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/388/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/389/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/390/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig05beoguoft/page/n9/mode/1up",
+      "https://www.sanu.ac.rs/clan/skerlic-jovan/"
+    ],
+    "sr_sha256": "4c26f062a48464cb34bc0751d5c7f417e1cb8ac44c364e6fee15e8d6161f791d",
+    "first_publication_year": 1894,
+    "page_range": "386–390",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 386,
+        "sha256": "dfce5ec6ae734aa7fe3b5a09abf6e584b960f82f67d029f01a9bda804f595913"
+      },
+      {
+        "printed_page": 387,
+        "sha256": "8327fc740ba02b650a2300128158037b66d50a10f54b68d2572d2de147385bc5"
+      },
+      {
+        "printed_page": 388,
+        "sha256": "c4ffb8d50a4a83afaa501b6835248a456174ec2710d6849d93451669780adfdc"
+      },
+      {
+        "printed_page": 389,
+        "sha256": "367f3a9b172006a4ffd048c774321f6cbe326eac90c54fad58828dc0de4e1f52"
+      },
+      {
+        "printed_page": 390,
+        "sha256": "1ad261d773a79768a3b70751ad2fc79e7a7ff0f99fdc41e8ad3d25d1dbd50df6"
+      }
+    ],
+    "reviewed_author_sr": "Ђорђе С. Ђорђевић",
+    "source_title_variant": "Још нека о Сими Милутиновићу",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/skerlic-jovan/",
+    "author_life_dates_note": "Contemporary printed TOC n9 identifies author; final signature recorded.",
+    "printed_signature": "С."
   }
 ]
