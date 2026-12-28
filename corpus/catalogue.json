@@ -72153,5 +72153,128 @@
     "author_authority_url": "https://www.sanu.ac.rs/clan/popovic-pavle/",
     "author_life_dates_note": "Full name printed in signature. Pavle Popović 1868–1939 per SANU; reviewed author Pero Budmani 1835–1914 per Hrvatska enciklopedija.",
     "printed_signature": "Павле Поповић."
+  },
+  {
+    "id": "T565",
+    "author_sr": "Павле Поповић",
+    "author_latn": "Pavle Popović",
+    "birth": 1868,
+    "death": 1939,
+    "title_sr": "Мале приче Јанка М. Веселиновића (приказ)",
+    "title_latn": "Male priče Janka M. Veselinovića (prikaz)",
+    "title_en": "Little Stories by Janko M. Veselinović (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/550/mode/1up",
+    "tier": "Literary criticism; realism and narrative composition",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/550/mode/1up",
+    "source_edition": "Павле Поповић, Мале приче Јанка М. Веселиновића (приказ), Српски књижевни гласник, књ. VII, св. 7 (1902), стр. 550–553.",
+    "edition_reference_sr": "Павле Поповић, Мале приче Јанка М. Веселиновића (приказ), Српски књижевни гласник, књ. VII, св. 7 (1902), стр. 550–553.",
+    "edition_reference_en": "Pavle Popović, Little Stories by Janko M. Veselinović (Review), Serbian Literary Herald, vol. VII, issue 7 (1902), pp. 550–553.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/550/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/550/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original signed 1902 review by Pavle Popović (1868–1939), including short printed literary-critical quotations from Janko M. Veselinović (1862–1905). Independent transcription and complete direct EN, not a reproduction of the reviewed collection.",
+    "rights_sr": "Јавнодоменски изворни потписани приказ из 1902 Павла Поповића (1868–1939), са кратким изворним књижевнокритичким наводима из Јанка М. Веселиновића (1862–1905). Самостални препис и целовит превод, није репродукована приказана збирка.",
+    "reading_scope": "Complete independent signed review of six fictional stories, bibliographic heading, entire critical discussion and quoted dialogue and final signature. Preceding Grol theatre review and following Notes excluded. Contains discussion of fictional personal violence and revenge and is not a historical attack account or the reviewed story collection.",
+    "reading_scope_sr": "Цео засебно насловљен потписани приказ шест фикционалних прича, библиографско заглавље, сва критичка разматрања, цитирани дијалог и потпис. Претходни Гролов приказ и касније Белешке искључени. Разматра измишљене сукобе и освету у књижевним делима, није извештај о стварним нападима ни сама збирка прича.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/550/mode/1up",
+    "filename": "corpus/sr/T565.txt",
+    "sr_path": "corpus/sr/T565.txt",
+    "en_path": "corpus/en/T565.txt",
+    "words": 1114,
+    "chars": 6304,
+    "bytes": 11290,
+    "sha256": "0f75150203cdda2ee880595ec9ff601bb48fa8aac52dedcb3ac0ba30611b8477",
+    "source_sha256": "0f75150203cdda2ee880595ec9ff601bb48fa8aac52dedcb3ac0ba30611b8477",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Мале приче I",
+        "note": "I означава свеску приказане збирке, не наставак приказа; приказ из св. 7 је у целости од стр. 550 до потписа на стр. 553."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Little Stories I",
+        "note": "I denotes the reviewed book’s volume, not an installment of this review. Review starts p.550 and ends in signed p.553."
+      },
+      {
+        "term": "sworn brothers",
+        "note": "Pobratimi, men united by a ritual or symbolic bond of brotherhood."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v7-550-popovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      550,
+      551,
+      552,
+      553
+    ],
+    "translation_sha256": "e313c9b8a7c2f2d0778a0d1faceaaa028a131d21c6fff4f6836a665ca3ef889f",
+    "en_sha256": "e313c9b8a7c2f2d0778a0d1faceaaa028a131d21c6fff4f6836a665ca3ef889f",
+    "translation_source_sha256": "0f75150203cdda2ee880595ec9ff601bb48fa8aac52dedcb3ac0ba30611b8477",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/550/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/551/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/552/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/553/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n10/mode/1up",
+      "https://www.sanu.ac.rs/clan/popovic-pavle/",
+      "https://snp.org.rs/enciklopedija/?p=17104"
+    ],
+    "sr_sha256": "0f75150203cdda2ee880595ec9ff601bb48fa8aac52dedcb3ac0ba30611b8477",
+    "first_publication_year": 1902,
+    "page_range": "550–553",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 550,
+        "sha256": "fe5f4b83a562347f09da4031d7996854e76d5dd06c4d167670f37f2adfd4820a"
+      },
+      {
+        "printed_page": 551,
+        "sha256": "2e790b72ddb0f76c09ddef673db69061fc96359548e8dfa41208d52be581cbcb"
+      },
+      {
+        "printed_page": 552,
+        "sha256": "c94910b2e8392f094c422befb547f08fe2c406d154a47cadafbb78e98be10a1f"
+      },
+      {
+        "printed_page": 553,
+        "sha256": "95a08c32d965e0f3e13f934d3b61ca89bfeb2f0837334526159209e5aa7611fe"
+      }
+    ],
+    "reviewed_author_sr": "Јанко М. Веселиновић",
+    "source_title_variant": "Мале приче I",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/popovic-pavle/",
+    "author_life_dates_note": "TOC n10 explicitly names Pavle Popović; printed signature P. Popović. SANU authority 1868–1939; reviewed writer Janko M. Veselinović 1862–1905 via SNP authority.",
+    "printed_signature": "П. Поповић."
   }
 ]
