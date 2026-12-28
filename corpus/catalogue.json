@@ -71693,5 +71693,228 @@
     "author_authority_url": "https://www.sanu.ac.rs/clan/gavrilovic-mihailo/",
     "author_life_dates_note": "Contemporary TOC n8 explicitly names Dr Mih. Gavrilović; signature M.G. SANU exhibition identifies 1868–1924 (consistent with existing T552/T553); SANU membership entry gives 1869, conflicting birth year explicitly documented.",
     "printed_signature": "М. Г."
+  },
+  {
+    "id": "T562",
+    "author_sr": "Коста Стојановић",
+    "author_latn": "Kosta Stojanović",
+    "birth": 1867,
+    "death": 1921,
+    "title_sr": "Светлост и Рентгенови зраци",
+    "title_latn": "Svetlost i Rentgenovi zraci",
+    "title_en": "Light and Röntgen Rays",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication, both serial parts",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1081/mode/1up",
+    "tier": "Physics; history and philosophy of science",
+    "category": "Philosophy of science and aesthetics",
+    "category_en": "Philosophy of science and aesthetics",
+    "category_latn": "Filozofija nauke i estetika",
+    "category_sr": "Филозофија науке и естетика",
+    "type": "rasprava",
+    "type_sr": "Расправа",
+    "type_en": "Scholarly essay",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1081/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. VI, св. VI–VII (1902), стр. 1081–1089 и 1159–1165; оба дела, потпис Коста Стојановић.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. VI, св. VI–VII (1902), стр. 1081–1089 и 1159–1165; оба дела, потпис Коста Стојановић.",
+    "edition_reference_en": "Srpski književni glasnik, vol. VI, fascicles VI–VII (1902), pp. 1081–1089 and 1159–1165; both parts, signed Kosta Stojanović.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1081/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1081/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original authorial scientific essay published 1902, public domain (author died 1921). Independent transcription and translation; no redistribution of scan images. Historical scientific views and descriptions are not current laboratory or radiation-safety guidance.",
+    "rights_sr": "Изворна ауторска научна расправа из 1902. у јавном домену (аутор умро 1921); самостални препис и превод, без преношења снимака. Историјска научна схватања и описи нису савремена лабораторијска упутства или упутства за заштиту од зрачења.",
+    "reading_scope": "Complete independently titled and signed work, both original serial parts, all four numbered sections and both signatures, 16 actual printed pages; no adjacent works.",
+    "reading_scope_sr": "Целовита засебно насловљена и потписана расправа, оба изворна наставка, сва четири нумерисана одељка и оба потписа, 16 штампаних страница; суседни текстови искључени.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1081/mode/1up",
+    "filename": "corpus/sr/T562.txt",
+    "sr_path": "corpus/sr/T562.txt",
+    "en_path": "corpus/en/T562.txt",
+    "words": 4061,
+    "chars": 26211,
+    "bytes": 47565,
+    "sha256": "20a4ff0dbd269c3aa4ad0f11bb575617adaefed373ba201fb041ff371686ec5a",
+    "source_sha256": "20a4ff0dbd269c3aa4ad0f11bb575617adaefed373ba201fb041ff371686ec5a",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "СВЕТЛОСТ И РЕНТГЕНОВИ ЗРАЦИ",
+        "note": "Историјски текст из 1902. године. Опис тадашњих огледа и застарела физичка тумачења пренети су као историјски документ; нису упутства за понављање огледа. Рендгенско зрачење и високо-напонска опрема захтевају савремене мере заштите и стручни надзор."
+      },
+      {
+        "term": "етром",
+        "note": "Историјска теорија светлоносног етра и ауторово тумачење физичких појава из 1902. нису савремени научни консензус."
+      },
+      {
+        "term": "ултра-црвени",
+        "note": "Изворна историјска терминологија „ултра-црвени“ и „инфра-љубичасти“ пренета верно из штампе; савремени називи су инфрацрвено и ултраљубичасто зрачење."
+      },
+      {
+        "term": "15 m.",
+        "note": "На стр. 1162 вредности, бројеви и ознака m = 1/1000 mm. пренети су како стоје у штампи. Вредности и јединице су историјске, укључујући могућу штампарску грешку у 15 m.; не треба их употребљавати као савремене физичке податке. За тачну штампану ознаку меродаван је факсимил."
+      },
+      {
+        "term": "Крукс",
+        "note": "У штампи стоји латинично Crooks; у енглеском је научник идентификован стандардним обликом Crookes уз напомену."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "LIGHT AND RÖNTGEN RAYS",
+        "note": "Historical scientific text from 1902. Descriptions of early experiments and obsolete explanations are reproduced as historical evidence, not instructions to recreate experiments. X-ray radiation and high-voltage equipment require modern safeguards and professional supervision."
+      },
+      {
+        "term": "ether",
+        "note": "The luminiferous-ether hypothesis and Stojanović’s interpretations from 1902 are historical scientific views, not current scientific consensus."
+      },
+      {
+        "term": "ultra-red",
+        "note": "The unusual historical spectral terms in the source are retained; modern terminology is infrared and ultraviolet radiation."
+      },
+      {
+        "term": "15 m.",
+        "note": "Printed values and units on p. 1162—including m = 1/1000 mm. and possibly erroneous 15 m.—are retained as printed. These figures are historical and are not to be used as modern physical data; consult the facsimile for exact typography."
+      },
+      {
+        "term": "Crookes",
+        "note": "The source has Crooks in Latin script; the scientist’s standard English name is Crookes."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-06-1081-1159-t562",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      1081,
+      1082,
+      1083,
+      1084,
+      1085,
+      1086,
+      1087,
+      1088,
+      1089,
+      1159,
+      1160,
+      1161,
+      1162,
+      1163,
+      1164,
+      1165
+    ],
+    "translation_sha256": "c0886f0d2e75b08c31bfe88a44bb88e405e91afe6efcdfe42264e0457d90b5ce",
+    "en_sha256": "c0886f0d2e75b08c31bfe88a44bb88e405e91afe6efcdfe42264e0457d90b5ce",
+    "translation_source_sha256": "20a4ff0dbd269c3aa4ad0f11bb575617adaefed373ba201fb041ff371686ec5a",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text; retains historical scientific vocabulary, original numbers and notation, both parts I–IV, both signatures. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом; очувани историјска научна терминологија, бројеви и ознаке, оба наставка I–IV и оба потписа. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1081/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1082/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1083/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1084/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1085/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1086/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1087/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1088/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1089/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1159/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1160/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1161/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1162/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1163/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1164/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1165/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n4/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n8/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n9/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1159/mode/1up"
+    ],
+    "sr_sha256": "20a4ff0dbd269c3aa4ad0f11bb575617adaefed373ba201fb041ff371686ec5a",
+    "first_publication_year": 1902,
+    "page_range": "1081–1089, 1159–1165",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 1081,
+        "sha256": "1d5f56eb3199e1fc56407e62126e8af7371e081362378a53dab09f081eaad335"
+      },
+      {
+        "printed_page": 1082,
+        "sha256": "ac8f0f643a0a338751ed43ecbdad52c30af3ea522dd3122d5df8f175f61381d9"
+      },
+      {
+        "printed_page": 1083,
+        "sha256": "cb8164a1e09f1463a6b7bc2f3b1932221ae87759eb1e02eb2e5cafb2abf9f83a"
+      },
+      {
+        "printed_page": 1084,
+        "sha256": "2c5114cf5ffc23d288ded112a9b29cabeb1ea787c126d39ecc72928347ceebbc"
+      },
+      {
+        "printed_page": 1085,
+        "sha256": "98de702c9c76e910d9f247c8631510de4b7e07fa48267bab88e9dc22e0a6597c"
+      },
+      {
+        "printed_page": 1086,
+        "sha256": "13d153e3f0b7c53db3d8a2d43b286dcb132309132156667bde30f1717ceb2e1b"
+      },
+      {
+        "printed_page": 1087,
+        "sha256": "68db0298c364f1945d7ab83a819fa8cdd3358cb56bb8ecde8b43012a8baa15aa"
+      },
+      {
+        "printed_page": 1088,
+        "sha256": "e7ae2e27e642344761311482bac3d8276c6432176149b5582b0a57e0081d1988"
+      },
+      {
+        "printed_page": 1089,
+        "sha256": "c124ca0c443d0aae1dba0f94506d137201de81f9fbf90e10020b941e2ab5c772"
+      },
+      {
+        "printed_page": 1159,
+        "sha256": "ad212c6a819ba3394405820aa1505f2637a79ccbcd8e80543e41ae577d715b35"
+      },
+      {
+        "printed_page": 1160,
+        "sha256": "18cf585b3185fb3d537828251f625c1d89cdbf6e7708a3cff4c033e38f94557c"
+      },
+      {
+        "printed_page": 1161,
+        "sha256": "6d108f2d28f7b9307d035a320fe0cea30a0631b96fb7c2e45daeea71cc560554"
+      },
+      {
+        "printed_page": 1162,
+        "sha256": "c4ac618d12ce809f1098b8151a8e2f1ab75c19813e03dd10c4aa1fc045c3621d"
+      },
+      {
+        "printed_page": 1163,
+        "sha256": "b10163c6296bcf01b924fce3a658b97716338c2d332c90f280c88fcb03d4e671"
+      },
+      {
+        "printed_page": 1164,
+        "sha256": "975ef1b0d5cabce432d80b627edd86f57b65de5b57c3f2a9fbb464618db994ab"
+      },
+      {
+        "printed_page": 1165,
+        "sha256": "bf69b77c5ae514b5258e26271f8bf083420c970ea470ce357e56c90714a3050b"
+      }
+    ],
+    "source_title_variant": "Светлост и Рентгенови зраци",
+    "printed_signature": "Коста Стојановић. (оба наставка)",
+    "author_identity_status": "Full printed signatures and printed table of contents confirm the author; same established author as T426/T427."
   }
 ]
