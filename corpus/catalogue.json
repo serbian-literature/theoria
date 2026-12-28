@@ -72276,5 +72276,139 @@
     "author_authority_url": "https://www.sanu.ac.rs/clan/popovic-pavle/",
     "author_life_dates_note": "TOC n10 explicitly names Pavle Popović; printed signature P. Popović. SANU authority 1868–1939; reviewed writer Janko M. Veselinović 1862–1905 via SNP authority.",
     "printed_signature": "П. Поповић."
+  },
+  {
+    "id": "T566",
+    "author_sr": "Милан Грол",
+    "author_latn": "Milan Grol",
+    "birth": 1876,
+    "death": 1952,
+    "title_sr": "Гаврани Ханри Бека (позоришни приказ)",
+    "title_latn": "Gavrani Hanri Beka (pozorišni prikaz)",
+    "title_en": "The Crows by Henry Becque (Theatre Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/546/mode/1up",
+    "tier": "Theatre criticism",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Позоришни приказ",
+    "type_en": "Theatre review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/546/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. VII, св. VII (1902), стр. 546–550, Позоришни преглед; потпис Милан Грол.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. VII, св. VII (1902), стр. 546–550, Позоришни преглед; потпис Милан Грол.",
+    "edition_reference_en": "Srpski književni glasnik, vol. VII, fascicle VII (1902), pp. 546–550, Theatre Review; signed Milan Grol.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/546/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/546/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original authorial theatre review first published 1902, public domain (reviewer died 1952; playwright died 1899); independent transcription and translation, no scan image redistribution. Short quoted dialogue occurs in the public-domain historical review and concerns the public-domain play; no separate play or musical passage reproduced.",
+    "rights_sr": "Изворни ауторски позоришни приказ из 1902. у јавном домену (аутор приказа умро 1952, драмски аутор 1899); самостални препис и превод, без преношења снимака. Кратки цитирани дијалог део је јавнодоменског историјског приказа јавнодоменског комада; није пренет засебан комад ни музички одломак.",
+    "reading_scope": "Complete separately headed and signed theatre review, all paragraphs and quoted dialogue on pp. 546–550; adjacent review excluded.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан позоришни приказ, сви пасуси и цитирани дијалог на стр. 546–550; суседни приказ искључен.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/546/mode/1up",
+    "filename": "corpus/sr/T566.txt",
+    "sr_path": "corpus/sr/T566.txt",
+    "en_path": "corpus/en/T566.txt",
+    "words": 1149,
+    "chars": 7258,
+    "bytes": 13144,
+    "sha256": "c1e5b36fa0117014916d78a3e5563c1246bc68bd60f957d74bdcb9faa0ee08c6",
+    "source_sha256": "c1e5b36fa0117014916d78a3e5563c1246bc68bd60f957d74bdcb9faa0ee08c6",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Милан Грол",
+        "note": "Аутор потписан на стр. 550 и у штампаном садржају (стр. VI, n9)."
+      },
+      {
+        "term": "Гаврани",
+        "note": "Имена ликова у преводу пренета су према француском изворнику комада; цитирани дијалог је само у обиму историјског Гроловог приказа."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Milan Grol",
+        "note": "The printed signature on p. 550 and table of contents (p. VI, n9) identify the reviewer."
+      },
+      {
+        "term": "The Crows",
+        "note": "Character names follow the French play; quoted dialogue is translated only as printed in Grol’s historical review, not a separate rendition of the play."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-07-546-t566",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n9/mode/1up",
+    "source_actual_pages": [
+      546,
+      547,
+      548,
+      549,
+      550
+    ],
+    "translation_sha256": "ea2f5a17e6c17561bc94184531c190ebbbf8d50702cdd31d8224665415682fa6",
+    "en_sha256": "ea2f5a17e6c17561bc94184531c190ebbbf8d50702cdd31d8224665415682fa6",
+    "translation_source_sha256": "c1e5b36fa0117014916d78a3e5563c1246bc68bd60f957d74bdcb9faa0ee08c6",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from manually scan-collated Serbian text; quoted dialogue translated from the Serbian form printed within the review. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026), са српског текста упоређеног са штампом; цитирани дијалог преведен из српског облика у приказу. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/546/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/547/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/548/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/549/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/550/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n9/mode/1up",
+      "https://fr.wikisource.org/wiki/Les_Corbeaux_(Becque)"
+    ],
+    "sr_sha256": "c1e5b36fa0117014916d78a3e5563c1246bc68bd60f957d74bdcb9faa0ee08c6",
+    "first_publication_year": 1902,
+    "page_range": "546–550",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 546,
+        "sha256": "5815768dce06b4df285e4d12e67b2cd00ddbfe39c2fe51f02e1edeabc77b1565"
+      },
+      {
+        "printed_page": 547,
+        "sha256": "c2eafa07e2b56d0a35632131cef26911458c5f17fb866675dd7630aee9171176"
+      },
+      {
+        "printed_page": 548,
+        "sha256": "a5a4dffa4dfe6ea7faec91f88fdcd3b79872c03c9c9f272f43bddb008b269dac"
+      },
+      {
+        "printed_page": 549,
+        "sha256": "48610ea5e0ecd9faf7d7eeca17464400e144de552c32f100a6f1a531219dc3cf"
+      },
+      {
+        "printed_page": 550,
+        "sha256": "fe5f4b83a562347f09da4031d7996854e76d5dd06c4d167670f37f2adfd4820a"
+      }
+    ],
+    "source_title_variant": "Гаврани, комедија у четири чина од Ханри Бека.",
+    "printed_signature": "Милан Грол.",
+    "author_identity_status": "Full printed signature and issue contents confirm reviewer; same established author as T501/T503.",
+    "reviewed_author_sr": "Ханри Бек",
+    "reviewed_author": "Ханри Бек / Henry Becque",
+    "reviewed_title": "Les Corbeaux"
   }
 ]
