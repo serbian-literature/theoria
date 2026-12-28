@@ -72568,5 +72568,202 @@
     "author_authority_url": "https://dev.ikum.org.rs/novost.php?id=416&lang=sr",
     "author_life_dates_note": "Full contemporary printed signature and TOC n6. Institute for Literature and Art explicitly gives 1880–1915; reviewed playwright Jules Lemaître 1853–1914 per BnF.",
     "printed_signature": "Урош Петровић."
+  },
+  {
+    "id": "T567",
+    "author_sr": "Василије Ђерић",
+    "author_latn": "Vasilije Đerić",
+    "birth": 1867,
+    "death": 1931,
+    "title_sr": "Рјечник хрватскога језика Ф. Ивековића и И. Броза (приказ)",
+    "title_latn": "Rječnik hrvatskoga jezika F. Ivekovića i I. Broza (prikaz)",
+    "title_en": "Dictionary of the Croatian Language by F. Iveković and I. Broz (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication, both serial parts",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/313/mode/1up",
+    "tier": "Philology; lexicography; accentuation",
+    "category": "Philology",
+    "category_en": "Philology",
+    "category_latn": "Filologija",
+    "category_sr": "Филологија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/313/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. VII, св. IV–V (1902), стр. 313–317 и 383–389, Оцене и прикази; оба наставка, потпис В. Ђерић.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. VII, св. IV–V (1902), стр. 313–317 и 383–389, Оцене и прикази; оба наставка, потпис В. Ђерић.",
+    "edition_reference_en": "Srpski književni glasnik, vol. VII, fascicles IV–V (1902), pp. 313–317 and 383–389, Reviews; both parts, signed В. Ђерић.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/313/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/313/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original review published 1902, public domain (reviewer died 1931, Ivan Broz died 1893, Franjo Iveković died 1914); independent transcription and translation, no scan image redistribution. Quoted historical lexical examples and short passages from the 1901 reviewed dictionary are part of the review, not separate reproduction of the dictionary.",
+    "rights_sr": "Изворни приказ из 1902. у јавном домену (аутор приказа умро 1931, Иван Броз 1893, Фрањо Ивековић 1914); самосталан препис и превод, без преношења снимака. Цитирани лексички примери и кратки искази из речника из 1901. пренети су као део приказа, не као засебан речник.",
+    "reading_scope": "Complete independently headed and signed review, both serial parts, 12 actual printed pages 313–317 and 383–389; all prose, lexical examples, two author signatures and three original footnotes (continuously numbered), including the original printed errata. Adjacent reviews excluded. Plain text does not encode every original italic/upright font distinction, and accent glyph rendering is approximate in a few places; source facsimiles are authoritative.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан приказ, оба наставка, 12 стварних штампаних страна 313–317 и 383–389; сви пасуси, лексички примери, оба потписа и три изворне фусноте (континуирано нумерисане), укључујући штампане исправке. Суседни прикази искључени. Обичан текст не преноси сваку разлику курзива и усправног слога; неке акценатске графеме пренете су приближно; факсимили су меродавни.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/313/mode/1up",
+    "filename": "corpus/sr/T567.txt",
+    "sr_path": "corpus/sr/T567.txt",
+    "en_path": "corpus/en/T567.txt",
+    "words": 3348,
+    "chars": 20007,
+    "bytes": 34437,
+    "sha256": "2d3f523174a95281305f79f595bdddaf1b84098ff22ac44bbad6ef89658e3083",
+    "source_sha256": "2d3f523174a95281305f79f595bdddaf1b84098ff22ac44bbad6ef89658e3083",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Акцентуација",
+        "note": "Изворни акцентовани примери на стр. 316–317 и 384–385 преписани су према увећаном снимку, Unicode комбинованим знацима. Ситни типографски знаци нису независно филолошки проверени; факсимил је меродаван за прецизан знак и положај. Курзив и усправни слог нису свуда пренети у TXT."
+      },
+      {
+        "term": "вес[т]к",
+        "note": "Слабо видљиво слово у овом латинско-српском примеру (стр. 315) обележено је угластом заградом; проверити факсимил."
+      },
+      {
+        "term": "[3]",
+        "note": "На стр. 389 налази се ауторова штампана исправка првог наставка. Први наставак је пренет како стоји у штампи; исправке су издвојене, не унете ћутке. У исправци штампа наводи стр. 327, иако је први наставак завршен на стр. 317."
+      },
+      {
+        "term": "Словинац",
+        "note": "Историјско лексикографско неслагање и национална терминологија из 1902, не савремене дефиниције или став сајта."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "accentuation",
+        "note": "The historical accented examples (pp. 316–317 and 384–385) are retained in the translation using combining Unicode signs from enlarged facsimiles; tiny historical glyphs and positions are not independently philologically reviewed. Facsimiles are authoritative. Plain TXT does not encode every italic/upright type distinction."
+      },
+      {
+        "term": "вес[т]к",
+        "note": "An indistinct letter in the Latin/Serbian example on p. 315 is bracketed. Check the facsimile."
+      },
+      {
+        "term": "[3]",
+        "note": "The printed authorial errata on p. 389 are retained separately; the first installment is not silently altered. The errata refer to p. 327 in print although the first installment ends at p. 317."
+      },
+      {
+        "term": "Словинац",
+        "note": "This is a 1902 historical lexicographic dispute and historical national terminology, not modern lexicographic definitions or the website’s position."
+      }
+    ],
+    "ocr_uncertain": true,
+    "ocr_quality": "possible_errors",
+    "ocr_quality_note": "All 12 pages manually compared to enlarged facsimiles, original accentuation and printed errata retained; tiny accent signs and one obscure example remain uncertain. Plain text does not encode all font distinctions; no independent expert review.",
+    "ocr_quality_note_sr": "Свих 12 страна ручно упоређено са увећаним факсимилима; пренети изворни акценти и штампане исправке; поједини ситни акценатски знаци и један нејасан лексички пример остају несигурни. TXT не преноси све разлике слога; без независне стручне провере.",
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-07-313-383-t567",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      313,
+      314,
+      315,
+      316,
+      317,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389
+    ],
+    "translation_sha256": "d4ac4ccf5376e2bb6a9021247001214ff7798aed13a0da0bc5719bb0eb37f16e",
+    "en_sha256": "d4ac4ccf5376e2bb6a9021247001214ff7798aed13a0da0bc5719bb0eb37f16e",
+    "translation_source_sha256": "2d3f523174a95281305f79f595bdddaf1b84098ff22ac44bbad6ef89658e3083",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct ChatGPT machine translation (2026) from manually scan-collated Serbian text; lexical examples, historical accented word forms, Latin/German examples, and three original notes including corrections retained in the English rendition. No independent philological review.",
+    "translation_attribution_sr": "Целовит директан машински превод ChatGPT (2026) са српског текста упоређеног са штампом; лексички примери, историјски акцентовани облици, латински и немачки примери и три изворне напомене, укључујући исправке, сачувани су у преводу. Без независне филолошке провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/313/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/314/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/315/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/316/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/317/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/383/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/384/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/385/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/386/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/387/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/388/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/389/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n8/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/383/mode/1up",
+      "https://pseudonimi.unilib.rs/pregled/auth-31087463",
+      "https://doi.ub.kg.ac.rs/doi/10-46793-istorijanp-062d/"
+    ],
+    "sr_sha256": "2d3f523174a95281305f79f595bdddaf1b84098ff22ac44bbad6ef89658e3083",
+    "first_publication_year": 1902,
+    "page_range": "313–317, 383–389",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 313,
+        "sha256": "7d0a43cd42d53377d85dd477aac18cd49693f518aebb11babadeb55219a79a90"
+      },
+      {
+        "printed_page": 314,
+        "sha256": "ae7acf3a010e3e61718e316af373072555e8bd2823f62c73dd7adcdebc0cc59e"
+      },
+      {
+        "printed_page": 315,
+        "sha256": "6b73b023dcd4af19e396dfaf909671e624a79ecdff4ca3e56e7b7d84ae7edeb2"
+      },
+      {
+        "printed_page": 316,
+        "sha256": "13e17b400d9eac086ee512955898394f74a8aa53a8e7387b773d2ac0c8aa5a22"
+      },
+      {
+        "printed_page": 317,
+        "sha256": "48586111f8eea322372ebdaeaf5be570bdeed447398be0057c5bd36849137e56"
+      },
+      {
+        "printed_page": 383,
+        "sha256": "83afbec84f7ae05eef0f1e6adfbd6a5cbeda03b9c2d85fc90382957d221fb2c1"
+      },
+      {
+        "printed_page": 384,
+        "sha256": "1d52d9355df504d33316aee840a0c0e9b4bbf3556c94589683b271dc63c738e5"
+      },
+      {
+        "printed_page": 385,
+        "sha256": "c768bb3a4f66525ba8473cb5e037242826eda882bd3cf9071c716f1017e79699"
+      },
+      {
+        "printed_page": 386,
+        "sha256": "abb7a5f780ce81c2ccbed6fb3024a4bb491f1ccecef6f7e3c694ced5f80616d5"
+      },
+      {
+        "printed_page": 387,
+        "sha256": "69274a2a79bc7e3b8f7f146463400e37b2e396f00ab1d50c6f1df701c408143a"
+      },
+      {
+        "printed_page": 388,
+        "sha256": "7fe4776a06a53212de42a77f2bef87aff2550f08aac1550f0f6798004f6ed26e"
+      },
+      {
+        "printed_page": 389,
+        "sha256": "c9128a66b12c06bd7e3c417f28d1c31e38189e576632c364dee8b396843f84cf"
+      }
+    ],
+    "source_title_variant": "Rječnik Hrvatskoga jezika. Skupili i obradili dr. F. Iveković i dr. Ivan Broz.",
+    "printed_signature": "В. Ђерић. (оба наставка)",
+    "author_identity_status": "Printed issue contents and both signatures; University Library authority and University of Kragujevac scholarship confirm Vasilije Đerić (1867–1931).",
+    "reviewed_author_sr": "Фрањо Ивековић и Иван Броз",
+    "reviewed_author": "Фрањо Ивековић и Иван Броз / Franjo Iveković and Ivan Broz",
+    "reviewed_title": "Rječnik Hrvatskoga jezika (1901)"
   }
 ]
