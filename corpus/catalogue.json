@@ -73007,5 +73007,107 @@
       "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n482/mode/1up",
       "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n483/mode/1up"
     ]
+  },
+  {
+    "id": "T575",
+    "author_sr": "Војислав Ж. Ђорђевић",
+    "author_latn": "Vojislav Ž. Đorđević",
+    "birth": 1863,
+    "death": 1928,
+    "title_sr": "Народно здравље у округу ужичком за 1901 год. (приказ)",
+    "title_latn": "Narodno zdravlje u okrugu užičkom za 1901 god. (prikaz)",
+    "title_en": "Public Health in the Užice District for the Year 1901 (Review)",
+    "date_or_collection": "1903",
+    "chronology_year": 1903,
+    "chronology_label_sr": "1903",
+    "chronology_label_en": "1903",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/467/mode/1up",
+    "tier": "History; public health and social reform",
+    "category": "Social and educational thought",
+    "category_en": "Social and educational thought",
+    "category_latn": "Društvena i prosvetna misao",
+    "category_sr": "Друштвена и просветна мисао",
+    "type": "prikaz",
+    "type_sr": "Приказ",
+    "type_en": "Review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/467/mode/1up",
+    "source_edition": "Војислав Ж. Ђорђевић, Народно здравље у округу ужичком за 1901 год. (приказ), Српски књижевни гласник, књ. VIII, св. 6 (1903), стр. 467–468.",
+    "edition_reference_sr": "Војислав Ж. Ђорђевић, Народно здравље у округу ужичком за 1901 год. (приказ), Српски књижевни гласник, књ. VIII, св. 6 (1903), стр. 467–468.",
+    "edition_reference_en": "Vojislav Ž. Đorđević, Public Health in the Užice District for the Year 1901 (Review), Serbian Literary Herald, vol. VIII, issue 6 (1903), pp. 467–468.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/467/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/467/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain 1903 review of a district medical officer’s official report by Vojislav Ž. Đorđević (1863–1928), including two brief, attributed quotations of public-health recommendations from the district-funded report itself; not a reproduction of the report. Historical source, not current medical guidance.",
+    "rights_sr": "Јавнодоменски приказ Војислава Ж. Ђорђевића (1863–1928) из 1903. године, са два кратка приписана цитата препорука из службеног извештаја штампаног о трошку округа. Не репродукује цео извештај. Историјски текст, не савремени медицински савет.",
+    "reading_scope": "The complete separately headed, signed review on pp.467–468, including the full bibliographic heading and signature, not the following dictionary review or the actual reviewed report.",
+    "reading_scope_sr": "Цео засебно насловљен и потписан приказ на стр. 467–468, са целим библиографским заглављем и потписом, без наредног приказа речника или самог извештаја.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/467/mode/1up",
+    "filename": "corpus/sr/T575.txt",
+    "sr_path": "corpus/sr/T575.txt",
+    "en_path": "corpus/en/T575.txt",
+    "words": 387,
+    "chars": 2223,
+    "bytes": 4000,
+    "sha256": "fade7fc6860a0a64aa37afaa3c48756717fa0ca5d818055eff19394886e603c8",
+    "source_sha256": "fade7fc6860a0a64aa37afaa3c48756717fa0ca5d818055eff19394886e603c8",
+    "translation_status": "complete",
+    "notes_sr": [],
+    "notes_en": [
+      {
+        "term": "district medical officer",
+        "note": "Fizikus: the district’s senior physician responsible for public health administration."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1903-v8-467-djordjevic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/n9/mode/1up",
+    "source_actual_pages": [
+      467,
+      468
+    ],
+    "translation_sha256": "9f9abd2b1068a71b4e58fab0805a43d828ff4f32db869f198dcd2961096d5eb0",
+    "en_sha256": "9f9abd2b1068a71b4e58fab0805a43d828ff4f32db869f198dcd2961096d5eb0",
+    "translation_source_sha256": "fade7fc6860a0a64aa37afaa3c48756717fa0ca5d818055eff19394886e603c8",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/467/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/468/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/n9/mode/1up",
+      "https://www.maticasrpska.org.rs/stariSajt/biografije/tom03.pdf#page=55",
+      "https://arhivue.org.rs/publikacije-istorijski-arhiv-uzice/"
+    ],
+    "sr_sha256": "fade7fc6860a0a64aa37afaa3c48756717fa0ca5d818055eff19394886e603c8",
+    "first_publication_year": 1903,
+    "page_range": "467–468",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 467,
+        "sha256": "9bcdf7591c0c0ff2bc2cbc4b742015073989a783ef43bcb3505c9dd00872c938"
+      },
+      {
+        "printed_page": 468,
+        "sha256": "9eb3e2b047db414e0ce0dcf637743963295680e354a48a72c1ba82d6b7a30d89"
+      }
+    ],
+    "reviewed_author_sr": "Алекса М. Стојковић",
+    "source_title_variant": "Народно здравље у округу ужичком за 1901 год.",
+    "author_authority_url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom03.pdf#page=55",
+    "author_life_dates_note": "TOC n9 identifies Dr Voj. Ž. Đorđević; printed signature Dr V. Ž. Đorđević. Matica Srpska, Serbian Biographical Dictionary, volume III index, p55, lists the physician/teacher/writer, born Belgrade 27 February 1863, died Belgrade February 1928.",
+    "printed_signature": "Др. В. Ж. Ђорђевић."
   }
 ]
