@@ -72410,5 +72410,163 @@
     "reviewed_author_sr": "Ханри Бек",
     "reviewed_author": "Ханри Бек / Henry Becque",
     "reviewed_title": "Les Corbeaux"
+  },
+  {
+    "id": "T569",
+    "author_sr": "Урош Петровић",
+    "author_latn": "Uroš Petrović",
+    "birth": 1880,
+    "death": 1915,
+    "title_sr": "Платонски брак, драма од Жила Леметра",
+    "title_latn": "Platonski brak, drama od Žila Lemetra",
+    "title_en": "A Platonic Marriage, a drama by Jules Lemaître (Theatre Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/67/mode/1up",
+    "tier": "Literary criticism; dramatic character, moral philosophy",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/67/mode/1up",
+    "source_edition": "Урош Петровић, Платонски брак, драма од Жила Леметра, Српски књижевни гласник, књ. VII, св. 1 (1902), стр. 67–73.",
+    "edition_reference_sr": "Урош Петровић, Платонски брак, драма од Жила Леметра, Српски књижевни гласник, књ. VII, св. 1 (1902), стр. 67–73.",
+    "edition_reference_en": "Uroš Petrović, A Platonic Marriage, a drama by Jules Lemaître, Serbian Literary Herald, vol. VII, issue 1 (1902), pp. 67–73.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/67/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/67/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original signed 1902 theatre criticism by Uroš Petrović (1880–1915); extended cited self-commentary by Jules Lemaître (1853–1914) as printed in Petrović’s 1902 Serbian text. Independent transcription, no full play or scan reproduction.",
+    "rights_sr": "Јавнодоменски самостални потписани позоришни приказ Уроша Петровића из 1902 (1880–1915), с изворно штампаним наводом Жила Леметра (1853–1914). Самостални препис, није репродукована сама драма ни скен.",
+    "reading_scope": "Complete 1902 separate signed theatrical criticism with heading, all character analysis, quoted moral passage of Lemaître, performance notes, signature and original footnote. Last sequential p.73 is misprinted 37 in this witness. The footnote on opening page belongs to previous translated piece; excluded. Not the play itself. Historical views presented as authorial analysis.",
+    "reading_scope_sr": "Цео засебно насловљен потписани позоришни приказ из 1902, заглавље, све анализе ликова, Леметров навод, оцена глуме, потпис и изворна фуснота. Последња по редоследу стр. 73 погрешно нумерисана 37, а фуснота на почетној страници припада претходном преводу, па искључена. Није сама драма. Историјски ауторови ставови задржани.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/67/mode/1up",
+    "filename": "corpus/sr/T569.txt",
+    "sr_path": "corpus/sr/T569.txt",
+    "en_path": "corpus/en/T569.txt",
+    "words": 2006,
+    "chars": 11546,
+    "bytes": 20696,
+    "sha256": "ffdfb0ed2b54f214b5a15b08b7ee4f37fceea909101402756ba0e802afd785c3",
+    "source_sha256": "ffdfb0ed2b54f214b5a15b08b7ee4f37fceea909101402756ba0e802afd785c3",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "триум",
+        "note": "Облик тако штампан на стр. 72, задржан."
+      },
+      {
+        "term": "стр. 73",
+        "note": "У овом издању последња страница приказа погрешно нумерисана 37; редослед 72–73–74 је потврђен."
+      },
+      {
+        "term": "Импресије из позоришта",
+        "note": "Цитирани Леметров осврт је из 1891, уврштен у Impressions de théâtre, VI серија (1892), стр. 336; 1914. година је година Леметрове смрти."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "what woman was created for",
+        "note": "Historical gender-role statement from the 1902 critic, retained in translation as his view."
+      },
+      {
+        "term": "triumph",
+        "note": "Original prints триум, a nonstandard or abbreviated spelling, retained."
+      },
+      {
+        "term": "p.73",
+        "note": "Sequential page 73 is misprinted 37 in the source facsimile. The text and signature establish the article end."
+      },
+      {
+        "term": "Impressions of the Theatre, series VI",
+        "note": "The quoted author Jules Lemaître (d.1914) wrote his self-commentary on 23 March 1891; it was collected in Impressions de théâtre, sixième série (1892), p.336. Translation follows Petrović’s 1902 Serbian rendering."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v7-67-petrovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n6/mode/1up",
+    "source_actual_pages": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "translation_sha256": "0816d743a1177bd5e077fbb616190b57e647d93640ea659b0e0a249d7a329724",
+    "en_sha256": "0816d743a1177bd5e077fbb616190b57e647d93640ea659b0e0a249d7a329724",
+    "translation_source_sha256": "ffdfb0ed2b54f214b5a15b08b7ee4f37fceea909101402756ba0e802afd785c3",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/67/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/68/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/69/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/70/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/71/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/72/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/73/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n6/mode/1up",
+      "https://dev.ikum.org.rs/novost.php?id=416&lang=sr",
+      "https://catalogue.bnf.fr/ark:/12148/cb12032643g",
+      "https://comedie-francaise.bibli.fr/ark:/63615/ggz1p4g30h"
+    ],
+    "sr_sha256": "ffdfb0ed2b54f214b5a15b08b7ee4f37fceea909101402756ba0e802afd785c3",
+    "first_publication_year": 1902,
+    "page_range": "67–73",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 67,
+        "sha256": "ca90010208a28c75b9d550c52be5b26a11835c60d867ef8c86ad9960796e8201"
+      },
+      {
+        "printed_page": 68,
+        "sha256": "28e84b0456f6169b498073c1dd5c5461c9bed68e544e7efab3ba8cfc00639992"
+      },
+      {
+        "printed_page": 69,
+        "sha256": "857ac6ff0b5fa76c0e6b4a9a9e8137d6f4f28ef1deeb38a0b2622433ddfd9194"
+      },
+      {
+        "printed_page": 70,
+        "sha256": "54d2ccd2a7e25108b00731e0eb6660eedbe65965bb376530d74ab56b7bb11fb1"
+      },
+      {
+        "printed_page": 71,
+        "sha256": "ebfdefbe1e3466181f896e3ff67ec86df2eddfb2389c8654d961ff931dc7959a"
+      },
+      {
+        "printed_page": 72,
+        "sha256": "69435d42999f4dbce90fcc394776c28cadeb956d4f0c2ed909547f145275ce3b"
+      },
+      {
+        "printed_page": 73,
+        "sha256": "299e96a13a5370354afcefb60ad3fcbc1809d2ef295855250464f17e899a13f4"
+      }
+    ],
+    "reviewed_author_sr": "Жил Леметр",
+    "source_title_variant": "Платонски брак, драма од Жила Леметра.",
+    "author_authority_url": "https://dev.ikum.org.rs/novost.php?id=416&lang=sr",
+    "author_life_dates_note": "Full contemporary printed signature and TOC n6. Institute for Literature and Art explicitly gives 1880–1915; reviewed playwright Jules Lemaître 1853–1914 per BnF.",
+    "printed_signature": "Урош Петровић."
   }
 ]
