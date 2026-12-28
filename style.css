@@ -785,3 +785,23 @@ header .brand::before{--initial:url("initial.svg?v=6");width:36px;height:42px;fl
 }
 .intra-conflict-card{position:relative;overflow:hidden;border-top:1px solid var(--line);padding-top:calc(1.5rem + 6px)}
 .intra-conflict-card::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:#41654b url("art/design/resnik-pigment.jpg") center 56%/cover;pointer-events:none}
+
+/* Walkthrough: preserve Theoria design; contain cards, large words and artwork. */
+.grid,.writer-grid,.category-tree,.concept-grid,.debate-grid,.claim-pair,.intra-conflict-evidence{min-width:0;max-width:100%}
+.card,.writer-card,.category-group,.item,.debate-item,.claim-card,.intra-conflict-card,.evidence,.project-data,.design-card{min-width:0;max-width:100%;overflow-wrap:anywhere;box-sizing:border-box}
+.card .inner,.writer-card .inner,.debate-item h3,.claim-card p,.evidence blockquote,.project-description p,.project-data p,.catalogue-links{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal}
+.footer-art img{width:100%;max-width:none;margin:0;object-fit:cover}
+.debate-index-description{margin:0 0 1.3rem;line-height:1.65}
+.debate-index-description a{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.debate-section{margin:1.4rem 0 2rem;border:1px solid var(--line,#d9d2c5);border-radius:4px;background:var(--sheet,#fffdf8);min-width:0;scroll-margin-top:100px}
+.debate-section>summary{display:flex;align-items:center;gap:.8rem;cursor:pointer;padding:17px 20px;color:var(--deep,#2d4d35);list-style:none}
+.debate-section>summary::-webkit-details-marker{display:none}
+.debate-section>summary::before{content:'▸';font:1.1rem Arial,sans-serif;flex:none}
+.debate-section[open]>summary::before{content:'▾'}
+.debate-section>summary h2{margin:0;font-size:clamp(1.28rem,2vw,1.85rem)}
+.debate-section-content{padding:0 18px 20px;min-width:0}
+.debate-section-content .debate-grid{margin-top:0}
+.debate-top{display:block;margin:2rem auto;padding:10px 18px;border:1px solid var(--line,#d9d2c5);background:#fffdf8;color:var(--deep,#2d4d35);cursor:pointer;border-radius:4px;font-weight:600}
+.debate-section>summary:focus-visible,.debate-top:focus-visible,[data-clear-filters]:focus-visible{outline:2px solid var(--deep,#2d4d35);outline-offset:3px}
+button[data-clear-filters]{cursor:pointer;border:1px solid var(--line,#d9d2c5);min-height:42px;padding:8px 13px;font-weight:600;background:var(--sheet,#fffdf8)}
+@media(max-width:620px){.debate-section-content{padding:0 9px 12px}.debate-section>summary{padding:13px 10px}.claim-pair,.intra-conflict-evidence{grid-template-columns:minmax(0,1fr)}.debate-top{position:sticky;bottom:12px;margin-right:0;z-index:4}}
