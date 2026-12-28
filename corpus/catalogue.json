@@ -73619,5 +73619,113 @@
     "reviewed_author_sr": "Тома А. Братић",
     "reviewed_author": "Тома А. Братић / Toma A. Bratić",
     "reviewed_title": "Свадбени и погребни обичаји на селу у Горњој Херцеговини"
+  },
+  {
+    "id": "T580",
+    "author_sr": "Душан Л. Ђокић",
+    "author_latn": "Dušan L. Đokić",
+    "birth": 1869,
+    "death": 1939,
+    "title_sr": "Федра, трагедија у пет чинова, од Ж. Расина (приказ превода)",
+    "title_latn": "Fedra, tragedija u pet činova, od Ž. Rasina (prikaz prevoda)",
+    "title_en": "Phèdre, a Tragedy in Five Acts by J. Racine (Translation Review)",
+    "date_or_collection": "1903",
+    "chronology_year": 1903,
+    "chronology_label_sr": "1903",
+    "chronology_label_en": "1903",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/150/mode/1up",
+    "tier": "Literary criticism; comparative translation criticism and dramaturgy",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/150/mode/1up",
+    "source_edition": "Душан Л. Ђокић, Федра, трагедија у пет чинова, од Ж. Расина (приказ превода Николе Ђорића), Српски књижевни гласник, књ. IX, св. 2 (1903), стр. 150–151.",
+    "edition_reference_sr": "Душан Л. Ђокић, Федра, трагедија у пет чинова, од Ж. Расина (приказ превода Николе Ђорића), Српски књижевни гласник, књ. IX, св. 2 (1903), стр. 150–151.",
+    "edition_reference_en": "Dušan L. Đokić, Phèdre, a Tragedy in Five Acts by J. Racine (Review of Nikola Đorić’s translation), Serbian Literary Herald, vol. IX, issue 2 (1903), pp. 150–151.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/150/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/150/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain 1903 signed review by Dušan L. Đokić (1869–1939), with exact short literary verse quotations from Jean Racine (1639–1699) and Nikola Đorić (1859–1913), preserved only as historical examples in translation criticism. No music, score, or independent poem.",
+    "rights_sr": "Јавнодоменски потписани приказ Душана Л. Ђокића (1869–1939) из 1903, са кратким цитатима стихова Жана Расина (1639–1699) и Николе Ђорића (1859–1913), само као историјски примери критике превода. Без музике, партитуре или засебне песме.",
+    "reading_scope": "Complete independently headed and initialled 1903 review on printed pp150–151, all eight quoted dramatic lines preserved and translated as critical evidence, not the next political review nor the full play.",
+    "reading_scope_sr": "Целина засебно насловљеног и иницијалима потписаног приказа из 1903. на штампаним стр. 150–151, свих осам цитираних стихова као критички примери; ни наредни политички приказ ни цела драма.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/150/mode/1up",
+    "filename": "corpus/sr/T580.txt",
+    "sr_path": "corpus/sr/T580.txt",
+    "en_path": "corpus/en/T580.txt",
+    "words": 394,
+    "chars": 2427,
+    "bytes": 4261,
+    "sha256": "a10b5393cbf7883296a530b6f65f1c8b048a903894a4b711914cbe3071953502",
+    "source_sha256": "a10b5393cbf7883296a530b6f65f1c8b048a903894a4b711914cbe3071953502",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Pasiphaè",
+        "note": "Знак акцента у изворном одломку (стр. 151) је гравис, за разлику од данашњег облика Pasiphaé; задржано."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "And fixing the fatal inconstancy",
+        "note": "English meaning-oriented translations distinguish the original French from Đorić’s Serbian translation quoted in the review; no claim is made to reproduce the original verse metre."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1903-v9-150-djokic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n7/mode/1up",
+    "source_actual_pages": [
+      150,
+      151
+    ],
+    "translation_sha256": "570bdb5a4c433fa6f6e91b3f8b75812fbfe168a6bb7faf07e388e9cb9dec67f4",
+    "en_sha256": "570bdb5a4c433fa6f6e91b3f8b75812fbfe168a6bb7faf07e388e9cb9dec67f4",
+    "translation_source_sha256": "a10b5393cbf7883296a530b6f65f1c8b048a903894a4b711914cbe3071953502",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/150/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/151/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n7/mode/1up",
+      "https://snp.org.rs/enciklopedija/?p=1913",
+      "https://snp.org.rs/enciklopedija/?p=1971",
+      "https://srpskaenciklopedija.rs/books/slovo-dj/page/djoric-nikola"
+    ],
+    "sr_sha256": "a10b5393cbf7883296a530b6f65f1c8b048a903894a4b711914cbe3071953502",
+    "first_publication_year": 1903,
+    "page_range": "150–151",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 150,
+        "sha256": "945aa0f512da8b985ee318a8f812abec4ae4920484b1844ba4bcf4ebc7c82b1d"
+      },
+      {
+        "printed_page": 151,
+        "sha256": "32648f411bdfc0d0d8acbdd2f190d02f447f606626a30b81520f2be9002ad6a5"
+      }
+    ],
+    "reviewed_author_sr": "Жан Расин (превод Николе Ђорића)",
+    "source_title_variant": "Федра, трагедија у пет чинова, од Ж. Расина.",
+    "author_authority_url": "https://snp.org.rs/enciklopedija/?p=1913",
+    "author_life_dates_note": "TOC n7 names D. L. Đokić; printed end initials D. L. Đ. match the reviewer Dušan L. Đokić, documented by Serbian National Theatre encyclopaedia as 1869–1939.",
+    "printed_signature": "Д. Л. Ђ."
   }
 ]
