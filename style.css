@@ -805,3 +805,5 @@ header .brand::before{--initial:url("initial.svg?v=6");width:36px;height:42px;fl
 .debate-section>summary:focus-visible,.debate-top:focus-visible,[data-clear-filters]:focus-visible{outline:2px solid var(--deep,#2d4d35);outline-offset:3px}
 button[data-clear-filters]{cursor:pointer;border:1px solid var(--line,#d9d2c5);min-height:42px;padding:8px 13px;font-weight:600;background:var(--sheet,#fffdf8)}
 @media(max-width:620px){.debate-section-content{padding:0 9px 12px}.debate-section>summary{padding:13px 10px}.claim-pair,.intra-conflict-evidence{grid-template-columns:minmax(0,1fr)}.debate-top{position:sticky;bottom:12px;margin-right:0;z-index:4}}
+
+html:has([data-debate-top]) .sl-back-top{display:none!important}

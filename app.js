@@ -54,7 +54,7 @@ const debateOpen=new Map([['stvarni',true],['pronadjene',true],['nedoslednosti',
 const debateSections=[['stvarni','Stvarni sukobi','Documented exchanges'],['pronadjene','Pronađene polemike','Text-based comparisons'],['nedoslednosti','Nedoslednosti u stavu autora','Inconsistencies in an author’s position']];
 function debateJump(id){const el=document.getElementById('polemike-'+id);if(!el)return;el.open=true;debateOpen.set(id,true);el.scrollIntoView({block:'start',behavior:'smooth'});el.querySelector('summary')?.focus({preventScroll:true})}
 function debateToggle(id,markup){const row=debateSections.find(x=>x[0]===id);return '<details class="debate-section" id="polemike-'+id+'" data-debate-section="'+id+'"'+(debateOpen.get(id)?' open':'')+'><summary><h2>'+esc(t(row[1],row[2]))+'</h2></summary><div class="debate-section-content">'+markup+'</div></details>'}
-function debateIntro(){return '<p class="debate-index-description">'+t('Deli se na: ','It is divided into: ')+debateSections.map(([id,sr,e],i)=>'<a href="#polemike/'+id+'" data-debate-jump="'+id+'">'+esc(t(i===0?sr[0].toLowerCase()+sr.slice(1):sr[0].toLowerCase()+sr.slice(1),e[0].toLowerCase()+e.slice(1)))+'</a>').join(', ')+'.</p>'}
+function debateIntro(){return '<p class="debate-index-description">'+t('Deli se na: ','It is divided into: ')+debateSections.map(([id,sr,e],i)=>'<a href="#polemike/'+id+'" data-debate-jump="'+id+'">'+esc(t(i===0?'stvarne sukobe':sr[0].toLowerCase()+sr.slice(1),e[0].toLowerCase()+e.slice(1)))+'</a>').join(', ')+'.</p>'}
 let translationFilter='',ocrFilter='';
 let workView='grid',workSort='importance';
 let lastDrawHash=null;
