@@ -73242,5 +73242,254 @@
     "reviewed_author_sr": "Бранислав Нушић",
     "reviewed_author": "Бранислав Нушић / Branislav Nušić",
     "reviewed_title": "Под старост"
+  },
+  {
+    "id": "T576",
+    "author_sr": "Милан Грол",
+    "author_latn": "Milan Grol",
+    "birth": 1876,
+    "death": 1952,
+    "title_sr": "Симо Матавуљ: Пошљедњи витезови (приказ)",
+    "title_latn": "Simo Matavulj: Pošljednji vitezovi (prikaz)",
+    "title_en": "Simo Matavulj: The Last Knights (Review)",
+    "date_or_collection": "1903",
+    "chronology_year": 1903,
+    "chronology_label_sr": "1903",
+    "chronology_label_en": "1903",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+    "tier": "Literary criticism; comparative study of Matavulj and Vojnović",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+    "source_edition": "Милан Грол, Симо Матавуљ: Пошљедњи витезови (приказ), Српски књижевни гласник, књ. IX, св. 4 (1903), стр. 316–319.",
+    "edition_reference_sr": "Милан Грол, Симо Матавуљ: Пошљедњи витезови (приказ), Српски књижевни гласник, књ. IX, св. 4 (1903), стр. 316–319.",
+    "edition_reference_en": "Milan Grol, Simo Matavulj: The Last Knights (Review), Serbian Literary Herald, vol. IX, issue 4 (1903), pp. 316–319.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original signed 1903 review by Milan Grol (1876–1952), reviewing Simo Matavulj (1852–1908) and comparing Ivo Vojnović (1857–1929); their quotations are historical public-domain prose. Literary context only; no musical transcription or score.",
+    "rights_sr": "Јавнодоменски потписани приказ Милана Грола (1876–1952) из 1903; Симо Матавуљ (1852–1908) и Иво Војновић (1857–1929), цитати из јавнодоменске прозе. Књижевни контекст, без музичког записа или партитуре.",
+    "reading_scope": "Complete separately headed and signed review from printed pages 316–319, preserving the concluding footnote on p319, not the following anonymous news items nor the reviewed tale.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан приказ са штампаних страна 316–319, са завршном фуснотом на стр. 319, без наредних анонимних белешки или самог приказаног дела.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+    "filename": "corpus/sr/T576.txt",
+    "sr_path": "corpus/sr/T576.txt",
+    "en_path": "corpus/en/T576.txt",
+    "words": 934,
+    "chars": 6170,
+    "bytes": 11207,
+    "sha256": "3781cb0ed8c8764e38a884103fb837c6a7dc4d11e4b1ec6170e0069af967fa32",
+    "source_sha256": "3781cb0ed8c8764e38a884103fb837c6a7dc4d11e4b1ec6170e0069af967fa32",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "бражљиво",
+        "note": "У изворном отиску стоји „бражљиво“ (вероватно шт. грешка за „брижљиво“); остављено."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "carefully preserved",
+        "note": "Original p317 reads бражљиво, apparently a typographical error for брижљиво."
+      },
+      {
+        "term": "bleak",
+        "note": "Ukljeva: a small freshwater fish; the simile conveys his emaciation."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1903-v9-316-grol",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      316,
+      317,
+      318,
+      319
+    ],
+    "translation_sha256": "8df1c43d95ffbe05028686348d454f9723b977c1b5d580cda392a5ed319960e9",
+    "en_sha256": "8df1c43d95ffbe05028686348d454f9723b977c1b5d580cda392a5ed319960e9",
+    "translation_source_sha256": "3781cb0ed8c8764e38a884103fb837c6a7dc4d11e4b1ec6170e0069af967fa32",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/317/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/318/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/319/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n8/mode/1up",
+      "https://teatroslov.mpus.org.rs/publikacije/149.pdf#page=102",
+      "https://enciklopedija.hr/clanak/matavulj-simo",
+      "https://www.enciklopedija.hr/clanak/vojnovic-ivo"
+    ],
+    "sr_sha256": "3781cb0ed8c8764e38a884103fb837c6a7dc4d11e4b1ec6170e0069af967fa32",
+    "first_publication_year": 1903,
+    "page_range": "316–319",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 316,
+        "sha256": "5c29f69d710102a2639cc261b05e95ca2d3ead2e6a12f61073c24904b1488798"
+      },
+      {
+        "printed_page": 317,
+        "sha256": "0d4a8c7df44c21608c05e42fada814fb800c43eca1ba0144e8523e886e005c4e"
+      },
+      {
+        "printed_page": 318,
+        "sha256": "a84d92d6e4c035d33787df39048ce8701d203bcdf2bc7de1d315e031df928055"
+      },
+      {
+        "printed_page": 319,
+        "sha256": "aaaf5a397de6e6cfc9aa43e272c6e2ee68659f2941d333b6f358c2c810b1bb60"
+      }
+    ],
+    "reviewed_author_sr": "Симо Матавуљ",
+    "source_title_variant": "Симо Матавуљ: Пошљедњи витезови. — Свеска прва.",
+    "author_authority_url": "https://teatroslov.mpus.org.rs/publikacije/149.pdf#page=102",
+    "author_life_dates_note": "Printed TOC n8 identifies Milan Grol and full signature at p319 agrees. Theatre Museum institutional scholarly publication records the dates 1876–1952.",
+    "printed_signature": "Милан Грол."
+  },
+  {
+    "id": "T577",
+    "author_sr": "Урош Петровић",
+    "author_latn": "Uroš Petrović",
+    "birth": 1880,
+    "death": 1915,
+    "title_sr": "Свет. Ћоровић: У часовима одмора (приказ)",
+    "title_latn": "Svet. Ćorović: U časovima odmora (prikaz)",
+    "title_en": "Svetozar Ćorović: In the Hours of Rest (Review)",
+    "date_or_collection": "1903",
+    "chronology_year": 1903,
+    "chronology_label_sr": "1903",
+    "chronology_label_en": "1903",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/393/mode/1up",
+    "tier": "Literary criticism; narrative poetics and social representation",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/393/mode/1up",
+    "source_edition": "Урош Петровић, Свет. Ћоровић: У часовима одмора (приказ), Српски књижевни гласник, књ. IX, св. 5 (1903), стр. 393–397.",
+    "edition_reference_sr": "Урош Петровић, Свет. Ћоровић: У часовима одмора (приказ), Српски књижевни гласник, књ. IX, св. 5 (1903), стр. 393–397.",
+    "edition_reference_en": "Uroš Petrović, Svetozar Ćorović: In the Hours of Rest (Review), Serbian Literary Herald, vol. IX, issue 5 (1903), pp. 393–397.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/393/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/393/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original signed 1903 review by Uroš Petrović (1880–1915), including a short attributed quotation from Svetozar Ćorović (1875–1919), not the reviewed collection.",
+    "rights_sr": "Јавнодоменски оригинални потписани приказ Уроша Петровића (1880–1915) из 1903. године, са кратким приписаним цитатом Светозара Ћоровића (1875–1919), а не приказана збирка.",
+    "reading_scope": "Complete separately headed and signed study on printed pages 393–397, all three sections preserved, including bibliographical heading, section ornaments and the signature; the next notes on p398 are not part of this work.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан приказ на штампаним стр. 393–397, сва три одељка, библиографско заглавље, обе разделне ознаке и потпис; наредне белешке на стр. 398 нису део овог дела.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/393/mode/1up",
+    "filename": "corpus/sr/T577.txt",
+    "sr_path": "corpus/sr/T577.txt",
+    "en_path": "corpus/en/T577.txt",
+    "words": 1370,
+    "chars": 8072,
+    "bytes": 14486,
+    "sha256": "71b21791638d5c1c47d4f898395580ed3fec94e9a20d89b292a1a92325cdc68d",
+    "source_sha256": "71b21791638d5c1c47d4f898395580ed3fec94e9a20d89b292a1a92325cdc68d",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Циганчету",
+        "note": "Историјски израз из цитата Ћоровићеве приче „Даша“, остављен у изворном тексту; данас је прикладан назив ромско дете."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Gypsy child",
+        "note": "Historical ethnic designation in the quoted story Daša; the term is retained as a historical quotation, not recommended current usage (Roma child)."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1903-v9-393-petrovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      393,
+      394,
+      395,
+      396,
+      397
+    ],
+    "translation_sha256": "2f52106c82dc241fcc1eec05174ed2b9fed80897ea864b3ad8cb55a2bf530377",
+    "en_sha256": "2f52106c82dc241fcc1eec05174ed2b9fed80897ea864b3ad8cb55a2bf530377",
+    "translation_source_sha256": "71b21791638d5c1c47d4f898395580ed3fec94e9a20d89b292a1a92325cdc68d",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/393/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/394/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/395/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/396/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/397/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n8/mode/1up",
+      "https://dev.ikum.org.rs/novost.php?id=416&lang=sr",
+      "https://enciklopedija.hr/clanak/corovic-svetozar"
+    ],
+    "sr_sha256": "71b21791638d5c1c47d4f898395580ed3fec94e9a20d89b292a1a92325cdc68d",
+    "first_publication_year": 1903,
+    "page_range": "393–397",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 393,
+        "sha256": "f89c1be61e36afba956daa841381a463aa0d23509993a2d62e1e73b8ba2bb402"
+      },
+      {
+        "printed_page": 394,
+        "sha256": "3ce1a5d7c47ef1764aff016c3edc8a7a5a75e9214177586e7fab8a4065efd592"
+      },
+      {
+        "printed_page": 395,
+        "sha256": "ec58c90f2784a88b0fa95f14e7e27593447edc8872bfa7d20d9b0dd570b55fb4"
+      },
+      {
+        "printed_page": 396,
+        "sha256": "da2cc8439430522c8f0e7469ba88d47d43322902b7a6d581d555e860af9a22eb"
+      },
+      {
+        "printed_page": 397,
+        "sha256": "68a44f84bbe635a5676f606204dd864425c8be679d090cae6dc969e1199de6d4"
+      }
+    ],
+    "reviewed_author_sr": "Светозар Ћоровић",
+    "source_title_variant": "Свет. Ћоровић, У часовима одмора, цртице, слике, записци, приповијетке. Књига прва.",
+    "author_authority_url": "https://dev.ikum.org.rs/novost.php?id=416&lang=sr",
+    "author_life_dates_note": "Printed TOC n8 and signature p397 identify Uroš Petrović; Institute of Literature and Arts confirms 1880–1915.",
+    "printed_signature": "Урош Петровић."
   }
 ]
