@@ -72765,5 +72765,247 @@
     "reviewed_author_sr": "Фрањо Ивековић и Иван Броз",
     "reviewed_author": "Фрањо Ивековић и Иван Броз / Franjo Iveković and Ivan Broz",
     "reviewed_title": "Rječnik Hrvatskoga jezika (1901)"
+  },
+  {
+    "id": "T570",
+    "author_sr": "Михаило Гавриловић",
+    "author_latn": "Mihailo Gavrilović",
+    "birth": 1868,
+    "death": 1924,
+    "title_sr": "Државник у Србији: Бартоломео Силвестро Куниберт од М. Р. Веснића (приказ)",
+    "title_latn": "Državnik u Srbiji: Bartolomeo Silvestro Kunibert od M. R. Vesnića (prikaz)",
+    "title_en": "A Statesman in Serbia: Bartolomeo Silvestro Cuniberti by M. R. Vesnić (Review)",
+    "date_or_collection": "1903",
+    "chronology_year": 1903,
+    "chronology_label_sr": "1903",
+    "chronology_label_en": "1903",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+    "tier": "History; diplomatic and medical history, source criticism",
+    "category": "History",
+    "category_en": "History",
+    "category_latn": "Istorija",
+    "category_sr": "Историја",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+    "source_edition": "Михаило Гавриловић, Un Statista in Serbia. Bartolomeo Silvestro Cuniberti од М. Р. Веснића (приказ), Српски књижевни гласник, књ. VIII, св. 5 (1903), стр. 392–394.",
+    "edition_reference_sr": "Михаило Гавриловић, Un Statista in Serbia. Bartolomeo Silvestro Cuniberti од М. Р. Веснића (приказ), Српски књижевни гласник, књ. VIII, св. 5 (1903), стр. 392–394.",
+    "edition_reference_en": "Mihailo Gavrilović, A Statesman in Serbia: Bartolomeo Silvestro Cuniberti by M. R. Vesnić (Review), Serbian Literary Herald, vol. VIII, issue 5 (1903), pp. 392–394.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original signed 1903 review by Mihailo Gavrilović (1868–1924); only title/brief phrase from the reviewed Italian article. Independent source transcription, not the reviewed book or article.",
+    "rights_sr": "Јавнодоменски потписани оригинални приказ Михаила Гавриловића из 1903 (1868–1924), само наслов и кратак израз из приказаног италијанског чланка. Самостални препис, није репродукован приказани чланак ни књига.",
+    "reading_scope": "Complete independently headed and signed 1903 review, Italian bibliographic heading, all biographical and historical critical analysis, final signature on p394. Not the reviewed Italian article or Cuniberti’s book. Source transcribed from 3 complete printed-page images.",
+    "reading_scope_sr": "Цео засебно насловљен и потписан приказ из 1903, италијанско библиографско заглавље, сва биографска и историјскокритичка разматрања и завршни потпис на стр. 394. Није приказана италијанска расправа нити Кунибертова књига. Препис три штампане стране.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+    "filename": "corpus/sr/T570.txt",
+    "sr_path": "corpus/sr/T570.txt",
+    "en_path": "corpus/en/T570.txt",
+    "words": 750,
+    "chars": 4476,
+    "bytes": 7881,
+    "sha256": "5faf1ebc20d831c13330e1cd7c9600ae02c672ccfd1853d95d6d481ded785b17",
+    "source_sha256": "5faf1ebc20d831c13330e1cd7c9600ae02c672ccfd1853d95d6d481ded785b17",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "(рођен 3 дец. 1800.",
+        "note": "У штампаном извору на стр. 392 изостаје затворена заграда; задржано."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "(born on 3 December 1800.",
+        "note": "Original p.392 omits the closing parenthesis; retained as printed."
+      },
+      {
+        "term": "representative",
+        "note": "Kapudžehaja: an Ottoman official serving as the agent or representative of a senior provincial official at the Porte."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1903-v8-392-gavrilovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      392,
+      393,
+      394
+    ],
+    "translation_sha256": "eaeb420e24863d61f2076813923abe8ed139184924bb3069888a1508d91ac193",
+    "en_sha256": "eaeb420e24863d61f2076813923abe8ed139184924bb3069888a1508d91ac193",
+    "translation_source_sha256": "5faf1ebc20d831c13330e1cd7c9600ae02c672ccfd1853d95d6d481ded785b17",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/393/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/394/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/n8/mode/1up",
+      "https://www.sanu.ac.rs/clan/gavrilovic-mihailo/",
+      "https://www.sanu.ac.rs/akademik-mihailo-gavrilovic-istoricar-arhivist-diplomata/",
+      "https://www.ogranaknis.sanu.ac.rs/wp-content/uploads/2019/02/katalogmg2018cropweb.pdf#page=80"
+    ],
+    "sr_sha256": "5faf1ebc20d831c13330e1cd7c9600ae02c672ccfd1853d95d6d481ded785b17",
+    "first_publication_year": 1903,
+    "page_range": "392–394",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 392,
+        "sha256": "f66af2e0232fc46c4dd870dda376b0954c9f6fd650f34fc72b5d9faf01050dc1"
+      },
+      {
+        "printed_page": 393,
+        "sha256": "c17395fc80f7bfe8208d7a4e3cd1f12778b4e783260e297c7bb5d12de8b2b314"
+      },
+      {
+        "printed_page": 394,
+        "sha256": "d417232ac9382e9676e66275003cd0abd314cf2e2a78369f9e3f6a29b2f2ba42"
+      }
+    ],
+    "reviewed_author_sr": "Миленко Р. Веснић",
+    "source_title_variant": "Un Statista in Serbia. Bartolomeo Silvestro Cuniberti (1826—1839)",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/gavrilovic-mihailo/",
+    "author_life_dates_note": "TOC n8 and full printed signature explicitly identify Dr Mih. Gavrilović. SANU exhibition 1868–1924, member entry 1869; catalogue follows existing T552/T553/T561 and records conflict. SANU bibliography entry 60 explicitly confirms this exact review, issue and pages.",
+    "printed_signature": "Др. Мих. Гавриловић."
+  },
+  {
+    "id": "T572",
+    "author_sr": "Драгомир М. Јанковић",
+    "author_latn": "Dragomir M. Janković",
+    "birth": 1867,
+    "death": 1942,
+    "title_sr": "Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша",
+    "title_latn": "Pozorišni pregled: Predstave za đake. — Repertoar i gosti. — Gejša",
+    "title_en": "Theatre Review: Performances for Schoolchildren. — Repertoire and Guest Artists. — The Geisha.",
+    "date_or_collection": "1901",
+    "chronology_year": 1901,
+    "chronology_label_sr": "1901",
+    "chronology_label_en": "1901",
+    "chronology_basis": "Original journal issue",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
+    "tier": "Theatre criticism; education and performance",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "kritika",
+    "type_sr": "Критика",
+    "type_en": "Criticism",
+    "acquisition_status": "full_text",
+    "status": "Complete original journal contribution; source transcription collated against the 1901 printed issue.",
+    "status_sr": "Целовит прилог из часописа; препис упоређен са штампаним издањем из 1901. године.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
+    "source_edition": "Драгомир М. Јанковић, Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша, Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 467–472.",
+    "edition_reference_sr": "Драгомир М. Јанковић, Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша, Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 467–472.",
+    "edition_reference_en": "Dragomir M. Janković, Theatre Review: Performances for Schoolchildren. — Repertoire and Guest Artists. — The Geisha, Serbian Literary Herald, vol. II, no. 6 (1901-06-16 printed date), pp.467–472.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
+    "raw_source_kind": "Acta transcription of exact historical journal witness",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain 1901 original by Dragomir M. Janković (1867–1942; some institutional sources record 1944). Both life+70 terms expired. Textual review only; no scan, melodies, score or lyrics are reproduced.",
+    "rights_sr": "Јавни домен: оригинални чланак штампан 1901. Аутор Драгомир М. Јанковић (1867–1942, понегде 1944); Народно позориште: https://www.narodnopozoriste.rs/media/documents/dnevneliste/2582/lista/laza_i_paralaza_28._decembar_2017.pdf#page=2 ; Театрон, https://mpus.org.rs/wp-content/uploads/2016/10/Teatron-174-175.pdf#page=42 . Објављује се само текстуални препис историјске критике, не репродукција скена или музике.",
+    "reading_scope": "Complete signed theatre review of education, repertoire, guest performances and The Geisha as a single Acta contribution; exact same historical source and English files. All headings, paragraphs and final signature. Textual criticism, no score, melodies or lyrics.",
+    "reading_scope_sr": "Цео потписани позоришни приказ, представе за ђаке, репертоар, гости и Гејша као један прилог из Acta; потпуно исти извор и превод. Сви наслови, пасуси и завршни потпис. Текстуална критика, без партитуре, мелодије или стихова.",
+    "filename": "corpus/sr/T572.txt",
+    "sr_path": "corpus/sr/T572.txt",
+    "en_path": "corpus/en/T572.txt",
+    "words": 1664,
+    "chars": 9484,
+    "bytes": 17107,
+    "sha256": "7922983faf864ed720fd73e80c798404d8763cea0f48d8042f75851363ae5d51",
+    "source_sha256": "7922983faf864ed720fd73e80c798404d8763cea0f48d8042f75851363ae5d51",
+    "translation_source_sha256": "7922983faf864ed720fd73e80c798404d8763cea0f48d8042f75851363ae5d51",
+    "translation_sha256": "3dedd9f1e08e5d341cb7e03f596189571bc093f1da3aab7436128a1339ca489e",
+    "en_sha256": "3dedd9f1e08e5d341cb7e03f596189571bc093f1da3aab7436128a1339ca489e",
+    "original_language": "sr",
+    "translation_language": "en",
+    "translation_status": "complete",
+    "translation_attribution": "Complete machine translation by ChatGPT (2026), original Acta witness; not independently reviewed.",
+    "translation_attribution_sr": "Целовит машински превод са изворног издања у Acta (ChatGPT, 2026); без независне провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n9/mode/1up",
+    "edition_additional_urls": [
+      {
+        "url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-06-116",
+        "label_sr": "Acta — исти изворни прилог",
+        "label_en": "Acta — same source contribution"
+      },
+      {
+        "url": "https://mpus.org.rs/wp-content/uploads/2016/10/Teatron-174-175.pdf#page=42",
+        "label_sr": "Театрон — аутор",
+        "label_en": "Teatron — author"
+      }
+    ],
+    "acta_id": "skg-1901-02-06-116",
+    "acta_reader_url": "https://serbian-literature.github.io/acta/#prilog/skg-1901-02-06-116",
+    "source_dossier_url": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-06-116",
+    "canonical_candidate_id": "acta:skg-1901-02-06-116",
+    "related_editions": [],
+    "source_actual_pages": [
+      467,
+      468,
+      469,
+      470,
+      471,
+      472
+    ],
+    "source_printed_date": "1901-06-16",
+    "source_date_basis": "printed date; not calendar-converted",
+    "acta_source_sha256": "7922983faf864ed720fd73e80c798404d8763cea0f48d8042f75851363ae5d51",
+    "acta_translation_sha256": "3dedd9f1e08e5d341cb7e03f596189571bc093f1da3aab7436128a1339ca489e",
+    "source_notes_count": 0,
+    "notes_sr": [
+      {
+        "term": "Meilhac Мајлах?",
+        "note": "Аутор намерно наводи погрешне изговоре имена француског писца Анрија Мелака као примере позоришних грешака; облик из штампе је сачуван."
+      },
+      {
+        "term": "он се зове Џонс, а не Џон",
+        "note": "Реч је о композитору Сиднију Џонсу (Sidney Jones). Приказ је критички текст о оперети; не преноси партитуру, мелодију, ни стихове из оперете."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Meilhac as Majlah",
+        "note": "The critic intentionally cites mispronunciations of the French playwright Henri Meilhac’s name as examples of theatre errors; the printed forms are retained."
+      },
+      {
+        "term": "his surname is Jones, not John",
+        "note": "The reference is to the composer Sidney Jones. This is a prose review, not a reproduction of the operetta’s score, melody, or lyrics."
+      }
+    ],
+    "printed_signature": "Драгомир М. Јанковић.",
+    "printed_attribution": "Драг. М. Јанковића",
+    "attribution_evidence": "Штампани садржај, СКГ II, св. 6, и пун потпис Драгомир М. Јанковић на стр. 472.",
+    "author_authority_url": "https://mpus.org.rs/wp-content/uploads/2016/10/Teatron-174-175.pdf#page=42",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n479/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n480/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n481/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n482/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n483/mode/1up"
+    ]
   }
 ]
