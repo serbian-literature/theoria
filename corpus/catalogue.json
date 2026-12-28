@@ -73491,5 +73491,133 @@
     "author_authority_url": "https://dev.ikum.org.rs/novost.php?id=416&lang=sr",
     "author_life_dates_note": "Printed TOC n8 and signature p397 identify Uroš Petrović; Institute of Literature and Arts confirms 1880–1915.",
     "printed_signature": "Урош Петровић."
+  },
+  {
+    "id": "T578",
+    "author_sr": "Манојло В. Смиљанић",
+    "author_latn": "Manojlo V. Smiljanić",
+    "birth": 1869,
+    "death": 1906,
+    "title_sr": "Свадбени и погребни обичаји на селу у Горњој Херцеговини Томе А. Братића (приказ)",
+    "title_latn": "Svadbeni i pogrebni običaji na selu u Gornjoj Hercegovini Tome A. Bratića (prikaz)",
+    "title_en": "Wedding and Funeral Customs in Villages in Upper Herzegovina by Toma A. Bratić (Review)",
+    "date_or_collection": "1903",
+    "chronology_year": 1903,
+    "chronology_label_sr": "1903",
+    "chronology_label_en": "1903",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/629/mode/1up",
+    "tier": "Ethnography; customary life",
+    "category": "Ethnography",
+    "category_en": "Ethnography",
+    "category_latn": "Etnografija",
+    "category_sr": "Етнографија",
+    "type": "prikaz",
+    "type_sr": "Критички приказ",
+    "type_en": "Critical review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/629/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. IX, св. VIII (1903), стр. 629–631, Оцене и прикази; потпис Д-р М. В. Смиљанић.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. IX, св. VIII (1903), стр. 629–631, Оцене и прикази; потпис Д-р М. В. Смиљанић.",
+    "edition_reference_en": "Srpski književni glasnik, vol. IX, fascicle VIII (1903), pp. 629–631, Reviews; printed signature Д-р М. В. Смиљанић.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/629/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/629/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain authorial review first published 1903 (reviewer d. 1906; reviewed author Bratić d. 1929, National Library of Serbia). Independent transcription and translation of review only; no scan image redistribution.",
+    "rights_sr": "Приказ из 1903. у јавном домену (аутор приказа умро 1906; Братић 1929, Народна библиотека Србије). Самостални препис и превод само приказа, без преношења снимака.",
+    "reading_scope": "Entire independently headed review, all paragraphs, one source footnote and signature. Ends p. 631; p. 632 begins adjacent notes.",
+    "reading_scope_sr": "Целовит засебно насловљен приказ, сви пасуси, једна изворна фуснота и потпис. Завршава се на стр. 631; стр. 632 почињу суседне белешке.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/629/mode/1up",
+    "filename": "corpus/sr/T578.txt",
+    "sr_path": "corpus/sr/T578.txt",
+    "en_path": "corpus/en/T578.txt",
+    "words": 840,
+    "chars": 5005,
+    "bytes": 9067,
+    "sha256": "e3d7a53e3072fc2269f300bef871dcafc4dc6b12a967ea26adcc6718812977e5",
+    "source_sha256": "e3d7a53e3072fc2269f300bef871dcafc4dc6b12a967ea26adcc6718812977e5",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Д-р М. В. Смиљанић",
+        "note": "Потпис и садржај књиге (n10) утврђују аутора приказа, не аутора приказаног рада."
+      },
+      {
+        "term": "примитивни и патријархални облици",
+        "note": "Историјски етнографски ставови и појмови из 1903, укључујући ауторову еволуционистичку хипотезу о брачним обичајима; не представљају савремена антрополошка сазнања нити препоруку принуде или присилног брака."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Dr. M. V. Smiljanić",
+        "note": "Printed signature and volume contents (n10) identify the reviewer, not the reviewed author."
+      },
+      {
+        "term": "primitive and patriarchal forms",
+        "note": "Historical ethnographic terminology and the reviewer’s 1903 evolutionary hypothesis about marriage customs, not modern anthropological findings or endorsement of coercion or forced marriage."
+      },
+      {
+        "term": "first visit (prvotoča)",
+        "note": "Regional wedding term preserved in the original spelling; translation is approximate."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1903-09-629-t578",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      629,
+      630,
+      631
+    ],
+    "translation_sha256": "5ab7c8e87fd3ae74289690ec3d8784a57a5faa837d5d8287033c6fbe193c48ed",
+    "en_sha256": "5ab7c8e87fd3ae74289690ec3d8784a57a5faa837d5d8287033c6fbe193c48ed",
+    "translation_source_sha256": "e3d7a53e3072fc2269f300bef871dcafc4dc6b12a967ea26adcc6718812977e5",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct ChatGPT machine translation (2026), from manually scan-collated Serbian text, including original footnote. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод ChatGPT (2026) са српског текста упоређеног са штампом, укључујући изворну фусноту. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/629/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/630/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/631/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/n10/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig09beoguoft/page/632/mode/1up",
+      "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_5CACAB54E59D41D96E7A42746BE53B08",
+      "https://folkloristics.org/arhiva/2016/bibliografija-casopisa-karadzic.pdf#page=65"
+    ],
+    "sr_sha256": "e3d7a53e3072fc2269f300bef871dcafc4dc6b12a967ea26adcc6718812977e5",
+    "first_publication_year": 1903,
+    "page_range": "629–631",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 629,
+        "sha256": "2b1b44de7fa1530daf063725aed16ecd7b5b0a8b14be1747dd5a0e31f155d102"
+      },
+      {
+        "printed_page": 630,
+        "sha256": "237c87aee1f656e67226eb4f0ae95a6409e934b7e6a5b31d0a0c6053d2714a4a"
+      },
+      {
+        "printed_page": 631,
+        "sha256": "375dbf2da1712a09d4cf8f6b00d1f6c6cfdd1c540339d8412a142237684f552c"
+      }
+    ],
+    "source_title_variant": "Свадбени и погребни обичаји на селу у Горњој Херцеговини, приопћио Тома А. Братић.",
+    "printed_signature": "Д-р М. В. Смиљанић.",
+    "author_identity_status": "Full author name in printed contents n10 and signature, same established reviewer as T551.",
+    "reviewed_author_sr": "Тома А. Братић",
+    "reviewed_author": "Тома А. Братић / Toma A. Bratić",
+    "reviewed_title": "Свадбени и погребни обичаји на селу у Горњој Херцеговини"
   }
 ]
