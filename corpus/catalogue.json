@@ -73109,5 +73109,138 @@
     "author_authority_url": "https://www.maticasrpska.org.rs/stariSajt/biografije/tom03.pdf#page=55",
     "author_life_dates_note": "TOC n9 identifies Dr Voj. Ž. Đorđević; printed signature Dr V. Ž. Đorđević. Matica Srpska, Serbian Biographical Dictionary, volume III index, p55, lists the physician/teacher/writer, born Belgrade 27 February 1863, died Belgrade February 1928.",
     "printed_signature": "Др. В. Ж. Ђорђевић."
+  },
+  {
+    "id": "T571",
+    "author_sr": "Милан Грол",
+    "author_latn": "Milan Grol",
+    "birth": 1876,
+    "death": 1952,
+    "title_sr": "Под старост Бранислава Нушића (позоришни приказ)",
+    "title_latn": "Pod starost Branislava Nušića (pozorišni prikaz)",
+    "title_en": "In Old Age by Branislav Nušić (Theatre Review)",
+    "date_or_collection": "1903",
+    "chronology_year": 1903,
+    "chronology_label_sr": "1903",
+    "chronology_label_en": "1903",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
+    "tier": "Theatre criticism",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Позоришни приказ",
+    "type_en": "Theatre review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
+    "source_edition": "Српски књижевни гласник, књ. VIII, св. IV (1903), стр. 300–304, Позоришни преглед; потпис Милан Грол.",
+    "edition_reference_sr": "Српски књижевни гласник, књ. VIII, св. IV (1903), стр. 300–304, Позоришни преглед; потпис Милан Грол.",
+    "edition_reference_en": "Srpski književni glasnik, vol. VIII, fascicle IV (1903), pp. 300–304, Theatre Review; signed Milan Grol.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Original historical review published 1903, public domain (reviewer died 1952, reviewed playwright died 1938); independent transcription and translation, no scan image redistribution. Quoted parts of public-domain play reproduced only as integral passages in the historical review, not the separate complete play.",
+    "rights_sr": "Изворни историјски приказ из 1903. у јавном домену (аутор приказа умро 1952, приказани драмски писац 1938); самостални препис и превод, без преношења снимака. Цитирани одломци јавнодоменског комада само су саставни део приказа, не засебан целовит комад.",
+    "reading_scope": "Complete separately headed and signed theatre review, all prose and quoted dialogue pp. 300–304; adjacent review excluded.",
+    "reading_scope_sr": "Целовит засебно насловљен и потписан позоришни приказ, сви пасуси и цитирани дијалог стр. 300–304; суседни приказ искључен.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
+    "filename": "corpus/sr/T571.txt",
+    "sr_path": "corpus/sr/T571.txt",
+    "en_path": "corpus/en/T571.txt",
+    "words": 1219,
+    "chars": 7564,
+    "bytes": 13568,
+    "sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+    "source_sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "Милан Грол",
+        "note": "Пун потпис на стр. 304 и садржај (стр. V, n8) потврђују аутора приказа."
+      },
+      {
+        "term": "Под старост",
+        "note": "Цитирани дијалог је пренет у обиму у којем га је Грол навео, без дописивања делова из саме драме."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "Milan Grol",
+        "note": "Full signature on p. 304 and the table of contents (p. V, n8) confirm the reviewer."
+      },
+      {
+        "term": "In Old Age",
+        "note": "Dialogue has been translated only to the extent quoted in Grol’s review, not reconstructed from the play."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1903-08-300-t571",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      300,
+      301,
+      302,
+      303,
+      304
+    ],
+    "translation_sha256": "0ac9ada9116c971ac16ed8b12dd56734faf392d4f77caf626e3aef75bbff4881",
+    "en_sha256": "0ac9ada9116c971ac16ed8b12dd56734faf392d4f77caf626e3aef75bbff4881",
+    "translation_source_sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+    "translation_language": "en",
+    "translation_attribution": "Complete ChatGPT direct machine translation (2026) from manually scan-collated Serbian text; all historical dialogue quotations preserved within the review. No independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод ChatGPT (2026) са српског текста упоређеног са штампом; сви историјски цитати дијалога сачувани су у оквиру приказа. Без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/301/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/302/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/303/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/304/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig08beoguoft/page/n8/mode/1up"
+    ],
+    "sr_sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+    "first_publication_year": 1903,
+    "page_range": "300–304",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 300,
+        "sha256": "2c58a774c8c045d163593370eb6080a8f6317337bd6dc724ba63f8b1feb456c8"
+      },
+      {
+        "printed_page": 301,
+        "sha256": "6b74ce0cf15a02671b083b81ceca9e10aba174a3e42f96bf311685218f214c72"
+      },
+      {
+        "printed_page": 302,
+        "sha256": "802864402de254a805fd1f8e5836258c465e90de5840bf4e33c4f733b44f7c83"
+      },
+      {
+        "printed_page": 303,
+        "sha256": "76ac63a149d62025f39ca6b87aa17b75b4edd37c0fc8aca394b1ef1cf538280e"
+      },
+      {
+        "printed_page": 304,
+        "sha256": "962f8ef1136a84da2941b5ae632bf75889f07d852aeb5172017f55e952edb543"
+      }
+    ],
+    "source_title_variant": "Под старост, цртица у једном чину, од Бранислава Нушића.",
+    "printed_signature": "Милан Грол.",
+    "author_identity_status": "Full printed signature and issue contents confirm reviewer; same established author as T501/T503/T566.",
+    "reviewed_author_sr": "Бранислав Нушић",
+    "reviewed_author": "Бранислав Нушић / Branislav Nušić",
+    "reviewed_title": "Под старост"
   }
 ]
