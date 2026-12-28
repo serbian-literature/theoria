@@ -418,6 +418,24 @@
         "quote_en": "Imagination is every bit as real as any other function of the human brain, any other phenomenon in nature",
         "omitted_after_sr": true,
         "omitted_after_en": true
+      },
+      {
+        "work_id": "T508",
+        "quote_sr": "Код нас се још већином кубури да се како тако изнесе скелет драме, а оставља се гледаоцу да својом маштом допуни како уме оно што му је представа остала дужна.",
+        "quote_en": "Here, for the most part, the mere skeleton of a drama is still laboriously presented, and the spectator is left to use his imagination to supply as best he can what the performance has failed to provide.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-aed3cdb08e2420cc-1",
+        "source_path": "corpus/sr/T508.txt",
+        "source_sha256": "b4356d4087fedcd75ef8f2b2c34887e318557815c45835add907ba2961387a8e",
+        "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n390/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 379–384.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 19,
+        "source_end_line": 19,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dragomir M. Janković"
       }
     ]
   },
@@ -518,6 +536,24 @@
         "quote_en": "The core of the analogy between a rhythmic physiological phenomenon and the gentle motion of a pendulum consists in the oscillations of something about a definite mean state",
         "omitted_after_sr": true,
         "omitted_after_en": true
+      },
+      {
+        "work_id": "T394",
+        "quote_sr": "Тако исто и што је код винчанских идола глава деформисана има и код других народа своју аналогију.",
+        "quote_en": "Likewise, the deformation of the head in the Vinča idols has its analogy among other peoples.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-0c81ee0ac360407e-1",
+        "source_path": "corpus/sr/T394.txt",
+        "source_sha256": "704a5b4ab2b554405674c25b3b81b03610194125e6643f0e304c7f81e9af0d4a",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-2-godina-19271.pdf#page=45",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 2 (1927), стр. 43–54",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 45,
+        "source_end_line": 45,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Sima Trojanović"
       }
     ]
   },
@@ -544,6 +580,24 @@
         "work_id": "T108",
         "quote_sr": "Како је преведено, добро или рђаво, то се у њима обично не каже.",
         "quote_en": "Whether the translation is good or bad is not usually stated."
+      },
+      {
+        "work_id": "T031",
+        "quote_sr": "Часописи и листови најрадије и највише доносе преводе из француске књижевности.",
+        "quote_en": "Journals and newspapers most willingly and most frequently publish translations from French literature.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-888241c26453cd85-1",
+        "source_path": "corpus/sr_reading/T031.txt",
+        "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+        "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+        "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 2380,
+        "source_end_line": 2380,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -604,6 +658,24 @@
         "work_id": "T249",
         "quote_sr": "Пријатељство је прво основаније свега человеческога временога жи- вота и благоденствија.",
         "quote_en": "Friendship is the first foundation of all human temporal life and well-being."
+      },
+      {
+        "work_id": "T473",
+        "quote_sr": "За право пријатељство више је потребна једнака дубина и чистота осећања него једнака висина образовања.",
+        "quote_en": "True friendship requires equal depth and purity of feeling more than equal levels of education.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-25121f21bcf9c9de-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 269,
+        "source_end_line": 271,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
       }
     ]
   },
@@ -668,6 +740,24 @@
         "source_sha256_sr": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
         "paragraph_id_en": "p-fa1cf346ad39bfed-1",
         "source_sha256_en": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429"
+      },
+      {
+        "work_id": "T197",
+        "quote_sr": "Чак и политичка равноправност жене, ако би уколико би била остварена у данашњем друштву, мало би шта променила очајан ропски положај у коме се она данас у економском погледу налази.",
+        "quote_en": "Even women's political equality, if and insofar as it were achieved in present society, would do little to change the desperate condition of subjection in which women now find themselves economically.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-c4b715e3d1d32c0a-1",
+        "source_path": "corpus/sr/T197.txt",
+        "source_sha256": "6c8ee0d34e31ebd17a9c683db67c003e3c1a5a0b3f3a174ff70c4c498e39c409",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9E%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D1%92%D0%B5%D1%9A%D0%B5_%D0%B6%D0%B5%D0%BD%D0%B5",
+        "source_edition": "Радничке новине, бр. 109, 11. септембар 1910.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 15,
+        "source_end_line": 15,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
       }
     ]
   },
@@ -812,6 +902,24 @@
         "source_sha256_sr": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
         "paragraph_id_en": "p-8f494eb13d5476f0-1",
         "source_sha256_en": "19b5eccfba7d276157d2b3bedfa5c12cc594ba7d9f5ea31f51d8f3dfb34226a7"
+      },
+      {
+        "work_id": "T426",
+        "quote_sr": "Грчка, Ренесансе, модерно доба нарочито 19-ти век дали су импулсе, из којих се родили нови погледи и методи истраживања.",
+        "quote_en": "Greece, the Renaissance, and the modern age, especially the nineteenth century, provided impulses from which new views and methods of research were born.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-0e544bc7f2f24175-1",
+        "source_path": "corpus/sr/T426.txt",
+        "source_sha256": "11843e98b47f20bd45070042e74f9092efc7f73f9e32acb486fa4516c57ad3ef",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B-%D0%A0%D0%B0%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%A7%D0%BB%D0%B0%D0%BD%D1%86%D0%B8-%D0%B8%D0%B7-%D0%9D%D0%B0%D1%83%D0%BA%D0%B5-%D0%B8-%D0%A4%D0%B8%D0%BB%D0%BE%D0%B7%D0%BE%D1%84%D0%B8%D1%98%D0%B5.pdf",
+        "source_edition": "Коста Стојановић, Расправе и чланци из науке и филозофије, Београд: Издавачка књижарница Напредак, 1922, стр. 7–11",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 15,
+        "source_end_line": 15,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Kosta Stojanović"
       }
     ]
   },
@@ -828,6 +936,24 @@
         "source_sha256_sr": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
         "paragraph_id_en": "p-dc337c3bab2acaf0-1",
         "source_sha256_en": "19b5eccfba7d276157d2b3bedfa5c12cc594ba7d9f5ea31f51d8f3dfb34226a7"
+      },
+      {
+        "work_id": "T227",
+        "quote_sr": "Зло, то су екцеси индивидуализма, то је што се немилице згазило велико начело људске солидарности, које је смисао и задатак заједнице, без којега друштво не може и не треба да постоји.",
+        "quote_en": "The evil lies in the excesses of individualism, in the ruthless trampling of the great principle of human solidarity, which is the meaning and purpose of community and without which society neither can nor ought to exist.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-213f5550d0726621-1",
+        "source_path": "corpus/sr_reading/T227.txt",
+        "source_sha256": "3245b6d59547391777b2e410b2dd25b02ff27405a4606b401d2d2ef4b185595c",
+        "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
+        "source_edition": "Pisci i knjige VIII, 1926, str. 164–177.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 33,
+        "source_end_line": 33,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -997,6 +1123,24 @@
         "source_sha256_sr": "00f228f67723472d7bcbbe6193b3d0ac324a90f01c42eb4217b1979077b6f3ea",
         "paragraph_id_en": "p-35a0b2af5b6e8fca-1",
         "source_sha256_en": "ee8bbaf9276acf44e4b0f93747ece615ef40986030e2b28aa7f18e2c18fa0945"
+      },
+      {
+        "work_id": "T422",
+        "quote_sr": "Са муниципалном аутономијом упородо иде и већа слобода удруживања, зборова.",
+        "quote_en": "Greater freedom of association and of assembly goes hand in hand with municipal autonomy.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-6a5ad349df24f0eb-1",
+        "source_path": "corpus/sr/T422.txt",
+        "source_sha256": "077417c26f2c15cff95b2bd35dc6a290098b49b2caefed30e1af229f6a2b2382",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/147864",
+        "source_edition": "Светозар Милетић, „Основа програма за србску либерално-опозиционо странку“, Застава, год. IV, бр. 3 (5. јануар 1869) и бр. 4 (8. јануар 1869).",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 43,
+        "source_end_line": 43,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Miletić"
       }
     ]
   },
@@ -1185,6 +1329,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
+      },
+      {
+        "work_id": "T361",
+        "quote_sr": "И увјерени смо да би така једна антологија новинарских и публицистичких радова Бјелановићевих много допринијела да се одржи у живљој успомени његова личност код будућих нараштаја.",
+        "quote_en": "We are convinced that such an anthology of Bjelanović's journalistic and political writings would do much to keep his personality alive in the memory of future generations.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-6a26c868466bbe42-1",
+        "source_path": "corpus/sr/T361.txt",
+        "source_sha256": "055106477ade85a15c5b14794673970c935596911e7968b424a98182e9e44eb5",
+        "source_url": "https://rastko.rs/rastko-bo/umetnost/mcar-bjelanovic.html",
+        "source_edition": "Марко Цар, Матица српска у Дубровнику, књ. 2, 1911.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 258,
+        "source_end_line": 258,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Marko Car"
       }
     ]
   },
@@ -1209,6 +1371,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
+      },
+      {
+        "work_id": "T009",
+        "quote_sr": "Сувремени романи и драме првих песника европских не личе нимало на велике песничке производе пређашњих доба; у данашњим песничким производима огледа се сувремена друштвена наука; песнички облик постао је нешто сасвим споредно а главно је пропаганда оних мисли што их је израдила данашња наука.",
+        "quote_en": "Modern novels and plays by the leading European poets bear no resemblance to the great poetic works of earlier ages; contemporary social science is reflected in today's poetic works; poetic form has become something quite secondary, while the chief thing is the dissemination of the ideas developed by contemporary science.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-f9d2383e7fa212fc-1",
+        "source_path": "corpus/sr/T009.txt",
+        "source_sha256": "cc47af8cd638625db116388bdbcb1480fb520f8eecd8f9ca525735bd278c6528",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B5%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82_%D1%83_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B8%D1%98%D0%B8",
+        "source_edition": "Матица, 31. мај 1870. Број 15. Година пета, стр. 344-348.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 3,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Marković"
       }
     ]
   },
@@ -1320,6 +1500,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
+      },
+      {
+        "work_id": "T473",
+        "quote_sr": "Пословице стоје према баснама као данашња слова према некадашњим сликама.",
+        "quote_en": "Proverbs stand in relation to fables as present-day letters do to pictures of the past.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-9384475ea96eb1aa-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 282,
+        "source_end_line": 283,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
       }
     ]
   },
@@ -1344,6 +1542,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Mihailo Petrović Alas"
+      },
+      {
+        "work_id": "T410",
+        "quote_sr": "Уопште, Фалта је врло мало симпатисао са оним сликарима, који су у својим радовима износили идејалне особе и алегорије.",
+        "quote_en": "Falta generally had little sympathy for painters who introduced idealized figures and allegories into their works.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-0358ff2c1d382c87-1",
+        "source_path": "corpus/sr/T410.txt",
+        "source_sha256": "180083c627f2a47250847a66e8480e0bc42a849ba02bf0522f54866cd085fbb7",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/135677",
+        "source_edition": "Павле Лагарић, Јосиф Фалта. Бранково коло, год. II, бр. 15, 1896, стр. 473–475.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 13,
+        "source_end_line": 13,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Pavle Lagarić"
       }
     ]
   },
@@ -1368,6 +1584,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Mihailo Petrović Alas"
+      },
+      {
+        "work_id": "T367",
+        "quote_sr": "У гласу и творби речи, у нагласку и равномерној благогласности (ритму), у простом изразу и пренесеном смислу (метафори), у облику и обрту мисли, и у вези мисли ставља се пред спољашње чуло, да је можеш чути и осетити, чиста, унутрашња, будући духовна копија поједине особе, племена и народа.",
+        "quote_en": "In the sound and formation of words, in accent and regular euphony (rhythm), in plain expression and figurative meaning (metaphor), in the shape and turn of thought, and in the connection of thoughts, there is presented to the external sense, so that you can hear and feel it, the pure inner, spiritual counterpart of the individual, tribe and nation.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-4ba017f5cc08a265-1",
+        "source_path": "corpus/sr/T367.txt",
+        "source_sha256": "c08bb064317737c2077e004c6a6cf45279dc968ea20bc4280d7cab2a307da096",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49518",
+        "source_edition": "Јован Бошковић, Просветни гласник, 1887; О српском језику: скупљени списи, св. II, Београд, 1888, стр. 199–259.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 119,
+        "source_end_line": 119,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Bošković"
       }
     ]
   },
@@ -1392,6 +1626,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Vuk Stefanović Karadžić"
+      },
+      {
+        "work_id": "T279",
+        "quote_sr": "Претварање људи у животиње — један од честих мотива у народним приповеткама и скаскама!",
+        "quote_en": "The transformation of people into animals is one of the frequent motifs in folktales and legends!",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-29378310273b2264-1",
+        "source_path": "corpus/sr/T279.txt",
+        "source_sha256": "b8fac5e3586e4ead6658559882e6d14e02e5ce9072d5b995cc8b5a977b286d4c",
+        "source_url": "https://etno.pmf.ukim.mk/omp/index.php/drear/catalog/book/302",
+        "source_edition": "Studije iz religije i folklora, Srpski etnografski zbornik XXXI, Beograd, 1924, str. 150–156, 178.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 27,
+        "source_end_line": 27,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Veselin Čajkanović"
       }
     ]
   },
@@ -1542,6 +1794,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
+      },
+      {
+        "work_id": "T116",
+        "quote_sr": "Књига Алексе Шантића није за навођење: она је за читање.",
+        "quote_en": "Aleksa Šantić's book is not meant to be quoted: it is meant to be read.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-2879054481c5b099-1",
+        "source_path": "corpus/sr/T116.txt",
+        "source_sha256": "b959251134d9966a6b38fc2d216a5ff6717036115ba766c81f951ba0c88e1ec4",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B%D0%B0",
+        "source_edition": "Српски књижевни гласник, 16. новембар 1911. Књига XXVII, Број 10. Стр. 784-785.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 9,
+        "source_end_line": 9,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -1590,6 +1860,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
+      },
+      {
+        "work_id": "T031",
+        "quote_sr": "Гвоздене вериге сиромаштва и скудости нису кадре биле свезати руке његове, да он за опште добро што не пише.",
+        "quote_en": "The iron chains of poverty and want could not bind his hands so as to prevent him from writing something for the common good.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-a0729fdf03af263d-1",
+        "source_path": "corpus/sr_reading/T031.txt",
+        "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+        "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+        "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 366,
+        "source_end_line": 366,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -1701,6 +1989,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
+      },
+      {
+        "work_id": "T292",
+        "quote_sr": "Они су радничка класа која издржава својим радом државну машинерију.",
+        "quote_en": "They are the working class that maintains the machinery of the state by its labour.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-5053ad48f91aed7c-1",
+        "source_path": "corpus/sr_reading/T292.txt",
+        "source_sha256": "0351c54035c8f287387a4a77b74bbac9febddf1829b3e4ff95449d45355f4f43",
+        "source_url": "https://novi.uciteljneznalica.org/PDF/arhiva%20autora/318_Markovic%20Svetozar%20Celokupna%20dela%20VIII%20Narodna%20Knjiga%201987.pdf",
+        "source_edition": "Svetozar Marković, Srbija na istoku (Novi Sad: Srpska narodna zadružna štamparija, 1872); Celokupna dela, knj. VIII (Beograd: Narodna knjiga, 1987), str. 3–97.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 44,
+        "source_end_line": 44,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Marković"
       }
     ]
   },
@@ -1827,6 +2133,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
+      },
+      {
+        "work_id": "T384",
+        "quote_sr": "Југословенска Демократска Лига радиће на решењу аграрног питања, не само у смислу уклањања последњих остатака феудалног стања, но и једне опште рационалне привредне политике.",
+        "quote_en": "The Yugoslav Democratic League will work to resolve the agrarian question not merely by eliminating the last remnants of the feudal system, but through a general rational economic policy.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-c75175eb1005ce21-1",
+        "source_path": "corpus/sr_reading/T384.txt",
+        "source_sha256": "482b2568c59fcc0e31c569f9462daf8de63f553552237c418cd02533a3f98f74",
+        "source_url": "https://archive.org/details/govoriilanci0000cvij",
+        "source_edition": "Јован Цвијић, Југословенска Демократска Лига, Женева, јануар 1919; прештампано у Говори и чланци, књ. IV, Напредак, Београд, 1923, стр. 168–174. Из списа: Југословенска Демократска Лига. Женева, јануар 1919.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 29,
+        "source_end_line": 29,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
       }
     ]
   },
@@ -1851,6 +2175,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
+      },
+      {
+        "work_id": "T345",
+        "quote_sr": "Највећи број сеоскога становништва и сада чине кметови, који немају нимало своје земље.",
+        "quote_en": "The greater part of the rural population still consists of tenant peasants who own no land of their own.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-3f252464476abca9-1",
+        "source_path": "corpus/sr/T345.txt",
+        "source_sha256": "22202eab63c40ada86ddfd0d459ce7acb9a4bc97bec205ecac27c0dbfc9e0ed9",
+        "source_url": "https://rastko.rs/antropologija/cvijic/govori-clanci/jcvijic-aneksija_c.html",
+        "source_edition": "Јован Цвијић, Анексија Босне и Херцеговине и српско питање, 1908; Сабрана дела, књ. 3 (том I), Говори и чланци, 1987.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 89,
+        "source_end_line": 89,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
       }
     ]
   },
@@ -1962,6 +2304,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Svetozar Miletić"
+      },
+      {
+        "work_id": "T471",
+        "quote_sr": "Наше доба карактерише се цртом свога индивидуализма и либерализма, оно је вијек жудње за јачином и пуноћом сопственог, појединачког живота, наша умјетност у основи је умјетност себе, личности, субјективности.",
+        "quote_en": "Our age is characterized by its individualism and liberalism; it is an age of longing for the strength and fullness of one's own individual life; our art is essentially the art of the self, of personality and subjectivity.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-a2d178c299fd164a-1",
+        "source_path": "corpus/sr/T471.txt",
+        "source_sha256": "04a1bb079be8ee3e8ab13bf858f1c71fa9dc7d078198e1739179d8ccce59fb21",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B23ACC13C096C0AC62D73D55CF57B785-1908-07-B019",
+        "source_edition": "Босанска вила, XXIII, бр. 19 (10. јул 1908), стр. 289–290; бр. 20 (20. јул 1908), стр. 305–307.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 11,
+        "source_end_line": 11,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Mitrinović"
       }
     ]
   },
@@ -1986,6 +2346,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Cvijić"
+      },
+      {
+        "work_id": "T191",
+        "quote_sr": "Најбујнију и најстручнију радну снагу, све оне раднике што су имали живота и смелости да се отисну у свет, Србија је својом политиком натерала на емиграцију.",
+        "quote_en": "By its own policy Serbia compelled its most vigorous and skilled labour force, all those workers with the energy and courage to go out into the world, to emigrate.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-d132423781d8e47b-1",
+        "source_path": "corpus/sr/T191.txt",
+        "source_sha256": "3746cca397c722a9c56df8a7a578a936e697a818aa5c534d255d97256693b6f9",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D1%83_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83",
+        "source_edition": "Димитрије Туцовић, За социјалну политику, Београд, 1909.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 51,
+        "source_end_line": 51,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
       }
     ]
   },
@@ -2208,6 +2586,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Veselin Čajkanović"
+      },
+      {
+        "work_id": "T379",
+        "quote_sr": "— У очи Божића прилагао се бадњак уз народне обреде, који се врше по јужним крајевима нашега народа.",
+        "quote_en": "On Christmas Eve the Yule log was laid on the fire with the folk rites practised in the southern regions of our people.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-0dcdb83eec528b92-1",
+        "source_path": "corpus/sr/T379.txt",
+        "source_sha256": "15537f6ffb64fb2ca02dccfe6ff48495d49135114189876baed11cac803151ef",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144396",
+        "source_edition": "Симо Матавуљ, Бока и Бокељи, Нови Сад: Матица српска, 1893.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 241,
+        "source_end_line": 241,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Simo Matavulj"
       }
     ]
   },
@@ -2256,6 +2652,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Veselin Čajkanović"
+      },
+      {
+        "work_id": "T390",
+        "quote_sr": "Ако умре кумче раскида се кумство: „било кумство па се развргло“.",
+        "quote_en": "If the godchild dies, the godparent relationship is dissolved: “there was godparenthood, but it came undone.”",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-6b1db5c8ab093042-1",
+        "source_path": "corpus/sr/T390.txt",
+        "source_sha256": "54b5c51c6d2314ca761abf11afcc04465ff65add9f5e8f13e3906c0f9a449263",
+        "source_url": "https://etnografskimuzej.rs/wp-content/uploads/Glasnik-Etnografskog-muzeja-u-Beogradu-knjiga-1-godina-19261.pdf#page=60",
+        "source_edition": "Гласник Етнографског музеја у Београду, књ. 1 (1926), стр. 57–67",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 19,
+        "source_end_line": 19,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Sima Trojanović"
       }
     ]
   },
@@ -2280,6 +2694,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
+      },
+      {
+        "work_id": "T052",
+        "quote_sr": "Кад не можемо прићи бескрајности помоћу бескрајно великог, ми јој приступамо помоћу бескрајно малог.",
+        "quote_en": "When we cannot approach infinity through the infinitely large, we approach it through the infinitely small.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-f083c132b123230c-1",
+        "source_path": "corpus/sr/T052.txt",
+        "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%B5%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B5_%D1%88%D0%BA%D0%BE%D0%BB%D0%B5",
+        "source_edition": "Прогрес: независан политички дневник, 22. септембар 1920. стр. 3-4. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3. | Прогрес: независан политички дневник, 17. октобар 1920. стр. 2-4. | Прогрес: независан политички дневник, 20. октобар 1920. стр. 2-3. | Прогрес: независан политички дневник, 24. септембар 1920. стр. 2-3.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 110,
+        "source_end_line": 110,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Stanislav Vinaver"
       }
     ]
   },
@@ -2706,6 +3138,24 @@
         "source_role": "serbian-translation",
         "original_language": "fr",
         "bibliographic_author": "Jovan Cvijić"
+      },
+      {
+        "work_id": "T458",
+        "quote_sr": "Бегово Поље лежи на силикатној каменој површини, са које је глечерска ерозија уклонила кречну масу.",
+        "quote_en": "Begovo Polje lies on a silicate rock surface from which glacial erosion removed the limestone mass.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-9a85a8146398d8f2-1",
+        "source_path": "corpus/sr/T458.txt",
+        "source_sha256": "21897ce9b88f779c72d89632bb0b23561a188ea5c7411906cb15427c4647e94a",
+        "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00057",
+        "source_edition": "Гласник Српског географског друштва, год. I, св. 1, март 1912, стр. 99–103",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 17,
+        "source_end_line": 17,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Nedeljko Košanin"
       }
     ]
   },
@@ -2769,6 +3219,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Žujović"
+      },
+      {
+        "work_id": "T362",
+        "quote_sr": "Највећи део тих насеља почиње из млађег каменог доба и траје све до првих векова око Христа.",
+        "quote_en": "Most of those settlements date from the Neolithic and continued into the first centuries around the time of Christ.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-ea74c4c796cfbd48-1",
+        "source_path": "corpus/sr/T362.txt",
+        "source_sha256": "34ca1edd024b740c93c16a5c2ccda743825711cbc4d4cd6c3b919ddb8b4a8fd1",
+        "source_url": "https://rastko.rs/rastko-bl/istorija/corovic/bih/vcorovic-bih-index.html",
+        "source_edition": "Владимир Ћоровић, Српска књижевна задруга, Београд, 1925; Сабрана дела, 1999.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 55,
+        "source_end_line": 55,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Vladimir Ćorović"
       }
     ]
   },
@@ -2889,6 +3357,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Anica Savić Rebac"
+      },
+      {
+        "work_id": "T379",
+        "quote_sr": "У приступу помену перашке бугарштице, које је скупио Богишић из старих рукописа, али оне и данас већином трају у памћењу старе чељади.",
+        "quote_en": "In the introduction he mentioned the Perast bugarštica ballads, which Bogišić collected from old manuscripts; most of them, however, still survive in the memory of the older inhabitants today.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-2c527b262f40dca4-1",
+        "source_path": "corpus/sr/T379.txt",
+        "source_sha256": "15537f6ffb64fb2ca02dccfe6ff48495d49135114189876baed11cac803151ef",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144396",
+        "source_edition": "Симо Матавуљ, Бока и Бокељи, Нови Сад: Матица српска, 1893.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 93,
+        "source_end_line": 93,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Simo Matavulj"
       }
     ]
   },
@@ -2937,6 +3423,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
+      },
+      {
+        "work_id": "T034",
+        "quote_sr": "Поставити питање и признати у исти мах своје, можда, тренутно незнање већ је први сигуран корак на путу сазнања.",
+        "quote_en": "To ask the question and at the same time admit our perhaps momentary ignorance is already the first sure step on the road to knowledge.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-1381ccc91e9447cc-1",
+        "source_path": "corpus/sr_reading/T034.txt",
+        "source_sha256": "648172e886c813a46bc3e69d94f76c4123be2036acc17cc158632a798c75237d",
+        "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft",
+        "source_edition": "Srpski književni glasnik V, br. 3 i 4, 1. i 16. februar 1902, str. 208–213, 290–298.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 57,
+        "source_end_line": 57,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -2985,6 +3489,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Pavle Čubrović"
+      },
+      {
+        "work_id": "T227",
+        "quote_sr": "Земљорадничке задруге то покушавају, оне хоће да одрже сељачки сталеж јефтиним кредитом и заједничком куповином машина и продајом производа, искључујући при томе пропале и задужене сељаке, баш оне којима је помоћ најпотребнија.",
+        "quote_en": "Agricultural cooperatives are trying to do this: they seek to maintain the peasantry through cheap credit, joint purchase of machinery and joint sale of produce, while excluding ruined and indebted peasants, precisely those who need help most.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-5e48772588eaab94-1",
+        "source_path": "corpus/sr_reading/T227.txt",
+        "source_sha256": "3245b6d59547391777b2e410b2dd25b02ff27405a4606b401d2d2ef4b185595c",
+        "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-viii",
+        "source_edition": "Pisci i knjige VIII, 1926, str. 164–177.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 41,
+        "source_end_line": 41,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -3009,6 +3531,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
+      },
+      {
+        "work_id": "T009",
+        "quote_sr": "Лиризам ишчезава све више и више и наместо њега се јавља критично разматрање сувременог друштва са свима његовим потребама.",
+        "quote_en": "Lyricism is disappearing more and more, and in its place a critical consideration of contemporary society with all its needs is emerging.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-f9d2383e7fa212fc-1",
+        "source_path": "corpus/sr/T009.txt",
+        "source_sha256": "cc47af8cd638625db116388bdbcb1480fb520f8eecd8f9ca525735bd278c6528",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B5%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82_%D1%83_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B8%D1%98%D0%B8",
+        "source_edition": "Матица, 31. мај 1870. Број 15. Година пета, стр. 344-348.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 3,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetozar Marković"
       }
     ]
   },
@@ -3033,6 +3573,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
+      },
+      {
+        "work_id": "T031",
+        "quote_sr": "Од друге половине XVIII века из Енглеске се разнела љубав према старим народним баладама.",
+        "quote_en": "From the latter half of the eighteenth century, a love of old folk ballads spread from England.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-76e54b2c41269399-1",
+        "source_path": "corpus/sr_reading/T031.txt",
+        "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+        "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+        "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 1288,
+        "source_end_line": 1288,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -3057,6 +3615,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Skerlić"
+      },
+      {
+        "work_id": "T320",
+        "quote_sr": "Из четвртог пјевања Харач насилно искида неколико строфа и самовласно ствара наслов Олуја.",
+        "quote_en": "He forcibly tears several stanzas from the fourth canto of Harač and arbitrarily creates the title Oluja.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-9fd4f690a0006dfd-1",
+        "source_path": "corpus/sr/T320.txt",
+        "source_sha256": "506b8199b120242f3e3b4c8901f016843bf7d3030bd61d0ccee5d6724b8ad38d",
+        "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#2",
+        "source_edition": "Петар Кочић, „Наша пјесма“, Српска ријеч, год. I, бр. 176–178. Дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 80,
+        "source_end_line": 80,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
       }
     ]
   },
@@ -3081,6 +3657,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
+      },
+      {
+        "work_id": "T320",
+        "quote_sr": "Језик им је рђав, често пута ненародан, дикција бангава, сплетена, блиједа, без оне животне свјежине која тако топло и пријатно струји кроз народну лирику.",
+        "quote_en": "Their language is bad, often alien to the vernacular; the diction is clumsy, tangled and pale, without the vital freshness that runs so warmly and pleasantly through folk lyric verse.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-ffa6d42e4f7711f8-1",
+        "source_path": "corpus/sr/T320.txt",
+        "source_sha256": "506b8199b120242f3e3b4c8901f016843bf7d3030bd61d0ccee5d6724b8ad38d",
+        "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#2",
+        "source_edition": "Петар Кочић, „Наша пјесма“, Српска ријеч, год. I, бр. 176–178. Дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 52,
+        "source_end_line": 52,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
       }
     ]
   },
@@ -3105,6 +3699,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
+      },
+      {
+        "work_id": "T502",
+        "quote_sr": "Српски превод није добар; пишчева лепота стила, пријатна духовитост и кристална јасност у новом облику су много изгубиле.",
+        "quote_en": "The Serbian translation is not good: much of the writer's beauty of style, delightful wit and crystalline clarity has been lost in the new form.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-b78bce50aae876e7-1",
+        "source_path": "corpus/sr/T502.txt",
+        "source_sha256": "65b8dfacd1c7b974a306ef2cf0b03b5c64c8c99f23dd4dc702f82cec8e7ae8ff",
+        "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. IV, св. 1 (1901-10-01), стр. 79–80.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 7,
+        "source_end_line": 7,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Nedeljko Košanin"
       }
     ]
   },
@@ -3129,6 +3741,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Stanislav Vinaver"
+      },
+      {
+        "work_id": "T497",
+        "quote_sr": "Верност у превођењу тражи своје, слик своје, па ни ритам оригиналов није без неких захтева.",
+        "quote_en": "Fidelity in translation has its own demands, rhyme its own, and the rhythm of the original also makes certain demands.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-e649d84eb07e969e-1",
+        "source_path": "corpus/sr/T497.txt",
+        "source_sha256": "1b7eeed2e61341a5d314f08be8ec60c69d9ebf2249fac38318f21ce7b238d7cd",
+        "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. III, св. 5 (1901-09-01), стр. 397–400.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jeremija Živanović"
       }
     ]
   },
@@ -3153,6 +3783,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Stanislav Vinaver"
+      },
+      {
+        "work_id": "T392",
+        "quote_sr": "Веста је принцип виталитета и симбол комплетне домаће религије.",
+        "quote_en": "Vesta is the principle of vitality and the symbol of the whole domestic religion.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-54dde001f7138a81-1",
+        "source_path": "corpus/sr_reading/T392.txt",
+        "source_sha256": "d058078923caeb2527c5f3a95613fa59de2142fdecd8ba54ad99bdd7bd61d380",
+        "source_url": "https://www.etno-muzej.si/files/etnolog/pdf/Etnolog_1_1926_1927_trojanovic_mijacko.pdf#page=1",
+        "source_edition": "Etnolog, књ. 1 (1926–1927), стр. 68–73",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 25,
+        "source_end_line": 25,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Sima Trojanović"
       }
     ]
   },
@@ -3201,6 +3849,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Anica Savić Rebac"
+      },
+      {
+        "work_id": "T473",
+        "quote_sr": "Мржња и љубав су идеје срца, презирање и поштовање — осећања ума.",
+        "quote_en": "Hatred and love are ideas of the heart; contempt and respect are feelings of the mind.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-93681316808b7d22-1",
+        "source_path": "corpus/sr/T473.txt",
+        "source_sha256": "52b853be7cf11ddcc780f31b7db31107faf03cf15a62ca1b641f92235256674d",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1902-K001",
+        "source_edition": "Српски књижевни гласник, књ. V, св. 2 (16. јануар 1902), стр. 108–113; св. 3 (1. фебруар 1902), стр. 192–198; св. 4 (16. фебруар 1902), стр. 272–281.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 368,
+        "source_end_line": 369,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Božidar Knežević"
       }
     ]
   },
@@ -3273,6 +3939,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Marko Car"
+      },
+      {
+        "work_id": "T448",
+        "quote_sr": "дилетант, човек, који се о нечему бави из љубави к томе послу, без нарочите спреме и позива.",
+        "quote_en": "A dilettante is a person who occupies himself with something out of love for the task, without specialized training or vocation.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-5b5efe9b18e88d9d-1",
+        "source_path": "corpus/sr/T448.txt",
+        "source_sha256": "e9d8443eaeb64e434289c6e996def0ea01db5298b779707a33ec85c7d59405ff",
+        "source_url": "https://www.digitalna.resavskabiblioteka.rs/index.php/items/show/1019",
+        "source_edition": "Јован Жујовић, Камено доба. Београд: Српска књижевна задруга, 1893, 207 стр. Препис: Distributed Proofreaders Europe, пројекат Растко; обрада Никола Смоленски.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 1121,
+        "source_end_line": 1121,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Žujović"
       }
     ]
   },
@@ -3297,6 +3981,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Skerlić"
+      },
+      {
+        "work_id": "T484",
+        "quote_sr": "Пошто се другим својим приповеткама окретао сентименталном романтизму, овим нам наставља писца првих «Листића».",
+        "quote_en": "Having turned toward sentimental Romanticism in his other stories, in these he continues as the writer of the first Listići.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-59a3836f8adc9f84-1",
+        "source_path": "corpus/sr/T484.txt",
+        "source_sha256": "ec8122c53da36930432e8d8b88f1551f364fa29d4d03c2b8fc5e2abfd4224299",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n318/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. I, св. 4 (1901-03-16), стр. 311–315.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 25,
+        "source_end_line": 25,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Ljubomir Jovanović"
       }
     ]
   },
@@ -3321,6 +4023,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Bogdan Popović"
+      },
+      {
+        "work_id": "T036",
+        "quote_sr": "То је поезија Декаденције, оне која, по речима једног искреног песника њеног, тежи „рају блата” и која тражи „ново у поквареном”.",
+        "quote_en": "This is the poetry of Decadence, which, in the words of one of its sincere poets, seeks a “paradise of mud” and looks for “novelty in what is corrupt.”",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-3ac97bd52e6360ef-1",
+        "source_path": "corpus/sr/T036.txt",
+        "source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+        "source_edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 14,
+        "source_end_line": 14,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -3345,6 +4065,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Dučić"
+      },
+      {
+        "work_id": "T366",
+        "quote_sr": "Види се дакле, да говор херцеговачких Срба неје остао без утицаја на дубровачку књижевност у највећем јеку.",
+        "quote_en": "It is therefore evident that the speech of the Serbs of Herzegovina was not without influence on Dubrovnik literature at its very height.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-bb06e075760779c7-1",
+        "source_path": "corpus/sr/T366.txt",
+        "source_sha256": "8fd9258081ff5ba8e3eef8e4e72093423a29ecfc78ae3c740388186fa0c03b61",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/49517",
+        "source_edition": "Јован Бошковић, Гласник 29, 1871; О српском језику: скупљени списи, св. II, Београд, 1888, стр. 126–198.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 449,
+        "source_end_line": 449,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Bošković"
       }
     ]
   },
@@ -3369,6 +4107,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Dučić"
+      },
+      {
+        "work_id": "T326",
+        "quote_sr": "Тек у новије доба, кад је ступио у уредништво \"Отаџбине\", почела се наша књижевна публика са много симпатија интересовати његовим топлим и смиреним приповијеткама, које су излазиле у фељтону поменутог листа.",
+        "quote_en": "Only recently, when he joined the editorial staff of Otadžbina, did our literary public begin to take a warmly sympathetic interest in his gentle and serene stories, published in the feuilleton of that journal.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-685167e5f69c1add-1",
+        "source_path": "corpus/sr/T326.txt",
+        "source_sha256": "fd00acd94fa0990048d365ba2b67ec1b277f07013990f0261f1bd0a384d48c49",
+        "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#10",
+        "source_edition": "Петар Кочић, „Васо Кондић“, Босанска вила, год. XXIV, бр. 17–18; Српска ријеч, год. V, бр. 226. Дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
       }
     ]
   },
@@ -3633,6 +4389,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dositej Obradović"
+      },
+      {
+        "work_id": "T326",
+        "quote_sr": "Он је, што је главно за једно умјетничко дјело, уносио у своје књижевне радње много топлине, искрености, много срца и крви.",
+        "quote_en": "In his literary work he brought much warmth, sincerity, much heart and blood, which is the essential thing in a work of art.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-a05ce0bbfe45d1c8-1",
+        "source_path": "corpus/sr/T326.txt",
+        "source_sha256": "fd00acd94fa0990048d365ba2b67ec1b277f07013990f0261f1bd0a384d48c49",
+        "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#10",
+        "source_edition": "Петар Кочић, „Васо Кондић“, Босанска вила, год. XXIV, бр. 17–18; Српска ријеч, год. V, бр. 226. Дигитални препис: Пројекат Растко, Сабрана дјела, 2002.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 21,
+        "source_end_line": 21,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar Kočić"
       }
     ]
   },
@@ -3681,6 +4455,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Svetozar Marković"
+      },
+      {
+        "work_id": "T185",
+        "quote_sr": "Морамо признати, сестре моје, да је код нас у данашње време тај део васпитања, изображења и достојанства женскога врло забатаљен.",
+        "quote_en": "We must acknowledge, my sisters, that this aspect of women's upbringing, education and dignity is greatly neglected among us today.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-56653b62a17efa21-1",
+        "source_path": "corpus/sr/T185.txt",
+        "source_sha256": "c5713310cc758a275ef6b0230c0225dfe34bb5b73f7337013fe78ea38f8d64f8",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8%D0%BC_%D0%BC%D0%B0%D1%98%D0%BA%D0%B0%D0%BC%D0%B0",
+        "source_edition": "1871. Млада Србадија, 31. март, 10. април. Бр. 6. и 7. Година II, стр. 85-89; 100-105.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 179,
+        "source_end_line": 179,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Draga Dimitrijević Dejanović"
       }
     ]
   },
@@ -3729,6 +4521,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Božidar Knežević"
+      },
+      {
+        "work_id": "T476",
+        "quote_sr": "Он је дао све што човек може дати, и тиме задовољио велико морално начело о жртвовању личних интереса благостању целине.",
+        "quote_en": "He gave everything a person can give, thereby fulfilling the great moral principle of sacrificing personal interests for the welfare of the community.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-dd6a60efb631d54a-1",
+        "source_path": "corpus/sr/T476.txt",
+        "source_sha256": "5a6f11de810572d66720da9607dd73febae653a38e8d76c1358e414e4a3395bf",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n143/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. I, св. 2 (1901-02-16), стр. 136–137.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jaša M. Prodanović"
       }
     ]
   },
@@ -3753,6 +4563,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Božidar Knežević"
+      },
+      {
+        "work_id": "T474",
+        "quote_sr": "Свуда где год држава осећа дужност да каже своју реч, видимо парламенат и круну у заједничкој сарадњи, а задахнуте истинском вољом за напредак и бољитак.",
+        "quote_en": "Wherever the state feels a duty to have its say, we see parliament and crown cooperating, animated by a genuine desire for progress and improvement.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-85bd7b2d2ff7cd18-1",
+        "source_path": "corpus/sr/T474.txt",
+        "source_sha256": "ce7c19ba415e2e36ed7bb6aa4e670ca321e097976f3fdd93244334656432df5b",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n56/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. I, св. 1 (1901-02-01), стр. 49–52.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dragoljub M. Pavlović"
       }
     ]
   },
@@ -3801,6 +4629,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
+      },
+      {
+        "work_id": "T287",
+        "quote_sr": "Тако и физиологија прелази у психологију и психологија зове у помоћ физиологију.",
+        "quote_en": "Thus physiology passes into psychology, and psychology calls upon physiology for help.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-64783de5460b1de6-1",
+        "source_path": "corpus/sr/T287.txt",
+        "source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
+        "source_url": "https://digital.bms.rs/ebiblioteka/publications/view/3547",
+        "source_edition": "Милан Кујунџић, Свет хармоније: читао као приступ к својим филозофијским предавањима у Великој школи, Београд: Државна штампарија, 1866, стр. 3–12.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 135,
+        "source_end_line": 135,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Milan Kujundžić Aberdar"
       }
     ]
   },
@@ -3825,6 +4671,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
+      },
+      {
+        "work_id": "T112",
+        "quote_sr": "То је вечита историја: илузија, дезилузија, непромењиво клаћење шеталице живота.",
+        "quote_en": "It is the eternal story: illusion, disillusion, the unchanging swing of life's pendulum.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-1eda19b7feb8dbe0-1",
+        "source_path": "corpus/sr/T112.txt",
+        "source_sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
+        "source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5%E2%80%9D_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%94%D1%83%D1%87%D0%B8%D1%9B%D0%B0",
+        "source_edition": "Летопис Матице српске, књига 210. Свеска VI. за годину 1901. У Новом Саду, у издању Матице српске, стр. 77—86.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 99,
+        "source_end_line": 99,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -3921,6 +4785,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Branislav Petronijević"
+      },
+      {
+        "work_id": "T171",
+        "quote_sr": "Наш писац не верује у бесмртност душе, али је убеђен у бесмртност духа, он проповеда култ и поезију мисли, откупљење душе мишљу.",
+        "quote_en": "Our writer does not believe in the immortality of the soul, but is convinced of the immortality of the spirit; he preaches the cult and poetry of thought, the redemption of the soul through thought.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-43d2f6af2dd2f3bf-1",
+        "source_path": "corpus/sr_reading/T171.txt",
+        "source_sha256": "9e04f7494e16b32ee4c472988d89cee38cf3e2a52d2b91e64b4f01cc3db4772f",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+        "source_edition": "Pisci i knjige I, 1907, str. 75–92; Srpski književni glasnik VI, br. 4/34, 16. jun 1902, str. 1016–1027 (uporedni izvor).",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 47,
+        "source_end_line": 47,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -3969,6 +4851,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Božidar Knežević"
+      },
+      {
+        "work_id": "T449",
+        "quote_sr": "Прости атоми припадају према томе Филозофији Природе и само се у овој могу применити на објашњење физикалних појава.",
+        "quote_en": "Thus simple atoms belong to the philosophy of nature, and only within it may they be applied to the explanation of physical phenomena.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-beda8aa6df1ff23b-1",
+        "source_path": "corpus/sr/T449.txt",
+        "source_sha256": "a475f9fc0733f7fe366a239f9b6cad6b71f8c5f609400917088e730fe1201fdd",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/08.pdf",
+        "source_edition": "Дело, год. XVI, књ. 59, св. 2 (мај), стр. 225–231 и књ. 61, св. 3 (децембар), стр. 430–434. Јавно предавање, 8. мај 1911.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 84,
+        "source_end_line": 84,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
       }
     ]
   },
@@ -3993,6 +4893,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
+      },
+      {
+        "work_id": "T456",
+        "quote_sr": "Свет мога опажања и свет спољних реалних ствари два су различна света.",
+        "quote_en": "The world of my perception and the world of external real things are two different worlds.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-b2b4096d86c6943e-1",
+        "source_path": "corpus/sr_reading/T456.txt",
+        "source_sha256": "85a27c28b7a29d92cf86a9323aabbe7c418b73af20dba4a1cfa07107ed413842",
+        "source_url": "https://digitalnabiblioteka.rs/wp-content/uploads/2020/11/Clanci-i-studije-S.pdf#page=11",
+        "source_edition": "Чланци и студије I, Панчево, Напредак, 1913, стр. 5–37; раније објављено у Босанској вили (према садржају збирке).",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
       }
     ]
   },
@@ -4017,6 +4935,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
+      },
+      {
+        "work_id": "T492",
+        "quote_sr": "Кинетичка је теорија етра с великим успехом примењена и на материју.",
+        "quote_en": "The kinetic theory of the ether has been applied with great success to matter as well.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-6b4e5b5f4e7172f3-1",
+        "source_path": "corpus/sr/T492.txt",
+        "source_sha256": "23ecdf9c0de895b0b57ff4277e74f7c9c13daae8e5a4ae63d1d90179d0c9bcac",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. I, св. 1 (1. фебруар 1901), стр. 57–61; св. 2 (16. фебруар 1901), стр. 150–154.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 11,
+        "source_end_line": 11,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetolik Radovanović"
       }
     ]
   },
@@ -4113,6 +5049,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Svetozar Miletić"
+      },
+      {
+        "work_id": "T031",
+        "quote_sr": "Његов рад значи велику ерупцију идеја у српском друштву, оснивање једне велике политичке странке у Србији и почетак једне нове књижевности.",
+        "quote_en": "His work represents a great eruption of ideas in Serbian society, the founding of a major political party in Serbia, and the beginning of a new literature.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-567d0f0b23f9fc38-1",
+        "source_path": "corpus/sr_reading/T031.txt",
+        "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+        "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+        "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 2266,
+        "source_end_line": 2266,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -4161,6 +5115,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
+      },
+      {
+        "work_id": "T509",
+        "quote_sr": "Нарочито су речите прикључене таблице, у којима су годишње и месечне плате чиновника са вишом (факултетском) спремом.",
+        "quote_en": "Particularly telling are the appended tables showing the annual and monthly salaries of civil servants with higher (university) education.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-5475a6eb0b68cff9-1",
+        "source_path": "corpus/sr/T509.txt",
+        "source_sha256": "145decc1d84ae62442ed80fa6d5c2f50a6b67c18115f78fc662787087aa32a15",
+        "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n86/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. IV, св. 1 (1901-10-01), стр. 75–79.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 5,
+        "source_end_line": 5,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Petar A. Tipa"
       }
     ]
   },
@@ -4185,6 +5157,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Svetozar Marković"
+      },
+      {
+        "work_id": "T357",
+        "quote_sr": "Босна је по њему сведена на обичну круновину, власт је остала у главном у рукама бирократије, а контрола сабора је непотпуна.",
+        "quote_en": "Under it Bosnia was reduced to an ordinary crownland; power remained chiefly in the hands of the bureaucracy, while parliamentary oversight was incomplete.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-029d98ea1a2f73f2-1",
+        "source_path": "corpus/sr/T357.txt",
+        "source_sha256": "ad8c619ec2078f6f8bbc565d95d042f0f9514089f1048e47b81034337b5887fe",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48904",
+        "source_edition": "Станоје Станојевић, Историја српскога народа, прво издање 1908; друго издање, Београд, Штампарија Доситије Обрадовић, 1910.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 3181,
+        "source_end_line": 3181,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Stanoje Stanojević"
       }
     ]
   },
@@ -4233,6 +5223,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
+      },
+      {
+        "work_id": "T278",
+        "quote_sr": "Поезија треба\nпрва да се жртвује у том одбацивању свега што\nније „хладна” наука, рад за народ, друштвена реформа, материална привреда.",
+        "quote_en": "Poetry must be the first to be sacrificed in the rejection of everything other than “cold” science, work for the people, social reform, and material economy.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-413be0b0d6f4ec3a-1",
+        "source_path": "corpus/sr/T278.txt",
+        "source_sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+        "source_edition": "Из књижевности IV, 1938, PDF str. 116–165.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 1191,
+        "source_end_line": 1222,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Pavle Popović"
       }
     ]
   },
@@ -4257,6 +5265,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Petar Kočić"
+      },
+      {
+        "work_id": "T269",
+        "quote_sr": "Између многих својих дела, Жил Симон написао је Школу (1864) у којој се речито заузимао за бесплатну и обавезну основну наставу.",
+        "quote_en": "Among his many works, Jules Simon wrote The School (1864), in which he eloquently championed free and compulsory primary education.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-a60ca157226c9d57-1",
+        "source_path": "corpus/sr_reading/T269.txt",
+        "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
+        "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+        "source_edition": "Павле Поповић, Из књижевности III, Београд, 1926, стр. 197–219; првобитно Српски књижевни гласник, н. с. IV, 16. септембра и 1. октобра 1921.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 67,
+        "source_end_line": 67,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Pavle Popović"
       }
     ]
   },
@@ -4377,6 +5403,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
+      },
+      {
+        "work_id": "T129",
+        "quote_sr": "Он се бојао да железнице не отворе врата страном\nкапитализму и поруше стари задружни живот.",
+        "quote_en": "He feared that the railways would open the door to foreign capitalism and destroy the old communal way of life.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-4d923028d9ca8b38-1",
+        "source_path": "corpus/sr/T129.txt",
+        "source_sha256": "04b5b595850dcdea6174f4e8b94ef7a45f5d89670181a4099fefebf43e7acdd7",
+        "source_url": "https://archive.org/details/SvetozarMarkovic",
+        "source_edition": "Internet Archive; digitalni snimak istorijskog štampanog izdanja.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 7797,
+        "source_end_line": 7804,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -4473,6 +5517,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Pavle Čubrović"
+      },
+      {
+        "work_id": "T481",
+        "quote_sr": "Оваквих позајмица, наравно, требало би да се Бугари брижљиво чувају, јер између позајмица и оних зајмова што се у приватним односима називају «зеленашким» постоји извесна сличност коју је немогуће превидети.",
+        "quote_en": "The Bulgarians should of course guard carefully against loans of this kind, for between those loans and the loans called “usurious” in private dealings there is a resemblance that cannot be overlooked.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-b302ce2148986139-1",
+        "source_path": "corpus/sr/T481.txt",
+        "source_sha256": "04778c2cf9871eef27336f50c67c214247a35c31dc877ac38fbfe6e014a25224",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n294/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. I, св. 4 (1901-03-16), стр. 287–290.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 15,
+        "source_end_line": 15,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Momčilo Ninčić"
       }
     ]
   },
@@ -4521,6 +5583,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Momčilo Ninčić"
+      },
+      {
+        "work_id": "T370",
+        "quote_sr": "Државни дуг је растао пет пута брже од државнога буџета.",
+        "quote_en": "The national debt grew five times faster than the state budget.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-392c4570643ef44a-1",
+        "source_path": "corpus/sr/T370.txt",
+        "source_sha256": "f226b4713e41e2679718f98511d8a09218f11008448c6b453298457667b94c34",
+        "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/146361",
+        "source_edition": "Димитрије Туцовић, Србија и Арбанија: један прилог критици завојевачке политике српске буржоазије, Београд, Нова штампарија Саве Раденковића и брата, 1914.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 331,
+        "source_end_line": 331,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Dimitrije Tucović"
       }
     ]
   },
@@ -4545,6 +5625,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Jovan Bošković"
+      },
+      {
+        "work_id": "T345",
+        "quote_sr": "За време царинског рата се показало да су извозу Србије и низ Дунав и према Солуну стављене насупрот знатне сметње.",
+        "quote_en": "During the tariff war it became clear that considerable obstacles were placed in the way of Serbian exports both down the Danube and toward Thessaloniki.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-f048388b7172f7a2-1",
+        "source_path": "corpus/sr/T345.txt",
+        "source_sha256": "22202eab63c40ada86ddfd0d459ce7acb9a4bc97bec205ecac27c0dbfc9e0ed9",
+        "source_url": "https://rastko.rs/antropologija/cvijic/govori-clanci/jcvijic-aneksija_c.html",
+        "source_edition": "Јован Цвијић, Анексија Босне и Херцеговине и српско питање, 1908; Сабрана дела, књ. 3 (том I), Говори и чланци, 1987.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 23,
+        "source_end_line": 23,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
       }
     ]
   },
@@ -4569,6 +5667,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Dimitrije Tucović"
+      },
+      {
+        "work_id": "T200",
+        "quote_sr": "Монополи су допуштени само онда када су у корист целине; забрана монополисања појединих грана људскога рада у корист једнога човека или неколицине, као што је случај са трустовима у Сједињеним Северо-Америчким Државама.",
+        "quote_en": "Monopolies are permissible only when they benefit the community; monopolization of individual branches of human labour for the benefit of one person or a few, as in the case of the trusts in the United States of North America, is to be prohibited.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-f4706c5a87a1fa29-1",
+        "source_path": "corpus/sr/T200.txt",
+        "source_sha256": "a2267f1a541a662f0efd9eb0da406e17f2ce24d39b4f0bb71f3fa4ef3b880f21",
+        "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%87%D0%B5%D0%BB%D0%BE_%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+        "source_edition": "Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 592—595. | Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 595—602. | Српски књижевни гласник, 16. април 1904. Књига XI, бр. 8. Стр. 602—607.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 53,
+        "source_end_line": 53,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -4593,6 +5709,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Tihomir Đorđević"
+      },
+      {
+        "work_id": "T450",
+        "quote_sr": "У секцијама ће се моћи нарочито култивисати туристичка географија, етнографија, и обичнији антропогеографски и фитогеографски рад.",
+        "quote_en": "In the sections, particular attention can be devoted to tourist geography, ethnography and the more general anthropogeographical and phytogeographical work.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-df93967718b9e1aa-1",
+        "source_path": "corpus/sr/T450.txt",
+        "source_sha256": "32c86ffd9567b1c6be26e247ae56e62419bc0fdb7d52a449be2731a7d0ee0693",
+        "source_url": "https://www.digitalna.nb.rs/wb/NBS/Periodika/SD_009D9BE9B60FF0ED17AA71C7413495B7/1912/b001?pageIndex=00008",
+        "source_edition": "Гласник Српског географског друштва, год. I, св. 1, март 1912, стр. 1–5",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 7,
+        "source_end_line": 7,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Cvijić"
       }
     ]
   },
@@ -4665,6 +5799,24 @@
         "source_role": "serbian-translation",
         "original_language": "en",
         "bibliographic_author": "Čedomilj Mijatović"
+      },
+      {
+        "work_id": "T392",
+        "quote_sr": "Они су се по народном предању бавили најрадије око огњишта у кући, крај ватре.",
+        "quote_en": "According to folk tradition, they preferred to work around the hearth in their homes, by the fire.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-02f0b595c343670c-1",
+        "source_path": "corpus/sr_reading/T392.txt",
+        "source_sha256": "d058078923caeb2527c5f3a95613fa59de2142fdecd8ba54ad99bdd7bd61d380",
+        "source_url": "https://www.etno-muzej.si/files/etnolog/pdf/Etnolog_1_1926_1927_trojanovic_mijacko.pdf#page=1",
+        "source_edition": "Etnolog, књ. 1 (1926–1927), стр. 68–73",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 27,
+        "source_end_line": 27,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Sima Trojanović"
       }
     ]
   },
@@ -4737,6 +5889,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Nikodim Milaš"
+      },
+      {
+        "work_id": "T031",
+        "quote_sr": "У чисто богословским разматрањима, где се служи библијским текстовима и црквеним канонима, Мушкатировић се служи старијим протестантским богословима и полемичарима, нарочито Швајцарцем Рудолфом Хоспинијаном, писцем са краја XVI века.",
+        "quote_en": "In purely theological discussions, where he makes use of biblical texts and church canons, Muškatirović relies on older Protestant theologians and polemicists, especially the Swiss Rudolf Hospinian, a writer of the late sixteenth century.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-ac5fedc56195fea6-1",
+        "source_path": "corpus/sr_reading/T031.txt",
+        "source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+        "source_url": "https://antikvarne-knjige.com/elektronskeknjige/assets/uploads/Ist_nov_srp_knjiz.pdf",
+        "source_edition": "Јован Скерлић, Историја нове српске књижевности, Београд, 1914, предговор и главни текст до стр. 486; Антологија српске књижевности, дигитални препис, стр. 8–404.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 552,
+        "source_end_line": 552,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Jovan Skerlić"
       }
     ]
   },
@@ -4809,6 +5979,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
+      },
+      {
+        "work_id": "T492",
+        "quote_sr": "Ова наука, која је дотле поглавито била наука о сили и кретању, постаје сада поглавито наука о раду или енергији.",
+        "quote_en": "This science, which until then was chiefly the science of force and motion, now became chiefly the science of work or energy.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-0b554b9030b7bcb0-1",
+        "source_path": "corpus/sr/T492.txt",
+        "source_sha256": "23ecdf9c0de895b0b57ff4277e74f7c9c13daae8e5a4ae63d1d90179d0c9bcac",
+        "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
+        "source_edition": "Српски књижевни гласник, књ. I, св. 1 (1. фебруар 1901), стр. 57–61; св. 2 (16. фебруар 1901), стр. 150–154.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 3,
+        "source_end_line": 3,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Svetolik Radovanović"
       }
     ]
   },
@@ -4833,6 +6021,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
+      },
+      {
+        "work_id": "T515",
+        "quote_sr": "Проналаском Нептуна не само да се показало, да ни Уран није последња планета Сунчаног система, него је доказана и велика теоријска вредност новије Астрономије, односно Небеске Механике.",
+        "quote_en": "The discovery of Neptune established not only that Uranus was not the last planet of the Solar System but also the great theoretical value of modern astronomy, or celestial mechanics.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-febb3d284a2c3535-1",
+        "source_path": "corpus/sr/T515.txt",
+        "source_sha256": "cd9c5026b30108449e3cf4f8dc07dd041800d1d76f053fc5061999cadd27c946",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/71.pdf",
+        "source_edition": "Branislav Petronijević, Uran, Neptun i Pluton, Vreme, 19, 20, 21 i 22. april 1930, str. 5 (rubrika Osvajanje Vasione).",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 23,
+        "source_end_line": 23,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
       }
     ]
   },
@@ -4881,6 +6087,24 @@
         "source_role": "original-serbian",
         "original_language": "sr",
         "bibliographic_author": "Kosta Stojanović"
+      },
+      {
+        "work_id": "T449",
+        "quote_sr": "Атом мора дакле бити апсолутно прост и недељив, једна материјална тачка.",
+        "quote_en": "The atom must therefore be absolutely simple and indivisible, a single material point.",
+        "quote_en_kind": "direct-excerpt-translation",
+        "quote_en_attribution": "ChatGPT; direct editorial translation of the exact Serbian excerpt; not an independently reviewed full-work quotation.",
+        "paragraph_id_sr": "p-ea1740811bde727e-1",
+        "source_path": "corpus/sr/T449.txt",
+        "source_sha256": "a475f9fc0733f7fe366a239f9b6cad6b71f8c5f609400917088e730fe1201fdd",
+        "source_url": "https://www.mi.sanu.ac.rs/novi_sajt/library/bpetronijevic/08.pdf",
+        "source_edition": "Дело, год. XVI, књ. 59, св. 2 (мај), стр. 225–231 и књ. 61, св. 3 (децембар), стр. 430–434. Јавно предавање, 8. мај 1911.",
+        "source_commit": "0adb0436a23cc44c2ad762150882251717b5bed9",
+        "source_start_line": 58,
+        "source_end_line": 58,
+        "source_role": "original-serbian",
+        "original_language": "sr",
+        "bibliographic_author": "Branislav Petronijević"
       }
     ]
   },
