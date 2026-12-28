@@ -71420,5 +71420,278 @@
     "reviewed_author_sr": "Јова Адамовић",
     "reviewed_author": "Јова Адамовић / Jova Adamović",
     "reviewed_title": "Привилегије Српског Народа у Угарској и рад Благовештенског Сабора (1902)"
+  },
+  {
+    "id": "T559",
+    "author_sr": "Светозар Ћоровић",
+    "author_latn": "Svetozar Ćorović",
+    "birth": 1875,
+    "death": 1919,
+    "title_sr": "Витропир од Адалберта Кузмановића (приказ)",
+    "title_latn": "Vitropir od Adalberta Kuzmanovića (prikaz)",
+    "title_en": "Vitropir (The Flighty One) by Adalbert Kuzmanović (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/783/mode/1up",
+    "tier": "Literary criticism; dramatic character and language",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/783/mode/1up",
+    "source_edition": "Светозар Ћоровић, Vitropir од Адалберта Кузмановића (приказ), Српски књижевни гласник, књ. VI, св. 2 (1902), стр. 783–787.",
+    "edition_reference_sr": "Светозар Ћоровић, Vitropir од Адалберта Кузмановића (приказ), Српски књижевни гласник, књ. VI, св. 2 (1902), стр. 783–787.",
+    "edition_reference_en": "Svetozar Ćorović, Vitropir by Adalbert Kuzmanović (Review), Serbian Literary Herald, vol. VI, issue 2 (1902), pp. 783–787.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/783/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/783/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original signed 1902 review by Svetozar Ćorović (1875–1919), including printed dialogue by Adalbert Kuzmanović (1863–1911) as cited in the review. Both life+70 terms expired; no scan or musical notation reproduced. Independent transcription.",
+    "rights_sr": "Јавнодоменски изворни потписани приказ из 1902, Светозар Ћоровић (1875–1919) и у приказу наведен дијалог Адалберта Кузмановића (1863–1911). Рокови права истекли; самостални препис без репродукције скена или нотног записа.",
+    "reading_scope": "Complete independent signed literary review, including full bibliographic heading, plot discussion, printed dialogue quotation and its internal omission line, all analysis, date and signature. Not the play itself. Its historical national and social attitudes are retained as the author’s views.",
+    "reading_scope_sr": "Цео засебни потписани књижевни приказ, библиографско заглавље, приказ радње, цитат дијалога са изворном линијом изостављања, сва анализа, место, година и потпис. Није сам комад. Историјски ауторови ставови задржани као његови.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/783/mode/1up",
+    "filename": "corpus/sr/T559.txt",
+    "sr_path": "corpus/sr/T559.txt",
+    "en_path": "corpus/en/T559.txt",
+    "words": 1369,
+    "chars": 7658,
+    "bytes": 13444,
+    "sha256": "d359357d4f545c50af65cd90ff4d4d01179719fd33a236be42265d86c20118d9",
+    "source_sha256": "d359357d4f545c50af65cd90ff4d4d01179719fd33a236be42265d86c20118d9",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "’двокат, ’потека",
+        "note": "Нестандардни облици које Ћоровић цитира и критикује. Мешовито писмо и необичан говор сачувани."
+      },
+      {
+        "term": "де-бе-ле но-оге",
+        "note": "Изворно растављање речи у наводу и линија тачака унутар дијалога задржани."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "’dvokat, ’poteka, Austurija, mirušt, dušnje mi",
+        "note": "The review quotes distorted forms; these are transliterations, not ordinary English: related to advokat (lawyer), apoteka (pharmacy), Austrija (Austria), German mir Wurst (I do not care) and the oath duše mi. Nobl is from German/French noble; uredni porez reverses the ordinary porezni ured (tax office). Dimije are traditional loose trousers."
+      },
+      {
+        "term": "fat, fat le-egs",
+        "note": "The original deliberately breaks words into syllables in quoted speech; the dotted omission line is in the printed review."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v6-783-corovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://hbl.lzmk.hr/clanak/kuzmanovic-adalbert",
+    "source_actual_pages": [
+      783,
+      784,
+      785,
+      786,
+      787
+    ],
+    "translation_sha256": "173b3117dd7bd8f177f74b68cfde4561f60f8969af7c4956fe9dc64f1dcd5d2e",
+    "en_sha256": "173b3117dd7bd8f177f74b68cfde4561f60f8969af7c4956fe9dc64f1dcd5d2e",
+    "translation_source_sha256": "d359357d4f545c50af65cd90ff4d4d01179719fd33a236be42265d86c20118d9",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/783/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/784/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/785/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/786/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/787/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://snp.org.rs/enciklopedija/?p=1689",
+      "https://hbl.lzmk.hr/clanak/kuzmanovic-adalbert",
+      "https://www.enciklopedija.hr/clanak/kuzmanovic-adalbert"
+    ],
+    "sr_sha256": "d359357d4f545c50af65cd90ff4d4d01179719fd33a236be42265d86c20118d9",
+    "first_publication_year": 1902,
+    "page_range": "783–787",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 783,
+        "sha256": "ff6ac61146d0e6c6e277ec62102f757e7beba251e57803e2fc6bfcbc8d5ab0cc"
+      },
+      {
+        "printed_page": 784,
+        "sha256": "c82df83522e40230a46f151b7e743c75d2e470173d27ee8e46bbc9e747d080d9"
+      },
+      {
+        "printed_page": 785,
+        "sha256": "fc2fd058af2aa8567af95412bd09d4ebf703e5903b84305f3c6b2ec4d44102d3"
+      },
+      {
+        "printed_page": 786,
+        "sha256": "121317ff24d27e77e3cea2aef54fd98eb279cc7748004d96c2524004aff34b41"
+      },
+      {
+        "printed_page": 787,
+        "sha256": "ae5173182c19fccaad1d74f3f193628acf43b7001ee426b12c79f1e7a2b1209a"
+      }
+    ],
+    "reviewed_author_sr": "Адалберт Кузмановић",
+    "source_title_variant": "Vitropir, slika iz Bosanskoga života u tri čina. s pjevanjem.",
+    "author_authority_url": "https://snp.org.rs/enciklopedija/?p=1689",
+    "author_life_dates_note": "Original signed Свет. Ћоровић.; Croatian Biographical Lexicon explicitly lists S. Ćorović, SKG 2/VI/2 (1902), pp. 783–787 as reviewer.",
+    "printed_signature": "Свет. Ћоровић."
+  },
+  {
+    "id": "T561",
+    "author_sr": "Михаило Гавриловић",
+    "author_latn": "Mihailo Gavrilović",
+    "birth": 1868,
+    "death": 1924,
+    "title_sr": "Карло Валојски од Жозефа Петита (приказ)",
+    "title_latn": "Karlo Valojski od Žozefa Petita (prikaz)",
+    "title_en": "Charles of Valois by Joseph Petit (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1109/mode/1up",
+    "tier": "History; medieval diplomacy and historical bibliography",
+    "category": "History",
+    "category_en": "History",
+    "category_latn": "Istorija",
+    "category_sr": "Историја",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1109/mode/1up",
+    "source_edition": "Михаило Гавриловић, Карло Валојски од Ж. Петита (приказ), Српски књижевни гласник, књ. VI, св. 6 (1902), стр. 1109–1112.",
+    "edition_reference_sr": "Михаило Гавриловић, Карло Валојски од Ж. Петита (приказ), Српски књижевни гласник, књ. VI, св. 6 (1902), стр. 1109–1112.",
+    "edition_reference_en": "Mihailo Gavrilović, Charles of Valois by Joseph Petit (Review), Serbian Literary Herald, vol. VI, issue 6 (1902), pp. 1109–1112.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1109/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1109/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original 1902 signed bibliographic review by Mihailo Gavrilović (1868–1924), cited medieval French account from published archival source (1890). No reproduction of the reviewed book; independent full transcription and EN.",
+    "rights_sr": "Јавнодоменски изворни потписани приказ из 1902, Михаило Гавриловић (1868–1924), цитирани средњовековни архивски извор објављен 1890. Није репродукована приказана књига; самостални целовит препис и превод.",
+    "reading_scope": "Complete independent signed review and medieval diplomatic bibliography; all four printed pages, original bibliographical heading, account quotations and full French footnote translated, signature M.G. TOC incorrectly lists p.1103: actual opening p.1109; adjacent Kumanudi work not included. Printed inconsistencies documented separately.",
+    "reading_scope_sr": "Цео засебни потписани приказ, библиографско заглавље, дипломатска и архивска разматрања, наводи, цела старофранцуска фуснота и потпис М. Г. Стварни почетак стр. 1109, садржај погрешно 1103; суседни Куманудијев текст искључен. Изворне неусклађености посебно означене.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1109/mode/1up",
+    "filename": "corpus/sr/T561.txt",
+    "sr_path": "corpus/sr/T561.txt",
+    "en_path": "corpus/en/T561.txt",
+    "words": 902,
+    "chars": 5473,
+    "bytes": 9109,
+    "sha256": "263f20abbbc80024cbc4c3542dde9247a6c846093ead5d9039301b1491c69de2",
+    "source_sha256": "263f20abbbc80024cbc4c3542dde9247a6c846093ead5d9039301b1491c69de2",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "децембра 1813",
+        "note": "Тако штампано на стр. 1111; очигледна омашка за 1313. Задржано у извору."
+      },
+      {
+        "term": "423 ливре",
+        "note": "У штампаном српском наводу 423, у старофранцуској фусноти CCCCXIII (413); разлика није исправљана."
+      },
+      {
+        "term": "Les projets de Charle de Volois",
+        "note": "Тако штампано; стварни наслов чланка H. Moranvillé „Les projets de Charles de Valois sur l’Empire de Constantinople“, Bibliothèque de l’École des chartes 51 (1890), 63–86."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "December 1813",
+        "note": "Printed p.1111, evidently an error for 1313. Retained as printed."
+      },
+      {
+        "term": "423 livres",
+        "note": "The review’s Serbian quotation says 423; its French footnote has CCCCXIII (413). Both readings are retained."
+      },
+      {
+        "term": "Les projets de Charle de Volois",
+        "note": "Printed thus; verified publication title is Les projets de Charles de Valois sur l’Empire de Constantinople, Bibliothèque de l’École des chartes 51 (1890), 63–86."
+      },
+      {
+        "term": "vidimus",
+        "note": "An authenticated copy or confirmation of an earlier document, commonly prefaced by a statement that the original was seen."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v6-1109-gavrilovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n8/mode/1up",
+    "source_actual_pages": [
+      1109,
+      1110,
+      1111,
+      1112
+    ],
+    "translation_sha256": "253506d56bcbac278453468aa22c93c2a93d8dd4ea97a180be775935a55624a9",
+    "en_sha256": "253506d56bcbac278453468aa22c93c2a93d8dd4ea97a180be775935a55624a9",
+    "translation_source_sha256": "263f20abbbc80024cbc4c3542dde9247a6c846093ead5d9039301b1491c69de2",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1109/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1110/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1111/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1112/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig06beoguoft/page/n8/mode/1up",
+      "https://www.sanu.ac.rs/clan/gavrilovic-mihailo/",
+      "https://www.sanu.ac.rs/akademik-mihailo-gavrilovic-istoricar-arhivist-diplomata/",
+      "https://www.persee.fr/doc/bec_0373-6237_1890_num_51_1_447601"
+    ],
+    "sr_sha256": "263f20abbbc80024cbc4c3542dde9247a6c846093ead5d9039301b1491c69de2",
+    "first_publication_year": 1902,
+    "page_range": "1109–1112",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 1109,
+        "sha256": "f53b84a7cfd941eac9cffc31b350b2d2f64c53d31227c958b1f59e5d8425b050"
+      },
+      {
+        "printed_page": 1110,
+        "sha256": "16a293395f503adb668d9cad1019263997e8a28ecea959e1ca88d7a69a0f6e76"
+      },
+      {
+        "printed_page": 1111,
+        "sha256": "d9c7764703e3c976579a466f96900a07f935064f1e49b8607f9e709790ae64dc"
+      },
+      {
+        "printed_page": 1112,
+        "sha256": "ffd9f39e6edf50c7379fb7d653bae8f06e5780ce3bf747af9933c4e96c0d8757"
+      }
+    ],
+    "reviewed_author_sr": "Жозеф Петит",
+    "source_title_variant": "Charles de Valois. (1270—1325)",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/gavrilovic-mihailo/",
+    "author_life_dates_note": "Contemporary TOC n8 explicitly names Dr Mih. Gavrilović; signature M.G. SANU exhibition identifies 1868–1924 (consistent with existing T552/T553); SANU membership entry gives 1869, conflicting birth year explicitly documented.",
+    "printed_signature": "М. Г."
   }
 ]
