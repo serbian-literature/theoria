@@ -71916,5 +71916,242 @@
     "source_title_variant": "Светлост и Рентгенови зраци",
     "printed_signature": "Коста Стојановић. (оба наставка)",
     "author_identity_status": "Full printed signatures and printed table of contents confirm the author; same established author as T426/T427."
+  },
+  {
+    "id": "T563",
+    "author_sr": "Јаша Продановић",
+    "author_latn": "Jaša Prodanović",
+    "birth": 1867,
+    "death": 1948,
+    "title_sr": "О задаћама ђака од Т. Г. Масарика (приказ)",
+    "title_latn": "O zadaćama đaka od T. G. Masarika (prikaz)",
+    "title_en": "On the Tasks of Students by T. G. Masaryk (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+    "tier": "Pedagogy; moral and civic education",
+    "category": "Education",
+    "category_en": "Education",
+    "category_latn": "Pedagogija",
+    "category_sr": "Педагогија",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+    "source_edition": "Јаша Продановић, О задаћама ђака од проф. Т. Г. Масарика (приказ), Српски књижевни гласник, књ. VII, св. 3 (1902), стр. 233–235.",
+    "edition_reference_sr": "Јаша Продановић, О задаћама ђака од проф. Т. Г. Масарика (приказ), Српски књижевни гласник, књ. VII, св. 3 (1902), стр. 233–235.",
+    "edition_reference_en": "Jaša Prodanović, On the Tasks of Students by T. G. Masaryk (Review), Serbian Literary Herald, vol. VII, issue 3 (1902), pp. 233–235.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original signed 1902 review by Jaša Prodanović (1867–1948). Masaryk’s ideas paraphrased by the reviewer; not a reproduction of the original pamphlet or Ivan Šajković’s translation. Independent source transcription and direct EN.",
+    "rights_sr": "Јавнодоменски изворни потписани приказ из 1902 Јаше Продановића (1867–1948). Масарикове идеје препричане у критичаревом тексту; није репродукована књижица нити превод Ивана Шајковића. Самостални препис и целовит превод.",
+    "reading_scope": "Complete separately headed and signed review of T. G. Masaryk’s pamphlet, all original paragraphs and bibliographic heading, ending signature J. Prodanović at top of p.235. Excludes following notes section; not the reviewed pamphlet or its translation.",
+    "reading_scope_sr": "Цео засебно насловљен потписани приказ Масарикове књижице, сви изворни пасуси, библиографско заглавље и завршни потпис Ј. Продановић на врху стр. 235. Искључене суседне белешке; није сама приказана књижица ни њен превод.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+    "filename": "corpus/sr/T563.txt",
+    "sr_path": "corpus/sr/T563.txt",
+    "en_path": "corpus/en/T563.txt",
+    "words": 675,
+    "chars": 4242,
+    "bytes": 7685,
+    "sha256": "a9b2401902c7a7cce1bf274c323a3a2318a08ac60c77ab00a05431a0d3738af6",
+    "source_sha256": "a9b2401902c7a7cce1bf274c323a3a2318a08ac60c77ab00a05431a0d3738af6",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "практичне остварење",
+        "note": "Тако штампано на стр. 233; задржана изворна граматичка омашка."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "put them into practice",
+        "note": "Source p.233 prints практичне остварење, an apparent inflection error, retained in transcription."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v7-233-prodanovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n7/mode/1up",
+    "source_actual_pages": [
+      233,
+      234,
+      235
+    ],
+    "translation_sha256": "ae35634bf7661aebb11173a3fd3bdcb9b4628f6b8a2f8c143290a045be1f38ac",
+    "en_sha256": "ae35634bf7661aebb11173a3fd3bdcb9b4628f6b8a2f8c143290a045be1f38ac",
+    "translation_source_sha256": "a9b2401902c7a7cce1bf274c323a3a2318a08ac60c77ab00a05431a0d3738af6",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/234/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/235/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n7/mode/1up",
+      "https://www.sanu.ac.rs/clan/prodanovic-jasa/"
+    ],
+    "sr_sha256": "a9b2401902c7a7cce1bf274c323a3a2318a08ac60c77ab00a05431a0d3738af6",
+    "first_publication_year": 1902,
+    "page_range": "233–235",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 233,
+        "sha256": "93863f2bf77106ba51a0b225eae2310e15b59cdae00b50674cb41beda3421a71"
+      },
+      {
+        "printed_page": 234,
+        "sha256": "d9b2bcc8eace4b0dd8b13cd5d541faee17e31099d073e784193518ac76785185"
+      },
+      {
+        "printed_page": 235,
+        "sha256": "f15f7138780535eec6c7b670a2ed48879b47d6e854a9bbeb50811ba78c0eeefb"
+      }
+    ],
+    "reviewed_author_sr": "Т. Г. Масарик",
+    "source_title_variant": "О задаћама ђака",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/prodanovic-jasa/",
+    "author_life_dates_note": "Contemporary TOC names Jaša M. Prodanović; signed J. Prodanović. SANU authority 1867–1948.",
+    "printed_signature": "Ј. Продановић."
+  },
+  {
+    "id": "T564",
+    "author_sr": "Павле Поповић",
+    "author_latn": "Pavle Popović",
+    "birth": 1868,
+    "death": 1939,
+    "title_sr": "„Пјерин“ Марина Држића од Пера Будманија (приказ)",
+    "title_latn": "„Pjerin“ Marina Držića od Pera Budmanija (prikaz)",
+    "title_en": "Marin Držić’s Pjerin by Pero Budmani (Review)",
+    "date_or_collection": "1902",
+    "chronology_year": 1902,
+    "chronology_label_sr": "1902",
+    "chronology_label_en": "1902",
+    "chronology_basis": "Original journal publication",
+    "chronology_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/629/mode/1up",
+    "tier": "Literary criticism; textual scholarship and dramatic composition",
+    "category": "Literary criticism",
+    "category_en": "Literary criticism",
+    "category_latn": "Književna kritika",
+    "category_sr": "Књижевна критика",
+    "type": "prikaz",
+    "type_sr": "Књижевни приказ",
+    "type_en": "Literary review",
+    "acquisition_status": "full_text",
+    "status": "Complete authorial work in the cited historical edition.",
+    "status_sr": "Целовит ауторски текст у наведеном историјском издању.",
+    "source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/629/mode/1up",
+    "source_edition": "Павле Поповић, „Пјерин“ Марина Држића од Пера Будманија (приказ), Српски књижевни гласник, књ. VII, св. 8 (1902), стр. 629–632.",
+    "edition_reference_sr": "Павле Поповић, „Пјерин“ Марина Држића од Пера Будманија (приказ), Српски књижевни гласник, књ. VII, св. 8 (1902), стр. 629–632.",
+    "edition_reference_en": "Pavle Popović, Marin Držić’s Pjerin by Pero Budmani (Review), Serbian Literary Herald, vol. VII, issue 8 (1902), pp. 629–632.",
+    "edition_reference_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/629/mode/1up",
+    "raw_source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/629/mode/1up",
+    "raw_source_kind": "historical_scan_transcription",
+    "raw_source_incomplete": false,
+    "editorial_status": "historical_scan_collation",
+    "rights": "Public-domain original signed 1902 review by Pavle Popović (1868–1939), with brief quotations of historical criticism; reviewed author Pero Budmani died 1914. Independent source transcription and direct English translation, not the reviewed study or a reconstructed play.",
+    "rights_sr": "Јавнодоменски изворни потписани приказ Павла Поповића из 1902 (1868–1939), са кратким цитатима критике; аутор приказане расправе Перо Будмани умро 1914. Самостални целовит препис и превод, није репродукована студија ни реконструисани комад.",
+    "reading_scope": "Complete independent signed review of Pero Budmani’s 1902 scholarly reconstruction of Pjerin, bibliographic heading, every paragraph, both printed author footnotes and final signature. The preceding Grol review excluded. Not the reviewed study or a reconstructed play.",
+    "reading_scope_sr": "Цео засебно насловљен потписани приказ Будманијеве реконструкције Пјерина из 1902, изворно заглавље, сваки пасус, обе ауторске фусноте и завршни потпис. Претходни Гролов приказ искључен. Није приказана расправа ни реконструисани комад.",
+    "facsimile_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/629/mode/1up",
+    "filename": "corpus/sr/T564.txt",
+    "sr_path": "corpus/sr/T564.txt",
+    "en_path": "corpus/en/T564.txt",
+    "words": 963,
+    "chars": 5710,
+    "bytes": 10172,
+    "sha256": "7f1710031a1a6a5e8c55eebdd5668c93e0b6ee7bfad747ef45a8f0afe9847eab",
+    "source_sha256": "7f1710031a1a6a5e8c55eebdd5668c93e0b6ee7bfad747ef45a8f0afe9847eab",
+    "translation_status": "complete",
+    "notes_sr": [
+      {
+        "term": "qui pro quo",
+        "note": "Уобичајени назив за комичну замену идентитета, у извору латиницом."
+      }
+    ],
+    "notes_en": [
+      {
+        "term": "qui pro quo",
+        "note": "A comic confusion of identities; the review uses this expression in Latin script."
+      },
+      {
+        "term": "Akademician",
+        "note": "The author uses the historical description „српски академик“ for Budmani, a Croatian scholar and corresponding member of the Serbian Learned Society; retained as authorial wording, not a modern national classification."
+      }
+    ],
+    "ocr_uncertain": false,
+    "historical_script": false,
+    "original_language": "sr",
+    "external_id": "skg-1902-v7-629-popovic",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/19376",
+    "first_publication_bibliography_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n10/mode/1up",
+    "source_actual_pages": [
+      629,
+      630,
+      631,
+      632
+    ],
+    "translation_sha256": "49b45f5c5361ec448f51f9f4ecb3faf4416506617559be604b478fed16f30239",
+    "en_sha256": "49b45f5c5361ec448f51f9f4ecb3faf4416506617559be604b478fed16f30239",
+    "translation_source_sha256": "7f1710031a1a6a5e8c55eebdd5668c93e0b6ee7bfad747ef45a8f0afe9847eab",
+    "translation_language": "en",
+    "translation_attribution": "Complete direct machine translation by ChatGPT (2026), from the manually source-collated Serbian text; no independent human review.",
+    "translation_attribution_sr": "Целовит директан машински превод (ChatGPT, 2026) са изворног српског текста провереног према штампи; без независне људске провере.",
+    "translation_credit_en": "Machine translation: ChatGPT (2026).",
+    "translation_credit_sr": "Машински превод: ChatGPT (2026).",
+    "facsimile_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/629/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/630/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/631/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/632/mode/1up"
+    ],
+    "edition_additional_urls": [
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n6/mode/1up",
+      "https://archive.org/details/srpskiknjizevnig07beoguoft/page/n10/mode/1up",
+      "https://www.sanu.ac.rs/clan/popovic-pavle/",
+      "https://enciklopedija.hr/clanak/budmani-pero"
+    ],
+    "sr_sha256": "7f1710031a1a6a5e8c55eebdd5668c93e0b6ee7bfad747ef45a8f0afe9847eab",
+    "first_publication_year": 1902,
+    "page_range": "629–632",
+    "source_page_image_sha256": [
+      {
+        "printed_page": 629,
+        "sha256": "d1811c8233d5908fb9d2ab32fec891d6e8f5c2413853e81dc42a4f016b4230f0"
+      },
+      {
+        "printed_page": 630,
+        "sha256": "6750522109958ffef75c869f1d5bb06dbdac473d06479f5c4170f2ebcd6aa641"
+      },
+      {
+        "printed_page": 631,
+        "sha256": "058a244995f73c9403bacf2357790a0b273ce1f8eb7b1a06543746bd0204f118"
+      },
+      {
+        "printed_page": 632,
+        "sha256": "cfda057a2c204da630d25c82372b19ea16bc6dce383f5f1b0c9f299b61015283"
+      }
+    ],
+    "reviewed_author_sr": "Перо Будмани",
+    "source_title_variant": "„Pjerin“ Marina Držića",
+    "author_authority_url": "https://www.sanu.ac.rs/clan/popovic-pavle/",
+    "author_life_dates_note": "Full name printed in signature. Pavle Popović 1868–1939 per SANU; reviewed author Pero Budmani 1835–1914 per Hrvatska enciklopedija.",
+    "printed_signature": "Павле Поповић."
   }
 ]
