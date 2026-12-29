@@ -807,3 +807,14 @@ button[data-clear-filters]{cursor:pointer;border:1px solid var(--line,#d9d2c5);m
 @media(max-width:620px){.debate-section-content{padding:0 9px 12px}.debate-section>summary{padding:13px 10px}.claim-pair,.intra-conflict-evidence{grid-template-columns:minmax(0,1fr)}.debate-top{position:sticky;bottom:12px;margin-right:0;z-index:4}}
 
 html:has([data-debate-top]) .sl-back-top{display:none!important}
+
+/* Credited artwork use, visible with mouse, keyboard focus and touch. */
+.art-usage-title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-width:0}
+.art-usage-title>a:first-child{min-width:0;overflow-wrap:anywhere;transition:transform .16s ease}
+.art-usage-title:hover>a:first-child,.art-usage-title:focus-within>a:first-child{transform:translateX(3px)}
+.art-usage-chips{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px;opacity:0;transition:opacity .16s ease}
+.art-usage-title:hover .art-usage-chips,.art-usage-title:focus-within .art-usage-chips{opacity:1}
+.art-usage-chip{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:3px;text-decoration:none;background:var(--art-chip);border:2px solid #fffdf8;box-shadow:0 0 0 1px #bdb8aa}
+.art-usage-chip:hover,.art-usage-chip:focus-visible{outline:2px solid #3c3e35;outline-offset:2px}
+@media(hover:none),(pointer:coarse){.art-usage-chips{opacity:1}.art-usage-chip{width:32px;height:32px}}
+@media(prefers-reduced-motion:reduce){.art-usage-title>a:first-child,.art-usage-chips{transition:none}}
