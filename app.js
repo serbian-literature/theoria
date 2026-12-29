@@ -751,7 +751,7 @@ function referenceCard(r){
  const sourceQuote=translated?r.quote_en:r.quote_sr;
  const quote=(r['omitted_before_'+language]?'... ':'')+sourceQuote+(r['omitted_after_'+language]?' ...':'');
  const kind=r.kind==='citation'?t('Citiranje / upućivanje','Citation / reference'):t('Pominjanje','Mention');
- const jump=()=>typeof evidencePassageHref==='function'?evidencePassageHref(w,language,sourceQuote):href(w);
+ const jump=()=>typeof evidencePassageHref==='function'?evidencePassageHref(w,language,sourceQuote,r['paragraph_id_'+language]||''):href(w);
  return '<article class="evidence author-reference passage-card" data-passage-card><p class="reference-kind">'+esc(kind)+'</p><blockquote lang="'+language+'">'+esc(quote)+'</blockquote>'+
   (en&&!translated?'<p class="excerpt-label">'+t('','Serbian source; an aligned English excerpt has not yet been verified.')+'</p>':'')+
   '<cite class="passage-citation"><span class="passage-source"><a class="citation-author" href="'+esc(writerHref(authorKey(w)))+'"><span class="citation-field">'+t('Autor','Author')+': </span>'+esc(authorLabel(w))+'</a><a class="citation-work" href="'+esc(href(w))+'"><span class="citation-field">'+t('Delo','Work')+': </span><i>'+esc(title(w))+'</i></a></span><a class="reference-passage" href="'+esc(jump())+'">'+t('Otvori odlomak','Open passage')+' →</a></cite></article>';
@@ -1218,37 +1218,123 @@ function indexedQuote(w,req){
  const all=[...collect(concepts),...collect(polemics),...collect(intraConflicts),...authorReferences];
  return all.filter(e=>e.work_id===w.id).map(e=>e['quote_'+req.lang]).find(q=>q&&'q-'+TheoriaPassages.digest(q)===req.quoteId)||'';
 }
-function paragraphCitation(w,lang,p,href,archive){
+// Inline names are exact spans in already reviewed reference excerpts (corpus/references.json).
+// No corpus-wide name matcher: original byte hashes, work/paragraph identity and the exact excerpt are required.
+const reviewedReferenceTerms = {"ref-t124-7f4a8917e6e0":{"sr":"Богдана Поповића","en":"Bogdan Popović"},"ref-t031-106fd962604a":{"sr":"Богдан Поповић"},"ref-t031-c27b8b6399cc":{"sr":"Богдан Поповић"},"ref-t112-1d7ed6280702":{"sr":"Богдана Поповића","en":"Bogdan Popović"},"ref-t212-8209923aaa18":{"sr":"Богдан Поповић","en":"Bogdan Popović"},"ref-t216-bea2415a69fb":{"sr":"Богдан Поповић","en":"Bogdan Popović"},"ref-t224-a9f36c05880e":{"sr":"Богдана Поповића","en":"Bogdan Popović"},"ref-t045-ada02bc19b21":{"sr":"Bogdan Popović"},"ref-t129-2794d08c5196":{"sr":"Димитрије Туцовић"},"ref-t031-71ebf8bffec4":{"sr":"Доситеј Обрадовић"},"ref-t031-cdc88083e55c":{"sr":"Доситеј Обрадовић"},"ref-t038-0c5ab46bdf53":{"sr":"Доситеј Обрадовић","en":"Dositej Obradović"},"ref-t061-416eb364cb1a":{"sr":"Доситеј Обрадовић","en":"Dositej Obradović"},"ref-t062-1cf060f9e4c3":{"sr":"Доситеј Обрадовић","en":"Dositej Obradović"},"ref-t180-80eacdaf3533":{"sr":"Доситеј Обрадовић","en":"Dositej Obradović"},"ref-t228-5e2c9fcf115f":{"sr":"Доситије","en":"Dositej"},"ref-t266-6f8445523390":{"sr":"Доситијем"},"ref-t269-ac099902c716":{"sr":"Доситија","en":"Dositej"},"ref-t272-0c2d6ac97407":{"sr":"Доситија","en":"Dositej"},"ref-t143-f252de886324":{"sr":"Доситија Обрадовића","en":"Dositej Obradović"},"ref-t002-cb25beabd462":{"sr":"Доситеј Обрадовић","en":"Dositej Obradović"},"ref-t023-b448c87fb187":{"sr":"Доситије","en":"Dositej"},"ref-t088-d096cab52578":{"sr":"Доситејеве","en":"Dositej"},"ref-t039-da391a209ae3":{"sr":"Драга Дејановић","en":"Draga Dejanović"},"ref-t127-784849c7b5b2":{"sr":"Дучић","en":"Dučić"},"ref-t127-a7f150d05b37":{"sr":"Дучић","en":"Dučić"},"ref-t014-7a259fe2111e":{"sr":"Дучић","en":"Dučić"},"ref-t031-26a3cb0c715b":{"sr":"Јована Дучића"},"ref-t039-498174ada9ec":{"sr":"Јована Дучића","en":"Jovan Dučić"},"ref-t113-a553deb33a1e":{"sr":"Јован Дучић","en":"Jovan Dučić"},"ref-t179-542f0fa7359b":{"sr":"Јован Дучић","en":"Jovan Dučić"},"ref-t221-203f64291233":{"sr":"Јованом Дучићем","en":"Jovan Dučić"},"ref-t045-46c669e8ad9b":{"sr":"Jovan Dučić"},"ref-t052-10cbaf1aa813":{"sr":"Дучића","en":"Dučić"},"ref-t031-2ee5a0944ea4":{"sr":"Јована Хаџића"},"ref-t031-a5685c71e433":{"sr":"Јован Хаџић"},"ref-t038-33361ae76dde":{"sr":"Јовану Хаџићу","en":"Jovan Hadžić"},"ref-t065-28c9fedc320d":{"sr":"Јованом Хаџићем","en":"Jovan Hadžić"},"ref-t045-3f3a6883f012":{"sr":"Jovan Hadžić"},"ref-t269-065ece7aeda0":{"sr":"Светићем","en":"Svetić"},"ref-t272-7fd90ebe35f0":{"sr":"Светић","en":"Svetić"},"ref-t006-8556884b53d9":{"sr":"Светића","en":"Svetić"},"ref-t006-df5974be1937":{"sr":"Јована Хаџића","en":"Jovan Hadžić"},"ref-t045-dff78418e2db":{"sr":"Skerlić"},"ref-t130-501df7745ea6":{"sr":"Скерлић"},"ref-t031-fbae70f106bb":{"sr":"Стеријина"},"ref-t222-c384a2c0f0f6":{"sr":"Стерија"},"ref-t271-920b8dcfe45e":{"sr":"Јована Стерије Поповића","en":"Jovan Sterija Popović"},"ref-t272-e73252eee009":{"sr":"Стерија","en":"Sterija"},"ref-t275-08c4d8e69ca4":{"sr":"Стерија"},"ref-t143-866e4d13d472":{"sr":"Јована Стерије Поповића","en":"Jovan Sterija Popović"},"ref-t031-deb07f000fbe":{"sr":"Лаза Костић"},"ref-t036-ccaa5136a2e8":{"sr":"Лаза Костић","en":"Laza Kostić"},"ref-t063-257ff30ed854":{"sr":"Лазе Костића","en":"Laza Kostić"},"ref-t178-2d0d3cfa8017":{"sr":"Лазе Костића","en":"Laza Kostić"},"ref-t215-d3c076b99fa6":{"sr":"Лазу Костића","en":"Laza Kostić"},"ref-t228-fb52d8404d1f":{"sr":"Лаза Костић","en":"Laza Kostić"},"ref-t107-2ddf254ced3c":{"sr":"Костића","en":"Kostić"},"ref-t265-764a9ae573f6":{"sr":"Костића","en":"Laza Kostić"},"ref-t008-0673ce349b58":{"sr":"Костића","en":"Kostić"},"ref-t120-0c4531964039":{"sr":"Недића","en":"Nedić"},"ref-t031-5f5003cccde6":{"sr":"Љубомиру Недићу"},"ref-t037-f65afbe6cee6":{"sr":"Љубомир Недић","en":"Ljubomir Nedić"},"ref-t038-3a1f113dd157":{"sr":"Љубомир Недић","en":"Ljubomir Nedić"},"ref-t174-3f0c126e3800":{"sr":"Љубомира Недића","en":"Ljubomir Nedić"},"ref-t224-fb7f306ec5c6":{"sr":"Недић","en":"Nedić"},"ref-t225-4a2c8122384f":{"sr":"Недића","en":"Nedić"},"ref-t225-afae1712a6aa":{"sr":"Недић","en":"Nedić"},"ref-t228-26e6cfea1c68":{"sr":"Љубомир Недић","en":"Ljubomir Nedić"},"ref-t045-f58e63a5120c":{"sr":"Ljubomir Nedić"},"ref-t278-29b768bb8dc5":{"sr":"Недића"},"ref-t031-614d40debfa5":{"sr":"Павле Поповић"},"ref-t031-f947f9c4c19c":{"sr":"Павле Поповић"},"ref-t062-3245472a7307":{"sr":"Павле Поповић","en":"Pavle Popović"},"ref-t260-f462f3819396":{"sr":"П. Поповић","en":"P. Popović"},"ref-t262-ff05ae1b2903":{"sr":"Павлом Поповићем","en":"Pavle Popović"},"ref-t143-0ffe0586a84e":{"sr":"Павле Поповић","en":"Pavle Popović"},"ref-t144-710c4e13658f":{"sr":"Павле Поповић"},"ref-t231-0ab2d1f21ac9":{"sr":"Павле Поповић","en":"Pavle Popović"},"ref-t031-d8b455c2131f":{"sr":"Петар Кочић"},"ref-t036-bb7466224406":{"en":"Kočić"},"ref-t038-adb8289e5aef":{"sr":"Петар Кочић","en":"Petar Kočić"},"ref-t060-c8a7cb2ec3e0":{"sr":"Петра Кочића","en":"Petar Kočić"},"ref-t115-60fe3f6ffb5e":{"sr":"Петра Кочића","en":"Petar Kočić"},"ref-t175-e74e36d9b985":{"sr":"Петра Кочића","en":"Petar Kočić"},"ref-t211-39130cb5ade0":{"sr":"Петра Кочића","en":"Petar Kočić"},"ref-t181-a43f25a445d4":{"sr":"Винавер","en":"Vinaver"},"ref-t190-8512e769f013":{"sr":"Светозар Марковић","en":"Svetozar Marković"},"ref-t190-c5cb6a5b00fd":{"sr":"Светозар Марковић","en":"Svetozar Marković"},"ref-t031-7086f8dd602c":{"sr":"Светозар Марковић"},"ref-t031-f584639f057c":{"sr":"Светозара Марковића"},"ref-t199-f24e0de4f5b1":{"sr":"Светозар Марковић","en":"Svetozar Marković"},"ref-t200-ccca8c61b89c":{"sr":"Светозара Марковића","en":"Svetozar Marković"},"ref-t212-c45d5b8c2d70":{"sr":"Светозара Марковића","en":"Svetozar Marković"},"ref-t223-7bd0851ec112":{"sr":"Светозар Марковић","en":"Svetozar Marković"},"ref-t225-6b4bd194d0a1":{"sr":"Светозара Марковића","en":"Svetozar Marković"},"ref-t228-4df91fd51d6c":{"sr":"Светозар Марковић","en":"Svetozar Marković"},"ref-t118-79f702dee141":{"sr":"Св. Марковића","en":"Svetozar Marković"},"ref-t045-e6825c9a880f":{"sr":"Svetozar Marković"},"ref-t269-a76c6e9bb61a":{"sr":"Светозар Марковић","en":"Svetozar Marković"},"ref-t275-e250908cabc9":{"sr":"Светозар Марковић"},"ref-t033-eb97bd94f3d0":{"sr":"Тихомир\nЂорђевић"},"ref-t263-90ac3d901a68":{"sr":"Тихомир Ђорђевић"},"ref-t033-279a94f545ad":{"sr":"Веселин\nЧајкановић"},"ref-t270-a28b39b232f1":{"sr":"В. Чајкановић","en":"V. Čajkanović"},"ref-t005-a3279445f0a4":{"sr":"В. Ст. Караджића","en":"V. St. Karadžić"},"ref-t007-4a75bf508af2":{"sr":"Вука Стефановића Караџића","en":"Vuk Stefanović Karadžić"},"ref-t031-34b2f827ac37":{"sr":"Вук Караџић"},"ref-t037-ecbd7e2ca1a0":{"sr":"Вука Караџића","en":"Vuk Karadžić"},"ref-t038-43df37125946":{"sr":"Караџић","en":"Karadžić"},"ref-t038-e93ce33890c4":{"sr":"Вука Караџића","en":"Vuk Karadžić"},"ref-t061-48e378d861df":{"sr":"Караџић","en":"Karadžić"},"ref-t065-1e1692f9f711":{"sr":"Вука Караџића","en":"Vuk Karadžić"},"ref-t178-2fc7bbd40d51":{"sr":"Вука Караџића","en":"Vuk Karadžić"},"ref-t214-077d6fe99a06":{"sr":"Вука Караџића","en":"Vuk Karadžić"},"ref-t267-d3fd538e5460":{"sr":"Вукових"},"ref-t268-5a392ab18685":{"sr":"Вуку Караџићу"},"ref-t269-46f5527485ce":{"sr":"Вукова","en":"Vuk"},"ref-t270-8e278989e8c9":{"sr":"Вукова","en":"Vuk"},"ref-t119-6ba6f55ef4ed":{"sr":"Вук Стефановић Караџић","en":"Vuk Stefanović Karadžić"},"ref-t143-366f6cce7a39":{"en":"Vuk"},"ref-t149-79d1722c25e3":{"sr":"Вук Караџић","en":"Vuk Karadžić"},"ref-t158-19b3f17f780a":{"sr":"Вукове","en":"Vuk"},"ref-t161-eab7645e0475":{"sr":"Вук","en":"Vuk"},"ref-t163-ce3300c4f962":{"sr":"Вук","en":"Vuk"},"ref-t164-14d9ba7a27b0":{"sr":"Вук","en":"Vuk"},"ref-t131-868dba5c5264":{"sr":"Vuk St. Karadžić"},"ref-t031-bc62eaca776d":{"sr":"Ђуро Даничић"},"ref-t037-68a6b9132e91":{"sr":"Ђуре Даничића","en":"Đura Daničić"},"ref-t038-67ba96d89eef":{"sr":"Ђуро Даничић","en":"Đuro Daničić"},"ref-t065-380d87689c21":{"sr":"Даничић","en":"Daničić"},"ref-t178-6724512fdd63":{"sr":"Ђуре Даничића","en":"Đura Daničić"},"ref-t109-a1640c705f9e":{"sr":"Даничић","en":"Daničić"},"ref-t265-b3f1ed5f48ce":{"sr":"Даничића","en":"Daničić"},"ref-t274-92928a2386bc":{"sr":"Даничића"},"ref-t119-eab7e7d5e9c3":{"en":"Daničić"},"ref-t138-444249ecbe9c":{"sr":"Даничић","en":"Daničić"},"ref-t148-9d97a9585a27":{"sr":"Ђура\nДаничић","en":"Đura Daničić"},"ref-t149-6d397ca8388e":{"sr":"Ђура Даничић","en":"Đura Daničić"},"ref-t161-1901bccb89fd":{"sr":"Даничић","en":"Daničić"},"ref-t281-41f554f02db4":{"sr":"Даничић","en":"Daničić"},"ref-t281-13e469bf7c66":{"sr":"Вук","en":"Vuk"},"ref-t281-409430605a21":{"sr":"Вук","en":"Vuk"},"ref-t269-ad734d089fa3":{"sr":"Стојан Новаковић","en":"Stojan Novaković"},"ref-t287-9e40f7b8fe94":{"sr":"Доситије","en":"Dositej"},"ref-t269-977c99977f4d":{"sr":"Кујунџић","en":"Kujundžić"},"ref-t311-0dde2c127be5":{"en":"Dučić"},"ref-t463-dejanovic":{"sr":"Д. Дејановића","en":"D. Dejanović"},"ref-t127-42b9a737a72b":{"sr":"Дучић","en":"Dučić"},"ref-t127-da0b177de0f7":{"sr":"Дучић","en":"Dučić"},"ref-t127-aabe560373ca":{"sr":"Дучићева","en":"Dučić"},"ref-t127-6bf4e190e820":{"sr":"Дучићева","en":"Dučić"},"ref-t127-43aa7926cf9f":{"sr":"Дучић","en":"Dučić"}};
+const T127NamedPassages={
+ sr:{hash:'147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953',du:'p-339f1a345568332e-1 p-4c7d286ad70e8c81-1 p-90675c2c609be467-1 p-67e430d0c993372b-1 p-e176204e173d2a4b-1 p-e39b59924de63f69-1 p-3771dc1a9b1bd160-1'.split(' '),dante:'p-e176204e173d2a4b-1',keats:'p-3771dc1a9b1bd160-1'},
+ en:{hash:'da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9',du:'p-3d5f5c6e46975f94-1 p-ac8cfdfe26596902-1 p-8351ca3fc1b158cf-1 p-1dd13cd108c5d0b7-1 p-cfe152c404dde350-1 p-d3211d132487dee3-1 p-e1318802f970c158-1'.split(' '),dante:'p-cfe152c404dde350-1',keats:'p-e1318802f970c158-1'}
+};
+function inlineReferenceLabel(name,external=false){return (external?t('Identifikovana ličnost: ','Identified person: '):t('Provereno pominjanje: ','Verified reference: '))+name;}
+function wrapInlineReference(span,start,end,ref){
+ const walker=document.createTreeWalker(span,NodeFilter.SHOW_TEXT);let offset=0,node;
+ while(node=walker.nextNode()){
+  const a=offset,b=offset+node.length;offset=b;
+  if(start<a||end>b)continue;
+  // Avoid nesting links or interacting with source/translator notes and hidden apparatus.
+  if(node.parentElement.closest('a,button,.word,.source-footnote-trigger,[hidden],.source-apparatus-hidden,.math-display,.katex'))return false;
+  const r=document.createRange();r.setStart(node,start-a);r.setEnd(node,end-a);
+  const link=document.createElement('a');link.className='verified-inline-reference';link.href=ref.href;link.title=inlineReferenceLabel(ref.name,ref.external);link.dataset.referenceId=ref.id;
+  link.setAttribute('aria-label',link.title+' · '+r.toString());
+  if(ref.external){link.target='_blank';link.rel='noopener noreferrer';}
+  r.surroundContents(link);return true;
+ }return false;
+}
+function linkVerifiedMentions(span,w,lang,p,version,rows){
+ if(!version||!['sr','en'].includes(lang)||w._rawEdition||(!rows.length&&w.id!=='T127'))return;
+ const display=span.textContent, raw=p.text, matches=[];
+ const transform=v=>lang==='sr'?sourceDisplayText(w,v):v;
+ const push=(start,end,ref)=>{if(start>=0&&end>start&&!matches.some(m=>m.start<end&&m.end>start))matches.push({start,end,ref});};
+ const refmatch=(r,term)=>{
+  const quote=r['quote_'+lang];if(!quote||!term||version.sha256!==(lang==='sr'?r.source_sha256:r.en_sha256)||!(raw.includes(quote)))return;
+  const q=transform(quote),m=transform(term),at=display.indexOf(q),idx=q.indexOf(m);
+  if(at<0||idx<0||display.indexOf(q,at+q.length)>=0||q.indexOf(m,idx+m.length)>=0)return;
+  push(at+idx,at+idx+m.length,{id:r.id,href:writerHref(r.target_author),name:authorLabelByName(r.target_author),external:false});
+ };
+ for(const r of rows){const term=reviewedReferenceTerms[r.id]?.[lang];if(term)refmatch(r,term);}
+ // Additional individually inspected T127 contexts. Hash and paragraph IDs are
+ // for the exact Serbian transcription and English translation; external poets
+ // are linked to verified Library of Congress / Getty authority records.
+ if(w.id==='T127'&&version.sha256===T127NamedPassages[lang].hash){
+  const c=T127NamedPassages[lang], add=(terms,ref)=>{
+   for(const term of terms){const m=transform(term),pattern=new RegExp('(?<![\\p{L}\\p{M}])'+m.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![\\p{L}\\p{M}])','gu');
+    for(const it of display.matchAll(pattern))push(it.index,it.index+m.length,ref);}
+  };
+  if(c.du.includes(p.id)){
+   const r=rows.find(r=>r.target_author==='Jovan Dučić');
+   if(r)add(lang==='sr'?['Дучић','Дучића','Дучићева']:['Dučić'],{id:(authorReferences.find(q=>q.work_id==='T127'&&q.target_author==='Jovan Dučić'&&q['paragraph_id_'+lang]===p.id)||r).id,href:writerHref(r.target_author),name:authorLabelByName(r.target_author),external:false});
+  }
+  if(c.dante===p.id)add(lang==='sr'?['Дантеову','Данте']:['Dante'],{id:'T127-Dante',href:'https://www.getty.edu/vow/ULANFullDisplay?find=&nation=&role=&subjectid=500265888',name:t('Dante Aligijeri','Dante Alighieri'),external:true});
+  if(c.keats===p.id)add(lang==='sr'?['Китса']:['Keats'],{id:'T127-Keats',href:'https://authorities.loc.gov/authority/n80035884?searchFields=lccn',name:t('Džon Kits','John Keats'),external:true});
+ }
+ // Work from right to left, preserving all canonical content and offsets.
+ for(const m of matches.sort((a,b)=>b.start-a.start))wrapInlineReference(span,m.start,m.end,m.ref);
+}
+function paragraphCitation(w,lang,p,href,archive,quotedText,sourceNote=false){
  const source=editionReference(w).replace(/\.+$/,'');
  const identity=t('digitalni pasus','digital paragraph')+' '+p.id;
  const canonicalAuthor=lang==='en'?(w.author_latn||w.author_sr):(w.author_sr||w.author_latn);
  const nativeTitle=w.title_sr||w.title_latn;
  const citedTitle=lang==='en'&&w.title_en?w.title_en+' ['+nativeTitle+']':nativeTitle;
- const editionType=hasReadingEdition(w)?t('Čitalačko izdanje','Reading edition'):t('Digitalni prepis','Digital transcription');
+ const editionType=w._rawEdition?t('Raniji prepis','Earlier transcription'):hasReadingEdition(w)?t('Čitalačko izdanje','Reading edition'):t('Digitalni prepis','Digital transcription');
+ const translated=globalThis.TheoriaPhilology?.role(w._baseWork||w,lang)==='translation';
+ const languageNote=translated?(lang==='en'?t('Engleski prevod','English translation'):t('Srpski prevod','Serbian translation')):'';
+ const translator=translated?(bilingual(w,'translation_credit')||t(w.translation_attribution_sr||w.translation_attribution||'',w.translation_attribution||w.translation_attribution_sr||'')):' ';
  const status=ocrUncertain(w)?' ('+t('OCR – moguće greške','OCR – possible errors')+')':'';
- const reference=canonicalAuthor+', '+citedTitle+'. '+source+'. '+editionType+status+'. '+(lang==='en'?t('Engleski prevod; ','English translation; '):'')+identity+(archive?' ('+t('verzija','version')+' '+archive.commit.slice(0,12)+')':'')+'. Theoria. '+href;
- return '“'+p.text.trim()+'”\n\n'+reference+(archive?'\n'+t('Arhivirana verzija teksta (digitalni redovi)','Archived text version (digital lines)')+': '+archivedHref(archive):'');
+ const notes=[languageNote,translator.trim(),sourceNote?t('Izvorna napomena','Source note'):''].filter(Boolean).join('; ');
+ const reference=canonicalAuthor+', '+citedTitle+'. '+source+'. '+editionType+status+'. '+(notes?notes+'. ':'')+identity+(archive?' ('+t('verzija','version')+' '+archive.commit.slice(0,12)+')':'')+'. Theoria.'+(href?' '+href:'');
+ const sourceLink=sourceUrl(w);
+ return '“'+String(quotedText).trim()+'”\n\n'+reference+(safeUrl(sourceLink)?'\n'+t('Izvor izdanja','Edition source')+': '+sourceLink:'')+(archive?'\n'+t('Arhivirana verzija teksta (digitalni redovi)','Archived text version (digital lines)')+': '+archivedHref(archive):'');
 }
-function passageControls(w,lang,p,archive,copyText=p.text){
- const wrap=document.createElement('span');wrap.className='passage-tools';wrap.setAttribute('role','group');wrap.setAttribute('aria-label',t('Kopiranje pasusa','Copy paragraph'));
+function passageControls(w,lang,p,archive,copyText=p.text,sourceNote=false){
+ const wrap=document.createElement('span');wrap.className='passage-tools';wrap.setAttribute('role','group');wrap.setAttribute('aria-label',t('Citiranje pasusa','Cite paragraph'));
  const sign=document.createElement('span');sign.className='paragraph-sign';sign.setAttribute('aria-hidden','true');
- const button=document.createElement('button');button.type='button';button.className='passage-copy';button.dataset.cite='true';button.title=t('Kopiraj pasus','Copy paragraph');button.setAttribute('aria-label',button.title);
- citationRecords.set(button,{copyText:String(copyText).trim()});wrap.append(sign,button);return wrap;
+ const button=document.createElement('button');button.type='button';button.className='passage-copy';button.dataset.cite='true';button.title=t('Kopiraj ili citiraj pasus','Copy or cite paragraph');button.setAttribute('aria-label',button.title);button.setAttribute('aria-haspopup','menu');button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls','passage-copy-menu');
+ const href=['sr','en'].includes(lang)?'https://serbian-literature.github.io/theoria/?lang='+encodeURIComponent(uiLang())+passageHref(w,lang,p.id)+(w._rawEdition?'?edition=raw':''):archivedHref(archive);
+ citationRecords.set(button,{copyText:String(copyText).trim(),href,citation:()=>paragraphCitation(w,lang,p,href,archive,copyText,sourceNote)});wrap.append(sign,button);return wrap;
 }
+let activePassageMenu=null,copyAnnouncementTimer=0;
+function announcePassageCopy(){
+ let message=$('#passage-copy-confirm');if(!message){message=document.createElement('div');message.id='passage-copy-confirm';message.setAttribute('role','status');document.body.append(message);}
+ message.textContent=t('Kopirano.','Copied.');clearTimeout(copyAnnouncementTimer);copyAnnouncementTimer=setTimeout(()=>message.remove(),1800);
+}
+function dismissPassageMenu(restore=false){
+ const current=activePassageMenu;if(!current)return;activePassageMenu=null;current.menu.remove();current.button.setAttribute('aria-expanded','false');if(restore&&current.button.isConnected)current.button.focus({preventScroll:true});
+}
+function openPassageMenu(button){
+ const record=citationRecords.get(button);if(!record)return;
+ if(activePassageMenu?.button===button){dismissPassageMenu(true);return;}
+ dismissPassageMenu();
+ const menu=document.createElement('div');menu.id='passage-copy-menu';menu.className='passage-copy-menu';menu.setAttribute('role','menu');menu.setAttribute('aria-label',t('Kopiranje i citiranje','Copy and cite'));
+ const options=[['copyText',t('Kopiraj tekst','Copy text')],['href',t('Kopiraj direktan link','Copy direct link')],['citation',t('Kopiraj akademski citat','Copy scholarly citation')]];
+ for(const [action,label] of options){
+  const option=document.createElement('button');option.type='button';option.setAttribute('role','menuitem');option.textContent=label;option.disabled=!record[action];
+  option.addEventListener('click',()=>{dismissPassageMenu(true);copyPassageCitation(button,action);});menu.append(option);
+ }
+ document.body.append(menu);activePassageMenu={menu,button};button.setAttribute('aria-expanded','true');
+ const r=button.getBoundingClientRect(),w=menu.offsetWidth,h=menu.offsetHeight;
+ menu.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+'px';
+ menu.style.top=(r.bottom+h+8<=innerHeight?r.bottom+4:Math.max(8,r.top-h-4))+'px';
+ const enabled=[...menu.querySelectorAll('button:not(:disabled)')];
+ menu.addEventListener('keydown',e=>{const i=enabled.indexOf(document.activeElement);if(e.key==='Escape'){e.preventDefault();e.stopPropagation();dismissPassageMenu(true);}else if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();enabled[(e.key==='Home'?0:e.key==='End'?enabled.length-1:(i+(e.key==='ArrowDown'?1:-1)+enabled.length)%enabled.length)]?.focus();}else if(e.key==='Tab')dismissPassageMenu(true);});
+ enabled[0]?.focus({preventScroll:true});
+}
+document.addEventListener('click',e=>{if(activePassageMenu&&!activePassageMenu.menu.contains(e.target)&&!activePassageMenu.button.contains(e.target))dismissPassageMenu();},true);
+window.addEventListener('resize',()=>dismissPassageMenu());window.addEventListener('scroll',e=>{if(activePassageMenu&&!activePassageMenu.menu.contains(e.target))dismissPassageMenu();},true);
 function showCitationStatus(message,copyText='',archive=null){
- const status=$('#citation-status');if(!status)return;
+ let status=$('#citation-status');if(!status){const host=$('.reader');if(!host)return;status=document.createElement('div');status.id='citation-status';status.className='citation-status';status.setAttribute('role','status');host.prepend(status);}
  status.replaceChildren(document.createTextNode(message));status.hidden=false;
  if(archive){const a=document.createElement('a');a.href=archivedHref(archive);a.target='_blank';a.rel='noopener noreferrer';a.textContent=t('Arhivirana verzija citiranog pasusa','Archived version of the cited paragraph');status.append(document.createTextNode(' '),a);}
  if(copyText){const field=document.createElement('textarea');field.value=copyText;field.readOnly=true;field.setAttribute('aria-label',t('Citat','Quotation'));status.append(field);field.focus();field.select();}
 }
-async function copyPassageCitation(button){
+async function copyPassageCitation(button,action='copyText'){
  const record=citationRecords.get(button);if(!record)return;
- const text=record.copyText;
- try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);button.classList.add('copied');setTimeout(()=>button.classList.remove('copied'),1800);return;}}catch{}
+ const value=record[action],text=typeof value==='function'?value():value;if(!text)return;
+ try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);button.classList.add('copied');announcePassageCopy();setTimeout(()=>button.classList.remove('copied'),1800);return;}}catch{}
  try{
   const field=document.createElement('textarea');field.value=text;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();
   const copied=document.execCommand('copy');field.remove();
-  if(copied){button.classList.add('copied');setTimeout(()=>button.classList.remove('copied'),1800);return;}
+  if(copied){button.classList.add('copied');announcePassageCopy();setTimeout(()=>button.classList.remove('copied'),1800);return;}
  }catch{}
  showCitationStatus(t('Označite i kopirajte pasus.','Select and copy the paragraph.'),text);
 }
@@ -1299,7 +1385,7 @@ function openSourceFootnote(trigger,context,key,extra=[],focus=false,selectedPar
  const rawNote=context.rawPlan.notes.find(n=>n.key===key);
  const para=selectedParagraph||context.original.find(p=>p.start<=rawNote.bodyStart&&p.end>rawNote.bodyStart);
  if(para){
-  const controls=passageControls(context.w,context.lang,para,archivedPassage(context.version,para,context.raw,context.lineStarts),note.body);
+  const controls=passageControls(context.w,context.lang,para,archivedPassage(context.version,para,context.raw,context.lineStarts),note.body,true);
   controls.classList.add('source-footnote-citation');tip.append(controls);
  }
  const dismiss=document.createElement('button');dismiss.className='source-footnote-close';dismiss.type='button';dismiss.textContent='×';dismiss.setAttribute('aria-label',t('Zatvori napomenu','Close note'));dismiss.addEventListener('click',()=>{closeSourceFootnote(trigger);focusAfterNoteClose(trigger)});tip.append(dismiss);
@@ -1431,6 +1517,7 @@ function isChapterHeading(text,previous='',work={}){
  return shortHeading||numberHeading||labelledTitle||chapterTitle;
 }
 function renderReaderPassages(target,w,lang,raw,version=null,segment=null){
+ const inlineReferences=version&&!w._rawEdition?authorReferences.filter(r=>r.work_id===w.id&&validReference(r)):[];
  const display=lang==='sr'?sourceDisplayText(w,raw):raw;
  const original=paragraphPassages(raw).map((p,i)=>segment?({...p,id:segment.ids[i],archiveLines:segment.lines[i]}):p),blocks=paragraphPassages(display),lineStarts=version?sourceLineStarts(raw):[],frontmatterEnd=technicalFrontmatterEnd(w,lang,raw);
  const rendered=[];
@@ -1446,7 +1533,7 @@ function renderReaderPassages(target,w,lang,raw,version=null,segment=null){
    const span=document.createElement('span');span.className='passage';span.id=lang+'-'+p.id;span.dataset.passageId=p.id;
    const text=lang==='sr'?sourceDisplayText(w,p.text):p.text;
    if(isChapterHeading(text,original[original.indexOf(p)-1]?.text,w))span.classList.add('chapter-heading');
-   if(isSourceApparatus(w,lang,p,frontmatterEnd)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(prepared)renderAnnotatedText(span,text,notes,prepared);else span.textContent=text;globalThis.TheoriaMath?.renderParagraph(span,w.id,lang,p.id,text);span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);if(!span.hidden)appendSourceFigure(target,w,lang,text);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
+   if(isSourceApparatus(w,lang,p,frontmatterEnd)){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');span.textContent=text;}else{if(prepared)renderAnnotatedText(span,text,notes,prepared);else span.textContent=text;globalThis.TheoriaMath?.renderParagraph(span,w.id,lang,p.id,text);linkVerifiedMentions(span,w,lang,p,version,inlineReferences);span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),text));}target.append(span);if(!span.hidden)appendSourceFigure(target,w,lang,text);rendered.push({p,displayText:text,span,start:p.start,end:p.end});cursor=p.end;
   }
   if(cursor<raw.length)target.append(document.createTextNode(raw.slice(cursor)));
   return {target,raw,display:target.textContent,rendered,offsetsComparable:false};
@@ -1463,7 +1550,7 @@ function renderReaderPassages(target,w,lang,raw,version=null,segment=null){
   else if(prepared)renderAnnotatedText(span,b.text,notes,prepared);else span.textContent=b.text;
   const markerOnly=sourceNotes?.plan.refs.some(r=>r.title&&r.marker&&r.start<=b.start&&r.end>=b.end);
   if(markerOnly){span.hidden=true;span.setAttribute('aria-hidden','true');span.classList.add('source-apparatus-hidden');}
-  if(!entirelyHidden&&!markerOnly){globalThis.TheoriaMath?.renderParagraph(span,w.id,lang,p.id,b.text);span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),visibleCopyParagraph(b.text,b.start,sourceNotes)));}target.append(span);if(!span.hidden)appendSourceFigure(target,w,lang,b.text);rendered.push({p,displayText:b.text,span,start:b.start,end:b.end});cursor=b.end;
+  if(!entirelyHidden&&!markerOnly){globalThis.TheoriaMath?.renderParagraph(span,w.id,lang,p.id,b.text);linkVerifiedMentions(span,w,lang,p,version,inlineReferences);span.append(passageControls(w,lang,p,archivedPassage(version,p,raw,lineStarts),visibleCopyParagraph(b.text,b.start,sourceNotes)));}target.append(span);if(!span.hidden)appendSourceFigure(target,w,lang,b.text);rendered.push({p,displayText:b.text,span,start:b.start,end:b.end});cursor=b.end;
  }
  if(cursor<display.length){const gap=display.slice(cursor);if(sourceNotes)appendSourceNoteText(target,gap,cursor,sourceNotes);else target.append(document.createTextNode(gap));}
  appendTitleSourceNotes(target,sourceNotes);
@@ -1612,6 +1699,7 @@ async function reader(w,version){
 }
 function searchOptions(){return {main,works,lang:uiLang(),t,title,author:authorLabel,href,workPath,workDate,workType,workStatusTags,philFiltersHTML,philMatch}}
 function draw(){
+ dismissPassageMenu();
  dismissReaderTip();
  globalThis.CSS?.highlights?.delete('theoria-quotation');
  const version=++renderVersion;
@@ -1662,7 +1750,7 @@ document.addEventListener('click',e=>{
  if(button?.hasAttribute('data-debate-top')){window.scrollTo({top:0,behavior:'smooth'});return}
  if(button?.hasAttribute('data-clear-filters')){query=category=translationFilter=ocrFilter='';philFilters={};reversedWorks=false;categoryOrder=0;workSort='importance';workView='grid';if(route==='polemike'){key='';history.replaceState(history.state,'',location.pathname+location.search+'#polemike')}draw();return}
  if(button?.dataset.readerChapter&&!button.disabled&&route==='delo'){const w=byId(key);if(w)goReaderChapter(w,button.dataset.readerChapter);return}
- if(button?.dataset.cite){copyPassageCitation(button);return}
+ if(button?.dataset.cite){openPassageMenu(button);return}
  if(button?.dataset.projectSplit){aboutSplit=button.dataset.projectSplit==='true';draw();$('.project-description')?.scrollIntoView?.({block:'start',behavior:'smooth'});return}
  if(['sr-Cyrl','sr-Latn','en','sr'].includes(button?.dataset.lang)){const next=button.dataset.lang;en=next==='en';if(!en)srScript=next==='sr-Latn'?'Latn':'Cyrl';readerScript='auto';store('theoria-language',uiLang());if(new URLSearchParams(location.search).has('lang')){const u=new URL(location.href);u.searchParams.set('lang',uiLang());history.replaceState(null,'',u.href)}draw()}
  if(button?.dataset.workReverse==='true'){reversedWorks=!reversedWorks;draw();$('.work-sort-quick')?.focus({preventScroll:true});return}
@@ -1700,7 +1788,7 @@ async function start(){
     optional('art/design/gallery.json',validArt),
     optional('corpus/text-versions.json?v=20261226-t506',validTextVersion),
     optional('corpus/collection-sources.json',s=>s&&s.name_sr&&s.name_en&&safeUrl(s.url)),
-    optional('corpus/references.json?v=20261225-0800',validReference),
+    optional('corpus/references.json?v=20261229-citation1',validReference),
     optional('corpus/external-works.json?v=20261226-t506',validExternalWork),
     optional('corpus/statistics.json?v='+globalThis.TheoriaPassages.digest(works.map(w=>w.id+':'+activeTextHash(w)).join('|')),validCorpusStat),
     optional('corpus/intra-author-conflicts.json?v=1',validIntraConflict)

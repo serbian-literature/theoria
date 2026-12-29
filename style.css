@@ -818,3 +818,15 @@ html:has([data-debate-top]) .sl-back-top{display:none!important}
 .art-usage-chip:hover,.art-usage-chip:focus-visible{outline:2px solid #3c3e35;outline-offset:2px}
 @media(hover:none),(pointer:coarse){.art-usage-chips{opacity:1}.art-usage-chip{width:32px;height:32px}}
 @media(prefers-reduced-motion:reduce){.art-usage-title>a:first-child,.art-usage-chips{transition:none}}
+/* Reader copy/citation menu: one compact action control; no changes to text geometry. */
+.passage-copy-menu{position:fixed;z-index:11000;display:grid;gap:.15rem;min-width:min(14rem,calc(100vw - 16px));max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);overflow:auto;padding:.35rem;background:#fffdf8;color:#20372c;border:1px solid #9bad96;border-radius:7px;box-shadow:0 8px 25px #1c312b35;font:normal .93rem/1.35 Arial,sans-serif}
+.passage-copy-menu button{display:block;width:100%;min-height:44px;padding:.65rem .75rem;text-align:start;background:none;border:1px solid transparent;border-radius:4px;color:inherit;font:inherit;cursor:pointer;white-space:normal}
+.passage-copy-menu button:focus-visible,.passage-copy-menu button:hover{outline:2px solid #52775a;outline-offset:-2px;background:#eef3e9}
+.passage-copy-menu button:disabled{opacity:.45;cursor:not-allowed}
+#passage-copy-confirm{position:fixed;inset:auto 1rem 1rem auto;z-index:11000;padding:.65rem 1rem;border-radius:6px;background:#315842;color:#fff;font:600 .9rem/1.3 Arial,sans-serif;box-shadow:0 4px 15px #1c312b30}
+.verified-inline-reference{color:inherit;text-decoration:underline;text-decoration-color:#5b7a62;text-decoration-thickness:1px;text-underline-offset:.16em}
+.verified-inline-reference:focus-visible{outline:2px solid #52775a;outline-offset:2px}
+.sl-reader-dark .passage-copy-menu{background:#2e3940;color:#f8f6f1;border-color:#849b90}
+.sl-reader-dark .passage-copy-menu button:focus-visible,.sl-reader-dark .passage-copy-menu button:hover{background:#455760;outline-color:#bfd5c6}
+.sl-reader-dark .verified-inline-reference{text-decoration-color:#a1cbb2}
+@media(pointer:coarse){.reader .passage-tools>button,.reader .parallel .passage-tools>button{min-width:32px;min-height:32px}}

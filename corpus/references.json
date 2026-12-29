@@ -10,7 +10,9 @@
     "source_sha256": "9c3b870d56ebbd9535fcf4287821a82a4ff0a31fa86e7bf8667d83f9923c0da8",
     "quote_en": "I should like to hear what my friends Bogdan Popović, Branko Popović and Todor Manojlović have to say on the subject.",
     "en_path": "corpus/en/T124.txt",
-    "en_sha256": "4d3e530ee0f0432b07b8a9645afe4f5733c14ec5f2a3dfc56e9d23e44777b604"
+    "en_sha256": "4d3e530ee0f0432b07b8a9645afe4f5733c14ec5f2a3dfc56e9d23e44777b604",
+    "paragraph_id_sr": "p-40fe2d1c512f7776-1",
+    "paragraph_id_en": "p-b5914eb399892519-1"
   },
   {
     "id": "ref-t031-106fd962604a",
@@ -43,7 +45,9 @@
     "source_sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
     "quote_en": "There is only one other thing, almost superfluous to mention after Mr Bogdan Popović's masterly criticism of Šantić's poems, in which “the secret of the whole world” was brought out with such force and courage as the editors of Serbian literary journals are incapable of.",
     "en_path": "corpus/en/T112.txt",
-    "en_sha256": "7d36b84d5d97a6c2fa06ba9c6f20d4166b0fc8f0c0c4b479aad67527e173431a"
+    "en_sha256": "7d36b84d5d97a6c2fa06ba9c6f20d4166b0fc8f0c0c4b479aad67527e173431a",
+    "paragraph_id_sr": "p-3bff19e4b0aa884f-1",
+    "paragraph_id_en": "p-b3e98ce7e7a0af54-1"
   },
   {
     "id": "ref-t212-8209923aaa18",
@@ -56,7 +60,9 @@
     "source_sha256": "160e727b756686e696a5f9222786dba7de51af251888e2c6863583ef19363fb9",
     "quote_en": "[1] Bogdan Popović: Review of the first volume of Poems by D. Gligorović Sokoljanin.",
     "en_path": "corpus/en/T212.txt",
-    "en_sha256": "68213cce244e9f3efc2bfceb903fc227e508857a793ecea5b777734284a3e4cf"
+    "en_sha256": "68213cce244e9f3efc2bfceb903fc227e508857a793ecea5b777734284a3e4cf",
+    "paragraph_id_sr": "p-04af769fb55fb958-1",
+    "paragraph_id_en": "p-ff2f4bd1a316199c-1"
   },
   {
     "id": "ref-t216-bea2415a69fb",
@@ -69,7 +75,9 @@
     "source_sha256": "228abee89dedc45b66ada0afb962f5d13cd344656634b63cc66875633243e9a2",
     "quote_en": "Mr Bogdan Popović, with the literary liberalism that distinguished his editorship of the Serbian Literary Gazette, and eager to give every young talent room and opportunity to show itself, could not prevail upon him to print a single piece.",
     "en_path": "corpus/en/T216.txt",
-    "en_sha256": "e84e80d860de3ade4cf0845e5f90b0239ce2f5e33f1c571491468df24aa16765"
+    "en_sha256": "e84e80d860de3ade4cf0845e5f90b0239ce2f5e33f1c571491468df24aa16765",
+    "paragraph_id_sr": "p-6c5b8bb610ac9fa4-1",
+    "paragraph_id_en": "p-abd285eadef35ed6-1"
   },
   {
     "id": "ref-t224-a9f36c05880e",
@@ -82,7 +90,9 @@
     "source_sha256": "cb1bf6467b59e9f3a248666be15ea102878cf5ad8d56a5afe238de20dac2aa40",
     "quote_en": "And whoever knows how matters stand among us in all these respects would share Mr Bogdan Popović's sympathies.",
     "en_path": "corpus/en/T224.txt",
-    "en_sha256": "f2ab66f648813590a6f5a125b31af69261b54c8f0541fe81e7da34eb2c99c08e"
+    "en_sha256": "f2ab66f648813590a6f5a125b31af69261b54c8f0541fe81e7da34eb2c99c08e",
+    "paragraph_id_sr": "p-deb1cfb43c2d235e-1",
+    "paragraph_id_en": "p-b2dccac7a279e831-1"
   },
   {
     "id": "ref-t045-ada02bc19b21",
@@ -92,7 +102,8 @@
     "kind": "citation",
     "quote_sr": "Na čelu današnje književne kritike stoji Bogdan Popović (rogj. 1863). “ On je stvorio modernu književnu kritiku srpsku.”",
     "source_path": "corpus/sr_reading/T045.txt",
-    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa",
+    "paragraph_id_sr": "p-eb04155c92df3b47-1"
   },
   {
     "id": "ref-t129-2794d08c5196",
@@ -102,7 +113,8 @@
     "kind": "mention",
     "quote_sr": "Говор о животу и раду\nМарковића држао је студенат Димитрије Туцовић.",
     "source_path": "corpus/sr/T129.txt",
-    "source_sha256": "04b5b595850dcdea6174f4e8b94ef7a45f5d89670181a4099fefebf43e7acdd7"
+    "source_sha256": "04b5b595850dcdea6174f4e8b94ef7a45f5d89670181a4099fefebf43e7acdd7",
+    "paragraph_id_sr": "p-fcb5fa6767827601-1"
   },
   {
     "id": "ref-t031-71ebf8bffec4",
@@ -135,7 +147,9 @@
     "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
     "quote_en": "Dositej Obradović, born in a purely Ekavian region, who perhaps did more than anyone else to make the Ekavian dialect prevail in Serbian literature, began to write in the Southern dialect because he had spent a considerable time, precisely at the beginning of his literary career, in northern and southern Dalmatia (1761–1765, 1769–1771).",
     "en_path": "corpus/en/T038.txt",
-    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692",
+    "paragraph_id_sr": "p-81b9a5abbb6a5283-1",
+    "paragraph_id_en": "p-c8f2206e912f25a3-1"
   },
   {
     "id": "ref-t061-416eb364cb1a",
@@ -148,7 +162,9 @@
     "source_sha256": "c7e49817c4e1d57938f301578d7fe5c40932785135f4adedc3f37f145492c034",
     "quote_en": "Just as he did more than anyone else to form the modern national idea among the Serbs, Dositej Obradović saw more clearly than anyone else, and expressed more eloquently, what a liberated Serbia meant for the whole Serbian people.",
     "en_path": "corpus/en/T061.txt",
-    "en_sha256": "232d42e7d34754ca107b2579a03d0f2bc192d076b6e7f4462ca26ac0a77a66c0"
+    "en_sha256": "232d42e7d34754ca107b2579a03d0f2bc192d076b6e7f4462ca26ac0a77a66c0",
+    "paragraph_id_sr": "p-08a2f9a3752b7999-1",
+    "paragraph_id_en": "p-1acc6837c9905adb-1"
   },
   {
     "id": "ref-t062-1cf060f9e4c3",
@@ -161,7 +177,9 @@
     "source_sha256": "b5ac7c37cbdab1eaa452ba3618c4b6a1de1266c069843bb103d255d5f87bd14a",
     "quote_en": "Dositej Obradović translates Damon by the “witty and most wise Lessing” and mentions Molière and his “witty and morally edifying comedies” Tartuffe, The Misanthrope and The Miser, saying that those “though invented compositions portray the image and the various dispositions of humankind, sharpen the mind, and, amusing intelligent readers, give them wonderful and most useful moral lessons.”",
     "en_path": "corpus/en/T062.txt",
-    "en_sha256": "c6333183f931584dc541879475b1bec6164116b0a2d15dfa0e2aac76154d3d8e"
+    "en_sha256": "c6333183f931584dc541879475b1bec6164116b0a2d15dfa0e2aac76154d3d8e",
+    "paragraph_id_sr": "p-52088271e264121d-1",
+    "paragraph_id_en": "p-5c55b64860583667-1"
   },
   {
     "id": "ref-t180-80eacdaf3533",
@@ -174,7 +192,9 @@
     "source_sha256": "97eb2b05d11a2746f9fd75656e9d51a694d0e11a00049ae5eef49529c801fa0f",
     "quote_en": "Whatever its merits or deficiencies, our old Great School, which Dositej Obradović had opened with his prophetic words, was for whole generations of our people what the Oxford colleges were for England and the Sorbonne and the École Normale for France.",
     "en_path": "corpus/en/T180.txt",
-    "en_sha256": "6b2231b9d9d013c0231ec152b9767e1f8dfefa2714c68ac2dd4910dd3b92d708"
+    "en_sha256": "6b2231b9d9d013c0231ec152b9767e1f8dfefa2714c68ac2dd4910dd3b92d708",
+    "paragraph_id_sr": "p-46822c10a4355f1a-1",
+    "paragraph_id_en": "p-ed6f834fc2c03586-1"
   },
   {
     "id": "ref-t228-5e2c9fcf115f",
@@ -187,7 +207,9 @@
     "source_sha256": "5194fe534a5c103ab936077845b76fad62341fd8f077cdcb49c153ed3b5b1f21",
     "quote_en": "His utterance was bold, powerful, supported by arguments, serious; reason had found its expression in him, and in the nineteenth century this young man played in our public life the same part as the great unfrocked priest Dositej had played in the late eighteenth: introducing European, Western, rational ideas into the stifling and primitive atmosphere of our Eastern society, backward in every respect.",
     "en_path": "corpus/en/T228.txt",
-    "en_sha256": "a074697f5398affa3ec769d5f0b8d1e44f4926b06a2dd5db20ebb22d6bb833ac"
+    "en_sha256": "a074697f5398affa3ec769d5f0b8d1e44f4926b06a2dd5db20ebb22d6bb833ac",
+    "paragraph_id_sr": "p-7490851d8d3d341a-1",
+    "paragraph_id_en": "p-9dbb023bda8a55a1-1"
   },
   {
     "id": "ref-t266-6f8445523390",
@@ -197,7 +219,8 @@
     "kind": "mention",
     "quote_sr": "Пре\nсвега, ти се диалекти нису јавили, у књижевно-\nсти наравно, сви у исто време: јекавски је почео\nс првим дубровачким песницима; икавски штокавски, век и по доцније, с Дивковићем; екавски народни, још за толико доцније, с Доситијем.",
     "source_path": "corpus/sr/T266.txt",
-    "source_sha256": "0cfe0c781e4b5c7e1f73aeee5baebc7aa56e35b27fdd101435b4770c0d59a6c0"
+    "source_sha256": "0cfe0c781e4b5c7e1f73aeee5baebc7aa56e35b27fdd101435b4770c0d59a6c0",
+    "paragraph_id_sr": "p-85388fad8b08fe74-1"
   },
   {
     "id": "ref-t269-ac099902c716",
@@ -210,7 +233,9 @@
     "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
     "quote_en": "With the exception of Dositej and Archpriest Matija, who received an article or review each, one might say that Vila discussed none of our men of letters with care and study.",
     "en_path": "corpus/en/T269.txt",
-    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b",
+    "paragraph_id_sr": "p-3304a1ecd532e475-1",
+    "paragraph_id_en": "p-4230c4817932a249-1"
   },
   {
     "id": "ref-t272-0c2d6ac97407",
@@ -223,7 +248,9 @@
     "source_sha256": "d84594794e950f8badecd9fee98fc752547f592af30ea1e336b8a00e433aaded",
     "quote_en": "Of Dositej he says that “in his language and composition one feels the influence of the writers of Dubrovnik.”",
     "en_path": "corpus/en/T272.txt",
-    "en_sha256": "16748e9eb20d7eb81615b673ac234516b016ac0eb97163dbcc45eb4f4bef68da"
+    "en_sha256": "16748e9eb20d7eb81615b673ac234516b016ac0eb97163dbcc45eb4f4bef68da",
+    "paragraph_id_sr": "p-55e98df00eaa54d6-1",
+    "paragraph_id_en": "p-1b6a3b4242e01ede-1"
   },
   {
     "id": "ref-t143-f252de886324",
@@ -238,7 +265,9 @@
     "en_path": "corpus/en/T143.txt",
     "en_sha256": "7fbdcb93c0f120429f2075d70b83aaf08b0cc8b041659336460f6cb66bb9fd7c",
     "omitted_after_sr": true,
-    "omitted_after_en": true
+    "omitted_after_en": true,
+    "paragraph_id_sr": "p-deda0e4d4a7b60ff-1",
+    "paragraph_id_en": "p-38ffee1735da70b5-1"
   },
   {
     "id": "ref-t002-cb25beabd462",
@@ -251,7 +280,9 @@
     "source_sha256": "e4489880d109fe3ac8eec04f9674014ce44181feb33c9ba7266f33f70a68ca3c",
     "quote_en": "Only in 1783 did Dositej Obradović first say that we should write in the Serbian language as the people speak, and he himself began to write thus to the best of his knowledge.",
     "en_path": "corpus/en/T002.txt",
-    "en_sha256": "f4dd2575b63299bd381d37a8029757ac3d51db8f5c106fb3cd4b527015946ce2"
+    "en_sha256": "f4dd2575b63299bd381d37a8029757ac3d51db8f5c106fb3cd4b527015946ce2",
+    "paragraph_id_sr": "p-0416416514df035f-1",
+    "paragraph_id_en": "p-5440b943467ec57f-1"
   },
   {
     "id": "ref-t023-b448c87fb187",
@@ -264,7 +295,9 @@
     "source_sha256": "a638e8f452e8b5132e822edab6be4804a317b365ef3f34471dd728258c33b82d",
     "quote_en": "Let Dositej excuse me in this matter: in this branch of writing, nearly thirty years later he corrected one of his own errors, and even then did not get it quite as it should have been [2].”",
     "en_path": "corpus/en/T023.txt",
-    "en_sha256": "2358745e329d0938d361a4dcf93aa9e2a8e2f711baf9777836c1d7ac2440b6b6"
+    "en_sha256": "2358745e329d0938d361a4dcf93aa9e2a8e2f711baf9777836c1d7ac2440b6b6",
+    "paragraph_id_sr": "p-ffb4fabd91c50a17-1",
+    "paragraph_id_en": "p-8b1101cbde5795dd-1"
   },
   {
     "id": "ref-t088-d096cab52578",
@@ -277,7 +310,9 @@
     "source_sha256": "bf9bf7e6a8810e0c5d4e90375bf4c519e36a82d9e5a335b16b21a059e2f3f9dc",
     "quote_en": "In addition to the two authors mentioned above, I shall also add here some lines from Roxalie Antuna Kanislicha (The Rosalia of Antun Kanižlić), printed in Vienna in 1780 (thus again three years before Dositej's first book).",
     "en_path": "corpus/en/T088.txt",
-    "en_sha256": "32d2fb617bbf02cd9399cfe6cf2cf433e4fa87508363246ab5cf130f6f7123c6"
+    "en_sha256": "32d2fb617bbf02cd9399cfe6cf2cf433e4fa87508363246ab5cf130f6f7123c6",
+    "paragraph_id_sr": "p-466e5d2afc8b1a65-1",
+    "paragraph_id_en": "p-5d8627eb53c19bb1-1"
   },
   {
     "id": "ref-t039-da391a209ae3",
@@ -290,7 +325,9 @@
     "source_sha256": "6f32c9b3b4de67b509a461c0d18d72a2943428fa87d5128212f708f42ef67f8a",
     "quote_en": "Some of them are interesting as personalities, such as Milica Stojadinović the Serbian Woman and Draga Dejanović; others, such as Mrs Jelena Dimitrijević, displayed certain literary qualities in their writing as well.",
     "en_path": "corpus/en/T039.txt",
-    "en_sha256": "59efb87744166e3704a380abd54c7cddf10fa29f7477e9f6c66377b9d35ceabc"
+    "en_sha256": "59efb87744166e3704a380abd54c7cddf10fa29f7477e9f6c66377b9d35ceabc",
+    "paragraph_id_sr": "p-b38d0e97fb10da8a-1",
+    "paragraph_id_en": "p-8d2b27ef33473b4a-1"
   },
   {
     "id": "ref-t127-784849c7b5b2",
@@ -303,7 +340,9 @@
     "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
     "quote_en": "Dučić is an extraordinarily interesting poetic phenomenon, representative of the artist in whom all the characteristics of the race, all the tendencies of the spirit, have been transposed into the sphere of purely aesthetic values.",
     "en_path": "corpus/en/T127.txt",
-    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9"
+    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9",
+    "paragraph_id_sr": "p-339f1a345568332e-1",
+    "paragraph_id_en": "p-3d5f5c6e46975f94-1"
   },
   {
     "id": "ref-t127-a7f150d05b37",
@@ -316,7 +355,9 @@
     "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
     "quote_en": "Dučić does not experience his feelings with much immediacy, but he experiences them at once as poems, and that is certainly a characteristic of a great artist.",
     "en_path": "corpus/en/T127.txt",
-    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9"
+    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9",
+    "paragraph_id_sr": "p-4c7d286ad70e8c81-1",
+    "paragraph_id_en": "p-ac8cfdfe26596902-1"
   },
   {
     "id": "ref-t014-7a259fe2111e",
@@ -329,7 +370,9 @@
     "source_sha256": "fa93a406390050b1a71360ff61522d4191bfd2628ee61ec20d38d93a17aafc95",
     "quote_en": "This is followed by poetry of the highest artistic form and polish, with full and richly ramified diction, predominantly stylistic poetry, virtuoso poetry (Dučić, Šantić, Rakić).",
     "en_path": "corpus/en/T014.txt",
-    "en_sha256": "bd2420b148eadcca1ca1e531293da907daa9a17ab86c98bebc64db642cea8092"
+    "en_sha256": "bd2420b148eadcca1ca1e531293da907daa9a17ab86c98bebc64db642cea8092",
+    "paragraph_id_sr": "p-73f3ae1ac466f769-1",
+    "paragraph_id_en": "p-655773e4e0c53f50-1"
   },
   {
     "id": "ref-t031-26a3cb0c715b",
@@ -352,7 +395,9 @@
     "source_sha256": "6f32c9b3b4de67b509a461c0d18d72a2943428fa87d5128212f708f42ef67f8a",
     "quote_en": "There are some who prefer Turgenev's Torrents of Spring to Flaubert's Salammbô, Dickens's David Copperfield to Baudelaire's Flowers of Evil, certain poems of Zmaj from Withered Rosebuds or Aleksa Šantić's The Eve of the Feast to the Blue Legends of Jovan Dučić.",
     "en_path": "corpus/en/T039.txt",
-    "en_sha256": "59efb87744166e3704a380abd54c7cddf10fa29f7477e9f6c66377b9d35ceabc"
+    "en_sha256": "59efb87744166e3704a380abd54c7cddf10fa29f7477e9f6c66377b9d35ceabc",
+    "paragraph_id_sr": "p-a613a69952e0a7b1-1",
+    "paragraph_id_en": "p-85b09c3ad74228e8-1"
   },
   {
     "id": "ref-t113-a553deb33a1e",
@@ -365,7 +410,9 @@
     "source_sha256": "6c1615c8964ae205d5f609e2ea1594c51e0bc2d37da30d14c9d751a85c776219",
     "quote_en": "Its fundamental defect is that it is excessively egoistic. Jovan Dučić is abandoning intimate, purely lyrical poetry, in which he has achieved such fine success, and following the Symbolists, believing that what is modern (and Symbolism is not even that today!) is at the same time new.",
     "en_path": "corpus/en/T113.txt",
-    "en_sha256": "9c4ccf16146daf5db1d0da591c12794a62ced426fd5d9119c827d946eabe746b"
+    "en_sha256": "9c4ccf16146daf5db1d0da591c12794a62ced426fd5d9119c827d946eabe746b",
+    "paragraph_id_sr": "p-0c9bd9b43c9b8eb4-1",
+    "paragraph_id_en": "p-b55160d8dc866bda-1"
   },
   {
     "id": "ref-t179-542f0fa7359b",
@@ -378,7 +425,9 @@
     "source_sha256": "f94553b8243db1a0a001f9234c182c001ff0e6d1bf1c70a9f9a10f9768520183",
     "quote_en": "It is a substantial “book of verse,” of the kind to which our more recent and contemporary poets have disaccustomed us. As early as 1887 Vojislav Ilić brought out a sizeable volume into which he incorporated the greater part and the best of his work; Mr. Jovan Dučić did likewise with his collection of 1901.",
     "en_path": "corpus/en/T179.txt",
-    "en_sha256": "784603b98ebf719038cefd295a8d8b1a5b7cc1a987e858cdf2bc9f81faccebbf"
+    "en_sha256": "784603b98ebf719038cefd295a8d8b1a5b7cc1a987e858cdf2bc9f81faccebbf",
+    "paragraph_id_sr": "p-b0e461e34b854e20-1",
+    "paragraph_id_en": "p-c5303c60509f13e2-1"
   },
   {
     "id": "ref-t221-203f64291233",
@@ -391,7 +440,9 @@
     "source_sha256": "57c380b22bb1ff2fe47c9cd1a1daecc4b2b14f574d4449418dd6b5cfc98423f7",
     "quote_en": "If Mr Rakić as a poet in general might have to dispute primacy in contemporary Serbian poetry with Mr Jovan Dučić, in point of form he is beyond all dispute in first place; we have no verses today more polished, more perfect, more impeccable than his. A contemporary critic has divided poets into fluid poets, such as our Mr Dučić would be, and metallic poets, such as Mr Rakić would be with his ringing and pure verses, which resound with the sound of a precious metal.",
     "en_path": "corpus/en/T221.txt",
-    "en_sha256": "1396be90e4d25c19dcdaa6c75f14bde1af6d594820c0f552c70472dd15120fca"
+    "en_sha256": "1396be90e4d25c19dcdaa6c75f14bde1af6d594820c0f552c70472dd15120fca",
+    "paragraph_id_sr": "p-a2126fee20791db1-1",
+    "paragraph_id_en": "p-bdd7991a9fdf6286-1"
   },
   {
     "id": "ref-t045-46c669e8ad9b",
@@ -401,7 +452,8 @@
     "kind": "mention",
     "quote_sr": "Prvi je megju srpskim pesnicima Jovan Dučić (rogj. 1874).",
     "source_path": "corpus/sr_reading/T045.txt",
-    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa",
+    "paragraph_id_sr": "p-21dcda192e9ed835-1"
   },
   {
     "id": "ref-t052-10cbaf1aa813",
@@ -414,7 +466,9 @@
     "source_sha256": "e1f60670dc855dda7157b71f57e493aecd4afc0ecbd1e66902dc89fedbc58835",
     "quote_en": "Let us take from our poetry Dučić, who in his good things discovered a combination of concepts rounded off by a certain overall sensuality.",
     "en_path": "corpus/en/T052.txt",
-    "en_sha256": "18362375abb7d2f7e6fd757e448a81995cb408914cbfa0ed7b5e3d2847489398"
+    "en_sha256": "18362375abb7d2f7e6fd757e448a81995cb408914cbfa0ed7b5e3d2847489398",
+    "paragraph_id_sr": "p-8352f1489e04e156-1",
+    "paragraph_id_en": "p-063ae0e60b85b08b-1"
   },
   {
     "id": "ref-t031-2ee5a0944ea4",
@@ -447,7 +501,9 @@
     "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
     "quote_en": "In the first place, the Southern dialect is not uniform. In 1839, in his Reply to Jovan Hadžić, Karadžić says that he began by writing in the Herzegovinian manner and now writes in the Dubrovnik manner, of which it might be said “that it is the urban, genteel speech of the Southern dialect.”",
     "en_path": "corpus/en/T038.txt",
-    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692",
+    "paragraph_id_sr": "p-e6c4231405cf0763-1",
+    "paragraph_id_en": "p-b99cb4f437f18385-1"
   },
   {
     "id": "ref-t065-28c9fedc320d",
@@ -460,7 +516,9 @@
     "source_sha256": "f729eaf090a9e97054f5e444e004cf161ba7e6d1845e62c56ce57fdd70dfc55d",
     "quote_en": "In Volume IV the more interesting correspondence is with Jovan Hadžić; Vasilije Popović, the prince of the Čačak nahija and brother-in-law of Prince Miloš; Josif Milovuk, a merchant in Pest and one of the first Serbian booksellers and publishers; the hegumen Samuilo Sevastijan Ilić of Karlovac, the publisher of Dositej Obradović; Dimitrije Vladisavljević, a Serbian teacher in Trieste; Dimitrije P. Tirol, a writer in Temišvar; and especially Václav Hanka and Pavol Jozef Šafárik.",
     "en_path": "corpus/en/T065.txt",
-    "en_sha256": "b4cf665388fd3147a75224e43441f41a51440980a783b553ebd7e2e2272585fa"
+    "en_sha256": "b4cf665388fd3147a75224e43441f41a51440980a783b553ebd7e2e2272585fa",
+    "paragraph_id_sr": "p-550a4cced1d1926c-1",
+    "paragraph_id_en": "p-d905f9e34c523654-1"
   },
   {
     "id": "ref-t045-3f3a6883f012",
@@ -470,7 +528,8 @@
     "kind": "mention",
     "quote_sr": "Jovan Hadžić (1799—1869) više se pročuo svojim suparništvom prema Vuku i njegovoj reformi nego svojom poezijom.",
     "source_path": "corpus/sr_reading/T045.txt",
-    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa",
+    "paragraph_id_sr": "p-75eb87663ff4fab7-1"
   },
   {
     "id": "ref-t269-065ece7aeda0",
@@ -483,7 +542,9 @@
     "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
     "quote_en": "At that time classicism had been completely rejected; this was presumably one result of the victory of the national-minded Vuk over the classicist Svetić.",
     "en_path": "corpus/en/T269.txt",
-    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b",
+    "paragraph_id_sr": "p-cae12186ea3322c5-1",
+    "paragraph_id_en": "p-55d781372aa742ee-1"
   },
   {
     "id": "ref-t272-7fd90ebe35f0",
@@ -496,7 +557,9 @@
     "source_sha256": "d84594794e950f8badecd9fee98fc752547f592af30ea1e336b8a00e433aaded",
     "quote_en": "Perhaps it was he who also conceived the idea of launching in Dubrovnik such an agreeable almanac, on the model of the Zabavnik, Uranija, Danica, Grlica, Golubica and other publications founded and edited in various Serbian regions by Davidović, Tirol, Vuk, Milaković and Svetić.",
     "en_path": "corpus/en/T272.txt",
-    "en_sha256": "16748e9eb20d7eb81615b673ac234516b016ac0eb97163dbcc45eb4f4bef68da"
+    "en_sha256": "16748e9eb20d7eb81615b673ac234516b016ac0eb97163dbcc45eb4f4bef68da",
+    "paragraph_id_sr": "p-4c9ec998b797e5b0-1",
+    "paragraph_id_en": "p-6c3b8dbc549ff798-1"
   },
   {
     "id": "ref-t006-8556884b53d9",
@@ -509,7 +572,9 @@
     "source_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
     "quote_en": "Now I beg my readers to hear my reply (or my thoughts) to these thoughts of Mr Svetić.",
     "en_path": "corpus/en/T006.txt",
-    "en_sha256": "c78c2e7eb89c0b77c850c9a1171d01aa030cc46e98c41660dcd25127721ab042"
+    "en_sha256": "c78c2e7eb89c0b77c850c9a1171d01aa030cc46e98c41660dcd25127721ab042",
+    "paragraph_id_sr": "p-04acd481bb664bae-1",
+    "paragraph_id_en": "p-cee382ce6dae0b88-1"
   },
   {
     "id": "ref-t006-df5974be1937",
@@ -522,7 +587,9 @@
     "source_sha256": "751d8071d50f6a3e8af33f073070ce751abfd2c219d52e00436ae20e28335201",
     "quote_en": "Accordingly, I have now set out to say a few words about the Philological Miscellanies of Mr Jovan Hadžić, or Miloš Svetić; but whether I am the reviewer here, or whether it was Mr Hadžić and I am now defending myself against him, let the readers judge and decide.",
     "en_path": "corpus/en/T006.txt",
-    "en_sha256": "c78c2e7eb89c0b77c850c9a1171d01aa030cc46e98c41660dcd25127721ab042"
+    "en_sha256": "c78c2e7eb89c0b77c850c9a1171d01aa030cc46e98c41660dcd25127721ab042",
+    "paragraph_id_sr": "p-b7c5828ede469c74-1",
+    "paragraph_id_en": "p-cf8dd444335589bc-1"
   },
   {
     "id": "ref-t045-dff78418e2db",
@@ -532,7 +599,8 @@
     "kind": "mention",
     "quote_sr": "Skerlić je poklanjao pažnju i hrvatskim piscima, i njegov ogled o A. Starčeviću je jedan od najboljih i najsrećnijih.",
     "source_path": "corpus/sr_reading/T045.txt",
-    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa",
+    "paragraph_id_sr": "p-b19b5f94d367e2f2-1"
   },
   {
     "id": "ref-t130-501df7745ea6",
@@ -542,7 +610,8 @@
     "kind": "citation",
     "quote_sr": "Г. ], Скерлић у својој „Догматичној и импресионистичкој критици“ (С. К. Гласник, У, 3, 4, 1902) говорио је само о критици укуса.",
     "source_path": "corpus/sr_reading/T130.txt",
-    "source_sha256": "e78386339c3e484fdd277266c408966b3dd107e0931da169ba11e809507f0300"
+    "source_sha256": "e78386339c3e484fdd277266c408966b3dd107e0931da169ba11e809507f0300",
+    "paragraph_id_sr": "p-a4141fcfe5b4dfe3-1"
   },
   {
     "id": "ref-t031-fbae70f106bb",
@@ -562,7 +631,8 @@
     "kind": "citation",
     "quote_sr": "Стерија, пишући о Миловану\nВидаковићу,\nовако је говорио:\n„При\nоцењивању\nсписатеља\nи\nњихова заслуга\nморамо\nимати\nпред\nочима увек\nвреме и обстојателства у којима су писали;\nа осо-\nбито треба имати призрење\nна оне\nкоји први лед\nпробијају, или шуме крче“.\nЈедан од тих људи који\nпробијају лед и крче\nнове стазе био је и Богобој Атанацковић.",
     "source_path": "corpus/sr/T222.txt",
-    "source_sha256": "6e721fc7fe0bc94f991ea709723e3e6b07ea6d952cf5327f6b54bbdb7086b7bb"
+    "source_sha256": "6e721fc7fe0bc94f991ea709723e3e6b07ea6d952cf5327f6b54bbdb7086b7bb",
+    "paragraph_id_sr": "p-36adf21e9b0b62a2-1"
   },
   {
     "id": "ref-t271-920b8dcfe45e",
@@ -575,7 +645,9 @@
     "source_sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
     "quote_en": "I wrote about Jovan Sterija Popović's comedies as early as 1902, in my study Serbian Drama in the Nineteenth Century,[1] dealing with his principal comedies, such as The Liar and the Arch-Liar, The Miser, The Wicked Wife, The Pretentious Gourd, and Marriage for Men and Women. I wrote only a literary appraisal of them, an aesthetic critique.",
     "en_path": "corpus/en/T271.txt",
-    "en_sha256": "45f5f7bd497015c58632049789d3af0ca7aa52348ec48178342e5c2a9f9c30ee"
+    "en_sha256": "45f5f7bd497015c58632049789d3af0ca7aa52348ec48178342e5c2a9f9c30ee",
+    "paragraph_id_sr": "p-19745643e3deb863-1",
+    "paragraph_id_en": "p-b901ae2ab7d424cc-1"
   },
   {
     "id": "ref-t272-e73252eee009",
@@ -588,7 +660,9 @@
     "source_sha256": "d84594794e950f8badecd9fee98fc752547f592af30ea1e336b8a00e433aaded",
     "quote_en": "Ban’s theatre is moral: virtue and heroism are celebrated in it; but there is never even as much emotion in it as is to be found in Sterija (who was not especially rich in it either), in the well-known scene of Lahan when the deposed Tsar Constantine welcomes the new sovereign, Lahan.",
     "en_path": "corpus/en/T272.txt",
-    "en_sha256": "16748e9eb20d7eb81615b673ac234516b016ac0eb97163dbcc45eb4f4bef68da"
+    "en_sha256": "16748e9eb20d7eb81615b673ac234516b016ac0eb97163dbcc45eb4f4bef68da",
+    "paragraph_id_sr": "p-89532381b07bbc10-1",
+    "paragraph_id_en": "p-54728e789a4dcf81-1"
   },
   {
     "id": "ref-t275-08c4d8e69ca4",
@@ -598,7 +672,8 @@
     "kind": "mention",
     "quote_sr": "На крају једне од својих последњих\nрасправа, говорећи о једном нашем писцу који\nје у себи много имао а ипак није могао доћи\nдо неког не знам колико високог ранга (Стерија),\nНоваковић је дао неколико рефлексија које нам\nдонекле изгледају као његова лична исповест..",
     "source_path": "corpus/sr/T275.txt",
-    "source_sha256": "a0045fc6b2bf024ebb47d7f8ddd4c9789d517bf5d62db34e2c73e29fe2759ee3"
+    "source_sha256": "a0045fc6b2bf024ebb47d7f8ddd4c9789d517bf5d62db34e2c73e29fe2759ee3",
+    "paragraph_id_sr": "p-1c537d6ac9141b80-1"
   },
   {
     "id": "ref-t143-866e4d13d472",
@@ -613,7 +688,9 @@
     "en_path": "corpus/en/T143.txt",
     "en_sha256": "7fbdcb93c0f120429f2075d70b83aaf08b0cc8b041659336460f6cb66bb9fd7c",
     "omitted_after_sr": true,
-    "omitted_after_en": true
+    "omitted_after_en": true,
+    "paragraph_id_sr": "p-deda0e4d4a7b60ff-1",
+    "paragraph_id_en": "p-38ffee1735da70b5-1"
   },
   {
     "id": "ref-t031-deb07f000fbe",
@@ -636,7 +713,9 @@
     "source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
     "quote_en": "Mr Vladislav Petković is a Laza Kostić who, belated by a full half-century, has strayed into Belgrade; he is Brother Mita Popović who has heard something about Baudelaire; he is a Mr Sima Pandurović who has no talent; he is a Mr Svetislav Stefanović who has not read the German “thinkers” and has no philosophical pretensions; he is Arman Dival who has ceased to be a “dandy” and become a “bohème”—he is everything else and everyone else except Mr Vladislav Petković!",
     "en_path": "corpus/en/T036.txt",
-    "en_sha256": "b777e592f1fd3bb15da4cfa22f0d987855dc575fc2ccb4ab21b8f9abc748090c"
+    "en_sha256": "b777e592f1fd3bb15da4cfa22f0d987855dc575fc2ccb4ab21b8f9abc748090c",
+    "paragraph_id_sr": "p-491ef4ed1cc534d2-1",
+    "paragraph_id_en": "p-ddfa1b7115d4c194-1"
   },
   {
     "id": "ref-t063-257ff30ed854",
@@ -649,7 +728,9 @@
     "source_sha256": "3e3b1b3e6ee2666d4499e0957ad44ea72ec53f41eb26c7b32e857873959643e1",
     "quote_en": "While on the one hand there are people who regard him as a profound and original poet of “genius,” a sort of Laza Kostić, in certain circles he is regarded as one of the most muddled men ever to have written in Serbian, one of the most prolific contributors to the gibberish of our literature.",
     "en_path": "corpus/en/T063.txt",
-    "en_sha256": "6a57dd55a2295d43e98c9c14f2326cf4683a0e1d71b941c843f61953c1fe508c"
+    "en_sha256": "6a57dd55a2295d43e98c9c14f2326cf4683a0e1d71b941c843f61953c1fe508c",
+    "paragraph_id_sr": "p-72f13790c5605d6b-1",
+    "paragraph_id_en": "p-9b2b81abdbb4867e-1"
   },
   {
     "id": "ref-t178-2d0d3cfa8017",
@@ -662,7 +743,9 @@
     "source_sha256": "ede051bc94bd9688a1f9cdb9aa9910c14ada06460767ea01bceb75c3d98df438",
     "quote_en": "Mr Kosić, having to choose between the schools of Jovan Živanović and Laza Kostić, has opted for Kostić and writes in a fantastic Serbian language.",
     "en_path": "corpus/en/T178.txt",
-    "en_sha256": "8d53505fa7240c92121bd7a783f267e697a226d057cbbaaf8c8cb45b579afa8e"
+    "en_sha256": "8d53505fa7240c92121bd7a783f267e697a226d057cbbaaf8c8cb45b579afa8e",
+    "paragraph_id_sr": "p-40cdb24372192090-1",
+    "paragraph_id_en": "p-eccbe0aafced26c3-1"
   },
   {
     "id": "ref-t215-d3c076b99fa6",
@@ -675,7 +758,9 @@
     "source_sha256": "9e91355c246264e0df05f9d2c7852049460aa7a1e5b0ecfef380d4237f5ca1ee",
     "quote_en": "While at that same time the Serbs beyond the Sava gave us Zmaj, Jakšić and Laza Kostić in poetry, their short story came to a standstill at patriotic tales of hajduks and shallow sentimental stories in the manner of The Karlovci Student.",
     "en_path": "corpus/en/T215.txt",
-    "en_sha256": "642442e00a1c9da9bf0ae0f279b0c12c5ef4eb366290c881ac20bccb8ca3911f"
+    "en_sha256": "642442e00a1c9da9bf0ae0f279b0c12c5ef4eb366290c881ac20bccb8ca3911f",
+    "paragraph_id_sr": "p-6ba830b475335e37-1",
+    "paragraph_id_en": "p-feea96791ffa6d33-1"
   },
   {
     "id": "ref-t228-fb52d8404d1f",
@@ -688,7 +773,9 @@
     "source_sha256": "5194fe534a5c103ab936077845b76fad62341fd8f077cdcb49c153ed3b5b1f21",
     "quote_en": "It was translated into Serbian by V. Vujić in volume 117 of the Chronicle of Matica Srpska, and the fantastic Laza Kostić, who was then regarded as a tremendously great poet, accompanied it with remarks that were not in the least witty.",
     "en_path": "corpus/en/T228.txt",
-    "en_sha256": "a074697f5398affa3ec769d5f0b8d1e44f4926b06a2dd5db20ebb22d6bb833ac"
+    "en_sha256": "a074697f5398affa3ec769d5f0b8d1e44f4926b06a2dd5db20ebb22d6bb833ac",
+    "paragraph_id_sr": "p-77a4fbc6988fecf4-1",
+    "paragraph_id_en": "p-6d934679e8b24894-1"
   },
   {
     "id": "ref-t107-2ddf254ced3c",
@@ -701,7 +788,9 @@
     "source_sha256": "adfa04fe66a181291824a4dcf7f953a2c3b542ee830b0bd9a1f0db61ea287c81",
     "quote_en": "To imitate J. Ilić requires, in addition to poetic feeling, feeling in the purely Serbian spirit, such as has already been lost among us; to imitate Đ. Jakšić requires strength and an immense poetic temperament (which, moreover, militates against imitating another); to imitate L. Kostić mere eccentricity of ideas is not enough, but also wit is needed, which very often accompanies it in his poems.",
     "en_path": "corpus/en/T107.txt",
-    "en_sha256": "3f4d09fe573e57b2ee1e1f99941627f71884a59b91e9d89bc197e309bc1fc736"
+    "en_sha256": "3f4d09fe573e57b2ee1e1f99941627f71884a59b91e9d89bc197e309bc1fc736",
+    "paragraph_id_sr": "p-f9912c3f56b0febd-1",
+    "paragraph_id_en": "p-e6a1dfe7ca8395f2-1"
   },
   {
     "id": "ref-t265-764a9ae573f6",
@@ -714,7 +803,9 @@
     "source_sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
     "quote_en": "There are certain words in the manner of Laza Kostić: “тек” (instead of “ток,” flow), “пољубаца слад” (the sweetness of kisses), “претискај” (embrace), “дишљај” (breath), “гудба” (string music), “жудба” (yearning), “лудба” (madness), “милота” (loveliness).",
     "en_path": "corpus/en/T265.txt",
-    "en_sha256": "38357f278baa829ee5723774995024b823139a6b187bc46cb217c9b0079c1937"
+    "en_sha256": "38357f278baa829ee5723774995024b823139a6b187bc46cb217c9b0079c1937",
+    "paragraph_id_sr": "p-871b8770bf4c42a0-1",
+    "paragraph_id_en": "p-325567fa86455edf-1"
   },
   {
     "id": "ref-t008-0673ce349b58",
@@ -727,7 +818,9 @@
     "source_sha256": "c04181db95d7ffdd84e55986a5f34b3962a6502de576496a56733d4629e6d62a",
     "quote_en": "Our critics wear themselves out shouting because our Serbian “sisters” come to social gatherings and literary soirées as though to an exhibition in order to display their feminine attractions, but they fail to see that this is how a whole succession of our poets educates them, from L. Kostić and M. P. Šapčanin down to Andra Grujić and M. Andrić.",
     "en_path": "corpus/en/T008.txt",
-    "en_sha256": "8ad24c74a222e58660a75b016e0994b3363e0d8a856d189a98d297ea244319ba"
+    "en_sha256": "8ad24c74a222e58660a75b016e0994b3363e0d8a856d189a98d297ea244319ba",
+    "paragraph_id_sr": "p-0c1fc5cd2743f828-1",
+    "paragraph_id_en": "p-01189d90c5b42f2d-1"
   },
   {
     "id": "ref-t120-0c4531964039",
@@ -740,7 +833,9 @@
     "source_sha256": "e212fda464b31032f7e0f7bcdd3e04db491cfeac9c93d842027aedb0e2910cfb",
     "quote_en": "We always awaited Srpski pregled impatiently, to see the judgment of a Nedić and his splendid circle upon some work published in those days.",
     "en_path": "corpus/en/T120.txt",
-    "en_sha256": "49110d8a9a6c99b2da3e5d2a381bbd9b7968d9501c66702a78850b66f40928e3"
+    "en_sha256": "49110d8a9a6c99b2da3e5d2a381bbd9b7968d9501c66702a78850b66f40928e3",
+    "paragraph_id_sr": "p-a806ad4c1c5a34f5-1",
+    "paragraph_id_en": "p-d974c62bc1649665-1"
   },
   {
     "id": "ref-t031-5f5003cccde6",
@@ -763,7 +858,9 @@
     "source_sha256": "0690a5f12f3ae69876b6d5267793bcae473f01e39becdefb5c504d250dc27724",
     "quote_en": "He corrects gross mistakes in poor Zagreb periodicals, that \"inarticulate language\" about which Ljubomir Nedić once wrote.",
     "en_path": "corpus/en/T037.txt",
-    "en_sha256": "e55729bb36e7a69dde02928a37e688d257ac988c08bed1e5ffec534190a7e8bd"
+    "en_sha256": "e55729bb36e7a69dde02928a37e688d257ac988c08bed1e5ffec534190a7e8bd",
+    "paragraph_id_sr": "p-2bbcb2daf1ead431-1",
+    "paragraph_id_en": "p-716c32b047166de9-1"
   },
   {
     "id": "ref-t038-3a1f113dd157",
@@ -776,7 +873,9 @@
     "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
     "quote_en": "Mita Rakić in 1868 translated Büchner in the Southern dialect in Matica; Milovan Đ. Glišić, a native of Valjevo, began writing in the Southern form in Zora for 1869; Ljubomir Nedić of Belgrade translated Cook's Voyages Round the World (Кукова путовања по свијету) in 1871 in the Southern dialect; in 1874 Jakov Ignjatović published the first volume of his Works (Дјела), written in the Southern dialect.",
     "en_path": "corpus/en/T038.txt",
-    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692",
+    "paragraph_id_sr": "p-39beb517db75d4cc-1",
+    "paragraph_id_en": "p-6e0d54e3d96cab9b-1"
   },
   {
     "id": "ref-t174-3f0c126e3800",
@@ -789,7 +888,9 @@
     "source_sha256": "6ee11c57bc9d66f37c472bde0042006dab560e9dcc2ac6a441e87d7e7ee559b3",
     "quote_en": "The Dalmatian poet is familiar also with the assessments of Dr Ljubomir Nedić, Dr Milan Savić, Mr Jovan Hranilović and Mr Marko Car — who has to date given the best judgement of Vojislav — but all these praises seemed lukewarm and reserved to him, and, with the enthusiasm of a young lyric poet, he has given full rein to his admiration, proclaiming Vojislav a poet who has no equal among either the Serbs or the Croats, the “darling of the Muses,” a great artist “such as no poet among us is, and such as there are few of anywhere.”",
     "en_path": "corpus/en/T174.txt",
-    "en_sha256": "390936aae34b78e3f1e0ffb7219868057ff3b3fa9bab23e7b1d633038157ed3d"
+    "en_sha256": "390936aae34b78e3f1e0ffb7219868057ff3b3fa9bab23e7b1d633038157ed3d",
+    "paragraph_id_sr": "p-47a86b33ecc3b575-1",
+    "paragraph_id_en": "p-f2cfd70574efbc0b-1"
   },
   {
     "id": "ref-t224-fb7f306ec5c6",
@@ -802,7 +903,9 @@
     "source_sha256": "cb1bf6467b59e9f3a248666be15ea102878cf5ad8d56a5afe238de20dac2aa40",
     "quote_en": "There is a whole series: Mr Hranilović in Vienac, Mr Milan Savić in Javor, Mr Car in Kolo and Brankovo kolo, Mr Laza Tomanović and Mr Branislav Stanojević in Stražilovo, Mr Nedić in his well-known studies — those called and those uncalled all said what was on their hearts.",
     "en_path": "corpus/en/T224.txt",
-    "en_sha256": "f2ab66f648813590a6f5a125b31af69261b54c8f0541fe81e7da34eb2c99c08e"
+    "en_sha256": "f2ab66f648813590a6f5a125b31af69261b54c8f0541fe81e7da34eb2c99c08e",
+    "paragraph_id_sr": "p-0d2f8ea3da5a67c4-1",
+    "paragraph_id_en": "p-1853c791240d147b-1"
   },
   {
     "id": "ref-t225-4a2c8122384f",
@@ -815,7 +918,9 @@
     "source_sha256": "6c24ae50ad2c5e9af9dd50fc7f709c52cd1c7dd0082b7264834d5eb4dac07925",
     "quote_en": "Let me mention only two cases among ourselves: the great influence which an essay by Svetozar Marković had in the late sixties and early seventies, and the influence which Mr Nedić's book has had in our own day.",
     "en_path": "corpus/en/T225.txt",
-    "en_sha256": "23a7af32bfee12caa82d988eeac482ad097dc62842981a43a01cf8fd4e6d1c43"
+    "en_sha256": "23a7af32bfee12caa82d988eeac482ad097dc62842981a43a01cf8fd4e6d1c43",
+    "paragraph_id_sr": "p-9409eb1140f20994-1",
+    "paragraph_id_en": "p-331a4063f500bdea-1"
   },
   {
     "id": "ref-t225-afae1712a6aa",
@@ -828,7 +933,9 @@
     "source_sha256": "6c24ae50ad2c5e9af9dd50fc7f709c52cd1c7dd0082b7264834d5eb4dac07925",
     "quote_en": "Mr Nedić has printed his well-known studies From Recent Serbian Lyric Poetry; Mr Car, two series of his Sympathies; and this year Mr K. Subotić and Mr Savić have published similar works.",
     "en_path": "corpus/en/T225.txt",
-    "en_sha256": "23a7af32bfee12caa82d988eeac482ad097dc62842981a43a01cf8fd4e6d1c43"
+    "en_sha256": "23a7af32bfee12caa82d988eeac482ad097dc62842981a43a01cf8fd4e6d1c43",
+    "paragraph_id_sr": "p-54e331b1d1ea4f40-1",
+    "paragraph_id_en": "p-5663a60709b47b9f-1"
   },
   {
     "id": "ref-t228-26e6cfea1c68",
@@ -843,7 +950,9 @@
     "en_path": "corpus/en/T228.txt",
     "en_sha256": "a074697f5398affa3ec769d5f0b8d1e44f4926b06a2dd5db20ebb22d6bb833ac",
     "omitted_after_sr": true,
-    "omitted_after_en": true
+    "omitted_after_en": true,
+    "paragraph_id_sr": "p-83bccd73392d850c-1",
+    "paragraph_id_en": "p-9c442cd16f903052-1"
   },
   {
     "id": "ref-t045-f58e63a5120c",
@@ -853,7 +962,8 @@
     "kind": "mention",
     "quote_sr": "Književnu kritiku je obnovio i vrednost joj jako podigao Ljubomir Nedić (1858—1902).",
     "source_path": "corpus/sr_reading/T045.txt",
-    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa",
+    "paragraph_id_sr": "p-ae7547133b43bf0e-1"
   },
   {
     "id": "ref-t278-29b768bb8dc5",
@@ -863,7 +973,8 @@
     "kind": "citation",
     "quote_sr": "Ми имамо две главне студије о нашем песнику:\nједну — морам, на жалост, да кажем — нетачну,\nод Љ. Недића; другу тачну, од Г. Богдана По-\nповића.",
     "source_path": "corpus/sr/T278.txt",
-    "source_sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef"
+    "source_sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+    "paragraph_id_sr": "p-27208a0f6341a4aa-1"
   },
   {
     "id": "ref-t031-614d40debfa5",
@@ -896,7 +1007,9 @@
     "source_sha256": "b5ac7c37cbdab1eaa452ba3618c4b6a1de1266c069843bb103d255d5f87bd14a",
     "quote_en": "[7] Pavle Popović: Serbian Drama in the Nineteenth Century.",
     "en_path": "corpus/en/T062.txt",
-    "en_sha256": "c6333183f931584dc541879475b1bec6164116b0a2d15dfa0e2aac76154d3d8e"
+    "en_sha256": "c6333183f931584dc541879475b1bec6164116b0a2d15dfa0e2aac76154d3d8e",
+    "paragraph_id_sr": "p-41bcfba58c1e5884-1",
+    "paragraph_id_en": "p-fcd8e26188617638-1"
   },
   {
     "id": "ref-t260-f462f3819396",
@@ -909,7 +1022,9 @@
     "source_sha256": "a4a346ca21daa37e6c693b22195e3fb997ea9a2e00c290eddebee1263d4df091",
     "quote_en": "In this respect, too, they show how brilliantly Njegoš excels in the art “of creating beauty without distorting truth” (P. Popović).",
     "en_path": "corpus/en/T260.txt",
-    "en_sha256": "6115615e8d084cca3ae9fadc70b9ff8e71d43f89d5d71bd70d9d952350aa4937"
+    "en_sha256": "6115615e8d084cca3ae9fadc70b9ff8e71d43f89d5d71bd70d9d952350aa4937",
+    "paragraph_id_sr": "p-fd8a070ddff50ba4-1",
+    "paragraph_id_en": "p-e637374e5d77edf7-1"
   },
   {
     "id": "ref-t262-ff05ae1b2903",
@@ -922,7 +1037,8 @@
     "source_sha256": "6b30e0a625a246de61fd39df3c59e575f823d37c32c5fdf26d2fbd9959752887",
     "quote_en": "Sremac was extraordinarily fond of that world, and in my company or that of Pavle Popović, sometimes with Vladimir Rosić, and often alone, he gladly visited the little fishermen's taverns on the Danube to observe scenes such as those described above over a half-measure of brandy or a small flask of wine, to hear the fishermen's conversations, and to note down what he wished to retain just as he had heard it.\n\nI had the opportunity to look through these notes of his.",
     "en_path": "corpus/en/T262.txt",
-    "en_sha256": "cd73cccbbcc7f1cb3b931270fa2c89b08357fc2c0423cc58b12f91a76436d927"
+    "en_sha256": "cd73cccbbcc7f1cb3b931270fa2c89b08357fc2c0423cc58b12f91a76436d927",
+    "paragraph_id_sr": "p-1e51956f35a9fbf9-1"
   },
   {
     "id": "ref-t143-0ffe0586a84e",
@@ -935,7 +1051,9 @@
     "source_sha256": "baa2f5fee49c53b4a22f73c598daf46f75582110786c432e0826960324597902",
     "quote_en": "For legends, cf. Pavle Popović, Pregled srpske književnosti [Survey of Serbian Literature], Belgrade, 1913, pp. 17 ff., 285 ff.)",
     "en_path": "corpus/en/T143.txt",
-    "en_sha256": "7fbdcb93c0f120429f2075d70b83aaf08b0cc8b041659336460f6cb66bb9fd7c"
+    "en_sha256": "7fbdcb93c0f120429f2075d70b83aaf08b0cc8b041659336460f6cb66bb9fd7c",
+    "paragraph_id_sr": "p-d97989042c5d5fa4-1",
+    "paragraph_id_en": "p-1d63a601455e8a0d-1"
   },
   {
     "id": "ref-t144-710c4e13658f",
@@ -945,7 +1063,8 @@
     "kind": "citation",
     "quote_sr": "Најјача (и једина, уосталом) психолошка карактеристика мајке Југовића је њен отмен,\nдискретан бол и резигнација, њено »тврдо срце«. »Жалост мајке Југовића уопште нема суза, него је\nсува, оштра, а велика« (Павле Поповић, н. н. м.).",
     "source_path": "corpus/sr/T144.txt",
-    "source_sha256": "6ad1c6a7b26b1f7e74eab12ca1b8781a885eaa2896d0fd031a65ed5d8642d783"
+    "source_sha256": "6ad1c6a7b26b1f7e74eab12ca1b8781a885eaa2896d0fd031a65ed5d8642d783",
+    "paragraph_id_sr": "p-1c40bbb79a2465a8-1"
   },
   {
     "id": "ref-t231-0ab2d1f21ac9",
@@ -958,7 +1077,9 @@
     "source_sha256": "f597a2a5eae459c40cdaac8950614413fdb468d54813cd90e12709dcd9938d94",
     "quote_en": "The whole ending seems to have developed under the influence of the tale that every deed must come to light—the motif of the cranes of Ibycus!—which is well known in our regions too (compare, for example, Pavle Popović, From Literature, 2, 1 ff.)]. But the story, whatever it may be, establishes the fact that even the man invoked as a host is obliged to exact blood vengeance, and that consequently an appeal to a third party for help is itself a kind of asylia.",
     "en_path": "corpus/en/T231.txt",
-    "en_sha256": "09da0fe9c77a075c07c2b66829f6b1ac8e5a0f9eb273e656b1ef90ce67aa4284"
+    "en_sha256": "09da0fe9c77a075c07c2b66829f6b1ac8e5a0f9eb273e656b1ef90ce67aa4284",
+    "paragraph_id_sr": "p-cc89e5293b919a71-1",
+    "paragraph_id_en": "p-4f3601b86cf69211-1"
   },
   {
     "id": "ref-t031-d8b455c2131f",
@@ -981,7 +1102,9 @@
     "source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
     "quote_en": "Mr Petković's poetry recalls the poetry of Paul Verlaine just as much as Belgrade's Skadarlija recalls the Latin Quarter and Montmartre, as the Three Hats tavern recalls the Noctambules, the Vachette and the Chat Noir, as rakija, our patriotic rakija, “mother rakija,” as Kočić's Simeun Rudić called it, recalls absinthe, “pale absinthe with perverse eyes.”",
     "en_path": "corpus/en/T036.txt",
-    "en_sha256": "b777e592f1fd3bb15da4cfa22f0d987855dc575fc2ccb4ab21b8f9abc748090c"
+    "en_sha256": "b777e592f1fd3bb15da4cfa22f0d987855dc575fc2ccb4ab21b8f9abc748090c",
+    "paragraph_id_sr": "p-aa1f866335ff4814-1",
+    "paragraph_id_en": "p-c4074c0b5b271ce6-1"
   },
   {
     "id": "ref-t038-adb8289e5aef",
@@ -994,7 +1117,9 @@
     "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
     "quote_en": "In Bosnia and Herzegovina there are writers who write in correct Jekavian, such as Aleksa Šantić, Svetozar Ćorović and Petar Kočić.",
     "en_path": "corpus/en/T038.txt",
-    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692",
+    "paragraph_id_sr": "p-92a3c918c94f95eb-1",
+    "paragraph_id_en": "p-92c87f0905bfd473-1"
   },
   {
     "id": "ref-t060-c8a7cb2ec3e0",
@@ -1007,7 +1132,9 @@
     "source_sha256": "4f975eb4d0adeec83e2ea715f9ab36481b90740cc33148835c9019788185ff7b",
     "quote_en": "And that rational and social patriotism is found not only in poetry; it is seen still more strongly in our fiction. It inspires Petar Kočić's already celebrated The Badger on Trial, and Ivo Ćipiko's vigorous novels In Quest of Bread and Spiders.",
     "en_path": "corpus/en/T060.txt",
-    "en_sha256": "eea62a2a2b1be6c81bfe65bfb05562ca531eeb6287f34649d8a59702f87aaebd"
+    "en_sha256": "eea62a2a2b1be6c81bfe65bfb05562ca531eeb6287f34649d8a59702f87aaebd",
+    "paragraph_id_sr": "p-0bfdf7ac4c5b7d83-1",
+    "paragraph_id_en": "p-f1f68244a7667249-1"
   },
   {
     "id": "ref-t115-60fe3f6ffb5e",
@@ -1020,7 +1147,9 @@
     "source_sha256": "d6021956702769c1df86a1244881a4bb2cfce14a47b342c26e63f36f904e1cb5",
     "quote_en": "In the space of a few months we have had Ivo Ćipiko's Spiders, Petar Kočić's Wails from Zmijanje, and now Borisav Stanković's Impure Blood, while Milutin Uskoković's great Belgrade novel, The Newcomers, is also on the horizon.",
     "en_path": "corpus/en/T115.txt",
-    "en_sha256": "4cf4602575cd5ad1de10ffd4a95b1a479e45f14cf0a7e3d1fab4ab2fa1d80210"
+    "en_sha256": "4cf4602575cd5ad1de10ffd4a95b1a479e45f14cf0a7e3d1fab4ab2fa1d80210",
+    "paragraph_id_sr": "p-609699f01a9475ef-1",
+    "paragraph_id_en": "p-126934bc8c37675d-1"
   },
   {
     "id": "ref-t175-e74e36d9b985",
@@ -1033,7 +1162,9 @@
     "source_sha256": "9c89aa8f746782c3ce3a95d07184c43446fd82d881b3eb4c9f4e272947f8a041",
     "quote_en": "It may still be early, but it would nevertheless be possible to delineate what is common to our young storytellers, Mr Borisav Stanković, Mr Ivo Ćipiko, Mr Petar Kočić, and one entirely new and young writer, Mr Veljko Milićević, whose fine, perceptible talent in its emergence the readers of the Serbian Literary Herald may already have noticed.",
     "en_path": "corpus/en/T175.txt",
-    "en_sha256": "15ac00141ba3306fbc72aac783f2eb662663b766c4178887c1d4046cb3311ef0"
+    "en_sha256": "15ac00141ba3306fbc72aac783f2eb662663b766c4178887c1d4046cb3311ef0",
+    "paragraph_id_sr": "p-e7245cae8015a0bf-1",
+    "paragraph_id_en": "p-50b4354431cba6f0-1"
   },
   {
     "id": "ref-t211-39130cb5ade0",
@@ -1046,7 +1177,9 @@
     "source_sha256": "45e694271788ce752660954f1538b5c86e84c71ccffd8c295ce7ff7b6bbea195",
     "quote_en": "Similarly, the third volume of short stories by Mr Petar Kočić was again published by a young teacher and a student, Messrs Velimir Rajić and Jovan Tanović.",
     "en_path": "corpus/en/T211.txt",
-    "en_sha256": "dbf3c60fcebf781cce47c124fdd6654543debc0508b2301b148f677f42429582"
+    "en_sha256": "dbf3c60fcebf781cce47c124fdd6654543debc0508b2301b148f677f42429582",
+    "paragraph_id_sr": "p-c78a68a3eddf220a-1",
+    "paragraph_id_en": "p-bf75ffbaa5e151da-1"
   },
   {
     "id": "ref-t181-a43f25a445d4",
@@ -1059,7 +1192,9 @@
     "source_sha256": "e398a6ade774d96ebf0eca5e97b83cdf304827b13351fe2a422910f603207c34",
     "quote_en": "As regards general, literary and artistic culture, he stands considerably above our average poets. Still very young, Mr Vinaver has not had time to assimilate all he has received from others, and has not yet found his own expression, his own tone, his own note.",
     "en_path": "corpus/en/T181.txt",
-    "en_sha256": "d8c1306e8a1b713e4d9a8609200da35031ba11283556a5e6466bc8ba78f914a5"
+    "en_sha256": "d8c1306e8a1b713e4d9a8609200da35031ba11283556a5e6466bc8ba78f914a5",
+    "paragraph_id_sr": "p-2c00b385aac97e16-1",
+    "paragraph_id_en": "p-c52d64b8af8678f5-1"
   },
   {
     "id": "ref-t190-8512e769f013",
@@ -1072,7 +1207,9 @@
     "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
     "quote_en": "From the relatively extensive body of work he left behind as the fruit of a short life of twenty-seven years, it is evident that Svetozar Marković was intimately acquainted with the social currents of his age and stood at the level of contemporary science.",
     "en_path": "corpus/en/T190.txt",
-    "en_sha256": "a0cf1a51e854f8aadbaabe62f89c5f03e156b7708d93a8cb7f7a074b081595d9"
+    "en_sha256": "a0cf1a51e854f8aadbaabe62f89c5f03e156b7708d93a8cb7f7a074b081595d9",
+    "paragraph_id_sr": "p-1ada7b33dcf768ec-1",
+    "paragraph_id_en": "p-2ada853ff5e48084-1"
   },
   {
     "id": "ref-t190-c5cb6a5b00fd",
@@ -1085,7 +1222,9 @@
     "source_sha256": "5d0339d757ac17e89006148097b1e75e26f8125d4c9a72fb9f9d6323296311c9",
     "quote_en": "Their first and highly gifted exponent, Svetozar Marković, emerged from Chernyshevsky's school and was educated and imbued with revolutionary ideas in the company of Russian youth.",
     "en_path": "corpus/en/T190.txt",
-    "en_sha256": "a0cf1a51e854f8aadbaabe62f89c5f03e156b7708d93a8cb7f7a074b081595d9"
+    "en_sha256": "a0cf1a51e854f8aadbaabe62f89c5f03e156b7708d93a8cb7f7a074b081595d9",
+    "paragraph_id_sr": "p-1ada7b33dcf768ec-1",
+    "paragraph_id_en": "p-2ada853ff5e48084-1"
   },
   {
     "id": "ref-t031-7086f8dd602c",
@@ -1118,7 +1257,9 @@
     "source_sha256": "40b89048990b35a40c76be8c5f3253e29cc6798ee7630dae5011051659cfcb95",
     "quote_en": "When, thirty years ago, two far-sighted young men, one a Bulgarian, Lyuben Karavelov, and the other a Serb, Svetozar Marković, put forward the fruitful idea of joint endeavour by the small Balkan peoples and developed the great conception of a Balkan confederation, practical men met their youthful utopias and fantasies with derision.",
     "en_path": "corpus/en/T199.txt",
-    "en_sha256": "74d36fc52af26db098f00ded999c0f99243c64eb10a5b2a9b5ed6a220c1bc70e"
+    "en_sha256": "74d36fc52af26db098f00ded999c0f99243c64eb10a5b2a9b5ed6a220c1bc70e",
+    "paragraph_id_sr": "p-efc3db329846bf34-1",
+    "paragraph_id_en": "p-3f08dc929d03a0ee-1"
   },
   {
     "id": "ref-t200-ccca8c61b89c",
@@ -1131,7 +1272,9 @@
     "source_sha256": "a2267f1a541a662f0efd9eb0da406e17f2ce24d39b4f0bb71f3fa4ef3b880f21",
     "quote_en": "In vain did whole socialist generations—the comrades of Svetozar Marković, such as Mr Jovan Žujović; the young men around Borba in the eighties, such as Mr Nikola Nikolić; former students of the Higher School around Radnička Misao, such as Mr Jaša Prodanović—in vain did they pour young and fresh blood into the old body of the Radical Party, rejuvenating it with principles and forces.",
     "en_path": "corpus/en/T200.txt",
-    "en_sha256": "1d87dde54bb4ff8bc8aa19efe7b0918285195a43782f4368a7617d1de2e67fe7"
+    "en_sha256": "1d87dde54bb4ff8bc8aa19efe7b0918285195a43782f4368a7617d1de2e67fe7",
+    "paragraph_id_sr": "p-cac68ccbcea4c51c-1",
+    "paragraph_id_en": "p-38f07cd10306e24b-1"
   },
   {
     "id": "ref-t212-c45d5b8c2d70",
@@ -1144,7 +1287,9 @@
     "source_sha256": "160e727b756686e696a5f9222786dba7de51af251888e2c6863583ef19363fb9",
     "quote_en": "Reading the verses of this man who is a full forty years late, one understands the wrath with which Svetozar Marković wrote about the impoverished and false lyric poetry of his time.",
     "en_path": "corpus/en/T212.txt",
-    "en_sha256": "68213cce244e9f3efc2bfceb903fc227e508857a793ecea5b777734284a3e4cf"
+    "en_sha256": "68213cce244e9f3efc2bfceb903fc227e508857a793ecea5b777734284a3e4cf",
+    "paragraph_id_sr": "p-071613a25f548fac-1",
+    "paragraph_id_en": "p-75924ef373917b11-1"
   },
   {
     "id": "ref-t223-7bd0851ec112",
@@ -1157,7 +1302,9 @@
     "source_sha256": "9cba7d27b9ea28aa547f584e5053dfdab721f53a4ff0fef3189daec9c00ddaeb",
     "quote_en": "At the beginning of the seventies his realism had been noticed, and Svetozar Marković set him up as an example to contemporary Serbian writers.",
     "en_path": "corpus/en/T223.txt",
-    "en_sha256": "0178a392e6f7c295bfe3d15d40a4961a6aa724444014ad19cb739ae490463104"
+    "en_sha256": "0178a392e6f7c295bfe3d15d40a4961a6aa724444014ad19cb739ae490463104",
+    "paragraph_id_sr": "p-2e059e424ecc9f89-1",
+    "paragraph_id_en": "p-60abd5c93ff053eb-1"
   },
   {
     "id": "ref-t225-6b4bd194d0a1",
@@ -1170,7 +1317,9 @@
     "source_sha256": "6c24ae50ad2c5e9af9dd50fc7f709c52cd1c7dd0082b7264834d5eb4dac07925",
     "quote_en": "Let me mention only two cases among ourselves: the great influence which an essay by Svetozar Marković had in the late sixties and early seventies, and the influence which Mr Nedić's book has had in our own day.",
     "en_path": "corpus/en/T225.txt",
-    "en_sha256": "23a7af32bfee12caa82d988eeac482ad097dc62842981a43a01cf8fd4e6d1c43"
+    "en_sha256": "23a7af32bfee12caa82d988eeac482ad097dc62842981a43a01cf8fd4e6d1c43",
+    "paragraph_id_sr": "p-9409eb1140f20994-1",
+    "paragraph_id_en": "p-331a4063f500bdea-1"
   },
   {
     "id": "ref-t228-4df91fd51d6c",
@@ -1183,7 +1332,9 @@
     "source_sha256": "5194fe534a5c103ab936077845b76fad62341fd8f077cdcb49c153ed3b5b1f21",
     "quote_en": "There Mita Rakić translated Büchner; there two young men, Lyuben Karavelov and Svetozar Marković, resolutely, angrily and unreservedly attacked the old idols, everything that had been loved and believed in, presenting a new science and the new doctrines of unknown northern teachers, Chernyshevsky, Dobrolyubov and Pisarev.",
     "en_path": "corpus/en/T228.txt",
-    "en_sha256": "a074697f5398affa3ec769d5f0b8d1e44f4926b06a2dd5db20ebb22d6bb833ac"
+    "en_sha256": "a074697f5398affa3ec769d5f0b8d1e44f4926b06a2dd5db20ebb22d6bb833ac",
+    "paragraph_id_sr": "p-7490851d8d3d341a-1",
+    "paragraph_id_en": "p-9dbb023bda8a55a1-1"
   },
   {
     "id": "ref-t118-79f702dee141",
@@ -1196,7 +1347,9 @@
     "source_sha256": "8143bafe66e99c77f779130fb350ab1bb2049f0c5e8e5b627570f0b30d73351e",
     "quote_en": "That, incidentally, will in all probability be the argument of Chernyshevsky's that so captivated Svetozar Marković when he was demonstrating the superfluity of the theatre on the grounds that eating and drinking are more necessary. But that Chernyshevsky did not intend to say that eating and drinking are indeed more sublime than love, hatred and so forth is immediately evident from the proposition that follows.",
     "en_path": "corpus/en/T118.txt",
-    "en_sha256": "0233f2cf0bcb31a1c588c5c96ef3fb7623f0f5f75d283d4d8233f509a334ce8d"
+    "en_sha256": "0233f2cf0bcb31a1c588c5c96ef3fb7623f0f5f75d283d4d8233f509a334ce8d",
+    "paragraph_id_sr": "p-10e6305be8862ec5-1",
+    "paragraph_id_en": "p-9bd7b084395dd31a-1"
   },
   {
     "id": "ref-t045-e6825c9a880f",
@@ -1206,7 +1359,8 @@
     "kind": "mention",
     "quote_sr": "Društveni mislilac Svetozar Marković (1846—1875) ušao je takogje u književnu kritiku",
     "source_path": "corpus/sr_reading/T045.txt",
-    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa"
+    "source_sha256": "ec75c5c9f694d3bac6ecadb042ec0d9efc6ef5bb7c513fbe1aa3e8befd20dcaa",
+    "paragraph_id_sr": "p-ae7547133b43bf0e-1"
   },
   {
     "id": "ref-t269-a76c6e9bb61a",
@@ -1219,7 +1373,9 @@
     "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
     "quote_en": "Svetozar Marković did not write a single word in it, although he had already begun to appear in other papers; the same was true of Vladimir Jovanović and Svetozar Miletić.",
     "en_path": "corpus/en/T269.txt",
-    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b",
+    "paragraph_id_sr": "p-e6a49e8a070beed4-1",
+    "paragraph_id_en": "p-276ba3c133be6c7d-1"
   },
   {
     "id": "ref-t275-e250908cabc9",
@@ -1229,7 +1385,8 @@
     "kind": "citation",
     "quote_sr": "Говорећи баш\nо времену кад је Новаковић учио Лицеј, Светозар Марковић каже: „у то време ходала је\nпо Београду пословица: поводи се као пијаи\nлицејац\".",
     "source_path": "corpus/sr/T275.txt",
-    "source_sha256": "a0045fc6b2bf024ebb47d7f8ddd4c9789d517bf5d62db34e2c73e29fe2759ee3"
+    "source_sha256": "a0045fc6b2bf024ebb47d7f8ddd4c9789d517bf5d62db34e2c73e29fe2759ee3",
+    "paragraph_id_sr": "p-f3b77f16aa821faf-1"
   },
   {
     "id": "ref-t033-eb97bd94f3d0",
@@ -1241,7 +1398,8 @@
     "source_path": "corpus/sr/T033.txt",
     "source_sha256": "afc894b217978f9fd05b74c145552b0deef6832b6945779454c2422fb9c5ddcc",
     "omitted_before_sr": true,
-    "omitted_after_sr": true
+    "omitted_after_sr": true,
+    "paragraph_id_sr": "p-02ad62dcf2d6659d-1"
   },
   {
     "id": "ref-t263-90ac3d901a68",
@@ -1251,7 +1409,8 @@
     "kind": "citation",
     "quote_sr": "Друга се приповетка прича међу „Цига-\nнима клинчарима који су се после српско-тур-\nског рата доселили из врањског округа у Алек\nсинац\"; њу је забележио и из своје рукописне\nзбирке мени саопштио Г. Тихомир Ђорђевић.",
     "source_path": "corpus/sr/T263.txt",
-    "source_sha256": "d59102e210fc43dd83f01cb022a50106cf4702575e9a9b7470be67649470b962"
+    "source_sha256": "d59102e210fc43dd83f01cb022a50106cf4702575e9a9b7470be67649470b962",
+    "paragraph_id_sr": "p-74d275bca1ac11b9-1"
   },
   {
     "id": "ref-t033-279a94f545ad",
@@ -1263,7 +1422,8 @@
     "source_path": "corpus/sr/T033.txt",
     "source_sha256": "afc894b217978f9fd05b74c145552b0deef6832b6945779454c2422fb9c5ddcc",
     "omitted_before_sr": true,
-    "omitted_after_sr": true
+    "omitted_after_sr": true,
+    "paragraph_id_sr": "p-02ad62dcf2d6659d-1"
   },
   {
     "id": "ref-t270-a28b39b232f1",
@@ -1276,7 +1436,9 @@
     "source_sha256": "c4248349c4bda03ec91dd7f8a142cedd0bd5463a2e7477577a93002b039c6a21",
     "quote_en": "Survivals of an older religion and mythological motifs have been sought (Mr V. Čajkanović).",
     "en_path": "corpus/en/T270.txt",
-    "en_sha256": "a8398f5a5e122244c0edfca9eb6ad283e7feb2a6b5a207130033f692396fd583"
+    "en_sha256": "a8398f5a5e122244c0edfca9eb6ad283e7feb2a6b5a207130033f692396fd583",
+    "paragraph_id_sr": "p-07c490c8cd726a8d-1",
+    "paragraph_id_en": "p-07acb35b845a990e-1"
   },
   {
     "id": "ref-t005-a3279445f0a4",
@@ -1290,7 +1452,9 @@
     "quote_en": "Thus, for example, had Mr Berlić not read on p. 38 of Mr V. St. Karadžić's grammar, under 6), “Nouns ending in ацъ and ао, and many others in ак, ал, аль, ам, ан, ань, ап, ар, ас, ат, ач, lose а in all other cases (except the genitive plural),” he would not have said on p. 29 of his grammar, “daß alle in ac, acs, ak, al, alj, an, anj, am, ap, ar, as und at, ausgehende Hauptwörter, dieses im Nominativ wegen des Wohlklanges eingeschaltene a, im Genitiv und allen übrigen Beugfällen, den Genitiv der vielfachen Zahl ausgenommen, verlieren,” etc. [that all nouns ending in the specified endings lose in the genitive and all other inflected cases, except the genitive plural, the a inserted in the nominative for euphony].",
     "en_path": "corpus/en/T005.txt",
     "en_sha256": "6939d67397f4365061b0695b6934fa46d892edfb3c9a9599848b904ff4f5ea4e",
-    "omitted_after_sr": true
+    "omitted_after_sr": true,
+    "paragraph_id_sr": "p-54875db3abc86d4b-1",
+    "paragraph_id_en": "p-3083bdc2b8329097-1"
   },
   {
     "id": "ref-t007-4a75bf508af2",
@@ -1303,7 +1467,9 @@
     "source_sha256": "319ae351a42d80795ff074aa7bec54c779f23b99922bf6b956ec036247d2f91f",
     "quote_en": "This is the Rejoinder to the Reply of Mr Vuk Stefanović Karadžić, which is nothing but a return in kind.",
     "en_path": "corpus/en/T007.txt",
-    "en_sha256": "42381f35b0d1cdf734f932ccb9fe41fae38d0a5666f2a8a8d5fc50c4338c6d70"
+    "en_sha256": "42381f35b0d1cdf734f932ccb9fe41fae38d0a5666f2a8a8d5fc50c4338c6d70",
+    "paragraph_id_sr": "p-02b80f57e7a45028-1",
+    "paragraph_id_en": "p-9121a538a5c2bceb-1"
   },
   {
     "id": "ref-t031-34b2f827ac37",
@@ -1326,7 +1492,9 @@
     "source_sha256": "0690a5f12f3ae69876b6d5267793bcae473f01e39becdefb5c504d250dc27724",
     "quote_en": "And on the basis of the writings of Vuk Karadžić and Đura Daničić he teaches us, not in jest but entirely in earnest, how one ought to write Serbian!",
     "en_path": "corpus/en/T037.txt",
-    "en_sha256": "e55729bb36e7a69dde02928a37e688d257ac988c08bed1e5ffec534190a7e8bd"
+    "en_sha256": "e55729bb36e7a69dde02928a37e688d257ac988c08bed1e5ffec534190a7e8bd",
+    "paragraph_id_sr": "p-5f217ed0ec692ff5-1",
+    "paragraph_id_en": "p-5344fcb724ae31bd-1"
   },
   {
     "id": "ref-t038-43df37125946",
@@ -1339,7 +1507,9 @@
     "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
     "quote_en": "In the first place, the Southern dialect is not uniform. In 1839, in his Reply to Jovan Hadžić, Karadžić says that he began by writing in the Herzegovinian manner and now writes in the Dubrovnik manner, of which it might be said “that it is the urban, genteel speech of the Southern dialect.”",
     "en_path": "corpus/en/T038.txt",
-    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692",
+    "paragraph_id_sr": "p-e6c4231405cf0763-1",
+    "paragraph_id_en": "p-b99cb4f437f18385-1"
   },
   {
     "id": "ref-t038-e93ce33890c4",
@@ -1352,7 +1522,9 @@
     "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
     "quote_en": "The young writers who gathered around Vuk Karadžić, the thoroughgoing “Vukists,” adopted the Southern dialect. Joksim Nović Otočanin, poet of the once celebrated Lazarica (1847), adopted the Southern dialect all the more easily because he himself was from Lika. Jovan Sundečić, Medo Pucić, and Matija Ban, Dalmatian poets, also wrote in their native Southern dialect.",
     "en_path": "corpus/en/T038.txt",
-    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692",
+    "paragraph_id_sr": "p-39beb517db75d4cc-1",
+    "paragraph_id_en": "p-6e0d54e3d96cab9b-1"
   },
   {
     "id": "ref-t061-48e378d861df",
@@ -1365,7 +1537,9 @@
     "source_sha256": "c7e49817c4e1d57938f301578d7fe5c40932785135f4adedc3f37f145492c034",
     "quote_en": "And while the “Slaveno-Serbian authors” spoke derisively of “Serbia under Turkey” and of its “cattle-herders' language,” its “Hero-šijak language,” as Joakim Vujić wrote, Karadžić made from that language the Serbian literary language.",
     "en_path": "corpus/en/T061.txt",
-    "en_sha256": "232d42e7d34754ca107b2579a03d0f2bc192d076b6e7f4462ca26ac0a77a66c0"
+    "en_sha256": "232d42e7d34754ca107b2579a03d0f2bc192d076b6e7f4462ca26ac0a77a66c0",
+    "paragraph_id_sr": "p-40471e7e00f6fd37-1",
+    "paragraph_id_en": "p-0b3e755e16489cf3-1"
   },
   {
     "id": "ref-t065-1e1692f9f711",
@@ -1378,7 +1552,9 @@
     "source_sha256": "f729eaf090a9e97054f5e444e004cf161ba7e6d1845e62c56ce57fdd70dfc55d",
     "quote_en": "Objections of detail were raised concerning the method of publication, but everyone agreed on the very great value of this correspondence, which sheds more light than anything else on the life and work of Vuk Karadžić and on the entire first half of the nineteenth century in our literary and cultural life, and which is of immense benefit to historians of Slavic philology in general.",
     "en_path": "corpus/en/T065.txt",
-    "en_sha256": "b4cf665388fd3147a75224e43441f41a51440980a783b553ebd7e2e2272585fa"
+    "en_sha256": "b4cf665388fd3147a75224e43441f41a51440980a783b553ebd7e2e2272585fa",
+    "paragraph_id_sr": "p-ba6fbdfb1541fcf8-1",
+    "paragraph_id_en": "p-f93142c8fb2e36c1-1"
   },
   {
     "id": "ref-t178-2fc7bbd40d51",
@@ -1391,7 +1567,9 @@
     "source_sha256": "ede051bc94bd9688a1f9cdb9aa9910c14ada06460767ea01bceb75c3d98df438",
     "quote_en": "And we who fifteen years ago rose up against the tyranny of perverted philologists, the unintelligent epigones of Vuk Karadžić and Đura Daničić, must today distance ourselves from such compromising followers and rebel against the unbridled licence and anarchy which are making themselves at home in our literary language.",
     "en_path": "corpus/en/T178.txt",
-    "en_sha256": "8d53505fa7240c92121bd7a783f267e697a226d057cbbaaf8c8cb45b579afa8e"
+    "en_sha256": "8d53505fa7240c92121bd7a783f267e697a226d057cbbaaf8c8cb45b579afa8e",
+    "paragraph_id_sr": "p-40cdb24372192090-1",
+    "paragraph_id_en": "p-eccbe0aafced26c3-1"
   },
   {
     "id": "ref-t214-077d6fe99a06",
@@ -1404,7 +1582,9 @@
     "source_sha256": "28c58138cba74f7537d157c5785cc00114c85cd4185957a044096cf80a3b9e98",
     "quote_en": "His Remarks (Primětve) against his personal friend Vuk Karadžić, who had offended the clergy with his translation of the New Testament, do him no credit.",
     "en_path": "corpus/en/T214.txt",
-    "en_sha256": "2675f669b0db2da55d16187750b41766740a748f399ed7e383fdc2ec234c25e8"
+    "en_sha256": "2675f669b0db2da55d16187750b41766740a748f399ed7e383fdc2ec234c25e8",
+    "paragraph_id_sr": "p-cd71dab7e09fe335-1",
+    "paragraph_id_en": "p-c5cc3815042a36ca-1"
   },
   {
     "id": "ref-t267-d3fd538e5460",
@@ -1414,7 +1594,8 @@
     "kind": "mention",
     "quote_sr": "Више чисто Вукових\nправописних и граматичких особина он је усвојио,\nи тиме дао више вуковски карактер преводу.",
     "source_path": "corpus/sr/T267.txt",
-    "source_sha256": "245e83d0ececee1794c10ad46e27d39792a0bfe7018a729d05ecd904cb73af6e"
+    "source_sha256": "245e83d0ececee1794c10ad46e27d39792a0bfe7018a729d05ecd904cb73af6e",
+    "paragraph_id_sr": "p-3b0c2b4cfe031556-1"
   },
   {
     "id": "ref-t268-5a392ab18685",
@@ -1424,7 +1605,8 @@
     "kind": "citation",
     "quote_sr": "Он је тад заволео\nЦрногорце, а и они њега; „добро га фале Црно-\nгорци — пише Вук Поповић Вуку Караџићу 3\nаприла 1858 — ваљда ће их бити добро частио\nс пићем\".",
     "source_path": "corpus/sr/T268.txt",
-    "source_sha256": "1accacaa8205980abeb6bebf8f98a85e00e2f8487eaf870fbaa2a9399efc42b5"
+    "source_sha256": "1accacaa8205980abeb6bebf8f98a85e00e2f8487eaf870fbaa2a9399efc42b5",
+    "paragraph_id_sr": "p-16fcbf7b40fd2db3-1"
   },
   {
     "id": "ref-t269-46f5527485ce",
@@ -1437,7 +1619,9 @@
     "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
     "quote_en": "It is well known, however, how strongly Vila supported Vuk's orthography.",
     "en_path": "corpus/en/T269.txt",
-    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b",
+    "paragraph_id_sr": "p-06b9ef7e68fefaae-1",
+    "paragraph_id_en": "p-8aaf0f28e6427dc1-1"
   },
   {
     "id": "ref-t270-8e278989e8c9",
@@ -1450,7 +1634,9 @@
     "source_sha256": "c4248349c4bda03ec91dd7f8a142cedd0bd5463a2e7477577a93002b039c6a21",
     "quote_en": "Consider: Vuk's collection, the principal one for songs in the decasyllabic metre, dates from roughly a hundred years ago; this Erlangen collection is yet another hundred years older.",
     "en_path": "corpus/en/T270.txt",
-    "en_sha256": "a8398f5a5e122244c0edfca9eb6ad283e7feb2a6b5a207130033f692396fd583"
+    "en_sha256": "a8398f5a5e122244c0edfca9eb6ad283e7feb2a6b5a207130033f692396fd583",
+    "paragraph_id_sr": "p-78412f0d5261b6e0-1",
+    "paragraph_id_en": "p-1daadd5bc89b76fb-1"
   },
   {
     "id": "ref-t119-6ba6f55ef4ed",
@@ -1463,7 +1649,9 @@
     "source_sha256": "d8aa13adfe9c380180450baa7c1143f901093f39621f2ebac0a5078905f27193",
     "quote_en": "The illustrious founder of our new literature, Vuk Stefanović Karadžić, wrote the following: “Serbian is spoken most purely and correctly in Herzegovina and Bosnia”; today, after thirty-two years of Austro-Hungarian administration in Bosnia and Herzegovina, I paraphrase this precise sentence of Vuk's with pain and indignation: “Serbian is written most impurely and incorrectly in Bosnia and Herzegovina.”",
     "en_path": "corpus/en/T119.txt",
-    "en_sha256": "f12650a20dd5e786616b2ffc1d788d5ce365987927d70ce15befb03210f01389"
+    "en_sha256": "f12650a20dd5e786616b2ffc1d788d5ce365987927d70ce15befb03210f01389",
+    "paragraph_id_sr": "p-2c478471e272a94f-1",
+    "paragraph_id_en": "p-aa9aed9a3a0653fa-1"
   },
   {
     "id": "ref-t143-366f6cce7a39",
@@ -1476,7 +1664,9 @@
     "source_sha256": "baa2f5fee49c53b4a22f73c598daf46f75582110786c432e0826960324597902",
     "quote_en": "It is said of (unexpectedly) great expenditure; its meaning is thus the same as that of the proverb “You will pay as the wolf does, with its skin” (no. 4907 in Vuk's collection, 1900 edition).",
     "en_path": "corpus/en/T143.txt",
-    "en_sha256": "7fbdcb93c0f120429f2075d70b83aaf08b0cc8b041659336460f6cb66bb9fd7c"
+    "en_sha256": "7fbdcb93c0f120429f2075d70b83aaf08b0cc8b041659336460f6cb66bb9fd7c",
+    "paragraph_id_sr": "p-4fb7c09e4db905d8-1",
+    "paragraph_id_en": "p-76ef5ac30d82ed56-1"
   },
   {
     "id": "ref-t148-c4c58caaea46",
@@ -1489,7 +1679,9 @@
     "source_sha256": "735410d9d016353ce478f04097317938228427911227b2d78690d8d52b1c1553",
     "quote_en": "Speaking of Vuk's translation of the New Testament, Đura Daničić says literally: “I think I shall not wrong the man who founded modern Serbian literature if... I say that, great though the whole of Vuk's achievement is, this work is nevertheless the crown of it all.”",
     "en_path": "corpus/en/T148.txt",
-    "en_sha256": "d8d9c8418cab34feafa7c105d99269ea42fd20af8c2d673baa928f54508eb5a3"
+    "en_sha256": "d8d9c8418cab34feafa7c105d99269ea42fd20af8c2d673baa928f54508eb5a3",
+    "paragraph_id_sr": "p-95bf29f569659a52-1",
+    "paragraph_id_en": "p-387426b6db1acf6e-1"
   },
   {
     "id": "ref-t149-79d1722c25e3",
@@ -1502,7 +1694,9 @@
     "source_sha256": "4bf1df320f3240e2ab8071ec3b0db872389ecd6844a6aef3c0547bf66ac1bffa",
     "quote_en": "That two such outstanding experts as Vuk Karadžić and Đura Daničić undertook the task may be regarded as a very fortunate circumstance.",
     "en_path": "corpus/en/T149.txt",
-    "en_sha256": "18da9890e7f703773837255a9412678a2f5bb3872546e253e02deedd083813dc"
+    "en_sha256": "18da9890e7f703773837255a9412678a2f5bb3872546e253e02deedd083813dc",
+    "paragraph_id_sr": "p-74ef858b00a4dd51-1",
+    "paragraph_id_en": "p-2113dd48b8d24d40-1"
   },
   {
     "id": "ref-t158-19b3f17f780a",
@@ -1515,7 +1709,9 @@
     "source_sha256": "9cc9470230b613e7df96ffa884737498e7c098db253f014cb22e9a5abee40738",
     "quote_en": "In the second book of Vuk's collection, out of a hundred poems there are only thirteen in which laughter is mentioned at all (nos. 7, 14, 15, 25, 39, 43, 67, 69, 81, 86, 87, 88, 89), as against fifty-two poems that mention tears or weeping[1].",
     "en_path": "corpus/en/T158.txt",
-    "en_sha256": "7b90dc69def4a74dd0b929abb24496175245eb1237ce44d377264394dd8ad1e7"
+    "en_sha256": "7b90dc69def4a74dd0b929abb24496175245eb1237ce44d377264394dd8ad1e7",
+    "paragraph_id_sr": "p-63338a7a9542f00e-1",
+    "paragraph_id_en": "p-c855395febe9d9b7-1"
   },
   {
     "id": "ref-t161-eab7645e0475",
@@ -1528,7 +1724,9 @@
     "source_sha256": "cc0da19695a9ff31d47ba031541b2e9b67635cfd4b065d55fbf9fd0eb8f2dfa4",
     "quote_en": "The Arab woman thought that Marko was swearing to her, released him from prison and fled with him; but Marko betrayed her at the very first opportunity and forsook her (see Vuk, Poems 2, no. 63).",
     "en_path": "corpus/en/T161.txt",
-    "en_sha256": "633a061e736cc7749be391405b5bcd976760f50939c03741f18de1ab5f11478e"
+    "en_sha256": "633a061e736cc7749be391405b5bcd976760f50939c03741f18de1ab5f11478e",
+    "paragraph_id_sr": "p-f24c4b03f6c6d462-1",
+    "paragraph_id_en": "p-a7adb9a8c7655063-1"
   },
   {
     "id": "ref-t163-ce3300c4f962",
@@ -1541,7 +1739,9 @@
     "source_sha256": "94ba7935924bce29d717307e74f20e5a2a8967a391ea5dcac1ef0e8097a27de2",
     "quote_en": "But I do know of a deep lake,\nAnd yet the lake is never alone,\nWithout a Turk or a beast of the mountains. (Vuk, Songs 6, 39, 82 ff.)",
     "en_path": "corpus/en/T163.txt",
-    "en_sha256": "073df9f73cfd212b873fa336a75505a8601fc1a62e8936baf62d3c4e8b10957a"
+    "en_sha256": "073df9f73cfd212b873fa336a75505a8601fc1a62e8936baf62d3c4e8b10957a",
+    "paragraph_id_sr": "p-6172a7a684ecbbb7-1",
+    "paragraph_id_en": "p-74ea5036969f8bf3-1"
   },
   {
     "id": "ref-t164-14d9ba7a27b0",
@@ -1554,7 +1754,9 @@
     "source_sha256": "35073fab89f837fd20ed4313fe927b0805a07073bb9773791ceb2946e9261c2b",
     "quote_en": "His courage has no bounds. “For your grey steed and for your valour, / There are fords wherever you come to water!” (Vuk, Poems, 2, 43, 508 f.; cf. also 41, 97), as the old dervish says so beautifully to Strahinić Ban.",
     "en_path": "corpus/en/T164.txt",
-    "en_sha256": "6cba218440f359f72ae694b125bdf2d21564535e8c476a7176a086fb19e71cee"
+    "en_sha256": "6cba218440f359f72ae694b125bdf2d21564535e8c476a7176a086fb19e71cee",
+    "paragraph_id_sr": "p-10d7d8f17beefae7-1",
+    "paragraph_id_en": "p-2ed03f44cecf03d7-1"
   },
   {
     "id": "ref-t279-cabe54158ddb",
@@ -1567,7 +1769,9 @@
     "source_sha256": "b8fac5e3586e4ead6658559882e6d14e02e5ce9072d5b995cc8b5a977b286d4c",
     "quote_en": "On the day of his slava the saint stood on Tsar “Stepan’s” right shoulder (Vuk, Poems 2, 19); Vuk Vrčević (Tri glavne nar. svečan. 94¹) says (perhaps on the basis of Vuk, Poems 2, 19?) that the saint does this for every master of the household during the slava luncheon.",
     "en_path": "corpus/en/T279.txt",
-    "en_sha256": "3eaffaa6ce7949b27a1e35a92d9674e0c1958cc23b5bcd6dd3e6694f6dd8c9e1"
+    "en_sha256": "3eaffaa6ce7949b27a1e35a92d9674e0c1958cc23b5bcd6dd3e6694f6dd8c9e1",
+    "paragraph_id_sr": "p-d45606915c7c8d4f-1",
+    "paragraph_id_en": "p-71c8e6a6034913ec-1"
   },
   {
     "id": "ref-t131-868dba5c5264",
@@ -1577,7 +1781,8 @@
     "kind": "citation",
     "quote_sr": "Nar. pj. izd. Vuk St. Karadžić u Beču 1866. 332.",
     "source_path": "corpus/sr_reading/T131.txt",
-    "source_sha256": "e0edee5c65b502cd815db826d6277ac1c81581a6e9a6b39ed316e6f6a325420f"
+    "source_sha256": "e0edee5c65b502cd815db826d6277ac1c81581a6e9a6b39ed316e6f6a325420f",
+    "paragraph_id_sr": "p-41e05b64aa3f062f-1"
   },
   {
     "id": "ref-t031-bc62eaca776d",
@@ -1600,7 +1805,9 @@
     "source_sha256": "0690a5f12f3ae69876b6d5267793bcae473f01e39becdefb5c504d250dc27724",
     "quote_en": "And on the basis of the writings of Vuk Karadžić and Đura Daničić he teaches us, not in jest but entirely in earnest, how one ought to write Serbian!",
     "en_path": "corpus/en/T037.txt",
-    "en_sha256": "e55729bb36e7a69dde02928a37e688d257ac988c08bed1e5ffec534190a7e8bd"
+    "en_sha256": "e55729bb36e7a69dde02928a37e688d257ac988c08bed1e5ffec534190a7e8bd",
+    "paragraph_id_sr": "p-5f217ed0ec692ff5-1",
+    "paragraph_id_en": "p-5344fcb724ae31bd-1"
   },
   {
     "id": "ref-t038-67ba96d89eef",
@@ -1613,7 +1820,9 @@
     "source_sha256": "7641bff535d8da4fb58fde73edb9a16dab808ae64c554c243a34fd9584ae4c00",
     "quote_en": "Karadžić's principal collaborator, Đuro Daničić, who was to provide his ideas with a scholarly foundation and argumentation, was born in Novi Sad; but in his “Vukism,” as Lukijan Mušicki would have put it, he set himself the aim of becoming as Herzegovinian as possible.",
     "en_path": "corpus/en/T038.txt",
-    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692"
+    "en_sha256": "c5b250781dba3e380e87abc9736de6d8fa33dd2ebe0930d92db4841ac9375692",
+    "paragraph_id_sr": "p-39beb517db75d4cc-1",
+    "paragraph_id_en": "p-6e0d54e3d96cab9b-1"
   },
   {
     "id": "ref-t065-380d87689c21",
@@ -1626,7 +1835,9 @@
     "source_sha256": "f729eaf090a9e97054f5e444e004cf161ba7e6d1845e62c56ce57fdd70dfc55d",
     "quote_en": "Perhaps Daničić never expressed his opinion on religion and nationality as openly as in this letter, written in the turbulent year 1848, immediately after the March movement among the Hungarians and a few days before the beginning of the Serbian May movement.",
     "en_path": "corpus/en/T065.txt",
-    "en_sha256": "b4cf665388fd3147a75224e43441f41a51440980a783b553ebd7e2e2272585fa"
+    "en_sha256": "b4cf665388fd3147a75224e43441f41a51440980a783b553ebd7e2e2272585fa",
+    "paragraph_id_sr": "p-f6a3080687db23df-1",
+    "paragraph_id_en": "p-46c15c0dedf1614a-1"
   },
   {
     "id": "ref-t178-6724512fdd63",
@@ -1639,7 +1850,9 @@
     "source_sha256": "ede051bc94bd9688a1f9cdb9aa9910c14ada06460767ea01bceb75c3d98df438",
     "quote_en": "And we who fifteen years ago rose up against the tyranny of perverted philologists, the unintelligent epigones of Vuk Karadžić and Đura Daničić, must today distance ourselves from such compromising followers and rebel against the unbridled licence and anarchy which are making themselves at home in our literary language.",
     "en_path": "corpus/en/T178.txt",
-    "en_sha256": "8d53505fa7240c92121bd7a783f267e697a226d057cbbaaf8c8cb45b579afa8e"
+    "en_sha256": "8d53505fa7240c92121bd7a783f267e697a226d057cbbaaf8c8cb45b579afa8e",
+    "paragraph_id_sr": "p-40cdb24372192090-1",
+    "paragraph_id_en": "p-eccbe0aafced26c3-1"
   },
   {
     "id": "ref-t109-a1640c705f9e",
@@ -1652,7 +1865,9 @@
     "source_sha256": "7e584c97c5ac87a1a739d6a3924d56429b979d1d2b432e5d071ae015f53c10c3",
     "quote_en": "We wished to speak of Croatian influence in the Serbian language, which means the infiltration of certain foreign words into our language. For Croatian words, by which we mean genuinely and purely Croatian words, are foreign words; they are no longer words belonging to the language that Daničić designated as Croatian or Serbian.",
     "en_path": "corpus/en/T109.txt",
-    "en_sha256": "9afd9a917b7aaf6abaf0642f025cd4a7cae74a2a1e04525f795ab9fb75e13330"
+    "en_sha256": "9afd9a917b7aaf6abaf0642f025cd4a7cae74a2a1e04525f795ab9fb75e13330",
+    "paragraph_id_sr": "p-a1de726dd5637ed2-1",
+    "paragraph_id_en": "p-0bad4181bb189630-1"
   },
   {
     "id": "ref-t265-b3f1ed5f48ce",
@@ -1665,7 +1880,9 @@
     "source_sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
     "quote_en": "We let Daničić, who was his intimate friend, die without anyone asking him to put on paper his precious memories of so splendid a poet.",
     "en_path": "corpus/en/T265.txt",
-    "en_sha256": "38357f278baa829ee5723774995024b823139a6b187bc46cb217c9b0079c1937"
+    "en_sha256": "38357f278baa829ee5723774995024b823139a6b187bc46cb217c9b0079c1937",
+    "paragraph_id_sr": "p-1caa95f2154f983b-1",
+    "paragraph_id_en": "p-c65a4976ce8dd9b7-1"
   },
   {
     "id": "ref-t274-92928a2386bc",
@@ -1675,7 +1892,8 @@
     "kind": "mention",
     "quote_sr": "Ми бисмо, Срби и Хрвати, имали\nдужност да на основу тога дела подробно опи-\nшемо рад свих наших књижевних историка,\nод Даничића и Кукуљевића па до Скерлића и\nГ. Шурмина, не заборављајући уз ове ни нај-\nситније раднике на овом пољу.",
     "source_path": "corpus/sr/T274.txt",
-    "source_sha256": "3e3143be184fb9e117721addb76ab8b3d832ad424c092881375fbd99155aa609"
+    "source_sha256": "3e3143be184fb9e117721addb76ab8b3d832ad424c092881375fbd99155aa609",
+    "paragraph_id_sr": "p-a02355353024f1f2-1"
   },
   {
     "id": "ref-t119-eab7e7d5e9c3",
@@ -1688,7 +1906,9 @@
     "source_sha256": "d8aa13adfe9c380180450baa7c1143f901093f39621f2ebac0a5078905f27193",
     "quote_en": "The spirit of our language does not breathe through it. It is not the language we heard and learnt from our mothers' lips, which is lovelier than song, the language of Vuk and Daničić and of our modern writers.",
     "en_path": "corpus/en/T119.txt",
-    "en_sha256": "f12650a20dd5e786616b2ffc1d788d5ce365987927d70ce15befb03210f01389"
+    "en_sha256": "f12650a20dd5e786616b2ffc1d788d5ce365987927d70ce15befb03210f01389",
+    "paragraph_id_sr": "p-890d962c9d70c048-1",
+    "paragraph_id_en": "p-c90cca75be03a9b3-1"
   },
   {
     "id": "ref-t138-444249ecbe9c",
@@ -1701,7 +1921,9 @@
     "source_sha256": "c21dee0689f1e35cc3195a4c134f9c799078b1a60dad83476cf95627c2be89b0",
     "quote_en": "See also Iveković and Broz's dictionary, s.v. The word comes from Old Slavonic and Old Serbian; see Miklosich, Lexicon palaeoslav., and Daničić, Dictionary from Literary Antiquities, s.v. maslo.",
     "en_path": "corpus/en/T138.txt",
-    "en_sha256": "dd177becabc775900b4989e53115feb4e0e1808bbaa169c27a520e99c478257d"
+    "en_sha256": "dd177becabc775900b4989e53115feb4e0e1808bbaa169c27a520e99c478257d",
+    "paragraph_id_sr": "p-a5a3d009411a4aa8-1",
+    "paragraph_id_en": "p-b025dca433649f50-1"
   },
   {
     "id": "ref-t148-9d97a9585a27",
@@ -1714,7 +1936,9 @@
     "source_sha256": "735410d9d016353ce478f04097317938228427911227b2d78690d8d52b1c1553",
     "quote_en": "Speaking of Vuk's translation of the New Testament, Đura Daničić says literally: “I think I shall not wrong the man who founded modern Serbian literature if... I say that, great though the whole of Vuk's achievement is, this work is nevertheless the crown of it all.”",
     "en_path": "corpus/en/T148.txt",
-    "en_sha256": "d8d9c8418cab34feafa7c105d99269ea42fd20af8c2d673baa928f54508eb5a3"
+    "en_sha256": "d8d9c8418cab34feafa7c105d99269ea42fd20af8c2d673baa928f54508eb5a3",
+    "paragraph_id_sr": "p-95bf29f569659a52-1",
+    "paragraph_id_en": "p-387426b6db1acf6e-1"
   },
   {
     "id": "ref-t149-6d397ca8388e",
@@ -1727,7 +1951,9 @@
     "source_sha256": "4bf1df320f3240e2ab8071ec3b0db872389ecd6844a6aef3c0547bf66ac1bffa",
     "quote_en": "That two such outstanding experts as Vuk Karadžić and Đura Daničić undertook the task may be regarded as a very fortunate circumstance.",
     "en_path": "corpus/en/T149.txt",
-    "en_sha256": "18da9890e7f703773837255a9412678a2f5bb3872546e253e02deedd083813dc"
+    "en_sha256": "18da9890e7f703773837255a9412678a2f5bb3872546e253e02deedd083813dc",
+    "paragraph_id_sr": "p-74ef858b00a4dd51-1",
+    "paragraph_id_en": "p-2113dd48b8d24d40-1"
   },
   {
     "id": "ref-t151-e8c20af1b83b",
@@ -1737,7 +1963,8 @@
     "kind": "citation",
     "quote_sr": "И рече: тако ћеш казати синовима\nИзраиљевијем: 'ја сам' посла ме к вама« (2 Mos., 3, 13 итд. Даничићев превод, по коме овде\nцитирам, поправљен је унеколико на овом месту).",
     "source_path": "corpus/sr/T151.txt",
-    "source_sha256": "86667a0195769ce5e3034dfa3009435f960a41f69c718b1d63ec2250ca3b719b"
+    "source_sha256": "86667a0195769ce5e3034dfa3009435f960a41f69c718b1d63ec2250ca3b719b",
+    "paragraph_id_sr": "p-77cc8f32183de3d0-1"
   },
   {
     "id": "ref-t161-1901bccb89fd",
@@ -1750,7 +1977,9 @@
     "source_sha256": "cc0da19695a9ff31d47ba031541b2e9b67635cfd4b065d55fbf9fd0eb8f2dfa4",
     "quote_en": "[4] Daničić thinks (Dictionary of the Yugoslav Academy, 1, 151) that in this example bah means shouting or noise.",
     "en_path": "corpus/en/T161.txt",
-    "en_sha256": "633a061e736cc7749be391405b5bcd976760f50939c03741f18de1ab5f11478e"
+    "en_sha256": "633a061e736cc7749be391405b5bcd976760f50939c03741f18de1ab5f11478e",
+    "paragraph_id_sr": "p-0d0edb394e0225b9-1",
+    "paragraph_id_en": "p-d70734a9a67c0fc0-1"
   },
   {
     "id": "ref-t281-41f554f02db4",
@@ -1763,7 +1992,9 @@
     "source_sha256": "8ce8e6c48cdabe34e74d2992dc9dc9d5c320258542817c62a53bb5bb57f2ab5b",
     "quote_en": "1. Царина was and is the name among our people, in former times as today, for the duty levied on goods imported into or exported from the state: la douane, der Zoll, ђумручина. (Daničić, Dictionary of Literary Antiquities; Vuk, Dictionary of the Present-Day Vernacular.) Throughout the long life and growth of our language, that is what the thing has been called. From it is derived the adjective царински (customs-related).",
     "en_path": "corpus/en/T281.txt",
-    "en_sha256": "3bafb213b5c65e35a5589b37e6f3348212887803015e3459269232da0e95efd8"
+    "en_sha256": "3bafb213b5c65e35a5589b37e6f3348212887803015e3459269232da0e95efd8",
+    "paragraph_id_sr": "p-97e351531f697928-1",
+    "paragraph_id_en": "p-c2f9334a155ac315-1"
   },
   {
     "id": "ref-t281-13e469bf7c66",
@@ -1776,7 +2007,9 @@
     "source_sha256": "8ce8e6c48cdabe34e74d2992dc9dc9d5c320258542817c62a53bb5bb57f2ab5b",
     "quote_en": "1. Царина was and is the name among our people, in former times as today, for the duty levied on goods imported into or exported from the state: la douane, der Zoll, ђумручина. (Daničić, Dictionary of Literary Antiquities; Vuk, Dictionary of the Present-Day Vernacular.) Throughout the long life and growth of our language, that is what the thing has been called. From it is derived the adjective царински (customs-related).",
     "en_path": "corpus/en/T281.txt",
-    "en_sha256": "3bafb213b5c65e35a5589b37e6f3348212887803015e3459269232da0e95efd8"
+    "en_sha256": "3bafb213b5c65e35a5589b37e6f3348212887803015e3459269232da0e95efd8",
+    "paragraph_id_sr": "p-97e351531f697928-1",
+    "paragraph_id_en": "p-c2f9334a155ac315-1"
   },
   {
     "id": "ref-t281-409430605a21",
@@ -1789,7 +2022,9 @@
     "source_sha256": "8ce8e6c48cdabe34e74d2992dc9dc9d5c320258542817c62a53bb5bb57f2ab5b",
     "quote_en": "Alongside this word, царинар is also spoken today; it is the word from which царинарница was derived. But Vuk chose цариник as the more usual and more pleasing form, and introduced it even into Holy Scripture.",
     "en_path": "corpus/en/T281.txt",
-    "en_sha256": "3bafb213b5c65e35a5589b37e6f3348212887803015e3459269232da0e95efd8"
+    "en_sha256": "3bafb213b5c65e35a5589b37e6f3348212887803015e3459269232da0e95efd8",
+    "paragraph_id_sr": "p-89339231ee7845bf-1",
+    "paragraph_id_en": "p-dc0ac3dfeb99cfd5-1"
   },
   {
     "id": "ref-t269-ad734d089fa3",
@@ -1802,7 +2037,9 @@
     "source_path": "corpus/sr_reading/T269.txt",
     "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
     "en_path": "corpus/en/T269.txt",
-    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b",
+    "paragraph_id_sr": "p-76c314d9253f1670-1",
+    "paragraph_id_en": "p-ca7b46ddf0c0a718-1"
   },
   {
     "id": "ref-t287-9e40f7b8fe94",
@@ -1815,7 +2052,9 @@
     "source_path": "corpus/sr/T287.txt",
     "source_sha256": "bddd92a13e99337e58868f1555e4172b1d294fd91bb10b229e84f590ff37d699",
     "en_path": "corpus/en/T287.txt",
-    "en_sha256": "fe3edf5197796be07d693ff78db810525a4bbcf15fe6229e6f1d594c2ce2a645"
+    "en_sha256": "fe3edf5197796be07d693ff78db810525a4bbcf15fe6229e6f1d594c2ce2a645",
+    "paragraph_id_sr": "p-c38aac73501ce880-1",
+    "paragraph_id_en": "p-98e92284f9740c0f-1"
   },
   {
     "id": "ref-t269-977c99977f4d",
@@ -1828,7 +2067,9 @@
     "source_path": "corpus/sr_reading/T269.txt",
     "source_sha256": "e5057fd13f0cf074f67925885b2c93a548f4dc5434fd6628d27ef138f6496d95",
     "en_path": "corpus/en/T269.txt",
-    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b"
+    "en_sha256": "11145b49f8d8273b58d41293c9dde8ac8740fecc89c31a586a258c683ea6684b",
+    "paragraph_id_sr": "p-9a0c05f6f9bd2de0-1",
+    "paragraph_id_en": "p-7780a1326671fd66-1"
   },
   {
     "id": "ref-t311-0dde2c127be5",
@@ -1841,7 +2082,9 @@
     "source_path": "corpus/sr/T311.txt",
     "source_sha256": "1b9d32d612831856afa162b52232cc4a2938bfa9f2b24117e7c970d792c5513e",
     "en_path": "corpus/en/T311.txt",
-    "en_sha256": "b9dc49607dbc3bed63be5f4dd235d122cfa0f2edf22688dfbbf2017f5b15104e"
+    "en_sha256": "b9dc49607dbc3bed63be5f4dd235d122cfa0f2edf22688dfbbf2017f5b15104e",
+    "paragraph_id_sr": "p-0e3c7a3090c11b7a-1",
+    "paragraph_id_en": "p-15925f24aa8e6fdb-1"
   },
   {
     "id": "ref-t312-7658615c3ae5",
@@ -1854,7 +2097,9 @@
     "source_path": "corpus/sr/T312.txt",
     "source_sha256": "2b0b54e16fc4b6da70bdfae99c75f4a5c5de3f9aa7bdaf7839b3765b63efe0a2",
     "en_path": "corpus/en/T312.txt",
-    "en_sha256": "f081002e77614b53f6e4767819badeca2dd820caec59080f0a4ce0d70faca2db"
+    "en_sha256": "f081002e77614b53f6e4767819badeca2dd820caec59080f0a4ce0d70faca2db",
+    "paragraph_id_sr": "p-e9e6b4270f497feb-1",
+    "paragraph_id_en": "p-a7ac5a387e4c5891-1"
   },
   {
     "id": "ref-t463-dejanovic",
@@ -1867,6 +2112,83 @@
     "source_path": "corpus/sr/T463.txt",
     "source_sha256": "c930dbb7a03ff02574c5564b5c3cf96378d0bc4266319f9ee0c65ccd2c29e8ac",
     "en_path": "corpus/en/T463.txt",
-    "en_sha256": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429"
+    "en_sha256": "9ea5741dea9b2ee64b8bedc568eb1ada6ef6692aadf70c0ef90846243ef58429",
+    "paragraph_id_sr": "p-7ca22498513b4520-1",
+    "paragraph_id_en": "p-f8d3caf5f8820579-1"
+  },
+  {
+    "id": "ref-t127-42b9a737a72b",
+    "source_author": "Anica Savić Rebac",
+    "target_author": "Jovan Dučić",
+    "work_id": "T127",
+    "kind": "mention",
+    "quote_sr": "Дучић је песник тих привидно пролазних, у ствари врло дубоких осећања.",
+    "source_path": "corpus/sr/T127.txt",
+    "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+    "quote_en": "Dučić is the poet of those seemingly fleeting but in fact very profound feelings.",
+    "en_path": "corpus/en/T127.txt",
+    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9",
+    "paragraph_id_sr": "p-90675c2c609be467-1",
+    "paragraph_id_en": "p-8351ca3fc1b158cf-1"
+  },
+  {
+    "id": "ref-t127-da0b177de0f7",
+    "source_author": "Anica Savić Rebac",
+    "target_author": "Jovan Dučić",
+    "work_id": "T127",
+    "kind": "mention",
+    "quote_sr": "Ја не знам песника који је болније и слађе опевао посмртни живот старе љубави у новој, и отисак вечности у пролазности љубави, но што је то учинио Дучић у Мирној песми и у Тренуцима.",
+    "source_path": "corpus/sr/T127.txt",
+    "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+    "quote_en": "I know no poet who has sung more painfully and more sweetly of the afterlife of an old love in a new one, and of the imprint of eternity upon the transience of love, than Dučić in A Quiet Poem and Moments.",
+    "en_path": "corpus/en/T127.txt",
+    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9",
+    "paragraph_id_sr": "p-67e430d0c993372b-1",
+    "paragraph_id_en": "p-1dd13cd108c5d0b7-1"
+  },
+  {
+    "id": "ref-t127-aabe560373ca",
+    "source_author": "Anica Savić Rebac",
+    "target_author": "Jovan Dučić",
+    "work_id": "T127",
+    "kind": "mention",
+    "quote_sr": "Но иако је Дучићева еротика непрекидно таласање осећања, она не улази у космос као јединствен сан.",
+    "source_path": "corpus/sr/T127.txt",
+    "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+    "quote_en": "But although Dučić's eroticism is a ceaseless undulation of feeling, it does not enter the cosmos as a single dream.",
+    "en_path": "corpus/en/T127.txt",
+    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9",
+    "paragraph_id_sr": "p-e176204e173d2a4b-1",
+    "paragraph_id_en": "p-cfe152c404dde350-1"
+  },
+  {
+    "id": "ref-t127-6bf4e190e820",
+    "source_author": "Anica Savić Rebac",
+    "target_author": "Jovan Dučić",
+    "work_id": "T127",
+    "kind": "mention",
+    "quote_sr": "Но како Дучићева еротика не захвата космос као јединствен сан, она и није вршак његове космиске лирике.",
+    "source_path": "corpus/sr/T127.txt",
+    "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+    "quote_en": "But since Dučić's eroticism does not embrace the cosmos as a single dream, it is not the summit of his cosmic lyric poetry either.",
+    "en_path": "corpus/en/T127.txt",
+    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9",
+    "paragraph_id_sr": "p-e39b59924de63f69-1",
+    "paragraph_id_en": "p-d3211d132487dee3-1"
+  },
+  {
+    "id": "ref-t127-43aa7926cf9f",
+    "source_author": "Anica Savić Rebac",
+    "target_author": "Jovan Dučić",
+    "work_id": "T127",
+    "kind": "mention",
+    "quote_sr": "Пројицирајући у космос своје чисто естетичко мерило и сензуалну пластику своје експресије, Дучић је ступио међу проналазаче нових лепота.",
+    "source_path": "corpus/sr/T127.txt",
+    "source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+    "quote_en": "By projecting into the cosmos his purely aesthetic standard and the sensuous plasticity of his expression, Dučić has joined the discoverers of new beauties.",
+    "en_path": "corpus/en/T127.txt",
+    "en_sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9",
+    "paragraph_id_sr": "p-3771dc1a9b1bd160-1",
+    "paragraph_id_en": "p-e1318802f970c158-1"
   }
 ]
