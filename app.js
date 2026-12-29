@@ -60,8 +60,7 @@ let workView='grid',workSort='importance';
 let lastDrawHash=null;
 let aboutSplit=false,corpusStatistics=[],intraConflicts=[],pendingReaderAnchor=null;
 const textCache=new Map();
-// Keep the artwork fixed while navigating or changing language. A shuffled bag
-// gives a different painting on each fresh document load, without repeats until exhausted.
+// The section’s credited green Resnik painting is fixed across navigation and reloads.
 let designArt=[],chosenArt=null;
 const pageArt=new Map();
 const fixedFooterArt={pojmovi:'predic-vesela-braca',polemike:'jovanovic-takovo'};
@@ -1690,7 +1689,7 @@ async function start(){
     optional('corpus/intra-author-conflicts.json?v=1',validIntraConflict)
   ]);
   try{const q=await fetch('corpus/philology-evidence.json?v=1',{cache:'no-cache'});if(q.ok){const data=await q.json();if(data?.results)philEvidence=data.results}}catch{}
-  const homeArt=designArt.filter(a=>landscapeArt(a)&&!reservedArtworkIds.has(a.id)); chosenArt=selectArtwork(homeArt.length?homeArt:[fallbackArt]);pageArt.clear();
+  chosenArt=designArt.find(a=>a.id==='resnik')||fallbackArt;pageArt.clear();
   draw();
  }catch(e){main.innerHTML='<section class="wrap sub"><h1>'+t('Katalog nije dostupan','Catalogue unavailable')+'</h1><p>'+t('Pokušajte da osvežite stranicu.','Try refreshing the page.')+'</p></section>';console.error(e)}
 }
