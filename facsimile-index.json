@@ -1,0 +1,242 @@
+{
+  "T280": {
+    "item": "osrpskomjeziku00boskuoft",
+    "edition": "O srpskom jeziku, II (1888)",
+    "pages": [
+      260,
+      261,
+      262
+    ],
+    "sha": "c5e423c374089cda2f094766f7b4fe76fbd0cd23aae31f5fb19278a146a3285a",
+    "ids": [
+      "p-09818999edb5d4ad-1",
+      "p-441769c4f34a332f-1",
+      "p-526f587f10bdef26-1",
+      "p-6ac60971133d4eac-1",
+      "p-b6ff07a8a2d0b17b-1",
+      "p-2d4a0e3492f657a0-1",
+      "p-2b53d9fa7ba1568b-1",
+      "p-e214359769584113-1",
+      "p-1a1f21f6de63d70b-1",
+      "p-59076e91a2df8813-1"
+    ],
+    "loc": {
+      "p-09818999edb5d4ad-1": [
+        0,
+        0
+      ],
+      "p-441769c4f34a332f-1": [
+        0,
+        0
+      ],
+      "p-526f587f10bdef26-1": [
+        0,
+        0
+      ],
+      "p-6ac60971133d4eac-1": [
+        0,
+        1
+      ],
+      "p-b6ff07a8a2d0b17b-1": [
+        1,
+        1
+      ],
+      "p-2d4a0e3492f657a0-1": [
+        1,
+        1
+      ],
+      "p-2b53d9fa7ba1568b-1": [
+        2,
+        2
+      ],
+      "p-e214359769584113-1": [
+        2,
+        2
+      ],
+      "p-1a1f21f6de63d70b-1": [
+        2,
+        2
+      ],
+      "p-59076e91a2df8813-1": [
+        1,
+        1
+      ]
+    },
+    "image_sha256": {
+      "260": "ca0b7eebd8b051e607ef973270693b03f755e54b86f4dd7856d279664d88d9b4",
+      "261": "e33bc7920c7c34ce38bfed7ea37b1bee3a8523b89bfc771bc19cca474f5e9d11",
+      "262": "e1547845e1248e4a7b0e2b174bb1cb617d3ab372ca9e63eddaa0e2479272af9e"
+    },
+    "source_url": "https://archive.org/details/osrpskomjeziku00boskuoft",
+    "source_institution": "Robarts Library, University of Toronto",
+    "source_rights": "NOT_IN_COPYRIGHT (Internet Archive item metadata; public-domain published edition)",
+    "image_access": "Internet Archive public page JPEG endpoint",
+    "mapping": "Manually verified printed-page span for each digital block; not a claim of diplomatic transcription.",
+    "verified_date": "2026-12-29",
+    "iiif_leaf": {
+      "260": 270,
+      "261": 271,
+      "262": 272
+    },
+    "iiif_manifest": "https://iiif.archive.org/iiif/osrpskomjeziku00boskuoft/manifest.json"
+  },
+  "T570": {
+    "item": "srpskiknjizevnig08beoguoft",
+    "edition": "Srpski književni glasnik, VIII (1903)",
+    "pages": [
+      392,
+      393,
+      394
+    ],
+    "sha": "5faf1ebc20d831c13330e1cd7c9600ae02c672ccfd1853d95d6d481ded785b17",
+    "ids": [
+      "p-33a431a95862fb1c-1",
+      "p-176b27aebce5ac23-1",
+      "p-fa39ca1e27632a32-1",
+      "p-021e9244b39c8ff1-1",
+      "p-e80742a7026da5a1-1",
+      "p-24ebd5a13bd68fa0-1"
+    ],
+    "loc": {
+      "p-33a431a95862fb1c-1": [
+        0,
+        0
+      ],
+      "p-176b27aebce5ac23-1": [
+        0,
+        0
+      ],
+      "p-fa39ca1e27632a32-1": [
+        0,
+        1
+      ],
+      "p-021e9244b39c8ff1-1": [
+        1,
+        1
+      ],
+      "p-e80742a7026da5a1-1": [
+        1,
+        2
+      ],
+      "p-24ebd5a13bd68fa0-1": [
+        2,
+        2
+      ]
+    },
+    "image_sha256": {
+      "392": "f66af2e0232fc46c4dd870dda376b0954c9f6fd650f34fc72b5d9faf01050dc1",
+      "393": "c17395fc80f7bfe8208d7a4e3cd1f12778b4e783260e297c7bb5d12de8b2b314",
+      "394": "d417232ac9382e9676e66275003cd0abd314cf2e2a78369f9e3f6a29b2f2ba42"
+    },
+    "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft",
+    "source_institution": "Robarts Library, University of Toronto",
+    "source_rights": "NOT_IN_COPYRIGHT (Internet Archive item metadata; public-domain published edition)",
+    "image_access": "Internet Archive public page JPEG endpoint",
+    "mapping": "Manually verified printed-page span for each digital block; not a claim of diplomatic transcription.",
+    "verified_date": "2026-12-29",
+    "iiif_leaf": {
+      "392": 404,
+      "393": 405,
+      "394": 406
+    },
+    "iiif_manifest": "https://iiif.archive.org/iiif/srpskiknjizevnig08beoguoft/manifest.json"
+  },
+  "T580": {
+    "item": "srpskiknjizevnig09beoguoft",
+    "edition": "Srpski književni glasnik, IX (1903)",
+    "pages": [
+      150,
+      151
+    ],
+    "sha": "a10b5393cbf7883296a530b6f65f1c8b048a903894a4b711914cbe3071953502",
+    "ids": [
+      "p-b5a5fb69e1e6e703-1",
+      "p-1eefc9b76da9d440-1",
+      "p-9fada31a60508832-1",
+      "p-49ba4bfb70425e61-1",
+      "p-c339fecfb9a6ae65-1",
+      "p-d0e31362d64bdd00-1",
+      "p-d1d93506b2f0f198-1",
+      "p-67743c8ed76f2367-1",
+      "p-d85e417aefb1d46b-1",
+      "p-b7c53b1c10e2ce9d-1",
+      "p-8432b040a1131d79-1",
+      "p-e88d428b4c19b6e2-1",
+      "p-73d2deb18b18fe1e-1",
+      "p-fa054a344ddf0bfb-1"
+    ],
+    "loc": {
+      "p-b5a5fb69e1e6e703-1": [
+        0,
+        0
+      ],
+      "p-1eefc9b76da9d440-1": [
+        0,
+        0
+      ],
+      "p-9fada31a60508832-1": [
+        0,
+        0
+      ],
+      "p-49ba4bfb70425e61-1": [
+        0,
+        0
+      ],
+      "p-c339fecfb9a6ae65-1": [
+        0,
+        0
+      ],
+      "p-d0e31362d64bdd00-1": [
+        0,
+        0
+      ],
+      "p-d1d93506b2f0f198-1": [
+        1,
+        1
+      ],
+      "p-67743c8ed76f2367-1": [
+        1,
+        1
+      ],
+      "p-d85e417aefb1d46b-1": [
+        1,
+        1
+      ],
+      "p-b7c53b1c10e2ce9d-1": [
+        1,
+        1
+      ],
+      "p-8432b040a1131d79-1": [
+        1,
+        1
+      ],
+      "p-e88d428b4c19b6e2-1": [
+        1,
+        1
+      ],
+      "p-73d2deb18b18fe1e-1": [
+        1,
+        1
+      ],
+      "p-fa054a344ddf0bfb-1": [
+        1,
+        1
+      ]
+    },
+    "image_sha256": {
+      "150": "945aa0f512da8b985ee318a8f812abec4ae4920484b1844ba4bcf4ebc7c82b1d",
+      "151": "32648f411bdfc0d0d8acbdd2f190d02f447f606626a30b81520f2be9002ad6a5"
+    },
+    "source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft",
+    "source_institution": "Robarts Library, University of Toronto",
+    "source_rights": "NOT_IN_COPYRIGHT (Internet Archive item metadata; public-domain published edition)",
+    "image_access": "Internet Archive public page JPEG endpoint",
+    "mapping": "Manually verified printed-page span for each digital block; not a claim of diplomatic transcription.",
+    "verified_date": "2026-12-29",
+    "iiif_leaf": {
+      "150": 162,
+      "151": 163
+    },
+    "iiif_manifest": "https://iiif.archive.org/iiif/srpskiknjizevnig09beoguoft/manifest.json"
+  }
+}
