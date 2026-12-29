@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "scope": "Corresponding digital paragraph blocks reviewed in the two exact pinned text witnesses. Not a verification of translation fidelity, print collation or sentence-level alignment.",
+  "checked": "2026-12-29",
+  "works": {
+    "T127": {
+      "sr": {
+        "path": "corpus/sr/T127.txt",
+        "sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "en": {
+        "path": "corpus/en/T127.txt",
+        "sha256": "da12c9fafe33c886c74f5430b4f3204af942398ea1ab0fc3050138c2926b98b9",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "pairs": [
+        [
+          "p-339f1a345568332e-1",
+          "p-3d5f5c6e46975f94-1"
+        ],
+        [
+          "p-4c7d286ad70e8c81-1",
+          "p-ac8cfdfe26596902-1"
+        ],
+        [
+          "p-ef9ce3d00b2d372c-1",
+          "p-575d585ed5195a21-1"
+        ],
+        [
+          "p-90675c2c609be467-1",
+          "p-8351ca3fc1b158cf-1"
+        ],
+        [
+          "p-67e430d0c993372b-1",
+          "p-1dd13cd108c5d0b7-1"
+        ],
+        [
+          "p-e176204e173d2a4b-1",
+          "p-cfe152c404dde350-1"
+        ],
+        [
+          "p-9155f7614047b850-1",
+          "p-0187df907c12b218-1"
+        ],
+        [
+          "p-7a8e59f897807549-1",
+          "p-be0b960de353ad88-1"
+        ],
+        [
+          "p-e39b59924de63f69-1",
+          "p-d3211d132487dee3-1"
+        ],
+        [
+          "p-3775a6c01bea1c98-1",
+          "p-d9bd9740ff0c0fad-1"
+        ],
+        [
+          "p-3771dc1a9b1bd160-1",
+          "p-e1318802f970c158-1"
+        ],
+        [
+          "p-23e55d5a056f53f3-1",
+          "p-baf1eba984a49009-1"
+        ]
+      ]
+    },
+    "T101": {
+      "sr": {
+        "path": "corpus/sr/T101.txt",
+        "sha256": "9b2a6f9c43c4cea54e2c5f2085ebb09669a2850d990276ffddd0b898762a597f",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "en": {
+        "path": "corpus/en/T101.txt",
+        "sha256": "3971ab56d9f5683e695239bf773265e6ef86bb939457b0dde41a1028af3cdef8",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "pairs": [
+        [
+          "p-a6756562c17c6277-1",
+          "p-7c5a3d9a3653c620-1"
+        ],
+        [
+          "p-a6b4a2e71949ac25-1",
+          "p-ddab82c3064496f0-1"
+        ],
+        [
+          "p-4b66b884243c3130-1",
+          "p-1cd30b0485f1a320-1"
+        ],
+        [
+          "p-d33bbfbabae9ba38-1",
+          "p-b9550d5c192fed1b-1"
+        ],
+        [
+          "p-b36169bcbbfe5b0d-1",
+          "p-09d95155b155e543-1"
+        ],
+        [
+          "p-ea1ce53f799cb95f-1",
+          "p-3befa95dd6bfadb4-1"
+        ],
+        [
+          "p-2e190c8582ae9bca-1",
+          "p-3ddf8235c9f441c1-1"
+        ],
+        [
+          "p-17973071156a54c6-1",
+          "p-a7cf23aa75a95336-1"
+        ]
+      ]
+    },
+    "T027": {
+      "sr": {
+        "path": "corpus/sr/T027.txt",
+        "sha256": "eb128976fb144450f98287e30c3da9feab902aa44e30ae367effc00a37c52936",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "en": {
+        "path": "corpus/en/T027.txt",
+        "sha256": "56008be21525de6a89dc112a37ee993b204e36f8c5b2d292b689e45848af10d6",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "pairs": [
+        [
+          "p-605c8a9e26ff44f5-1",
+          "p-4159ae5bb6551ba6-1"
+        ],
+        [
+          "p-404710cac99cffc0-1",
+          "p-6aae149ec09b2df2-1"
+        ],
+        [
+          "p-bb1d62c7701505a6-1",
+          "p-5c6437ffcad72bde-1"
+        ],
+        [
+          "p-e299eee0c17ae5e9-1",
+          "p-e92d7d7e64d884ca-1"
+        ]
+      ]
+    },
+    "T106": {
+      "sr": {
+        "path": "corpus/sr/T106.txt",
+        "sha256": "41b3ef8959e330e8f64a2f729964c4596e297cec89118649f40b96bbcacd6fca",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "en": {
+        "path": "corpus/en/T106.txt",
+        "sha256": "1a5e5166832cde165094e598b79773ae3c3e50f8a992a0aaf66459284bb0f082",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "pairs": [
+        [
+          "p-6eb98d056579099e-1",
+          "p-c40018e53fc37a96-1"
+        ],
+        [
+          "p-ebf83e02520df824-1",
+          "p-9f83820edf49af90-1"
+        ],
+        [
+          "p-5dff7295404bdb13-1",
+          "p-ad23ea2e96f73eac-1"
+        ],
+        [
+          "p-093fb72787c5f750-1",
+          "p-af744728071268bf-1"
+        ],
+        [
+          "p-9d4891f666447d73-1",
+          "p-4ee647482e5224d7-1"
+        ],
+        [
+          "p-dcf3cfbe9b5109d2-1",
+          "p-c97185f6cca5116b-1"
+        ]
+      ]
+    },
+    "T117": {
+      "sr": {
+        "path": "corpus/sr/T117.txt",
+        "sha256": "c71b12c30763b88d0156173bcc9c36194ba1d17c4a10b314113f9ce05fce182d",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "en": {
+        "path": "corpus/en/T117.txt",
+        "sha256": "951eccf3dcc541d35d6858a377db1443086e8146219c6edac58eec0c254f19e4",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "pairs": [
+        [
+          "p-e3d4330303251fdb-1",
+          "p-2c792620621deaea-1"
+        ],
+        [
+          "p-77ba36696029586e-1",
+          "p-2863480b6781d65d-1"
+        ],
+        [
+          "p-14e415a588429372-1",
+          "p-b5e646d3d0df6166-1"
+        ],
+        [
+          "p-64c3415d4a062d4a-1",
+          "p-f0e96b7a4bd28a01-1"
+        ]
+      ]
+    },
+    "T436": {
+      "sr": {
+        "path": "corpus/sr/T436.txt",
+        "sha256": "f01a6c47e13e03f542fbd6ed64f1b753f5bd7df85856824b27ffe15c7bd46d49",
+        "commit": "9b7e67c72ac1dfbe1f3bf0a18ad01627c3be2999"
+      },
+      "en": {
+        "path": "corpus/en/T436.txt",
+        "sha256": "610da279f2ecff4985f912e82fdad64373db9f938ce6c8d5c499cafc6d327007",
+        "commit": "9b7e67c72ac1dfbe1f3bf0a18ad01627c3be2999"
+      },
+      "pairs": [
+        [
+          "p-5c1df35e8d9c0c57-1",
+          "p-20b9925244553aab-1"
+        ],
+        [
+          "p-7f1ce49736e8ddf0-1",
+          "p-5d2a77316872cd1e-1"
+        ],
+        [
+          "p-97d8e3575877347f-1",
+          "p-e2b51e5d978b317c-1"
+        ],
+        [
+          "p-eaa95e70d9d0a94a-1",
+          "p-6906b251147bddc9-1"
+        ],
+        [
+          "p-bcdac315cf69775b-1",
+          "p-9cbf95aee5ef3bbf-1"
+        ]
+      ]
+    },
+    "T126": {
+      "sr": {
+        "path": "corpus/sr_reading/T126.txt",
+        "sha256": "416cfd0cb5ea1b08fdf9b642b7bbf59d9c1f818874e0b3e211839dfe4cb66320",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "en": {
+        "path": "corpus/en/T126.txt",
+        "sha256": "c3f59fa53301e2c40eec8bdb3a5419ecc8c20f868ff3dedfbf799fce0fa86c0d",
+        "commit": "7a755ab23b0fea9bf0d50fcd61031ac508b37fc5"
+      },
+      "pairs": [
+        [
+          "p-686053dfd08c004d-1",
+          "p-3e48f625c76f5509-1"
+        ],
+        [
+          "p-a7ecafd4bb51841b-1",
+          "p-74d4326e75888d25-1"
+        ],
+        [
+          "p-c9e7d1c2627de90f-1",
+          "p-99580f64aa7d2b68-1"
+        ],
+        [
+          "p-b86aa2ddd6d5c7b5-1",
+          "p-8c0d7c3a74011273-1"
+        ],
+        [
+          "p-fbd235c254eadff4-1",
+          "p-4090ba9341c1fbe2-1"
+        ]
+      ]
+    }
+  }
+}

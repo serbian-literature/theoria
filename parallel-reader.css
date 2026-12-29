@@ -1,0 +1,12 @@
+/* Compact controls attached to the existing Theoria parallel reading spread. */
+.reader .parallel-reader-options{margin:1rem auto 0;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.55rem 1rem;text-align:start;max-width:100%;padding:.6rem;border:1px solid var(--line,#d9d2c5);border-radius:8px;background:var(--paper,#fffdf8);font:500 .9rem/1.35 var(--sans,Arial,sans-serif)}
+.reader .parallel-reader-options label{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;min-width:0;max-width:100%;font:inherit}
+.reader .parallel-reader-options select{min-height:44px;max-width:100%;font:inherit;color:inherit;border:1px solid var(--line,#d9d2c5);border-radius:5px;background:transparent;padding:.3rem .45rem}
+.reader .parallel-reader-options input[type=range]{width:clamp(110px,20vw,175px);height:44px;accent-color:#41654b;margin:0;cursor:pointer;max-width:100%}
+.reader .parallel-width-reset{min-height:44px;font:inherit;padding:.3rem .7rem;border:1px solid var(--line,#d9d2c5);border-radius:5px;color:inherit;background:transparent}
+.reader .parallel-status{flex:1 0 100%;margin:0;text-align:center;font-size:.84rem;color:var(--muted,#565d52);overflow-wrap:anywhere}
+.reader .parallel.parallel-adjustable{grid-template-columns:minmax(0,var(--parallel-left-share,50fr)) minmax(0,var(--parallel-right-share,50fr));margin-top:.65rem;}
+.sl-reader-dark .reader .parallel-reader-options{background:var(--sl-reader-night-panel,#242a25);color:var(--sl-reader-night-text,#ecebe3)}
+.sl-reader-dark .reader .parallel-reader-options select{background:var(--sl-reader-night-panel,#242a25);color:var(--sl-reader-night-text,#ecebe3)}
+.sl-reader-dark .reader .parallel-status{color:inherit}
+@media(max-width:540px){.reader .parallel-reader-options{justify-content:flex-start;gap:.25rem .5rem;padding:.45rem}.reader .parallel-reader-options label:first-child{flex:1 0 100%;}.reader .parallel-reader-options select{flex:1 1 0;min-width:0}.reader .parallel-reader-options label:nth-child(2){flex:1;align-items:center;gap:.2rem .5rem}.reader .parallel-reader-options input[type=range]{flex:1;min-width:80px;width:100%}.reader .parallel-status{text-align:left}}
