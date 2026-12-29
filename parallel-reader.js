@@ -23,13 +23,13 @@ function mount(left,right,w,t,dismiss){
  if(!left||!right)return null;const spread=left.closest('.spread.parallel');if(!spread||spread!==right.closest('.spread.parallel'))return null;
  const panes={sr:left,en:right},links={sr:new Map(),en:new Map()},byId={sr:new Map(),en:new Map()};
  const choiceKey='theoria-parallel-mode-'+w.id, widthKey='theoria-parallel-width-v1';
- let preference=safeRead(choiceKey,'auto'),active='sr',confirmed=0,mode='independent',disposed=false,frame=0,hold=false;
- if(!['auto','independent','proportional','paragraph'].includes(preference))preference='auto';
+ let preference=safeRead(choiceKey,'proportional'),active='sr',confirmed=0,mode='proportional',disposed=false,frame=0,hold=false;
+ if(!['independent','proportional','paragraph'].includes(preference))preference='proportional';
  const expected=new WeakMap(),panel=document.createElement('div');panel.className='parallel-reader-options';panel.setAttribute('role','group');panel.setAttribute('aria-label',t('Podešavanja uporednog čitanja','Parallel reading settings'));
  const modeLabel=document.createElement('label'),modeSelect=document.createElement('select');modeLabel.textContent=t('Skrolovanje','Scrolling');modeSelect.className='parallel-mode';modeSelect.setAttribute('aria-label',modeLabel.textContent);
  const options=[['paragraph',t('Zaključano po potvrđenim pasusima','Locked by verified paragraphs')],['independent',t('Odvojeno','Independent')],['proportional',t('Zaključano proporcionalno','Locked proportionally')]];
  for(const [value,label] of options){const o=document.createElement('option');o.value=value;o.textContent=label;modeSelect.append(o)}
- modeSelect.options[0].disabled=true;modeSelect.value='independent';modeLabel.append(modeSelect);
+ modeSelect.options[0].disabled=true;modeSelect.value='proportional';modeLabel.append(modeSelect);
  const widthLabel=document.createElement('label'),width=document.createElement('input'),widthText=document.createElement('span');width.type='range';width.min='30';width.max='70';width.step='5';width.className='parallel-width';width.setAttribute('aria-label',t('Širina srpskog panela','Serbian pane width'));widthLabel.append(widthText,width);
  const reset=document.createElement('button');reset.type='button';reset.className='parallel-width-reset';reset.textContent=t('50 : 50','50 : 50');reset.setAttribute('aria-label',t('Jednake širine panela','Equal pane widths'));
  const status=document.createElement('p');status.className='parallel-status';status.setAttribute('aria-live','polite');
@@ -44,7 +44,7 @@ function mount(left,right,w,t,dismiss){
   if(confirmed){status.textContent=t('Potvrđeni parovi pasusa: ','Verified paragraph pairs: ')+confirmed+'. '+(mode==='proportional'?t('Ovaj režim prati samo relativni položaj.','This mode follows relative position only.'):mode==='paragraph'?t('Nepovezani delovi ne pomeraju drugi panel.','Unlinked passages do not move the other pane.'):'');}
   else status.textContent=t('Veze pasusa za ovo izdanje nisu potvrđene. Proporcionalni režim prati samo položaj.','Paragraph correspondence is not verified for these witnesses. Proportional mode follows position only.');
  }
- function choose(next){if(next==='paragraph'&&!confirmed)next='independent';mode=next;modeSelect.value=mode;expected.delete(left);expected.delete(right);announce();reschedule();}
+ function choose(next){if(next==='paragraph'&&!confirmed)next='proportional';mode=next;modeSelect.value=mode;expected.delete(left);expected.delete(right);announce();reschedule();}
  function setScroll(p,n){n=clamp(n,0,range(p));if(Math.abs(p.scrollTop-n)<1)return;p.scrollTop=n;expected.set(p,p.scrollTop)}
  function map(from){
   if(disposed||hold||!ready()||mode==='independent')return;const to=from==='sr'?'en':'sr',a=panes[from],b=panes[to];if(!range(a))return;
@@ -83,7 +83,7 @@ function mount(left,right,w,t,dismiss){
     }
    }
   }catch{/* No data, no guessed pairs. */}
-  if(disposed||!spread.isConnected)return;modeSelect.options[0].disabled=!confirmed;choose(preference==='auto'?(confirmed?'paragraph':'independent'):preference);
+  if(disposed||!spread.isConnected)return;modeSelect.options[0].disabled=!confirmed;choose(preference);
  }};
 }
 root.TheoriaParallel={mount};
